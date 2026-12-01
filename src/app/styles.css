@@ -310,7 +310,14 @@ h2 { margin: 0; letter-spacing: -.02em; line-height: 1.2; font-size: clamp(1.4re
 .prose th { background: var(--table-header-bg); color: var(--table-header-text); font-weight: 700; }
 .prose :is(th, td) + :is(th, td) { border-inline-start: 1px solid var(--line); }
 .prose tbody tr + tr { border-top: 1px solid var(--line); }
-[data-theme="light"] .prose th { border: 1px solid var(--table-header-divider); }
+:where([data-theme="light"]) .prose th { border: 1px solid var(--table-header-divider); }
+.prose :is(thead > tr:last-child, tbody > tr:has(> th):not(:has(> td)):has(+ tr > td)) > th { border-block-end: 2px solid var(--table-header-divider, var(--line-strong)); }
+.prose :is(
+  thead + tbody > tr:first-child,
+  tbody > tr:has(> th):not(:has(> td)) + tr:has(> td),
+  tbody > tr:has(> th):not(:has(> td)) + tr:has(> td[rowspan]:only-child) + tr
+) { border-block-start: 2px solid var(--table-header-divider, var(--line-strong)); }
+.prose :is(th, td)[rowspan]:not([rowspan="1"]) { border-inline-end: 2px solid var(--table-header-divider, var(--line-strong)); }
 .prose table:not(:has(table)) > tbody > tr:nth-child(even) > td:not([data-wiki-tint]) { background: var(--panel-3); }
 .prose caption { padding: 7px; background: var(--panel-2); color: var(--text); font-weight: 700; }
 .prose :is(th, td) > p:last-child, .prose :is(th, td) > ul:last-child { margin-bottom: 0; }
