@@ -8,7 +8,6 @@ import "../styles.css";
 export const metadata: Metadata = {
   metadataBase: new URL(wikiSite),
   title: { default: "ROLA Tools Wiki", template: "%s | ROLA Tools Wiki" },
-  icons: "/brand-mark.svg",
 };
 
 export default async function LocaleLayout({ children, params }: {
