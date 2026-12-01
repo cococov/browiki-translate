@@ -19,6 +19,14 @@ test("Clanes Reales is used in the Spanish edition and its related guide links",
   }
 });
 
+test("the Maps guide uses the same form of address and keeps its navigation link", () => {
+  const article = body(7422, "es");
+  assert.ok(article.includes('Para no perderse, utilice la <a href="/wiki/4883">Navegación</a>'));
+  assert.match(article, /Midgard, el mundo de los humanos, es 1 de los 9 mundos/);
+  assert.doesNotMatch(article, /Para no perderte, utilice/);
+  assert.ok(body(7422, "en").includes('To find your way, use <a href="/wiki/4883">Navigation</a>'));
+});
+
 test("LATAM names are keyed to the same class, skill and instance across both reading languages", () => {
   const cases = [
     [1794, "Principiante", "Novice"],

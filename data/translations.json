@@ -105,7 +105,7 @@
     "title": "Nivel",
     "description": "Un personaje tiene dos tipos de niveles: nivel de base y nivel de clase.",
     "automatic": true,
-    "htmlFile": "es/65-1b2b2502366624a7971b.html"
+    "htmlFile": "es/65-64371722b1ddf9f2840b.html"
   },
   {
     "id": 66,
@@ -123,7 +123,7 @@
     "title": "Atributos",
     "description": "Se muestra como \"A + B\" en la La ventana de atributos de tu personaje, donde A es la DEFM de atributos y B, la DEFM de equipo.",
     "automatic": true,
-    "htmlFile": "es/66-e2ca5bfec1dfc56fd8bb.html"
+    "htmlFile": "es/66-c9ffb111520d9fa41578.html"
   },
   {
     "id": 67,
@@ -222,7 +222,7 @@
     "title": "Items",
     "description": "Items take up space in your inventory. They include equipment and cards.",
     "automatic": true,
-    "htmlFile": "en/72-0b88d353a85f6f759de3.html"
+    "htmlFile": "en/72-86780c1473a19171700f.html"
   },
   {
     "id": 72,
@@ -231,7 +231,7 @@
     "title": "Objetos",
     "description": "Los objetos ocupan espacio en el inventario. Entre ellos están el equipo y las cartas.",
     "automatic": true,
-    "htmlFile": "es/72-d41a28d2d57fca975bed.html"
+    "htmlFile": "es/72-91c28c22d46c593a4d65.html"
   },
   {
     "id": 73,
@@ -339,7 +339,7 @@
     "title": "Mascotas",
     "description": "Descubre qué monstruos puedes domesticar y cómo cuidar a tus mascotas.",
     "automatic": true,
-    "htmlFile": "es/82-20d1966c63d865dd0923.html"
+    "htmlFile": "es/82-f0cb77a75157f1180fec.html"
   },
   {
     "id": 84,
@@ -627,7 +627,7 @@
     "title": "Cartas",
     "description": "Inserta cartas de monstruos en equipos con ranuras para obtener bonificaciones especiales.",
     "automatic": true,
-    "htmlFile": "es/102-2c8cda449837e67520d8.html"
+    "htmlFile": "es/102-698e6f204d34e46ab5ca.html"
   },
   {
     "id": 103,
@@ -645,7 +645,7 @@
     "title": "Refinamiento",
     "description": "Refinar significa agregar más poder en Armas y Equipos.",
     "automatic": true,
-    "htmlFile": "es/103-f3ec688fa0808cc5223b.html"
+    "htmlFile": "es/103-ac881491b0c26266a770.html"
   },
   {
     "id": 108,
@@ -1383,7 +1383,7 @@
     "title": "Mina Terrestre",
     "description": "Instalamos una trampa que explota cuando se escapa.",
     "automatic": true,
-    "htmlFile": "es/157-d4ae1b47719724b1f87d.html"
+    "htmlFile": "es/157-c010872fe3db5c68df58.html"
   },
   {
     "id": 158,
@@ -1401,7 +1401,7 @@
     "title": "Trampa Congelante",
     "description": "Instalamos una trampa que explota cuando se escapa.",
     "automatic": true,
-    "htmlFile": "es/158-a65d6b3c418a0641540b.html"
+    "htmlFile": "es/158-1537d4813fcc8c55f3f0.html"
   },
   {
     "id": 159,
@@ -1419,7 +1419,7 @@
     "title": "Trampa de Empuje",
     "description": "Corra cualquier enemigo en la dirección opuesta del personaje.",
     "automatic": true,
-    "htmlFile": "es/159-7bfc994ab0a88065cfb5.html"
+    "htmlFile": "es/159-f511e5b2a59c39f5c283.html"
   },
   {
     "id": 160,
@@ -1437,7 +1437,7 @@
     "title": "Trampa Explosiva",
     "description": "Coloca una trampa que explota al pisarla.",
     "automatic": true,
-    "htmlFile": "es/160-e13f3ebde2a261423161.html"
+    "htmlFile": "es/160-b9122b2a4445b0904208.html"
   },
   {
     "id": 161,
@@ -1455,7 +1455,7 @@
     "title": "Trampa de Drenaje",
     "description": "Instalando una trampa que drena SP al ser pisada.",
     "automatic": true,
-    "htmlFile": "es/161-0ba99c8661892f95e74e.html"
+    "htmlFile": "es/161-6f54855aa04c25174331.html"
   },
   {
     "id": 162,
@@ -1473,7 +1473,7 @@
     "title": "Trampa de Luz",
     "description": "Instalamos una trampa que emite una luz al ser pisada.",
     "automatic": true,
-    "htmlFile": "es/162-f91800c96503806476e7.html"
+    "htmlFile": "es/162-e0b7bf939114e99b286c.html"
   },
   {
     "id": 163,
@@ -1491,7 +1491,7 @@
     "title": "Hombre de Arena",
     "description": "Instalamos una trampa que gruda arena en los ojos al ser pisada.",
     "automatic": true,
-    "htmlFile": "es/163-744e4e30de5d26881481.html"
+    "htmlFile": "es/163-ce7105c7ac6126fbff4a.html"
   },
   {
     "id": 164,
@@ -1617,7 +1617,7 @@
     "title": "Mina Explosiva",
     "description": "Instalamos una trampa que explota cuando se escapa.",
     "automatic": true,
-    "htmlFile": "es/171-68fe2794d4dc2635cb3c.html"
+    "htmlFile": "es/171-d83007ec49ce526ce796.html"
   },
   {
     "id": 172,
@@ -1761,7 +1761,7 @@
     "title": "Trampa Cobalto",
     "description": "Instalar una trampa en el suelo, cambiando la Propiedad dos Monstruos Para agua.",
     "automatic": true,
-    "htmlFile": "es/179-0e935f2adf2e22f83ee1.html"
+    "htmlFile": "es/179-cc221ef73c3ca3f4ff78.html"
   },
   {
     "id": 180,
@@ -1779,7 +1779,7 @@
     "title": "Trampa Eléctrica",
     "description": "Los opositores próximos serán inmobilizados y tendrán el SP continuamente drenado.",
     "automatic": true,
-    "htmlFile": "es/180-0c60ab3f177438ee231d.html"
+    "htmlFile": "es/180-cab72d09b13d350d096c.html"
   },
   {
     "id": 181,
@@ -1797,7 +1797,7 @@
     "title": "Trampa Magenta",
     "description": "Instalar una trampa en el suelo, cambiando la Propiedad dos Monstruos Para fuego.",
     "automatic": true,
-    "htmlFile": "es/181-54505c0ce980c71abce3.html"
+    "htmlFile": "es/181-a4ecbb30fac68ed4bd2d.html"
   },
   {
     "id": 182,
@@ -1815,7 +1815,7 @@
     "title": "Trampa Vegetal",
     "description": "Instalar una trampa en el suelo, cambiando la Propiedad dos Monstruos Para El viento.",
     "automatic": true,
-    "htmlFile": "es/182-1bc4d2490964e36fb363.html"
+    "htmlFile": "es/182-3004f28b182de112edd3.html"
   },
   {
     "id": 183,
@@ -1833,7 +1833,7 @@
     "title": "Trampa de Hielo",
     "description": "Causa daño físico al cuerpo equivalente al 100% del ATQ.",
     "automatic": true,
-    "htmlFile": "es/183-cc590f3f512597d05c8f.html"
+    "htmlFile": "es/183-2cf7ebbe7fa2a625891d.html"
   },
   {
     "id": 184,
@@ -1851,7 +1851,7 @@
     "title": "Trampa de Fuego",
     "description": "Causa daño físico al cuerpo equivalente al 100% del ATQ.",
     "automatic": true,
-    "htmlFile": "es/184-96e49ef6c02afd132896.html"
+    "htmlFile": "es/184-8c26511f14e0dd849bba.html"
   },
   {
     "id": 185,
@@ -1869,7 +1869,7 @@
     "title": "Trampa Terrestre",
     "description": "Instalar una trampa en el suelo, cambiando la Propiedad dos Monstruos Para tierra.",
     "automatic": true,
-    "htmlFile": "es/185-e5d4162fd7166d754390.html"
+    "htmlFile": "es/185-0cfe872097729692e156.html"
   },
   {
     "id": 186,
@@ -1905,7 +1905,7 @@
     "title": "Bomba de Tiempo",
     "description": "Causa daño físico cuerpo a cuerpo de propiedad Neutro en la zona de 7x7 células.",
     "automatic": true,
-    "htmlFile": "es/187-89409f470800825332b8.html"
+    "htmlFile": "es/187-e4efdf834e72dc937169.html"
   },
   {
     "id": 188,
@@ -2751,7 +2751,7 @@
     "title": "Reverberación",
     "description": "Reverbera una onda sonora en el objetivo y en los oponentes cercanos.",
     "automatic": true,
-    "htmlFile": "es/237-bb1f53688dfdea530ccc.html"
+    "htmlFile": "es/237-cc1a80c56ebac0ac6c31.html"
   },
   {
     "id": 238,
@@ -2787,7 +2787,7 @@
     "title": "Sonido Metálico",
     "description": "Causa de daño mágico de propiedad Neutro en el objetivo.",
     "automatic": true,
-    "htmlFile": "es/239-273e4db51916533196ba.html"
+    "htmlFile": "es/239-233e39bf45b80a63555e.html"
   },
   {
     "id": 240,
@@ -2913,7 +2913,7 @@
     "title": "Bailes con Worgs",
     "description": "Todos los miembros del grupo tendrán un aumento de Velocidad de ataque daño físico a distancia.",
     "automatic": true,
-    "htmlFile": "es/247-a6dfae035f51b5778b68.html"
+    "htmlFile": "es/247-693e8f9608e1c6a8e1f1.html"
   },
   {
     "id": 248,
@@ -3021,7 +3021,7 @@
     "title": "Asesino del Desierto",
     "description": "Toca una canción para la puesta de sol.",
     "automatic": true,
-    "htmlFile": "es/253-94de8b1c1e85af5fdff9.html"
+    "htmlFile": "es/253-afb908575edbc637866a.html"
   },
   {
     "id": 254,
@@ -3793,9 +3793,9 @@
     "locale": "es",
     "sourceRevision": 46399,
     "title": "Piel de Piedra",
-    "description": "Enraiza la propia piel, proporcionando un bonificación de DEF y DEFM por 15 minutos.",
+    "description": "Enraiza la propia piel, proporcionando una bonificación de DEF y DEFM por 15 minutos.",
     "automatic": true,
-    "htmlFile": "es/297-5f0b63d185abf73f4982.html"
+    "htmlFile": "es/297-35a5fa66dad7430d4f07.html"
   },
   {
     "id": 298,
@@ -4443,7 +4443,7 @@
     "title": "Superación de Límites",
     "description": "Recopila todo el poder en la arma durante 5 minutos.",
     "automatic": true,
-    "htmlFile": "es/334-42718efcf3d8d3910cfd.html"
+    "htmlFile": "es/334-b2474831dca798721937.html"
   },
   {
     "id": 335,
@@ -4695,7 +4695,7 @@
     "title": "Aceleración Sónica",
     "description": "Mejora la técnica de aceleración del Qatar, garantizando:",
     "automatic": true,
-    "htmlFile": "es/350-c07c6050d4a79ddbd0d8.html"
+    "htmlFile": "es/350-b9e39619cac873aa8de5.html"
   },
   {
     "id": 351,
@@ -4873,9 +4873,9 @@
     "locale": "es",
     "sourceRevision": 46359,
     "title": "Imbuir Veneno Mortal",
-    "description": "Derramar una Garrafa de veneno en el arma, garantizando un bonificación de ATQ.",
+    "description": "Derramar una Garrafa de veneno en el arma, garantizando una bonificación de ATQ.",
     "automatic": true,
-    "htmlFile": "es/360-bb15b58acf370b837e2c.html"
+    "htmlFile": "es/360-d6988e6cdaaa2379ea67.html"
   },
   {
     "id": 361,
@@ -4945,9 +4945,9 @@
     "locale": "es",
     "sourceRevision": 46593,
     "title": "Arma Venenosa",
-    "description": "Se obtiene un bonificación según el veneno elegido.",
+    "description": "Se obtiene una bonificación según el veneno elegido.",
     "automatic": true,
-    "htmlFile": "es/365-ee1532c94c80b0484b48.html"
+    "htmlFile": "es/365-aefbf3e43eb2b01a51c3.html"
   },
   {
     "id": 366,
@@ -5001,7 +5001,7 @@
     "title": "Golpe Desarmador",
     "description": "Sólo se puede utilizar en el estado de Reflexión.",
     "automatic": true,
-    "htmlFile": "es/368-a992539b1f34da48233e.html"
+    "htmlFile": "es/368-bb598283cf2066f598ce.html"
   },
   {
     "id": 369,
@@ -5019,7 +5019,7 @@
     "title": "Garra Tenebrosa",
     "description": "Arranca al adversario con garras de un Corvo.",
     "automatic": true,
-    "htmlFile": "es/369-5bb345711c5f4f095b1b.html"
+    "htmlFile": "es/369-01fb40ca52865da1154f.html"
   },
   {
     "id": 370,
@@ -6477,7 +6477,7 @@
     "title": "Jack Escarcha",
     "description": "Levante los escudos de hielo contra un objetivo.",
     "automatic": true,
-    "htmlFile": "es/454-de82615026d078f161ad.html"
+    "htmlFile": "es/454-2de12d77335e519c7db9.html"
   },
   {
     "id": 456,
@@ -6729,7 +6729,7 @@
     "title": "Niebla Congelante",
     "description": "Crea una neblina de cristales congelantes en el punto seleccionado.",
     "automatic": true,
-    "htmlFile": "es/470-aa4f38fb1dfc81c42bc6.html"
+    "htmlFile": "es/470-83e3c556ebd23f58f5ff.html"
   },
   {
     "id": 471,
@@ -6909,7 +6909,7 @@
     "title": "Dotar Brasa",
     "description": "Adora la arma del objetivo con propiedad fuego.",
     "automatic": true,
-    "htmlFile": "es/480-31a534fb98d467c36d1b.html"
+    "htmlFile": "es/480-0cee2e4681659d0eb3b1.html"
   },
   {
     "id": 481,
@@ -6927,7 +6927,7 @@
     "title": "Dotar Tsunami",
     "description": "Adora la arma del objetivo con propiedad agua.",
     "automatic": true,
-    "htmlFile": "es/481-9f4e9e42fd1ef8b272a4.html"
+    "htmlFile": "es/481-93083ba82134932ee504.html"
   },
   {
     "id": 482,
@@ -6945,7 +6945,7 @@
     "title": "Dotar Terremoto",
     "description": "Adora la arma del objetivo con propiedad tierra.",
     "automatic": true,
-    "htmlFile": "es/482-aa06342d07994d0b2cfc.html"
+    "htmlFile": "es/482-4c5ff5b727a5aefbffa3.html"
   },
   {
     "id": 483,
@@ -6963,7 +6963,7 @@
     "title": "Dotar Tornado",
     "description": "Adora la arma del objetivo con propiedad Viento.",
     "automatic": true,
-    "htmlFile": "es/483-cf5a3bcd03e027041d88.html"
+    "htmlFile": "es/483-fef1cab889c985c4d2a5.html"
   },
   {
     "id": 484,
@@ -7233,7 +7233,7 @@
     "title": "Zona Cálida",
     "description": "Esquema el suelo para regenerar HP a cada 3 segundos de .",
     "automatic": true,
-    "htmlFile": "es/498-8b282c08ad98f1c360af.html"
+    "htmlFile": "es/498-09d2cdadb980abc8017f.html"
   },
   {
     "id": 499,
@@ -9861,7 +9861,7 @@
     "title": "Basílica",
     "description": "Transforma el cuerpo y la mente como un refugio santificado.",
     "automatic": true,
-    "htmlFile": "es/649-6314459d27c048b42c48.html"
+    "htmlFile": "es/649-6e66ce6440660e725739.html"
   },
   {
     "id": 650,
@@ -10185,7 +10185,7 @@
     "title": "Praefatio",
     "description": "involucra a los miembros del grupo en una barrera que bloquea daños físicos.",
     "automatic": true,
-    "htmlFile": "es/667-f58a5562acb6d603b256.html"
+    "htmlFile": "es/667-dab6f7e383bfabced893.html"
   },
   {
     "id": 668,
@@ -11659,9 +11659,9 @@
     "locale": "es",
     "sourceRevision": 50565,
     "title": "Kaina",
-    "description": "Aumenta el SP máximo y proporciona un bonificación de regeneración en Feliz Descanso.",
+    "description": "Aumenta el SP máximo y proporciona una bonificación de regeneración en Feliz Descanso.",
     "automatic": true,
-    "htmlFile": "es/753-d1846d6024cd8cd99979.html"
+    "htmlFile": "es/753-f65398a2d0b3425a657b.html"
   },
   {
     "id": 754,
@@ -13855,9 +13855,9 @@
     "locale": "es",
     "sourceRevision": 46462,
     "title": "Bendición",
-    "description": "Bendición de un objetivo con un bonificación en DES, INT, FUE y un aumento en precisión.",
+    "description": "Bendición de un objetivo con una bonificación en DES, INT, FUE y un aumento en precisión.",
     "automatic": true,
-    "htmlFile": "es/892-acde7564c5fefca119ba.html"
+    "htmlFile": "es/892-832962176a891bf122cb.html"
   },
   {
     "id": 893,
@@ -14109,7 +14109,7 @@
     "title": "Velocidad",
     "description": "Corre en línea recta hasta que alcance un obstáculo.",
     "automatic": true,
-    "htmlFile": "es/906-9d6d6b9a0b75e9225240.html"
+    "htmlFile": "es/906-1b4e41c717068624563d.html"
   },
   {
     "id": 907,
@@ -15331,9 +15331,9 @@
     "locale": "es",
     "sourceRevision": 15361,
     "title": "Liderazgo del Gremio",
-    "description": "Todos los miembros del Clán En el lugar de la ciudad recibirán un bonificación de FUE dentro y fuera de los castillos.",
+    "description": "Todos los miembros del Clán En el lugar de la ciudad recibirán una bonificación de FUE dentro y fuera de los castillos.",
     "automatic": true,
-    "htmlFile": "es/983-3f6cf95645c92679a462.html"
+    "htmlFile": "es/983-43eeb7137b7c8023bd26.html"
   },
   {
     "id": 984,
@@ -15349,9 +15349,9 @@
     "locale": "es",
     "sourceRevision": 15362,
     "title": "Heridas Gloriosas",
-    "description": "Todos los miembros del Clán En el lugar de la ciudad recibirán un bonificación de VIT dentro y fuera de los castillos.",
+    "description": "Todos los miembros del Clán En el lugar de la ciudad recibirán una bonificación de VIT dentro y fuera de los castillos.",
     "automatic": true,
-    "htmlFile": "es/984-68da7a82cc14f8a2745c.html"
+    "htmlFile": "es/984-a6c2e54df810f49e35ea.html"
   },
   {
     "id": 985,
@@ -15367,9 +15367,9 @@
     "locale": "es",
     "sourceRevision": 15363,
     "title": "Corazón Frío",
-    "description": "Todos los miembros del Clán En el lugar de la ciudad recibirán un bonificación de AGI dentro y fuera de los castillos.",
+    "description": "Todos los miembros del Clán En el lugar de la ciudad recibirán una bonificación de AGI dentro y fuera de los castillos.",
     "automatic": true,
-    "htmlFile": "es/985-cc1c5a037af977867092.html"
+    "htmlFile": "es/985-1c3f03dc6b27768a79b3.html"
   },
   {
     "id": 986,
@@ -15385,9 +15385,9 @@
     "locale": "es",
     "sourceRevision": 15364,
     "title": "Mirada Aguda",
-    "description": "Todos los miembros del Clán En el lugar de la ciudad recibirán un bonificación de DES dentro y fuera de los castillos.",
+    "description": "Todos los miembros del Clán En el lugar de la ciudad recibirán una bonificación de DES dentro y fuera de los castillos.",
     "automatic": true,
-    "htmlFile": "es/986-1de9aea3883879fe6a5f.html"
+    "htmlFile": "es/986-50791bae09ec32cca5b8.html"
   },
   {
     "id": 987,
@@ -16539,7 +16539,7 @@
     "title": "Síntesis de cristales",
     "description": "",
     "automatic": true,
-    "htmlFile": "es/2124-73c3c4bb88939c32f1e1.html"
+    "htmlFile": "es/2124-a5e017df0161e14b6b10.html"
   },
   {
     "id": 2125,
@@ -17205,7 +17205,7 @@
     "title": "El SIGNAL",
     "description": "X Itens Artesanales 1 Máscara Feliz 100 Felpa 50 Espera venenoso 30 La cauda de escorpión 20 Bandajes dañados 15 Pequeño Círculo Maligno 10 Tubo de ensayo 2 La hoja de…",
     "automatic": true,
-    "htmlFile": "es/2161-81e4bae3a74f45942b13.html"
+    "htmlFile": "es/2161-f31f11f5f2fa8c3fab10.html"
   },
   {
     "id": 2162,
@@ -17682,7 +17682,7 @@
     "title": "The Magic in the Ice Cave",
     "description": "",
     "automatic": true,
-    "htmlFile": "en/2189-8065c6bb8b42b8f8edda.html"
+    "htmlFile": "en/2189-7f5d3f9a52e447046caa.html"
   },
   {
     "id": 2189,
@@ -19725,7 +19725,7 @@
     "title": "Cambios de clase: Brujas",
     "description": "",
     "automatic": true,
-    "htmlFile": "es/2328-14e0287185a47c0d04cb.html"
+    "htmlFile": "es/2328-5e0d425fe6e70e4e84c9.html"
   },
   {
     "id": 2329,
@@ -19743,7 +19743,7 @@
     "title": "Cambios de clase: Sabiduría",
     "description": "",
     "automatic": true,
-    "htmlFile": "es/2329-fa83bdf77d17b723c307.html"
+    "htmlFile": "es/2329-cf889d2f485f8d1380a4.html"
   },
   {
     "id": 2330,
@@ -19851,7 +19851,7 @@
     "title": "Cambios de clase: Mercenarios",
     "description": "",
     "automatic": true,
-    "htmlFile": "es/2335-3fbd3c0ce4f99a594692.html"
+    "htmlFile": "es/2335-90d81a6dc5104705a791.html"
   },
   {
     "id": 2336,
@@ -22065,7 +22065,7 @@
     "title": "Gran Cruz",
     "description": "Se mantiene inmóvil durante 0,9 segundos y sacrifica el 20% de su HP actualidad .",
     "automatic": true,
-    "htmlFile": "es/6795-f1f27112535dafaa9ba0.html"
+    "htmlFile": "es/6795-359a65b9058089361bb1.html"
   },
   {
     "id": 6804,
@@ -22623,7 +22623,7 @@
     "title": "Salón de Ymir",
     "description": "",
     "automatic": true,
-    "htmlFile": "es/7227-089479d327dce3427928.html"
+    "htmlFile": "es/7227-2b5a0def45e0c039776e.html"
   },
   {
     "id": 7229,
@@ -22641,7 +22641,7 @@
     "title": "Banquete Real",
     "description": "",
     "automatic": true,
-    "htmlFile": "es/7229-fda82363cb01bda035bd.html"
+    "htmlFile": "es/7229-ad37a487816e696d2935.html"
   },
   {
     "id": 7230,
@@ -22659,7 +22659,7 @@
     "title": "Ritual de coronación",
     "description": "",
     "automatic": true,
-    "htmlFile": "es/7230-a96423cb58237857215f.html"
+    "htmlFile": "es/7230-00a9486c5eb5a1ef0d21.html"
   },
   {
     "id": 7231,
@@ -22749,7 +22749,7 @@
     "title": "Salvar vidas",
     "description": "",
     "automatic": true,
-    "htmlFile": "es/7235-bc568b2ef9717c8c928d.html"
+    "htmlFile": "es/7235-46569d34a7485905e738.html"
   },
   {
     "id": 7236,
@@ -22828,18 +22828,18 @@
     "locale": "en",
     "sourceRevision": 45439,
     "title": "Maps",
-    "description": "Explore the maps of Midgard and its regions.",
+    "description": "Midgard, the world of humans, is 1 of the 9 worlds in the mythology.",
     "automatic": true,
-    "htmlFile": "en/7422-09b4a5839e8791c81114.html"
+    "htmlFile": "en/7422-226ff528825aa72dbceb.html"
   },
   {
     "id": 7422,
     "locale": "es",
     "sourceRevision": 45439,
     "title": "Mapas",
-    "description": "Explora los mapas de Midgard y sus regiones.",
+    "description": "Midgard, el mundo de los humanos, es 1 de los 9 mundos de la mitología.",
     "automatic": true,
-    "htmlFile": "es/7422-0cb94699429b5e3ed4f5.html"
+    "htmlFile": "es/7422-6f69aa12d9e976f88b69.html"
   },
   {
     "id": 7470,
@@ -23190,7 +23190,7 @@
     "title": "CN Meteor",
     "description": "Cause of magical property damage Neutral in the selected area.",
     "automatic": true,
-    "htmlFile": "en/7538-9b7dfbea94571a823f27.html"
+    "htmlFile": "en/7538-60a5a6c740ba697390bf.html"
   },
   {
     "id": 7538,
@@ -23685,7 +23685,7 @@
     "title": "Chocomania",
     "description": "",
     "automatic": true,
-    "htmlFile": "es/7716-d698c41148a7aad9aff6.html"
+    "htmlFile": "es/7716-6277a4c7a81cbe99d663.html"
   },
   {
     "id": 7774,
@@ -24747,7 +24747,7 @@
     "title": "Alma Sombría",
     "description": "Consumir 1 alma para esclavizar el espíritu de un ser oscuro en el objetivo.",
     "automatic": true,
-    "htmlFile": "es/8574-b459acf5e75029090f2c.html"
+    "htmlFile": "es/8574-fbaa67937361be2b4601.html"
   },
   {
     "id": 8575,
@@ -24765,7 +24765,7 @@
     "title": "Alma de Hada",
     "description": "Consumir 1 alma para esclavizar el espíritu de una Fada en el objetivo.",
     "automatic": true,
-    "htmlFile": "es/8575-048a92bbf59eb5cc9534.html"
+    "htmlFile": "es/8575-6ece81b6582087854260.html"
   },
   {
     "id": 8576,
@@ -24783,7 +24783,7 @@
     "title": "Alma de Halcón",
     "description": "Consumir 1 alma para esclavizar el espíritu de un Falcón en el objetivo.",
     "automatic": true,
-    "htmlFile": "es/8576-2992945051837f96efd8.html"
+    "htmlFile": "es/8576-f8b36714e31ba4f57f6c.html"
   },
   {
     "id": 8577,
@@ -24801,7 +24801,7 @@
     "title": "Alma de Gólem",
     "description": "Consumir 1 alma para esclavizar el espíritu de un Golem en el objetivo.",
     "automatic": true,
-    "htmlFile": "es/8577-32af7c8bfdeaad52a6ff.html"
+    "htmlFile": "es/8577-4f22d7f9feb8502091b5.html"
   },
   {
     "id": 8578,
@@ -26079,7 +26079,7 @@
     "title": "Nudillos de Acero",
     "description": "Juega el cuerpo hacia el objetivo, causando daño físico a distancia y empujándolo hacia atrás.",
     "automatic": true,
-    "htmlFile": "es/9155-8fb7acc04180a7e093c8.html"
+    "htmlFile": "es/9155-bd34f46c46e4260a0e22.html"
   },
   {
     "id": 9156,
@@ -26529,7 +26529,7 @@
     "title": "Amuleto de Hielo",
     "description": "Utilice un amuleto para invocar hasta 10 Espíritus de la Agua.",
     "automatic": true,
-    "htmlFile": "es/9430-8918cbca39fb120f307e.html"
+    "htmlFile": "es/9430-75ac1865362abf8e2ae6.html"
   },
   {
     "id": 9431,
@@ -26547,7 +26547,7 @@
     "title": "Amuleto de Fuego",
     "description": "Utilice un amuleto para invocar hasta 10 Espíritus del Fuego.",
     "automatic": true,
-    "htmlFile": "es/9431-3c3f1bdbdeca89c49c3e.html"
+    "htmlFile": "es/9431-38b24a062725e17d0ac6.html"
   },
   {
     "id": 9432,
@@ -26583,7 +26583,7 @@
     "title": "Amuleto del Viento",
     "description": "Utilice un amuleto para invocar hasta 10 Espíritus del Viento.",
     "automatic": true,
-    "htmlFile": "es/9433-40361810f4a12f25f38b.html"
+    "htmlFile": "es/9433-d69efd4497f8fa66c64a.html"
   },
   {
     "id": 9434,
@@ -27420,7 +27420,7 @@
     "title": "Events of evolution",
     "description": "During the event period, you can request an Evolution Box to receive several support items.",
     "automatic": true,
-    "htmlFile": "en/10050-ebf230fe14b02102def7.html"
+    "htmlFile": "en/10050-d5c0a8d6ad0ad9d6da84.html"
   },
   {
     "id": 10050,
@@ -28599,7 +28599,7 @@
     "title": "Aura de Dragón",
     "description": "Concentra el poder del dragón en un único objetivo.",
     "automatic": true,
-    "htmlFile": "es/10415-86496aa878430812d02f.html"
+    "htmlFile": "es/10415-c31d2f062aac86244d3a.html"
   },
   {
     "id": 10416,
@@ -29121,7 +29121,7 @@
     "title": "Destello Explosivo",
     "description": "Utilice un método milenario de ataque con las manos.",
     "automatic": true,
-    "htmlFile": "es/10444-c446be78bab1b5b2d806.html"
+    "htmlFile": "es/10444-360ee8e9153a7e0118ef.html"
   },
   {
     "id": 10445,
@@ -29391,7 +29391,7 @@
     "title": "Gran Juicio",
     "description": "Causa daño físico a la distancia en el objetivo y en las células 7x7 opuestas alrededor de él.",
     "automatic": true,
-    "htmlFile": "es/10459-4938d4f323763f9cbfe3.html"
+    "htmlFile": "es/10459-78f06338148831665794.html"
   },
   {
     "id": 10460,
@@ -29625,7 +29625,7 @@
     "title": "Effligo",
     "description": "Causa daño físico cuerpo a cuerpo en el objetivo.",
     "automatic": true,
-    "htmlFile": "es/10472-11f1c7d0d705a81b1a8f.html"
+    "htmlFile": "es/10472-8d7910ef711c45fc1bca.html"
   },
   {
     "id": 10473,
@@ -29661,7 +29661,7 @@
     "title": "Pneumaticus Procella",
     "description": "Crea una fuerte tormenta pneumática en la zona.",
     "automatic": true,
-    "htmlFile": "es/10474-befb2196f12cf04b8496.html"
+    "htmlFile": "es/10474-ff740be0ef81246abe0b.html"
   },
   {
     "id": 10475,
@@ -29751,7 +29751,7 @@
     "title": "Flamen",
     "description": "Evoca la luz del sacerdote de los tiempos antiguos.",
     "automatic": true,
-    "htmlFile": "es/10479-8bcc629c618b8dc55935.html"
+    "htmlFile": "es/10479-c8fa0f4c5588d2908fb6.html"
   },
   {
     "id": 10480,
@@ -29823,7 +29823,7 @@
     "title": "Sentido de la Sombra",
     "description": "Mejora su sentido en las sombras, mejorando su Escava.",
     "automatic": true,
-    "htmlFile": "es/10483-3c96ffb6623165bb277f.html"
+    "htmlFile": "es/10483-b86bd2f39b75a87b51cc.html"
   },
   {
     "id": 10484,
@@ -29967,7 +29967,7 @@
     "title": "Avance Sísmico",
     "description": "Avanza en un único objetivo en hasta 9 células.",
     "automatic": true,
-    "htmlFile": "es/10491-6028e6168ca378216a3d.html"
+    "htmlFile": "es/10491-64a3bae90404780a132b.html"
   },
   {
     "id": 10492,
@@ -30624,7 +30624,7 @@
     "title": "Group Protection",
     "description": "Wear the weapon, shield, cap and armor of the members of the party around you.",
     "automatic": true,
-    "htmlFile": "en/10528-0fe4f8a53ba195e78c58.html"
+    "htmlFile": "en/10528-ff84b58128177e13a9a7.html"
   },
   {
     "id": 10528,
@@ -30903,7 +30903,7 @@
     "title": "Lluvia de Rosas",
     "description": "a Rosa Causará daño físico a distancia en un único objetivo.",
     "automatic": true,
-    "htmlFile": "es/10543-1db63f1892c5437e22db.html"
+    "htmlFile": "es/10543-f86c6bacd95a1c8b6ad4.html"
   },
   {
     "id": 10544,
@@ -30921,7 +30921,7 @@
     "title": "Disparo Rítmico",
     "description": "La flecha atinge 3 veces al oponente, causando daño físico a distancia.",
     "automatic": true,
-    "htmlFile": "es/10544-bcbfa24631cbfaa6563f.html"
+    "htmlFile": "es/10544-182cd24ef60210c81dd5.html"
   },
   {
     "id": 10545,
@@ -31173,7 +31173,7 @@
     "title": "Tormenta de Diamantes",
     "description": "Causa de daño mágico de propiedad agua en la zona de 9x9 células.",
     "automatic": true,
-    "htmlFile": "es/10558-ec1182bcf91e3d8f9543.html"
+    "htmlFile": "es/10558-ac82b16dbde0ea52e795.html"
   },
   {
     "id": 10559,
@@ -31191,7 +31191,7 @@
     "title": "Tierra de Relámpagos",
     "description": "Crea un campo eléctrico de 3 segundos en el suelo.",
     "automatic": true,
-    "htmlFile": "es/10559-a480ed261328a68f196f.html"
+    "htmlFile": "es/10559-a4324d7fcf88ee7bbc1b.html"
   },
   {
     "id": 10560,
@@ -31209,7 +31209,7 @@
     "title": "Pantano Venenoso",
     "description": "Crea un pantano tóxico de 3 segundos en el suelo.",
     "automatic": true,
-    "htmlFile": "es/10560-def6ab83577b057cf8f2.html"
+    "htmlFile": "es/10560-42ad28d348a5c64ce2e9.html"
   },
   {
     "id": 10561,
@@ -31227,7 +31227,7 @@
     "title": "Conflagración",
     "description": "Crea una zona conflagrada de 3 segundos en el suelo.",
     "automatic": true,
-    "htmlFile": "es/10561-cafef24ba4c516bf9cd5.html"
+    "htmlFile": "es/10561-395ea8e32c2f4ecff147.html"
   },
   {
     "id": 10562,
@@ -31245,7 +31245,7 @@
     "title": "Impulso de Tierra",
     "description": "Movimiento del concreto por encima de la tierra.",
     "automatic": true,
-    "htmlFile": "es/10562-02777f203dc8eff8de2c.html"
+    "htmlFile": "es/10562-95dc848a69a716f9d0b9.html"
   },
   {
     "id": 10563,
@@ -31281,7 +31281,7 @@
     "title": "Invocar Elemental: Ardor",
     "description": "Utiliza una piedra para evolucionar tu Espíritu Elemental.",
     "automatic": true,
-    "htmlFile": "es/10564-800ab14769d0dae09b34.html"
+    "htmlFile": "es/10564-6209df6e52126b51c18f.html"
   },
   {
     "id": 10565,
@@ -31299,7 +31299,7 @@
     "title": "Invocar Elemental: Diluvio",
     "description": "Utiliza una piedra para evolucionar tu Espíritu Elemental.",
     "automatic": true,
-    "htmlFile": "es/10565-e5fb16decbb3a04e2c70.html"
+    "htmlFile": "es/10565-4ef5776e8248f7027ffe.html"
   },
   {
     "id": 10566,
@@ -31317,7 +31317,7 @@
     "title": "Invocar Elemental: Procella",
     "description": "Utiliza una piedra para evolucionar tu Espíritu Elemental.",
     "automatic": true,
-    "htmlFile": "es/10566-fc140030c88189b9bc5a.html"
+    "htmlFile": "es/10566-59e80e2859a90ae2c437.html"
   },
   {
     "id": 10567,
@@ -31335,7 +31335,7 @@
     "title": "Invocar Elemental: Terremotus",
     "description": "Utiliza una piedra para evolucionar tu Espíritu Elemental.",
     "automatic": true,
-    "htmlFile": "es/10567-c4357d545982fd5e63b3.html"
+    "htmlFile": "es/10567-f04e3988c9b8eb17515c.html"
   },
   {
     "id": 10568,
@@ -31353,7 +31353,7 @@
     "title": "Invocar Elemental: Serpens",
     "description": "Debe tener cualquier elemento de nivel 3 invocado.",
     "automatic": true,
-    "htmlFile": "es/10568-e7c5f7919537cbdce2ee.html"
+    "htmlFile": "es/10568-442cec6925bb8899eca9.html"
   },
   {
     "id": 10569,
@@ -31371,7 +31371,7 @@
     "title": "Círculo Elemental",
     "description": "Diseña un círculo de los 5 elementos alrededor de usted.",
     "automatic": true,
-    "htmlFile": "es/10569-6a312b929d1ca52c99a7.html"
+    "htmlFile": "es/10569-bac812100f945f7944d7.html"
   },
   {
     "id": 10570,
@@ -32253,7 +32253,7 @@
     "title": "Puntería Concentrada",
     "description": "Mientras esté activo, usted gana los siguientes bonos:",
     "automatic": true,
-    "htmlFile": "es/11214-343339edfba94ba8b9a5.html"
+    "htmlFile": "es/11214-c1418a6bf7fbda601195.html"
   },
   {
     "id": 11215,
@@ -32667,7 +32667,7 @@
     "title": "Exorcismo del Alma Maliciosa",
     "description": "Causa de daño mágico de propiedad Neutro o de acuerdo con Viento Suave.",
     "automatic": true,
-    "htmlFile": "es/11256-2f15ffc22f675cd2b1cd.html"
+    "htmlFile": "es/11256-4d0128b70b1caddbdee8.html"
   },
   {
     "id": 11257,
@@ -32685,7 +32685,7 @@
     "title": "Talismán del Dragón Azul",
     "description": "Arranca el talismán del Dragón Azul en un solo objetivo.",
     "automatic": true,
-    "htmlFile": "es/11257-e2d219829e0ccdb898f5.html"
+    "htmlFile": "es/11257-1c2cb36662b753671681.html"
   },
   {
     "id": 11258,
@@ -32811,7 +32811,7 @@
     "title": "Físico Autodidacta",
     "description": "Aumentar su P. Atq y el daño de las siguientes habilidades:",
     "automatic": true,
-    "htmlFile": "es/11305-d3a81c5d1e5c62ba11eb.html"
+    "htmlFile": "es/11305-1435e648430931b24b57.html"
   },
   {
     "id": 11306,
@@ -32829,7 +32829,7 @@
     "title": "Hechicería Autodidacta",
     "description": "Aumentar su S. ATQM y el daño de las siguientes habilidades:",
     "automatic": true,
-    "htmlFile": "es/11306-92162f9d2de9b02b23ef.html"
+    "htmlFile": "es/11306-658e1be893e4c020264f.html"
   },
   {
     "id": 11307,
@@ -32946,7 +32946,7 @@
     "title": "Jack Frost Nova",
     "description": "It creates a geled sphere on the ground that causes magical damage to the Water.",
     "automatic": true,
-    "htmlFile": "en/11313-0879f6917a00be67203a.html"
+    "htmlFile": "en/11313-15e80b4fc2b44b03ea53.html"
   },
   {
     "id": 11313,
@@ -33261,7 +33261,7 @@
     "title": "Colores del Arcoíris",
     "description": "Evoca el poder mágico de Hyunrok, el Cervo Místico.",
     "automatic": true,
-    "htmlFile": "es/11334-e1feb8a3b064674cc670.html"
+    "htmlFile": "es/11334-d7aba673c1b6da61f641.html"
   },
   {
     "id": 11335,
