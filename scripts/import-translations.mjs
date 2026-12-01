@@ -31,6 +31,11 @@ if (!Array.isArray(imported) || !imported.length) throw new Error("Expected a no
 const allowedPages = new Set(catalog.pages.filter(page => !page.redirect && page.id !== catalog.home).map(page => page.id));
 const seen = new Set();
 const translations = new Map(saved.map(article => [`${article.id}:${article.locale}`, article]));
+const publishedRevisions = new Map();
+for (const { id, sourceRevision } of saved) {
+  if (sourceRevision > (publishedRevisions.get(id) ?? 0)) publishedRevisions.set(id, sourceRevision);
+}
+const importedAt = new Date().toISOString();
 const pendingBodies = new Map();
 const filled = value => typeof value === "string" && value.trim().length > 0;
 let written = 0;
@@ -53,7 +58,12 @@ for (const article of imported) {
   const previous = translations.get(key);
   if (previous?.sourceRevision > sourceRevision || (automatic && previous && !previous.automatic)) continue;
 
-  const common = { id, locale, sourceRevision, title: title.trim(), description: description.trim(), ...(automatic === true && { automatic: true }) };
+  const sourceImportedAt = sourceRevision > (publishedRevisions.get(id) ?? 0) ? importedAt : previous?.sourceImportedAt;
+  const common = {
+    id, locale, sourceRevision, title: title.trim(), description: description.trim(),
+    ...(automatic === true && { automatic: true }),
+    ...(sourceImportedAt && { sourceImportedAt }),
+  };
   if (isHtml) {
     const content = html.trim() + "\n";
     const digest = createHash("sha256").update(content).digest("hex").slice(0, 20);

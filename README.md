@@ -55,7 +55,7 @@ Para actualizar los colores de las tablas, los comandos `/navi`, los iconos reut
 
 `data/verified-item-icons.json` complementa el catálogo con IDs de objetos enlazados que tienen un icono confirmado en el CDN. El CDN devuelve un PNG genérico para algunos IDs sin icono. Comprueba que la respuesta corresponde a un icono propio del objeto antes de añadir el ID.
 
-Ejecuta `pnpm content:revisions` para actualizar las fechas de las revisiones publicadas y comprobar si bROWiki tiene revisiones más recientes. La ficha muestra la fecha de la revisión que se tradujo y enlaza la revisión más reciente cuando la comprobación detecta una. Para traducir una revisión nueva, vuelve a extraer la ficha a un directorio de trabajo nuevo.
+Ejecuta `pnpm content:revisions` para actualizar las fechas de las revisiones publicadas y comprobar si bROWiki tiene revisiones más recientes. La ficha muestra la fecha de la revisión que se tradujo y enlaza la revisión más reciente cuando la comprobación detecta una. El pie de página muestra cuándo se importó contenido nuevo de bROWiki. La fecha se actualiza al publicar una revisión de origen nueva o un artículo nuevo. Para traducir una revisión nueva, vuelve a extraer la ficha a un directorio de trabajo nuevo.
 
 ### Ediciones revisadas
 

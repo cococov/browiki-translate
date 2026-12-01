@@ -313,6 +313,7 @@ h2 { margin: 0; letter-spacing: -.02em; line-height: 1.2; font-size: clamp(1.4re
 /* Let the scroll frame draw the perimeter and the cells draw the interior grid. */
 .prose .table-scroll > table { border-style: hidden; }
 .prose :is(th, td) { text-align: start; vertical-align: middle; padding: 7px 9px; overflow-wrap: normal; }
+.prose [data-wiki-range] { white-space: nowrap; }
 .prose th { background: var(--table-header-bg); color: var(--table-header-text); font-weight: 700; }
 .prose :is(th, td) + :is(th, td) { border-inline-start: 1px solid var(--line); }
 .prose tbody tr + tr { border-top: 1px solid var(--line); }
@@ -387,6 +388,8 @@ h2 { margin: 0; letter-spacing: -.02em; line-height: 1.2; font-size: clamp(1.4re
 .site-footer { border-top: 1px solid var(--line); margin-top: auto; }
 .footer-inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 16px; min-height: 72px; padding-block: 14px; font-size: .83rem; color: var(--muted); }
 .footer-inner p { margin: 0; }
+.footer-meta { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 16px; }
+.footer-meta time { white-space: nowrap; }
 
 @media (min-width: 881px) {
   .article:has(.wiki-columns) > :is(.breadcrumb, .article-heading, .source-note, .article-navigation) { margin-inline-start: calc(var(--contents-width) + var(--article-gap)); }

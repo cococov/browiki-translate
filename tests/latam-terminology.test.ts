@@ -70,6 +70,19 @@ test("localized wiki blocks start with capitals and keep inline skill links inta
   assert.match(body(87, "es"), /<th[^>]*>Recompensa/u);
 });
 
+test("Constellation Tower uses a single format for point bands and names the summon chance in both languages", () => {
+  for (const locale of ["en", "es"] as const) {
+    const article = body(11047, locale);
+    const summoning = locale === "en" ? "Chance to <br>summon <i>souls</i>" : "Posibilidad de <br>invocar <i>almas</i>";
+    assert.ok(article.includes(summoning));
+    for (const band of ["100-299", "300-399", "400-599", "600-699", "700-799", "800-849", "850-899", "900-999"]) {
+      assert.ok(article.includes(`<th>${band}\n</th>`));
+    }
+    assert.match(article, /<td>2 ~ 5<\/td>/u);
+    assert.match(article, /<td>65%/u);
+  }
+});
+
 test("the Maps guide uses the same form of address and keeps its navigation link", () => {
   const article = body(7422, "es");
   assert.ok(article.includes('Para no perderse, utilice la <a href="/wiki/4883">Navegación</a>'));

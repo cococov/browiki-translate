@@ -1,6 +1,7 @@
 """Check both editions against the source HTML and keep original values when a draft changes numbers."""
 import argparse
 import json
+import re
 from pathlib import Path
 
 from lxml import html
@@ -31,6 +32,23 @@ CORRECTIONS = {
 }
 TERMS = {key.casefold(): value for key, value in (GAME_TERMS | CORRECTIONS).items()}
 
+RANGE_BOUND = r"(\d+(?:[.,]\d+)*)"
+SOURCE_RANGE = re.compile(rf"{RANGE_BOUND}\s*(a|até|[-–—~])\s*{RANGE_BOUND}", re.IGNORECASE)
+LOCALIZED_RANGE = re.compile(
+    rf"(?:(?:from|de|entre)\s+)?{RANGE_BOUND}\s*(a|até|to|through|hasta|and|e|y|[-–—~])\s*{RANGE_BOUND}",
+    re.IGNORECASE,
+)
+
+
+def table_range(original, localized):
+    source = SOURCE_RANGE.fullmatch(normalize(original))
+    current = LOCALIZED_RANGE.fullmatch(normalize(localized))
+    if not source or not current or (source[1], source[3]) != (current[1], current[3]):
+        return localized
+    if source[2] == "~":
+        return localized if current[2] == "~" else preserve_space(localized, f"{current[1]} ~ {current[3]}")
+    return preserve_space(localized, f"{current[1]}-{current[3]}")
+
 
 def protected_attrs(element):
     return {key: value for key, value in element.attrib.items() if key != "alt"}
@@ -59,6 +77,8 @@ def inspect(source, edition, locale):
             if numbers(old_value) != numbers(target):
                 target = old_value
                 replacements += 1
+            if attribute == "text" and old.tag in {"th", "td"} and not len(old) and not len(new):
+                target = table_range(old_value, target)
             if target == new_value:
                 continue
             if attribute == "alt":

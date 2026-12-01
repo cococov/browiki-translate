@@ -10,6 +10,7 @@ export type Translation = {
   id: number;
   locale: ReadingLocale;
   sourceRevision: number;
+  sourceImportedAt?: string;
   title: string;
   description: string;
   automatic?: boolean;
@@ -21,7 +22,14 @@ export const wikiSite = "https://wiki.rolatools.com";
 export const entries: readonly Entry[] = snapshot.pages;
 const byId = new Map(entries.map(entry => [entry.id, entry]));
 const skillTitles: Record<string, Record<ReadingLocale, string>> = terminology.skillTitles;
-const translations = new Map((imported as Translation[]).map(article => [`${article.id}:${article.locale}`, article]));
+const editions = imported as Translation[];
+const translations = new Map(editions.map(article => [`${article.id}:${article.locale}`, article]));
+// The original bROWiki editions were published in commit 9ac5cb45.
+const initialSourceImport = "2026-12-01T04:49:03.000Z";
+export const lastSourceImport = editions.reduce(
+  (latest, edition) => edition.sourceImportedAt && edition.sourceImportedAt > latest ? edition.sourceImportedAt : latest,
+  initialSourceImport,
+);
 // bROWiki still redirects to these older section names.
 const sectionCorrections: Record<string, [number, string]> = {
   "72/equipamentos-sombrios": [72, "Equipamentos"],

@@ -1,8 +1,8 @@
 import { ArrowUpRight, List } from "lucide-react";
 import Link from "next/link";
 import type { ReactNode } from "react";
-import { articlePath, home, license, sourceSite, sourceUrl, type Entry } from "@/lib/catalog";
-import { copy, type Locale } from "@/lib/locales";
+import { articlePath, home, lastSourceImport, license, sourceSite, sourceUrl, type Entry } from "@/lib/catalog";
+import { copy, languages, type Locale } from "@/lib/locales";
 import { ThemeToggle } from "./theme-toggle";
 import { WikiHeader, WikiLanguages } from "./wiki-header";
 
@@ -16,6 +16,7 @@ export function WikiShell({ locale, entry = home, indexQuery, children }: {
   locale: Locale; entry?: Entry; indexQuery?: string; children: ReactNode;
 }) {
   const text = copy[locale];
+  const sourceDate = new Intl.DateTimeFormat(languages[locale].tag, { dateStyle: "long", timeZone: "UTC" });
   const paths = {
     es: indexQuery !== undefined ? `/es/index${indexQuery}` : articlePath("es", entry.id),
     en: indexQuery !== undefined ? `/en/index${indexQuery}` : articlePath("en", entry.id),
@@ -43,7 +44,10 @@ export function WikiShell({ locale, entry = home, indexQuery, children }: {
     <footer className="site-footer">
       <div className="wrap footer-inner">
         <p>{text.credit} <a href={`${sourceSite}/wiki/BROWiki`} hrefLang="pt-BR">bROWiki</a>. {text.role}</p>
-        <a href={license} rel="license">CC BY 3.0</a>
+        <div className="footer-meta">
+          <p>{text.sourceImported}{" "}<time dateTime={lastSourceImport}>{sourceDate.format(new Date(lastSourceImport))}</time></p>
+          <a href={license} rel="license">CC BY 3.0</a>
+        </div>
       </div>
     </footer>
   </>;

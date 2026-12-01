@@ -4,6 +4,7 @@ import verifiedIcons from "../../data/verified-item-icons.json" with { type: "js
 import type { Presentation } from "./article-presentation.ts";
 
 const icons = new Set([...knownIcons, ...verifiedIcons]);
+const numericRange = /^\d+(?:[.,]\d+)*\s*(?:[-–—~])\s*\d+(?:[.,]\d+)*$/u;
 const iconOrigin = "https://static.divine-pride.net/images/items/item/";
 const itemLink = [
   /^https?:\/\/(?:www\.)?divine-pride\.net\/database\/item\/([1-9]\d*)(?:[/?#]|$)/i,
@@ -55,8 +56,9 @@ export function decorateArticle(tree: Root, presentation?: Presentation) {
         const tint = tints.get(rowCell++);
         if (tint) node.properties.dataWikiTint = tint;
         if (node.tagName !== "tr") {
-          const mark = content(node).trim();
-          if (mark === "✘" || mark === "✔") node.properties.dataWikiMark = mark === "✘" ? "negative" : "positive";
+          const label = content(node).trim();
+          if (label === "✘" || label === "✔") node.properties.dataWikiMark = label === "✘" ? "negative" : "positive";
+          if (numericRange.test(label)) node.properties.dataWikiRange = true;
         }
       }
       if (node.tagName === "span") {

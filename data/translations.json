@@ -150,7 +150,7 @@
     "title": "Services",
     "description": "In RagnarokThere are NPCs that are essential to your adventure.",
     "automatic": true,
-    "htmlFile": "en/68-6dcadbf9a1ef2c105cf5.html"
+    "htmlFile": "en/68-c06014e7e1e9a050cccf.html"
   },
   {
     "id": 68,
@@ -159,7 +159,7 @@
     "title": "Servicios",
     "description": "En RagnarokHay NPCs esenciales para su aventura.",
     "automatic": true,
-    "htmlFile": "es/68-e3dfd45ed91b843e9ea2.html"
+    "htmlFile": "es/68-f8a40d7f9ed0ad59469b.html"
   },
   {
     "id": 69,
@@ -186,7 +186,7 @@
     "title": "Homunculus",
     "description": "Homunculus are companions created by Alchemists and evolution to help the master in the battles.",
     "automatic": true,
-    "htmlFile": "en/70-2ed40e3be2aaec19cd77.html"
+    "htmlFile": "en/70-96405ae79c83a7aab345.html"
   },
   {
     "id": 70,
@@ -195,7 +195,7 @@
     "title": "Homunculos",
     "description": "Los homunculos son compañeros creados por Alquimistas y evoluciones para ayudar al maestro en las batallas.",
     "automatic": true,
-    "htmlFile": "es/70-cc5d6269c4df145f41fd.html"
+    "htmlFile": "es/70-a8c6ab5dfcdbc0260113.html"
   },
   {
     "id": 71,
@@ -1500,7 +1500,7 @@
     "title": "Blitz Beat",
     "description": "Order the bird to carry out up to 5 flights on one destination.",
     "automatic": true,
-    "htmlFile": "en/164-e4f3f94fee3324bf2830.html"
+    "htmlFile": "en/164-460c24c86a48f0d8339c.html"
   },
   {
     "id": 164,
@@ -1509,7 +1509,7 @@
     "title": "Bombardeo Feroz",
     "description": "Ordenar a la aviación a realizar hasta 5 vuelos en un único destino.",
     "automatic": true,
-    "htmlFile": "es/164-980b228fd3a83943075e.html"
+    "htmlFile": "es/164-9d99756936248f31adf1.html"
   },
   {
     "id": 165,
@@ -1716,7 +1716,7 @@
     "title": "Falcon Eyes",
     "description": "Increases the ATK, CRIT, accuracy Add +5 to all of the Attributes.",
     "automatic": true,
-    "htmlFile": "en/177-bf233e1a961d9a763aaa.html"
+    "htmlFile": "en/177-8fb90d034efb2fae7e4f.html"
   },
   {
     "id": 177,
@@ -1725,7 +1725,7 @@
     "title": "Visión Total",
     "description": "Aumenta el ATQ, CRIT, precisión y añade +5 en todos los Atributos.",
     "automatic": true,
-    "htmlFile": "es/177-0ccebd767de726e65dc3.html"
+    "htmlFile": "es/177-c1f1450aa36dcad1ac5c.html"
   },
   {
     "id": 178,
@@ -2076,7 +2076,7 @@
     "title": "Warg Bite",
     "description": "Causes physical damage to the distance with a chance of immobilizing the opponent.",
     "automatic": true,
-    "htmlFile": "en/197-3e2fc981a7215da8c9ea.html"
+    "htmlFile": "en/197-193c99e12f5e0ac6ac8d.html"
   },
   {
     "id": 197,
@@ -2085,7 +2085,7 @@
     "title": "Mordisco de Worg",
     "description": "Causa daño físico a distancia con la posibilidad de inmobilizar al oponente.",
     "automatic": true,
-    "htmlFile": "es/197-7a053056fee330f72801.html"
+    "htmlFile": "es/197-e4ee387a5a7636223945.html"
   },
   {
     "id": 198,
@@ -3678,7 +3678,7 @@
     "title": "Rune Mastery",
     "description": "It allows you to create magical runes by clicking on a Brut Rune.",
     "automatic": true,
-    "htmlFile": "en/290-daf748a2570b2da835af.html"
+    "htmlFile": "en/290-b90b424a9b1b61505163.html"
   },
   {
     "id": 290,
@@ -3687,7 +3687,7 @@
     "title": "Maestría en Runas",
     "description": "Permite crear runas mágicas al hacer clic en una Runa Bruna.",
     "automatic": true,
-    "htmlFile": "es/290-bb2a802590bdc25238ba.html"
+    "htmlFile": "es/290-4ae679633b723eb8620e.html"
   },
   {
     "id": 291,
@@ -4794,7 +4794,7 @@
     "title": "Poison React",
     "description": "Physical damage from property and VENYou have the chance to reflect the damage.",
     "automatic": true,
-    "htmlFile": "en/356-40f39e1d5cc12b28fde3.html"
+    "htmlFile": "en/356-79e1dfea48783115ce57.html"
   },
   {
     "id": 356,
@@ -4803,7 +4803,7 @@
     "title": "Reacción Venenosa",
     "description": "En caso de daños físicos de la propiedad VenenoHay la oportunidad de reflejar el daño.",
     "automatic": true,
-    "htmlFile": "es/356-23e1b2331cbbd3844605.html"
+    "htmlFile": "es/356-f55c442dacb98a7729cf.html"
   },
   {
     "id": 357,
@@ -5154,7 +5154,7 @@
     "title": "New Poison Research",
     "description": "It learns how to prepare new toxins and increases its resistance to them.",
     "automatic": true,
-    "htmlFile": "en/377-8c6e5cfa38046e48cdff.html"
+    "htmlFile": "en/377-f6f87fcdcd138ac0a307.html"
   },
   {
     "id": 377,
@@ -5163,7 +5163,7 @@
     "title": "Investigación de Veneno Nuevo",
     "description": "Aprende a preparar nuevas toxinas y aumenta su resistencia contra ellas.",
     "automatic": true,
-    "htmlFile": "es/377-4a541e41e73713fbcdb5.html"
+    "htmlFile": "es/377-1bf66f8d26ea391f3a3a.html"
   },
   {
     "id": 378,
@@ -5226,7 +5226,7 @@
     "title": "Mug",
     "description": "If you are successful, you will receive a small amount of money. by zenys.",
     "automatic": true,
-    "htmlFile": "en/381-5a2cc2ec5c3729282d06.html"
+    "htmlFile": "en/381-a3c8d24d14af321dd6c3.html"
   },
   {
     "id": 381,
@@ -5235,7 +5235,7 @@
     "title": "Robar Moneda",
     "description": "Intentando extorcir un Monstruo normal una sola vez.",
     "automatic": true,
-    "htmlFile": "es/381-52baff9873538bdd73e6.html"
+    "htmlFile": "es/381-2863d110b32dd19fd66e.html"
   },
   {
     "id": 382,
@@ -6108,7 +6108,7 @@
     "title": "Waterball",
     "description": "It scars liquid spheres that cause magical damage to the target.",
     "automatic": true,
-    "htmlFile": "en/432-b35df610b2b45faa19df.html"
+    "htmlFile": "en/432-2b455fe4bbb93958b04f.html"
   },
   {
     "id": 432,
@@ -6117,7 +6117,7 @@
     "title": "Bola de Agua",
     "description": "Dispara esferas líquidas que causan daño mágico en el objetivo.",
     "automatic": true,
-    "htmlFile": "es/432-5229b12781ba0ee676cf.html"
+    "htmlFile": "es/432-5ac0b0173c8230fd9644.html"
   },
   {
     "id": 433,
@@ -6558,7 +6558,7 @@
     "title": "Summon Water Ball",
     "description": "It invites up to 5 Elementary Spheres that will flow around the user.",
     "automatic": true,
-    "htmlFile": "en/461-2e4d876d7cbbe899b906.html"
+    "htmlFile": "en/461-eb5a77c8d98cf6e3ec1d.html"
   },
   {
     "id": 461,
@@ -6567,7 +6567,7 @@
     "title": "Invocar Esfera de Agua",
     "description": "Invoca hasta 5 Esferas Elementales que fluyerán alrededor del usuario.",
     "automatic": true,
-    "htmlFile": "es/461-12a6055a8c54ab3159ab.html"
+    "htmlFile": "es/461-405ab554908f9b8e6a9d.html"
   },
   {
     "id": 462,
@@ -6576,7 +6576,7 @@
     "title": "Summon Fire Ball",
     "description": "It invites up to 5 Elementary Spheres that will flow around the user.",
     "automatic": true,
-    "htmlFile": "en/462-665ba732076588f423b6.html"
+    "htmlFile": "en/462-38b8120057933124fe18.html"
   },
   {
     "id": 462,
@@ -6585,7 +6585,7 @@
     "title": "Invocar Esfera de Fuego",
     "description": "Invoca hasta 5 Esferas Elementales que fluyerán alrededor del usuario.",
     "automatic": true,
-    "htmlFile": "es/462-36aa9a6ef5cc5c0cca38.html"
+    "htmlFile": "es/462-2a3c7236cfc7c69926c1.html"
   },
   {
     "id": 463,
@@ -6594,7 +6594,7 @@
     "title": "Summon Stone",
     "description": "It invites up to 5 Elementary Spheres that will flow around the user.",
     "automatic": true,
-    "htmlFile": "en/463-3054c5e7dc4b84cf4f07.html"
+    "htmlFile": "en/463-875a8f73e7baffb2ede1.html"
   },
   {
     "id": 463,
@@ -6603,7 +6603,7 @@
     "title": "Invocar Esfera de Tierra",
     "description": "Invoca hasta 5 Esferas Elementales que fluyerán alrededor del usuario.",
     "automatic": true,
-    "htmlFile": "es/463-bd761b67b344e8d7532f.html"
+    "htmlFile": "es/463-c4e87911bf7f2ae1c59d.html"
   },
   {
     "id": 464,
@@ -6612,7 +6612,7 @@
     "title": "Summon Lightning Ball",
     "description": "It invites up to 5 Elementary Spheres that will flow around the user.",
     "automatic": true,
-    "htmlFile": "en/464-f662ceffcd1c91d00333.html"
+    "htmlFile": "en/464-e086683092513f94c886.html"
   },
   {
     "id": 464,
@@ -6621,7 +6621,7 @@
     "title": "Invocar Esfera de Viento",
     "description": "Invoca hasta 5 Esferas Elementales que fluyerán alrededor del usuario.",
     "automatic": true,
-    "htmlFile": "es/464-c65a0d7399d6d44dd21c.html"
+    "htmlFile": "es/464-66c67d83e2ea9ed742eb.html"
   },
   {
     "id": 465,
@@ -8160,7 +8160,7 @@
     "title": "Shattering Strike",
     "description": "It triggers the weapon, making physical attacks have a chance to activate different effects depending on the target.",
     "automatic": true,
-    "htmlFile": "en/553-74bfe1a0a7f7c7382bb2.html"
+    "htmlFile": "en/553-e182c957c9c59531c24b.html"
   },
   {
     "id": 553,
@@ -8169,7 +8169,7 @@
     "title": "Impacto Demoledor",
     "description": "Incinera la arma, haciendo que los ataques físicos tengan la oportunidad de activar efectos diferentes dependiendo del objetivo.",
     "automatic": true,
-    "htmlFile": "es/553-75c03ab408b436d319be.html"
+    "htmlFile": "es/553-f99991139fb8b007c1bf.html"
   },
   {
     "id": 554,
@@ -9222,7 +9222,7 @@
     "title": "Cart Cannon",
     "description": "Shoot a ball from a canon equipped in the car.",
     "automatic": true,
-    "htmlFile": "en/614-4ade818aec85b26e041a.html"
+    "htmlFile": "en/614-7e5fc8914e695814024c.html"
   },
   {
     "id": 614,
@@ -9231,7 +9231,7 @@
     "title": "Cañón de Carreta",
     "description": "Dispara una bala de un canón equipado en el carro.",
     "automatic": true,
-    "htmlFile": "es/614-8fbe6d976aaef5e18230.html"
+    "htmlFile": "es/614-0d1833b7383420425bb3.html"
   },
   {
     "id": 615,
@@ -9276,7 +9276,7 @@
     "title": "Mixed Cooking",
     "description": "The ingredients are defined by Advanced Kitchen Book.",
     "automatic": true,
-    "htmlFile": "en/617-abf19e7fe0059b08a7e2.html"
+    "htmlFile": "en/617-501a3cdd738639910b05.html"
   },
   {
     "id": 617,
@@ -9285,7 +9285,7 @@
     "title": "Cocina Mixta",
     "description": "Los ingredientes se definen por Libro de cocina avanzada.",
     "automatic": true,
-    "htmlFile": "es/617-6e6b3663417361c87fc8.html"
+    "htmlFile": "es/617-434880acd684c6258c6c.html"
   },
   {
     "id": 618,
@@ -9564,7 +9564,7 @@
     "title": "Safety Wall",
     "description": "It creates a magical light in the desired cell.",
     "automatic": true,
-    "htmlFile": "en/633-b299b70e059b43672c3c.html"
+    "htmlFile": "en/633-f37d9a7e225b5e557170.html"
   },
   {
     "id": 633,
@@ -9573,7 +9573,7 @@
     "title": "Barrera de Protección",
     "description": "La luz bloquea temporalmente los ataques físicos cuerpo a cuerpo.",
     "automatic": true,
-    "htmlFile": "es/633-c8ad365e50c7c5082b1a.html"
+    "htmlFile": "es/633-0cc9866bcdaec35024ec.html"
   },
   {
     "id": 634,
@@ -9672,7 +9672,7 @@
     "title": "Lex Divina",
     "description": "He evokes the divine law, giving the opportunity to inflict silence in the target.",
     "automatic": true,
-    "htmlFile": "en/639-878b9ebf893afbc02979.html"
+    "htmlFile": "en/639-d222b64861e4d765c466.html"
   },
   {
     "id": 639,
@@ -9681,7 +9681,7 @@
     "title": "Lex Divina",
     "description": "Evoca la ley divina, dando la oportunidad de infligir silencio en el objetivo.",
     "automatic": true,
-    "htmlFile": "es/639-3b431e7e32da0bbe245c.html"
+    "htmlFile": "es/639-95c7ade74efeeca2c5ec.html"
   },
   {
     "id": 640,
@@ -10428,7 +10428,7 @@
     "title": "Occult Impaction",
     "description": "Causes physical damage to the body that ignores the DEF and a The equity of the target.",
     "automatic": true,
-    "htmlFile": "en/681-02138b3a43f359a40c16.html"
+    "htmlFile": "en/681-d59fb74455a55a55da7d.html"
   },
   {
     "id": 681,
@@ -10437,7 +10437,7 @@
     "title": "Impacto Oculto",
     "description": "Desfira un golpe que atravesa armadura de los enemigos",
     "automatic": true,
-    "htmlFile": "es/681-12da19a29a5da9addc2c.html"
+    "htmlFile": "es/681-1eddb02fe948197d6c3b.html"
   },
   {
     "id": 682,
@@ -13470,7 +13470,7 @@
     "title": "Soul Strike",
     "description": "It invites 1 to 5 ancestral spirits to cause 100% of the MATK of property Ghosts.",
     "automatic": true,
-    "htmlFile": "en/871-5cc8baab6558bb45f2b0.html"
+    "htmlFile": "en/871-69176c9c35f4bd8ae7e2.html"
   },
   {
     "id": 871,
@@ -13479,7 +13479,7 @@
     "title": "Golpe de Alma",
     "description": "Invoca de 1 a 5 espíritus ancestrales para causar el 100% del ATQM de propiedad fantasma.",
     "automatic": true,
-    "htmlFile": "es/871-42b032a539d5ddbbd3ef.html"
+    "htmlFile": "es/871-1a200d932f1a0a09fc0f.html"
   },
   {
     "id": 872,
@@ -13992,7 +13992,7 @@
     "title": "Mild Wind",
     "description": "Control the air to temporarily admire physical attacks with a Property.",
     "automatic": true,
-    "htmlFile": "en/900-f3da4d218e15a70c9854.html"
+    "htmlFile": "en/900-d4acbd3dd85affbaf5a5.html"
   },
   {
     "id": 900,
@@ -14001,7 +14001,7 @@
     "title": "Viento Suave",
     "description": "Controlar el aire para encantar temporalmente los ataques físicos con una Propiedad.",
     "automatic": true,
-    "htmlFile": "es/900-8864769da42a7e5e0a13.html"
+    "htmlFile": "es/900-2d08cda3cb5f7edefb6d.html"
   },
   {
     "id": 901,
@@ -15468,7 +15468,7 @@
     "title": "Crusader",
     "description": "Trained as warriors, Templaries have exceptional fighting skills.",
     "automatic": true,
-    "htmlFile": "en/1745-fa226493ea14b3123185.html"
+    "htmlFile": "en/1745-da775ede2e30337af113.html"
   },
   {
     "id": 1745,
@@ -15477,7 +15477,7 @@
     "title": "Cruzado",
     "description": "Entrenados como guerreros, los templarios tienen habilidades excepcionales para la lucha.",
     "automatic": true,
-    "htmlFile": "es/1745-290dd7d4bca72cbc5e43.html"
+    "htmlFile": "es/1745-ab42d5d0d709716eb328.html"
   },
   {
     "id": 1746,
@@ -15486,7 +15486,7 @@
     "title": "Lord Knight",
     "description": "Bringing the definition of Knight to another level, the Lords are warriors of great strength and unusual force.",
     "automatic": true,
-    "htmlFile": "en/1746-78852471bb6c7eea571a.html"
+    "htmlFile": "en/1746-4b7a84f95c13e339dfc8.html"
   },
   {
     "id": 1746,
@@ -15495,7 +15495,7 @@
     "title": "Lord Caballero",
     "description": "Levando la definición de Caballero a otro nivel, los Lords son guerreros de gran fuerza y fuerza descomunal.",
     "automatic": true,
-    "htmlFile": "es/1746-a810dea7eef09eb483ea.html"
+    "htmlFile": "es/1746-bc9a5b41bf2d74dae44e.html"
   },
   {
     "id": 1747,
@@ -15558,7 +15558,7 @@
     "title": "Assassin",
     "description": "With the unique ability to handle two weapons at the same time, the Mercenaries are specialists in not being perceived.",
     "automatic": true,
-    "htmlFile": "en/1750-d01eb848543465403c88.html"
+    "htmlFile": "en/1750-18cb8e90f8e9adc056e3.html"
   },
   {
     "id": 1750,
@@ -15567,7 +15567,7 @@
     "title": "Asesino",
     "description": "Con la capacidad única de manejar dos armas al mismo tiempo, los mercenarios son especialistas en no ser percibidos.",
     "automatic": true,
-    "htmlFile": "es/1750-14c695b0719b2278a126.html"
+    "htmlFile": "es/1750-66a1aaa314cb030ead25.html"
   },
   {
     "id": 1751,
@@ -15576,7 +15576,7 @@
     "title": "Rogue",
     "description": "Heating the vadiage to a higher level, the Routers are proud to be masters in the art of wall imaging.",
     "automatic": true,
-    "htmlFile": "en/1751-1cf99683de66420b203d.html"
+    "htmlFile": "en/1751-6ad87cf07bcba0a00c16.html"
   },
   {
     "id": 1751,
@@ -15585,7 +15585,7 @@
     "title": "Pícaro",
     "description": "Alzando la vadija a un nivel más alto, los Arruaceros tienen orgullo de ser maestros en el arte de la imagen de paredes.",
     "automatic": true,
-    "htmlFile": "es/1751-2cbce5c989986418a643.html"
+    "htmlFile": "es/1751-ff9bc8188d309ef0c6c8.html"
   },
   {
     "id": 1752,
@@ -15594,7 +15594,7 @@
     "title": "Assassin Cross",
     "description": "Moving through the shadows and specializing in extremely deadly poison, the Things become faster and more dangerous than their predecessors.",
     "automatic": true,
-    "htmlFile": "en/1752-9251bc9dfcb513f3535d.html"
+    "htmlFile": "en/1752-cfd03a4687c294982165.html"
   },
   {
     "id": 1752,
@@ -15603,7 +15603,7 @@
     "title": "Asesino Cruzado",
     "description": "Mientras se mueve por las sombras y se especializa en venenos extremadamente mortales, las cosas se vuelven más rápidas y peligrosas que sus predecesores.",
     "automatic": true,
-    "htmlFile": "es/1752-bdbf4bd00ebef90a9c36.html"
+    "htmlFile": "es/1752-dce38cef293160d4012f.html"
   },
   {
     "id": 1753,
@@ -15612,7 +15612,7 @@
     "title": "Paladin",
     "description": "Known as the soldiers of Odin, the Paladins will make any pagan regret their knees.",
     "automatic": true,
-    "htmlFile": "en/1753-b4d3ec335efba330d2da.html"
+    "htmlFile": "en/1753-33da3c8b749d6f3b714b.html"
   },
   {
     "id": 1753,
@@ -15621,7 +15621,7 @@
     "title": "Paladín",
     "description": "Conocidos como los soldados de Odin, los Paladinos harán que cualquier pagano se arrepiente de rodillas.",
     "automatic": true,
-    "htmlFile": "es/1753-2d87014afe11173c6069.html"
+    "htmlFile": "es/1753-e33e8cf01e227ece4a9b.html"
   },
   {
     "id": 1754,
@@ -15630,7 +15630,7 @@
     "title": "Stalker",
     "description": "Unable to live between four walls, following orders and wearing uniforms, the Disorders follow the motto of freedom at all costs.",
     "automatic": true,
-    "htmlFile": "en/1754-1027b99a65d22daaf997.html"
+    "htmlFile": "en/1754-44efdd902cfd52f8b0de.html"
   },
   {
     "id": 1754,
@@ -15639,7 +15639,7 @@
     "title": "Perseguidor",
     "description": "Incapaces de vivir entre cuatro paredes, siguiendo órdenes y vestidos uniformes, los Desordeiros siguen el lema de la libertad a todo costo.",
     "automatic": true,
-    "htmlFile": "es/1754-a8993e52a064f584cb65.html"
+    "htmlFile": "es/1754-85cad2ee809f1c546579.html"
   },
   {
     "id": 1755,
@@ -15720,7 +15720,7 @@
     "title": "Sniper",
     "description": "Knowledge of nature as the palm of their own hands, Elite Shooters get mastery in the arc and flame greater than their predecessors.",
     "automatic": true,
-    "htmlFile": "en/1759-7c7324a654539439c1cc.html"
+    "htmlFile": "en/1759-583a84b98e2dadf92371.html"
   },
   {
     "id": 1759,
@@ -15729,7 +15729,7 @@
     "title": "Francotirador",
     "description": "Conocedores de la naturaleza como la palma de sus propias manos, los tiradores de Elite consiguen maestria en el arco y arca mayor que sus antecesores.",
     "automatic": true,
-    "htmlFile": "es/1759-d6067226af5e317cc7e8.html"
+    "htmlFile": "es/1759-d54a323847f103785907.html"
   },
   {
     "id": 1760,
@@ -15738,7 +15738,7 @@
     "title": "Minstrel",
     "description": "Music can make miracles, make dreams real, bring memories of a love from the past and even bring courage back to the most shocked heart.",
     "automatic": true,
-    "htmlFile": "en/1760-c60516f860aafb339f6c.html"
+    "htmlFile": "en/1760-bb40a6f8970395e7e412.html"
   },
   {
     "id": 1760,
@@ -15747,7 +15747,7 @@
     "title": "Ministril",
     "description": "La música puede hacer milagros, hacer sueños reales, traer recuerdos de un amor del pasado e incluso traer el valor de vuelta al corazón más agotado.",
     "automatic": true,
-    "htmlFile": "es/1760-bb7dfb7b17c5ad35768a.html"
+    "htmlFile": "es/1760-cd1c57971f84b8d873f9.html"
   },
   {
     "id": 1761,
@@ -15756,7 +15756,7 @@
     "title": "Destiny Dancer",
     "description": "Dance can make miracles, make dreams real, bring memories of a love from the past and even bring courage back to the most shocked heart.",
     "automatic": true,
-    "htmlFile": "en/1761-cb0c927476b33f7aa710.html"
+    "htmlFile": "en/1761-ba6f6350380bb3d509fe.html"
   },
   {
     "id": 1761,
@@ -15765,7 +15765,7 @@
     "title": "Gitana",
     "description": "La danza puede hacer milagros, hacer sueños reales, traer recuerdos de un amor del pasado e incluso traer el valor de vuelta al corazón más agotado.",
     "automatic": true,
-    "htmlFile": "es/1761-d03ee06ba4584cf30565.html"
+    "htmlFile": "es/1761-36ce9232f2d9d62cdf96.html"
   },
   {
     "id": 1762,
@@ -15810,7 +15810,7 @@
     "title": "Bard",
     "description": "They say that music calms the soul... if that’s the case, then the bards are undoubtedly very important.",
     "automatic": true,
-    "htmlFile": "en/1764-7e1ed953b78c83828230.html"
+    "htmlFile": "en/1764-c36278ffee0619fcb1fe.html"
   },
   {
     "id": 1764,
@@ -15819,7 +15819,7 @@
     "title": "Bardo",
     "description": "Dicen que las canciones calman la alma... si es así, entonces los bardos son sin duda muy importantes.",
     "automatic": true,
-    "htmlFile": "es/1764-08210ff13c89facc251e.html"
+    "htmlFile": "es/1764-79cbaa25c102283dfe09.html"
   },
   {
     "id": 1765,
@@ -15828,7 +15828,7 @@
     "title": "Dancer",
     "description": "Trained in the dance art, they use their movements to capture their plate.",
     "automatic": true,
-    "htmlFile": "en/1765-10b217841e82a9bcc1af.html"
+    "htmlFile": "en/1765-6d42e7c2c3a4062ebc57.html"
   },
   {
     "id": 1765,
@@ -15837,7 +15837,7 @@
     "title": "Bailarina",
     "description": "Entrenadas en el arte de la danza, utilizan sus movimientos para capturar su playa.",
     "automatic": true,
-    "htmlFile": "es/1765-fd64bdb81b0d6eb7a32a.html"
+    "htmlFile": "es/1765-e1882b92367c1d4ad514.html"
   },
   {
     "id": 1766,
@@ -15900,7 +15900,7 @@
     "title": "High Wizard",
     "description": "They dominate the art of turning the forces of nature into destruction weapons.",
     "automatic": true,
-    "htmlFile": "en/1769-83535013af5a3f53b05e.html"
+    "htmlFile": "en/1769-b33ff3d2348e7d4ceb4a.html"
   },
   {
     "id": 1769,
@@ -15909,7 +15909,7 @@
     "title": "Gran Hechicero",
     "description": "Dominan como nadie la arte de convertir las fuerzas de la naturaleza en armas de destrucción.",
     "automatic": true,
-    "htmlFile": "es/1769-f6f9710e958334258625.html"
+    "htmlFile": "es/1769-2e8134726cb6d773d05d.html"
   },
   {
     "id": 1770,
@@ -15954,7 +15954,7 @@
     "title": "Scholar",
     "description": "Get size domination of the witches, being able to play with magic to your beautiful pleasure.",
     "automatic": true,
-    "htmlFile": "en/1772-0915ee9638e714dfbc72.html"
+    "htmlFile": "en/1772-1e1f8878cf3653338ddf.html"
   },
   {
     "id": 1772,
@@ -15963,7 +15963,7 @@
     "title": "Erudito",
     "description": "Obtener tamaño dominio de los hechizos, y puede jugar con magia a su hermoso placer.",
     "automatic": true,
-    "htmlFile": "es/1772-25b2646ca3b3df23c251.html"
+    "htmlFile": "es/1772-f11f5d057eab8e35464e.html"
   },
   {
     "id": 1773,
@@ -16026,7 +16026,7 @@
     "title": "Blacksmith",
     "description": "The one is to forge powerful and elementary weapons or to possess an uncommon force capable of defeating opponents.",
     "automatic": true,
-    "htmlFile": "en/1776-9785ff151d13c59bdce2.html"
+    "htmlFile": "en/1776-c3e46b8d1e79fec9926c.html"
   },
   {
     "id": 1776,
@@ -16035,7 +16035,7 @@
     "title": "Herrero",
     "description": "Los ferrocarriles pueden elegir entre dos caminos:",
     "automatic": true,
-    "htmlFile": "es/1776-d06adba2dc189fe2d47f.html"
+    "htmlFile": "es/1776-d684011b3a3800751eb5.html"
   },
   {
     "id": 1777,
@@ -16062,7 +16062,7 @@
     "title": "Alchemist",
     "description": "Alchemists are specialized in potions and in the creation of life.",
     "automatic": true,
-    "htmlFile": "en/1778-92bf5b02666832596d30.html"
+    "htmlFile": "en/1778-321a47909c794ff16ab4.html"
   },
   {
     "id": 1778,
@@ -16071,7 +16071,7 @@
     "title": "Alquimista",
     "description": "Los alquimistas se especializan en pociones y en la creación de la vida.",
     "automatic": true,
-    "htmlFile": "es/1778-67c16f4c739cfaafe45f.html"
+    "htmlFile": "es/1778-0c0b50f2b74169167fbb.html"
   },
   {
     "id": 1779,
@@ -16080,7 +16080,7 @@
     "title": "Monk",
     "description": "With the mental powers as high as their predecessors, the Monges use their high technique to improve their physical strength.",
     "automatic": true,
-    "htmlFile": "en/1779-4da1840c412b20f2900d.html"
+    "htmlFile": "en/1779-5ae646ea6979fe4f86af.html"
   },
   {
     "id": 1779,
@@ -16089,7 +16089,7 @@
     "title": "Monje",
     "description": "Teniendo poderes mentales tan elevados como sus predecesores, los monges usan su alta técnica para perfeccionar su fuerza física.",
     "automatic": true,
-    "htmlFile": "es/1779-c83438c87ab11f8bf40f.html"
+    "htmlFile": "es/1779-3e6ce9a5f253e2f544e8.html"
   },
   {
     "id": 1780,
@@ -16098,7 +16098,7 @@
     "title": "Mastersmith",
     "description": "By achieving an immense understanding of the art of shaping metal, the Master-Ferrari use steel as if it was a living, maleable and extremely powerful thing.",
     "automatic": true,
-    "htmlFile": "en/1780-ae435b5a765e0a67e026.html"
+    "htmlFile": "en/1780-46943c3d6109e4903f97.html"
   },
   {
     "id": 1780,
@@ -16107,7 +16107,7 @@
     "title": "Maestro Herrero",
     "description": "Al alcanzar una inmensa comprensión de la arte de moldar el metal, los Maestros-Ferreros usan el acero como si fuera una cosa viva, malable y extremadamente poderosa.",
     "automatic": true,
-    "htmlFile": "es/1780-cf6a81181d099a06df62.html"
+    "htmlFile": "es/1780-baf176eb5ece1a0391db.html"
   },
   {
     "id": 1781,
@@ -16116,7 +16116,7 @@
     "title": "High Priest",
     "description": "The Supreme Priests are seen as a safe port for the unmanned adventurers, the savior in battles, the peaceful spirit, the representation of Odin walking among humans.",
     "automatic": true,
-    "htmlFile": "en/1781-fee41250388eaccadc50.html"
+    "htmlFile": "en/1781-3785a9ac8381eaf6c056.html"
   },
   {
     "id": 1781,
@@ -16125,7 +16125,7 @@
     "title": "Sumo Sacerdote",
     "description": "Los sumos sacerdotes se ven como un puerto seguro para los aventureros desamparados, la salvaguarda en las batallas, el pacificador de los espíritus, la representación de Odin…",
     "automatic": true,
-    "htmlFile": "es/1781-ea4655785f5db0e98d4f.html"
+    "htmlFile": "es/1781-4a3dc8fa41020e7d7276.html"
   },
   {
     "id": 1782,
@@ -16134,7 +16134,7 @@
     "title": "Biochemist",
     "description": "Continuing the mission of their predecessors, the Creators study the crops of chemistry and biology, making them deep acquaintances with the small forms of life, such as plants…",
     "automatic": true,
-    "htmlFile": "en/1782-91e48fe287cfceb6a049.html"
+    "htmlFile": "en/1782-3e0546ba41e63009489e.html"
   },
   {
     "id": 1782,
@@ -16143,7 +16143,7 @@
     "title": "Bioquímico",
     "description": "Continuando la misión de sus antecesores, los Creadores estudian los cercanos de la química y la biología, haciendo que sean profundos conocedores de las pequeñas formas de…",
     "automatic": true,
-    "htmlFile": "es/1782-74040f1b91a89f483d3a.html"
+    "htmlFile": "es/1782-74925cb9cafe964fd90c.html"
   },
   {
     "id": 1783,
@@ -16152,7 +16152,7 @@
     "title": "Champion",
     "description": "By exceeding the limits of the body itself and achieving the perfect balance between mind and soul, the Masters no longer make the same mistakes as their past lives.",
     "automatic": true,
-    "htmlFile": "en/1783-02cfbe482eadb589d795.html"
+    "htmlFile": "en/1783-2362f9f9932f02c97210.html"
   },
   {
     "id": 1783,
@@ -16161,7 +16161,7 @@
     "title": "Campeón",
     "description": "A través de los límites del propio cuerpo y alcanzando el equilibrio perfecto entre la mente y la alma, los Maestros ya no cometen los mismos errores de sus vidas pasadas.",
     "automatic": true,
-    "htmlFile": "es/1783-b94e8b9c28ef2046192c.html"
+    "htmlFile": "es/1783-4f4e40269508d4fcd76c.html"
   },
   {
     "id": 1784,
@@ -16242,7 +16242,7 @@
     "title": "TaeKwon Boy",
     "description": "Practicers of martial art known as Taekwondo, they are specialized in using different types of falls to end their opponents.",
     "automatic": true,
-    "htmlFile": "en/1789-998050347bebf2bac70d.html"
+    "htmlFile": "en/1789-d370d9d0c02a1f96962c.html"
   },
   {
     "id": 1789,
@@ -16251,7 +16251,7 @@
     "title": "Taekwon",
     "description": "Los practicantes de la arte marcial conocida como Taekwondo, son especializados en usar diferentes tipos de caídas para acabar con sus oponentes.",
     "automatic": true,
-    "htmlFile": "es/1789-7e01040aa6b49f70a41f.html"
+    "htmlFile": "es/1789-9269a04df7b9585ad996.html"
   },
   {
     "id": 1790,
@@ -16260,7 +16260,7 @@
     "title": "Gunslinger",
     "description": "The Justiceers are the heroes of the industrial revolution of the Republic of Schwartzwald.",
     "automatic": true,
-    "htmlFile": "en/1790-26c5055f7f8cc942c7e9.html"
+    "htmlFile": "en/1790-cbbab773fe27b438065e.html"
   },
   {
     "id": 1790,
@@ -16269,7 +16269,7 @@
     "title": "Pistolero",
     "description": "Los Justos son los héroes de la revolución industrial de la república de Schwartzwald.",
     "automatic": true,
-    "htmlFile": "es/1790-66ae488af893bd39ce1c.html"
+    "htmlFile": "es/1790-af8d7b3651d7c153cafd.html"
   },
   {
     "id": 1791,
@@ -16512,7 +16512,7 @@
     "title": "The Megingjard Seal",
     "description": "1 Lupa 2 Pieces of paper 1 Yellow paper 3 Tinted powder 3 The Ave 20 The blue gems 1 The green herbs 1 The Poring Puppies 7 Alcoholic",
     "automatic": true,
-    "htmlFile": "en/2003-e3caf25d485aeafbe54d.html"
+    "htmlFile": "en/2003-f37e0190ecd319acefbf.html"
   },
   {
     "id": 2003,
@@ -16521,7 +16521,7 @@
     "title": "El Selo de Megingjard",
     "description": "1 Lupa 2 Piezas de papel 1 Papel amarillo 3 Tintas de polvo 3 Plumas de Ave 20 Gemas Azules 1 Erva Verde 1 La boneca de Poring 7 Alcoa",
     "automatic": true,
-    "htmlFile": "es/2003-1688e835c6394d3ee2b4.html"
+    "htmlFile": "es/2003-2cfd046c87102f150f33.html"
   },
   {
     "id": 2124,
@@ -16638,7 +16638,7 @@
     "title": "The forgotten bar",
     "description": "",
     "automatic": true,
-    "htmlFile": "en/2130-42cb45bc7fbbc268b870.html"
+    "htmlFile": "en/2130-b6e1ae85c1e85101ec1b.html"
   },
   {
     "id": 2130,
@@ -16647,7 +16647,7 @@
     "title": "Barro olvidado",
     "description": "",
     "automatic": true,
-    "htmlFile": "es/2130-6660b077d26139b00b0f.html"
+    "htmlFile": "es/2130-335395cd72d174c42a27.html"
   },
   {
     "id": 2131,
@@ -17430,7 +17430,7 @@
     "title": "The Thanatos Tower",
     "description": "And when the world saw itself at the edge of destruction in front of the power of the Devil King, the legendary Knight Thanatos rose up against all the army invoked through the…",
     "automatic": true,
-    "htmlFile": "en/2175-97f308107435ab5860c8.html"
+    "htmlFile": "en/2175-d97bfd3bd9d59377e197.html"
   },
   {
     "id": 2175,
@@ -17439,7 +17439,7 @@
     "title": "Torre de Thanatos",
     "description": "Y cuando el mundo se vio a la margen de la destrucción ante el poder del Rey Demón, el legendario Caballero Thanatos se levantó contra todo el ejército invocado a través de la…",
     "automatic": true,
-    "htmlFile": "es/2175-37d80bc9b846cb83480e.html"
+    "htmlFile": "es/2175-573f7c2899123f201eea.html"
   },
   {
     "id": 2176,
@@ -17862,7 +17862,7 @@
     "title": "The Azar Smirth",
     "description": "2 Pearls 2 The Zargon 1 The Scalate Blood 1 Fresh of the wind 1 The blue crystal 1 The Eternal Rose 1 The water beneath",
     "automatic": true,
-    "htmlFile": "en/2199-21d887b2560b57d7c956.html"
+    "htmlFile": "en/2199-aec56b1bc94d7543d87f.html"
   },
   {
     "id": 2199,
@@ -17871,7 +17871,7 @@
     "title": "Esmeralda del Azar",
     "description": "2 Perlas 2 Zargoñón 1 Sangre Escarlate 1 La frescura del viento 1 Cristal Azul 1 Rosa Eterna 1 El agua bien",
     "automatic": true,
-    "htmlFile": "es/2199-da4b8514e10d4fee6fd6.html"
+    "htmlFile": "es/2199-77e4032f6a3ba535b7f0.html"
   },
   {
     "id": 2200,
@@ -19320,7 +19320,7 @@
     "title": "Instructor of Training",
     "description": "",
     "automatic": true,
-    "htmlFile": "en/2303-0c89c0f09f534efedf0e.html"
+    "htmlFile": "en/2303-f1cbc5257961c27757e3.html"
   },
   {
     "id": 2303,
@@ -19329,7 +19329,7 @@
     "title": "Instructor de entrenamiento",
     "description": "",
     "automatic": true,
-    "htmlFile": "es/2303-0a4c904bc35f3ab4bdd9.html"
+    "htmlFile": "es/2303-4677c9027e322474c98d.html"
   },
   {
     "id": 2304,
@@ -19392,7 +19392,7 @@
     "title": "The Morocco",
     "description": "Production missions cannot be performed simultaneously with delivery missions.",
     "automatic": true,
-    "htmlFile": "en/2307-fc821908f9a1a0694599.html"
+    "htmlFile": "en/2307-a6a4eb36c029ad935499.html"
   },
   {
     "id": 2307,
@@ -19401,7 +19401,7 @@
     "title": "Reconstruir Morroco",
     "description": "Las misiones de producción no se pueden realizar simultáneamente con las misiones de entrega.",
     "automatic": true,
-    "htmlFile": "es/2307-233819318ac6bbadfc9d.html"
+    "htmlFile": "es/2307-ebe0445d5b0cccff8176.html"
   },
   {
     "id": 2308,
@@ -20940,7 +20940,7 @@
     "title": "Change of class: Archaeologists",
     "description": "1 Aljava Common 1 Aljava of Fire 1 Aljava of Silver",
     "automatic": true,
-    "htmlFile": "en/4877-a2968530fe378105d0e7.html"
+    "htmlFile": "en/4877-f4fca4184f5f261babc5.html"
   },
   {
     "id": 4877,
@@ -20949,7 +20949,7 @@
     "title": "Cambios de clase: Arqueiros",
     "description": "1 Aljava común 1 Aljava de fuego 1 Aljava de Plata",
     "automatic": true,
-    "htmlFile": "es/4877-82a31e66bc7c73f2a00d.html"
+    "htmlFile": "es/4877-640f561cffe40a3679ab.html"
   },
   {
     "id": 4878,
@@ -21012,7 +21012,7 @@
     "title": "Change of Class: Taekwons",
     "description": "",
     "automatic": true,
-    "htmlFile": "en/4881-cc42346a289261f37fc7.html"
+    "htmlFile": "en/4881-c655f5604d1654e8da2e.html"
   },
   {
     "id": 4881,
@@ -21021,7 +21021,7 @@
     "title": "Cambios de clase: Taekwons",
     "description": "",
     "automatic": true,
-    "htmlFile": "es/4881-e975507eec8d29a12326.html"
+    "htmlFile": "es/4881-c5f88d4a47d64d49ab9f.html"
   },
   {
     "id": 4883,
@@ -21156,7 +21156,7 @@
     "title": "Sara's Memory",
     "description": "",
     "automatic": true,
-    "htmlFile": "en/6359-a1b5cb2ac015872ef319.html"
+    "htmlFile": "en/6359-52762fb2824203c1a488.html"
   },
   {
     "id": 6359,
@@ -21165,7 +21165,7 @@
     "title": "Memorias de Sarah",
     "description": "",
     "automatic": true,
-    "htmlFile": "es/6359-d8c31eafba0fc82e9c58.html"
+    "htmlFile": "es/6359-794fe750ed04908c1b9c.html"
   },
   {
     "id": 6360,
@@ -21948,7 +21948,7 @@
     "title": "Royal Clans",
     "description": "The Royal Clans system brings together players who do not have a clan so they can meet other players in Ragnarök Online.",
     "automatic": true,
-    "htmlFile": "en/6752-d2f0feb1e26dd819cad4.html"
+    "htmlFile": "en/6752-6b9548fa45bd3dca8514.html"
   },
   {
     "id": 6752,
@@ -21957,7 +21957,7 @@
     "title": "Clanes Reales",
     "description": "Los Clanes Reales reúnen a jugadores que aún no pertenecen a un clan y les permiten conocer a otros jugadores de Ragnarök Online.",
     "automatic": true,
-    "htmlFile": "es/6752-ba4b9e4e964bc6e450e8.html"
+    "htmlFile": "es/6752-669d745cd8031f60044e.html"
   },
   {
     "id": 6764,
@@ -22434,7 +22434,7 @@
     "title": "Quick Draw Shot",
     "description": "It allows to cause additional damage to the target to the cost of consuming additional projects.",
     "automatic": true,
-    "htmlFile": "en/6850-f6539adde00db4064202.html"
+    "htmlFile": "en/6850-967417f506821e3ba745.html"
   },
   {
     "id": 6850,
@@ -22443,7 +22443,7 @@
     "title": "Tiro Rápido",
     "description": "Sólo se puede utilizar después de Acción en Cadena.",
     "automatic": true,
-    "htmlFile": "es/6850-f1e827a5e3220ec19172.html"
+    "htmlFile": "es/6850-4cf6b3a5185253da072f.html"
   },
   {
     "id": 6851,
@@ -23874,7 +23874,7 @@
     "title": "Poring Village",
     "description": "",
     "automatic": true,
-    "htmlFile": "en/7890-2c44ed4b5c83ea31ed69.html"
+    "htmlFile": "en/7890-5b78d882f6250fbe74dc.html"
   },
   {
     "id": 7890,
@@ -23883,7 +23883,7 @@
     "title": "Aldea de los Porings",
     "description": "",
     "automatic": true,
-    "htmlFile": "es/7890-cc530f6177d3262c8a61.html"
+    "htmlFile": "es/7890-87ea7abbd87c3731456a.html"
   },
   {
     "id": 7891,
@@ -23982,7 +23982,7 @@
     "title": "Airplane Invasion",
     "description": "",
     "automatic": true,
-    "htmlFile": "en/8108-d9483d6777e2a76799cc.html"
+    "htmlFile": "en/8108-f531b47c202d75e26937.html"
   },
   {
     "id": 8108,
@@ -23991,7 +23991,7 @@
     "title": "Invasión al Aeroplano",
     "description": "",
     "automatic": true,
-    "htmlFile": "es/8108-7c4b420d766b669ca456.html"
+    "htmlFile": "es/8108-e0c21a1ec79dd4469a8e.html"
   },
   {
     "id": 8109,
@@ -27006,7 +27006,7 @@
     "title": "The Sword Scalate",
     "description": "33 The insect's foot 22 The Harpion 44 Coral 55 The body number 20 The Venus Can 20 The Venus powder 50 The Confident 80 bacteria 3 and Lenta 1 The Amarga 1 The Rune of Darkness",
     "automatic": true,
-    "htmlFile": "en/9901-e20a5efb8cad5ebca88d.html"
+    "htmlFile": "en/9901-29bcac9cef07875b60e3.html"
   },
   {
     "id": 9901,
@@ -27015,7 +27015,7 @@
     "title": "Espada Escarlate",
     "description": "33 Pata de insecto 22 Garra de Harpia 44 Coral 55 Número de Bode 20 Canino venenoso 20 Puente venenosa 50 La hoja afada 80 bacterias 3 mentiras 1 Erva Amarga 1 Runa de la oscuridad",
     "automatic": true,
-    "htmlFile": "es/9901-213e00ba8f62786b0a68.html"
+    "htmlFile": "es/9901-9f29d69b6c472d9c044e.html"
   },
   {
     "id": 9902,
@@ -27024,7 +27024,7 @@
     "title": "The smaragd ball",
     "description": "77 The infested paraphus 20 The Harpion 1 Steel 1 The Musk Filled 3 Fluorescent Liquid 35 Toxic gas 20 The infested paraphus 1 Star of the Witch 2 The Oridecon Martel 33 The…",
     "automatic": true,
-    "htmlFile": "en/9902-ebd3a40e6f65dd4c16a9.html"
+    "htmlFile": "en/9902-0377d713b314151cd6f8.html"
   },
   {
     "id": 9902,
@@ -27033,7 +27033,7 @@
     "title": "Balestra Esmeralda",
     "description": "77 Parafuso enferrujado 20 Garra de Harpia 1 Acer 1 Musco envuelto 3 Fluorescente fluorescente 35 Gas tóxico 20 Parafuso enferrujado 1 La arena de la bruja 2 La Marcha de…",
     "automatic": true,
-    "htmlFile": "es/9902-2fa46922f7deaf6431d2.html"
+    "htmlFile": "es/9902-07b1c1939175b683444e.html"
   },
   {
     "id": 9903,
@@ -27042,7 +27042,7 @@
     "title": "The Celeste",
     "description": "1 The bright stone 99 The stone 99 Heart of Stone 3 Diamond of 3 Quilates 50 Part of Stone 123 The Peculiar 5 The flaming heart 1 The Potion Garrafa 3 The Rune of Darkness 13…",
     "automatic": true,
-    "htmlFile": "en/9903-17d8eb848ab79012f14e.html"
+    "htmlFile": "en/9903-2fd5fddd9b9e4059281b.html"
   },
   {
     "id": 9903,
@@ -27051,7 +27051,7 @@
     "title": "Cajado Celeste",
     "description": "1 piedra brillante 99 piedra 99 El corazón de piedra 3 Diamante de 3 Quilates 50 Pequeño de piedra 123 El malvado 5 El corazón flamenco 1 Garrafa de Poción 3 Runa de la…",
     "automatic": true,
-    "htmlFile": "es/9903-ea55a29f57bdf573f3ed.html"
+    "htmlFile": "es/9903-54f8da35f04d05caa399.html"
   },
   {
     "id": 9904,
@@ -27060,7 +27060,7 @@
     "title": "The Golden Mass",
     "description": "1 Flowers singing 1 Flowers of Illusions 1 The Seed of Yggdrasil 15 Grame 14 The water beneath 3 RUBI SCHOOL 13 Old Pergamin 13 The Incandescent Heart 1 It is infested",
     "automatic": true,
-    "htmlFile": "en/9904-8db7c7ea863e1b6aaffb.html"
+    "htmlFile": "en/9904-d33bcb2687a63dd5bda5.html"
   },
   {
     "id": 9904,
@@ -27069,7 +27069,7 @@
     "title": "Maza de Oro",
     "description": "1 Flor Cantante 1 Flor de las Ilusias 1 Semillas de Yggdrasil 15 Grama 14 El agua bien 3 Rubio Amaldiciado 13 Pergaminos antiguos 13 corazón incandescente 1 Faza enferredada",
     "automatic": true,
-    "htmlFile": "es/9904-85e4af2f16b73999826b.html"
+    "htmlFile": "es/9904-84923bb714e19ebd219b.html"
   },
   {
     "id": 9906,
@@ -27834,7 +27834,7 @@
     "title": "OGH Challenge",
     "description": "",
     "automatic": true,
-    "htmlFile": "en/10216-6701518d5ae62d53e6a8.html"
+    "htmlFile": "en/10216-bc5df1d75b5b41bc5d56.html"
   },
   {
     "id": 10216,
@@ -27843,7 +27843,7 @@
     "title": "Glast Heim Infernal",
     "description": "",
     "automatic": true,
-    "htmlFile": "es/10216-cebbcc02de20003713a4.html"
+    "htmlFile": "es/10216-1b0ba38398c96ee76402.html"
   },
   {
     "id": 10217,
@@ -29256,7 +29256,7 @@
     "title": "Third Flame Bomb",
     "description": "The opponent with [Condemnationand the opponents around him.",
     "automatic": true,
-    "htmlFile": "en/10452-1f9190e46f4d0c7286b7.html"
+    "htmlFile": "en/10452-5e55ea88d11787891085.html"
   },
   {
     "id": 10452,
@@ -29265,7 +29265,7 @@
     "title": "Llama Espiritual",
     "description": "Designa un fuego ardente alrededor del objetivo.",
     "automatic": true,
-    "htmlFile": "es/10452-6cef71baab5981a5ff64.html"
+    "htmlFile": "es/10452-d8129165af0d50317ef4.html"
   },
   {
     "id": 10453,
@@ -30948,7 +30948,7 @@
     "title": "Sound Blend",
     "description": "Prepar a mixture of sounds against the opponent.",
     "automatic": true,
-    "htmlFile": "en/10546-b6e1c3ae35d942c55d50.html"
+    "htmlFile": "en/10546-c083a02dd3d0d9d8fd20.html"
   },
   {
     "id": 10546,
@@ -30957,7 +30957,7 @@
     "title": "Mezcla de Sonidos",
     "description": "Preparar una mezcla de sonidos contra el oponente.",
     "automatic": true,
-    "htmlFile": "es/10546-eb2afb9696344ba9b43c.html"
+    "htmlFile": "es/10546-c6d68ea8f64d64126bf7.html"
   },
   {
     "id": 10547,
@@ -31884,7 +31884,7 @@
     "title": "Constellation Tower",
     "description": "",
     "automatic": true,
-    "htmlFile": "en/11047-f32270922815bf01e3d6.html"
+    "htmlFile": "en/11047-1d185fe15d376583d97f.html"
   },
   {
     "id": 11047,
@@ -31893,7 +31893,7 @@
     "title": "Torre de la Constelación",
     "description": "",
     "automatic": true,
-    "htmlFile": "es/11047-4e6312462852cb2b1614.html"
+    "htmlFile": "es/11047-7f790010fb4134ef3c10.html"
   },
   {
     "id": 11048,
@@ -31902,7 +31902,7 @@
     "title": "The underground tower",
     "description": "Adjusting the difficulty of Instance Require 10 The Meteorite.",
     "automatic": true,
-    "htmlFile": "en/11048-4313a03003641b23d1f2.html"
+    "htmlFile": "en/11048-8730239d309123c519c3.html"
   },
   {
     "id": 11048,
@@ -31911,7 +31911,7 @@
     "title": "Torre Submersa",
     "description": "Ajustar la dificultad de Instancia Require 10 Pó de Meteorito.",
     "automatic": true,
-    "htmlFile": "es/11048-6d2b23402c0647dc4a11.html"
+    "htmlFile": "es/11048-8979401179c8b51b7983.html"
   },
   {
     "id": 11068,
@@ -33954,7 +33954,7 @@
     "title": "Geffen Night Arena",
     "description": "Please note the following information at the time of The combination:",
     "automatic": true,
-    "htmlFile": "en/11589-2327d4d98b7ab8acc643.html"
+    "htmlFile": "en/11589-7f1eef3b15aa63bad777.html"
   },
   {
     "id": 11589,
@@ -33963,7 +33963,7 @@
     "title": "Arena Nocturna de Geffen",
     "description": "Tenga en cuenta la siguiente información en el momento de Combinación:",
     "automatic": true,
-    "htmlFile": "es/11589-e96364809bab8bfe9d91.html"
+    "htmlFile": "es/11589-a4da8e8bec9113a67383.html"
   },
   {
     "id": 11590,

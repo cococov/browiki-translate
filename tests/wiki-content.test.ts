@@ -56,6 +56,17 @@ test("standalone availability marks in tables have distinct styling hooks", () =
   assert.equal(description.properties.dataWikiMark, undefined);
 });
 
+test("numeric table intervals receive a hook to keep their bounds together", () => {
+  const points = cell(txt("100-299"));
+  const quantity = cell(txt("2 ~ 5"));
+  const prose = cell(txt("Stage 1–2 rewards"));
+  const tree: Root = { type: "root", children: [table(row(points, quantity, prose))] };
+  arrange(tree, []);
+  assert.equal(points.properties.dataWikiRange, true);
+  assert.equal(quantity.properties.dataWikiRange, true);
+  assert.equal(prose.properties.dataWikiRange, undefined);
+});
+
 test("source-aligned figures keep their placement after an introductory note", () => {
   const note = el("div", [txt("Nota sobre este clan")]);
   const image = el("img", [], { src: "https://media.browiki.org/example.jpg" });
