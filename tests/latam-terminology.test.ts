@@ -75,6 +75,8 @@ test("Constellation Tower uses a single format for point bands and names the sum
     const article = body(11047, locale);
     const summoning = locale === "en" ? "Chance to <br>summon <i>souls</i>" : "Posibilidad de <br>invocar <i>almas</i>";
     assert.ok(article.includes(summoning));
+    const stars = locale === "en" ? "In the game, the ★ appear as" : "En el juego, las ★ aparecen como";
+    assert.ok(article.includes(`<li>${stars} <b>•</b></li>`));
     for (const band of ["100-299", "300-399", "400-599", "600-699", "700-799", "800-849", "850-899", "900-999"]) {
       assert.ok(article.includes(`<th>${band}\n</th>`));
     }
