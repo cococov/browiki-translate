@@ -8,5 +8,7 @@ export function findHeadingFragment(hash: string) {
   const slug = headingSlug(id.replace(/^user-content-/, ""));
   return document.getElementById(id) || document.getElementById(`user-content-${id}`)
     || [...document.querySelectorAll<HTMLElement>("[data-heading]")].find(el => el.dataset.heading === slug)
+    || [...document.querySelectorAll<HTMLElement>("[data-heading][id], [data-heading] [id]")]
+      .find(el => headingSlug(el.id.replace(/^user-content-/, "")) === slug)
     || null;
 }

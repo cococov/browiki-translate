@@ -57,4 +57,8 @@ test("resolved equipment aliases lead to the relevant localized article section"
   assert.equal(entryPath("pt", equipment), "/pt/wiki/2066");
   const result = searchCatalog("es", "Equipamento", 1).results[0];
   assert.equal(entryPath("es", result.linkEntry), "/es/wiki/72#Equipamentos");
+  assert.equal(entryPath("en", getEntry(1820)!), "/en/wiki/66#Velocidade_de_Ataque");
+  assert.equal(entryPath("es", getEntry(6378)!), "/es/wiki/72#Equipamentos");
+  assert.equal(entryPath("en", getEntry(7748)!), "/en/wiki/6892#Ferimento_Cr%C3%ADtico");
+  assert.equal(entryPath("es", getEntry(10745)!), "/es/wiki/10275#Est%C3%A2mina");
 });

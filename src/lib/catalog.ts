@@ -1,6 +1,7 @@
 import snapshot from "../../data/catalog.json" with { type: "json" };
 import terminology from "../../data/terminology.json" with { type: "json" };
 import imported from "../../data/translations.json" with { type: "json" };
+import { headingSlug } from "./heading-slug.ts";
 import { readingLocales, type Locale, type ReadingLocale } from "./locales.ts";
 import { references } from "./references.ts";
 
@@ -21,6 +22,13 @@ export const entries: readonly Entry[] = snapshot.pages;
 const byId = new Map(entries.map(entry => [entry.id, entry]));
 const skillTitles: Record<string, Record<ReadingLocale, string>> = terminology.skillTitles;
 const translations = new Map((imported as Translation[]).map(article => [`${article.id}:${article.locale}`, article]));
+// bROWiki still redirects to these older section names.
+const sectionCorrections: Record<string, [number, string]> = {
+  "72/equipamentos-sombrios": [72, "Equipamentos"],
+  "74/ferimento-critico": [6892, "Ferimento_Crítico"],
+  "8168/manufatura": [8168, "Lista_de_Combinadores"],
+  "10275/stamina": [10275, "Estâmina"],
+};
 
 export const getEntry = (id: string | number) => byId.get(Number(id));
 export const home = byId.get(snapshot.home)!;
@@ -37,14 +45,15 @@ export function getDestination(entry: Entry, fragment = "") {
     fragment ||= entry.fragment ?? "";
     entry = target;
   }
-  return { entry, fragment };
+  const corrected = fragment && sectionCorrections[`${entry.id}/${headingSlug(fragment)}`];
+  return corrected ? { entry: getEntry(corrected[0]) ?? entry, fragment: corrected[1] } : { entry, fragment };
 }
 
 export function entryPath(locale: Locale, entry: Entry, fragment = "") {
   if (locale === "pt") return articlePath(locale, entry.id);
   const destination = getDestination(entry, fragment);
   if (destination.entry.redirect) return sourceUrl(entry);
-  const hash = destination.fragment ? `#${encodeURIComponent(destination.fragment)}` : "";
+  const hash = destination.fragment ? `#${encodeURIComponent(destination.fragment.replaceAll(" ", "_"))}` : "";
   return articlePath(locale, destination.entry.id) + hash;
 }
 
