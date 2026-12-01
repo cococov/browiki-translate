@@ -222,6 +222,73 @@ function onlyRows(table: Element) {
   return body?.tagName === "tbody" && allElements(table).length === 1 ? childrenOf(body, "tr") : [];
 }
 
+const tableFrame = (table: Element) => element("div", { className: ["table-scroll"], tabIndex: 0 }, [table]);
+
+function splitBonusPool(table: Element) {
+  const [head, category, ...rows] = onlyRows(table);
+  if (!head || !category || rows.length < 12) return;
+  const [itemHeader, bonus, chance, extra] = allElements(head);
+  const [item, other] = allElements(category);
+  if (extra || !itemHeader || !bonus || !chance || !item || other
+      || Number(item.properties.rowSpan) !== rows.length + 1
+      || rows.some(row => {
+        const cells = allElements(row);
+        return cells.length !== 2 || cells.some(cell => cell.tagName !== "td" || cell.properties.colSpan || cell.properties.rowSpan);
+      })) return;
+
+  const middle = Math.ceil(rows.length / 2);
+  const parts = [rows.slice(0, middle), rows.slice(middle)].map(part => tableFrame(element("table", {}, [
+    element("thead", {}, [element("tr", {}, [bonus, chance])]),
+    element("tbody", {}, part),
+  ])));
+  return element("div", { className: ["wiki-bonus-pool"], id: table.properties.id }, [
+    element("div", { className: ["wiki-bonus-pool-label"], id: item.properties.id }, item.children),
+    element("div", { className: ["wiki-table-group"] }, parts),
+  ]);
+}
+
+function collapsedItemTable(table: Element, locale: ReadingLocale) {
+  const [head, body, extra] = onlyRows(table);
+  if (!head || !body || extra) return;
+  const [label, extraLabel] = allElements(head);
+  const [content, extraContent] = allElements(body);
+  if (!label || extraLabel || !content || extraContent || !childrenOf(content, "table").length) return;
+
+  const links = allElements(label).flatMap(node => node.tagName === "a" ? [node] : childrenOf(node, "a"));
+  const [link, otherLink] = links;
+  if (!link || otherLink || !linkedItemId(link.properties.href)) return;
+  const title = textNodes(label).map(part => part.value).join("").trim();
+  if (!title) return;
+  const itemLink = element("a", { ...link.properties, ariaLabel: (locale === "es" ? "Ficha del objeto " : "Item details for ") + title }, [
+    text(locale === "es" ? "Ficha del objeto" : "Item details"),
+  ]);
+  const blocks = content.children.map(block => block.type === "element" && block.tagName === "table"
+    ? splitBonusPool(block) ?? tableFrame(block) : block);
+  return element("details", { className: ["wiki-item-panel"], id: table.properties.id }, [
+    element("summary", { id: label.properties.id }, [
+      element("span", { className: ["wiki-item-panel-title"] }, [...childrenOf(label, "img"), text(title)]),
+    ]),
+    element("div", { className: ["wiki-item-panel-body"], id: content.properties.id }, [itemLink, ...blocks]),
+  ]);
+}
+
+function formatReferences(list: Element, locale: ReadingLocale) {
+  const notes = childrenOf(list, "li");
+  if (!notes.length || notes.some(note => !String(note.properties.id).startsWith("user-content-cite_note-"))) return;
+  list.properties.className = ["wiki-references"];
+  for (const note of notes) {
+    const [backlinks] = childrenOf(note, "span");
+    if (!backlinks) continue;
+    const links = allElements(backlinks).flatMap(node => node.tagName === "a" ? [node] : childrenOf(node, "a"));
+    if (!links.length || links.some(a => !String(a.properties.href).startsWith("#cite_ref-"))) continue;
+    backlinks.properties.className = ["wiki-reference-links"];
+    backlinks.children = links.map((link, i) => element("a", {
+      ...link.properties, ariaLabel: (locale === "es" ? "Volver a la mención " : "Back to reference ") + (i + 1),
+    }, [text(links.length === 1 ? "↩" : `↩${i + 1}`)]));
+    note.children = [...note.children.filter(node => node !== backlinks), backlinks];
+  }
+}
+
 function isLabelTable(table: Element) {
   const [row, extra] = onlyRows(table);
   if (!row || extra) return false;
@@ -305,7 +372,8 @@ export function layoutWikiContent(options: Options) {
     const offsets = new Set(options.infoboxes);
     const sections: Section[] = [];
     const ancestry: Section[] = [];
-    const tables: { parent: Root | Element; table: Element; boxed: boolean }[] = [];
+    const collapsedTables = new Set(options.presentation?.collapsedTables);
+    const tables: { parent: Root | Element; table: Element; boxed: boolean; collapsed: boolean }[] = [];
     let tableOffset = 0;
     let generatedHeading = 0;
     let spriteGroup = 0;
@@ -315,10 +383,16 @@ export function layoutWikiContent(options: Options) {
       for (const node of parent.children) {
         if (node.type !== "element") continue;
         if (node.tagName === "ul") alignArticleList(node, options.locale, previous);
+        if (node.tagName === "ol") formatReferences(node, options.locale);
+        if (!insideTable && !previous && node.tagName === "figure"
+            && childrenOf(node, "figcaption").length && allElements(parent)[1]?.tagName === "p") {
+          node.properties.className = ["wiki-intro-figure"];
+        }
         previous = node;
         if (node.tagName === "table") {
-          const boxed = offsets.has(tableOffset++);
-          if (!insideTable) tables.push({ parent, table: node, boxed });
+          const offset = tableOffset++;
+          const boxed = offsets.has(offset);
+          if (!insideTable) tables.push({ parent, table: node, boxed, collapsed: collapsedTables.has(offset) });
           else if (isLabelTable(node)) node.properties.className = ["wiki-label-table"];
           inspect(node, true, attackSpeed || isAttackSpeedTable(node));
           continue;
@@ -362,9 +436,8 @@ export function layoutWikiContent(options: Options) {
     const alphabet = letters.length && element("nav", {
       className: ["wiki-glossary-index"], ariaLabel: options.locale === "es" ? "Índice alfabético" : "Alphabetical index",
     }, [sectionList(letters)]);
-    const tableFrame = (table: Element) => element("div", { className: ["table-scroll"], tabIndex: 0 }, [table]);
     for (const entry of tables) {
-      const { parent, table, boxed } = entry;
+      const { parent, table, boxed, collapsed } = entry;
       const index = parent.children.indexOf(table);
       if (entry === primary) {
         parent.children.splice(index, 1);
@@ -372,8 +445,9 @@ export function layoutWikiContent(options: Options) {
         parent.children[index] = alphabet;
       } else {
         const group = boxed ? undefined : sideBySideTables(table);
-        const frame = group ? element("div", { className: ["wiki-table-group"], id: table.properties.id }, group.map(tableFrame))
-          : (boxed ? undefined : skillList(table)) ?? tableFrame(table);
+        const panel = !boxed && collapsed ? collapsedItemTable(table, options.locale) : undefined;
+        const frame = panel ?? (group ? element("div", { className: ["wiki-table-group"], id: table.properties.id }, group.map(tableFrame))
+          : (boxed ? undefined : skillList(table)) ?? tableFrame(table));
         parent.children[index] = boxed ? element("div", { className: ["wiki-inline-facts"] }, [frame]) : frame;
       }
     }

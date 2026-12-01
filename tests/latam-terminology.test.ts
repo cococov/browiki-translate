@@ -54,6 +54,20 @@ test("meteor skill pages keep local names, the original IDs and the correct mete
   }
 });
 
+test("random options use distinct local defense labels and exact source values", () => {
+  for (const [locale, equipment, magic] of [
+    ["en", "Shadow equipment", "MDEF"],
+    ["es", "Equipo shadow", "DEFM"],
+  ] as const) {
+    const article = body(6987, locale);
+    assert.ok(article.includes(equipment));
+    assert.ok(article.includes("DEF +10~25."));
+    assert.ok(article.includes(`>${magic} +1~3.</td>`));
+    assert.ok(article.includes("<code>Clava Rubi [2] [1 BA]</code>"));
+    assert.doesNotMatch(article, /The DeF|The Dark Equipment/);
+  }
+});
+
 test("the guides use LATAM class names and distinguish casting terminology from cooldown", () => {
   assert.match(body(64, "es"), /Caballero Dragón/);
   assert.match(body(64, "en"), /Dragon Knight/);

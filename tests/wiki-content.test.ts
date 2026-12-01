@@ -45,6 +45,30 @@ test("layout preserves heading fragments, extracts the source infobox, and prese
   assert.ok(visit(contents).some(node => node.properties.href === "#wiki-details"));
 });
 
+test("source item panels start closed and divide long bonus pools without changing their row order", () => {
+  const href = "https://www.divine-pride.net/database/item/23720/";
+  const bonuses = Array.from({ length: 13 }, (_, i) => row(cell(txt(`DEF +${i}`)), cell(txt(`${i}%`))));
+  const pool = table(
+    row(el("th", [txt("Items")]), el("th", [txt("1st bonus")]), el("th", [txt("Chance")])),
+    row(el("td", [txt("Shadow equipment")], { rowSpan: 14 })), ...bonuses,
+  );
+  const card = table(row(cell(link(href, "Shadow enchanter"))), row(cell(pool)));
+  const unmarked = table(row(cell(link(href, "Other item"))), row(cell(table(row(cell(txt("Other bonus")))))));
+  const tree: Root = { type: "root", children: [card, unmarked] };
+  layoutWikiContent({
+    locale: "en", infoboxes: [], index: "On this page", start: "Overview",
+    details: "Quick facts", overview: "Details", mount: "Mount", presentation: { collapsedTables: [0] },
+  })(tree);
+  const nodes = visit(tree);
+  const panel = nodes.find(node => node.properties.className?.toString() === "wiki-item-panel");
+  assert.ok(panel);
+  assert.equal(panel.properties.open, undefined);
+  assert.equal(visit(panel).filter(node => node.tagName === "thead").length, 2);
+  assert.deepEqual(visit(panel).filter(node => bonuses.includes(node)), bonuses);
+  assert.ok(visit(panel).some(node => node.properties.href === href));
+  assert.ok(nodes.includes(unmarked));
+});
+
 test("item names come from linked LATAM IDs while illustrative equipment and unknown IDs retain their labels", () => {
   const potion = link("http://www.divine-pride.net/database/item/501/", "Póción Rojiza");
   const unknown = link("http://www.divine-pride.net/database/item/999999999/", "Sin traducción");

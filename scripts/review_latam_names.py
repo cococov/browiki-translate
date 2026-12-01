@@ -8,7 +8,7 @@ from pathlib import Path
 from lxml import html
 
 from audit_translations import protected_attrs
-from translate_articles import ARTICLES, CATALOG, LANGUAGES, PROJECT, TERMINOLOGY, normalize, numbers, prepare, preserve_space
+from translate_articles import ARTICLES, CATALOG, LANGUAGES, PROJECT, SKIP_TEXT, TERMINOLOGY, normalize, numbers, prepare, preserve_space
 
 GUIDES = {
     72: ("Manage items, compare gear, and learn how equipment and inventory work.",
@@ -25,6 +25,19 @@ SKILL_LINK = re.compile(r"^https?://(?:www\.)?divine-pride\.net/database/skill/(
 SKILL_CODE = re.compile(r"[A-Z][A-Z0-9]+_[A-Z0-9_]+ \([1-9]\d*\)")
 SKILL_TITLES = {int(key): value for key, value in TERMINOLOGY["skillTitles"].items()}
 SKILL_PAGES = TERMINOLOGY["skillPages"]
+STAT_MODIFIER = re.compile(r"^(.+?)(?:\s+|(?=[+−-]))([+−-]?\s*\d[\d.,%~+−– -]*\.?)$")
+
+
+def stat_correction(source, order, stats):
+    if source in stats["short"]:
+        return stats["short"][source][order]
+    if pair := stats["labels"].get(source.casefold()):
+        return pair[order]
+    if match := STAT_MODIFIER.fullmatch(source):
+        pair = stats["short"].get(match[1]) or stats["labels"].get(match[1].casefold())
+        if pair:
+            return f"{pair[order]} {match[2]}"
+    return None
 
 
 def read(path):
@@ -60,7 +73,7 @@ def linked_page(node):
     return None
 
 
-def review(entry, original, translated, names, aliases, phrases):
+def review(entry, original, translated, names, aliases, phrases, stats=None):
     page_id, locale = entry["id"], entry["locale"]
     order = LANGUAGES.index(locale)
     corrections = {
@@ -69,7 +82,7 @@ def review(entry, original, translated, names, aliases, phrases):
     }
     folded = {source.casefold(): target for source, target in corrections.items()}
     changes = {}
-    skill = SKILL_TITLES.get(page_id)
+    skill = SKILL_TITLES.get(page_id) if page_id in names else None
     first_table = next(original.iter("table"), None) if skill else None
     name_rows = set(first_table.xpath("./tbody/tr[position()<=3]/td/small")) if first_table is not None else set()
 
@@ -84,6 +97,8 @@ def review(entry, original, translated, names, aliases, phrases):
             normalized = normalize(source)
             key = normalized.casefold()
             label = corrections.get(normalized, folded.get(key))
+            if label is None and stats and attribute != "alt" and (attribute == "tail" or old.tag not in SKIP_TEXT):
+                label = stat_correction(normalized, order, stats)
             if label is None and skill and attribute in {"text", "tail"} and SKILL_CODE.fullmatch(normalized):
                 label = normalized
             if label is None and old in name_rows and attribute == "text" and " / " in normalized:
@@ -132,8 +147,10 @@ def main():
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument("source", type=Path)
     cli.add_argument("output", type=Path)
-    cli.add_argument("--prose", action="store_true", help="Only apply the editorial pass to selected articles")
-    cli.add_argument("--skills", action="store_true", help="Review skill pages and exact skill names in links from other articles")
+    mode = cli.add_mutually_exclusive_group()
+    mode.add_argument("--prose", action="store_true", help="Only apply the editorial pass to selected articles")
+    mode.add_argument("--skills", action="store_true", help="Review skill pages and exact skill names in links from other articles")
+    mode.add_argument("--stats", action="store_true", help="Review stat labels and numeric modifiers by source, including Random Options")
     cli.add_argument("--ids", type=int, nargs="+")
     args = cli.parse_args()
 
@@ -141,6 +158,16 @@ def main():
     if args.skills:
         names = SKILL_TITLES
         aliases = {key: aliases[key] for key in names}
+    stats = None
+    if args.stats:
+        names, aliases = {}, {}
+        with (PROJECT / "data/stat-terminology.toml").open("rb") as file:
+            terms = tomllib.load(file)
+        stats = {
+            "short": {key: pair for key, pair in terms["labels"].items() if key.isupper()},
+            "labels": {key.casefold(): pair for key, pair in terms["labels"].items() if not key.isupper()}
+                | {key.casefold(): pair for key, pair in terms["exact"].items()},
+        }
     phrases = read(PROJECT / "data/latam-phrases.json")
     with (PROJECT / "data/latam-prose.toml").open("rb") as file:
         categories = tomllib.load(file)
@@ -154,7 +181,7 @@ def main():
 
     for entry in revisions:
         page_id, locale = entry["id"], entry["locale"]
-        selected = args.skills or page_id in editorial or (not args.prose and (page_id in GUIDES or page_id in names))
+        selected = args.stats or args.skills or page_id in editorial or (not args.prose and (page_id in GUIDES or page_id in names))
         if page_id not in ARTICLES or not selected or (args.ids and page_id not in args.ids):
             continue
         if not entry.get("automatic") or not entry.get("htmlFile"):
@@ -165,18 +192,20 @@ def main():
         original = html.fromstring(html.tostring(prepare(source), encoding="unicode"))
         translated = html.fromstring((PROJECT / "data/article-bodies" / entry["htmlFile"]).read_text())
         key = str(page_id)
-        if args.skills and page_id not in SKILL_TITLES:
+        if args.stats:
+            edits = {"shared": {}, key: editorial.get(page_id, {}) if page_id == 6987 else {}}
+        elif args.skills and page_id not in SKILL_TITLES:
             edits = {"shared": {}, key: {}}
         else:
             common = {**phrases["shared"], **skill_phrases} if page_id in SKILL_TITLES else phrases["shared"]
             edits = {"shared": common, key: {**phrases.get(key, {}), **editorial.get(page_id, {})}}
-        applied = review(entry, original, translated, names, aliases, edits)
+        applied = review(entry, original, translated, names, aliases, edits, stats)
 
         title, description = entry["title"], entry["description"]
-        if not args.skills or page_id in SKILL_TITLES:
+        if not args.stats and (not args.skills or page_id in SKILL_TITLES):
             title = {"en": "Items", "es": "Objetos"}[locale] if page_id == 72 else names.get(page_id, {}).get(locale, title)
             description = GUIDES[page_id][LANGUAGES.index(locale)] if page_id in GUIDES else description
-        if page_id in editorial and (not args.skills or page_id in SKILL_TITLES):
+        if page_id in editorial and (not args.skills or page_id in SKILL_TITLES) and (not args.stats or page_id == 6987):
             description = prose_description(original, translated, editorial[page_id], description)
         if not applied and title == entry["title"] and description == entry["description"]:
             continue

@@ -1,4 +1,4 @@
-"""Snapshot source table colors, coordinates, related navigation and inventory icons."""
+"""Snapshot source table presentation, coordinates, related navigation and inventory icons."""
 import argparse
 import colorsys
 import hashlib
@@ -160,6 +160,10 @@ def main():
             raise ValueError(f"Revision mismatch for {page_id}")
         original = html.fromstring(html.tostring(prepare(payload, preserve_presentation=True), encoding="unicode"))
         layout = {}
+        if collapsed := [i for i, table in enumerate(original.iter("table"))
+                         if "mw-collapsed" in table.get("class", "").split()
+                         and not table.xpath("ancestor::table")]:
+            layout["collapsedTables"] = collapsed
         if tones := [[i, tint] for i, node in enumerate(original.xpath(".//tr|.//th|.//td")) if (tint := background(node))]:
             layout["tints"] = tones
         coordinates = []
