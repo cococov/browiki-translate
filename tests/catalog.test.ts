@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { articlePath, articleSegment, entries, entryPath, getEntry, getEntryBySegment, getPublishedArticles, getReference, getTitle, getTranslation, home, pageSize, searchCatalog, sourceUrl } from "../src/lib/catalog.ts";
+import { articleLanguages, articlePath, articleSegment, entries, entryPath, getEntry, getEntryBySegment, getPublishedArticles, getReference, getTitle, getTranslation, home, pageSize, searchCatalog, sourceUrl } from "../src/lib/catalog.ts";
 import { readingLocales } from "../src/lib/locales.ts";
 
 test("page IDs are unique and the source is the LATAM wiki", () => {
@@ -58,6 +58,19 @@ test("the build only selects articles with an edition in the requested reading l
       assert.equal(published.has(id), Boolean(getReference(id, locale) || getTranslation(id, locale)));
     }
   }
+});
+
+test("language alternates pair canonical editions and use Spanish as the home fallback", () => {
+  assert.deepEqual(articleLanguages(97), {
+    es: "https://wiki.rolatools.com/es/wiki/guild",
+    en: "https://wiki.rolatools.com/en/wiki/guild",
+  });
+  assert.deepEqual(articleLanguages(home.id), {
+    es: "https://wiki.rolatools.com/es",
+    en: "https://wiki.rolatools.com/en",
+    "x-default": "https://wiki.rolatools.com/es",
+  });
+  assert.equal(articleLanguages(2066), undefined);
 });
 
 test("resolved equipment aliases lead to the relevant localized article section", () => {

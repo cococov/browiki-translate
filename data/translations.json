@@ -33,7 +33,7 @@
     "title": "Comandos",
     "description": "Configura el juego y consulta los comandos de chat, interfaz y navegación.",
     "automatic": true,
-    "htmlFile": "es/60-2f1ef149bca865f5d721.html"
+    "htmlFile": "es/60-fa9bffd2fde9232072df.html"
   },
   {
     "id": 61,
@@ -51,7 +51,7 @@
     "title": "Episodios",
     "description": "Ragnarök Online es un juego que está siempre recibiendo nuevas actualizaciones, llamadas \"episodios\" que traen novedades como Mapa, Itens, Monstruosetc. y así",
     "automatic": true,
-    "htmlFile": "es/61-8607e38fd216a853c4b3.html"
+    "htmlFile": "es/61-f228aca93b4ef2914a24.html"
   },
   {
     "id": 63,
@@ -375,7 +375,7 @@
     "title": "Misiones",
     "description": "Encuentra misiones y consulta cómo completarlas para obtener recompensas.",
     "automatic": true,
-    "htmlFile": "es/87-23a59c15d160490fb22c.html"
+    "htmlFile": "es/87-07e34935d12b653d0882.html"
   },
   {
     "id": 88,
@@ -537,7 +537,7 @@
     "title": "Guerra del Emperium",
     "description": "La Guerra del Emperium es un evento de 3 ediciones con GvG durante un período de 2 horas, el objetivo es destruir el Empezón de un castillo.",
     "automatic": true,
-    "htmlFile": "es/96-21254b24e6ed9e718fa8.html"
+    "htmlFile": "es/96-25c1d156882e056d2044.html"
   },
   {
     "id": 97,
@@ -555,7 +555,7 @@
     "title": "Clan",
     "description": "Crea un clan o únete a uno para jugar en equipo y participar en la Guerra del Emperium.",
     "automatic": true,
-    "htmlFile": "es/97-b30c4e836eb9a4b1cdc6.html"
+    "htmlFile": "es/97-73041242f11af637bf31.html"
   },
   {
     "id": 98,
@@ -861,7 +861,7 @@
     "title": "Prontera",
     "description": "Prontera es la capital de El Reino de Rune-Midgard y la casa de las 7 Familias reales: los Gaebolg, Nerius, Wigner, Walther, Lugenburg, Richard y Heine.",
     "automatic": true,
-    "htmlFile": "es/124-5d9a7ed12dd2757b3940.html"
+    "htmlFile": "es/124-7977bad4430a4d53cb99.html"
   },
   {
     "id": 125,
@@ -21954,10 +21954,10 @@
     "id": 6752,
     "locale": "es",
     "sourceRevision": 40378,
-    "title": "Cláss Reales",
-    "description": "El sistema de Cláss Reales que sirve para reunir a personas que no poseen ClánPara iniciar un contacto con otros jugadores de Ragnarök Online.",
+    "title": "Clanes Reales",
+    "description": "Los Clanes Reales reúnen a jugadores que aún no pertenecen a un clan y les permiten conocer a otros jugadores de Ragnarök Online.",
     "automatic": true,
-    "htmlFile": "es/6752-fde615c70fe7c65800d4.html"
+    "htmlFile": "es/6752-251c62b239059f6ced6c.html"
   },
   {
     "id": 6764,
@@ -22749,7 +22749,7 @@
     "title": "Salvar vidas",
     "description": "",
     "automatic": true,
-    "htmlFile": "es/7235-76df4bc6dbbf34edd3d4.html"
+    "htmlFile": "es/7235-bc568b2ef9717c8c928d.html"
   },
   {
     "id": 7236,
@@ -27015,7 +27015,7 @@
     "title": "Espada Escarlate",
     "description": "33 Pata de insecto 22 Garra de Harpia 44 Coral 55 Número de Bode 20 Canino venenoso 20 Puente venenosa 50 La hoja afada 80 bacterias 3 mentiras 1 Erva Amarga 1 Runa de la oscuridad",
     "automatic": true,
-    "htmlFile": "es/9901-768a708627cce85ce4da.html"
+    "htmlFile": "es/9901-3a5b4c2102fa2a322132.html"
   },
   {
     "id": 9902,
@@ -27033,7 +27033,7 @@
     "title": "Balestra Esmeralda",
     "description": "77 Parafuso enferrujado 20 Garra de Harpia 1 Acer 1 Musco envuelto 3 Fluorescente fluorescente 35 Gas tóxico 20 Parafuso enferrujado 1 La arena de la bruja 2 La Marcha de…",
     "automatic": true,
-    "htmlFile": "es/9902-93424865ae1e3d6df207.html"
+    "htmlFile": "es/9902-6c9cdd3b1b18561aad42.html"
   },
   {
     "id": 9903,
@@ -27051,7 +27051,7 @@
     "title": "Cajado Celeste",
     "description": "1 piedra brillante 99 piedra 99 El corazón de piedra 3 Diamante de 3 Quilates 50 Pequeño de piedra 123 El malvado 5 El corazón flamenco 1 Garrafa de Poción 3 Runa de la…",
     "automatic": true,
-    "htmlFile": "es/9903-7ef9d99de98a63cda274.html"
+    "htmlFile": "es/9903-8013d5af1fc7465c3ea4.html"
   },
   {
     "id": 9904,
@@ -27069,7 +27069,7 @@
     "title": "Maza de Oro",
     "description": "1 Flor Cantante 1 Flor de las Ilusias 1 Semillas de Yggdrasil 15 Grama 14 El agua bien 3 Rubio Amaldiciado 13 Pergaminos antiguos 13 corazón incandescente 1 Faza enferredada",
     "automatic": true,
-    "htmlFile": "es/9904-71be06bbcf366d14586f.html"
+    "htmlFile": "es/9904-bce6c57b3bcc20e58ece.html"
   },
   {
     "id": 9906,

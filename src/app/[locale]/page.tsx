@@ -5,7 +5,7 @@ import { notFound, redirect } from "next/navigation";
 import { CatalogSearch } from "@/components/catalog-search";
 import { WikiHeading } from "@/components/wiki-heading";
 import { SourceLink, WikiShell } from "@/components/wiki-shell";
-import { articlePath, entryPath, getEntry, home, sourceSite } from "@/lib/catalog";
+import { articleLanguages, articlePath, entryPath, getEntry, home, sourceSite } from "@/lib/catalog";
 import { headingSlug } from "@/lib/heading-slug";
 import { copy, isLocale } from "@/lib/locales";
 
@@ -86,7 +86,7 @@ export async function generateMetadata({ params, searchParams }: Props): Promise
   return {
     title: copy[locale].title,
     description: copy[locale].description,
-    alternates: { canonical: path, languages: { es: "/es", en: "/en", "x-default": "/es" } },
+    alternates: { canonical: path, languages: articleLanguages(home.id) },
     robots: query.q || query.page ? { index: false, follow: true } : undefined,
   };
 }

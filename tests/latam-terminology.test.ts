@@ -10,6 +10,15 @@ function body(id: number, locale: ReadingLocale) {
   return readFileSync(new URL(`../data/article-bodies/${file}`, import.meta.url), "utf8");
 }
 
+test("Clanes Reales is used in the Spanish edition and its related guide links", () => {
+  assert.equal(getTitle(getEntry(6752)!, "es"), "Clanes Reales");
+  assert.match(getTranslation(6752, "es")?.description ?? "", /Clanes Reales/u);
+  assert.ok(body(6752, "es").includes("<i>Clanes Reales</i>"));
+  for (const id of [97, 96, 60]) {
+    assert.ok(body(id, "es").includes('<a href="/wiki/6752">Clanes Reales</a>'));
+  }
+});
+
 test("LATAM names are keyed to the same class, skill and instance across both reading languages", () => {
   const cases = [
     [1794, "Principiante", "Novice"],

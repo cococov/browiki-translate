@@ -64,6 +64,13 @@ export function getPublishedArticles(locale: ReadingLocale) {
   return entries.filter(({ id }) => id !== home.id && (getTranslation(id, locale) || getReference(id, locale)));
 }
 
+export function articleLanguages(id: number): Record<string, string> | undefined {
+  if (id !== home.id && !readingLocales.every(locale => getTranslation(id, locale) || getReference(id, locale))) return;
+  const languages = Object.fromEntries(readingLocales.map(locale => [locale, wikiSite + articlePath(locale, id)]));
+  if (id === home.id) languages["x-default"] = languages.es;
+  return languages;
+}
+
 export function getTitle(entry: Entry, locale: Locale) {
   if (locale === "pt") return entry.title;
   if (entry.target) entry = getDestination(entry).entry;

@@ -8,7 +8,7 @@ import { ArticleNavigation } from "@/components/article-navigation";
 import { WikiHeading } from "@/components/wiki-heading";
 import { getPresentation } from "@/lib/article-presentation";
 import { SourceLink, WikiShell } from "@/components/wiki-shell";
-import { articlePath, articleSegment, entries, entryPath, getEntry, getEntryBySegment, getPublishedArticles, getReference, getTitle, getTranslation, historyUrl, home, license, revisionUrl } from "@/lib/catalog";
+import { articleLanguages, articlePath, articleSegment, entries, entryPath, getEntry, getEntryBySegment, getPublishedArticles, getReference, getTitle, getTranslation, historyUrl, home, license, revisionUrl } from "@/lib/catalog";
 import { copy, isLocale, readingLocales } from "@/lib/locales";
 import { getInfoboxes, getNewerRevision, getRevisionDate, revisionsCheckedAt } from "@/lib/article-revisions";
 import { headingSlug } from "@/lib/heading-slug";
@@ -40,15 +40,13 @@ export async function generateMetadata(props: Props): Promise<Metadata> {
   if (entry.redirect || entry.id === home.id) return {};
 
   const article = getTranslation(entry.id, locale) ?? getReference(entry.id, locale);
-  const other = locale === "es" ? "en" : "es";
-  const hasOther = getTranslation(entry.id, other) || getReference(entry.id, other);
   return {
     title,
     description: article?.description,
     robots: article ? undefined : { index: false, follow: true },
     alternates: article ? {
       canonical: articlePath(locale, entry.id),
-      languages: hasOther ? { es: articlePath("es", entry.id), en: articlePath("en", entry.id) } : undefined,
+      languages: articleLanguages(entry.id),
     } : undefined,
   };
 }
