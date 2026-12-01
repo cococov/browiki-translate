@@ -29,7 +29,7 @@ export const copy = {
     searchButton: "Buscar", results: "Resultados", noResults: "No encontramos artículos con esa búsqueda.",
     previous: "Anterior", next: "Siguiente", pagination: "Páginas del índice",
     sourceOnly: "Original en portugués", summary: "Referencia breve",
-    translation: "Traducción", machineTranslation: "Traducción automática", unavailable: "Este artículo aún no tiene traducción al español.",
+    translation: "Traducción", unavailable: "Este artículo aún no tiene traducción al español.",
     count: (shown: string, total: string) => `${shown} de ${total} entradas`,
   },
   en: {
@@ -48,7 +48,7 @@ export const copy = {
     searchButton: "Search", results: "Search results", noResults: "No articles matched your search.",
     previous: "Previous", next: "Next", pagination: "Index pages",
     sourceOnly: "Portuguese original", summary: "Quick reference",
-    translation: "Translation", machineTranslation: "Machine translation", unavailable: "An English translation is not available yet.",
+    translation: "Translation", unavailable: "An English translation is not available yet.",
     count: (shown: string, total: string) => `${shown} of ${total} entries`,
   },
   pt: {

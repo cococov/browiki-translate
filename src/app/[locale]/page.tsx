@@ -101,7 +101,7 @@ export default async function WikiHome({ params, searchParams }: Props) {
       {results.length ? <ul className="index-list">
         {results.map(({ entry, title }) => {
           const translation = getTranslation(entry.id, locale);
-          const edition = translation?.automatic ? text.machineTranslation : translation ? text.translation : getReference(entry.id, locale) ? text.summary : text.sourceOnly;
+          const edition = translation ? text.translation : getReference(entry.id, locale) ? text.summary : text.sourceOnly;
           return <li key={entry.id}><Link href={articlePath(locale, entry.id)} prefetch={false}>
             <span lang={title === entry.title && edition === text.sourceOnly ? "pt-BR" : undefined}>{title}</span>
             <small>{edition}</small>

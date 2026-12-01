@@ -73,7 +73,7 @@ export default async function WikiArticle(props: Props) {
         <span aria-current="page" lang={!guide && title === entry.title ? "pt-BR" : undefined}>{title}</span>
       </nav>
       <div className="article-heading" id="wiki-start">
-        {guide && <p className="article-kind">{translation?.automatic ? reading.machineTranslation : translation ? reading.translation : reading.summary}</p>}
+        {guide && !translation?.automatic && <p className="article-kind">{translation ? reading.translation : reading.summary}</p>}
         <h1 lang={!guide && title === entry.title ? "pt-BR" : undefined}>{title}</h1>
         {guide ? (!htmlFile && <p className="article-description">{guide.description}</p>) : <p className="article-description">{reading.unavailable}</p>}
         <SourceLink entry={entry} locale={locale} />
