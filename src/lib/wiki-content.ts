@@ -37,6 +37,23 @@ const equipmentTypes: Record<string, Record<ReadingLocale, string>> = {
   13162: { en: "Grenade Launcher", es: "Lanzagranadas" },
 };
 
+const equipmentRouteNames: Record<string, Record<ReadingLocale, string>> = {
+  "/wiki/111": { en: "Eden Group Equipment", es: "Equipo del Edén" },
+  "/wiki/9976": { en: "Starter Equipment", es: "Equipo inicial" },
+  "/wiki/9906": { en: "Excelion Equipment", es: "Equipo Excelion" },
+  "/wiki/110": { en: "Mora Relics", es: "Reliquias de Mora" },
+  "/wiki/9090": { en: "Honor Equipment", es: "Equipo de Honor" },
+  "/wiki/9684#Itens_Temporais": { en: "Temporal Boots", es: "Botas Temporales" },
+  "/wiki/8944": { en: "Illusion Equipment", es: "Equipo Ilusión" },
+  "/wiki/10097": { en: "Automatic Equipment", es: "Equipo Automatron" },
+  "/wiki/11032": { en: "Gray Equipment", es: "Equipo Gris" },
+  "/wiki/11875": { en: "Winter Equipment", es: "Equipo Invernal" },
+};
+
+const levelRange = /^\[(?:nv|nr|lv|lvl|levels?|nivel(?:es)?|nível|number)\.?\s+(?:(?:of|de)\s+)?(\d+)\s*(?:[~–—-]|to|a|até)\s*(\d+)\]$/iu;
+const itemQuantity = /^(?:\d{1,3}(?:[.,]\d{3})+|\d+)(?:\s*[x×])?$/iu;
+const inlineListMarkup = new Set(["a", "span", "b", "strong", "i", "em", "small", "img"]);
+
 type Section = { id: string; label: string; level: number; children: Section[] };
 type Options = {
   locale: ReadingLocale;
@@ -69,6 +86,68 @@ function childrenOf(parent: Element, tag: string): Element[] {
 function allElements(parent: Element | Root): Element[] {
   const children: RootContent[] = parent.children;
   return children.filter((child): child is Element => child.type === "element");
+}
+
+function isListDecoration(node: ElementContent): boolean {
+  if (node.type === "text") return !node.value.trim();
+  return node.type === "comment" || (node.type === "element" && inlineListMarkup.has(node.tagName)
+    && node.children.every(isListDecoration));
+}
+
+function hasNamedListLink(node: ElementContent): boolean {
+  if (node.type !== "element" || !inlineListMarkup.has(node.tagName)) return false;
+  if (node.tagName === "a") return typeof node.properties.href === "string" && textNodes(node).some(part => part.value.trim());
+  return node.children.some(hasNamedListLink);
+}
+
+function listLabel(row: Element, locale: ReadingLocale) {
+  const index = row.children.findIndex(node => !isListDecoration(node));
+  const first = row.children[index];
+  if (first?.type !== "text") return;
+  const prefix = first.value.trim();
+  const range = levelRange.exec(prefix);
+  const quantity = itemQuantity.test(prefix);
+  if ((!range && !quantity) || !row.children.slice(index + 1).some(hasNamedListLink)) return;
+  const label = range ? `${locale === "es" ? "Nv." : "Lv."} ${range[1]}–${range[2]}` : prefix.replace(/\s*[x×]$/iu, "×");
+  return { row, index, label, kind: range ? "level" : "quantity" } as const;
+}
+
+function equipmentRouteTitle(previous?: Element) {
+  if (previous?.tagName !== "p") return;
+  const [bold, extra] = allElements(previous);
+  if (!bold || extra || (bold.tagName !== "b" && bold.tagName !== "strong")) return;
+  const label = textNodes(previous).map(part => part.value).join("").trim();
+  if (/^(?:basic routes? of equipment|equipment progression|ruta básica de equipos|progresión de equipo):?$/iu.test(label)) return bold;
+}
+
+function alignArticleList(list: Element, locale: ReadingLocale, previous?: Element) {
+  const rows = allElements(list);
+  if (rows.length < 2 || rows.some(row => row.tagName !== "li")) return;
+  const entries = rows.map(row => listLabel(row, locale)).filter(entry => entry !== undefined);
+  const kind = entries[0]?.kind;
+  if (entries.length !== rows.length || entries.some(entry => entry.kind !== kind)) return;
+  const routeTitle = kind === "level" ? equipmentRouteTitle(previous) : undefined;
+  if (routeTitle) routeTitle.children = [text(locale === "es" ? "Progresión de equipo" : "Equipment Progression")];
+
+  list.properties.className = ["wiki-aligned-list", `wiki-${kind}-list`];
+  list.properties.role = "list";
+  for (const { row, index, label } of entries) {
+    const details = row.children.filter((_, position) => position !== index);
+    const links = details.filter((node): node is Element => node.type === "element" && node.tagName === "a");
+    if (routeTitle) {
+      for (const link of links) {
+        const name = equipmentRouteNames[String(link.properties.href)]?.[locale];
+        const labels = textNodes(link).filter(part => part.value.trim());
+        if (name && labels.length === 1) labels[0].value = name;
+      }
+    }
+    const alternatives = kind === "level" && links.length > 1 && details.every(node =>
+      node.type === "element" ? node.tagName === "a" : node.type === "text" && /^\s*(?:\/\s*)?$/u.test(node.value));
+    row.children = [
+      element("span", { className: ["wiki-list-label"] }, [text(label)]),
+      element("div", { className: ["wiki-list-content", ...(alternatives ? ["wiki-list-options"] : [])] }, alternatives ? links : details),
+    ];
+  }
 }
 
 function normalizeSpritePanels(node: Element, group: string, mount: string) {
@@ -205,8 +284,11 @@ export function layoutWikiContent(options: Options) {
     let spriteGroup = 0;
 
     function inspect(parent: Root | Element, insideTable = false, attackSpeed = false) {
+      let previous: Element | undefined;
       for (const node of parent.children) {
         if (node.type !== "element") continue;
+        if (node.tagName === "ul") alignArticleList(node, options.locale, previous);
+        previous = node;
         if (node.tagName === "table") {
           const boxed = offsets.has(tableOffset++);
           if (!insideTable) tables.push({ parent, table: node, boxed });

@@ -3,6 +3,7 @@ import test from "node:test";
 import type { Element, ElementContent, Root } from "hast";
 import { getEntry, getTranslation } from "../src/lib/catalog.ts";
 import { getInfoboxes, getRevisionDate } from "../src/lib/article-revisions.ts";
+import type { ReadingLocale } from "../src/lib/locales.ts";
 import { layoutWikiContent } from "../src/lib/wiki-content.ts";
 
 const txt = (value: string): ElementContent => ({ type: "text", value });
@@ -17,9 +18,9 @@ function visit(root: Element | Root): Element[] {
   return root.children.flatMap(child => child.type === "element" ? [child, ...visit(child)] : []);
 }
 
-function arrange(tree: Root, infoboxes: number[] = [0]) {
+function arrange(tree: Root, infoboxes: number[] = [0], locale: ReadingLocale = "es") {
   layoutWikiContent({
-    locale: "es", infoboxes, index: "En esta página", start: "Inicio",
+    locale, infoboxes, index: "En esta página", start: "Inicio",
     details: "Ficha", overview: "Información", mount: "Montura",
   })(tree);
   return visit(tree);
@@ -91,4 +92,44 @@ test("linked objects reuse adjacent icons without duplicating them", () => {
   arrange(tree, []);
   assert.equal(visit(potion).length, 0);
   assert.equal(visit(item).filter(node => node.tagName === "img").length, 1);
+});
+
+test("equipment routes align normalized ranges and preserve each alternative link", () => {
+  const eden = link("/wiki/111", "Equipment of Eden");
+  const honor = link("/wiki/9090", "Equipment of Honor");
+  const boots = link("/wiki/9684#Itens_Temporais", "The temporary boats");
+  const title = el("b", [txt("Basic Routes of Equipment:")]);
+  const first = el("li", [txt("[Number 1 to 100] "), eden]);
+  const second = el("li", [txt("[Number of 100 ~ 150] "), honor, txt(" / "), boots]);
+  const route = el("ul", [first, second]);
+  arrange({ type: "root", children: [el("p", [title]), route] }, [], "en");
+
+  assert.deepEqual(route.properties.className, ["wiki-aligned-list", "wiki-level-list"]);
+  assert.deepEqual(title.children, [txt("Equipment Progression")]);
+  assert.deepEqual(first.children, [
+    el("span", [txt("Lv. 1–100")], { className: ["wiki-list-label"] }),
+    el("div", [eden], { className: ["wiki-list-content"] }),
+  ]);
+  assert.deepEqual(second.children[0], el("span", [txt("Lv. 100–150")], { className: ["wiki-list-label"] }));
+  assert.deepEqual(second.children[1], el("div", [honor, boots], { className: ["wiki-list-content", "wiki-list-options"] }));
+  assert.deepEqual(boots.children, [txt("Temporal Boots")]);
+  assert.equal(boots.properties.href, "/wiki/9684#Itens_Temporais");
+});
+
+test("aligned quantity lists keep icons and nested details and leave mixed prose intact", () => {
+  const icon = el("img", [], { src: "https://static.divine-pride.net/images/items/item/501.png" });
+  const potion = link("https://www.divine-pride.net/database/item/501/", "Poción Roja");
+  const note = el("ul", [el("li", [txt("Recompensa diaria")])]);
+  const first = el("li", [icon, txt("10x "), potion, note]);
+  const list = el("ul", [first, el("li", [txt("5.000 "), link("/wiki/1831", "EXP")])]);
+  const prose = el("ul", [el("li", [txt("2 "), link("/wiki/66", "atributos")]), el("li", [txt("Otros efectos")])]);
+  arrange({ type: "root", children: [list, prose] }, []);
+
+  assert.deepEqual(list.properties.className, ["wiki-aligned-list", "wiki-quantity-list"]);
+  assert.deepEqual(first.children, [
+    el("span", [txt("10×")], { className: ["wiki-list-label"] }),
+    el("div", [icon, potion, note], { className: ["wiki-list-content"] }),
+  ]);
+  assert.equal(prose.properties.className, undefined);
+  assert.deepEqual(prose.children[0], el("li", [txt("2 "), link("/wiki/66", "atributos")]));
 });
