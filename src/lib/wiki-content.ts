@@ -224,7 +224,7 @@ function onlyRows(table: Element) {
 
 const tableFrame = (table: Element) => element("div", { className: ["table-scroll"], tabIndex: 0 }, [table]);
 
-function splitBonusPool(table: Element) {
+function splitBonusPool(table: Element, locale: ReadingLocale) {
   const [head, category, ...rows] = onlyRows(table);
   if (!head || !category || rows.length < 12) return;
   const [itemHeader, bonus, chance, extra] = allElements(head);
@@ -237,8 +237,11 @@ function splitBonusPool(table: Element) {
       })) return;
 
   const middle = Math.ceil(rows.length / 2);
-  const parts = [rows.slice(0, middle), rows.slice(middle)].map(part => tableFrame(element("table", {}, [
-    element("thead", {}, [element("tr", {}, [bonus, chance])]),
+  const continued = locale === "es" ? "Continuación" : "Continued";
+  const bonusLabel = textNodes(bonus).map(part => part.value).join("").trim();
+  const continuation = element("th", { scope: "col", ariaLabel: `${bonusLabel} (${continued.toLowerCase()})` }, [text(continued)]);
+  const parts = [rows.slice(0, middle), rows.slice(middle)].map((part, index) => tableFrame(element("table", {}, [
+    element("thead", {}, [element("tr", {}, [index === 0 ? bonus : continuation, chance])]),
     element("tbody", {}, part),
   ])));
   return element("div", { className: ["wiki-bonus-pool"], id: table.properties.id }, [
@@ -263,7 +266,7 @@ function collapsedItemTable(table: Element, locale: ReadingLocale) {
     text(locale === "es" ? "Ficha del objeto" : "Item details"),
   ]);
   const blocks = content.children.map(block => block.type === "element" && block.tagName === "table"
-    ? splitBonusPool(block) ?? tableFrame(block) : block);
+    ? splitBonusPool(block, locale) ?? tableFrame(block) : block);
   return element("details", { className: ["wiki-item-panel"], id: table.properties.id }, [
     element("summary", { id: label.properties.id }, [
       element("span", { className: ["wiki-item-panel-title"] }, [...childrenOf(label, "img"), text(title)]),
