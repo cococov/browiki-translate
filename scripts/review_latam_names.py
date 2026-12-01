@@ -1,7 +1,8 @@
-"""Apply verified LATAM names to article titles and matching source labels."""
+"""Apply verified LATAM names and editorial corrections to matching source text."""
 import argparse
 import json
 import re
+import tomllib
 from pathlib import Path
 
 from lxml import html
@@ -83,14 +84,39 @@ def review(entry, original, translated, names, aliases, phrases):
     return changes
 
 
+def editorial_edits():
+    with (PROJECT / "data/latam-prose.toml").open("rb") as file:
+        categories = tomllib.load(file)
+    return {
+        int(page_id): {**category["shared"], **edits}
+        for category in categories.values()
+        for page_id, edits in category.items()
+        if page_id != "shared"
+    }
+
+
+def prose_description(original, translated, corrections, fallback):
+    keys = {normalize(source).casefold() for source in corrections}
+    for source, localized in zip(original.xpath(".//p[not(ancestor::table)]"),
+                                 translated.xpath(".//p[not(ancestor::table)]"), strict=True):
+        if not any(normalize(fragment).casefold() in keys for fragment in source.xpath(".//text()")):
+            continue
+        description = normalize(localized.text_content())
+        if description and len(description) <= 180:
+            return description
+    return fallback
+
+
 def main():
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument("source", type=Path)
     cli.add_argument("output", type=Path)
+    cli.add_argument("--prose", action="store_true", help="Only apply the editorial pass to selected articles")
     args = cli.parse_args()
 
     names, aliases = canonical_names()
     phrases = read(PROJECT / "data/latam-phrases.json")
+    editorial = editorial_edits()
     revisions = read(PROJECT / "data/translations.json")
     changed = dict.fromkeys(LANGUAGES, 0)
     labels = dict.fromkeys(LANGUAGES, 0)
@@ -99,7 +125,8 @@ def main():
 
     for entry in revisions:
         page_id, locale = entry["id"], entry["locale"]
-        if page_id not in ARTICLES or (page_id not in GUIDES and page_id not in names):
+        selected = page_id in editorial or (not args.prose and (page_id in GUIDES or page_id in names))
+        if page_id not in ARTICLES or not selected:
             continue
         if not entry.get("automatic") or not entry.get("htmlFile"):
             continue
@@ -108,10 +135,14 @@ def main():
             raise ValueError(f"Source revision differs for {locale}/{page_id}")
         original = html.fromstring(html.tostring(prepare(source), encoding="unicode"))
         translated = html.fromstring((PROJECT / "data/article-bodies" / entry["htmlFile"]).read_text())
-        applied = review(entry, original, translated, names, aliases, phrases)
+        key = str(page_id)
+        edits = {**phrases, key: {**phrases.get(key, {}), **editorial.get(page_id, {})}}
+        applied = review(entry, original, translated, names, aliases, edits)
 
         title = names.get(page_id, {}).get(locale, entry["title"])
         description = GUIDES[page_id][LANGUAGES.index(locale)] if page_id in GUIDES else entry["description"]
+        if page_id in editorial:
+            description = prose_description(original, translated, editorial[page_id], description)
         if not applied and title == entry["title"] and description == entry["description"]:
             continue
         updated = {key: value for key, value in entry.items() if key != "htmlFile"}
@@ -121,7 +152,7 @@ def main():
         labels[locale] += len(applied)
 
     for locale in LANGUAGES:
-        print(f"{locale}: {changed[locale]} editions updated, {labels[locale]} article/term pairs corrected")
+        print(f"{locale}: {changed[locale]} editions updated, {labels[locale]} distinct text fragments corrected")
 
 
 if __name__ == "__main__":

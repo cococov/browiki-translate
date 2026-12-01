@@ -39,3 +39,25 @@ test("the guides use LATAM class names and distinguish casting terminology from 
   assert.match(body(89, "es"), /Arena Nocturna de Geffen/);
   assert.match(body(89, "en"), /Geffen Night Arena/);
 });
+
+test("edited class prose is also used in the localized article description", () => {
+  const mage = [
+    ["es", "Los Magos empuñan báculos"],
+    ["en", "Mages wield staves"],
+  ] as const;
+
+  for (const [locale, phrase] of mage) {
+    assert.ok(body(1767, locale).includes(phrase));
+    assert.ok(getTranslation(1767, locale)?.description.startsWith(phrase));
+  }
+});
+
+test("edited skill and instance prose preserves mechanics, commands and boss names", () => {
+  assert.match(body(394, "en"), /Fires 2 arrows in 1 attack\./);
+  assert.match(body(394, "es"), /consume una sola flecha/);
+  assert.match(body(977, "en"), />\/call<\/a>/);
+  assert.match(body(977, "es"), />\/call<\/a>/);
+  assert.match(body(8372, "es"), /Cuando los 2 dispositivos estén activos/);
+  assert.match(body(8372, "es"), /la primera opción siempre es roja y la segunda, azul/);
+  assert.match(body(8372, "en").replace(/<[^>]+>/g, ""), /Battle Mode \(fight Cutie\)/);
+});

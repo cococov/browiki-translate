@@ -4000,18 +4000,18 @@
     "locale": "en",
     "sourceRevision": 50051,
     "title": "Heal",
-    "description": "Cause of magical property damage The Sacred Monsters of Property The Curse.",
+    "description": "Restores HP to characters.",
     "automatic": true,
-    "htmlFile": "en/310-78d9346270908353a9ff.html"
+    "htmlFile": "en/310-75f80a0895e03bf26e3f.html"
   },
   {
     "id": 310,
     "locale": "es",
     "sourceRevision": 50051,
     "title": "Curar",
-    "description": "Causa de daño mágico de propiedad Sagrado En monstruos de propiedad maldición.",
+    "description": "Recupera HP de los personajes.",
     "automatic": true,
-    "htmlFile": "es/310-d2f6498b67517ede8be2.html"
+    "htmlFile": "es/310-f789c3598852b5a2173d.html"
   },
   {
     "id": 311,
@@ -5404,18 +5404,18 @@
     "locale": "en",
     "sourceRevision": 50446,
     "title": "Sword Mastery",
-    "description": "Increases the ATK With a hand and a hand sword.",
+    "description": "Increases ATK when wielding a one-handed sword or dagger.",
     "automatic": true,
-    "htmlFile": "en/391-412ef285bdba0e390966.html"
+    "htmlFile": "en/391-19f29d732f20a388fd35.html"
   },
   {
     "id": 391,
     "locale": "es",
     "sourceRevision": 50446,
     "title": "Maestría de Espada",
-    "description": "Aumenta el ATQ con espadas de una mano y adagas.",
+    "description": "Aumenta el ATQ al empuñar una espada de una mano o una daga.",
     "automatic": true,
-    "htmlFile": "es/391-f5bbef84804adc16c8f9.html"
+    "htmlFile": "es/391-c9574cac27038bfd77a8.html"
   },
   {
     "id": 392,
@@ -5458,18 +5458,18 @@
     "locale": "en",
     "sourceRevision": 50364,
     "title": "Double Strafe",
-    "description": "Causes physical damage at a distance and consuming only one flame.",
+    "description": "Fires 2 arrows in 1 attack.",
     "automatic": true,
-    "htmlFile": "en/394-e8428ee8ddf68560c2d9.html"
+    "htmlFile": "en/394-d1a38cbd6ef65f21e184.html"
   },
   {
     "id": 394,
     "locale": "es",
     "sourceRevision": 50364,
     "title": "Disparo Doble",
-    "description": "Causa daño físico a distancia y consumindo sólo una flecha.",
+    "description": "Dispara 2 flechas en 1 ataque.",
     "automatic": true,
-    "htmlFile": "es/394-5fd97d04f1ddb595c9a5.html"
+    "htmlFile": "es/394-36c1700ba0b4c518e4fe.html"
   },
   {
     "id": 395,
@@ -13072,18 +13072,18 @@
     "locale": "en",
     "sourceRevision": 46366,
     "title": "Bash",
-    "description": "It touches the opponent with a single physical body-to-body blow.",
+    "description": "Strikes one enemy with a single melee physical attack.",
     "automatic": true,
-    "htmlFile": "en/849-c29227cb03584340b5e1.html"
+    "htmlFile": "en/849-149f4ecf05df69720966.html"
   },
   {
     "id": 849,
     "locale": "es",
     "sourceRevision": 46366,
     "title": "Golpe Fulminante",
-    "description": "Atinge al oponente con un solo golpe físico cuerpo a cuerpo.",
+    "description": "Golpea a un enemigo con un solo ataque físico cuerpo a cuerpo.",
     "automatic": true,
-    "htmlFile": "es/849-c8328516f6e09c4e7dbe.html"
+    "htmlFile": "es/849-55f872c2d57c7d20ab88.html"
   },
   {
     "id": 850,
@@ -13324,18 +13324,18 @@
     "locale": "en",
     "sourceRevision": 46576,
     "title": "Steal",
-    "description": "Chance do furto = {Chance de Drop do item × [DES do personagem + (chance da hab.) − (DES do monstro + 10)]}%",
+    "description": "Attempts to steal items from monsters.",
     "automatic": true,
-    "htmlFile": "en/863-1f847b84458a664e4acb.html"
+    "htmlFile": "en/863-da3e32ed8847817a2d06.html"
   },
   {
     "id": 863,
     "locale": "es",
     "sourceRevision": 46576,
     "title": "Robar",
-    "description": "Chance do furto = {Chance de Drop do item × [DES do personagem + (chance da hab.) − (DES do monstro + 10)]}%",
+    "description": "Intenta robar objetos de los monstruos.",
     "automatic": true,
-    "htmlFile": "es/863-5d4b59f9f8789d430b8c.html"
+    "htmlFile": "es/863-f0dec6eddc59018b5f12.html"
   },
   {
     "id": 864,
@@ -13486,18 +13486,18 @@
     "locale": "en",
     "sourceRevision": 50323,
     "title": "Fire Bolt",
-    "description": "Attack a opponent with fireplots coming from heaven.",
+    "description": "Drops fire bolts from the sky onto an enemy.",
     "automatic": true,
-    "htmlFile": "en/872-1664edb57466a1231456.html"
+    "htmlFile": "en/872-3faa04113cadc26c8b7d.html"
   },
   {
     "id": 872,
     "locale": "es",
     "sourceRevision": 50323,
     "title": "Lanzas de Fuego",
-    "description": "Ataca a un oponente con tiros de fuego que vienen del cielo.",
+    "description": "Hace caer lanzas de fuego del cielo sobre un enemigo.",
     "automatic": true,
-    "htmlFile": "es/872-2f435af5dca878c9c5fe.html"
+    "htmlFile": "es/872-b2e71298396b0d5fdfe0.html"
   },
   {
     "id": 873,
@@ -15214,18 +15214,18 @@
     "locale": "en",
     "sourceRevision": 24392,
     "title": "Urgent Call",
-    "description": "Regeneration by Nv 1 Guardian Research by Nv 1",
+    "description": "Teleports all living, online members of the guild to the leader’s side.",
     "automatic": true,
-    "htmlFile": "en/977-cbfb1cc9935bca2a07b4.html"
+    "htmlFile": "en/977-512bcf2af338de17b0f6.html"
   },
   {
     "id": 977,
     "locale": "es",
     "sourceRevision": 24392,
     "title": "Llamada Urgente",
-    "description": "Regeneración Nv 1 Investigación de Guardianes Nv 1",
+    "description": "Teletransporta a todos los miembros vivos y conectados del clan junto al líder.",
     "automatic": true,
-    "htmlFile": "es/977-a3892fc374d0f62b9e1e.html"
+    "htmlFile": "es/977-54dd008631a256829188.html"
   },
   {
     "id": 978,
@@ -15430,18 +15430,18 @@
     "locale": "en",
     "sourceRevision": 36054,
     "title": "Swordman",
-    "description": "Swords can use the best arms of Rune-Midgard, which combined with their high strength and ability to quickly heal, make them ahead of attack in any type of fight.",
+    "description": "Swordmen can wear some of Rune-Midgard’s best armor. Their toughness and fast recovery help them hold the front line.",
     "automatic": true,
-    "htmlFile": "en/1743-b000964d45aada3b7c35.html"
+    "htmlFile": "en/1743-ad96a14146489fd9df3d.html"
   },
   {
     "id": 1743,
     "locale": "es",
     "sourceRevision": 36054,
     "title": "Espadachín",
-    "description": "Los espadachines pueden usar las mejores armaduras de Rune-Midgard, que combinadas con su alta fuerza y capacidad de curarse rápidamente, los hacen frente al ataque en…",
+    "description": "Los Espadachines pueden usar algunas de las mejores armaduras de Rune-Midgard. Su resistencia y su rápida recuperación les permiten combatir en primera línea.",
     "automatic": true,
-    "htmlFile": "es/1743-d1e6d4121f17ab19118b.html"
+    "htmlFile": "es/1743-7b904aa12697bd6a034a.html"
   },
   {
     "id": 1744,
@@ -15538,18 +15538,18 @@
     "locale": "en",
     "sourceRevision": 36055,
     "title": "Thief",
-    "description": "The cattle are highlighted by the uneven agility.",
+    "description": "Thieves are exceptionally agile.",
     "automatic": true,
-    "htmlFile": "en/1749-9f1bd53a25838ef3e27f.html"
+    "htmlFile": "en/1749-1a3b32c89286dd27ed91.html"
   },
   {
     "id": 1749,
     "locale": "es",
     "sourceRevision": 36055,
     "title": "Ladrón",
-    "description": "Los gatos se destacan por la agilidad sin igual.",
+    "description": "Los Ladrones destacan por su agilidad.",
     "automatic": true,
-    "htmlFile": "es/1749-c2e24e0de3fbf0a9bba5.html"
+    "htmlFile": "es/1749-4a2433eaae422b78328d.html"
   },
   {
     "id": 1750,
@@ -15682,18 +15682,18 @@
     "locale": "en",
     "sourceRevision": 42126,
     "title": "Archer",
-    "description": "Archer are skilled shooters, highlighting themselves by the enormous precision and speed with the arc and shell.",
+    "description": "Archers are quick, accurate marksmen who specialize in bows and arrows.",
     "automatic": true,
-    "htmlFile": "en/1757-f219d7ead68e06446999.html"
+    "htmlFile": "en/1757-a62823975094de465cdd.html"
   },
   {
     "id": 1757,
     "locale": "es",
     "sourceRevision": 42126,
     "title": "Arquero",
-    "description": "Arqueiros son los tiradores de talento, destacándose por la enorme precisión y velocidad con el arco y la flecha.",
+    "description": "Los Arqueros se especializan en el arco y la flecha. Destacan por su rapidez y precisión.",
     "automatic": true,
-    "htmlFile": "es/1757-2639fcc8c47a15666de2.html"
+    "htmlFile": "es/1757-3b349eb96997f6e1169a.html"
   },
   {
     "id": 1758,
@@ -15862,18 +15862,18 @@
     "locale": "en",
     "sourceRevision": 42168,
     "title": "Mage",
-    "description": "Wizards use cats to amplify their arcanic powers, which combined with an extensive knowledge of the forming elements of our world, are able to do devastating destruction in…",
+    "description": "Mages wield staves to amplify their magic. Their command of the elements lets them deal heavy damage in seconds.",
     "automatic": true,
-    "htmlFile": "en/1767-c5faa9c7b1a343b53ada.html"
+    "htmlFile": "en/1767-2c3477a60e78e3795713.html"
   },
   {
     "id": 1767,
     "locale": "es",
     "sourceRevision": 42168,
     "title": "Mago",
-    "description": "Los magos usan cajados para ampliar sus poderes arcanos, que combinados con un amplio conocimiento de los elementos formadores de nuestro mundo, son capaces de hacer…",
+    "description": "Los Magos empuñan báculos para potenciar su magia. Su dominio de los elementos les permite infligir mucho daño en pocos segundos.",
     "automatic": true,
-    "htmlFile": "es/1767-c9ecad58652d17bfa83c.html"
+    "htmlFile": "es/1767-7d0310dd55e8e5fb93b8.html"
   },
   {
     "id": 1768,
@@ -15988,36 +15988,36 @@
     "locale": "en",
     "sourceRevision": 42144,
     "title": "Merchant",
-    "description": "They have unique trading skills and are good in it.",
+    "description": "Merchants are more at home trading than fighting.",
     "automatic": true,
-    "htmlFile": "en/1774-eb76074e99ccc9dab6cd.html"
+    "htmlFile": "en/1774-97a50448615e373c25a3.html"
   },
   {
     "id": 1774,
     "locale": "es",
     "sourceRevision": 42144,
     "title": "Comerciante",
-    "description": "Los mercadores no tienen mucha aptitud para las batallas.",
+    "description": "Los Comerciantes se desenvuelven mejor en el comercio que en el combate.",
     "automatic": true,
-    "htmlFile": "es/1774-6383839ded87ef91f8aa.html"
+    "htmlFile": "es/1774-29cd64edff8431545aea.html"
   },
   {
     "id": 1775,
     "locale": "en",
     "sourceRevision": 42131,
     "title": "Acolyte",
-    "description": "The worshipers are blessed with the power of healing.",
+    "description": "Acolytes have the power to heal.",
     "automatic": true,
-    "htmlFile": "en/1775-b7dfaa9afd82494f8b94.html"
+    "htmlFile": "en/1775-78c1b333ee99ce51322b.html"
   },
   {
     "id": 1775,
     "locale": "es",
     "sourceRevision": 42131,
     "title": "Acólito",
-    "description": "Los novices son benditos con el poder de curar.",
+    "description": "Los Acólitos tienen el poder de curar.",
     "automatic": true,
-    "htmlFile": "es/1775-b0287883ac36f9ea9398.html"
+    "htmlFile": "es/1775-b11e02f0a56d64da3b10.html"
   },
   {
     "id": 1776,
@@ -16330,18 +16330,18 @@
     "locale": "en",
     "sourceRevision": 34184,
     "title": "Novice",
-    "description": "Learning does not have any kind of specialty, in addition to the determination to become better and stronger.",
+    "description": "Novices have no specialty yet. Their goal is to grow stronger and find a job that suits them.",
     "automatic": true,
-    "htmlFile": "en/1794-9fd55aa512b74055541a.html"
+    "htmlFile": "en/1794-4569c1b27f44ae3fa6c0.html"
   },
   {
     "id": 1794,
     "locale": "es",
     "sourceRevision": 34184,
     "title": "Principiante",
-    "description": "Los aprendizes no poseen ningún tipo de especialidad, además de la determinación de convertirse en mejores y más fuertes.",
+    "description": "Los Principiantes aún no tienen una especialidad. Su objetivo es fortalecerse y encontrar la clase que más les acomode.",
     "automatic": true,
-    "htmlFile": "es/1794-3536a4cd3120227f6ebb.html"
+    "htmlFile": "es/1794-83638e2e8cda8031c974.html"
   },
   {
     "id": 1795,
@@ -20308,18 +20308,18 @@
     "locale": "en",
     "sourceRevision": 46365,
     "title": "Basic Skill",
-    "description": "",
+    "description": "Unlocks basic interface actions as you level it up.",
     "automatic": true,
-    "htmlFile": "en/2568-0bb609e54f34b3a564ae.html"
+    "htmlFile": "en/2568-289c6a9fef9defc78bb2.html"
   },
   {
     "id": 2568,
     "locale": "es",
     "sourceRevision": 46365,
     "title": "Habilidad Básica",
-    "description": "Desbloquea los controles básicos de la interfaz.",
+    "description": "Desbloquea acciones básicas de la interfaz a medida que subes la habilidad de nivel.",
     "automatic": true,
-    "htmlFile": "es/2568-55d60f52315bac6b29cf.html"
+    "htmlFile": "es/2568-9f5b43bc36cf00474679.html"
   },
   {
     "id": 2569,
@@ -21156,7 +21156,7 @@
     "title": "Sara's Memory",
     "description": "",
     "automatic": true,
-    "htmlFile": "en/6359-7024ae15149351c95811.html"
+    "htmlFile": "en/6359-92ba59ea8e640b001141.html"
   },
   {
     "id": 6359,
@@ -21165,7 +21165,7 @@
     "title": "Memorias de Sarah",
     "description": "",
     "automatic": true,
-    "htmlFile": "es/6359-a8ffb3d4fb8b8ca968f2.html"
+    "htmlFile": "es/6359-01560a7b977adf5c5623.html"
   },
   {
     "id": 6360,
@@ -21300,7 +21300,7 @@
     "title": "Last Room",
     "description": "",
     "automatic": true,
-    "htmlFile": "en/6503-716170388499ef349a8d.html"
+    "htmlFile": "en/6503-75e260fb388199d32957.html"
   },
   {
     "id": 6503,
@@ -21309,7 +21309,7 @@
     "title": "Sala Final",
     "description": "",
     "automatic": true,
-    "htmlFile": "es/6503-1743183772c8de467bcc.html"
+    "htmlFile": "es/6503-1dced7125f4414360f38.html"
   },
   {
     "id": 6504,
@@ -23874,7 +23874,7 @@
     "title": "Poring Village",
     "description": "",
     "automatic": true,
-    "htmlFile": "en/7890-b7e15bfb737cd8b7114b.html"
+    "htmlFile": "en/7890-b05b0fba0ff5d54c437b.html"
   },
   {
     "id": 7890,
@@ -23883,7 +23883,7 @@
     "title": "Aldea de los Porings",
     "description": "",
     "automatic": true,
-    "htmlFile": "es/7890-57838fdc633c5da414d1.html"
+    "htmlFile": "es/7890-6604de2ec81bbb6faf37.html"
   },
   {
     "id": 7891,
@@ -24252,7 +24252,7 @@
     "title": "Military Base",
     "description": "",
     "automatic": true,
-    "htmlFile": "en/8371-fbc776106883a8051494.html"
+    "htmlFile": "en/8371-ed8086eb88ba005b3ee8.html"
   },
   {
     "id": 8371,
@@ -24261,7 +24261,7 @@
     "title": "Base Militar",
     "description": "",
     "automatic": true,
-    "htmlFile": "es/8371-16876f7a1566b4c3d9ef.html"
+    "htmlFile": "es/8371-4f2fec8c84c4d29c1864.html"
   },
   {
     "id": 8372,
@@ -24270,7 +24270,7 @@
     "title": "Werner Laboratory",
     "description": "",
     "automatic": true,
-    "htmlFile": "en/8372-2397de09ef74cff0251c.html"
+    "htmlFile": "en/8372-f889631f15756829be2d.html"
   },
   {
     "id": 8372,
@@ -24279,7 +24279,7 @@
     "title": "Laboratorio Werner",
     "description": "",
     "automatic": true,
-    "htmlFile": "es/8372-6a158bf99dc8f875e187.html"
+    "htmlFile": "es/8372-2a329c86574cb18d1a47.html"
   },
   {
     "id": 8380,
@@ -27654,7 +27654,7 @@
     "title": "Hey, Sweetie!",
     "description": "",
     "automatic": true,
-    "htmlFile": "en/10105-354e4c3ae5ab4e555956.html"
+    "htmlFile": "en/10105-cba1abb444bd5745a746.html"
   },
   {
     "id": 10105,
@@ -27663,7 +27663,7 @@
     "title": "Duelo con Sweety",
     "description": "",
     "automatic": true,
-    "htmlFile": "es/10105-55afd76903c56f1688d9.html"
+    "htmlFile": "es/10105-2e6a8750263ec88af228.html"
   },
   {
     "id": 10106,
@@ -27958,36 +27958,36 @@
     "locale": "en",
     "sourceRevision": 48840,
     "title": "Shadow Cross",
-    "description": "Heading the art of murder and smiling fighting to a patamar of true mastery, the Executors represent the foam of furtivity and lethal precision.",
+    "description": "Shadow Crosses master stealth and striking with deadly precision.",
     "automatic": true,
-    "htmlFile": "en/10300-8f62465a2d9f6c4c7273.html"
+    "htmlFile": "en/10300-28bafb8df685048beb15.html"
   },
   {
     "id": 10300,
     "locale": "es",
     "sourceRevision": 48840,
     "title": "Ejecutor",
-    "description": "Alzando el arte del asesinato y del combate sorridente a un patamar de verdadera maestria, los Ejecutores representan el apogeo de la furtividad y de la precisión letal.",
+    "description": "Los Ejecutores dominan el sigilo y los ataques de precisión letal.",
     "automatic": true,
-    "htmlFile": "es/10300-d20c0f37d8b6ac3dac8b.html"
+    "htmlFile": "es/10300-97f47291376ddfdd889d.html"
   },
   {
     "id": 10305,
     "locale": "en",
     "sourceRevision": 51763,
     "title": "Windhawk",
-    "description": "After heightening their survival tactics, these forest masters become able to channel the power of the winds in their shots, becoming archaears of a supernatural precision.",
+    "description": "Windhawks channel the wind into their shots, giving them extraordinary accuracy with a bow.",
     "automatic": true,
-    "htmlFile": "en/10305-857df32ecac527401ecb.html"
+    "htmlFile": "en/10305-7454329c263a1f6e576e.html"
   },
   {
     "id": 10305,
     "locale": "es",
     "sourceRevision": 51763,
     "title": "Cazavientos",
-    "description": "Después de elevar sus tácticas de supervivencia, estos maestros de los bosques se vuelven capaces de canalizar el poder del viento en sus disparos, convirtiéndose en arqueiros…",
+    "description": "Los Cazavientos canalizan el viento en sus disparos y consiguen una precisión extraordinaria con el arco.",
     "automatic": true,
-    "htmlFile": "es/10305-e87aa6cd8b2e52ebe6be.html"
+    "htmlFile": "es/10305-cf0c5645b60cdfe943e4.html"
   },
   {
     "id": 10308,
@@ -28066,18 +28066,18 @@
     "locale": "en",
     "sourceRevision": 52100,
     "title": "Dragon Knight",
-    "description": "The direct heirs of the The runnersThe Dragon Knights take power to a new patamar.",
+    "description": "As direct successors to the Rune Knights, Dragon Knights command even greater power.",
     "automatic": true,
-    "htmlFile": "en/10318-c647fc5a2a34c3bc07d2.html"
+    "htmlFile": "en/10318-7db969ac167683a3ce15.html"
   },
   {
     "id": 10318,
     "locale": "es",
     "sourceRevision": 52100,
     "title": "Caballero Dragón",
-    "description": "Herederos directos de los Caballeros rúnicosLos caballeros dragones llevan el poder a un nuevo patamar.",
+    "description": "Como sucesores de los Caballeros Rúnicos, los Caballeros Dragón alcanzan un poder aún mayor.",
     "automatic": true,
-    "htmlFile": "es/10318-6610786fe138390b166b.html"
+    "htmlFile": "es/10318-82f6ea461f44f22ce471.html"
   },
   {
     "id": 10321,
@@ -34134,7 +34134,7 @@
     "title": "Simulation Battle",
     "description": "",
     "automatic": true,
-    "htmlFile": "en/11853-5801d520ab78d3c45412.html"
+    "htmlFile": "en/11853-8eb3257aae8ff09baf8f.html"
   },
   {
     "id": 11853,
@@ -34143,7 +34143,7 @@
     "title": "Combate de Simulación",
     "description": "",
     "automatic": true,
-    "htmlFile": "es/11853-22680d5af0a559389e8b.html"
+    "htmlFile": "es/11853-4f6ccaf513c90b95dfff.html"
   },
   {
     "id": 11854,

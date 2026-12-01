@@ -39,6 +39,8 @@ La traducción conserva las tablas y los enlaces internos, usa el glosario de RO
 
 La revisión inicial de terminología abarca las guías de Clases, Habilidades e Instancias y las fichas relacionadas con nombres identificados. Los nombres de clases se cotejan con las tablas `pcjobnamegender` del cliente LATAM. Los de instancias se cruzan por ficha de origen con el catálogo del tracker de ROLA Tools y las [notas oficiales de Ragnarök Online LATAM](https://ro.gnjoyamericas.com/es/news/update/16). Para repetir esta revisión sobre la misma revisión de origen, ejecuta `python scripts/review_latam_names.py .cache/browiki-source .cache/latam-review` y luego `pnpm content:import .cache/latam-review`.
 
+La revisión de prosa de las primeras 25 fichas individuales se guarda en `data/latam-prose.toml`. Cada par de correcciones está ordenado en inglés y español y se aplica al fragmento correspondiente de la revisión original. Para regenerar solo estas fichas, ejecuta `python scripts/review_latam_names.py .cache/browiki-source .cache/latam-prose-review --prose` y luego `pnpm content:import .cache/latam-prose-review`.
+
 ### Ediciones revisadas
 
 Para importar una edición revisada, usa un JSON con una entrada por par ID e idioma y ejecuta `pnpm content:import /ruta/ediciones.json`.
