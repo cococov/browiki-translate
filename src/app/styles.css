@@ -293,6 +293,18 @@ h2 { margin: 0; letter-spacing: -.02em; line-height: 1.2; font-size: clamp(1.4re
 .prose .wiki-item-panel-body > .table-scroll > table { width: auto; }
 .wiki-item-panel .table-scroll :is(th, td) { padding: .35em .55em; }
 .wiki-item-panel .table-scroll :is(th, td):last-child { white-space: nowrap; }
+.prose ul:has(> .wiki-next-episode:only-child) { padding-inline-start: 0; }
+.wiki-next-episode { display: flex; flex-wrap: wrap; align-items: baseline; column-gap: .65em; padding: .55em .8em; border-inline-start: 3px solid var(--accent-strong); border-radius: 0 var(--radius) var(--radius) 0; background: var(--panel-2); }
+.wiki-next-episode > span { color: var(--accent-strong); font-size: .82em; font-weight: 720; }
+.wiki-episode-nav { max-width: 58rem; margin-block: 1.2rem; overflow: hidden; border: 1px solid var(--line-strong); border-radius: var(--radius); background: var(--panel); }
+.wiki-episode-nav > img { display: block; width: 100%; height: auto; }
+.prose .wiki-episode-nav > ol { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 6.4rem), 1fr)); margin: 0; padding: 0; list-style: none; }
+.prose .wiki-episode-nav li { display: flex; margin: 0; border-block-start: 1px solid var(--line); border-inline-end: 1px solid var(--line); }
+.wiki-episode-nav li > :is(a, span) { display: flex; flex: 1; flex-direction: column; align-items: start; gap: .12rem; padding: .5rem .6rem; text-decoration: none; line-height: 1.3; }
+.wiki-episode-nav li > a:is(:hover, :focus-visible), .wiki-episode-nav [aria-current="page"] { background: var(--panel-2); color: var(--accent-strong); }
+.wiki-episode-nav li > a:focus-visible { outline-offset: -2px; }
+.wiki-episode-number { color: var(--muted); font-size: .73rem; font-weight: 650; }
+.wiki-episode-title { font-size: .86rem; font-weight: 710; }
 .prose table { width: 100%; border-collapse: collapse; background: var(--panel); font-size: .875rem; line-height: 1.47; font-variant-numeric: tabular-nums; }
 .prose :is(th, td) { text-align: start; vertical-align: middle; padding: 7px 9px; overflow-wrap: normal; }
 .prose th { background: var(--table-header-bg); color: var(--table-header-text); font-weight: 700; }

@@ -224,6 +224,65 @@ function onlyRows(table: Element) {
 
 const tableFrame = (table: Element) => element("div", { className: ["table-scroll"], tabIndex: 0 }, [table]);
 
+const episodeBannerSource = "https://media.browiki.org/0/0a/SagaEpisodios.png";
+const episodeSteps = [
+  { id: 2243, number: "", en: "New World", es: "Nuevo Mundo" },
+  { id: 7229, number: "16.1", en: "Royal Banquet", es: "Banquete Real" },
+  { id: 8380, number: "16.2", en: "Terra Gloria", es: "Terra Gloria" },
+  { id: 8933, number: "17.1", en: "Illusion", es: "Ilusión" },
+  { id: 10054, number: "17.2", en: "The Sage’s Legacy", es: "Legado del Sabio" },
+  { id: 10957, number: "18", en: "The Path of Prayer", es: "El Camino de la Oración" },
+  { id: 11849, number: "19", en: "Issgard", es: "Issgard" },
+];
+
+function episodeBanner(node: Element): Element | undefined {
+  if (node.tagName === "img" && node.properties.src === episodeBannerSource) return node;
+  for (const child of allElements(node)) {
+    const banner = episodeBanner(child);
+    if (banner) return banner;
+  }
+}
+
+function episodeNavigation(table: Element, locale: ReadingLocale) {
+  const [caption] = childrenOf(table, "caption");
+  const banner = caption && episodeBanner(caption);
+  if (!banner) return;
+  const [tbody] = childrenOf(table, "tbody");
+  const steps = tbody && childrenOf(tbody, "tr")[1];
+  if (!steps) return;
+  const links = childrenOf(steps, "td").flatMap(cell => childrenOf(cell, "a"));
+  if (links.length !== episodeSteps.length || links.some(({ properties }, i) =>
+    properties.href && properties.href !== `/wiki/${episodeSteps[i].id}`)) return;
+
+  const start = locale === "es" ? "Inicio" : "Start";
+  return element("nav", {
+    className: ["wiki-episode-nav"], ariaLabel: locale === "es" ? "Episodios" : "Episodes", id: table.properties.id,
+  }, [
+    element("img", { ...banner.properties, alt: "" }),
+    element("ol", {}, episodeSteps.map((step, i) => {
+      const href = links[i].properties.href;
+      return element("li", {}, [element(href ? "a" : "span", href ? { href } : { ariaCurrent: "page" }, [
+        element("span", { className: ["wiki-episode-number"] }, [text(step.number ? `Ep. ${step.number}` : start)]),
+        element("span", { className: ["wiki-episode-title"] }, [text(step[locale])]),
+      ])]);
+    })),
+  ]);
+}
+
+function formatNextEpisode(item: Element) {
+  const [label, other] = allElements(item);
+  if (label?.tagName !== "span" || other || childId(label)) return;
+  if (item.children.some(node => node.type === "text" && node.value.trim())
+      || label.children.some(node => node.type !== "text")) return;
+  const match = /^(Próximo episodio|Next episode): (.+)$/u.exec(textNodes(label).map(node => node.value).join("").trim());
+  if (!match) return;
+  item.properties.className = ["wiki-next-episode"];
+  item.children = [
+    element("span", {}, [text(match[1])]), text(" "),
+    element("strong", {}, [text(match[2])]),
+  ];
+}
+
 function collapsedItemTable(table: Element, locale: ReadingLocale) {
   const [head, body, extra] = onlyRows(table);
   if (!head || !body || extra) return;
@@ -363,6 +422,7 @@ export function layoutWikiContent(options: Options) {
         if (node.type !== "element") continue;
         if (node.tagName === "ul") alignArticleList(node, options.locale, previous);
         if (node.tagName === "ol") formatReferences(node, options.locale);
+        if (!insideTable && node.tagName === "li") formatNextEpisode(node);
         if (!insideTable && !previous && node.tagName === "figure"
             && childrenOf(node, "figcaption").length && allElements(parent)[1]?.tagName === "p") {
           node.properties.className = ["wiki-intro-figure"];
@@ -371,7 +431,9 @@ export function layoutWikiContent(options: Options) {
         if (node.tagName === "table") {
           const offset = tableOffset++;
           const boxed = offsets.has(offset);
-          if (!insideTable) tables.push({ parent, table: node, boxed, collapsed: collapsedTables.has(offset) });
+          const episodes = !boxed ? episodeNavigation(node, options.locale) : undefined;
+          if (episodes) parent.children[parent.children.indexOf(node)] = episodes;
+          else if (!insideTable) tables.push({ parent, table: node, boxed, collapsed: collapsedTables.has(offset) });
           else if (isLabelTable(node)) node.properties.className = ["wiki-label-table"];
           inspect(node, true, attackSpeed || isAttackSpeedTable(node));
           continue;

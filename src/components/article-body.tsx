@@ -12,7 +12,7 @@ import { ArticleAnchors, CopyNavi } from "./article-interactions";
 
 const articleSchema = {
   ...defaultSchema,
-  tagNames: [...(defaultSchema.tagNames ?? []), "article", "figure", "figcaption", "header", "nav", "section"],
+  tagNames: [...(defaultSchema.tagNames ?? []), "article", "caption", "figure", "figcaption", "header", "nav", "section"],
 };
 
 const sanitizeArticle = () => rehypeSanitize(articleSchema);

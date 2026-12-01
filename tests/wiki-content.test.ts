@@ -71,6 +71,27 @@ test("source item panels start closed and keep each bonus pool in one table", ()
   assert.ok(nodes.includes(unmarked));
 });
 
+test("the episode footer pairs its banner with an ordered navigation and highlights the next episode", () => {
+  const ids = [2243, 7229, 8380, 8933, 10054, 10957, 11849];
+  const banner = el("img", [], { src: "https://media.browiki.org/0/0a/SagaEpisodios.png", width: 750, height: 89 });
+  const roadmap = el("table", [
+    el("caption", [el("span", [banner])]),
+    el("tbody", [row(), row(...ids.map(id => cell(id === 11849 ? el("a", [txt("Issgard")]) : link(`/wiki/${id}`, "Episode"))))]),
+  ]);
+  const notice = el("li", [el("span", [txt("Próximo episodio: Episodio 20: El Inmortal")])]);
+  const nodes = arrange({ type: "root", children: [el("ul", [notice]), roadmap] }, []);
+
+  const navigation = nodes.find(node => node.properties.ariaLabel === "Episodios");
+  assert.ok(navigation);
+  assert.equal(visit(navigation).find(node => node.tagName === "img")?.properties.src, banner.properties.src);
+  assert.deepEqual(visit(navigation).filter(node => node.tagName === "a").map(node => node.properties.href),
+    ids.slice(0, -1).map(id => `/wiki/${id}`));
+  assert.ok(visit(navigation).some(node => node.properties.ariaCurrent === "page"));
+  assert.ok(!nodes.includes(roadmap));
+  assert.deepEqual(notice.properties.className, ["wiki-next-episode"]);
+  assert.deepEqual(visit(notice).find(node => node.tagName === "strong")?.children, [txt("Episodio 20: El Inmortal")]);
+});
+
 test("item names come from linked LATAM IDs while illustrative equipment and unknown IDs retain their labels", () => {
   const potion = link("http://www.divine-pride.net/database/item/501/", "Póción Rojiza");
   const unknown = link("http://www.divine-pride.net/database/item/999999999/", "Sin traducción");
