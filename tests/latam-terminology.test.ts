@@ -10,13 +10,17 @@ function body(id: number, locale: ReadingLocale) {
   return readFileSync(new URL(`../data/article-bodies/${file}`, import.meta.url), "utf8");
 }
 
-test("Clanes Reales is used in the Spanish edition and its related guide links", () => {
+test("Royal Clans and Clanes Reales are used in localized editions and guide links", () => {
   assert.equal(getTitle(getEntry(6752)!, "es"), "Clanes Reales");
   assert.match(getTranslation(6752, "es")?.description ?? "", /Clanes Reales/u);
   assert.ok(body(6752, "es").includes("<i>Clanes Reales</i>"));
   for (const id of [97, 96, 60]) {
     assert.ok(body(id, "es").includes('<a href="/wiki/6752">Clanes Reales</a>'));
+    assert.ok(body(id, "en").includes('<a href="/wiki/6752">Royal Clans</a>'));
   }
+  assert.equal(getTitle(getEntry(6752)!, "en"), "Royal Clans");
+  assert.match(getTranslation(6752, "en")?.description ?? "", /players who do not have a clan/u);
+  assert.ok(body(6752, "en").includes('players who do not have a <a href="/wiki/97">clan</a>'));
 });
 
 test("the Maps guide uses the same form of address and keeps its navigation link", () => {

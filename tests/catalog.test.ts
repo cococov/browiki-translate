@@ -41,6 +41,8 @@ test("all locales use the English title in article paths and retain numeric look
   }
   assert.equal(getTitle(getEntry(10939)!, "en"), "Reform");
   assert.equal(getEntryBySegment("reform"), getEntryBySegment("10939"));
+  assert.equal(getEntryBySegment("the-real-clans"), getEntryBySegment("royal-clans"));
+  assert.equal(getEntryBySegment("royal-clans"), getEntry(6752));
   assert.equal(getEntryBySegment("instances"), entry);
   assert.equal(getEntryBySegment("19~11878"), getEntry(11878));
   assert.equal(getEntryBySegment("404-missing"), undefined);
