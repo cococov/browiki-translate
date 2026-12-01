@@ -10,6 +10,17 @@ const itemLink = [
   /^https?:\/\/ro\.gnjoy(?:americas|latam)\.com\/(?:(?:en|es|pt)\/)?intro\/database\/(?:armor|weapon|consumable|card|etc|costume)\/detail\/([1-9]\d*)(?:[/?#]|$)/i,
 ];
 
+// bROWiki uses these items as references for entire weapon families.
+const weaponFamilyLabels: Record<string, readonly string[]> = {
+  23806: ["Ancestral Weapons", "Armas Ancestrales"],
+  100742: ["Awakened Weapons", "Armas Primordiales"],
+  510041: ["Awakened Weapons", "Armas Primordiales"],
+};
+
+export function isWeaponFamilyLink(item: string, label: string) {
+  return weaponFamilyLabels[item]?.includes(label.trim()) ?? false;
+}
+
 export function linkedItemId(href: unknown) {
   if (typeof href === "string") return itemLink.map(pattern => pattern.exec(href)?.[1]).find(Boolean);
 }
@@ -120,7 +131,7 @@ function repairInline(root: Root) {
 
       if (anchor && inCell && /\p{L}/u.test(value)) {
         const id = linkedItemId(anchor.properties.href);
-        if (id && icons.has(Number(id)) && precedingIcon !== id && !rowIcons?.has(id)
+        if (id && !isWeaponFamilyLink(id, value) && icons.has(Number(id)) && precedingIcon !== id && !rowIcons?.has(id)
             && elements(anchor).every(child => child.tagName !== "img")) {
           anchor.children.unshift({
             type: "element", tagName: "img", children: [],

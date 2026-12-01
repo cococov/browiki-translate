@@ -70,6 +70,16 @@ test("random options use distinct local defense labels and exact source values",
   assert.match(body(11589, "en"), /Ignores 30% ~ 60% of boss monsters’ MDEF/);
 });
 
+test("both Awakened-LT weapon bonuses use the client’s localized family name", () => {
+  for (const [locale, family] of [
+    ["en", "Awakened-LT Weapons"],
+    ["es", "Armas Primordiales-LT"],
+  ] as const) {
+    const article = body(6987, locale);
+    assert.equal(article.split(`/database?q=primordial-lt">${family}</a>`).length - 1, 2);
+  }
+});
+
 test("the guides use LATAM class names and distinguish casting terminology from cooldown", () => {
   assert.match(body(64, "es"), /Caballero Dragón/);
   assert.match(body(64, "en"), /Dragon Knight/);

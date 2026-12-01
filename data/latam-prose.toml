@@ -730,6 +730,14 @@
 "Sillado" = ["Sealed", "Sellado"]
 "Selado" = ["Sealed", "Sellado"]
 
+[weapon_families.shared]
+
+[weapon_families.8168]
+"Transforma as Armas Ancestrais em Armas Primordiais." = ["Upgrades Ancestral Weapons to Awakened Weapons.", "Convierte las Armas Ancestrales en Armas Primordiales."]
+
+[weapon_families.10939]
+"Armas Primordiais" = ["Awakened Weapons", "Armas Primordiales"]
+
 [random_options.shared]
 
 [random_options.6987]
@@ -756,6 +764,9 @@
 "Combinação" = ["Combining", "Combinación"]
 "Armas Rubis" = ["Crimson weapons", "Armas Rubí"]
 "Armas Rubi" = ["Crimson weapons", "Armas Rubí"]
+"Armas Ancestrais" = ["Ancestral Weapons", "Armas Ancestrales"]
+"Armas Primordiais" = ["Awakened Weapons", "Armas Primordiales"]
+"Armas Primordiais-LT" = ["Awakened-LT Weapons", "Armas Primordiales-LT"]
 "São adquiridas apenas via" = ["The only source is", "Solo se consiguen como"]
 "drop" = ["drops", "botín"]
 "monstros" = ["monsters", "monstruos"]

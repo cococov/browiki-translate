@@ -86,6 +86,19 @@ test("item names come from linked LATAM IDs while illustrative equipment and unk
   assert.equal(potion.properties.href, "http://www.divine-pride.net/database/item/501/");
 });
 
+test("weapon family labels retain their source icons and individual item links retain their item names", () => {
+  const href = "https://www.divine-pride.net/database/item/100742";
+  const family = link(href, "Armas Primordiales");
+  const box = link(href, "Caja de Armas Primordiais");
+  const icon = el("img", [], { src: "https://static.divine-pride.net/images/items/item/620004.png" });
+  const grid = table(row(cell(icon, family)), row(cell(box)));
+  const nodes = arrange({ type: "root", children: [grid] }, []);
+
+  assert.deepEqual(family.children, [txt("Armas Primordiales")]);
+  assert.ok(nodes.includes(icon));
+  assert.deepEqual(box.children.at(-1), txt("Caja de Armas Primordiales"));
+});
+
 test("published revisions have their own source date and recorded infobox positions", () => {
   const entry = getEntry(10305);
   assert.ok(entry);

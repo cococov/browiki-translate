@@ -172,7 +172,7 @@ def main():
     with (PROJECT / "data/latam-prose.toml").open("rb") as file:
         categories = tomllib.load(file)
     if args.stats:
-        categories = {section: categories[section] for section in ("random_options", "statistics")}
+        categories = {section: categories[section] for section in ("random_options", "statistics", "weapon_families")}
     editorial = editorial_edits(categories)
     skill_phrases = categories.get("skills", {}).get("shared", {})
     revisions = read(PROJECT / "data/translations.json")
