@@ -43,6 +43,8 @@ test("all locales use the English title in article paths and retain numeric look
   assert.equal(getEntryBySegment("reform"), getEntryBySegment("10939"));
   assert.equal(getEntryBySegment("the-real-clans"), getEntryBySegment("royal-clans"));
   assert.equal(getEntryBySegment("royal-clans"), getEntry(6752));
+  assert.equal(getEntryBySegment("the-empire-war"), getEntryBySegment("war-of-emperium"));
+  assert.equal(getEntryBySegment("war-of-emperium"), getEntry(96));
   assert.equal(getEntryBySegment("instances"), entry);
   assert.equal(getEntryBySegment("19~11878"), getEntry(11878));
   assert.equal(getEntryBySegment("404-missing"), undefined);
@@ -86,4 +88,5 @@ test("resolved equipment aliases lead to the relevant localized article section"
   assert.equal(entryPath("es", getEntry(6378)!), "/es/wiki/items#Equipamentos");
   assert.equal(entryPath("en", getEntry(7748)!), "/en/wiki/mortal-wound#Ferimento_Cr%C3%ADtico");
   assert.equal(entryPath("es", getEntry(10745)!), "/es/wiki/talented#Est%C3%A2mina");
+  assert.equal(entryPath("en", getEntry(96)!, "Terceira_Edição"), "/en/wiki/war-of-emperium#Guerra_do_Emperium%3A_Terceira_Edi%C3%A7%C3%A3o");
 });

@@ -6,7 +6,7 @@
     "title": "Ragnarök Online",
     "description": "Ragnarök Online is developed by South Korean company Gravity Corporation and inspired by the Nordic mythology and the comic stories written by Lee Myung-Jin.",
     "automatic": true,
-    "htmlFile": "en/58-bcd943b85daf3f7bd157.html"
+    "htmlFile": "en/58-f839593c4e23e6256220.html"
   },
   {
     "id": 58,
@@ -42,7 +42,7 @@
     "title": "The episodes",
     "description": "Ragnarök Online It is a game that is always receiving new updates, called \"episodes\" that bring news like Map of, Items, Monstersand etc.",
     "automatic": true,
-    "htmlFile": "en/61-cd58045590f81410f299.html"
+    "htmlFile": "en/61-57d0089461eb787e7b7a.html"
   },
   {
     "id": 61,
@@ -60,7 +60,7 @@
     "title": "Glossary",
     "description": "Common abbreviations and terms used by Ragnarok Online players.",
     "automatic": true,
-    "htmlFile": "en/63-2588f1e6f5a07edb0986.html"
+    "htmlFile": "en/63-51bce98a5c8b88c6ffe7.html"
   },
   {
     "id": 63,
@@ -69,7 +69,7 @@
     "title": "Glosario",
     "description": "Términos y abreviaturas que usan los jugadores de Ragnarok Online.",
     "automatic": true,
-    "htmlFile": "es/63-a1d9f6404854cedd2bb2.html"
+    "htmlFile": "es/63-708c8371af0fa5136f82.html"
   },
   {
     "id": 64,
@@ -114,7 +114,7 @@
     "title": "Attributes",
     "description": "It is displayed as \"A + B\" in the The window of attributes of your character, where A is soft MDEF and B is hard MDEF.",
     "automatic": true,
-    "htmlFile": "en/66-6258f1cefa7bc2e2b4c5.html"
+    "htmlFile": "en/66-5af18f034c983e8e23da.html"
   },
   {
     "id": 66,
@@ -366,7 +366,7 @@
     "title": "Quests",
     "description": "Find quests and learn how to complete them to earn rewards.",
     "automatic": true,
-    "htmlFile": "en/87-80630c133d434bb33312.html"
+    "htmlFile": "en/87-f909794968cff886e66f.html"
   },
   {
     "id": 87,
@@ -375,7 +375,7 @@
     "title": "Misiones",
     "description": "Encuentra misiones y consulta cómo completarlas para obtener recompensas.",
     "automatic": true,
-    "htmlFile": "es/87-07e34935d12b653d0882.html"
+    "htmlFile": "es/87-ba3d30953608a695b2cd.html"
   },
   {
     "id": 88,
@@ -510,7 +510,7 @@
     "title": "by PvP",
     "description": "PvP is the abbreviation of Player vs PlayerA setting for duels between characters. Groups and The Clan.",
     "automatic": true,
-    "htmlFile": "en/95-6af086d82fc761db1201.html"
+    "htmlFile": "en/95-839fa867070988c64593.html"
   },
   {
     "id": 95,
@@ -525,19 +525,19 @@
     "id": 96,
     "locale": "en",
     "sourceRevision": 49848,
-    "title": "The Empire War",
-    "description": "The Emperium War is an event of 3 Editions with GvG Activated during a period of 2 The goal is to destroy the Empire from a castle.",
+    "title": "War of Emperium",
+    "description": "War of Emperium (WoE) is an event with 3 editions in which GvG is enabled for 2 hours. The goal is to destroy the Emperium in a castle.",
     "automatic": true,
-    "htmlFile": "en/96-34dccf3e11dd9265c8fb.html"
+    "htmlFile": "en/96-d7a2e14c09e653ea4b01.html"
   },
   {
     "id": 96,
     "locale": "es",
     "sourceRevision": 49848,
     "title": "Guerra del Emperium",
-    "description": "La Guerra del Emperium es un evento de 3 ediciones con GvG durante un período de 2 horas, el objetivo es destruir el Empezón de un castillo.",
+    "description": "La Guerra del Emperium (WoE) es un evento de 3 ediciones en el que GvG se activa durante 2 horas. El objetivo es destruir el Emperium de un castillo.",
     "automatic": true,
-    "htmlFile": "es/96-25c1d156882e056d2044.html"
+    "htmlFile": "es/96-d068bb19a84e9be325ff.html"
   },
   {
     "id": 97,
@@ -546,7 +546,7 @@
     "title": "Guild",
     "description": "Create or join a guild to play with other characters and take part in War of Emperium.",
     "automatic": true,
-    "htmlFile": "en/97-b520d597841503db4cf4.html"
+    "htmlFile": "en/97-daaf2366e8eee1327037.html"
   },
   {
     "id": 97,
@@ -960,7 +960,7 @@
     "title": "Lighthals",
     "description": "Lighthalzen was founded by Lightal Zenit Zerter, the same creator of the Rekenber Corporation, a company that releases funding for researchers to advance in the scientific field.",
     "automatic": true,
-    "htmlFile": "en/130-b85dad9754a217a72510.html"
+    "htmlFile": "en/130-bad601a4ce59e4c7c546.html"
   },
   {
     "id": 130,
@@ -1374,7 +1374,7 @@
     "title": "Land Mine",
     "description": "Install a trap that explodes when it is scattered.",
     "automatic": true,
-    "htmlFile": "en/157-ad76c997bb7646583cb9.html"
+    "htmlFile": "en/157-e37294f992a095677a7f.html"
   },
   {
     "id": 157,
@@ -1392,7 +1392,7 @@
     "title": "Freezing Trap",
     "description": "Install a trap that explodes when it is scattered.",
     "automatic": true,
-    "htmlFile": "en/158-040244b4a1da5992754e.html"
+    "htmlFile": "en/158-2a1ad4301fc7376e269c.html"
   },
   {
     "id": 158,
@@ -1410,7 +1410,7 @@
     "title": "Skid Trap",
     "description": "The enemy is going in the opposite direction of the character.",
     "automatic": true,
-    "htmlFile": "en/159-0ced4ee2f1092890bf9d.html"
+    "htmlFile": "en/159-092310b69f17c01007b5.html"
   },
   {
     "id": 159,
@@ -1428,7 +1428,7 @@
     "title": "Claymore Trap",
     "description": "Places a trap that explodes when stepped on.",
     "automatic": true,
-    "htmlFile": "en/160-6f4aeaac1624ee46d75e.html"
+    "htmlFile": "en/160-1087034534a74900ca57.html"
   },
   {
     "id": 160,
@@ -1446,7 +1446,7 @@
     "title": "Shockwave Trap",
     "description": "Install a trap that drinks SP when it is scattered.",
     "automatic": true,
-    "htmlFile": "en/161-7b36f0275ace6654081d.html"
+    "htmlFile": "en/161-d8ea8cdd4b3704f37950.html"
   },
   {
     "id": 161,
@@ -1464,7 +1464,7 @@
     "title": "Flasher",
     "description": "Install a trap that emits a light when it is scattered.",
     "automatic": true,
-    "htmlFile": "en/162-3b31595cd05919da3ea5.html"
+    "htmlFile": "en/162-ca8fae845ae1d32d4591.html"
   },
   {
     "id": 162,
@@ -1482,7 +1482,7 @@
     "title": "Sandman",
     "description": "Install a trap that grids sand in the eyes when it is scattered.",
     "automatic": true,
-    "htmlFile": "en/163-43cc47648ea9e805c474.html"
+    "htmlFile": "en/163-b8aebb48dabbdf382d35.html"
   },
   {
     "id": 163,
@@ -1590,7 +1590,7 @@
     "title": "Anklesnare",
     "description": "Prepar a trap to immobilize the target that step in it.",
     "automatic": true,
-    "htmlFile": "en/170-6d57975e70799fc630fe.html"
+    "htmlFile": "en/170-3a5ab58cc93bd1a35e57.html"
   },
   {
     "id": 170,
@@ -1608,7 +1608,7 @@
     "title": "Blast Mine",
     "description": "Install a trap that explodes when it is scattered.",
     "automatic": true,
-    "htmlFile": "en/171-9e843dea4c4e9e6658f7.html"
+    "htmlFile": "en/171-1eaeebfd6c2023338f70.html"
   },
   {
     "id": 171,
@@ -1770,7 +1770,7 @@
     "title": "Electric Shock",
     "description": "Next opponents will be immobilized and will have the SP Drinated continuously.",
     "automatic": true,
-    "htmlFile": "en/180-ed518cca6bbb78d1ca51.html"
+    "htmlFile": "en/180-9d8eaab8896fc25883c9.html"
   },
   {
     "id": 180,
@@ -1824,7 +1824,7 @@
     "title": "Ice Trap",
     "description": "Causes physical damage to body equivalent to 100% of the ATK.",
     "automatic": true,
-    "htmlFile": "en/183-ce0620bde75d97b7bd47.html"
+    "htmlFile": "en/183-dbdaa92540401e8adb09.html"
   },
   {
     "id": 183,
@@ -1842,7 +1842,7 @@
     "title": "Fire Trap",
     "description": "Causes physical damage to body equivalent to 100% of the ATK.",
     "automatic": true,
-    "htmlFile": "en/184-064022fab920decdedcf.html"
+    "htmlFile": "en/184-132ed62a583e984f359f.html"
   },
   {
     "id": 184,
@@ -1896,7 +1896,7 @@
     "title": "Cluster Bomb",
     "description": "Cause physical damage body to body property Neutral The area is 7x7 cells.",
     "automatic": true,
-    "htmlFile": "en/187-c13c74160bcd145efaa3.html"
+    "htmlFile": "en/187-bcfeac08aec93a58160c.html"
   },
   {
     "id": 187,
@@ -2220,7 +2220,7 @@
     "title": "Hip Shaker",
     "description": "You have the chance to drain SP The area is 9x9 cells around you.",
     "automatic": true,
-    "htmlFile": "en/205-fef38bb7c6df6a1d9d83.html"
+    "htmlFile": "en/205-4220028712dcd3629c72.html"
   },
   {
     "id": 205,
@@ -2292,7 +2292,7 @@
     "title": "Slow Grace",
     "description": "Reduce the The Attack Speed and the movement of the opponents around you.",
     "automatic": true,
-    "htmlFile": "en/210-1df1dcd65c55c4aaff04.html"
+    "htmlFile": "en/210-76d4dbd33cf5bfb057a4.html"
   },
   {
     "id": 210,
@@ -2400,7 +2400,7 @@
     "title": "Classical Pluck",
     "description": "Opponents in the 9x9 cell area around the user will be prevented from using The skills.",
     "automatic": true,
-    "htmlFile": "en/217-d2b494b7976c62980dfb.html"
+    "htmlFile": "en/217-78d1fba51c874e321b5b.html"
   },
   {
     "id": 217,
@@ -2436,7 +2436,7 @@
     "title": "Down Tempo",
     "description": "Opponents in the 9x9 cell area around the user will have 100% chance of having a DEF and zerada.",
     "automatic": true,
-    "htmlFile": "en/219-1869facd2ec1ee67a284.html"
+    "htmlFile": "en/219-bbd4f46a08657b300b29.html"
   },
   {
     "id": 219,
@@ -2472,7 +2472,7 @@
     "title": "Hermode's Rod",
     "description": "Allies entering the 7x7 cell area will be affected by Magical Immunity.",
     "automatic": true,
-    "htmlFile": "en/221-7b41ee40aa82122cc3a6.html"
+    "htmlFile": "en/221-a3d04e5719f21b518ae4.html"
   },
   {
     "id": 221,
@@ -2508,7 +2508,7 @@
     "title": "Tarot Card of Fate",
     "description": "Read the letters and define the fate of a target.",
     "automatic": true,
-    "htmlFile": "en/223-5ec4ffc00c8fd5998408.html"
+    "htmlFile": "en/223-6130b6f0653e8d0ca5aa.html"
   },
   {
     "id": 223,
@@ -2544,7 +2544,7 @@
     "title": "Sheltering Bliss",
     "description": "The artists will remain immobile, but they will push opponents and prevent them from approaching the area.",
     "automatic": true,
-    "htmlFile": "en/226-65470c2ce38376f0352a.html"
+    "htmlFile": "en/226-d3c4f4e2bd38dd7bde56.html"
   },
   {
     "id": 226,
@@ -2670,7 +2670,7 @@
     "title": "Deep Sleep Lullaby",
     "description": "Start a deeper ninar song against the target.",
     "automatic": true,
-    "htmlFile": "en/233-1011525d1f608d961470.html"
+    "htmlFile": "en/233-a1b1fc8a565e0244a6c6.html"
   },
   {
     "id": 233,
@@ -2688,7 +2688,7 @@
     "title": "Gloomy Shyness",
     "description": "The target will increase the cost of SP and in Fixed Conjugation.",
     "automatic": true,
-    "htmlFile": "en/234-69c89cb482d209920a3a.html"
+    "htmlFile": "en/234-0574fe4a6a0d74585c35.html"
   },
   {
     "id": 234,
@@ -2706,7 +2706,7 @@
     "title": "Song of Despair",
     "description": "It creates a funeral sound in the form of a trap.",
     "automatic": true,
-    "htmlFile": "en/235-6440b2a1d52cb7f1b135.html"
+    "htmlFile": "en/235-16cf2fb8f3eb768eed0d.html"
   },
   {
     "id": 235,
@@ -2868,7 +2868,7 @@
     "title": "Sinking Melody",
     "description": "You have the chance to drain SP to reduce the amount of time and also to reduce the INT The opponents around the user.",
     "automatic": true,
-    "htmlFile": "en/245-e5b1265ef179f08c0619.html"
+    "htmlFile": "en/245-844e14d25ad30fbef01e.html"
   },
   {
     "id": 245,
@@ -2886,7 +2886,7 @@
     "title": "Warcry from Beyond",
     "description": "There is a chance to reduce the STR and the HP The opponents around the user.",
     "automatic": true,
-    "htmlFile": "en/246-be0bf6cc481e29ae533f.html"
+    "htmlFile": "en/246-c891c4c2ead3dbdc7482.html"
   },
   {
     "id": 246,
@@ -2922,7 +2922,7 @@
     "title": "Saturday Night Fever",
     "description": "You have the chance to activate Madness The opponents around the user.",
     "automatic": true,
-    "htmlFile": "en/248-c17f4713abf1e3800bf9.html"
+    "htmlFile": "en/248-8e97ad972f03a0027a78.html"
   },
   {
     "id": 248,
@@ -2976,7 +2976,7 @@
     "title": "Song of Destruction",
     "description": "It has a chance to activate the destruction effect on opponents around the user.",
     "automatic": true,
-    "htmlFile": "en/251-7a3f001f5e9a59297627.html"
+    "htmlFile": "en/251-2e3f09ab2518b214f9f1.html"
   },
   {
     "id": 251,
@@ -3030,7 +3030,7 @@
     "title": "Unchained Serenade",
     "description": "Cause of magical property damage Neutral All of the opponents around 9x9 user cells.",
     "automatic": true,
-    "htmlFile": "en/254-7215146877c2b6739ece.html"
+    "htmlFile": "en/254-4aa3c99ffae92fb93d24.html"
   },
   {
     "id": 254,
@@ -4218,7 +4218,7 @@
     "title": "Battle Chant",
     "description": "Members of party And opponents in the area will have the chance to receive various effects every 10 seconds.",
     "automatic": true,
-    "htmlFile": "en/322-d28ffc01d9223ac3f5ce.html"
+    "htmlFile": "en/322-2a176eac427bbdbb7251.html"
   },
   {
     "id": 322,
@@ -4416,7 +4416,7 @@
     "title": "Pinpoint Attack",
     "description": "It immediately pulls into the target, causing physical damage to the distance.",
     "automatic": true,
-    "htmlFile": "en/333-4f0155adb24698b3578d.html"
+    "htmlFile": "en/333-01b1c4a671045b18ecb0.html"
   },
   {
     "id": 333,
@@ -5118,7 +5118,7 @@
     "title": "Dark Illusion",
     "description": "Causes physical damage at a distance equal to 100% of the ATK.",
     "automatic": true,
-    "htmlFile": "en/375-786d0079ba71e25c6327.html"
+    "htmlFile": "en/375-c9d0e162efe26fdfa103.html"
   },
   {
     "id": 375,
@@ -5586,7 +5586,7 @@
     "title": "Stealth",
     "description": "It is used to prevent the detection of skills such as Ruwach and Sight.",
     "automatic": true,
-    "htmlFile": "en/401-fa289f323f51b560a9ad.html"
+    "htmlFile": "en/401-508c8ee82b9164609933.html"
   },
   {
     "id": 401,
@@ -5676,7 +5676,7 @@
     "title": "Feint Bomb",
     "description": "Get back immediately and enter. Hiding immediately afterwards.",
     "automatic": true,
-    "htmlFile": "en/407-81cbebeffbe4e60f7c3f.html"
+    "htmlFile": "en/407-bcdf0a1f653bf19d0de1.html"
   },
   {
     "id": 407,
@@ -5910,7 +5910,7 @@
     "title": "Manhole",
     "description": "It immobilizes the character that approaches the area.",
     "automatic": true,
-    "htmlFile": "en/420-9d07b9ba8111aad42163.html"
+    "htmlFile": "en/420-208964aee8d5c25d3bb6.html"
   },
   {
     "id": 420,
@@ -6018,7 +6018,7 @@
     "title": "Ice Wall",
     "description": "It unlimitedly congloses a wall with crystal ice, preventing the passage.",
     "automatic": true,
-    "htmlFile": "en/427-778e71889beb94a036c4.html"
+    "htmlFile": "en/427-4e3dabf2f2eb871481c4.html"
   },
   {
     "id": 427,
@@ -6738,7 +6738,7 @@
     "title": "Hocus-pocus",
     "description": "It conjoices a random skill with the same level learned from Abracadabra.",
     "automatic": true,
-    "htmlFile": "en/471-d3f68abe22336378a19c.html"
+    "htmlFile": "en/471-85e14c9772dba9ff257a.html"
   },
   {
     "id": 471,
@@ -7116,7 +7116,7 @@
     "title": "Soul Exhale",
     "description": "When you hold the SHIFT key, you change 50% of your SP Currently 50% of SP of the target.",
     "automatic": true,
-    "htmlFile": "en/492-657d4b09ed4769d5e122.html"
+    "htmlFile": "en/492-807d33a1d797bd696520.html"
   },
   {
     "id": 492,
@@ -7224,7 +7224,7 @@
     "title": "Warmer",
     "description": "The people in the area will be immunized to The freezing, crystallization and Hypothermia.",
     "automatic": true,
-    "htmlFile": "en/498-928868c1ed37637c96b6.html"
+    "htmlFile": "en/498-3e3f0dda715371331796.html"
   },
   {
     "id": 498,
@@ -7440,7 +7440,7 @@
     "title": "Extreme Vacuum",
     "description": "It invokes a large tornado in the selected area.",
     "automatic": true,
-    "htmlFile": "en/511-0acfd41377986bc3c8da.html"
+    "htmlFile": "en/511-0dfaf385f08044449664.html"
   },
   {
     "id": 511,
@@ -7782,7 +7782,7 @@
     "title": "Greed",
     "description": "Collect all the items from the ground around 5x5 cells at once.",
     "automatic": true,
-    "htmlFile": "en/531-c5c834cf60e2424cb3ee.html"
+    "htmlFile": "en/531-75b1bdae2f94a2f86d0d.html"
   },
   {
     "id": 531,
@@ -9096,7 +9096,7 @@
     "title": "Cultivate Plant",
     "description": "You have a 50% chance of growing a Cogumelo or a random plant from items.",
     "automatic": true,
-    "htmlFile": "en/607-30ed617c134f8354f1a6.html"
+    "htmlFile": "en/607-c65b58a72a70c164c98a.html"
   },
   {
     "id": 607,
@@ -9168,7 +9168,7 @@
     "title": "Thorn Trap",
     "description": "It germs a seed on the ground, growing like a trap.",
     "automatic": true,
-    "htmlFile": "en/611-922db238a7ccfbda4684.html"
+    "htmlFile": "en/611-1c093c68a8498dcac20d.html"
   },
   {
     "id": 611,
@@ -9366,7 +9366,7 @@
     "title": "Thorn Wall",
     "description": "It germs a seed on the target, which grows like spines.",
     "automatic": true,
-    "htmlFile": "en/622-192bc048ce33b3a8e5df.html"
+    "htmlFile": "en/622-e9777d4a8dbabd68b2bf.html"
   },
   {
     "id": 622,
@@ -11490,7 +11490,7 @@
     "title": "Assassin Spirit",
     "description": "He invokes the spirit of the greatest Mercenary of all time.",
     "automatic": true,
-    "htmlFile": "en/744-1a9d8a2ce6fc5adea29a.html"
+    "htmlFile": "en/744-cf71604511a9340916ad.html"
   },
   {
     "id": 744,
@@ -11688,7 +11688,7 @@
     "title": "Kaizel",
     "description": "It allows you to resurrect with a value of HP after the death.",
     "automatic": true,
-    "htmlFile": "en/755-3884272b175dde1e30e6.html"
+    "htmlFile": "en/755-ee93c6819b9ff7d5aa62.html"
   },
   {
     "id": 755,
@@ -12246,7 +12246,7 @@
     "title": "Killing Strike",
     "description": "They are quickly approached to a single goal.",
     "automatic": true,
-    "htmlFile": "en/788-b08d8aab46bc39b0c073.html"
+    "htmlFile": "en/788-b5280f14ee5145f4203b.html"
   },
   {
     "id": 788,
@@ -12336,7 +12336,7 @@
     "title": "Shadow Slash",
     "description": "It can only be used if the user is in a state of Hiding.",
     "automatic": true,
-    "htmlFile": "en/793-9652c370f17c06d29aef.html"
+    "htmlFile": "en/793-d0f1b139ce671aca6a78.html"
   },
   {
     "id": 793,
@@ -12408,7 +12408,7 @@
     "title": "Watery Evasion",
     "description": "Reduce the AGI and 50% of speed of movement Two of the opponents.",
     "automatic": true,
-    "htmlFile": "en/797-035424b0ff7662432f1d.html"
+    "htmlFile": "en/797-6ecf2bc2f36b76c5679c.html"
   },
   {
     "id": 797,
@@ -12534,7 +12534,7 @@
     "title": "Shadow Leap",
     "description": "This ability to cross obstacles and cancell the state of Hiding.",
     "automatic": true,
-    "htmlFile": "en/805-3ba6d4fe3adb9dd90f2a.html"
+    "htmlFile": "en/805-8c2faeafe42c21e89825.html"
   },
   {
     "id": 805,
@@ -12552,7 +12552,7 @@
     "title": "Cicada Skin Shed",
     "description": "It allows to reverse 7 cells to block a physical damage at a distance or body to body.",
     "automatic": true,
-    "htmlFile": "en/806-0144d47a25452fa4273b.html"
+    "htmlFile": "en/806-e854e1267b527c740acb.html"
   },
   {
     "id": 806,
@@ -12642,7 +12642,7 @@
     "title": "Illusion - Shock",
     "description": "It turns other characters into Poring, with chances of failure.",
     "automatic": true,
-    "htmlFile": "en/812-849a5599a201e2b16667.html"
+    "htmlFile": "en/812-f7eb6c975da8eef1dd16.html"
   },
   {
     "id": 812,
@@ -12660,7 +12660,7 @@
     "title": "Illusion - Death",
     "description": "There is a chance to cause The Curse, Coma and reduce the HP of the opponent.",
     "automatic": true,
-    "htmlFile": "en/813-ab1644f39be284b1fb1d.html"
+    "htmlFile": "en/813-d59e87ae96841cc445a9.html"
   },
   {
     "id": 813,
@@ -12912,7 +12912,7 @@
     "title": "Shadow Trampling",
     "description": "reveal the goals of Hiding They are in the house, and they are not allowed to go. The skills.",
     "automatic": true,
-    "htmlFile": "en/827-c8385f80de536c574eed.html"
+    "htmlFile": "en/827-69a8d0c16add0e655f7d.html"
   },
   {
     "id": 827,
@@ -13182,7 +13182,7 @@
     "title": "Endure",
     "description": "Increased to DEFM Avoid the character from reacting when receiving Physical attacks.",
     "automatic": true,
-    "htmlFile": "en/855-abb753a75e5eeda21bfe.html"
+    "htmlFile": "en/855-a3ee90330000b8a1888b.html"
   },
   {
     "id": 855,
@@ -14226,7 +14226,7 @@
     "title": "Leap",
     "description": "You can jump from walls, mountains and other crossable obstacles.",
     "automatic": true,
-    "htmlFile": "en/913-082cdb30dfb4cd919a39.html"
+    "htmlFile": "en/913-750072673627b5117cdd.html"
   },
   {
     "id": 913,
@@ -14334,7 +14334,7 @@
     "title": "Bloody Lust",
     "description": "",
     "automatic": true,
-    "htmlFile": "en/920-4335a72d796e7e323dc4.html"
+    "htmlFile": "en/920-fc4814598909c58d3ac3.html"
   },
   {
     "id": 920,
@@ -14388,7 +14388,7 @@
     "title": "Castling",
     "description": "It allows that the The homunculus Change with the master.",
     "automatic": true,
-    "htmlFile": "en/924-b39d140384c884ce5f59.html"
+    "htmlFile": "en/924-57567bd0e7d9e0856268.html"
   },
   {
     "id": 924,
@@ -14874,7 +14874,7 @@
     "title": "Tinder Breaker",
     "description": "Pula toward the target, causing fixed damage that increases according to the basic level of Homunculus.",
     "automatic": true,
-    "htmlFile": "en/957-bb367c9d0fcebcb78223.html"
+    "htmlFile": "en/957-6140779b4562a54f741d.html"
   },
   {
     "id": 957,
@@ -15180,7 +15180,7 @@
     "title": "Restoration",
     "description": "It is 90% of HP and SP of all members of The Clan around it.",
     "automatic": true,
-    "htmlFile": "en/975-b5316b6c59c594d26dba.html"
+    "htmlFile": "en/975-85dc008f9786fd80cc26.html"
   },
   {
     "id": 975,
@@ -15198,7 +15198,7 @@
     "title": "Regeneration",
     "description": "Guild Extension by NV 5 Battle Command by Nv 1",
     "automatic": true,
-    "htmlFile": "en/976-3becd159aa453ca44205.html"
+    "htmlFile": "en/976-adbd072e5ed8c9c92188.html"
   },
   {
     "id": 976,
@@ -15232,9 +15232,9 @@
     "locale": "en",
     "sourceRevision": 15356,
     "title": "Official Guild Approval",
-    "description": "Enable one The Clan to fight in The Empire WarThe attack on the empire of the castles.",
+    "description": "Lets a guild participate in War of Emperium and attack the Emperium in castles.",
     "automatic": true,
-    "htmlFile": "en/978-43c703b23cd011de4441.html"
+    "htmlFile": "en/978-1d5fd15fd9d85b26b423.html"
   },
   {
     "id": 978,
@@ -15252,7 +15252,7 @@
     "title": "Battle Command",
     "description": "Guild Extension by Nv 2 Official Guild Approval by Nv 1",
     "automatic": true,
-    "htmlFile": "en/979-4e0fcf8b0ecdca022c1d.html"
+    "htmlFile": "en/979-157498ab95e853ce672c.html"
   },
   {
     "id": 979,
@@ -15396,7 +15396,7 @@
     "title": "Strengthen Guardians",
     "description": "Increases the ATK and a The Attack Speed The Guards of His Castle.",
     "automatic": true,
-    "htmlFile": "en/987-618a5e327b7a0513663d.html"
+    "htmlFile": "en/987-e3a5d56a331322fb263a.html"
   },
   {
     "id": 987,
@@ -15468,7 +15468,7 @@
     "title": "Crusader",
     "description": "Trained as warriors, Templaries have exceptional fighting skills.",
     "automatic": true,
-    "htmlFile": "en/1745-0e642db424c98b17824c.html"
+    "htmlFile": "en/1745-7ebef0938c45825e214e.html"
   },
   {
     "id": 1745,
@@ -15486,7 +15486,7 @@
     "title": "Lord Knight",
     "description": "Bringing the definition of Knight to another level, the Lords are warriors of great strength and unusual force.",
     "automatic": true,
-    "htmlFile": "en/1746-0daebf0b732dd63c7af5.html"
+    "htmlFile": "en/1746-b37809eafe7aeeebbbd1.html"
   },
   {
     "id": 1746,
@@ -15594,7 +15594,7 @@
     "title": "Assassin Cross",
     "description": "Moving through the shadows and specializing in extremely deadly poison, the Things become faster and more dangerous than their predecessors.",
     "automatic": true,
-    "htmlFile": "en/1752-1de0364845e7d4e72014.html"
+    "htmlFile": "en/1752-fb678f0995e3159457d9.html"
   },
   {
     "id": 1752,
@@ -15612,7 +15612,7 @@
     "title": "Paladin",
     "description": "Known as the soldiers of Odin, the Paladins will make any pagan regret their knees.",
     "automatic": true,
-    "htmlFile": "en/1753-14196e9fb3f7ca68b183.html"
+    "htmlFile": "en/1753-a8edcc7f36daae497b7a.html"
   },
   {
     "id": 1753,
@@ -15630,7 +15630,7 @@
     "title": "Stalker",
     "description": "Unable to live between four walls, following orders and wearing uniforms, the Disorders follow the motto of freedom at all costs.",
     "automatic": true,
-    "htmlFile": "en/1754-a0cb6d2f636cd41b0b7e.html"
+    "htmlFile": "en/1754-cc194d8ba22270263356.html"
   },
   {
     "id": 1754,
@@ -15720,7 +15720,7 @@
     "title": "Sniper",
     "description": "Knowledge of nature as the palm of their own hands, Elite Shooters get mastery in the arc and flame greater than their predecessors.",
     "automatic": true,
-    "htmlFile": "en/1759-c63225b1da60690691fb.html"
+    "htmlFile": "en/1759-3fda98ddc6687dd826c3.html"
   },
   {
     "id": 1759,
@@ -15738,7 +15738,7 @@
     "title": "Minstrel",
     "description": "Music can make miracles, make dreams real, bring memories of a love from the past and even bring courage back to the most shocked heart.",
     "automatic": true,
-    "htmlFile": "en/1760-e2c0cf633ca3b2e279f2.html"
+    "htmlFile": "en/1760-804e1143599e228d36f1.html"
   },
   {
     "id": 1760,
@@ -15756,7 +15756,7 @@
     "title": "Destiny Dancer",
     "description": "Dance can make miracles, make dreams real, bring memories of a love from the past and even bring courage back to the most shocked heart.",
     "automatic": true,
-    "htmlFile": "en/1761-b7b6595e418ac26dd21f.html"
+    "htmlFile": "en/1761-39845ddf985cc7613368.html"
   },
   {
     "id": 1761,
@@ -15900,7 +15900,7 @@
     "title": "High Wizard",
     "description": "They dominate the art of turning the forces of nature into destruction weapons.",
     "automatic": true,
-    "htmlFile": "en/1769-c2e336f859e635c78076.html"
+    "htmlFile": "en/1769-644af70d108c6e06c2b5.html"
   },
   {
     "id": 1769,
@@ -15954,7 +15954,7 @@
     "title": "Scholar",
     "description": "Get size domination of the witches, being able to play with magic to your beautiful pleasure.",
     "automatic": true,
-    "htmlFile": "en/1772-fe75356cd8922cd29720.html"
+    "htmlFile": "en/1772-51378f6d22dcb5d610de.html"
   },
   {
     "id": 1772,
@@ -16026,7 +16026,7 @@
     "title": "Blacksmith",
     "description": "The one is to forge powerful and elementary weapons or to possess an uncommon force capable of defeating opponents.",
     "automatic": true,
-    "htmlFile": "en/1776-8ddebca40c8ee9031985.html"
+    "htmlFile": "en/1776-546904de2e26dcfc0c53.html"
   },
   {
     "id": 1776,
@@ -16044,7 +16044,7 @@
     "title": "Priest",
     "description": "Thanks to their great faith and dedication to Odin, priests possess great divine powers.",
     "automatic": true,
-    "htmlFile": "en/1777-466f6185f14238f485d3.html"
+    "htmlFile": "en/1777-4b55abb927d58cb0eebd.html"
   },
   {
     "id": 1777,
@@ -16053,7 +16053,7 @@
     "title": "Sacerdote",
     "description": "Gracias a su gran fe y dedicación a Odin, los sacerdotes poseen grandes poderes divinos.",
     "automatic": true,
-    "htmlFile": "es/1777-03ce7ec02fadc422da57.html"
+    "htmlFile": "es/1777-855ed4272298cc10d896.html"
   },
   {
     "id": 1778,
@@ -16098,7 +16098,7 @@
     "title": "Mastersmith",
     "description": "By achieving an immense understanding of the art of shaping metal, the Master-Ferrari use steel as if it was a living, maleable and extremely powerful thing.",
     "automatic": true,
-    "htmlFile": "en/1780-603e4ffef4fe34fdb59c.html"
+    "htmlFile": "en/1780-5ed480c7f2567802e431.html"
   },
   {
     "id": 1780,
@@ -16116,7 +16116,7 @@
     "title": "High Priest",
     "description": "The Supreme Priests are seen as a safe port for the unmanned adventurers, the savior in battles, the peaceful spirit, the representation of Odin walking among humans.",
     "automatic": true,
-    "htmlFile": "en/1781-ba86931b9c47ee53b7b7.html"
+    "htmlFile": "en/1781-ff94dbc9ce297c826d90.html"
   },
   {
     "id": 1781,
@@ -16125,7 +16125,7 @@
     "title": "Sumo Sacerdote",
     "description": "Los sumos sacerdotes se ven como un puerto seguro para los aventureros desamparados, la salvaguarda en las batallas, el pacificador de los espíritus, la representación de Odin…",
     "automatic": true,
-    "htmlFile": "es/1781-fe56a2c677eaabc89228.html"
+    "htmlFile": "es/1781-6aa21b064d1e6a159d18.html"
   },
   {
     "id": 1782,
@@ -16134,7 +16134,7 @@
     "title": "Biochemist",
     "description": "Continuing the mission of their predecessors, the Creators study the crops of chemistry and biology, making them deep acquaintances with the small forms of life, such as plants…",
     "automatic": true,
-    "htmlFile": "en/1782-4cfadf40b5db5449541b.html"
+    "htmlFile": "en/1782-4036253bcfb7bac7182b.html"
   },
   {
     "id": 1782,
@@ -16152,7 +16152,7 @@
     "title": "Champion",
     "description": "By exceeding the limits of the body itself and achieving the perfect balance between mind and soul, the Masters no longer make the same mistakes as their past lives.",
     "automatic": true,
-    "htmlFile": "en/1783-6de26e09510967943b8e.html"
+    "htmlFile": "en/1783-8bf579fc6d4c0b0f76f9.html"
   },
   {
     "id": 1783,
@@ -16314,7 +16314,7 @@
     "title": "Soul Linker",
     "description": "They focus their studies on the understanding of the soul and on the invocation of ancestral spirits, capable of incorporating them into their companions.",
     "automatic": true,
-    "htmlFile": "en/1793-6cefd8257a545219fedb.html"
+    "htmlFile": "en/1793-7b84c77d633468ac4ee0.html"
   },
   {
     "id": 1793,
@@ -16548,7 +16548,7 @@
     "title": "The Divine Seals",
     "description": "",
     "automatic": true,
-    "htmlFile": "en/2125-1bd02d270125ddbd9fcf.html"
+    "htmlFile": "en/2125-d5fc2ec80803ba6f3886.html"
   },
   {
     "id": 2125,
@@ -16710,7 +16710,7 @@
     "title": "The Spirit of Guild",
     "description": "The Seed of Yggdrasil The fruit of Yggdrasil The Gift Box The Blue Box The old red box The Ears of the Angel",
     "automatic": true,
-    "htmlFile": "en/2134-4453d000af442287a751.html"
+    "htmlFile": "en/2134-3d9e3d8874d1dee720df.html"
   },
   {
     "id": 2134,
@@ -18222,7 +18222,7 @@
     "title": "Treasure of Annan",
     "description": "",
     "automatic": true,
-    "htmlFile": "en/2219-7a5ee82d0431b2fd0e17.html"
+    "htmlFile": "en/2219-66f310628adcb0028d1a.html"
   },
   {
     "id": 2219,
@@ -18231,7 +18231,7 @@
     "title": "El tesoro del Anón",
     "description": "",
     "automatic": true,
-    "htmlFile": "es/2219-76bc0dec733bd0206450.html"
+    "htmlFile": "es/2219-9ed21904bb750673c55f.html"
   },
   {
     "id": 2221,
@@ -19320,7 +19320,7 @@
     "title": "Instructor of Training",
     "description": "",
     "automatic": true,
-    "htmlFile": "en/2303-d9d994ad3eebe82cd333.html"
+    "htmlFile": "en/2303-e4560355d6b892d79411.html"
   },
   {
     "id": 2303,
@@ -19329,7 +19329,7 @@
     "title": "Instructor de entrenamiento",
     "description": "",
     "automatic": true,
-    "htmlFile": "es/2303-4603ea04306b2fc665ff.html"
+    "htmlFile": "es/2303-8f22ee68fdd2024cc348.html"
   },
   {
     "id": 2304,
@@ -19338,7 +19338,7 @@
     "title": "Hunting in the Calabouço",
     "description": "",
     "automatic": true,
-    "htmlFile": "en/2304-e292e5f7b510d965ca13.html"
+    "htmlFile": "en/2304-069cbc93b1564a227bff.html"
   },
   {
     "id": 2304,
@@ -19347,7 +19347,7 @@
     "title": "Caza en el Calabúço",
     "description": "",
     "automatic": true,
-    "htmlFile": "es/2304-c69e8ce8d2eab58b86ce.html"
+    "htmlFile": "es/2304-d2e86b967504df0c2231.html"
   },
   {
     "id": 2305,
@@ -19356,7 +19356,7 @@
     "title": "Take the feud",
     "description": "",
     "automatic": true,
-    "htmlFile": "en/2305-125f53e24e0f802fc719.html"
+    "htmlFile": "en/2305-6697a7e2373f31fbf6b1.html"
   },
   {
     "id": 2305,
@@ -20184,7 +20184,7 @@
     "title": "Change of Class: Kagerou and Oboro",
     "description": "",
     "automatic": true,
-    "htmlFile": "en/2354-49871b4a5370c87590a2.html"
+    "htmlFile": "en/2354-4b91d2e27d64d4c555a2.html"
   },
   {
     "id": 2354,
@@ -21948,7 +21948,7 @@
     "title": "Royal Clans",
     "description": "The Royal Clans system brings together players who do not have a clan so they can meet other players in Ragnarök Online.",
     "automatic": true,
-    "htmlFile": "en/6752-445a193331924ff56e6c.html"
+    "htmlFile": "en/6752-a192844de4d8bf7704df.html"
   },
   {
     "id": 6752,
@@ -21984,7 +21984,7 @@
     "title": "Interface",
     "description": "The mouse will be your main ally, along with the keyboard.",
     "automatic": true,
-    "htmlFile": "en/6772-08d37fc38c84855af460.html"
+    "htmlFile": "en/6772-0cdaa5aea6756caa82e9.html"
   },
   {
     "id": 6772,
@@ -22938,7 +22938,7 @@
     "title": "Lope",
     "description": "You can jump from walls, mountains and other crossable obstacles.",
     "automatic": true,
-    "htmlFile": "en/7523-44f9ffddc6be4c56e084.html"
+    "htmlFile": "en/7523-a6c62f4cd1e33a27371a.html"
   },
   {
     "id": 7523,
@@ -23028,7 +23028,7 @@
     "title": "Tuna Belly",
     "description": "The value will be in accordance with the HP Maximum of the character.",
     "automatic": true,
-    "htmlFile": "en/7529-79bb152dc5364f931edd.html"
+    "htmlFile": "en/7529-b0e8df1b818399ec0f12.html"
   },
   {
     "id": 7529,
@@ -23046,7 +23046,7 @@
     "title": "Tuna Party",
     "description": "It creates a thumb shield to block physical and magical attacks received.",
     "automatic": true,
-    "htmlFile": "en/7530-26adf9fd62881387cc43.html"
+    "htmlFile": "en/7530-fede77b18296b12e8be4.html"
   },
   {
     "id": 7530,
@@ -23280,7 +23280,7 @@
     "title": "Nyang Grass",
     "description": "It creates an enormous garden with spines capable of penetrating the opponent's arms.",
     "automatic": true,
-    "htmlFile": "en/7543-858e7b3a17eadaefe0e1.html"
+    "htmlFile": "en/7543-95a50f50f8df6cd038ba.html"
   },
   {
     "id": 7543,
@@ -23622,7 +23622,7 @@
     "title": "Fresh Shrimp",
     "description": "Aims to be a goal with the power to regenerate the HP continuously .",
     "automatic": true,
-    "htmlFile": "en/7697-8790ede02094b705c510.html"
+    "htmlFile": "en/7697-b0df9043bb44674e5e87.html"
   },
   {
     "id": 7697,
@@ -24180,7 +24180,7 @@
     "title": "Thrust Flag",
     "description": "Finish a flag in the cells of the leader of the clan for 5 minutes.",
     "automatic": true,
-    "htmlFile": "en/8229-eb4f57680f05e1c7fc39.html"
+    "htmlFile": "en/8229-ac2c0cd17a52319523a7.html"
   },
   {
     "id": 8229,
@@ -24198,7 +24198,7 @@
     "title": "Ringing Thrust",
     "description": "",
     "automatic": true,
-    "htmlFile": "en/8230-af8b78efccd79bc34a5e.html"
+    "htmlFile": "en/8230-9b783123542e67ae87f1.html"
   },
   {
     "id": 8230,
@@ -24216,7 +24216,7 @@
     "title": "Emergency Move",
     "description": "Glorious Wounds by Nv 1 Guild Leadership by Nv 1 Sharp Gaze by Nv 1 Cold Heart by Nv 1",
     "automatic": true,
-    "htmlFile": "en/8231-ecfd808f623c97ba64ff.html"
+    "htmlFile": "en/8231-acd2a4b93dda4aeabfbb.html"
   },
   {
     "id": 8231,
@@ -24540,7 +24540,7 @@
     "title": "Book of Dimensions",
     "description": "It allows to connect dimensions to improve other skills in the universe.",
     "automatic": true,
-    "htmlFile": "en/8563-a11955fb153ede40d81b.html"
+    "htmlFile": "en/8563-567a7370f667f4d113b9.html"
   },
   {
     "id": 8563,
@@ -24630,7 +24630,7 @@
     "title": "Soul Division",
     "description": "Consumed 1 The spirit of the opponent is to break down.",
     "automatic": true,
-    "htmlFile": "en/8568-82c1ab29de96ee6416ec.html"
+    "htmlFile": "en/8568-46dd34857ad680303149.html"
   },
   {
     "id": 8568,
@@ -24936,7 +24936,7 @@
     "title": "Nova Explosion",
     "description": "Cause of physical property damage Neutral which cannot be reduced.",
     "automatic": true,
-    "htmlFile": "en/8585-3cc3f49522e7178c8105.html"
+    "htmlFile": "en/8585-8a8d6aa58c6828af164d.html"
   },
   {
     "id": 8585,
@@ -24954,7 +24954,7 @@
     "title": "Gravity Control",
     "description": "It stimulates gravity around the opponent, allowing it to lift for 5 seconds.",
     "automatic": true,
-    "htmlFile": "en/8586-660eaa6acd0088e10142.html"
+    "htmlFile": "en/8586-d32bb24be73b61078403.html"
   },
   {
     "id": 8586,
@@ -24972,7 +24972,7 @@
     "title": "Star Emperor's Descent",
     "description": "Causes physical damage in a area of 7x7 cells around the user.",
     "automatic": true,
-    "htmlFile": "en/8587-a16c7da6219a2f6c5a30.html"
+    "htmlFile": "en/8587-cf6d29fef3678805703a.html"
   },
   {
     "id": 8587,
@@ -24990,7 +24990,7 @@
     "title": "Star Creator's Book",
     "description": "It creates a imitation of a heavenly body with 5x5 cells.",
     "automatic": true,
-    "htmlFile": "en/8588-be541f5c940f13af2a31.html"
+    "htmlFile": "en/8588-aae23d7b453743a936e2.html"
   },
   {
     "id": 8588,
@@ -25080,7 +25080,7 @@
     "title": "Soul Explosion",
     "description": "Consume 10 Souls to burn the spirit of the opponent.",
     "automatic": true,
-    "htmlFile": "en/8593-2b14160b022e3abea386.html"
+    "htmlFile": "en/8593-e31305dd37082aaae92c.html"
   },
   {
     "id": 8593,
@@ -26070,7 +26070,7 @@
     "title": "Knuckle Arrow",
     "description": "Play the body towards the target, causing physical damage to the distance and pushing it back.",
     "automatic": true,
-    "htmlFile": "en/9155-22076b469bcd83296447.html"
+    "htmlFile": "en/9155-fc2cd9e2979052ff1ff5.html"
   },
   {
     "id": 9155,
@@ -26682,7 +26682,7 @@
     "title": "The Miracle of the Runes",
     "description": "",
     "automatic": true,
-    "htmlFile": "en/9610-bad2e73821e648321dcc.html"
+    "htmlFile": "en/9610-dad4718d675afd428ef0.html"
   },
   {
     "id": 9610,
@@ -26844,7 +26844,7 @@
     "title": "by Roo",
     "description": "There is a chance to inflict I sleep deep The opponents in the area.",
     "automatic": true,
-    "htmlFile": "en/9805-0ba9fa014f9cc9d9aeff.html"
+    "htmlFile": "en/9805-b5a86071f24fd97fc615.html"
   },
   {
     "id": 9805,
@@ -27888,7 +27888,7 @@
     "title": "Talented",
     "description": "Talents are characteristics acquired when your character reaches the Class 4.",
     "automatic": true,
-    "htmlFile": "en/10275-97c3d1ee20c83323b724.html"
+    "htmlFile": "en/10275-c1dae7732c3d232b7ae5.html"
   },
   {
     "id": 10275,
@@ -27897,7 +27897,7 @@
     "title": "Talentos",
     "description": "Los talentos son características adquiridas cuando su personaje alcanza la Clase 4.",
     "automatic": true,
-    "htmlFile": "es/10275-69bd57918f63c0aa577d.html"
+    "htmlFile": "es/10275-c4d3a5cebecaa025ee2e.html"
   },
   {
     "id": 10277,
@@ -29346,7 +29346,7 @@
     "title": "Ultimate Sacrifice",
     "description": "He makes the last sacrifice, reducing his HP to 1.",
     "automatic": true,
-    "htmlFile": "en/10457-c9d8ca55dc264df270a2.html"
+    "htmlFile": "en/10457-072eb02b603b913c7478.html"
   },
   {
     "id": 10457,
@@ -30982,9 +30982,9 @@
     "locale": "en",
     "sourceRevision": 46213,
     "title": "Loki Capriccio",
-    "description": "It can only be used on maps. by PvP or The Empire War.",
+    "description": "This skill can only be used on PvP or War of Emperium maps.",
     "automatic": true,
-    "htmlFile": "en/10548-49415bb6cba44a4a96b5.html"
+    "htmlFile": "en/10548-460f4ccf506647e5043a.html"
   },
   {
     "id": 10548,
@@ -31054,9 +31054,9 @@
     "locale": "en",
     "sourceRevision": 46211,
     "title": "Nifflheim Requiem",
-    "description": "It can only be used on maps. by PvP or The Empire War.",
+    "description": "This skill can only be used on PvP or War of Emperium maps.",
     "automatic": true,
-    "htmlFile": "en/10552-b7e793fa941f33c2c754.html"
+    "htmlFile": "en/10552-b088309cf02a0559a441.html"
   },
   {
     "id": 10552,
@@ -31128,7 +31128,7 @@
     "title": "AP Burn",
     "description": "Give the opportunity to dren AP of a character.",
     "automatic": true,
-    "htmlFile": "en/10556-e0db606c4bea5998e4c3.html"
+    "htmlFile": "en/10556-3ee04f0ddd06ff3b4dfe.html"
   },
   {
     "id": 10556,

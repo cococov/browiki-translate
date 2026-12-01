@@ -26,6 +26,7 @@ const translations = new Map((imported as Translation[]).map(article => [`${arti
 const sectionCorrections: Record<string, [number, string]> = {
   "72/equipamentos-sombrios": [72, "Equipamentos"],
   "74/ferimento-critico": [6892, "Ferimento_Crítico"],
+  "96/terceira-edicao": [96, "Guerra_do_Emperium:_Terceira_Edição"],
   "8168/manufatura": [8168, "Lista_de_Combinadores"],
   "10275/stamina": [10275, "Estâmina"],
 };
@@ -80,8 +81,10 @@ export function getTitle(entry: Entry, locale: Locale) {
 }
 
 const segments = new Map<number, string>();
+// Previously published English titles.
 const bySegment = new Map<string, Entry>([
-  ["the-real-clans", byId.get(6752)!], // Previously published English title
+  ["the-real-clans", byId.get(6752)!],
+  ["the-empire-war", byId.get(96)!],
 ]);
 // Canonical articles get first choice of slug. Redirects have no edition of their own.
 for (const entry of [...entries].sort((a, b) => Number(Boolean(a.redirect)) - Number(Boolean(b.redirect)) || a.id - b.id)) {

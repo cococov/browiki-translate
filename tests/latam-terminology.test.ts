@@ -23,6 +23,21 @@ test("Royal Clans and Clanes Reales are used in localized editions and guide lin
   assert.ok(body(6752, "en").includes('players who do not have a <a href="/wiki/97">clan</a>'));
 });
 
+test("War of Emperium editions and the TE restriction use localized names", () => {
+  const entry = getEntry(96)!;
+  for (const [locale, title, second, third, te] of [
+    ["en", "War of Emperium", "Second Edition", "Third Edition", "WoE TE"],
+    ["es", "Guerra del Emperium", "Segunda Edición", "Tercera Edición", "Guerra TE"],
+  ] as const) {
+    assert.equal(getTitle(entry, locale), title);
+    const article = body(96, locale);
+    assert.ok(article.includes(`>${title}: ${second}</span>`));
+    assert.ok(article.includes(`>${title}: ${third}</span>`));
+    assert.ok(article.includes(`<li>${te} (<span><a href="http://www.divine-pride.net/database/item/2181/">`));
+    assert.ok(body(97, locale).includes(`<a href="/wiki/96">${title}</a>`));
+  }
+});
+
 test("the Maps guide uses the same form of address and keeps its navigation link", () => {
   const article = body(7422, "es");
   assert.ok(article.includes('Para no perderse, utilice la <a href="/wiki/4883">Navegación</a>'));
