@@ -163,7 +163,7 @@ def main():
         if collapsed := [i for i, table in enumerate(original.iter("table"))
                          if "mw-collapsed" in table.get("class", "").split()
                          and not table.xpath("ancestor::table")]:
-            layout["collapsedTables"] = collapsed
+            layout["sectionTables" if page_id == 10939 else "collapsedTables"] = collapsed
         if tones := [[i, tint] for i, node in enumerate(original.xpath(".//tr|.//th|.//td")) if (tint := background(node))]:
             layout["tints"] = tones
         coordinates = []

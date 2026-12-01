@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { articlePath, entries, entryPath, getEntry, getPublishedArticles, getReference, getTitle, getTranslation, home, pageSize, searchCatalog, sourceUrl } from "../src/lib/catalog.ts";
+import { articlePath, articleSegment, entries, entryPath, getEntry, getEntryBySegment, getPublishedArticles, getReference, getTitle, getTranslation, home, pageSize, searchCatalog, sourceUrl } from "../src/lib/catalog.ts";
 import { readingLocales } from "../src/lib/locales.ts";
 
 test("page IDs are unique and the source is the LATAM wiki", () => {
@@ -29,13 +29,23 @@ test("pagination clamps out-of-range input", () => {
   assert.equal(last.start + last.results.length, first.total);
 });
 
-test("all locales share the article ID and Portuguese keeps the source title", () => {
+test("all locales use the English title in article paths and retain numeric lookup", () => {
   const entry = getEntry(89)!;
-  assert.equal(articlePath("en", entry.id), "/en/wiki/89");
-  assert.equal(articlePath("pt", entry.id), "/pt/wiki/89");
+  assert.equal(articlePath("en", entry.id), "/en/wiki/instances");
+  assert.equal(articlePath("pt", entry.id), "/pt/wiki/instances");
   assert.equal(getTitle(entry, "pt"), "Instâncias");
   assert.equal(getReference(entry.id, "en")?.title, "Instances");
   assert.equal(sourceUrl(entry), "https://browiki.org/wiki/Inst%C3%A2ncias");
+  for (const locale of ["es", "en", "pt"] as const) {
+    assert.equal(articlePath(locale, 10939), `/${locale}/wiki/reform`);
+  }
+  assert.equal(getTitle(getEntry(10939)!, "en"), "Reform");
+  assert.equal(getEntryBySegment("reform"), getEntryBySegment("10939"));
+  assert.equal(getEntryBySegment("instances"), entry);
+  assert.equal(getEntryBySegment("19~11878"), getEntry(11878));
+  assert.equal(getEntryBySegment("404-missing"), undefined);
+  assert.equal(new Set(entries.map(({ id }) => articleSegment(id))).size, entries.length);
+  for (const entry of entries) assert.equal(getEntryBySegment(articleSegment(entry.id)), entry);
 });
 
 test("the build only selects articles with an edition in the requested reading language", () => {
@@ -52,13 +62,13 @@ test("the build only selects articles with an edition in the requested reading l
 
 test("resolved equipment aliases lead to the relevant localized article section", () => {
   const equipment = getEntry(2066)!;
-  assert.equal(entryPath("es", equipment), "/es/wiki/72#Equipamentos");
-  assert.equal(entryPath("en", equipment, "Armas"), "/en/wiki/72#Armas");
-  assert.equal(entryPath("pt", equipment), "/pt/wiki/2066");
+  assert.equal(entryPath("es", equipment), "/es/wiki/items#Equipamentos");
+  assert.equal(entryPath("en", equipment, "Armas"), "/en/wiki/items#Armas");
+  assert.equal(entryPath("pt", equipment), "/pt/wiki/items#Equipamentos");
   const result = searchCatalog("es", "Equipamento", 1).results[0];
-  assert.equal(entryPath("es", result.linkEntry), "/es/wiki/72#Equipamentos");
-  assert.equal(entryPath("en", getEntry(1820)!), "/en/wiki/66#Velocidade_de_Ataque");
-  assert.equal(entryPath("es", getEntry(6378)!), "/es/wiki/72#Equipamentos");
-  assert.equal(entryPath("en", getEntry(7748)!), "/en/wiki/6892#Ferimento_Cr%C3%ADtico");
-  assert.equal(entryPath("es", getEntry(10745)!), "/es/wiki/10275#Est%C3%A2mina");
+  assert.equal(entryPath("es", result.linkEntry), "/es/wiki/items#Equipamentos");
+  assert.equal(entryPath("en", getEntry(1820)!), "/en/wiki/stats#Velocidade_de_Ataque");
+  assert.equal(entryPath("es", getEntry(6378)!), "/es/wiki/items#Equipamentos");
+  assert.equal(entryPath("en", getEntry(7748)!), "/en/wiki/mortal-wound#Ferimento_Cr%C3%ADtico");
+  assert.equal(entryPath("es", getEntry(10745)!), "/es/wiki/talented#Est%C3%A2mina");
 });

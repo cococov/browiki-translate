@@ -3,8 +3,10 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound, redirect } from "next/navigation";
 import { CatalogSearch } from "@/components/catalog-search";
+import { WikiHeading } from "@/components/wiki-heading";
 import { WikiShell } from "@/components/wiki-shell";
 import { entryPath, getReference, getTranslation, searchCatalog } from "@/lib/catalog";
+import { headingSlug } from "@/lib/heading-slug";
 import { copy, isLocale, type ReadingLocale } from "@/lib/locales";
 
 type Props = {
@@ -45,12 +47,14 @@ export default async function WikiIndex({ params, searchParams }: Props) {
   const { results, total, page, start, pageCount } = searchCatalog(locale, query, requestedPage);
   const numbers = new Intl.NumberFormat(locale);
   const startLabel = total ? `${numbers.format(start + 1)}–${numbers.format(start + results.length)}` : "0";
+  const heading = query ? text.results : text.index;
+  const headingId = headingSlug(heading);
 
   return <WikiShell locale={locale} indexQuery={catalogQuery(query, page)}>
     <div className="catalog-search"><CatalogSearch locale={locale} query={query} /></div>
-    <section className="index-section" id="index" aria-labelledby="index-heading">
+    <section className="index-section" id="index" aria-labelledby={headingId}>
       <div className="section-heading">
-        <h1 id="index-heading">{query ? text.results : text.index}</h1>
+        <WikiHeading as="h1" id={headingId} title={heading} locale={locale} />
         <p>{text.count(startLabel, numbers.format(total))}</p>
       </div>
       {results.length ? <ul className="index-list">

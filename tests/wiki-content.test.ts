@@ -45,6 +45,19 @@ test("layout preserves heading fragments, extracts the source infobox, and prese
   assert.ok(visit(contents).some(node => node.properties.href === "#wiki-details"));
 });
 
+test("copyable titles keep existing IDs and distinguish repeated or reserved headings", () => {
+  const first = el("h2", [el("span", [txt("Équipo")], { id: "user-content-Equipamento" })]);
+  const second = el("h3", [txt("Equipo")], { id: "old-section" });
+  const nearby = el("p", [txt("Existing target")], { id: "equipo" });
+  const nodes = arrange({ type: "root", children: [first, second, nearby] }, []);
+  const controls = nodes.filter(node => node.tagName === "button");
+  assert.deepEqual(controls.map(node => node.properties.dataHeadingLink), ["equipo-2", "equipo-3"]);
+  assert.ok(nodes.some(node => node.properties.id === "user-content-Equipamento"));
+  assert.ok(nodes.some(node => node.properties.id === "old-section"));
+  assert.ok(nodes.some(node => node.properties.id === "equipo-2"));
+  assert.ok(nodes.some(node => node.properties.id === "equipo-3"));
+});
+
 test("source item panels start closed and keep each bonus pool in one table", () => {
   const href = "https://www.divine-pride.net/database/item/23720/";
   const bonuses = Array.from({ length: 13 }, (_, i) => row(cell(txt(`DEF +${i}`)), cell(txt(`${i}%`))));
@@ -69,6 +82,30 @@ test("source item panels start closed and keep each bonus pool in one table", ()
   assert.deepEqual(visit(panel).filter(node => bonuses.includes(node)), bonuses);
   assert.ok(visit(panel).some(node => node.properties.href === href));
   assert.ok(nodes.includes(unmarked));
+});
+
+test("reform panels use the group title and icon while retaining item links in the table", () => {
+  const href = "https://www.divine-pride.net/database/item/500024/";
+  const icon = el("img", [], { src: "https://static.divine-pride.net/images/items/item/500024.png" });
+  const heading = row(el("td", [icon, link(href, "Armas Grises")], { colSpan: 2 }));
+  const labels = row(el("th", [txt("Objeto original")]), el("th", [txt("Objeto reformado")]));
+  const item = link(href, "Espada Gris-AD");
+  const source = table(heading, labels, row(cell(txt("Espada Gris")), cell(item)));
+  const tree: Root = { type: "root", children: [source] };
+  layoutWikiContent({
+    locale: "es", infoboxes: [], index: "En esta página", start: "Inicio",
+    details: "Ficha", overview: "Información", mount: "Montura", presentation: { sectionTables: [0] },
+  })(tree);
+  const panel = visit(tree).find(node => node.properties.className?.toString() === "wiki-item-panel");
+  assert.ok(panel);
+  assert.equal(panel.properties.open, undefined);
+  const summary = visit(panel).find(node => node.tagName === "summary");
+  assert.ok(summary);
+  assert.deepEqual(visit(summary)[0]?.children, [icon, txt("Armas Grises")]);
+  assert.ok(!visit(summary).some(node => node.tagName === "a"));
+  assert.ok(visit(panel).includes(labels));
+  assert.ok(visit(panel).includes(item));
+  assert.ok(!visit(panel).includes(heading));
 });
 
 test("the episode footer pairs its banner with an ordered navigation and highlights the next episode", () => {

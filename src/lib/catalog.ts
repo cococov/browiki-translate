@@ -35,7 +35,8 @@ export const home = byId.get(snapshot.home)!;
 export const sourceUrl = (entry: Entry) => `${sourceSite}/wiki/${encodeURIComponent(entry.title.replaceAll(" ", "_"))}`;
 export const historyUrl = (entry: Entry) => `${sourceSite}/index.php?curid=${entry.id}&action=history`;
 export const revisionUrl = (revision: number) => `${sourceSite}/index.php?oldid=${revision}`;
-export const articlePath = (locale: Locale, id: number) => id === home.id ? `/${locale}` : `/${locale}/wiki/${id}`;
+export const articlePath = (locale: Locale, id: number) =>
+  id === home.id ? `/${locale}` : `/${locale}/wiki/${encodeURIComponent(articleSegment(id))}`;
 export function getDestination(entry: Entry, fragment = "") {
   const visited = new Set<number>();
   while (entry.target && !visited.has(entry.id)) {
@@ -50,9 +51,8 @@ export function getDestination(entry: Entry, fragment = "") {
 }
 
 export function entryPath(locale: Locale, entry: Entry, fragment = "") {
-  if (locale === "pt") return articlePath(locale, entry.id);
   const destination = getDestination(entry, fragment);
-  if (destination.entry.redirect) return sourceUrl(entry);
+  if (destination.entry.redirect) return locale === "pt" ? articlePath(locale, entry.id) : sourceUrl(entry);
   const hash = destination.fragment ? `#${encodeURIComponent(destination.fragment.replaceAll(" ", "_"))}` : "";
   return articlePath(locale, destination.entry.id) + hash;
 }
@@ -71,6 +71,22 @@ export function getTitle(entry: Entry, locale: Locale) {
   if (edition && !edition.automatic) return edition.title;
   return getReference(entry.id, locale)?.title ?? skillTitles[entry.id]?.[locale] ?? edition?.title ?? entry.title;
 }
+
+const segments = new Map<number, string>();
+const bySegment = new Map<string, Entry>();
+// Canonical articles get first choice of slug. Redirects have no edition of their own.
+for (const entry of [...entries].sort((a, b) => Number(Boolean(a.redirect)) - Number(Boolean(b.redirect)) || a.id - b.id)) {
+  const title = headingSlug(entry.redirect ? entry.title : getTitle(entry, "en"));
+  const base = title || "wiki";
+  // Reserve numeric paths for previously shared links.
+  const segment = !title || /^\d+$/.test(base) || bySegment.has(base) ? `${base}~${entry.id}` : base;
+  segments.set(entry.id, segment);
+  bySegment.set(segment, entry);
+}
+
+export const articleSegment = (id: number) => segments.get(id) ?? String(id);
+export const getEntryBySegment = (segment: string) =>
+  bySegment.get(segment) ?? (/^[1-9]\d*$/.test(segment) ? getEntry(segment) : undefined);
 
 function normalize(value: string) {
   return value.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ").trim();

@@ -1,4 +1,7 @@
 {
+  "guides": {
+    "10939": {"es":"Reforma","en":"Reform","pt":"Reforma"}
+  },
   "classes": {
     "1743": {"es":"Espadachín","en":"Swordman","pt":"Espadachim","client":"JT_SWORDMAN"},
     "1744": {"es":"Caballero","en":"Knight","pt":"Cavaleiro","client":"JT_KNIGHT"},

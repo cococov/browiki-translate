@@ -28,6 +28,7 @@ export const copy = {
     topics: "Guías principales", otherGuides: "Otras guías", catalog: "Índice",
     relatedNavigation: "Navegación relacionada", copyNavigation: "Copiar comando de navegación",
     navigationCopied: "Copiado", navigationCopyFailed: "No se pudo copiar el comando",
+    copyHeading: "Copiar enlace", headingCopied: "Enlace copiado", headingCopyFailed: "No se pudo copiar el enlace",
     index: "Índice de bROWiki",
     search: "Buscar en la wiki", placeholder: "Busca una clase, habilidad o guía…",
     searchButton: "Buscar", results: "Resultados", noResults: "No encontramos artículos con esa búsqueda.",
@@ -51,6 +52,7 @@ export const copy = {
     topics: "Main guides", otherGuides: "Other guides", catalog: "Index",
     relatedNavigation: "Related navigation", copyNavigation: "Copy navigation command",
     navigationCopied: "Copied", navigationCopyFailed: "Could not copy the command",
+    copyHeading: "Copy link", headingCopied: "Link copied", headingCopyFailed: "Could not copy the link",
     index: "bROWiki index",
     search: "Search the wiki", placeholder: "Search for a class, skill, or guide…",
     searchButton: "Search", results: "Search results", noResults: "No articles matched your search.",
@@ -64,5 +66,6 @@ export const copy = {
     credit: "O conteúdo original é do",
     role: "O ROLA Tools traduz e faz correções.",
     original: "Ler no bROWiki",
+    copyHeading: "Copiar link", headingCopied: "Link copiado", headingCopyFailed: "Não foi possível copiar o link",
   },
 };

@@ -3,8 +3,10 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound, redirect } from "next/navigation";
 import { CatalogSearch } from "@/components/catalog-search";
+import { WikiHeading } from "@/components/wiki-heading";
 import { SourceLink, WikiShell } from "@/components/wiki-shell";
 import { articlePath, entryPath, getEntry, home, sourceSite } from "@/lib/catalog";
+import { headingSlug } from "@/lib/heading-slug";
 import { copy, isLocale } from "@/lib/locales";
 
 type Props = {
@@ -94,7 +96,7 @@ export default async function WikiHome({ params, searchParams }: Props) {
   if (!isLocale(locale)) notFound();
   if (locale === "pt") return <WikiShell locale={locale}>
     <div className="article-heading simple">
-      <h1>{home.title}</h1>
+      <WikiHeading as="h1" id={headingSlug(home.title)} title={home.title} locale={locale} />
       <SourceLink entry={home} locale={locale} />
     </div>
   </WikiShell>;
@@ -111,7 +113,7 @@ export default async function WikiHome({ params, searchParams }: Props) {
   return <WikiShell locale={locale}>
     <section className="hero">
       <div className="hero-content">
-        <h1>{text.title}</h1>
+        <WikiHeading as="h1" id={headingSlug(text.title)} title={text.title} locale={locale} />
         <p className="hero-description">{text.description}</p>
         <CatalogSearch locale={locale} />
         <p className="hero-credit">{text.credit} <a href={`${sourceSite}/wiki/BROWiki`} hrefLang="pt-BR">bROWiki <ArrowUpRight size={13} aria-hidden="true" /></a>. {text.role}</p>
@@ -125,8 +127,8 @@ export default async function WikiHome({ params, searchParams }: Props) {
       </div>
     </section>
 
-    <section className="featured-guides" aria-labelledby="featured-heading">
-      <h2 id="featured-heading">{text.featured}</h2>
+    <section className="featured-guides" id="featured-heading" aria-labelledby={headingSlug(text.featured)}>
+      <WikiHeading as="h2" id={headingSlug(text.featured)} title={text.featured} locale={locale} />
       <div className="featured-grid">
         {featuredGuides.map(guide => {
           const { id, image } = guide;
@@ -157,9 +159,9 @@ export default async function WikiHome({ params, searchParams }: Props) {
       </ul>
     </section>
 
-    <section className="main-guides" aria-labelledby="main-guides-heading">
+    <section className="main-guides" id="main-guides-heading" aria-labelledby={headingSlug(text.topics)}>
       <div className="main-guides-heading">
-        <h2 id="main-guides-heading">{text.topics}</h2>
+        <WikiHeading as="h2" id={headingSlug(text.topics)} title={text.topics} locale={locale} />
         {quests && <Link href={entryPath(locale, quests, "Eventos")} prefetch={false}>
           {text.eventCalendar}<ArrowRight size={15} aria-hidden="true" />
         </Link>}
@@ -176,11 +178,11 @@ export default async function WikiHome({ params, searchParams }: Props) {
       </ul>
     </section>
 
-    <section className="other-guides" aria-labelledby="other-guides-heading">
-      <h2 id="other-guides-heading">{text.otherGuides}</h2>
+    <section className="other-guides" id="other-guides-heading" aria-labelledby={headingSlug(text.otherGuides)}>
+      <WikiHeading as="h2" id={headingSlug(text.otherGuides)} title={text.otherGuides} locale={locale} />
       <div className="guide-groups">
         {guideGroups.map(group => <div key={group.en}>
-          <h3>{group[locale]}</h3>
+          <WikiHeading as="h3" id={headingSlug(group[locale])} title={group[locale]} locale={locale} />
           <ul>{group.entries.map(([id, es, en, fragment]) => {
             const entry = getEntry(id);
             if (!entry) return null;

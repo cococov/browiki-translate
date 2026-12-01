@@ -5,28 +5,32 @@ import Link from "next/link";
 import { notFound, permanentRedirect, redirect } from "next/navigation";
 import { ArticleBody } from "@/components/article-body";
 import { ArticleNavigation } from "@/components/article-navigation";
+import { WikiHeading } from "@/components/wiki-heading";
 import { getPresentation } from "@/lib/article-presentation";
 import { SourceLink, WikiShell } from "@/components/wiki-shell";
-import { articlePath, entries, entryPath, getEntry, getPublishedArticles, getReference, getTitle, getTranslation, historyUrl, home, license, revisionUrl } from "@/lib/catalog";
+import { articlePath, articleSegment, entries, entryPath, getEntry, getEntryBySegment, getPublishedArticles, getReference, getTitle, getTranslation, historyUrl, home, license, revisionUrl } from "@/lib/catalog";
 import { copy, isLocale, readingLocales } from "@/lib/locales";
 import { getInfoboxes, getNewerRevision, getRevisionDate, revisionsCheckedAt } from "@/lib/article-revisions";
+import { headingSlug } from "@/lib/heading-slug";
 
-type Props = { params: Promise<{ locale: string; id: string }> };
+type Props = { params: Promise<{ locale: string; slug: string }> };
 
 export const dynamic = "force-static";
 
 export function generateStaticParams() {
   const aliases = entries.filter(entry => entry.redirect && entry.target);
   return readingLocales.flatMap(locale => [...getPublishedArticles(locale), ...aliases]
-    .map(({ id }) => ({ locale, id: String(id) })));
+    .map(({ id }) => ({ locale, slug: articleSegment(id) })));
 }
 
 async function resolveArticle({ params }: Props) {
-  const { locale, id } = await params;
-  if (!isLocale(locale) || !/^[1-9]\d*$/.test(id)) notFound();
-  const entry = getEntry(id);
+  const { locale, slug: segment } = await params;
+  if (!isLocale(locale)) notFound();
+  let slug: string;
+  try { slug = decodeURIComponent(segment); } catch { notFound(); }
+  const entry = getEntryBySegment(slug);
   if (!entry) notFound();
-  return { locale, entry };
+  return { locale, entry, slug };
 }
 
 export async function generateMetadata(props: Props): Promise<Metadata> {
@@ -50,20 +54,26 @@ export async function generateMetadata(props: Props): Promise<Metadata> {
 }
 
 export default async function WikiArticle(props: Props) {
-  const { locale, entry } = await resolveArticle(props);
+  const { locale, entry, slug } = await resolveArticle(props);
   if (entry.id === home.id) permanentRedirect(articlePath(locale, entry.id));
-  if (locale !== "pt" && entry.redirect) {
+  if (entry.redirect) {
     const destination = entryPath(locale, entry);
-    if (destination.startsWith("/")) permanentRedirect(destination);
-    redirect(destination);
+    if (!destination.startsWith("/")) redirect(destination);
+    if (destination !== articlePath(locale, entry.id)) permanentRedirect(destination);
   }
+  if (slug !== articleSegment(entry.id)) permanentRedirect(articlePath(locale, entry.id));
   const text = copy[locale];
+  const title = getTitle(entry, locale);
+  const titleSlug = headingSlug(title);
+  const titleId = !titleSlug || ["wiki-start", "wiki-details", "wiki-overview"].includes(titleSlug) ? "wiki-title" : titleSlug;
   if (locale === "pt") return <WikiShell entry={entry} locale={locale}>
-    <div className="article-heading simple"><h1>{entry.title}</h1><SourceLink entry={entry} locale={locale} /></div>
+    <div className="article-heading simple">
+      <WikiHeading as="h1" id={titleId} title={title} locale={locale} />
+      <SourceLink entry={entry} locale={locale} />
+    </div>
   </WikiShell>;
 
   const reading = copy[locale];
-  const title = getTitle(entry, locale);
   const translation = getTranslation(entry.id, locale);
   const guide = translation ?? getReference(entry.id, locale);
   const htmlFile = translation?.htmlFile;
@@ -85,7 +95,7 @@ export default async function WikiArticle(props: Props) {
       </nav>
       <div className="article-heading" id="wiki-start">
         {guide && !translation?.automatic && <p className="article-kind">{translation ? reading.translation : reading.summary}</p>}
-        <h1 lang={!guide && title === entry.title ? "pt-BR" : undefined}>{title}</h1>
+        <WikiHeading as="h1" id={titleId} title={title} locale={locale} lang={!guide && title === entry.title ? "pt-BR" : undefined} />
         {guide ? (!htmlFile && <p className="article-description">{guide.description}</p>) : <p className="article-description">{reading.unavailable}</p>}
         <SourceLink entry={entry} locale={locale} />
         {modified && <div className="article-dates">
@@ -100,7 +110,7 @@ export default async function WikiArticle(props: Props) {
         {!guide && related && <Link className="button button-outline related" href={articlePath(locale, related.id)}>{getTitle(related, locale)}</Link>}
       </div>
       {content && <ArticleBody content={content} locale={locale} html={Boolean(htmlFile)} alphabetical={entry.id === 63}
-        infoboxes={translation && getInfoboxes(translation.sourceRevision)} presentation={presentation} />}
+        infoboxes={translation && getInfoboxes(translation.sourceRevision)} presentation={presentation} titleId={titleId} />}
       <ArticleNavigation pageId={entry.id} presentation={presentation} locale={locale} />
       <aside className="source-note">
         <span>{text.credit} <a href={historyUrl(entry)} hrefLang="pt-BR">bROWiki · {reading.contributors}</a>. {text.role}</span>

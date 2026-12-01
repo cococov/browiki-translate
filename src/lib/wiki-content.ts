@@ -63,6 +63,7 @@ type Options = {
   details: string;
   overview: string;
   mount: string;
+  titleId?: string;
   alphabetical?: boolean;
   presentation?: Presentation;
 };
@@ -300,11 +301,31 @@ function collapsedItemTable(table: Element, locale: ReadingLocale) {
   ]);
   const blocks = content.children.map(block => block.type === "element" && block.tagName === "table"
     ? tableFrame(block) : block);
-  return element("details", { className: ["wiki-item-panel"], id: table.properties.id }, [
+  return tableDisclosure(table.properties.id, label, title, [itemLink, ...blocks], content.properties.id);
+}
+
+function collapsedSectionTable(table: Element) {
+  const [head, firstRow] = onlyRows(table);
+  if (!head || !firstRow) return;
+  const [label, extra] = allElements(head);
+  if (!label || extra || !(Number(label.properties.colSpan) > 1) || !childrenOf(label, "img").length) return;
+  const title = textNodes(label).map(part => part.value).join("").trim();
+  if (!title) return;
+
+  const [body] = childrenOf(table, "tbody");
+  body.children.splice(body.children.indexOf(head), 1);
+  const { id, ...properties } = table.properties;
+  table.properties = properties;
+  return tableDisclosure(id, label, title, [tableFrame(table)]);
+}
+
+function tableDisclosure(id: Element["properties"]["id"], label: Element, title: string,
+  content: ElementContent[], contentId?: Element["properties"]["id"]) {
+  return element("details", { className: ["wiki-item-panel"], id }, [
     element("summary", { id: label.properties.id }, [
       element("span", { className: ["wiki-item-panel-title"] }, [...childrenOf(label, "img"), text(title)]),
     ]),
-    element("div", { className: ["wiki-item-panel-body"], id: content.properties.id }, [itemLink, ...blocks]),
+    element("div", { className: ["wiki-item-panel-body"], id: contentId }, content),
   ]);
 }
 
@@ -411,7 +432,9 @@ export function layoutWikiContent(options: Options) {
     const sections: Section[] = [];
     const ancestry: Section[] = [];
     const collapsedTables = new Set(options.presentation?.collapsedTables);
+    const sectionTables = new Set(options.presentation?.sectionTables);
     const tables: { parent: Root | Element; table: Element; boxed: boolean; collapsed: boolean }[] = [];
+    const headings: { node: Element; id: string; label: string }[] = [];
     let tableOffset = 0;
     let generatedHeading = 0;
     let spriteGroup = 0;
@@ -432,7 +455,9 @@ export function layoutWikiContent(options: Options) {
           const offset = tableOffset++;
           const boxed = offsets.has(offset);
           const episodes = !boxed ? episodeNavigation(node, options.locale) : undefined;
-          if (episodes) parent.children[parent.children.indexOf(node)] = episodes;
+          const section = !boxed && sectionTables.has(offset) ? collapsedSectionTable(node) : undefined;
+          const replacement = episodes ?? section;
+          if (replacement) parent.children[parent.children.indexOf(node)] = replacement;
           else if (!insideTable) tables.push({ parent, table: node, boxed, collapsed: collapsedTables.has(offset) });
           else if (isLabelTable(node)) node.properties.className = ["wiki-label-table"];
           inspect(node, true, attackSpeed || isAttackSpeedTable(node));
@@ -458,7 +483,7 @@ export function layoutWikiContent(options: Options) {
             const existingId = letter ?? childId(node);
             const id = existingId ?? `wiki-heading-${++generatedHeading}`;
             if (!existingId) node.properties.id = id;
-            node.properties.dataHeading = headingSlug(label);
+            headings.push({ node, id, label });
             const section = { id, label, level, children: [] };
             while (ancestry.length && ancestry[ancestry.length - 1].level >= level) ancestry.pop();
             (ancestry.at(-1)?.children ?? sections).push(section);
@@ -496,7 +521,34 @@ export function layoutWikiContent(options: Options) {
     const hasProse = tree.children.some(node => node.type === "element" && textNodes(node).some(part => part.value.trim()));
     if (!sections.length && hasProse) {
       sections.push({ id: "wiki-overview", label: options.overview, level: 2, children: [] });
-      if (primary) tree.children.unshift(element("h2", {}, [text(options.overview)]));
+      if (primary) {
+        const heading = element("h2", {}, [text(options.overview)]);
+        headings.push({ node: heading, id: "wiki-overview", label: options.overview });
+        tree.children.unshift(heading);
+      }
+    }
+    const ids = new Set(["wiki-start", "wiki-details", "wiki-overview"]);
+    if (options.titleId) ids.add(options.titleId);
+    function collectIds(parent: Root | Element) {
+      for (const node of allElements(parent)) {
+        if (typeof node.properties.id === "string") ids.add(node.properties.id);
+        collectIds(node);
+      }
+    }
+    collectIds(tree);
+    for (const { node, id, label } of headings) {
+      const base = headingSlug(label) || "wiki-section";
+      let fragment = base;
+      for (let suffix = 2; (fragment !== id && ids.has(fragment)) || ids.has(`user-content-${fragment}`); suffix++) {
+        fragment = `${base}-${suffix}`;
+      }
+      if (fragment !== id) {
+        if (node.properties.id) node.children.push(element("span", { id: fragment }));
+        else node.properties.id = fragment;
+      }
+      ids.add(fragment);
+      node.properties.dataHeading = fragment;
+      node.children.push(element("button", { dataHeadingLink: fragment, dataHeadingTitle: label }));
     }
     const links = [
       { id: "wiki-start", label: options.start, level: 1, children: [] },

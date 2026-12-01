@@ -9,6 +9,7 @@ import { copy, type ReadingLocale } from "@/lib/locales";
 import { layoutWikiContent } from "@/lib/wiki-content";
 import type { Presentation } from "@/lib/article-presentation";
 import { ArticleAnchors, CopyNavi } from "./article-interactions";
+import { HeadingLink } from "./wiki-heading";
 
 const articleSchema = {
   ...defaultSchema,
@@ -22,11 +23,12 @@ function fragmentLink(fragment: string, html: boolean) {
   return `#user-content-${fragment.slice(1)}`;
 }
 
-export function ArticleBody({ content, locale, infoboxes = [], presentation, html = false, alphabetical = false }: {
+export function ArticleBody({ content, locale, infoboxes = [], presentation, titleId, html = false, alphabetical = false }: {
   content: string;
   locale: ReadingLocale;
   infoboxes?: readonly number[];
   presentation?: Presentation;
+  titleId: string;
   html?: boolean;
   alphabetical?: boolean;
 }) {
@@ -34,7 +36,7 @@ export function ArticleBody({ content, locale, infoboxes = [], presentation, htm
 
   return <><ArticleAnchors /><Markdown remarkPlugins={[remarkGfm]} rehypePlugins={[
     ...(html ? [rehypeRaw, sanitizeArticle] : []),
-    [layoutWikiContent, { locale, infoboxes, index, start, details, overview, mount, presentation, alphabetical }],
+    [layoutWikiContent, { locale, infoboxes, index, start, details, overview, mount, presentation, alphabetical, titleId }],
   ]} skipHtml={!html}
     urlTransform={(url, key) => {
       if (key === "src") return articleImageSource(url);
@@ -50,6 +52,14 @@ export function ArticleBody({ content, locale, infoboxes = [], presentation, htm
       return defaultUrlTransform(url);
     }}
     components={{
+      button: ({ node, children, ...props }) => {
+        const fragment = node?.properties.dataHeadingLink;
+        const title = node?.properties.dataHeadingTitle;
+        if (typeof fragment === "string" && typeof title === "string") {
+          return <HeadingLink fragment={fragment} title={title} locale={locale} />;
+        }
+        return <button {...props}>{children}</button>;
+      },
       summary: ({ node, children, ...props }) => <summary {...props}>
         {props.className === "wiki-contents-title" && <ListTree size={16} aria-hidden="true" />}
         {children}<ChevronDown size={15} aria-hidden="true" />
