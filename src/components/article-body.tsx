@@ -22,18 +22,19 @@ function fragmentLink(fragment: string, html: boolean) {
   return `#user-content-${fragment.slice(1)}`;
 }
 
-export function ArticleBody({ content, locale, infoboxes = [], presentation, html = false }: {
+export function ArticleBody({ content, locale, infoboxes = [], presentation, html = false, alphabetical = false }: {
   content: string;
   locale: ReadingLocale;
   infoboxes?: readonly number[];
   presentation?: Presentation;
   html?: boolean;
+  alphabetical?: boolean;
 }) {
   const { contents: index, top: start, details, overview, mount } = copy[locale];
 
   return <><ArticleAnchors /><Markdown remarkPlugins={[remarkGfm]} rehypePlugins={[
     ...(html ? [rehypeRaw, sanitizeArticle] : []),
-    [layoutWikiContent, { locale, infoboxes, index, start, details, overview, mount, presentation }],
+    [layoutWikiContent, { locale, infoboxes, index, start, details, overview, mount, presentation, alphabetical }],
   ]} skipHtml={!html}
     urlTransform={(url, key) => {
       if (key === "src") return articleImageSource(url);

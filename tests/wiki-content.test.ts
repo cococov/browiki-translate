@@ -83,6 +83,27 @@ test("the job navigation keeps expanded jobs grouped under the source tier label
   assert.ok(expanded.rows[1].links.some(([id]) => id === 8556));
 });
 
+test("the glossary builds its index from the heading IDs and retains the symbol anchor", () => {
+  const links = [..."ABCDEFGHZO#"].map(letter => link(`#${letter}`, "translated"));
+  const legacyIndex = table(row(el("th", [el("p", links)])));
+  const headings = [["A", "to"], ["E", "and"], ["O", "the"], ["Y", "Y"], ["#", "#"]].map(([id, label]) =>
+    el("h2", [...(id === "#" ? [el("span", [], { id: "user-content-.23" })] : []),
+      el("span", [txt(label)], { id: `user-content-${id}` })]));
+  const tree: Root = { type: "root", children: [legacyIndex, ...headings] };
+  layoutWikiContent({
+    locale: "en", alphabetical: true, infoboxes: [], index: "On this page", start: "Overview",
+    details: "Quick facts", overview: "Details", mount: "Mount",
+  })(tree);
+
+  const index = visit(tree).find(node => node.properties.ariaLabel === "Alphabetical index");
+  assert.ok(index);
+  const indexLinks = visit(index).filter(node => node.tagName === "a");
+  assert.deepEqual(indexLinks.map(node => node.children), ["A", "E", "O", "Y", "#"].map(letter => [txt(letter)]));
+  assert.deepEqual(indexLinks.map(node => node.properties.href), ["A", "E", "O", "Y", "%23"].map(letter => `#user-content-${letter}`));
+  assert.deepEqual(headings[0].children[0], el("span", [txt("A")], { id: "user-content-A" }));
+  assert.ok(!visit(tree).includes(legacyIndex));
+});
+
 test("wiki markup restores coordinates, table tints and spaces around links", () => {
   const tower = link("/wiki/11047", "Torre sin fin");
   const coordinates = el("span", [el("span", [txt("alberta")]), el("span", [txt("214")]), el("span", [txt("78")])]);

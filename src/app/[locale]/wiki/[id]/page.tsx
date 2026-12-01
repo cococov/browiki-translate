@@ -99,7 +99,7 @@ export default async function WikiArticle(props: Props) {
         </div>}
         {!guide && related && <Link className="button button-outline related" href={articlePath(locale, related.id)}>{getTitle(related, locale)}</Link>}
       </div>
-      {content && <ArticleBody content={content} locale={locale} html={Boolean(htmlFile)}
+      {content && <ArticleBody content={content} locale={locale} html={Boolean(htmlFile)} alphabetical={entry.id === 63}
         infoboxes={translation && getInfoboxes(translation.sourceRevision)} presentation={presentation} />}
       <ArticleNavigation pageId={entry.id} presentation={presentation} locale={locale} />
       <aside className="source-note">

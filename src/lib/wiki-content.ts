@@ -63,6 +63,7 @@ type Options = {
   details: string;
   overview: string;
   mount: string;
+  alphabetical?: boolean;
   presentation?: Presentation;
 };
 
@@ -267,9 +268,35 @@ function localizeItem(anchor: Element, locale: ReadingLocale, attackSpeed: boole
 
 function sectionList(sections: Section[]): Element {
   return element("ul", {}, sections.map(({ id, label, children }) => element("li", {}, [
-    element("a", { href: `#${id}` }, [text(label)]),
+    element("a", { href: `#${encodeURIComponent(id)}` }, [text(label)]),
     ...(children.length ? [sectionList(children)] : []),
   ])));
+}
+
+const glossaryLetter = /^(?:user-content-)?([A-Z#])$/u;
+
+function alphabeticalHeading(heading: Element) {
+  for (const target of [heading, ...childrenOf(heading, "span")]) {
+    const { id } = target.properties;
+    const match = typeof id === "string" && glossaryLetter.exec(id);
+    if (match) {
+      target.children = [text(match[1])];
+      heading.properties.className = ["wiki-glossary-letter"];
+      return String(id);
+    }
+  }
+}
+
+function isAlphabeticalTable(table: Element) {
+  const [row, extraRow] = onlyRows(table);
+  if (!row || extraRow) return false;
+  const [cell, extraCell] = allElements(row);
+  if (cell?.tagName !== "th" || extraCell) return false;
+  const [paragraph, extraContent] = allElements(cell);
+  if (paragraph?.tagName !== "p" || extraContent) return false;
+  const links = allElements(paragraph);
+  return links.length >= 10 && links.every(link => link.tagName === "a" && /^#[A-Z#]$/u.test(String(link.properties.href)))
+    && paragraph.children.every(child => child.type !== "text" || !child.value.trim());
 }
 
 export function layoutWikiContent(options: Options) {
@@ -310,9 +337,10 @@ export function layoutWikiContent(options: Options) {
         if (!insideTable && /^h[1-6]$/.test(node.tagName)) {
           if (node.tagName === "h1") node.tagName = "h2";
           const level = Number(node.tagName[1]);
+          const letter = options.alphabetical && level === 2 ? alphabeticalHeading(node) : undefined;
           const label = textNodes(node).map(fragment => fragment.value).join("").trim().replace(/\s+/g, " ");
           if (label) {
-            const existingId = childId(node);
+            const existingId = letter ?? childId(node);
             const id = existingId ?? `wiki-heading-${++generatedHeading}`;
             if (!existingId) node.properties.id = id;
             node.properties.dataHeading = headingSlug(label);
@@ -329,12 +357,19 @@ export function layoutWikiContent(options: Options) {
     inspect(tree);
     const boxes = tables.filter(({ boxed }) => boxed);
     const primary = boxes.length === 1 ? boxes[0] : undefined;
+    const alphabetTable = options.alphabetical ? tables.find(({ boxed, table }) => !boxed && isAlphabeticalTable(table)) : undefined;
+    const letters = alphabetTable ? sections.filter(({ id }) => glossaryLetter.test(id)) : [];
+    const alphabet = letters.length && element("nav", {
+      className: ["wiki-glossary-index"], ariaLabel: options.locale === "es" ? "Índice alfabético" : "Alphabetical index",
+    }, [sectionList(letters)]);
     const tableFrame = (table: Element) => element("div", { className: ["table-scroll"], tabIndex: 0 }, [table]);
     for (const entry of tables) {
       const { parent, table, boxed } = entry;
       const index = parent.children.indexOf(table);
       if (entry === primary) {
         parent.children.splice(index, 1);
+      } else if (alphabet && entry === alphabetTable) {
+        parent.children[index] = alphabet;
       } else {
         const group = boxed ? undefined : sideBySideTables(table);
         const frame = group ? element("div", { className: ["wiki-table-group"], id: table.properties.id }, group.map(tableFrame))
@@ -365,7 +400,7 @@ export function layoutWikiContent(options: Options) {
     const prose = element("div", { className: ["wiki-prose", "prose"], id: "wiki-overview" },
       tree.children.filter((child): child is ElementContent => child.type !== "doctype"));
     tree.children = [element("div", {
-      className: ["wiki-columns", ...(facts ? ["wiki-columns-with-facts"] : [])],
+      className: ["wiki-columns", ...(facts ? ["wiki-columns-with-facts"] : []), ...(alphabet ? ["wiki-glossary"] : [])],
     }, [nav, ...(facts ? [facts] : []), prose])];
   };
 }
