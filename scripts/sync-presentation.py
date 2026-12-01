@@ -1,4 +1,4 @@
-"""Snapshot source table presentation, coordinates, related navigation and inventory icons."""
+"""Snapshot source figure alignment, tables, coordinates, related navigation and inventory icons."""
 import argparse
 import colorsys
 import hashlib
@@ -160,6 +160,10 @@ def main():
             raise ValueError(f"Revision mismatch for {page_id}")
         original = html.fromstring(html.tostring(prepare(payload, preserve_presentation=True), encoding="unicode"))
         layout = {}
+        if figures := [i for i, figure in enumerate(original.iter("figure"))
+                       if "mw-halign-right" in figure.get("class", "").split()
+                       and figure.xpath(".//img") and not figure.xpath("ancestor::table")]:
+            layout["rightFigures"] = figures
         if collapsed := [i for i, table in enumerate(original.iter("table"))
                          if "mw-collapsed" in table.get("class", "").split()
                          and not table.xpath("ancestor::table")]:

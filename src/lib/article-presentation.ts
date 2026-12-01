@@ -4,6 +4,7 @@ import labels from "../../data/navigation-labels.json" with { type: "json" };
 import type { ReadingLocale } from "./locales.ts";
 
 export type Presentation = {
+  rightFigures?: number[];
   collapsedTables?: number[];
   sectionTables?: number[];
   tints?: [number, string][];

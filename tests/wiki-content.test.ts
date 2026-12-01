@@ -45,6 +45,34 @@ test("layout preserves heading fragments, extracts the source infobox, and prese
   assert.ok(visit(contents).some(node => node.properties.href === "#wiki-details"));
 });
 
+test("source-aligned figures keep their placement after an introductory note", () => {
+  const note = el("div", [txt("Nota sobre este clan")]);
+  const image = el("img", [], { src: "https://media.browiki.org/example.jpg" });
+  const figure = el("figure", [image, el("figcaption")]);
+  const spacer = el("p", [el("br")]);
+  const introduction = el("p", [el("br"), txt("Los clanes reúnen a varios personajes."), el("br"), txt("Más información.")]);
+  const other = el("figure", [image, el("figcaption", [txt("Una captura")])]);
+  const section = el("div", [note, figure, spacer, introduction, el("h2", [txt("Información")]), other]);
+  const tree: Root = { type: "root", children: [section] };
+  layoutWikiContent({
+    locale: "es", infoboxes: [], index: "En esta página", start: "Inicio",
+    details: "Ficha", overview: "Información", mount: "Montura", presentation: { rightFigures: [0] },
+  })(tree);
+  assert.deepEqual(figure.properties.className, ["wiki-right-figure"]);
+  assert.equal(section.children[0], note);
+  assert.equal(section.children[2], introduction);
+  assert.deepEqual(introduction.children, [txt("Los clanes reúnen a varios personajes."), el("br"), txt("Más información.")]);
+  assert.equal(other.properties.className, undefined);
+});
+
+test("the Clan and Party revisions record the right-aligned introductory image", () => {
+  for (const id of [97, 98]) {
+    const edition = getTranslation(id, "es");
+    assert.ok(edition);
+    assert.deepEqual(getPresentation(edition.sourceRevision).rightFigures, [0]);
+  }
+});
+
 test("copyable titles keep existing IDs and distinguish repeated or reserved headings", () => {
   const first = el("h2", [el("span", [txt("Équipo")], { id: "user-content-Equipamento" })]);
   const second = el("h3", [txt("Equipo")], { id: "old-section" });

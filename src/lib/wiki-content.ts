@@ -90,6 +90,22 @@ function allElements(parent: Element | Root): Element[] {
   return children.filter((child): child is Element => child.type === "element");
 }
 
+function trimFigureSpacing(parent: Root | Element, figure: Element) {
+  const blank = (node: RootContent) => (node.type === "text" && !node.value.trim())
+    || (node.type === "element" && node.tagName === "br" && !node.properties.id);
+  for (let index = parent.children.indexOf(figure) + 1; index < parent.children.length; index++) {
+    const node = parent.children[index];
+    if (node.type === "text" && !node.value.trim()) continue;
+    if (node.type !== "element" || node.tagName !== "p" || node.properties.id) break;
+    const firstContent = node.children.findIndex(child => !blank(child));
+    if (firstContent >= 0) {
+      node.children.splice(0, firstContent);
+      break;
+    }
+    parent.children.splice(index--, 1);
+  }
+}
+
 function isListDecoration(node: ElementContent): boolean {
   if (node.type === "text") return !node.value.trim();
   return node.type === "comment" || (node.type === "element" && inlineListMarkup.has(node.tagName)
@@ -433,9 +449,11 @@ export function layoutWikiContent(options: Options) {
     const ancestry: Section[] = [];
     const collapsedTables = new Set(options.presentation?.collapsedTables);
     const sectionTables = new Set(options.presentation?.sectionTables);
+    const rightFigures = new Set(options.presentation?.rightFigures);
     const tables: { parent: Root | Element; table: Element; boxed: boolean; collapsed: boolean }[] = [];
     const headings: { node: Element; id: string; label: string }[] = [];
     let tableOffset = 0;
+    let figureOffset = 0;
     let generatedHeading = 0;
     let spriteGroup = 0;
 
@@ -446,9 +464,15 @@ export function layoutWikiContent(options: Options) {
         if (node.tagName === "ul") alignArticleList(node, options.locale, previous);
         if (node.tagName === "ol") formatReferences(node, options.locale);
         if (!insideTable && node.tagName === "li") formatNextEpisode(node);
-        if (!insideTable && !previous && node.tagName === "figure"
-            && childrenOf(node, "figcaption").length && allElements(parent)[1]?.tagName === "p") {
-          node.properties.className = ["wiki-intro-figure"];
+        if (node.tagName === "figure") {
+          const rightAligned = rightFigures.has(figureOffset++);
+          if (!insideTable && rightAligned) {
+            node.properties.className = ["wiki-right-figure"];
+            trimFigureSpacing(parent, node);
+          } else if (!insideTable && !previous && childrenOf(node, "figcaption").length
+              && allElements(parent)[1]?.tagName === "p") {
+            node.properties.className = ["wiki-intro-figure"];
+          }
         }
         previous = node;
         if (node.tagName === "table") {
