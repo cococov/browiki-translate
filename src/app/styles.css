@@ -23,7 +23,6 @@
   --shadow: 0 10px 26px rgb(0 0 0 / 0.2);
   --shadow-soft: 0 4px 14px rgb(0 0 0 / 0.16);
   --radius: 8px;
-  --table-header-divider: color-mix(in srgb, var(--line-strong) 65%, var(--table-header-bg));
 }
 
 [data-theme="light"] {
@@ -41,6 +40,7 @@
   --panel-3: #fbf9ff;
   --table-header-bg: #e8e1f2;
   --table-header-text: #493b5b;
+  --table-header-divider: #8876a5;
   --line: #e4dcf6;
   --line-strong: #bba9e4;
   --text: #20172f;
@@ -256,6 +256,7 @@ h2 { margin: 0; letter-spacing: -.02em; line-height: 1.2; font-size: clamp(1.4re
 .prose th { background: var(--table-header-bg); color: var(--table-header-text); font-weight: 700; }
 .prose :is(th, td) + :is(th, td) { border-inline-start: 1px solid var(--line); }
 .prose tbody tr + tr { border-top: 1px solid var(--line); }
+[data-theme="light"] .prose th { border: 1px solid var(--table-header-divider); }
 .prose table:not(:has(table)) > tbody > tr:nth-child(even) > td:not([data-wiki-tint]) { background: var(--panel-3); }
 .prose caption { padding: 7px; background: var(--panel-2); color: var(--text); font-weight: 700; }
 .prose :is(th, td) > p:last-child, .prose :is(th, td) > ul:last-child { margin-bottom: 0; }
@@ -267,7 +268,7 @@ h2 { margin: 0; letter-spacing: -.02em; line-height: 1.2; font-size: clamp(1.4re
 :is(.wiki-facts, .wiki-inline-facts) .table-scroll > table > tbody > tr:first-child > :is(th, td):only-child { background: var(--panel-2); color: var(--accent-strong); font-size: 1rem; font-weight: 750; }
 :is(.wiki-facts, .wiki-inline-facts) .table-scroll > table > tbody > tr:first-child > :is(th, td):only-child > span { margin-inline-end: 4px; }
 :is(.wiki-facts, .wiki-inline-facts) :is(td, th) { overflow-wrap: anywhere; }
-:is(.wiki-facts, .wiki-inline-facts) .table-scroll > table > tbody > tr > th[colspan]:only-child { border-block: 1px solid var(--line-strong); }
+:is(.wiki-facts, .wiki-inline-facts) .table-scroll > table > tbody > tr > th[colspan]:only-child { border-block: 1px solid var(--table-header-divider, var(--line-strong)); }
 :is(.wiki-facts, .wiki-inline-facts) img:is([width="300"], [width="320"], [width="330"], [width="350"], [width="360"], [width="370"]) { display: block; margin-inline: auto; }
 [data-wiki-tint="rose"] { --cell-tint: #d95872; }
 [data-wiki-tint="green"] { --cell-tint: #44aa75; }
