@@ -16,6 +16,10 @@ test("LATAM names are keyed to the same class, skill and instance across both re
     [10300, "Ejecutor", "Shadow Cross"],
     [849, "Golpe Fulminante", "Bash"],
     [11589, "Arena Nocturna de Geffen", "Geffen Night Arena"],
+    [10116, "Lluvia de meteoros", "Rain of Meteor"],
+    [10117, "Ruptura terrestre", "Ground Drive"],
+    [10474, "Pneumaticus Procella", "Pneumaticus Procella"],
+    [11255, "Talismán del Robo de Almas", "Talisman of Soul Stealing"],
   ] as const;
 
   for (const [id, es, en] of cases) {
@@ -26,6 +30,27 @@ test("LATAM names are keyed to the same class, skill and instance across both re
     assert.equal(getTranslation(id, "es")?.title, es);
     assert.equal(getTranslation(id, "en")?.title, en);
     assert.equal(getTitle(entry, "pt"), entry.title);
+  }
+});
+
+test("meteor skill pages keep local names, the original IDs and the correct meteorite counts", () => {
+  const samples = [
+    ["en", "Rain of Meteor", "Meteorites", "1 Meteorite", "8 Meteorites"],
+    ["es", "Lluvia de meteoros", "Meteoritos", "1 meteorito", "8 meteoritos"],
+  ] as const;
+
+  for (const [locale, name, column, one, eight] of samples) {
+    const article = body(10116, locale);
+    assert.ok(article.includes(`>${name}</a>`));
+    assert.ok(article.includes("/database/skill/769"));
+    assert.ok(article.includes(`<th>${column}</th>`));
+    assert.ok(article.includes(`rowspan="5">${one}`));
+    assert.ok(article.includes(`rowspan="5">${eight}`));
+    assert.doesNotMatch(article, /RAIN OF METEOR|Meteorists|Meteorology|Meteoristas|Meteorología/);
+    for (const id of [428, 7538, 10432, 11311]) {
+      assert.ok(body(id, locale).includes(column));
+      assert.doesNotMatch(body(id, locale), /Meteorists|Meteoristas/);
+    }
   }
 });
 
