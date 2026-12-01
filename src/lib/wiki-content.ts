@@ -3,13 +3,12 @@ import itemNames from "../../data/item-names.json" with { type: "json" };
 import terminology from "../../data/terminology.json" with { type: "json" };
 import type { ReadingLocale } from "./locales.ts";
 
+import { decorateArticle, linkedItemId } from "./article-inline.ts";
+import { headingSlug } from "./heading-slug.ts";
+import type { Presentation } from "./article-presentation.ts";
+
 const skillTitles: Record<string, unknown> = terminology.skillTitles;
 const names: Record<string, Partial<Record<ReadingLocale, string>>> = itemNames;
-const itemLinks = [
-  /^https?:\/\/(?:www\.)?divine-pride\.net\/database\/item\/([1-9]\d*)(?:[/?#]|$)/i,
-  /^https?:\/\/ro\.gnjoy(?:americas|latam)\.com\/(?:(?:en|es|pt)\/)?intro\/database\/(?:armor|weapon|consumable|card|etc|costume)\/detail\/([1-9]\d*)(?:[/?#]|$)/i,
-];
-
 // These links illustrate equipment types in bROWiki's attack-speed tables.
 const equipmentTypes: Record<string, Record<ReadingLocale, string>> = {
   2103: { en: "Shield", es: "Escudo" },
@@ -47,6 +46,7 @@ type Options = {
   details: string;
   overview: string;
   mount: string;
+  presentation?: Presentation;
 };
 
 const text = (value: string): Text => ({ type: "text", value });
@@ -128,13 +128,41 @@ function skillList(table: Element) {
       if (!id || !skillTitles[id] || allElements(labelCell).length !== 1) return undefined;
       const icon = allElements(iconCell).flatMap(node => node.tagName === "a" ? [node] : childrenOf(node, "a"))[0];
       if (!icon || icon.properties.href !== href || childrenOf(icon, "img").length !== 1) return undefined;
-      skills.push(element("li", {}, [
+      skills.push(element("li", { dataWikiTint: marker.properties.dataWikiTint }, [
         element("a", { href }, [...icon.children, ...label.children]),
       ]));
     }
   }
   if (skills.length < 2) return undefined;
   return element("ul", { className: ["wiki-skill-list"] }, skills);
+}
+
+function onlyRows(table: Element) {
+  const [body] = allElements(table);
+  return body?.tagName === "tbody" && allElements(table).length === 1 ? childrenOf(body, "tr") : [];
+}
+
+function isLabelTable(table: Element) {
+  const [row, extra] = onlyRows(table);
+  if (!row || extra) return false;
+  const [icon, name, other] = allElements(row);
+  return icon?.tagName === "td" && name?.tagName === "td" && !other
+    && !textNodes(icon).some(part => part.value.trim())
+    && textNodes(name).some(part => part.value.trim());
+}
+
+function sideBySideTables(table: Element) {
+  const [row, extra] = onlyRows(table);
+  if (!row || extra || row.properties.id) return;
+  const cells = allElements(row);
+  if (cells.length < 2 || cells.length > 4) return;
+  const tables = cells.flatMap(cell => {
+    if (cell.tagName !== "td" || cell.properties.id || cell.properties.rowSpan || cell.properties.colSpan
+        || cell.children.some(child => child.type === "text" && child.value.trim())) return [];
+    const [inner, other] = allElements(cell);
+    return inner?.tagName === "table" && !other ? [inner] : [];
+  });
+  return tables.length === cells.length ? tables : undefined;
 }
 
 function isAttackSpeedTable(table: Element): boolean {
@@ -146,9 +174,7 @@ function isAttackSpeedTable(table: Element): boolean {
 }
 
 function localizeItem(anchor: Element, locale: ReadingLocale, attackSpeed: boolean) {
-  const href = anchor.properties.href;
-  if (typeof href !== "string") return;
-  const item = itemLinks.map(pattern => pattern.exec(href)?.[1]).find(Boolean);
+  const item = linkedItemId(anchor.properties.href);
   const name = item && (attackSpeed ? equipmentTypes[item] : names[item])?.[locale];
   if (!name) return;
   const label = textNodes(anchor).filter(fragment => fragment.value.trim());
@@ -169,6 +195,7 @@ function sectionList(sections: Section[]): Element {
 
 export function layoutWikiContent(options: Options) {
   return (tree: Root) => {
+    decorateArticle(tree, options.presentation);
     const offsets = new Set(options.infoboxes);
     const sections: Section[] = [];
     const ancestry: Section[] = [];
@@ -183,10 +210,16 @@ export function layoutWikiContent(options: Options) {
         if (node.tagName === "table") {
           const boxed = offsets.has(tableOffset++);
           if (!insideTable) tables.push({ parent, table: node, boxed });
+          else if (isLabelTable(node)) node.properties.className = ["wiki-label-table"];
           inspect(node, true, attackSpeed || isAttackSpeedTable(node));
           continue;
         }
-        if (node.tagName === "a") localizeItem(node, options.locale, attackSpeed);
+        if (node.tagName === "a") {
+          localizeItem(node, options.locale, attackSpeed);
+          if (attackSpeed && node.properties.href === "/wiki/1834") {
+            node.children = [text(options.locale === "es" ? "Vel. de ataque" : "Attack Speed")];
+          }
+        }
         if (node.tagName === "th" && node.children.length === 1) {
           const [label] = node.children;
           if (label.type === "text" && label.value.trim() === "Sprita") label.value = "Sprite";
@@ -200,6 +233,7 @@ export function layoutWikiContent(options: Options) {
             const existingId = childId(node);
             const id = existingId ?? `wiki-heading-${++generatedHeading}`;
             if (!existingId) node.properties.id = id;
+            node.properties.dataHeading = headingSlug(label);
             const section = { id, label, level, children: [] };
             while (ancestry.length && ancestry[ancestry.length - 1].level >= level) ancestry.pop();
             (ancestry.at(-1)?.children ?? sections).push(section);
@@ -220,7 +254,9 @@ export function layoutWikiContent(options: Options) {
       if (entry === primary) {
         parent.children.splice(index, 1);
       } else {
-        const frame = (boxed ? undefined : skillList(table)) ?? tableFrame(table);
+        const group = boxed ? undefined : sideBySideTables(table);
+        const frame = group ? element("div", { className: ["wiki-table-group"], id: table.properties.id }, group.map(tableFrame))
+          : (boxed ? undefined : skillList(table)) ?? tableFrame(table);
         parent.children[index] = boxed ? element("div", { className: ["wiki-inline-facts"] }, [frame]) : frame;
       }
     }

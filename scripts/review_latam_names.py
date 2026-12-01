@@ -11,6 +11,8 @@ from audit_translations import protected_attrs
 from translate_articles import ARTICLES, CATALOG, LANGUAGES, PROJECT, TERMINOLOGY, normalize, numbers, prepare, preserve_space
 
 GUIDES = {
+    72: ("Manage items, compare gear, and learn how equipment and inventory work.",
+         "Gestiona objetos, compara equipo y consulta cómo funcionan el equipamiento y el inventario."),
     64: ("Classes, job changes, and transcendent jobs in Ragnarok Online LATAM.",
          "Clases, cambios de clase y renacimiento en Ragnarok Online LATAM."),
     67: ("The Skill Window, shortcuts, skill reset, casting, cooldowns, and status icons.",
@@ -112,6 +114,7 @@ def main():
     cli.add_argument("source", type=Path)
     cli.add_argument("output", type=Path)
     cli.add_argument("--prose", action="store_true", help="Only apply the editorial pass to selected articles")
+    cli.add_argument("--ids", type=int, nargs="+")
     args = cli.parse_args()
 
     names, aliases = canonical_names()
@@ -126,7 +129,7 @@ def main():
     for entry in revisions:
         page_id, locale = entry["id"], entry["locale"]
         selected = page_id in editorial or (not args.prose and (page_id in GUIDES or page_id in names))
-        if page_id not in ARTICLES or not selected:
+        if page_id not in ARTICLES or not selected or (args.ids and page_id not in args.ids):
             continue
         if not entry.get("automatic") or not entry.get("htmlFile"):
             continue
@@ -139,7 +142,7 @@ def main():
         edits = {**phrases, key: {**phrases.get(key, {}), **editorial.get(page_id, {})}}
         applied = review(entry, original, translated, names, aliases, edits)
 
-        title = names.get(page_id, {}).get(locale, entry["title"])
+        title = {"en": "Items", "es": "Objetos"}[locale] if page_id == 72 else names.get(page_id, {}).get(locale, entry["title"])
         description = GUIDES[page_id][LANGUAGES.index(locale)] if page_id in GUIDES else entry["description"]
         if page_id in editorial:
             description = prose_description(original, translated, editorial[page_id], description)

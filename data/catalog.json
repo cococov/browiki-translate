@@ -1,5 +1,5 @@
 {
-  "indexedAt": "2026-12-01T03:17:20.564Z",
+  "indexedAt": "2026-12-01T06:40:29.714Z",
   "home": 1,
   "pages": [
     {
@@ -13,7 +13,9 @@
     {
       "id": 59,
       "title": "Servidores",
-      "redirect": true
+      "redirect": true,
+      "target": 58,
+      "fragment": "Servidores"
     },
     {
       "id": 60,
@@ -88,17 +90,23 @@
     {
       "id": 78,
       "title": "Tamanho",
-      "redirect": true
+      "redirect": true,
+      "target": 77,
+      "fragment": "Tamanho"
     },
     {
       "id": 79,
       "title": "Raças",
-      "redirect": true
+      "redirect": true,
+      "target": 77,
+      "fragment": "Raças"
     },
     {
       "id": 80,
       "title": "Propriedade",
-      "redirect": true
+      "redirect": true,
+      "target": 77,
+      "fragment": "Propriedade"
     },
     {
       "id": 81,
@@ -111,7 +119,9 @@
     {
       "id": 83,
       "title": "Midgard",
-      "redirect": true
+      "redirect": true,
+      "target": 7422,
+      "fragment": "Reino de Rune-Midgard"
     },
     {
       "id": 84,
@@ -120,12 +130,16 @@
     {
       "id": 85,
       "title": "Modo Pesadelo",
-      "redirect": true
+      "redirect": true,
+      "target": 7422,
+      "fragment": "Modo Pesadelo"
     },
     {
       "id": 86,
       "title": "Portal do Abismo",
-      "redirect": true
+      "redirect": true,
+      "target": 96,
+      "fragment": "Portal do Abismo"
     },
     {
       "id": 87,
@@ -186,7 +200,9 @@
     {
       "id": 101,
       "title": "Equipamentos",
-      "redirect": true
+      "redirect": true,
+      "target": 72,
+      "fragment": "Equipamentos"
     },
     {
       "id": 102,
@@ -199,7 +215,9 @@
     {
       "id": 107,
       "title": "Autoconjuração",
-      "redirect": true
+      "redirect": true,
+      "target": 72,
+      "fragment": "Autoconjuração"
     },
     {
       "id": 108,
@@ -226,12 +244,16 @@
     {
       "id": 113,
       "title": "Catálogo de Vendas",
-      "redirect": true
+      "redirect": true,
+      "target": 94,
+      "fragment": "Busca de Lojas"
     },
     {
       "id": 114,
       "title": "Experiência",
-      "redirect": true
+      "redirect": true,
+      "target": 65,
+      "fragment": "Experiência"
     },
     {
       "id": 116,
@@ -3136,7 +3158,9 @@
     {
       "id": 844,
       "title": "Concentração",
-      "redirect": true
+      "redirect": true,
+      "target": 10275,
+      "fragment": "Concentração"
     },
     {
       "id": 845,
@@ -3951,92 +3975,128 @@
     {
       "id": 1809,
       "title": "HP",
-      "redirect": true
+      "redirect": true,
+      "target": 66,
+      "fragment": "HP"
     },
     {
       "id": 1810,
       "title": "SP",
-      "redirect": true
+      "redirect": true,
+      "target": 66,
+      "fragment": "SP"
     },
     {
       "id": 1811,
       "title": "Conjuração",
-      "redirect": true
+      "redirect": true,
+      "target": 66,
+      "fragment": "Conjuração"
     },
     {
       "id": 1812,
       "title": "Alcance",
-      "redirect": true
+      "redirect": true,
+      "target": 66,
+      "fragment": "Alcance"
     },
     {
       "id": 1813,
       "title": "INT",
-      "redirect": true
+      "redirect": true,
+      "target": 66,
+      "fragment": "Inteligência"
     },
     {
       "id": 1814,
       "title": "DES",
-      "redirect": true
+      "redirect": true,
+      "target": 66,
+      "fragment": "Destreza"
     },
     {
       "id": 1815,
       "title": "AGI",
-      "redirect": true
+      "redirect": true,
+      "target": 66,
+      "fragment": "Agilidade"
     },
     {
       "id": 1816,
       "title": "FOR",
-      "redirect": true
+      "redirect": true,
+      "target": 66,
+      "fragment": "Força"
     },
     {
       "id": 1817,
       "title": "VIT",
-      "redirect": true
+      "redirect": true,
+      "target": 66,
+      "fragment": "Vitalidade"
     },
     {
       "id": 1818,
       "title": "SOR",
-      "redirect": true
+      "redirect": true,
+      "target": 66,
+      "fragment": "Sorte"
     },
     {
       "id": 1819,
       "title": "Drop",
-      "redirect": true
+      "redirect": true,
+      "target": 65,
+      "fragment": "Drop"
     },
     {
       "id": 1820,
       "title": "ASPD",
-      "redirect": true
+      "redirect": true,
+      "target": 66,
+      "fragment": "Velocidade de Ataque"
     },
     {
       "id": 1821,
       "title": "ATQ",
-      "redirect": true
+      "redirect": true,
+      "target": 66,
+      "fragment": "Ataque Físico"
     },
     {
       "id": 1822,
       "title": "DEF",
-      "redirect": true
+      "redirect": true,
+      "target": 66,
+      "fragment": "Defesa Física"
     },
     {
       "id": 1823,
       "title": "Crítico",
-      "redirect": true
+      "redirect": true,
+      "target": 66,
+      "fragment": "Crítico"
     },
     {
       "id": 1824,
       "title": "Agilidade",
-      "redirect": true
+      "redirect": true,
+      "target": 66,
+      "fragment": "Agilidade"
     },
     {
       "id": 1825,
       "title": "ATQM",
-      "redirect": true
+      "redirect": true,
+      "target": 66,
+      "fragment": "Ataque Mágico"
     },
     {
       "id": 1826,
       "title": "Destreza",
-      "redirect": true
+      "redirect": true,
+      "target": 66,
+      "fragment": "Destreza"
     },
     {
       "id": 1827,
@@ -4047,172 +4107,240 @@
     {
       "id": 1828,
       "title": "Inteligência",
-      "redirect": true
+      "redirect": true,
+      "target": 66,
+      "fragment": "Inteligência"
     },
     {
       "id": 1829,
       "title": "Velocidade de Ataque",
-      "redirect": true
+      "redirect": true,
+      "target": 66,
+      "fragment": "Velocidade de Ataque"
     },
     {
       "id": 1830,
       "title": "Defesa",
-      "redirect": true
+      "redirect": true,
+      "target": 66,
+      "fragment": "Defesa Física"
     },
     {
       "id": 1831,
       "title": "EXP",
-      "redirect": true
+      "redirect": true,
+      "target": 65,
+      "fragment": "Experiência"
     },
     {
       "id": 1832,
       "title": "Sorte",
-      "redirect": true
+      "redirect": true,
+      "target": 66,
+      "fragment": "Sorte"
     },
     {
       "id": 1833,
       "title": "Vitalidade",
-      "redirect": true
+      "redirect": true,
+      "target": 66,
+      "fragment": "Vitalidade"
     },
     {
       "id": 1834,
       "title": "Velocidade de ataque",
-      "redirect": true
+      "redirect": true,
+      "target": 66,
+      "fragment": "Velocidade de Ataque"
     },
     {
       "id": 1835,
       "title": "Velocidade de movimento",
-      "redirect": true
+      "redirect": true,
+      "target": 66,
+      "fragment": "Velocidade de Movimento"
     },
     {
       "id": 1836,
       "title": "Ataque Físico",
-      "redirect": true
+      "redirect": true,
+      "target": 66,
+      "fragment": "Ataque Físico"
     },
     {
       "id": 1837,
       "title": "Ataque",
-      "redirect": true
+      "redirect": true,
+      "target": 66,
+      "fragment": "Ataque Físico"
     },
     {
       "id": 1838,
       "title": "Defesa Mágica",
-      "redirect": true
+      "redirect": true,
+      "target": 66,
+      "fragment": "Defesa Mágica"
     },
     {
       "id": 1839,
       "title": "Peso",
-      "redirect": true
+      "redirect": true,
+      "target": 66,
+      "fragment": "Peso"
     },
     {
       "id": 1840,
       "title": "Amorfo",
-      "redirect": true
+      "redirect": true,
+      "target": 77,
+      "fragment": "Raças"
     },
     {
       "id": 1841,
       "title": "Anjo",
-      "redirect": true
+      "redirect": true,
+      "target": 77,
+      "fragment": "Raças"
     },
     {
       "id": 1842,
       "title": "Bruto",
-      "redirect": true
+      "redirect": true,
+      "target": 77,
+      "fragment": "Raças"
     },
     {
       "id": 1843,
       "title": "Demônio",
-      "redirect": true
+      "redirect": true,
+      "target": 77,
+      "fragment": "Raças"
     },
     {
       "id": 1844,
       "title": "Dragão",
-      "redirect": true
+      "redirect": true,
+      "target": 77,
+      "fragment": "Raças"
     },
     {
       "id": 1845,
       "title": "Dragões",
-      "redirect": true
+      "redirect": true,
+      "target": 77,
+      "fragment": "Raças"
     },
     {
       "id": 1846,
       "title": "Humanoide",
-      "redirect": true
+      "redirect": true,
+      "target": 77,
+      "fragment": "Raças"
     },
     {
       "id": 1847,
       "title": "Inseto",
-      "redirect": true
+      "redirect": true,
+      "target": 77,
+      "fragment": "Raças"
     },
     {
       "id": 1848,
       "title": "Morto-Vivo",
-      "redirect": true
+      "redirect": true,
+      "target": 77,
+      "fragment": "Raças"
     },
     {
       "id": 1849,
       "title": "Mortos-Vivos",
-      "redirect": true
+      "redirect": true,
+      "target": 77,
+      "fragment": "Raças"
     },
     {
       "id": 1850,
       "title": "Peixe",
-      "redirect": true
+      "redirect": true,
+      "target": 77,
+      "fragment": "Raças"
     },
     {
       "id": 1851,
       "title": "Planta",
-      "redirect": true
+      "redirect": true,
+      "target": 77,
+      "fragment": "Raças"
     },
     {
       "id": 1852,
       "title": "Neutro",
-      "redirect": true
+      "redirect": true,
+      "target": 77,
+      "fragment": "Propriedade"
     },
     {
       "id": 1853,
       "title": "Fogo",
-      "redirect": true
+      "redirect": true,
+      "target": 77,
+      "fragment": "Propriedade"
     },
     {
       "id": 1854,
       "title": "Vento",
-      "redirect": true
+      "redirect": true,
+      "target": 77,
+      "fragment": "Propriedade"
     },
     {
       "id": 1855,
       "title": "Terra",
-      "redirect": true
+      "redirect": true,
+      "target": 77,
+      "fragment": "Propriedade"
     },
     {
       "id": 1856,
       "title": "Água",
-      "redirect": true
+      "redirect": true,
+      "target": 77,
+      "fragment": "Propriedade"
     },
     {
       "id": 1857,
       "title": "Sagrado",
-      "redirect": true
+      "redirect": true,
+      "target": 77,
+      "fragment": "Propriedade"
     },
     {
       "id": 1858,
       "title": "Sombrio",
-      "redirect": true
+      "redirect": true,
+      "target": 77,
+      "fragment": "Propriedade"
     },
     {
       "id": 1859,
       "title": "Maldito",
-      "redirect": true
+      "redirect": true,
+      "target": 77,
+      "fragment": "Propriedade"
     },
     {
       "id": 1860,
       "title": "Veneno",
-      "redirect": true
+      "redirect": true,
+      "target": 77,
+      "fragment": "Propriedade"
     },
     {
       "id": 1861,
       "title": "Fantasma",
-      "redirect": true
+      "redirect": true,
+      "target": 77,
+      "fragment": "Propriedade"
     },
     {
       "id": 1862,
@@ -4307,7 +4435,9 @@
     {
       "id": 2042,
       "title": "DEFM",
-      "redirect": true
+      "redirect": true,
+      "target": 66,
+      "fragment": "Defesa Mágica"
     },
     {
       "id": 2043,
@@ -4318,82 +4448,114 @@
     {
       "id": 2044,
       "title": "Precisão (Atributo)",
-      "redirect": true
+      "redirect": true,
+      "target": 66,
+      "fragment": "Precisão"
     },
     {
       "id": 2045,
       "title": "Esquiva",
-      "redirect": true
+      "redirect": true,
+      "target": 66,
+      "fragment": "Esquiva"
     },
     {
       "id": 2046,
       "title": "Nível de classe",
-      "redirect": true
+      "redirect": true,
+      "target": 65,
+      "fragment": "Nível de Classe"
     },
     {
       "id": 2047,
       "title": "Petrificação",
-      "redirect": true
+      "redirect": true,
+      "target": 74,
+      "fragment": "Petrificação"
     },
     {
       "id": 2049,
       "title": "NPC",
-      "redirect": true
+      "redirect": true,
+      "target": 63,
+      "fragment": "N"
     },
     {
       "id": 2050,
       "title": "Morto-vivo",
-      "redirect": true
+      "redirect": true,
+      "target": 77,
+      "fragment": "Raças"
     },
     {
       "id": 2051,
       "title": "Maldição",
-      "redirect": true
+      "redirect": true,
+      "target": 74,
+      "fragment": "Maldição"
     },
     {
       "id": 2052,
       "title": "Mortos-vivos",
-      "redirect": true
+      "redirect": true,
+      "target": 77,
+      "fragment": "Raças"
     },
     {
       "id": 2053,
       "title": "Silêncio",
-      "redirect": true
+      "redirect": true,
+      "target": 74,
+      "fragment": "Silêncio"
     },
     {
       "id": 2054,
       "title": "Caos",
-      "redirect": true
+      "redirect": true,
+      "target": 74,
+      "fragment": "Caos"
     },
     {
       "id": 2055,
       "title": "Cegueira",
-      "redirect": true
+      "redirect": true,
+      "target": 74,
+      "fragment": "Cegueira"
     },
     {
       "id": 2056,
       "title": "Zumbificação",
-      "redirect": true
+      "redirect": true,
+      "target": 6711,
+      "fragment": "Zumbificação"
     },
     {
       "id": 2057,
       "title": "Atordoamento",
-      "redirect": true
+      "redirect": true,
+      "target": 74,
+      "fragment": "Atordoamento"
     },
     {
       "id": 2058,
       "title": "Congelamento",
-      "redirect": true
+      "redirect": true,
+      "target": 74,
+      "fragment": "Congelamento"
     },
     {
       "id": 2059,
       "title": "Envenenamento",
-      "redirect": true
+      "redirect": true,
+      "target": 74,
+      "fragment": "Envenenamento"
     },
     {
       "id": 2060,
       "title": "Sangramento",
-      "redirect": true
+      "redirect": true,
+      "target": 74,
+      "fragment": "Sangramento"
     },
     {
       "id": 2061,
@@ -4404,77 +4566,107 @@
     {
       "id": 2063,
       "title": "Precisão (atributo)",
-      "redirect": true
+      "redirect": true,
+      "target": 66,
+      "fragment": "Precisão"
     },
     {
       "id": 2064,
       "title": "CRIT",
-      "redirect": true
+      "redirect": true,
+      "target": 66,
+      "fragment": "Crítico"
     },
     {
       "id": 2065,
       "title": "Ataque físico",
-      "redirect": true
+      "redirect": true,
+      "target": 66,
+      "fragment": "Ataque Físico"
     },
     {
       "id": 2066,
       "title": "Equipamento",
-      "redirect": true
+      "redirect": true,
+      "target": 72,
+      "fragment": "Equipamentos"
     },
     {
       "id": 2069,
       "title": "Ataque mágico",
-      "redirect": true
+      "redirect": true,
+      "target": 66,
+      "fragment": "Ataque Mágico"
     },
     {
       "id": 2070,
       "title": "Esquiva perfeita",
-      "redirect": true
+      "redirect": true,
+      "target": 66,
+      "fragment": "Esquiva"
     },
     {
       "id": 2071,
       "title": "Força",
-      "redirect": true
+      "redirect": true,
+      "target": 66,
+      "fragment": "Força"
     },
     {
       "id": 2072,
       "title": "Nível de base",
-      "redirect": true
+      "redirect": true,
+      "target": 65,
+      "fragment": "Nível de Base"
     },
     {
       "id": 2078,
       "title": "Conjuração variável",
-      "redirect": true
+      "redirect": true,
+      "target": 66,
+      "fragment": "Conjuração"
     },
     {
       "id": 2079,
       "title": "Coma",
-      "redirect": true
+      "redirect": true,
+      "target": 74,
+      "fragment": "Coma"
     },
     {
       "id": 2080,
       "title": "Incêndio",
-      "redirect": true
+      "redirect": true,
+      "target": 74,
+      "fragment": "Incêndio"
     },
     {
       "id": 2081,
       "title": "Hipotermia",
-      "redirect": true
+      "redirect": true,
+      "target": 74,
+      "fragment": "Hipotermia"
     },
     {
       "id": 2082,
       "title": "Cristalização",
-      "redirect": true
+      "redirect": true,
+      "target": 74,
+      "fragment": "Cristalização"
     },
     {
       "id": 2083,
       "title": "Sono",
-      "redirect": true
+      "redirect": true,
+      "target": 74,
+      "fragment": "Sono"
     },
     {
       "id": 2084,
       "title": "Sono Profundo",
-      "redirect": true
+      "redirect": true,
+      "target": 74,
+      "fragment": "Sono Profundo"
     },
     {
       "id": 2085,
@@ -4503,17 +4695,23 @@
     {
       "id": 2089,
       "title": "Defesa física",
-      "redirect": true
+      "redirect": true,
+      "target": 66,
+      "fragment": "Defesa Física"
     },
     {
       "id": 2090,
       "title": "Defesa mágica",
-      "redirect": true
+      "redirect": true,
+      "target": 66,
+      "fragment": "Defesa Mágica"
     },
     {
       "id": 2091,
       "title": "Servidor",
-      "redirect": true
+      "redirect": true,
+      "target": 58,
+      "fragment": "Servidores"
     },
     {
       "id": 2124,
@@ -4948,32 +5146,44 @@
     {
       "id": 2232,
       "title": "Coletando Ovos de Draco",
-      "redirect": true
+      "redirect": true,
+      "target": 7076,
+      "fragment": "Coletando Ovos de Draco"
     },
     {
       "id": 2233,
       "title": "Artesão Esplêndido",
-      "redirect": true
+      "redirect": true,
+      "target": 7076,
+      "fragment": "Artesão Esplêndido"
     },
     {
       "id": 2234,
       "title": "Perfume de Álfheim",
-      "redirect": true
+      "redirect": true,
+      "target": 7076,
+      "fragment": "Perfume de Álfheim"
     },
     {
       "id": 2235,
       "title": "A Pesquisa Continua",
-      "redirect": true
+      "redirect": true,
+      "target": 7076,
+      "fragment": "A Pesquisa Continua"
     },
     {
       "id": 2236,
       "title": "Mineral Misterioso",
-      "redirect": true
+      "redirect": true,
+      "target": 7076,
+      "fragment": "Mineral Misterioso"
     },
     {
       "id": 2237,
       "title": "Investigação na Tribo",
-      "redirect": true
+      "redirect": true,
+      "target": 7076,
+      "fragment": "Investigação na Tribo"
     },
     {
       "id": 2238,
@@ -5058,17 +5268,23 @@
     {
       "id": 2258,
       "title": "Coleta de Frutas",
-      "redirect": true
+      "redirect": true,
+      "target": 7864,
+      "fragment": "Coleta de Frutas"
     },
     {
       "id": 2259,
       "title": "Reparando a Rachadura",
-      "redirect": true
+      "redirect": true,
+      "target": 7864,
+      "fragment": "Reparando a Rachadura"
     },
     {
       "id": 2260,
       "title": "Doce Estelar",
-      "redirect": true
+      "redirect": true,
+      "target": 7864,
+      "fragment": "Doce Estelar"
     },
     {
       "id": 2261,
@@ -5089,7 +5305,9 @@
     {
       "id": 2265,
       "title": "Chef Nyas",
-      "redirect": true
+      "redirect": true,
+      "target": 7864,
+      "fragment": "Chef Nyas"
     },
     {
       "id": 2266,
@@ -5122,47 +5340,65 @@
     {
       "id": 2273,
       "title": "O Velho e o Caldeirão",
-      "redirect": true
+      "redirect": true,
+      "target": 7075,
+      "fragment": "O Velho e o Caldeirão"
     },
     {
       "id": 2274,
       "title": "Jejeling e Jejellopy",
-      "redirect": true
+      "redirect": true,
+      "target": 7075,
+      "fragment": "Jejeling e Jejellopy"
     },
     {
       "id": 2275,
       "title": "Lâmina de Prata",
-      "redirect": true
+      "redirect": true,
+      "target": 7075,
+      "fragment": "Lâmina de Prata"
     },
     {
       "id": 2276,
       "title": "Proteção Espiritual",
-      "redirect": true
+      "redirect": true,
+      "target": 7075,
+      "fragment": "Proteção Espiritual"
     },
     {
       "id": 2277,
       "title": "Fantasma no Barco",
-      "redirect": true
+      "redirect": true,
+      "target": 7075,
+      "fragment": "Fantasma no Barco"
     },
     {
       "id": 2278,
       "title": "Livre-se dos Jejelings",
-      "redirect": true
+      "redirect": true,
+      "target": 7075,
+      "fragment": "Livre-se dos Jejelings"
     },
     {
       "id": 2279,
       "title": "Olho por Olho",
-      "redirect": true
+      "redirect": true,
+      "target": 7075,
+      "fragment": "Olho por Olho"
     },
     {
       "id": 2280,
       "title": "Filha de Maries",
-      "redirect": true
+      "redirect": true,
+      "target": 7075,
+      "fragment": "Filha de Maries"
     },
     {
       "id": 2281,
       "title": "Ossos Purificados",
-      "redirect": true
+      "redirect": true,
+      "target": 7075,
+      "fragment": "Ossos Purificados"
     },
     {
       "id": 2282,
@@ -5223,17 +5459,23 @@
     {
       "id": 2296,
       "title": "Yai na Floresta",
-      "redirect": true
+      "redirect": true,
+      "target": 2292,
+      "fragment": "Yai na Floresta"
     },
     {
       "id": 2297,
       "title": "Entrega Esplêndida",
-      "redirect": true
+      "redirect": true,
+      "target": 2292,
+      "fragment": "Entrega Esplêndida"
     },
     {
       "id": 2298,
       "title": "Baderneiros Florais",
-      "redirect": true
+      "redirect": true,
+      "target": 2292,
+      "fragment": "Baderneiros Florais"
     },
     {
       "id": 2299,
@@ -5490,17 +5732,23 @@
     {
       "id": 2362,
       "title": "PvM",
-      "redirect": true
+      "redirect": true,
+      "target": 63,
+      "fragment": "P"
     },
     {
       "id": 2363,
       "title": "Conjuração fixa",
-      "redirect": true
+      "redirect": true,
+      "target": 66,
+      "fragment": "Conjuração"
     },
     {
       "id": 2364,
       "title": "Medo",
-      "redirect": true
+      "redirect": true,
+      "target": 74,
+      "fragment": "Medo"
     },
     {
       "id": 2428,
@@ -5509,22 +5757,30 @@
     {
       "id": 2484,
       "title": "Raça",
-      "redirect": true
+      "redirect": true,
+      "target": 77,
+      "fragment": "Raças"
     },
     {
       "id": 2494,
       "title": "Conjuntos de Equipamentos",
-      "redirect": true
+      "redirect": true,
+      "target": 72,
+      "fragment": "Conjuntos"
     },
     {
       "id": 2495,
       "title": "Lista de Cartas",
-      "redirect": true
+      "redirect": true,
+      "target": 102,
+      "fragment": "Lista"
     },
     {
       "id": 2496,
       "title": "Combos de Cartas",
-      "redirect": true
+      "redirect": true,
+      "target": 72,
+      "fragment": "Conjuntos"
     },
     {
       "id": 2497,
@@ -5535,12 +5791,16 @@
     {
       "id": 2499,
       "title": "Armas",
-      "redirect": true
+      "redirect": true,
+      "target": 72,
+      "fragment": "Armas"
     },
     {
       "id": 2501,
       "title": "Sedução",
-      "redirect": true
+      "redirect": true,
+      "target": 74,
+      "fragment": "Sedução"
     },
     {
       "id": 2502,
@@ -5549,7 +5809,9 @@
     {
       "id": 2566,
       "title": "Arma",
-      "redirect": true
+      "redirect": true,
+      "target": 72,
+      "fragment": "Armas"
     },
     {
       "id": 2567,
@@ -5846,52 +6108,72 @@
     {
       "id": 2668,
       "title": "Rapidez com Arma",
-      "redirect": true
+      "redirect": true,
+      "target": 69,
+      "fragment": "Habilidades"
     },
     {
       "id": 2669,
       "title": "Alucinação",
-      "redirect": true
+      "redirect": true,
+      "target": 74,
+      "fragment": "Alucinação"
     },
     {
       "id": 2670,
       "title": "Amolecer",
-      "redirect": true
+      "redirect": true,
+      "target": 69,
+      "fragment": "Habilidades"
     },
     {
       "id": 2671,
       "title": "Bendição",
-      "redirect": true
+      "redirect": true,
+      "target": 69,
+      "fragment": "Habilidades"
     },
     {
       "id": 2672,
       "title": "Cura Mental",
-      "redirect": true
+      "redirect": true,
+      "target": 69,
+      "fragment": "Habilidades"
     },
     {
       "id": 2673,
       "title": "Recompor",
-      "redirect": true
+      "redirect": true,
+      "target": 69,
+      "fragment": "Habilidades"
     },
     {
       "id": 2674,
       "title": "Restabelecer",
-      "redirect": true
+      "redirect": true,
+      "target": 69,
+      "fragment": "Habilidades"
     },
     {
       "id": 2675,
       "title": "Compressa",
-      "redirect": true
+      "redirect": true,
+      "target": 69,
+      "fragment": "Habilidades"
     },
     {
       "id": 2676,
       "title": "Bode Expiatório",
-      "redirect": true
+      "redirect": true,
+      "target": 69,
+      "fragment": "Habilidades"
     },
     {
       "id": 2677,
       "title": "Impacto",
-      "redirect": true
+      "redirect": true,
+      "target": 69,
+      "fragment": "Habilidades"
     },
     {
       "id": 2678,
@@ -5908,22 +6190,30 @@
     {
       "id": 2692,
       "title": "Experiência de Base",
-      "redirect": true
+      "redirect": true,
+      "target": 65,
+      "fragment": "Experiência"
     },
     {
       "id": 2693,
       "title": "Experiência de Classe",
-      "redirect": true
+      "redirect": true,
+      "target": 65,
+      "fragment": "Experiência"
     },
     {
       "id": 2697,
       "title": "Sono profundo",
-      "redirect": true
+      "redirect": true,
+      "target": 74,
+      "fragment": "Sono Profundo"
     },
     {
       "id": 2701,
       "title": "BGM",
-      "redirect": true
+      "redirect": true,
+      "target": 63,
+      "fragment": "B"
     },
     {
       "id": 2705,
@@ -5932,32 +6222,44 @@
     {
       "id": 2712,
       "title": "Mãe, Pai, amo vocês!",
-      "redirect": true
+      "redirect": true,
+      "target": 71,
+      "fragment": "Habilidades"
     },
     {
       "id": 2713,
       "title": "Amor Eterno",
-      "redirect": true
+      "redirect": true,
+      "target": 71,
+      "fragment": "Habilidades"
     },
     {
       "id": 2714,
       "title": "Amor Verdadeiro",
-      "redirect": true
+      "redirect": true,
+      "target": 71,
+      "fragment": "Habilidades"
     },
     {
       "id": 2715,
       "title": "Saudades de Você",
-      "redirect": true
+      "redirect": true,
+      "target": 71,
+      "fragment": "Habilidades"
     },
     {
       "id": 2716,
       "title": "Mãe, Pai, cadê vocês?",
-      "redirect": true
+      "redirect": true,
+      "target": 71,
+      "fragment": "Habilidades"
     },
     {
       "id": 2717,
       "title": "Vem cá, filhote",
-      "redirect": true
+      "redirect": true,
+      "target": 71,
+      "fragment": "Habilidades"
     },
     {
       "id": 2733,
@@ -5980,7 +6282,9 @@
     {
       "id": 2766,
       "title": "Broadcast",
-      "redirect": true
+      "redirect": true,
+      "target": 63,
+      "fragment": "B"
     },
     {
       "id": 2793,
@@ -6009,7 +6313,9 @@
     {
       "id": 2806,
       "title": "Reserva",
-      "redirect": true
+      "redirect": true,
+      "target": 98,
+      "fragment": "Agência de Aventuras"
     },
     {
       "id": 2807,
@@ -6020,22 +6326,30 @@
     {
       "id": 2808,
       "title": "Munições",
-      "redirect": true
+      "redirect": true,
+      "target": 72,
+      "fragment": "Munições"
     },
     {
       "id": 2809,
       "title": "Schwartzwald",
-      "redirect": true
+      "redirect": true,
+      "target": 7422,
+      "fragment": "República de Schwartzwald"
     },
     {
       "id": 2810,
       "title": "Arunafeltz",
-      "redirect": true
+      "redirect": true,
+      "target": 7422,
+      "fragment": "Sacro-Império de Arunafeltz"
     },
     {
       "id": 2811,
       "title": "Armadura",
-      "redirect": true
+      "redirect": true,
+      "target": 72,
+      "fragment": "Equipamentos"
     },
     {
       "id": 2812,
@@ -6052,17 +6366,23 @@
     {
       "id": 2814,
       "title": "Reino de Rune-Midgard",
-      "redirect": true
+      "redirect": true,
+      "target": 7422,
+      "fragment": "Reino de Rune-Midgard"
     },
     {
       "id": 2815,
       "title": "República de Schwartzwald",
-      "redirect": true
+      "redirect": true,
+      "target": 7422,
+      "fragment": "República de Schwartzwald"
     },
     {
       "id": 2816,
       "title": "Sacro-Império de Arunafeltz",
-      "redirect": true
+      "redirect": true,
+      "target": 7422,
+      "fragment": "Sacro-Império de Arunafeltz"
     },
     {
       "id": 2817,
@@ -6073,7 +6393,9 @@
     {
       "id": 2818,
       "title": "Rune-Midgard",
-      "redirect": true
+      "redirect": true,
+      "target": 7422,
+      "fragment": "Reino de Rune-Midgard"
     },
     {
       "id": 2819,
@@ -6090,12 +6412,16 @@
     {
       "id": 2821,
       "title": "Experiência de base",
-      "redirect": true
+      "redirect": true,
+      "target": 65,
+      "fragment": "Experiência"
     },
     {
       "id": 2822,
       "title": "Spot",
-      "redirect": true
+      "redirect": true,
+      "target": 63,
+      "fragment": "S"
     },
     {
       "id": 2823,
@@ -6106,7 +6432,9 @@
     {
       "id": 2824,
       "title": "Tamanhos",
-      "redirect": true
+      "redirect": true,
+      "target": 77,
+      "fragment": "Tamanho"
     },
     {
       "id": 2825,
@@ -6123,7 +6451,9 @@
     {
       "id": 2827,
       "title": "Drops",
-      "redirect": true
+      "redirect": true,
+      "target": 65,
+      "fragment": "Drop"
     },
     {
       "id": 2828,
@@ -6146,17 +6476,23 @@
     {
       "id": 2831,
       "title": "Armaduras",
-      "redirect": true
+      "redirect": true,
+      "target": 72,
+      "fragment": "Equipamentos"
     },
     {
       "id": 2832,
       "title": "Munição",
-      "redirect": true
+      "redirect": true,
+      "target": 72,
+      "fragment": "Munições"
     },
     {
       "id": 2833,
       "title": "Propriedades",
-      "redirect": true
+      "redirect": true,
+      "target": 77,
+      "fragment": "Propriedade"
     },
     {
       "id": 2834,
@@ -6173,17 +6509,23 @@
     {
       "id": 2836,
       "title": "Experiência de classe",
-      "redirect": true
+      "redirect": true,
+      "target": 65,
+      "fragment": "Experiência"
     },
     {
       "id": 2837,
       "title": "Ataque Mágico",
-      "redirect": true
+      "redirect": true,
+      "target": 66,
+      "fragment": "Ataque Mágico"
     },
     {
       "id": 2838,
       "title": "Defesa Física",
-      "redirect": true
+      "redirect": true,
+      "target": 66,
+      "fragment": "Defesa Física"
     },
     {
       "id": 2839,
@@ -6308,7 +6650,9 @@
     {
       "id": 2859,
       "title": "Ataques mágicos",
-      "redirect": true
+      "redirect": true,
+      "target": 66,
+      "fragment": "Ataque Mágico"
     },
     {
       "id": 2860,
@@ -6319,17 +6663,23 @@
     {
       "id": 2861,
       "title": "Flecha",
-      "redirect": true
+      "redirect": true,
+      "target": 72,
+      "fragment": "Munições"
     },
     {
       "id": 2870,
       "title": "Leitura de Livros",
-      "redirect": true
+      "redirect": true,
+      "target": 72,
+      "fragment": "Leitura"
     },
     {
       "id": 2873,
       "title": "Ícones",
-      "redirect": true
+      "redirect": true,
+      "target": 67,
+      "fragment": "Ícones"
     },
     {
       "id": 2874,
@@ -6340,72 +6690,100 @@
     {
       "id": 2875,
       "title": "Ícone",
-      "redirect": true
+      "redirect": true,
+      "target": 67,
+      "fragment": "Ícones"
     },
     {
       "id": 2876,
       "title": "Críticos",
-      "redirect": true
+      "redirect": true,
+      "target": 66,
+      "fragment": "Crítico"
     },
     {
       "id": 2877,
       "title": "Flechas",
-      "redirect": true
+      "redirect": true,
+      "target": 72,
+      "fragment": "Munições"
     },
     {
       "id": 2878,
       "title": "Conjuração fixo",
-      "redirect": true
+      "redirect": true,
+      "target": 66,
+      "fragment": "Conjuração"
     },
     {
       "id": 2879,
       "title": "Movimento",
-      "redirect": true
+      "redirect": true,
+      "target": 66,
+      "fragment": "Velocidade de Movimento"
     },
     {
       "id": 2880,
       "title": "Ícones de Status",
-      "redirect": true
+      "redirect": true,
+      "target": 67,
+      "fragment": "Ícones"
     },
     {
       "id": 2881,
       "title": "Escudo",
-      "redirect": true
+      "redirect": true,
+      "target": 72,
+      "fragment": "Equipamentos"
     },
     {
       "id": 2882,
       "title": "Confusão",
-      "redirect": true
+      "redirect": true,
+      "target": 74,
+      "fragment": "Caos"
     },
     {
       "id": 2883,
       "title": "Acessório",
-      "redirect": true
+      "redirect": true,
+      "target": 72,
+      "fragment": "Equipamentos"
     },
     {
       "id": 2884,
       "title": "Capa",
-      "redirect": true
+      "redirect": true,
+      "target": 72,
+      "fragment": "Equipamentos"
     },
     {
       "id": 2885,
       "title": "Calçado",
-      "redirect": true
+      "redirect": true,
+      "target": 72,
+      "fragment": "Equipamentos"
     },
     {
       "id": 2886,
       "title": "Projétil",
-      "redirect": true
+      "redirect": true,
+      "target": 72,
+      "fragment": "Munições"
     },
     {
       "id": 2887,
       "title": "Kunai",
-      "redirect": true
+      "redirect": true,
+      "target": 72,
+      "fragment": "Munições"
     },
     {
       "id": 2888,
       "title": "Shuriken",
-      "redirect": true
+      "redirect": true,
+      "target": 72,
+      "fragment": "Munições"
     },
     {
       "id": 2889,
@@ -6416,22 +6794,30 @@
     {
       "id": 2970,
       "title": "Equipamento para Cabeça",
-      "redirect": true
+      "redirect": true,
+      "target": 72,
+      "fragment": "Equipamentos"
     },
     {
       "id": 2971,
       "title": "Acessórios",
-      "redirect": true
+      "redirect": true,
+      "target": 72,
+      "fragment": "Equipamentos"
     },
     {
       "id": 2972,
       "title": "Capas",
-      "redirect": true
+      "redirect": true,
+      "target": 72,
+      "fragment": "Equipamentos"
     },
     {
       "id": 2973,
       "title": "Brutos",
-      "redirect": true
+      "redirect": true,
+      "target": 77,
+      "fragment": "Raças"
     },
     {
       "id": 2974,
@@ -6442,7 +6828,9 @@
     {
       "id": 2975,
       "title": "Humanoides",
-      "redirect": true
+      "redirect": true,
+      "target": 77,
+      "fragment": "Raças"
     },
     {
       "id": 2976,
@@ -6453,7 +6841,9 @@
     {
       "id": 2977,
       "title": "Calçados",
-      "redirect": true
+      "redirect": true,
+      "target": 72,
+      "fragment": "Equipamentos"
     },
     {
       "id": 2978,
@@ -6470,12 +6860,16 @@
     {
       "id": 2980,
       "title": "Insetos",
-      "redirect": true
+      "redirect": true,
+      "target": 77,
+      "fragment": "Raças"
     },
     {
       "id": 3010,
       "title": "AI",
-      "redirect": true
+      "redirect": true,
+      "target": 70,
+      "fragment": "AI"
     },
     {
       "id": 3011,
@@ -6602,17 +6996,23 @@
     {
       "id": 3072,
       "title": "NPCs",
-      "redirect": true
+      "redirect": true,
+      "target": 63,
+      "fragment": "N"
     },
     {
       "id": 3073,
       "title": "Zenys",
-      "redirect": true
+      "redirect": true,
+      "target": 63,
+      "fragment": "Z"
     },
     {
       "id": 3074,
       "title": "Zeny",
-      "redirect": true
+      "redirect": true,
+      "target": 63,
+      "fragment": "Z"
     },
     {
       "id": 3075,
@@ -6621,12 +7021,16 @@
     {
       "id": 3299,
       "title": "Combos de Carta",
-      "redirect": true
+      "redirect": true,
+      "target": 72,
+      "fragment": "Conjuntos"
     },
     {
       "id": 3310,
       "title": "Envenenamento Mortal",
-      "redirect": true
+      "redirect": true,
+      "target": 74,
+      "fragment": "Envenenamento Mortal"
     },
     {
       "id": 3327,
@@ -6649,7 +7053,9 @@
     {
       "id": 3330,
       "title": "Equipamentos para Cabeça",
-      "redirect": true
+      "redirect": true,
+      "target": 72,
+      "fragment": "Equipamentos"
     },
     {
       "id": 3331,
@@ -6758,7 +7164,9 @@
     {
       "id": 5514,
       "title": "VIP",
-      "redirect": true
+      "redirect": true,
+      "target": 9680,
+      "fragment": "VIP"
     },
     {
       "id": 5682,
@@ -6773,7 +7181,9 @@
     {
       "id": 5754,
       "title": "Pós-conjuração",
-      "redirect": true
+      "redirect": true,
+      "target": 66,
+      "fragment": "Pós-conjuração"
     },
     {
       "id": 6114,
@@ -6782,7 +7192,9 @@
     {
       "id": 6183,
       "title": "Emoticons",
-      "redirect": true
+      "redirect": true,
+      "target": 60,
+      "fragment": "Emoticons"
     },
     {
       "id": 6200,
@@ -6817,7 +7229,9 @@
     {
       "id": 6378,
       "title": "Equipamentos Sombrios",
-      "redirect": true
+      "redirect": true,
+      "target": 72,
+      "fragment": "Equipamentos Sombrios"
     },
     {
       "id": 6489,
@@ -6892,7 +7306,9 @@
     {
       "id": 6635,
       "title": "Envenenamento mortal",
-      "redirect": true
+      "redirect": true,
+      "target": 74,
+      "fragment": "Envenenamento Mortal"
     },
     {
       "id": 6636,
@@ -7057,7 +7473,9 @@
     {
       "id": 6789,
       "title": "Visuais",
-      "redirect": true
+      "redirect": true,
+      "target": 72,
+      "fragment": "Visuais"
     },
     {
       "id": 6791,
@@ -7172,12 +7590,16 @@
     {
       "id": 6908,
       "title": "Evento de Refino",
-      "redirect": true
+      "redirect": true,
+      "target": 103,
+      "fragment": "Evento de Refino"
     },
     {
       "id": 6935,
       "title": "Precisão perfeita",
-      "redirect": true
+      "redirect": true,
+      "target": 66,
+      "fragment": "Precisão perfeita"
     },
     {
       "id": 6970,
@@ -7214,7 +7636,9 @@
     {
       "id": 7211,
       "title": "Visual",
-      "redirect": true
+      "redirect": true,
+      "target": 72,
+      "fragment": "Visuais"
     },
     {
       "id": 7224,
@@ -7277,12 +7701,16 @@
     {
       "id": 7267,
       "title": "Humano",
-      "redirect": true
+      "redirect": true,
+      "target": 77,
+      "fragment": "Raças"
     },
     {
       "id": 7268,
       "title": "Doram",
-      "redirect": true
+      "redirect": true,
+      "target": 77,
+      "fragment": "Raças"
     },
     {
       "id": 7304,
@@ -7525,7 +7953,9 @@
     {
       "id": 7748,
       "title": "Ferimento crítico",
-      "redirect": true
+      "redirect": true,
+      "target": 74,
+      "fragment": "Ferimento Crítico"
     },
     {
       "id": 7774,
@@ -7576,12 +8006,16 @@
     {
       "id": 7866,
       "title": "Câmera",
-      "redirect": true
+      "redirect": true,
+      "target": 6772,
+      "fragment": "Câmera"
     },
     {
       "id": 7867,
       "title": "Zoom",
-      "redirect": true
+      "redirect": true,
+      "target": 6772,
+      "fragment": "Câmera"
     },
     {
       "id": 7868,
@@ -7626,17 +8060,23 @@
     {
       "id": 8027,
       "title": "Kafra dos Biscoitos",
-      "redirect": true
+      "redirect": true,
+      "target": 58,
+      "fragment": "Manutenção"
     },
     {
       "id": 8071,
       "title": "Conjuntos",
-      "redirect": true
+      "redirect": true,
+      "target": 72,
+      "fragment": "Conjuntos"
     },
     {
       "id": 8072,
       "title": "Conjunto",
-      "redirect": true
+      "redirect": true,
+      "target": 72,
+      "fragment": "Conjuntos"
     },
     {
       "id": 8075,
@@ -7697,22 +8137,30 @@
     {
       "id": 8123,
       "title": "Divórcio",
-      "redirect": true
+      "redirect": true,
+      "target": 71,
+      "fragment": "Divórcio"
     },
     {
       "id": 8128,
       "title": "Felizes Para Sempre",
-      "redirect": true
+      "redirect": true,
+      "target": 71,
+      "fragment": "Habilidades"
     },
     {
       "id": 8129,
       "title": "Em Família",
-      "redirect": true
+      "redirect": true,
+      "target": 71,
+      "fragment": "Habilidades"
     },
     {
       "id": 8130,
       "title": "Animar",
-      "redirect": true
+      "redirect": true,
+      "target": 71,
+      "fragment": "Habilidades"
     },
     {
       "id": 8165,
@@ -7817,22 +8265,30 @@
     {
       "id": 8389,
       "title": "Autotroca",
-      "redirect": true
+      "redirect": true,
+      "target": 72,
+      "fragment": "Autotroca"
     },
     {
       "id": 8390,
       "title": "Aventuras na Base Militar",
-      "redirect": true
+      "redirect": true,
+      "target": 8386,
+      "fragment": "Base Militar"
     },
     {
       "id": 8438,
       "title": "Brincando com os Irmãos",
-      "redirect": true
+      "redirect": true,
+      "target": 8388,
+      "fragment": "Missões diárias"
     },
     {
       "id": 8445,
       "title": "Agência de Aventuras",
-      "redirect": true
+      "redirect": true,
+      "target": 98,
+      "fragment": "Agência de Aventuras"
     },
     {
       "id": 8503,
@@ -8035,12 +8491,16 @@
     {
       "id": 8742,
       "title": "Centro de Treinamento",
-      "redirect": true
+      "redirect": true,
+      "target": 7422,
+      "fragment": "Centro de Treinamento"
     },
     {
       "id": 8743,
       "title": "Centro de Treino",
-      "redirect": true
+      "redirect": true,
+      "target": 7422,
+      "fragment": "Centro de Treinamento"
     },
     {
       "id": 8764,
@@ -8369,17 +8829,23 @@
     {
       "id": 9375,
       "title": "STD",
-      "redirect": true
+      "redirect": true,
+      "target": 66,
+      "fragment": "Velocidade de Ataque"
     },
     {
       "id": 9376,
       "title": "Std",
-      "redirect": true
+      "redirect": true,
+      "target": 66,
+      "fragment": "Velocidade de Ataque"
     },
     {
       "id": 9387,
       "title": "Cansaço",
-      "redirect": true
+      "redirect": true,
+      "target": 9353,
+      "fragment": "Cansaço"
     },
     {
       "id": 9393,
@@ -8402,7 +8868,9 @@
     {
       "id": 9405,
       "title": "Armas OS",
-      "redirect": true
+      "redirect": true,
+      "target": 8944,
+      "fragment": "Armas OS"
     },
     {
       "id": 9406,
@@ -8507,7 +8975,9 @@
     {
       "id": 9599,
       "title": "Emoticon",
-      "redirect": true
+      "redirect": true,
+      "target": 60,
+      "fragment": "Emoticons"
     },
     {
       "id": 9603,
@@ -8524,7 +8994,9 @@
     {
       "id": 9639,
       "title": "Manufatura",
-      "redirect": true
+      "redirect": true,
+      "target": 8168,
+      "fragment": "Manufatura"
     },
     {
       "id": 9641,
@@ -8563,17 +9035,23 @@
     {
       "id": 9693,
       "title": "Bazar de Prontera",
-      "redirect": true
+      "redirect": true,
+      "target": 94,
+      "fragment": "Bazar"
     },
     {
       "id": 9793,
       "title": "Banco",
-      "redirect": true
+      "redirect": true,
+      "target": 94,
+      "fragment": "Banco"
     },
     {
       "id": 9803,
       "title": "Academia Criatura",
-      "redirect": true
+      "redirect": true,
+      "target": 4874,
+      "fragment": "Academia Criatura"
     },
     {
       "id": 9805,
@@ -8606,12 +9084,16 @@
     {
       "id": 9882,
       "title": "Bazar de Payon",
-      "redirect": true
+      "redirect": true,
+      "target": 94,
+      "fragment": "Bazar"
     },
     {
       "id": 9883,
       "title": "Bazar",
-      "redirect": true
+      "redirect": true,
+      "target": 94,
+      "fragment": "Bazar"
     },
     {
       "id": 9886,
@@ -8620,7 +9102,9 @@
     {
       "id": 9896,
       "title": "Esconderijo dos Remanescentes",
-      "redirect": true
+      "redirect": true,
+      "target": 6752,
+      "fragment": "Esconderijo dos Remanescentes"
     },
     {
       "id": 9897,
@@ -8845,7 +9329,9 @@
     {
       "id": 10051,
       "title": "Tabela Elemental",
-      "redirect": true
+      "redirect": true,
+      "target": 77,
+      "fragment": "Propriedade"
     },
     {
       "id": 10052,
@@ -9040,7 +9526,9 @@
     {
       "id": 10283,
       "title": "Autocast",
-      "redirect": true
+      "redirect": true,
+      "target": 72,
+      "fragment": "Autoconjuração"
     },
     {
       "id": 10285,
@@ -9915,92 +10403,128 @@
     {
       "id": 10737,
       "title": "P.ATQ",
-      "redirect": true
+      "redirect": true,
+      "target": 10275,
+      "fragment": "Poder de Ataque"
     },
     {
       "id": 10738,
       "title": "TEN",
-      "redirect": true
+      "redirect": true,
+      "target": 10275,
+      "fragment": "Tenacidade"
     },
     {
       "id": 10739,
       "title": "TENM",
-      "redirect": true
+      "redirect": true,
+      "target": 10275,
+      "fragment": "Tenacidade Mágica"
     },
     {
       "id": 10740,
       "title": "S.ATQM",
-      "redirect": true
+      "redirect": true,
+      "target": 10275,
+      "fragment": "Super Ataque Mágico"
     },
     {
       "id": 10741,
       "title": "C.Mais",
-      "redirect": true
+      "redirect": true,
+      "target": 10275,
+      "fragment": "Cura Mais"
     },
     {
       "id": 10742,
       "title": "T.CRIT",
-      "redirect": true
+      "redirect": true,
+      "target": 10275,
+      "fragment": "Taxa de Dano Crítico"
     },
     {
       "id": 10743,
       "title": "AP",
-      "redirect": true
+      "redirect": true,
+      "target": 10275,
+      "fragment": "AP"
     },
     {
       "id": 10744,
       "title": "Poder",
-      "redirect": true
+      "redirect": true,
+      "target": 10275,
+      "fragment": "Poder"
     },
     {
       "id": 10745,
       "title": "Stamina",
-      "redirect": true
+      "redirect": true,
+      "target": 10275,
+      "fragment": "Stamina"
     },
     {
       "id": 10746,
       "title": "Sabedoria",
-      "redirect": true
+      "redirect": true,
+      "target": 10275,
+      "fragment": "Sabedoria"
     },
     {
       "id": 10747,
       "title": "Feitiço",
-      "redirect": true
+      "redirect": true,
+      "target": 10275,
+      "fragment": "Feitiço"
     },
     {
       "id": 10748,
       "title": "Criatividade",
-      "redirect": true
+      "redirect": true,
+      "target": 10275,
+      "fragment": "Criatividade"
     },
     {
       "id": 10749,
       "title": "POD",
-      "redirect": true
+      "redirect": true,
+      "target": 10275,
+      "fragment": "Poder"
     },
     {
       "id": 10750,
       "title": "STA",
-      "redirect": true
+      "redirect": true,
+      "target": 10275,
+      "fragment": "Estâmina"
     },
     {
       "id": 10751,
       "title": "SAB",
-      "redirect": true
+      "redirect": true,
+      "target": 10275,
+      "fragment": "Sabedoria"
     },
     {
       "id": 10752,
       "title": "FEI",
-      "redirect": true
+      "redirect": true,
+      "target": 10275,
+      "fragment": "Feitiço"
     },
     {
       "id": 10753,
       "title": "CON",
-      "redirect": true
+      "redirect": true,
+      "target": 10275,
+      "fragment": "Concentração"
     },
     {
       "id": 10754,
       "title": "CRV",
-      "redirect": true
+      "redirect": true,
+      "target": 10275,
+      "fragment": "Criatividade"
     },
     {
       "id": 10755,
@@ -10011,22 +10535,30 @@
     {
       "id": 10756,
       "title": "Tenacidade",
-      "redirect": true
+      "redirect": true,
+      "target": 10275,
+      "fragment": "Tenacidade"
     },
     {
       "id": 10757,
       "title": "Tenacidade Mágica",
-      "redirect": true
+      "redirect": true,
+      "target": 10275,
+      "fragment": "Tenacidade Mágica"
     },
     {
       "id": 10758,
       "title": "Cura Mais",
-      "redirect": true
+      "redirect": true,
+      "target": 10275,
+      "fragment": "Cura Mais"
     },
     {
       "id": 10759,
       "title": "Taxa de Dano Crítico",
-      "redirect": true
+      "redirect": true,
+      "target": 10275,
+      "fragment": "Taxa de Dano Crítico"
     },
     {
       "id": 10760,
@@ -10095,52 +10627,72 @@
     {
       "id": 10797,
       "title": "Escuridão",
-      "redirect": true
+      "redirect": true,
+      "target": 74,
+      "fragment": "Escuridão"
     },
     {
       "id": 10798,
       "title": "Esfriamento",
-      "redirect": true
+      "redirect": true,
+      "target": 74,
+      "fragment": "Esfriamento"
     },
     {
       "id": 10799,
       "title": "Ardência",
-      "redirect": true
+      "redirect": true,
+      "target": 74,
+      "fragment": "Ardência"
     },
     {
       "id": 10800,
       "title": "Azar",
-      "redirect": true
+      "redirect": true,
+      "target": 74,
+      "fragment": "Azar"
     },
     {
       "id": 10801,
       "title": "Concretação",
-      "redirect": true
+      "redirect": true,
+      "target": 74,
+      "fragment": "Concretação"
     },
     {
       "id": 10802,
       "title": "Eletrificação",
-      "redirect": true
+      "redirect": true,
+      "target": 74,
+      "fragment": "Eletrificação"
     },
     {
       "id": 10803,
       "title": "Intoxicação",
-      "redirect": true
+      "redirect": true,
+      "target": 74,
+      "fragment": "Intoxicação"
     },
     {
       "id": 10804,
       "title": "Letargia",
-      "redirect": true
+      "redirect": true,
+      "target": 74,
+      "fragment": "Letargia"
     },
     {
       "id": 10805,
       "title": "Quietude",
-      "redirect": true
+      "redirect": true,
+      "target": 74,
+      "fragment": "Quietude"
     },
     {
       "id": 10806,
       "title": "Tristeza",
-      "redirect": true
+      "redirect": true,
+      "target": 74,
+      "fragment": "Tristeza"
     },
     {
       "id": 10916,
@@ -10755,7 +11307,9 @@
     {
       "id": 11823,
       "title": "Lápide do Viajante",
-      "redirect": true
+      "redirect": true,
+      "target": 2323,
+      "fragment": "Lápide do Viajante"
     },
     {
       "id": 11824,
@@ -10780,7 +11334,9 @@
     {
       "id": 11842,
       "title": "Estâmina",
-      "redirect": true
+      "redirect": true,
+      "target": 10275,
+      "fragment": "Estâmina"
     },
     {
       "id": 11845,

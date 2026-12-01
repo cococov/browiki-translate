@@ -23,7 +23,7 @@ SKIP_TEXT = {"code", "kbd", "pre", "samp"}
 CATALOG = json.loads((PROJECT / "data/catalog.json").read_text())
 TERMINOLOGY = json.loads((PROJECT / "data/terminology.json").read_text())
 ARTICLES = {row["id"]: row for row in CATALOG["pages"] if not row.get("redirect") and row["id"] != CATALOG["home"]}
-PAGE_IDS = {row["title"]: row.get("target", row["id"]) for row in CATALOG["pages"]}
+PAGE_IDS = {row["title"]: (row["id"] if row.get("fragment") else row.get("target", row["id"])) for row in CATALOG["pages"]}
 GAME_TERMS = {
     "Aprendiz": ("Novice", "Principiante"),
     "Efeito": ("Effect", "Efecto"),
@@ -57,7 +57,7 @@ def is_infobox(element):
     )
 
 
-def localize_links(document, mark_infoboxes):
+def localize_links(document, mark_infoboxes=False, preserve_presentation=False):
     for element in document.iter():
         if not isinstance(element.tag, str):
             continue
@@ -65,6 +65,9 @@ def localize_links(document, mark_infoboxes):
         src = element.get("src")
         keep = {key: value for key, value in element.attrib.items()
                 if key in {"alt", "colspan", "height", "id", "rowspan", "scope", "width"}}
+        if preserve_presentation:
+            keep.update({key: value for key, value in element.attrib.items()
+                         if key in {"class", "style", "bgcolor"}})
         if mark_infoboxes and element.tag == "table" and is_infobox(element):
             keep["class"] = "wiki-infobox"
         element.attrib.clear()
@@ -93,14 +96,14 @@ def localize_links(document, mark_infoboxes):
                 element.drop_tree()
 
 
-def prepare(source, *, mark_infoboxes=False):
+def prepare(source, *, mark_infoboxes=False, preserve_presentation=False):
     document = html.fragment_fromstring(source["html"], create_parent="div")
     etree.strip_elements(document, etree.Comment, *MARKUP, with_tail=False)
     chrome = "contains(concat(' ', normalize-space(@class), ' '), ' {} ')"
     excluded = " or ".join(chrome.format(name) for name in ("mw-editsection", "navbox", "toc"))
     for element in document.xpath(f".//*[{excluded}]"):
         element.drop_tree()
-    localize_links(document, mark_infoboxes)
+    localize_links(document, mark_infoboxes, preserve_presentation)
     return document
 
 

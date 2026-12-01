@@ -45,7 +45,11 @@ La revisión de prosa de las primeras 25 fichas individuales se guarda en `data/
 
 ### Fichas y revisiones del original
 
-El índice de cada ficha usa los encabezados del artículo y conserva sus anclas. Los recuadros se detectan en el HTML original de bROWiki. Para regenerar el índice de recuadros y los nombres por ID, guarda las tablas del cliente LATAM en un directorio con los archivos `en.json` y `es.json`, y ejecuta `python scripts/sync-article-data.py .cache/browiki-source .cache/client-items`. Los [datos del cliente exportados por ragassets](https://github.com/adsonpleal/ragassets) ofrecen ambas tablas. Las fichas consultan solo el catálogo local al mostrar los nombres.
+El índice general está en `/es/index` y `/en/index`. El índice de cada ficha usa los encabezados del artículo. Los enlaces y las redirecciones de bROWiki conservan la sección de destino. Los recuadros se detectan en el HTML original de bROWiki. Para regenerar el índice de recuadros y los nombres por ID, guarda las tablas del cliente LATAM en un directorio con los archivos `en.json` y `es.json`, y ejecuta `python scripts/sync-article-data.py .cache/browiki-source .cache/client-items`. Los [datos del cliente exportados por ragassets](https://github.com/adsonpleal/ragassets) ofrecen ambas tablas. Las fichas consultan solo el catálogo local al mostrar los nombres.
+
+Para actualizar los colores de las tablas, los comandos `/navi`, los iconos reutilizables y la navegación relacionada, ejecuta `python scripts/sync-presentation.py .cache/browiki-source /ruta/al/modelo` con las revisiones de origen que corresponden a las fichas publicadas. La compilación usa los catálogos locales y el navegador descarga los iconos de sus fuentes originales.
+
+`data/verified-item-icons.json` complementa el catálogo con IDs de objetos enlazados que tienen un icono confirmado en el CDN. El CDN devuelve un PNG genérico para algunos IDs sin icono. Comprueba que la respuesta corresponde a un icono propio del objeto antes de añadir el ID.
 
 Ejecuta `pnpm content:revisions` para actualizar las fechas de las revisiones publicadas y comprobar si bROWiki tiene revisiones más recientes. La ficha muestra la fecha de la revisión que se tradujo y enlaza la revisión más reciente cuando la comprobación detecta una. Para traducir una revisión nueva, vuelve a extraer la ficha a un directorio de trabajo nuevo.
 

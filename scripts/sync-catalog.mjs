@@ -42,7 +42,10 @@ const idsByTitle = new Map([...pages.values()].map(({ id, title }) => [title, id
 for await (const entry of listed("allredirects", { arnamespace: "0", arlimit: "500", arprop: "ids|title|fragment" })) {
   const page = pages.get(entry.fromid);
   const target = idsByTitle.get(entry.title);
-  if (page?.redirect && target && !entry.fragment) page.target = target;
+  if (page?.redirect && target) {
+    page.target = target;
+    if (entry.fragment) page.fragment = entry.fragment;
+  }
 }
 
 const home = idsByTitle.get("Página principal");

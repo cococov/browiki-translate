@@ -1,9 +1,10 @@
-import { ArrowLeft, ArrowRight, ArrowUpRight, BookOpen, Castle, Gem, Network, Search, Sparkles, Swords } from "lucide-react";
+import { ArrowRight, ArrowUpRight, Backpack, BookOpen, Castle, Compass, Gem, Map, Network, ScrollText, Sparkles, Swords, Users } from "lucide-react";
 import type { Metadata } from "next";
 import Link from "next/link";
-import { notFound } from "next/navigation";
+import { notFound, redirect } from "next/navigation";
+import { CatalogSearch } from "@/components/catalog-search";
 import { SourceLink, WikiShell } from "@/components/wiki-shell";
-import { articlePath, getEntry, getReference, getTitle, getTranslation, home, searchCatalog, sourceSite } from "@/lib/catalog";
+import { articlePath, entryPath, getEntry, getTitle, home, sourceSite } from "@/lib/catalog";
 import { copy, isLocale, type ReadingLocale } from "@/lib/locales";
 
 type Props = {
@@ -12,9 +13,25 @@ type Props = {
 };
 
 const topics = [
-  { id: 64, icon: Network }, { id: 66, icon: Swords }, { id: 67, icon: Sparkles },
-  { id: 89, icon: Castle }, { id: 88, icon: BookOpen }, { id: 103, icon: Gem },
+  { id: 64, icon: Network, es: ["Clases", "Ramas de clase y progresión del personaje."], en: ["Jobs", "Job paths and character progression."] },
+  { id: 66, icon: Swords, es: ["Atributos", "Estadísticas base y cómo afectan al combate."], en: ["Stats", "Base stats and how they affect combat."] },
+  { id: 67, icon: Sparkles, es: ["Habilidades", "Conjuración, recarga e íconos de estado."], en: ["Skills", "Casting, cooldowns, and status icons."] },
+  { id: 89, icon: Castle, es: ["Instancias", "Acceso, requisitos y tiempos de espera."], en: ["Instances", "Access, requirements, and cooldowns."] },
+  { id: 88, icon: BookOpen, es: ["Grupo del Edén", "Misiones y equipo del Edén para progresar."], en: ["Eden Group", "Eden quests and equipment for leveling."] },
+  { id: 72, icon: Backpack, es: ["Objetos", "Inventario, equipamiento y visuales."], en: ["Items", "Inventory, equipment, and costumes."] },
+  { id: 2086, icon: ScrollText, es: ["Misiones", "Misiones para avanzar y obtener recompensas."], en: ["Quests", "Quests to progress and earn rewards."] },
+  { id: 7422, icon: Map, es: ["Mapas", "Regiones y rutas de Rune-Midgard."], en: ["Maps", "Regions and routes across Rune-Midgard."] },
+  { id: 4883, icon: Compass, es: ["Navegación", "Cómo encontrar mapas, NPC y coordenadas."], en: ["Navigation", "How to find maps, NPCs, and coordinates."] },
+  { id: 98, icon: Users, es: ["Grupos", "Cómo jugar en grupo y compartir experiencia."], en: ["Parties", "Play in a party and share experience."] },
+  { id: 103, icon: Gem, es: ["Refinamiento", "Materiales y riesgos al refinar equipo."], en: ["Refinement", "Materials and risks when refining gear."] },
+  { id: 81, icon: Swords, es: ["MVP", "Jefes, recompensas y mecánicas de combate."], en: ["MVPs", "Bosses, rewards, and combat mechanics."] },
 ];
+
+const guideGroups = [
+  { es: "Mecánicas", en: "Mechanics", entries: [[6772, "Interfaz", "Interface"], [60, "Comandos", "Commands"], [74, "Efectos negativos", "Status Effects"], [72, "Inventario", "Inventory", "Inventário"], [97, "Clan", "Guild"], [63, "Glosario", "Glossary"], [82, "Mascotas", "Pets"]] },
+  { es: "Objetos y mejoras", en: "Items and upgrades", entries: [[108, "Encantamiento", "Enchanting"], [102, "Cartas", "Cards"], [6987, "Bonificaciones aleatorias", "Random Options"], [76, "Culinaria", "Cooking"]] },
+  { es: "Mapas y desafíos", en: "Maps and challenges", entries: [[77, "Monstruos", "Monsters"], [148, "Espacio Dimensional", "Dimensional Gap"], [11047, "Torre de la Constelación", "Constellation Tower"], [10940, "Reputación", "Reputation"]] },
+] as const;
 
 export async function generateMetadata({ params, searchParams }: Props): Promise<Metadata> {
   const [{ locale }, query] = await Promise.all([params, searchParams]);
@@ -29,13 +46,6 @@ export async function generateMetadata({ params, searchParams }: Props): Promise
   };
 }
 
-function indexPath(locale: ReadingLocale, query: string, page: number) {
-  const params = new URLSearchParams();
-  if (query) params.set("q", query);
-  if (page > 1) params.set("page", String(page));
-  return `/${locale}${params.size ? `?${params}` : ""}#index`;
-}
-
 export default async function WikiHome({ params, searchParams }: Props) {
   const { locale } = await params;
   if (!isLocale(locale)) notFound();
@@ -47,25 +57,18 @@ export default async function WikiHome({ params, searchParams }: Props) {
   </WikiShell>;
 
   const text = copy[locale];
-  const queryParams = await searchParams;
-  const query = typeof queryParams.q === "string" ? queryParams.q.trim().slice(0, 120) : "";
-  const requestedPage = typeof queryParams.page === "string" ? Number(queryParams.page) : 1;
-  const { results, total, page, start, pageCount } = searchCatalog(locale, query, requestedPage);
-  const numbers = new Intl.NumberFormat(locale);
-  const startLabel = total > 0 ? `${numbers.format(start + 1)}–${numbers.format(start + results.length)}` : "0";
+  const legacy = await searchParams;
+  const query = new URLSearchParams();
+  if (typeof legacy.q === "string" && legacy.q) query.set("q", legacy.q);
+  if (typeof legacy.page === "string" && legacy.page) query.set("page", legacy.page);
+  if (query.size) redirect(`/${locale}/index?${query}`);
 
   return <WikiShell locale={locale}>
     <section className="hero">
       <div className="hero-content">
         <h1>{text.title}</h1>
         <p className="hero-description">{text.description}</p>
-        <form className="search" role="search" aria-label={text.search} action={`/${locale}#index`}>
-          <div className="search-field">
-            <Search size={19} aria-hidden="true" />
-            <input name="q" type="search" aria-label={text.search} placeholder={text.placeholder} maxLength={120} defaultValue={query} />
-          </div>
-          <button className="button button-primary" type="submit">{text.searchButton}</button>
-        </form>
+        <CatalogSearch locale={locale} />
         <p className="hero-credit">{text.credit} <a href={`${sourceSite}/wiki/BROWiki`} hrefLang="pt-BR">bROWiki <ArrowUpRight size={13} aria-hidden="true" /></a>. {text.role}</p>
       </div>
       <div className="hero-art" aria-hidden="true">
@@ -77,43 +80,34 @@ export default async function WikiHome({ params, searchParams }: Props) {
       </div>
     </section>
 
-    {!query && page === 1 && <section className="topic-section" aria-labelledby="topic-heading">
+    <section className="topic-section" aria-labelledby="topic-heading">
       <h2 id="topic-heading">{text.topics}</h2>
       <div className="topic-grid">
-        {topics.map(({ id, icon: Icon }) => {
+        {topics.map(({ id, icon: Icon, ...labels }) => {
           const entry = getEntry(id);
-          const guide = getReference(id, locale) ?? getTranslation(id, locale);
-          if (!guide || !entry) return null;
-          return <Link className="topic-card" href={articlePath(locale, id)} key={id}>
+          if (!entry) return null;
+          const [title, description] = labels[locale];
+          return <Link className="topic-card" href={entryPath(locale, entry)} key={id}>
             <div className="topic-top"><span className="topic-icon"><Icon size={21} aria-hidden="true" /></span><ArrowRight size={17} className="topic-arrow" aria-hidden="true" /></div>
-            <h3>{getTitle(entry, locale)}</h3>
-            <p>{guide.description}</p>
+            <h3>{title}</h3>
+            <p>{description}</p>
           </Link>;
         })}
       </div>
-    </section>}
+    </section>
 
-    <section className="index-section" id="index" aria-labelledby="index-heading">
-      <div className="section-heading">
-        <h2 id="index-heading">{query ? text.results : text.index}</h2>
-        <p>{text.count(startLabel, numbers.format(total))}</p>
+    <section className="other-guides" aria-labelledby="other-guides-heading">
+      <h2 id="other-guides-heading">{text.otherGuides}</h2>
+      <div className="guide-groups">
+        {guideGroups.map(group => <div key={group.en}>
+          <h3>{group[locale]}</h3>
+          <ul>{group.entries.map(([id, es, en, fragment]) => {
+            const entry = getEntry(id);
+            if (!entry) return null;
+            return <li key={id}><Link href={entryPath(locale, entry, fragment)}>{locale === "es" ? es : en}</Link></li>;
+          })}</ul>
+        </div>)}
       </div>
-      {results.length ? <ul className="index-list">
-        {results.map(({ entry, title }) => {
-          const translation = getTranslation(entry.id, locale);
-          const edition = translation ? text.translation : getReference(entry.id, locale) ? text.summary : text.sourceOnly;
-          return <li key={entry.id}><Link href={articlePath(locale, entry.id)} prefetch={false}>
-            <span lang={title === entry.title && edition === text.sourceOnly ? "pt-BR" : undefined}>{title}</span>
-            <small>{edition}</small>
-            <ArrowRight size={15} aria-hidden="true" />
-          </Link></li>;
-        })}
-      </ul> : <p className="empty-results">{text.noResults}</p>}
-      {pageCount > 1 && <nav className="pagination" aria-label={text.pagination}>
-        {page > 1 ? <Link className="button button-outline" href={indexPath(locale, query, page - 1)}><ArrowLeft size={16} aria-hidden="true" />{text.previous}</Link> : <span />}
-        <span>{page} / {pageCount}</span>
-        {page < pageCount ? <Link className="button button-outline" href={indexPath(locale, query, page + 1)}>{text.next}<ArrowRight size={16} aria-hidden="true" /></Link> : <span />}
-      </nav>}
     </section>
   </WikiShell>;
 }

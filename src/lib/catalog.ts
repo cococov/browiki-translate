@@ -4,7 +4,7 @@ import imported from "../../data/translations.json" with { type: "json" };
 import { readingLocales, type Locale, type ReadingLocale } from "./locales.ts";
 import { references } from "./references.ts";
 
-export type Entry = { id: number; title: string; redirect?: boolean; target?: number };
+export type Entry = { id: number; title: string; redirect?: boolean; target?: number; fragment?: string };
 export type Translation = {
   id: number;
   locale: ReadingLocale;
@@ -28,6 +28,26 @@ export const sourceUrl = (entry: Entry) => `${sourceSite}/wiki/${encodeURICompon
 export const historyUrl = (entry: Entry) => `${sourceSite}/index.php?curid=${entry.id}&action=history`;
 export const revisionUrl = (revision: number) => `${sourceSite}/index.php?oldid=${revision}`;
 export const articlePath = (locale: Locale, id: number) => id === home.id ? `/${locale}` : `/${locale}/wiki/${id}`;
+export function getDestination(entry: Entry, fragment = "") {
+  const visited = new Set<number>();
+  while (entry.target && !visited.has(entry.id)) {
+    visited.add(entry.id);
+    const target = getEntry(entry.target);
+    if (!target || visited.has(target.id)) break;
+    fragment ||= entry.fragment ?? "";
+    entry = target;
+  }
+  return { entry, fragment };
+}
+
+export function entryPath(locale: Locale, entry: Entry, fragment = "") {
+  if (locale === "pt") return articlePath(locale, entry.id);
+  const destination = getDestination(entry, fragment);
+  if (destination.entry.redirect) return sourceUrl(entry);
+  const hash = destination.fragment ? `#${encodeURIComponent(destination.fragment)}` : "";
+  return articlePath(locale, destination.entry.id) + hash;
+}
+
 export const getTranslation = (id: number, locale: ReadingLocale) => translations.get(`${id}:${locale}`);
 export const getReference = (id: number, locale: ReadingLocale) => references[id]?.[locale];
 
@@ -37,6 +57,7 @@ export function getPublishedArticles(locale: ReadingLocale) {
 
 export function getTitle(entry: Entry, locale: Locale) {
   if (locale === "pt") return entry.title;
+  if (entry.target) entry = getDestination(entry).entry;
   const edition = getTranslation(entry.id, locale);
   if (edition && !edition.automatic) return edition.title;
   return getReference(entry.id, locale)?.title ?? skillTitles[entry.id]?.[locale] ?? edition?.title ?? entry.title;
@@ -47,11 +68,15 @@ function normalize(value: string) {
 }
 
 const aliasTitles = new Map<number, string[]>();
+const aliasesByTitle = new Map<string, Entry>();
 for (const entry of entries) {
   if (!entry.target || entry.target === entry.id) continue;
-  const aliases = aliasTitles.get(entry.target) ?? [];
+  const { entry: destination } = getDestination(entry);
+  if (destination.redirect) continue;
+  const aliases = aliasTitles.get(destination.id) ?? [];
   aliases.push(entry.title);
-  aliasTitles.set(entry.target, aliases);
+  aliasTitles.set(destination.id, aliases);
+  aliasesByTitle.set(normalize(entry.title), entry);
 }
 
 export const pageSize = 24;
@@ -75,13 +100,18 @@ export function searchCatalog(locale: ReadingLocale, query: string, requestedPag
     ? indexes[locale].filter(item => tokens.every(token => item.terms.includes(token)))
     : indexes[locale];
 
-  const prioritize = (key: string) => key === normalized ? 0 : key.startsWith(normalized) ? 1 : 2;
-  if (tokens.length) matches.sort((left, right) => prioritize(left.key) - prioritize(right.key));
+  const alias = aliasesByTitle.get(normalized);
+  const aliasTarget = alias && getDestination(alias).entry.id;
+  const prioritize = (item: (typeof matches)[number]) => item.key === normalized || item.entry.id === aliasTarget
+    ? 0 : item.key.startsWith(normalized) ? 1 : 2;
+  if (tokens.length) matches.sort((left, right) => prioritize(left) - prioritize(right));
 
   const total = matches.length;
   const pageCount = Math.max(1, Math.ceil(total / pageSize));
   const page = Math.min(pageCount, Math.max(1, Number.isSafeInteger(requestedPage) ? requestedPage : 1));
   const start = (page - 1) * pageSize;
-  const results = matches.slice(start, start + pageSize);
+  const results = matches.slice(start, start + pageSize).map(item => ({
+    ...item, linkEntry: alias && item.entry.id === aliasTarget ? alias : item.entry,
+  }));
   return { results, total, pageCount, page, start };
 }

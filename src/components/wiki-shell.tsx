@@ -1,9 +1,10 @@
-import { ArrowUpRight } from "lucide-react";
+import { ArrowUpRight, List } from "lucide-react";
 import Link from "next/link";
 import type { ReactNode } from "react";
 import { articlePath, home, license, sourceSite, sourceUrl, type Entry } from "@/lib/catalog";
-import { copy, languages, locales, type Locale } from "@/lib/locales";
+import { copy, type Locale } from "@/lib/locales";
 import { ThemeToggle } from "./theme-toggle";
+import { WikiHeader, WikiLanguages } from "./wiki-header";
 
 export function SourceLink({ entry, locale }: { entry: Entry; locale: Locale }) {
   return <a className="button button-outline" href={sourceUrl(entry)} hrefLang="pt-BR">
@@ -11,13 +12,18 @@ export function SourceLink({ entry, locale }: { entry: Entry; locale: Locale }) 
   </a>;
 }
 
-export function WikiShell({ locale, entry = home, children }: {
-  locale: Locale; entry?: Entry; children: ReactNode;
+export function WikiShell({ locale, entry = home, indexQuery, children }: {
+  locale: Locale; entry?: Entry; indexQuery?: string; children: ReactNode;
 }) {
   const text = copy[locale];
+  const paths = {
+    es: indexQuery !== undefined ? `/es/index${indexQuery}` : articlePath("es", entry.id),
+    en: indexQuery !== undefined ? `/en/index${indexQuery}` : articlePath("en", entry.id),
+    pt: articlePath("pt", entry.id),
+  };
   return <>
     <a className="skip-link" href="#content">{text.skip}</a>
-    <header className="site-header">
+    <WikiHeader>
       <div className="wrap header-inner">
         <Link className="brand" href={articlePath(locale, home.id)}>
           <img src="/brand-mark.svg" alt="" width={36} height={36} />
@@ -25,17 +31,14 @@ export function WikiShell({ locale, entry = home, children }: {
         </Link>
         <div className="header-actions">
           <a className="platform-link" href="https://rolatools.com/">ROLATools.com <ArrowUpRight size={14} aria-hidden="true" /></a>
-          <nav className="languages" aria-label={text.language}>
-            {locales.map(lang => <Link key={lang} href={articlePath(lang, entry.id)}
-              lang={languages[lang].tag} hrefLang={languages[lang].tag}
-              aria-label={languages[lang].label} aria-current={lang === locale ? "page" : undefined}>
-              {lang.toUpperCase()}
-            </Link>)}
-          </nav>
+          {locale !== "pt" && <Link className="catalog-link" href={`/${locale}/index`} aria-current={indexQuery !== undefined ? "page" : undefined}>
+            <List size={16} aria-hidden="true" />{copy[locale].catalog}
+          </Link>}
+          <WikiLanguages locale={locale} label={text.language} paths={paths} />
           <ThemeToggle label={text.theme} />
         </div>
       </div>
-    </header>
+    </WikiHeader>
     <main className="wrap page" id="content">{children}</main>
     <footer className="site-footer">
       <div className="wrap footer-inner">

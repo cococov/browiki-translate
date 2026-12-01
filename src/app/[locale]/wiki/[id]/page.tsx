@@ -2,10 +2,12 @@ import { readFile } from "node:fs/promises";
 import { CalendarDays, ChevronRight, History } from "lucide-react";
 import type { Metadata } from "next";
 import Link from "next/link";
-import { notFound, permanentRedirect } from "next/navigation";
+import { notFound, permanentRedirect, redirect } from "next/navigation";
 import { ArticleBody } from "@/components/article-body";
+import { ArticleNavigation } from "@/components/article-navigation";
+import { getPresentation } from "@/lib/article-presentation";
 import { SourceLink, WikiShell } from "@/components/wiki-shell";
-import { articlePath, getEntry, getPublishedArticles, getReference, getTitle, getTranslation, historyUrl, home, license, revisionUrl } from "@/lib/catalog";
+import { articlePath, entryPath, getEntry, getPublishedArticles, getReference, getTitle, getTranslation, historyUrl, home, license, revisionUrl } from "@/lib/catalog";
 import { copy, isLocale, readingLocales } from "@/lib/locales";
 import { getInfoboxes, getNewerRevision, getRevisionDate, revisionsCheckedAt } from "@/lib/article-revisions";
 
@@ -23,6 +25,11 @@ async function resolveArticle({ params }: Props) {
   const entry = getEntry(id);
   if (!entry) notFound();
   if (entry.id === home.id) permanentRedirect(articlePath(locale, entry.id));
+  if (locale !== "pt" && entry.redirect) {
+    const destination = entryPath(locale, entry);
+    if (destination.startsWith("/")) permanentRedirect(destination);
+    redirect(destination);
+  }
   return { locale, entry };
 }
 
@@ -57,6 +64,7 @@ export default async function WikiArticle(props: Props) {
   const translation = getTranslation(entry.id, locale);
   const guide = translation ?? getReference(entry.id, locale);
   const htmlFile = translation?.htmlFile;
+  const presentation = translation && getPresentation(translation.sourceRevision);
   const modified = translation && getRevisionDate(translation.sourceRevision);
   const newer = modified && getNewerRevision(entry.id, modified);
   const dateFormat = new Intl.DateTimeFormat(locale, { dateStyle: "long", timeZone: "UTC" });
@@ -89,7 +97,8 @@ export default async function WikiArticle(props: Props) {
         {!guide && related && <Link className="button button-outline related" href={articlePath(locale, related.id)}>{getTitle(related, locale)}</Link>}
       </div>
       {content && <ArticleBody content={content} locale={locale} html={Boolean(htmlFile)}
-        infoboxes={translation && getInfoboxes(translation.sourceRevision)} />}
+        infoboxes={translation && getInfoboxes(translation.sourceRevision)} presentation={presentation} />}
+      <ArticleNavigation pageId={entry.id} presentation={presentation} locale={locale} />
       <aside className="source-note">
         <span>{text.credit} <a href={historyUrl(entry)} hrefLang="pt-BR">bROWiki · {reading.contributors}</a>. {text.role}</span>
         <a href={license} rel="license">CC BY 3.0</a>

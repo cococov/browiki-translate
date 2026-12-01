@@ -4,9 +4,11 @@ import rehypeRaw from "rehype-raw";
 import rehypeSanitize, { defaultSchema } from "rehype-sanitize";
 import remarkGfm from "remark-gfm";
 import { articleImageSource, isItemIconSource } from "@/lib/article-images";
-import { articlePath, getEntry, sourceSite } from "@/lib/catalog";
+import { entryPath, getEntry, sourceSite } from "@/lib/catalog";
 import { copy, type ReadingLocale } from "@/lib/locales";
 import { layoutWikiContent } from "@/lib/wiki-content";
+import type { Presentation } from "@/lib/article-presentation";
+import { ArticleAnchors, CopyNavi } from "./article-interactions";
 
 const articleSchema = {
   ...defaultSchema,
@@ -20,23 +22,27 @@ function fragmentLink(fragment: string, html: boolean) {
   return `#user-content-${fragment.slice(1)}`;
 }
 
-export function ArticleBody({ content, locale, infoboxes = [], html = false }: {
+export function ArticleBody({ content, locale, infoboxes = [], presentation, html = false }: {
   content: string;
   locale: ReadingLocale;
   infoboxes?: readonly number[];
+  presentation?: Presentation;
   html?: boolean;
 }) {
   const { contents: index, top: start, details, overview, mount } = copy[locale];
 
-  return <Markdown remarkPlugins={[remarkGfm]} rehypePlugins={[
+  return <><ArticleAnchors /><Markdown remarkPlugins={[remarkGfm]} rehypePlugins={[
     ...(html ? [rehypeRaw, sanitizeArticle] : []),
-    [layoutWikiContent, { locale, infoboxes, index, start, details, overview, mount }],
+    [layoutWikiContent, { locale, infoboxes, index, start, details, overview, mount, presentation }],
   ]} skipHtml={!html}
     urlTransform={(url, key) => {
       if (key === "src") return articleImageSource(url);
       const internal = /^\/wiki\/(\d+)(#.*)?$/.exec(url);
-      if (internal && getEntry(internal[1])) {
-        return articlePath(locale, Number(internal[1])) + (internal[2] ? fragmentLink(internal[2], html) : "");
+      const entry = internal && getEntry(internal[1]);
+      if (entry) {
+        let fragment = internal[2]?.slice(1) ?? "";
+        try { fragment = decodeURIComponent(fragment); } catch {}
+        return entryPath(locale, entry, fragment);
       }
       if (url.startsWith("/wiki/")) return sourceSite + url;
       if (url.startsWith("#")) return fragmentLink(url, html);
@@ -47,9 +53,17 @@ export function ArticleBody({ content, locale, infoboxes = [], html = false }: {
         {props.className === "wiki-contents-title" && <ListTree size={16} aria-hidden="true" />}
         {children}<ChevronDown size={15} aria-hidden="true" />
       </summary>,
+      span: ({ node, children, ...props }) => {
+        const coordinate = node?.properties.dataWikiNavi;
+        if (typeof coordinate !== "string") return <span {...props}>{children}</span>;
+        const [map, x, y] = coordinate.split(" ");
+        const text = copy[locale];
+        return <CopyNavi map={map} x={x} y={y} label={text.copyNavigation}
+          copied={text.navigationCopied} failed={text.navigationCopyFailed} />;
+      },
       img: ({ src, alt, width, height }) => src ? <img src={src} alt={alt ?? ""} width={width} height={height}
         className={typeof src === "string" && isItemIconSource(src) ? "wiki-item-icon" : undefined} loading="lazy" decoding="async" /> : alt,
     }}>
     {content}
-  </Markdown>;
+  </Markdown></>;
 }

@@ -4,9 +4,9 @@ export type Locale = (typeof locales)[number];
 export type ReadingLocale = (typeof readingLocales)[number];
 
 export const languages = {
-  es: { label: "Español", tag: "es" },
-  en: { label: "English", tag: "en" },
-  pt: { label: "Português", tag: "pt-BR" },
+  es: { label: "Español", tag: "es", flag: "es" },
+  en: { label: "English", tag: "en", flag: "gb" },
+  pt: { label: "Português", tag: "pt-BR", flag: "br" },
 };
 
 export const isLocale = (value: string): value is Locale =>
@@ -24,7 +24,10 @@ export const copy = {
     newerRevision: "Hay una revisión más reciente en bROWiki",
     title: "Wiki de Ragnarok Online LATAM",
     description: "Consulta clases, habilidades, instancias y sistemas de juego. Explora las guías de bROWiki y lee las referencias disponibles en español.",
-    topics: "Guías para empezar", index: "Índice de bROWiki",
+    topics: "Guías principales", otherGuides: "Otras guías", catalog: "Índice",
+    relatedNavigation: "Navegación relacionada", copyNavigation: "Copiar comando de navegación",
+    navigationCopied: "Copiado", navigationCopyFailed: "No se pudo copiar el comando",
+    index: "Índice de bROWiki",
     search: "Buscar en la wiki", placeholder: "Busca una clase, habilidad o guía…",
     searchButton: "Buscar", results: "Resultados", noResults: "No encontramos artículos con esa búsqueda.",
     previous: "Anterior", next: "Siguiente", pagination: "Páginas del índice",
@@ -43,7 +46,10 @@ export const copy = {
     newerRevision: "A newer revision is available on bROWiki",
     title: "Ragnarok Online LATAM Wiki",
     description: "Look up classes, skills, instances, and game mechanics. Browse the bROWiki catalog and read the references available in English.",
-    topics: "Getting started", index: "bROWiki index",
+    topics: "Main guides", otherGuides: "Other guides", catalog: "Index",
+    relatedNavigation: "Related navigation", copyNavigation: "Copy navigation command",
+    navigationCopied: "Copied", navigationCopyFailed: "Could not copy the command",
+    index: "bROWiki index",
     search: "Search the wiki", placeholder: "Search for a class, skill, or guide…",
     searchButton: "Search", results: "Search results", noResults: "No articles matched your search.",
     previous: "Previous", next: "Next", pagination: "Index pages",

@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { articlePath, entries, getEntry, getPublishedArticles, getReference, getTitle, getTranslation, home, pageSize, searchCatalog, sourceUrl } from "../src/lib/catalog.ts";
+import { articlePath, entries, entryPath, getEntry, getPublishedArticles, getReference, getTitle, getTranslation, home, pageSize, searchCatalog, sourceUrl } from "../src/lib/catalog.ts";
 import { readingLocales } from "../src/lib/locales.ts";
 
 test("page IDs are unique and the source is the LATAM wiki", () => {
@@ -16,7 +16,7 @@ test("search handles accents, translated titles and Portuguese aliases", () => {
   assert.equal(searchCatalog("en", "stats", 1).results[0]?.entry.id, 66);
   assert.equal(searchCatalog("es", "instancias", 1).results[0]?.entry.id, 89);
   assert.ok(searchCatalog("es", "Refino", 1).results.some(result => result.entry.id === 103));
-  assert.equal(searchCatalog("es", "Propriedade", 1).results[0]?.entry.id, 80);
+  assert.equal(searchCatalog("es", "Propriedade", 1).results[0]?.entry.id, 77);
   assert.equal(searchCatalog("en", "zxq404unmatchedgg", 1).total, 0);
 });
 
@@ -48,4 +48,13 @@ test("the build only selects articles with an edition in the requested reading l
       assert.equal(published.has(id), Boolean(getReference(id, locale) || getTranslation(id, locale)));
     }
   }
+});
+
+test("resolved equipment aliases lead to the relevant localized article section", () => {
+  const equipment = getEntry(2066)!;
+  assert.equal(entryPath("es", equipment), "/es/wiki/72#Equipamentos");
+  assert.equal(entryPath("en", equipment, "Armas"), "/en/wiki/72#Armas");
+  assert.equal(entryPath("pt", equipment), "/pt/wiki/2066");
+  const result = searchCatalog("es", "Equipamento", 1).results[0];
+  assert.equal(entryPath("es", result.linkEntry), "/es/wiki/72#Equipamentos");
 });

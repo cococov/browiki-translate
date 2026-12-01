@@ -219,19 +219,19 @@
     "id": 72,
     "locale": "en",
     "sourceRevision": 49018,
-    "title": "Itens",
-    "description": "Items are objects that occupy space in the inventory, such as equipment and The letters.",
+    "title": "Items",
+    "description": "Items take up space in your inventory. They include equipment and cards.",
     "automatic": true,
-    "htmlFile": "en/72-34eb7048d73685d192b7.html"
+    "htmlFile": "en/72-69cb3c772cee108a0cc7.html"
   },
   {
     "id": 72,
     "locale": "es",
     "sourceRevision": 49018,
-    "title": "Itens",
-    "description": "Los objetos son objetos que ocupan espacio en el inventario, como los equipos y Cartas.",
+    "title": "Objetos",
+    "description": "Los objetos ocupan espacio en el inventario. Entre ellos están el equipo y las cartas.",
     "automatic": true,
-    "htmlFile": "es/72-c573c221b0ff4c68b9ce.html"
+    "htmlFile": "es/72-16cbb3e78b3cd8a900b7.html"
   },
   {
     "id": 73,
@@ -31884,7 +31884,7 @@
     "title": "Constellation Tower",
     "description": "",
     "automatic": true,
-    "htmlFile": "en/11047-92fcee424bdeb86c47e6.html"
+    "htmlFile": "en/11047-3c3faf7af7751a88680a.html"
   },
   {
     "id": 11047,
@@ -31893,7 +31893,7 @@
     "title": "Torre de la Constelación",
     "description": "",
     "automatic": true,
-    "htmlFile": "es/11047-edfe96b672c127b51904.html"
+    "htmlFile": "es/11047-786d544ed81e88231618.html"
   },
   {
     "id": 11048,
