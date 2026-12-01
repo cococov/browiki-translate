@@ -54,6 +54,10 @@ export function decorateArticle(tree: Root, presentation?: Presentation) {
       if (node.tagName === "tr" || node.tagName === "td" || node.tagName === "th") {
         const tint = tints.get(rowCell++);
         if (tint) node.properties.dataWikiTint = tint;
+        if (node.tagName !== "tr") {
+          const mark = content(node).trim();
+          if (mark === "✘" || mark === "✔") node.properties.dataWikiMark = mark === "✘" ? "negative" : "positive";
+        }
       }
       if (node.tagName === "span") {
         const coordinate = coordinates.get(spanOffset++);

@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import test from "node:test";
-import { getEntry, getTitle, getTranslation } from "../src/lib/catalog.ts";
+import { articleSegment, getEntry, getEntryBySegment, getTitle, getTranslation } from "../src/lib/catalog.ts";
 import type { ReadingLocale } from "../src/lib/locales.ts";
 
 function body(id: number, locale: ReadingLocale) {
@@ -36,6 +36,22 @@ test("War of Emperium editions and the TE restriction use localized names", () =
     assert.ok(article.includes(`<li>${te} (<span><a href="http://www.divine-pride.net/database/item/2181/">`));
     assert.ok(body(97, locale).includes(`<a href="/wiki/96">${title}</a>`));
   }
+});
+
+test("Episodes uses Gravity and links the localized socket update to Slot", () => {
+  const english = body(61, "en");
+  const spanish = body(61, "es");
+  assert.match(english, /<i>Gravity<\/i>, episodes released/u);
+  assert.match(spanish, /<i>Gravity<\/i>, los episodios/u);
+  assert.match(spanish, /<a href="\/wiki\/72">items<\/a>/u);
+  assert.match(spanish, />Bazar<\/a> de Payon/u);
+  assert.ok(english.includes('Renovation of <a href="/wiki/2619">Socket</a> Enchant'));
+  assert.ok(spanish.includes('Renovación del sistema para agregar <a href="/wiki/2619">slots</a>'));
+  assert.equal(articleSegment(2619), "slot");
+  assert.equal(getEntryBySegment("the-slot")?.id, 2619);
+  assert.equal(getTitle(getEntry(2619)!, "es"), "Slot");
+  assert.match(body(4982, "es"), />Gravity Game Tech<\/a>/u);
+  assert.match(body(11315, "es"), /Gravedad/u);
 });
 
 test("the Maps guide uses the same form of address and keeps its navigation link", () => {

@@ -45,6 +45,17 @@ test("layout preserves heading fragments, extracts the source infobox, and prese
   assert.ok(visit(contents).some(node => node.properties.href === "#wiki-details"));
 });
 
+test("standalone availability marks in tables have distinct styling hooks", () => {
+  const positive = cell(el("span", [txt(" ✔ ")]));
+  const negative = cell(txt("✘"));
+  const description = cell(txt("✔ Disponible"));
+  const tree: Root = { type: "root", children: [table(row(positive, negative, description))] };
+  arrange(tree, []);
+  assert.equal(positive.properties.dataWikiMark, "positive");
+  assert.equal(negative.properties.dataWikiMark, "negative");
+  assert.equal(description.properties.dataWikiMark, undefined);
+});
+
 test("source-aligned figures keep their placement after an introductory note", () => {
   const note = el("div", [txt("Nota sobre este clan")]);
   const image = el("img", [], { src: "https://media.browiki.org/example.jpg" });

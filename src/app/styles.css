@@ -349,6 +349,8 @@ h2 { margin: 0; letter-spacing: -.02em; line-height: 1.2; font-size: clamp(1.4re
 [data-wiki-tint="slate"] { --cell-tint: #7d8296; }
 .prose :is(th, td)[data-wiki-tint], .prose tr[data-wiki-tint] > :is(th,td):not([data-wiki-tint]) { background: color-mix(in srgb, var(--cell-tint) 22%, var(--panel)); }
 .wiki-skill-list li[data-wiki-tint] > a { border-inline-start: 3px solid var(--cell-tint); }
+.prose [data-wiki-mark="negative"] { color: var(--danger); font-weight: 700; }
+.prose [data-wiki-mark="positive"] { color: color-mix(in srgb, var(--success) 78%, var(--text)); font-weight: 700; }
 .copy-navi { position: relative; display: inline-flex; align-items: center; gap: 5px; max-width: 100%; margin-inline: .18em; padding: 2px 7px; border: 1px solid color-mix(in srgb, var(--success) 36%, var(--line)); border-radius: 5px; color: color-mix(in srgb, var(--success) 74%, var(--text)); background: color-mix(in srgb, var(--success) 9%, var(--panel)); vertical-align: baseline; font: 600 .82em/1.4 ui-monospace, monospace; text-align: start; overflow-wrap: anywhere; }
 .copy-navi:hover { border-color: var(--success); }
 .copy-navi svg { flex: none; }

@@ -85,6 +85,7 @@ const segments = new Map<number, string>();
 const bySegment = new Map<string, Entry>([
   ["the-real-clans", byId.get(6752)!],
   ["the-empire-war", byId.get(96)!],
+  ["the-slot", byId.get(2619)!],
 ]);
 // Canonical articles get first choice of slug. Redirects have no edition of their own.
 for (const entry of [...entries].sort((a, b) => Number(Boolean(a.redirect)) - Number(Boolean(b.redirect)) || a.id - b.id)) {
