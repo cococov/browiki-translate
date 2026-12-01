@@ -286,16 +286,13 @@ h2 { margin: 0; letter-spacing: -.02em; line-height: 1.2; font-size: clamp(1.4re
 .wiki-item-panel > summary svg { flex-shrink: 0; }
 .wiki-item-panel:not([open]) > summary svg { transform: rotate(-90deg); }
 .wiki-item-panel-title { display: flex; align-items: center; gap: .35em; min-width: 0; }
-.wiki-item-panel-body { container-type: inline-size; padding: .7rem; border-top: 1px solid var(--line); }
+.wiki-item-panel-body { padding: .7rem; border-top: 1px solid var(--line); }
 .wiki-item-panel-body > a:first-child { font-size: .82rem; }
-.wiki-item-panel-body > .table-scroll:last-child, .wiki-bonus-pool .table-scroll { margin-block-end: 0; }
+.wiki-item-panel-body > .table-scroll { width: fit-content; }
+.wiki-item-panel-body > .table-scroll:last-child { margin-block-end: 0; }
+.prose .wiki-item-panel-body > .table-scroll > table { width: auto; }
 .wiki-item-panel .table-scroll :is(th, td) { padding: .35em .55em; }
 .wiki-item-panel .table-scroll :is(th, td):last-child { white-space: nowrap; }
-.wiki-bonus-pool-label { margin-block-end: .5em; font-weight: 720; }
-.wiki-bonus-pool .wiki-table-group { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-@container (max-width: 38rem) {
-  .wiki-bonus-pool .wiki-table-group { grid-template-columns: 1fr; }
-}
 .prose table { width: 100%; border-collapse: collapse; background: var(--panel); font-size: .875rem; line-height: 1.47; font-variant-numeric: tabular-nums; }
 .prose :is(th, td) { text-align: start; vertical-align: middle; padding: 7px 9px; overflow-wrap: normal; }
 .prose th { background: var(--table-header-bg); color: var(--table-header-text); font-weight: 700; }

@@ -224,32 +224,6 @@ function onlyRows(table: Element) {
 
 const tableFrame = (table: Element) => element("div", { className: ["table-scroll"], tabIndex: 0 }, [table]);
 
-function splitBonusPool(table: Element, locale: ReadingLocale) {
-  const [head, category, ...rows] = onlyRows(table);
-  if (!head || !category || rows.length < 12) return;
-  const [itemHeader, bonus, chance, extra] = allElements(head);
-  const [item, other] = allElements(category);
-  if (extra || !itemHeader || !bonus || !chance || !item || other
-      || Number(item.properties.rowSpan) !== rows.length + 1
-      || rows.some(row => {
-        const cells = allElements(row);
-        return cells.length !== 2 || cells.some(cell => cell.tagName !== "td" || cell.properties.colSpan || cell.properties.rowSpan);
-      })) return;
-
-  const middle = Math.ceil(rows.length / 2);
-  const continued = locale === "es" ? "Continuación" : "Continued";
-  const bonusLabel = textNodes(bonus).map(part => part.value).join("").trim();
-  const continuation = element("th", { scope: "col", ariaLabel: `${bonusLabel} (${continued.toLowerCase()})` }, [text(continued)]);
-  const parts = [rows.slice(0, middle), rows.slice(middle)].map((part, index) => tableFrame(element("table", {}, [
-    element("thead", {}, [element("tr", {}, [index === 0 ? bonus : continuation, chance])]),
-    element("tbody", {}, part),
-  ])));
-  return element("div", { className: ["wiki-bonus-pool"], id: table.properties.id }, [
-    element("div", { className: ["wiki-bonus-pool-label"], id: item.properties.id }, item.children),
-    element("div", { className: ["wiki-table-group"] }, parts),
-  ]);
-}
-
 function collapsedItemTable(table: Element, locale: ReadingLocale) {
   const [head, body, extra] = onlyRows(table);
   if (!head || !body || extra) return;
@@ -266,7 +240,7 @@ function collapsedItemTable(table: Element, locale: ReadingLocale) {
     text(locale === "es" ? "Ficha del objeto" : "Item details"),
   ]);
   const blocks = content.children.map(block => block.type === "element" && block.tagName === "table"
-    ? splitBonusPool(block, locale) ?? tableFrame(block) : block);
+    ? tableFrame(block) : block);
   return element("details", { className: ["wiki-item-panel"], id: table.properties.id }, [
     element("summary", { id: label.properties.id }, [
       element("span", { className: ["wiki-item-panel-title"] }, [...childrenOf(label, "img"), text(title)]),

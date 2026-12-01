@@ -45,7 +45,7 @@ test("layout preserves heading fragments, extracts the source infobox, and prese
   assert.ok(visit(contents).some(node => node.properties.href === "#wiki-details"));
 });
 
-test("source item panels start closed and mark the second column as a continuation of the same bonus pool", () => {
+test("source item panels start closed and keep each bonus pool in one table", () => {
   const href = "https://www.divine-pride.net/database/item/23720/";
   const bonuses = Array.from({ length: 13 }, (_, i) => row(cell(txt(`DEF +${i}`)), cell(txt(`${i}%`))));
   const pool = table(
@@ -63,9 +63,9 @@ test("source item panels start closed and mark the second column as a continuati
   const panel = nodes.find(node => node.properties.className?.toString() === "wiki-item-panel");
   assert.ok(panel);
   assert.equal(panel.properties.open, undefined);
+  assert.deepEqual(visit(panel).filter(node => node.tagName === "table"), [pool]);
   const headers = visit(panel).filter(node => node.tagName === "th");
-  assert.deepEqual(headers.flatMap(node => node.children), [txt("1st bonus"), txt("Chance"), txt("Continued"), txt("Chance")]);
-  assert.equal(headers[2].properties.ariaLabel, "1st bonus (continued)");
+  assert.deepEqual(headers.flatMap(node => node.children), [txt("Items"), txt("1st bonus"), txt("Chance")]);
   assert.deepEqual(visit(panel).filter(node => bonuses.includes(node)), bonuses);
   assert.ok(visit(panel).some(node => node.properties.href === href));
   assert.ok(nodes.includes(unmarked));
