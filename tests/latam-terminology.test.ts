@@ -66,6 +66,8 @@ test("random options use distinct local defense labels and exact source values",
     assert.ok(article.includes("<code>Clava Rubi [2] [1 BA]</code>"));
     assert.doesNotMatch(article, /The DeF|The Dark Equipment/);
   }
+  assert.match(body(66, "es"), /DEFM de atributos/);
+  assert.match(body(11589, "en"), /Ignores 30% ~ 60% of boss monsters’ MDEF/);
 });
 
 test("the guides use LATAM class names and distinguish casting terminology from cooldown", () => {

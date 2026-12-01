@@ -112,18 +112,18 @@
     "locale": "en",
     "sourceRevision": 50300,
     "title": "Attributes",
-    "description": "Attributes are points you choose to improve the performance of your characters and develop them in a personal way.",
+    "description": "It is displayed as \"A + B\" in the The window of attributes of your character, where A is soft MDEF and B is hard MDEF.",
     "automatic": true,
-    "htmlFile": "en/66-dcc1131e84f832b18ecb.html"
+    "htmlFile": "en/66-6258f1cefa7bc2e2b4c5.html"
   },
   {
     "id": 66,
     "locale": "es",
     "sourceRevision": 50300,
     "title": "Atributos",
-    "description": "Los atributos son puntos que usted elige para mejorar el rendimiento de sus personajes y desarrollarlos de manera personal.",
+    "description": "Se muestra como \"A + B\" en la La ventana de atributos de tu personaje, donde A es la DEFM de atributos y B, la DEFM de equipo.",
     "automatic": true,
-    "htmlFile": "es/66-fe9a24ae88e3c1538c9f.html"
+    "htmlFile": "es/66-e2ca5bfec1dfc56fd8bb.html"
   },
   {
     "id": 67,
@@ -33954,7 +33954,7 @@
     "title": "Geffen Night Arena",
     "description": "Please note the following information at the time of The combination:",
     "automatic": true,
-    "htmlFile": "en/11589-b4414a3f53f096307a02.html"
+    "htmlFile": "en/11589-43458da2ee0e307c9610.html"
   },
   {
     "id": 11589,
@@ -33963,7 +33963,7 @@
     "title": "Arena Nocturna de Geffen",
     "description": "Tenga en cuenta la siguiente información en el momento de Combinación:",
     "automatic": true,
-    "htmlFile": "es/11589-ae664bf91762d268afa3.html"
+    "htmlFile": "es/11589-0922376f7142efdd1956.html"
   },
   {
     "id": 11590,

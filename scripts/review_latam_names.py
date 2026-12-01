@@ -171,8 +171,10 @@ def main():
     phrases = read(PROJECT / "data/latam-phrases.json")
     with (PROJECT / "data/latam-prose.toml").open("rb") as file:
         categories = tomllib.load(file)
+    if args.stats:
+        categories = {section: categories[section] for section in ("random_options", "statistics")}
     editorial = editorial_edits(categories)
-    skill_phrases = categories["skills"]["shared"]
+    skill_phrases = categories.get("skills", {}).get("shared", {})
     revisions = read(PROJECT / "data/translations.json")
     changed = dict.fromkeys(LANGUAGES, 0)
     labels = dict.fromkeys(LANGUAGES, 0)
@@ -193,7 +195,7 @@ def main():
         translated = html.fromstring((PROJECT / "data/article-bodies" / entry["htmlFile"]).read_text())
         key = str(page_id)
         if args.stats:
-            edits = {"shared": {}, key: editorial.get(page_id, {}) if page_id == 6987 else {}}
+            edits = {"shared": {}, key: editorial.get(page_id, {})}
         elif args.skills and page_id not in SKILL_TITLES:
             edits = {"shared": {}, key: {}}
         else:
@@ -205,7 +207,7 @@ def main():
         if not args.stats and (not args.skills or page_id in SKILL_TITLES):
             title = {"en": "Items", "es": "Objetos"}[locale] if page_id == 72 else names.get(page_id, {}).get(locale, title)
             description = GUIDES[page_id][LANGUAGES.index(locale)] if page_id in GUIDES else description
-        if page_id in editorial and (not args.skills or page_id in SKILL_TITLES) and (not args.stats or page_id == 6987):
+        if page_id in editorial and (not args.skills or page_id in SKILL_TITLES):
             description = prose_description(original, translated, editorial[page_id], description)
         if not applied and title == entry["title"] and description == entry["description"]:
             continue

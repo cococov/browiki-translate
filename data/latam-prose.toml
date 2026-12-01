@@ -874,3 +874,18 @@
 "Armadura de propriedade Vento." = ["Wind-element armor.", "Armadura de elemento Viento."]
 "Armadura de propriedade Sombrio." = ["Shadow-element armor.", "Armadura de elemento Sombra."]
 "Armadura de propriedade Sagrado." = ["Holy-element armor.", "Armadura de elemento Sagrado."]
+
+[statistics.shared]
+
+[statistics.66]
+'do seu personagem, onde "A" é a "Soft MDEF" e "B", a "Hard MDEF".' = ['of your character, where A is soft MDEF and B is hard MDEF.', 'de tu personaje, donde A es la DEFM de atributos y B, la DEFM de equipo.']
+"Soft MDEF" = ["Soft MDEF", "DEFM de atributos"]
+"Hard MDEF" = ["Hard MDEF", "DEFM de equipo"]
+"Uma pessoa com 125 de DEFM Pesada consegue reduzir o dano pela metade." = ["A character with 125 hard MDEF can halve the damage received.", "Un personaje con 125 de DEFM de equipo puede reducir el daño recibido a la mitad."]
+". Entretanto, mesmo adquirindo 100 de DEFM, a resistência a esses" = [". However, even with 100 MDEF, resistance to these", ". Sin embargo, incluso con 100 de DEFM, la resistencia a estos"]
+"Efeitos da DEFM no dano recebido" = ["Effect of MDEF on damage received", "Efecto de la DEFM sobre el daño recibido"]
+
+[statistics.11589]
+"Ignora 30% ~ 60% de DEFM da" = ["Ignores 30% ~ 60% of the MDEF of", "Ignora 30 % ~ 60 % de la DEFM de"]
+"Ignora 30% ~ 60% de DEFM de monstros Normais" = ["Ignores 30% ~ 60% of normal monsters’ MDEF", "Ignora 30 % ~ 60 % de la DEFM de monstruos normales"]
+"Ignora 30% ~ 60% de DEFM de monstros Chefes" = ["Ignores 30% ~ 60% of boss monsters’ MDEF", "Ignora 30 % ~ 60 % de la DEFM de monstruos jefes"]
