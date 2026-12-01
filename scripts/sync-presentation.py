@@ -2,6 +2,7 @@
 import argparse
 import colorsys
 import hashlib
+from itertools import islice
 import json
 from pathlib import Path
 import re
@@ -44,8 +45,12 @@ NAV_LABELS = {
     "Classe 4": ("Fourth Jobs", "Cuartas clases"),
     "Classe Transcendental": ("Transcendent Jobs", "Clases trascendentes"),
     "ClasseTranscendental": ("Transcendent Jobs", "Clases trascendentes"),
-    "ClassesExpandidas · ½": ("Expanded Jobs · 1–2", "Clases expandidas · 1–2"),
     "Classes Expandidas": ("Expanded Jobs", "Clases expandidas"),
+    "Forma Inicial": ("Base form", "Forma inicial"),
+    "Forma S": ("S form", "Forma S"),
+    "Dano": ("Damage", "Daño"),
+    "Efeitos negativos": ("Status Effects", "Efectos negativos"),
+    "Eventos": ("Events", "Eventos"),
     "Evoluções": ("Job Progression", "Evoluciones"),
     "A Justiça em Ação": ("Justice in Action", "La justicia en acción"),
     "O Tiro Certeiro da Natureza": ("Nature’s Marksmen", "La puntería de la naturaleza"),
@@ -99,6 +104,21 @@ def wiki_destination(anchor, current):
     return None
 
 
+def navigation_heading(heads, current, shared=False):
+    parts = [normalize(" ".join(head.itertext()) if shared else head.text_content()) for head in heads]
+    label = " · ".join(part for part in parts if part)
+    link = next((target[0] for head in heads for a in head.xpath(".//a") if (target := wiki_destination(a, current))), None)
+    icons = [src for head in heads for src in head.xpath(".//img/@src") if src.startswith("https://media.browiki.org/")]
+    return {"label": label, **({"id": link} if link else {}), **({"icon": icons[0]} if icons else {})}
+
+
+def navigation_row(row, heads, current):
+    links = [target for anchor in row.xpath("./td//a") if (target := wiki_destination(anchor, current))]
+    if links:
+        return {**navigation_heading(heads, current), "links": links}
+    return None
+
+
 def navigation(document, current):
     for box in document.xpath(f".//table[{NAVBOX} and not(ancestor::table[{NAVBOX}])]"):
         rows = box.xpath("./tbody/tr|./tr")
@@ -106,16 +126,17 @@ def navigation(document, current):
             continue
         title = normalize(rows[0].text_content())
         groups = []
-        for row in rows[1:]:
+        remaining = iter(rows[1:])
+        for row in remaining:
             heads = row.xpath("./th")
-            links = [target for anchor in row.xpath("./td//a") if (target := wiki_destination(anchor, current))]
-            if not links:
-                continue
-            parts = [normalize(head.text_content()) for head in heads]
-            label = " · ".join(part for part in parts if part)
-            link = next((target[0] for head in heads for a in head.xpath(".//a") if (target := wiki_destination(a, current))), None)
-            icons = [src for head in heads for src in head.xpath(".//img/@src") if src.startswith("https://media.browiki.org/")]
-            groups.append({"label": label, **({"id": link} if link else {}), **({"icon": icons[0]} if icons else {}), "links": links})
+            span = heads[0].get("rowspan", "1") if heads else "1"
+            if span.isdecimal() and 1 < int(span) <= len(rows):
+                children = [(row, heads[1:])] + [(child, child.xpath("./th")) for child in islice(remaining, int(span) - 1)]
+                subrows = [result for child, labels in children if (result := navigation_row(child, labels, current))]
+                if subrows:
+                    groups.append({**navigation_heading(heads[:1], current, shared=True), "rows": subrows})
+            elif result := navigation_row(row, heads, current):
+                groups.append(result)
         if title and groups:
             yield {"title": title, "groups": groups}
 
@@ -165,7 +186,12 @@ def main():
             notes[revision] = layout
 
     nav_text = {box["title"] for box in boxes.values()}
-    nav_text.update(group["label"] for box in boxes.values() for group in box["groups"] if group["label"] and not group.get("id"))
+    for box in boxes.values():
+        for group in box["groups"]:
+            for row in [group, *group.get("rows", [])]:
+                label = row["label"]
+                if label and not label.isnumeric() and not row.get("id"):
+                    nav_text.add(label)
     missing = nav_text - NAV_LABELS.keys()
     en = Translator(args.model, "en", ":memory:", 4, "cpu").lookup(missing)
     es = Translator(args.model, "es", ":memory:", 4, "cpu").lookup(missing)

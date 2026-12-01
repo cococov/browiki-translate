@@ -294,6 +294,13 @@ h2 { margin: 0; letter-spacing: -.02em; line-height: 1.2; font-size: clamp(1.4re
 .article-navigation-row { display: grid; grid-template-columns: minmax(7.5rem, 20%) minmax(0, 1fr); border-top: 1px solid var(--line); }
 .article-navigation dt { display: flex; align-items: center; gap: 6px; padding: 7px 12px; background: var(--panel-2); font-size: .83rem; font-weight: 700; }
 .article-navigation dd { padding: 6px 12px; }
+.article-navigation .article-navigation-group { padding: 0; }
+.article-navigation-subrows { display: grid; grid-template-columns: minmax(2.65rem, max-content) minmax(0, 1fr); }
+.article-navigation-subrows > .article-navigation-row { grid-column: 1 / -1; grid-template-columns: minmax(2.65rem, min(7rem, 28%)) minmax(0, 1fr); grid-template-columns: subgrid; }
+.article-navigation-subrows > .article-navigation-row:first-child { border-top: 0; }
+.article-navigation-subrows dt { justify-content: center; max-width: 7rem; padding-inline: 7px; background: var(--panel-3); text-align: center; overflow-wrap: anywhere; }
+.article-navigation-subrows dt:empty { display: none; }
+.article-navigation-subrows dt:empty + dd { grid-column: 1 / -1; }
 .article-navigation ul { list-style: none; display: flex; flex-wrap: wrap; align-items: baseline; gap: 1px 0; margin: 0; padding: 0; font-size: .84rem; }
 .article-navigation li + li::before { content: "·"; padding-inline: .47em; color: var(--muted); }
 .source-note { display: flex; flex-wrap: wrap; gap: 4px 15px; margin-top: 28px; padding: 13px 15px; color: var(--muted); background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); font-size: .82rem; }
@@ -348,6 +355,7 @@ h2 { margin: 0; letter-spacing: -.02em; line-height: 1.2; font-size: clamp(1.4re
   .quick-guides { row-gap: 8px; }
   .index-list, .guide-groups { grid-template-columns: 1fr; }
   .article-navigation-row { grid-template-columns: 1fr; }
+  .article-navigation-row > dt:has(+ .article-navigation-group) { border-bottom: 1px solid var(--line); }
   .index-section { margin-bottom: 47px; }
   .article { margin-top: 24px; }
   .article-heading { margin-top: 20px; }

@@ -9,10 +9,10 @@ export type Presentation = {
   nav?: string[];
 };
 
-type RelatedNavigation = {
-  title: string;
-  groups: { label: string; id?: number; icon?: string; links: [number, string][] }[];
-};
+type NavigationHeading = { label: string; id?: number; icon?: string };
+type NavigationRow = NavigationHeading & { links: [number, string][] };
+export type NavigationGroup = NavigationRow | (NavigationHeading & { rows: NavigationRow[] });
+type RelatedNavigation = { title: string; groups: NavigationGroup[] };
 
 const notes = source as unknown as Record<number, Presentation>;
 const boxes = navigation as unknown as Record<string, RelatedNavigation>;

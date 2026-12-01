@@ -3,6 +3,7 @@ import test from "node:test";
 import type { Element, ElementContent, Root } from "hast";
 import { getEntry, getTranslation } from "../src/lib/catalog.ts";
 import { getInfoboxes, getRevisionDate } from "../src/lib/article-revisions.ts";
+import { getNavigation, getNavigationLabel, getPresentation } from "../src/lib/article-presentation.ts";
 import type { ReadingLocale } from "../src/lib/locales.ts";
 import { layoutWikiContent } from "../src/lib/wiki-content.ts";
 
@@ -67,6 +68,19 @@ test("published revisions have their own source date and recorded infobox positi
   assert.match(getRevisionDate(edition.sourceRevision) ?? "", /^\d{4}-\d{2}-\d{2}T/);
   assert.deepEqual(getInfoboxes(edition.sourceRevision), [0]);
   assert.equal(getRevisionDate(0), undefined);
+});
+
+test("the job navigation keeps expanded jobs grouped under the source tier labels", () => {
+  const edition = getTranslation(8556, "es");
+  assert.ok(edition);
+  const jobs = getNavigation(getPresentation(edition.sourceRevision)).find(box => box.title === "Classes de Ragnarök Online");
+  const expanded = jobs?.groups.at(-1);
+  assert.ok(expanded && "rows" in expanded);
+  assert.equal(getNavigationLabel(expanded.label, "es"), "Clases expandidas");
+  assert.equal(getNavigationLabel(expanded.label, "en"), "Expanded Jobs");
+  assert.deepEqual(expanded.rows.map(row => getNavigationLabel(row.label, "es")), ["½", "3", "4"]);
+  assert.deepEqual(expanded.rows.map(row => getNavigationLabel(row.label, "en")), ["½", "3", "4"]);
+  assert.ok(expanded.rows[1].links.some(([id]) => id === 8556));
 });
 
 test("wiki markup restores coordinates, table tints and spaces around links", () => {
