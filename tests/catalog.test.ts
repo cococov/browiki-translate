@@ -1,0 +1,38 @@
+import assert from "node:assert/strict";
+import test from "node:test";
+import { articlePath, entries, getEntry, getReference, getTitle, home, pageSize, searchCatalog, sourceUrl } from "../src/lib/catalog.ts";
+
+test("page IDs are unique and the source is the LATAM wiki", () => {
+  assert.equal(new Set(entries.map(entry => entry.id)).size, entries.length);
+  assert.equal(home.title, "Página principal");
+  assert.equal(articlePath("pt", home.id), "/pt");
+  assert.equal(sourceUrl(home), "https://browiki.org/wiki/P%C3%A1gina_principal");
+  assert.equal(getEntry("999999999"), undefined);
+});
+
+test("search handles accents, translated titles and Portuguese aliases", () => {
+  assert.equal(searchCatalog("es", "GRUPO DEL EDEN", 1).results[0]?.entry.id, 88);
+  assert.equal(searchCatalog("en", "stats", 1).results[0]?.entry.id, 66);
+  assert.equal(searchCatalog("es", "instancias", 1).results[0]?.entry.id, 89);
+  assert.ok(searchCatalog("es", "Refino", 1).results.some(result => result.entry.id === 103));
+  assert.equal(searchCatalog("es", "Propriedade", 1).results[0]?.entry.id, 80);
+  assert.equal(searchCatalog("en", "zxq404unmatchedgg", 1).total, 0);
+});
+
+test("pagination clamps out-of-range input", () => {
+  const first = searchCatalog("es", "", -1);
+  const last = searchCatalog("es", "", Number.MAX_SAFE_INTEGER);
+  assert.equal(first.page, 1);
+  assert.equal(first.results.length, pageSize);
+  assert.equal(last.page, first.pageCount);
+  assert.equal(last.start + last.results.length, first.total);
+});
+
+test("all locales share the article ID and Portuguese keeps the source title", () => {
+  const entry = getEntry(89)!;
+  assert.equal(articlePath("en", entry.id), "/en/wiki/89");
+  assert.equal(articlePath("pt", entry.id), "/pt/wiki/89");
+  assert.equal(getTitle(entry, "pt"), "Instâncias");
+  assert.equal(getReference(entry.id, "en")?.title, "Instances");
+  assert.equal(sourceUrl(entry), "https://browiki.org/wiki/Inst%C3%A2ncias");
+});

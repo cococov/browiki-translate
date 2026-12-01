@@ -1,0 +1,53 @@
+export const locales = ["es", "en", "pt"] as const;
+export type Locale = (typeof locales)[number];
+export type ReadingLocale = Exclude<Locale, "pt">;
+
+export const languages = {
+  es: { label: "Español", tag: "es" },
+  en: { label: "English", tag: "en" },
+  pt: { label: "Português", tag: "pt-BR" },
+};
+
+export const isLocale = (value: string): value is Locale =>
+  locales.some(locale => locale === value);
+
+export const copy = {
+  es: {
+    skip: "Saltar al contenido", language: "Idioma", theme: "Cambiar tema",
+    credit: "El contenido original es de",
+    role: "ROLA Tools traduce y corrige.",
+    contributors: "Colaboradores",
+    original: "Leer en bROWiki", revision: "Revisión original", home: "Inicio",
+    title: "Wiki de Ragnarok Online LATAM",
+    description: "Consulta clases, habilidades, instancias y sistemas de juego. Explora las guías de bROWiki y lee las referencias disponibles en español.",
+    topics: "Guías para empezar", index: "Índice de bROWiki",
+    search: "Buscar en la wiki", placeholder: "Busca una clase, habilidad o guía…",
+    searchButton: "Buscar", results: "Resultados", noResults: "No encontramos artículos con esa búsqueda.",
+    previous: "Anterior", next: "Siguiente", pagination: "Páginas del índice",
+    sourceOnly: "Original en portugués", summary: "Referencia breve",
+    translation: "Traducción", unavailable: "Este artículo aún no tiene traducción al español.",
+    count: (shown: string, total: string) => `${shown} de ${total} entradas`,
+  },
+  en: {
+    skip: "Skip to content", language: "Language", theme: "Switch theme",
+    credit: "Original content by",
+    role: "ROLA Tools translates and makes corrections.",
+    contributors: "Contributors",
+    original: "Read on bROWiki", revision: "Source revision", home: "Home",
+    title: "Ragnarok Online LATAM Wiki",
+    description: "Look up classes, skills, instances, and game mechanics. Browse the bROWiki catalog and read the references available in English.",
+    topics: "Getting started", index: "bROWiki index",
+    search: "Search the wiki", placeholder: "Search for a class, skill, or guide…",
+    searchButton: "Search", results: "Search results", noResults: "No articles matched your search.",
+    previous: "Previous", next: "Next", pagination: "Index pages",
+    sourceOnly: "Portuguese original", summary: "Quick reference",
+    translation: "Translation", unavailable: "An English translation is not available yet.",
+    count: (shown: string, total: string) => `${shown} of ${total} entries`,
+  },
+  pt: {
+    skip: "Ir para o conteúdo", language: "Idioma", theme: "Alternar tema",
+    credit: "O conteúdo original é do",
+    role: "O ROLA Tools traduz e faz correções.",
+    original: "Ler no bROWiki",
+  },
+};

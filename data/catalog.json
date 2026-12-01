@@ -1,0 +1,10908 @@
+{
+  "indexedAt": "2026-12-01T03:17:20.564Z",
+  "home": 1,
+  "pages": [
+    {
+      "id": 1,
+      "title": "Página principal"
+    },
+    {
+      "id": 58,
+      "title": "Ragnarök Online"
+    },
+    {
+      "id": 59,
+      "title": "Servidores",
+      "redirect": true
+    },
+    {
+      "id": 60,
+      "title": "Comandos"
+    },
+    {
+      "id": 61,
+      "title": "Episódios"
+    },
+    {
+      "id": 62,
+      "title": "ROPs",
+      "redirect": true,
+      "target": 9680
+    },
+    {
+      "id": 63,
+      "title": "Glossário"
+    },
+    {
+      "id": 64,
+      "title": "Classes"
+    },
+    {
+      "id": 65,
+      "title": "Nível"
+    },
+    {
+      "id": 66,
+      "title": "Atributos"
+    },
+    {
+      "id": 67,
+      "title": "Habilidades"
+    },
+    {
+      "id": 68,
+      "title": "Serviços"
+    },
+    {
+      "id": 69,
+      "title": "Assistentes"
+    },
+    {
+      "id": 70,
+      "title": "Homunculus"
+    },
+    {
+      "id": 71,
+      "title": "Família"
+    },
+    {
+      "id": 72,
+      "title": "Itens"
+    },
+    {
+      "id": 73,
+      "title": "Replay"
+    },
+    {
+      "id": 74,
+      "title": "Efeitos negativos"
+    },
+    {
+      "id": 76,
+      "title": "Culinária"
+    },
+    {
+      "id": 77,
+      "title": "Monstros"
+    },
+    {
+      "id": 78,
+      "title": "Tamanho",
+      "redirect": true
+    },
+    {
+      "id": 79,
+      "title": "Raças",
+      "redirect": true
+    },
+    {
+      "id": 80,
+      "title": "Propriedade",
+      "redirect": true
+    },
+    {
+      "id": 81,
+      "title": "MVP"
+    },
+    {
+      "id": 82,
+      "title": "Mascotes"
+    },
+    {
+      "id": 83,
+      "title": "Midgard",
+      "redirect": true
+    },
+    {
+      "id": 84,
+      "title": "Ash Vacuum"
+    },
+    {
+      "id": 85,
+      "title": "Modo Pesadelo",
+      "redirect": true
+    },
+    {
+      "id": 86,
+      "title": "Portal do Abismo",
+      "redirect": true
+    },
+    {
+      "id": 87,
+      "title": "Quests"
+    },
+    {
+      "id": 88,
+      "title": "Grupo do Éden"
+    },
+    {
+      "id": 89,
+      "title": "Instâncias"
+    },
+    {
+      "id": 90,
+      "title": "Turbo Track"
+    },
+    {
+      "id": 91,
+      "title": "Arena de Batalha"
+    },
+    {
+      "id": 92,
+      "title": "Jogos Felinos"
+    },
+    {
+      "id": 93,
+      "title": "Coliseu de Monstros"
+    },
+    {
+      "id": 94,
+      "title": "Negociação"
+    },
+    {
+      "id": 95,
+      "title": "PvP"
+    },
+    {
+      "id": 96,
+      "title": "Guerra do Emperium"
+    },
+    {
+      "id": 97,
+      "title": "Clã"
+    },
+    {
+      "id": 98,
+      "title": "Grupo"
+    },
+    {
+      "id": 99,
+      "title": "Batalhas Campais"
+    },
+    {
+      "id": 100,
+      "title": "Guerra dos Porings"
+    },
+    {
+      "id": 101,
+      "title": "Equipamentos",
+      "redirect": true
+    },
+    {
+      "id": 102,
+      "title": "Cartas"
+    },
+    {
+      "id": 103,
+      "title": "Refinamento"
+    },
+    {
+      "id": 107,
+      "title": "Autoconjuração",
+      "redirect": true
+    },
+    {
+      "id": 108,
+      "title": "Encantamento"
+    },
+    {
+      "id": 109,
+      "title": "Encantamentos de Malangdo"
+    },
+    {
+      "id": 110,
+      "title": "Encantamentos de Mora"
+    },
+    {
+      "id": 111,
+      "title": "Equipamentos do Éden"
+    },
+    {
+      "id": 112,
+      "title": "Cabelo",
+      "redirect": true,
+      "target": 2154
+    },
+    {
+      "id": 113,
+      "title": "Catálogo de Vendas",
+      "redirect": true
+    },
+    {
+      "id": 114,
+      "title": "Experiência",
+      "redirect": true
+    },
+    {
+      "id": 116,
+      "title": "Alberta"
+    },
+    {
+      "id": 117,
+      "title": "Al De Baran"
+    },
+    {
+      "id": 118,
+      "title": "Comodo"
+    },
+    {
+      "id": 119,
+      "title": "Geffen"
+    },
+    {
+      "id": 120,
+      "title": "Glast Heim",
+      "redirect": true,
+      "target": 9684
+    },
+    {
+      "id": 121,
+      "title": "Izlude"
+    },
+    {
+      "id": 122,
+      "title": "Morroc"
+    },
+    {
+      "id": 123,
+      "title": "Payon"
+    },
+    {
+      "id": 124,
+      "title": "Prontera"
+    },
+    {
+      "id": 125,
+      "title": "Umbala"
+    },
+    {
+      "id": 126,
+      "title": "Einbech"
+    },
+    {
+      "id": 127,
+      "title": "Einbroch"
+    },
+    {
+      "id": 128,
+      "title": "Hugel"
+    },
+    {
+      "id": 129,
+      "title": "Juno"
+    },
+    {
+      "id": 130,
+      "title": "Lighthalzen"
+    },
+    {
+      "id": 131,
+      "title": "Ilha Esquecida"
+    },
+    {
+      "id": 132,
+      "title": "Rachel"
+    },
+    {
+      "id": 133,
+      "title": "Veins"
+    },
+    {
+      "id": 134,
+      "title": "Manuka"
+    },
+    {
+      "id": 135,
+      "title": "El Dicastes"
+    },
+    {
+      "id": 136,
+      "title": "Esplendor"
+    },
+    {
+      "id": 138,
+      "title": "Mora"
+    },
+    {
+      "id": 139,
+      "title": "Eclage"
+    },
+    {
+      "id": 140,
+      "title": "Amatsu"
+    },
+    {
+      "id": 141,
+      "title": "Ayothaya"
+    },
+    {
+      "id": 142,
+      "title": "Brasilis"
+    },
+    {
+      "id": 143,
+      "title": "Dewata"
+    },
+    {
+      "id": 144,
+      "title": "Kunlun"
+    },
+    {
+      "id": 145,
+      "title": "Louyang"
+    },
+    {
+      "id": 146,
+      "title": "Moscóvia"
+    },
+    {
+      "id": 147,
+      "title": "Porto Malaya"
+    },
+    {
+      "id": 148,
+      "title": "Espaço Dimensional"
+    },
+    {
+      "id": 149,
+      "title": "Jawaii"
+    },
+    {
+      "id": 150,
+      "title": "Lutie"
+    },
+    {
+      "id": 151,
+      "title": "Malangdo"
+    },
+    {
+      "id": 152,
+      "title": "Nifflheim",
+      "redirect": true,
+      "target": 10340
+    },
+    {
+      "id": 153,
+      "title": "Pharos"
+    },
+    {
+      "id": 155,
+      "title": "Adestrar Falcão",
+      "redirect": true,
+      "target": 9034
+    },
+    {
+      "id": 156,
+      "title": "Alerta"
+    },
+    {
+      "id": 157,
+      "title": "Armadilha Atordoante"
+    },
+    {
+      "id": 158,
+      "title": "Armadilha Congelante"
+    },
+    {
+      "id": 159,
+      "title": "Armadilha Escorregadia"
+    },
+    {
+      "id": 160,
+      "title": "Armadilha Explosiva"
+    },
+    {
+      "id": 161,
+      "title": "Armadilha Extenuante"
+    },
+    {
+      "id": 162,
+      "title": "Armadilha Luminosa"
+    },
+    {
+      "id": 163,
+      "title": "Armadilha Sonífera"
+    },
+    {
+      "id": 164,
+      "title": "Ataque Aéreo"
+    },
+    {
+      "id": 165,
+      "title": "Ataque da Fera"
+    },
+    {
+      "id": 166,
+      "title": "Desativar Armadilha"
+    },
+    {
+      "id": 167,
+      "title": "Flagelo das Feras"
+    },
+    {
+      "id": 168,
+      "title": "Flecha Fantasma",
+      "redirect": true,
+      "target": 9808
+    },
+    {
+      "id": 169,
+      "title": "Garras de Aço"
+    },
+    {
+      "id": 170,
+      "title": "Instalar Armadilha"
+    },
+    {
+      "id": 171,
+      "title": "Instalar Mina"
+    },
+    {
+      "id": 172,
+      "title": "Mensagem Secreta"
+    },
+    {
+      "id": 173,
+      "title": "Remover Armadilha"
+    },
+    {
+      "id": 174,
+      "title": "Assalto do Falcão"
+    },
+    {
+      "id": 175,
+      "title": "Caminho do Vento"
+    },
+    {
+      "id": 176,
+      "title": "Tiro Preciso"
+    },
+    {
+      "id": 177,
+      "title": "Visão Real"
+    },
+    {
+      "id": 178,
+      "title": "Adestrar Worg"
+    },
+    {
+      "id": 179,
+      "title": "Armadilha Cobalto"
+    },
+    {
+      "id": 180,
+      "title": "Armadilha Energizada"
+    },
+    {
+      "id": 181,
+      "title": "Armadilha Escarlate"
+    },
+    {
+      "id": 182,
+      "title": "Armadilha Esmeralda"
+    },
+    {
+      "id": 183,
+      "title": "Armadilha Glacial"
+    },
+    {
+      "id": 184,
+      "title": "Armadilha Incendiária"
+    },
+    {
+      "id": 185,
+      "title": "Armadilha Ocre"
+    },
+    {
+      "id": 186,
+      "title": "Assalto de Worg"
+    },
+    {
+      "id": 187,
+      "title": "Bomba Relógio"
+    },
+    {
+      "id": 188,
+      "title": "Camuflagem"
+    },
+    {
+      "id": 189,
+      "title": "Detonador"
+    },
+    {
+      "id": 190,
+      "title": "Disparo Certeiro"
+    },
+    {
+      "id": 191,
+      "title": "Disparo Selvagem"
+    },
+    {
+      "id": 192,
+      "title": "Faro Aguçado"
+    },
+    {
+      "id": 193,
+      "title": "Ilimitar"
+    },
+    {
+      "id": 194,
+      "title": "Investida de Worg"
+    },
+    {
+      "id": 195,
+      "title": "Maximizar Poder"
+    },
+    {
+      "id": 196,
+      "title": "Montaria em Worg"
+    },
+    {
+      "id": 197,
+      "title": "Mordida Feroz"
+    },
+    {
+      "id": 198,
+      "title": "Perícia com Armadilha"
+    },
+    {
+      "id": 199,
+      "title": "Presas Afiadas"
+    },
+    {
+      "id": 200,
+      "title": "Táticas de Sobrevivência"
+    },
+    {
+      "id": 201,
+      "title": "Tempestade de Flechas"
+    },
+    {
+      "id": 202,
+      "title": "Beijo da Sorte"
+    },
+    {
+      "id": 203,
+      "title": "Bis"
+    },
+    {
+      "id": 204,
+      "title": "Dança Cigana"
+    },
+    {
+      "id": 205,
+      "title": "Dança do Ventre"
+    },
+    {
+      "id": 206,
+      "title": "Encerramento",
+      "redirect": true,
+      "target": 9352
+    },
+    {
+      "id": 207,
+      "title": "Escândalo"
+    },
+    {
+      "id": 208,
+      "title": "Estilingue"
+    },
+    {
+      "id": 209,
+      "title": "Lições de Dança"
+    },
+    {
+      "id": 210,
+      "title": "Não me Abandones"
+    },
+    {
+      "id": 211,
+      "title": "Piscadela"
+    },
+    {
+      "id": 212,
+      "title": "Sibilo"
+    },
+    {
+      "id": 214,
+      "title": "Banquete de Njord"
+    },
+    {
+      "id": 215,
+      "title": "Cantiga de Ninar"
+    },
+    {
+      "id": 216,
+      "title": "Canção Preciosa"
+    },
+    {
+      "id": 217,
+      "title": "Lamento de Loki"
+    },
+    {
+      "id": 218,
+      "title": "Ode a Siegfried"
+    },
+    {
+      "id": 219,
+      "title": "Ritmo Caótico"
+    },
+    {
+      "id": 220,
+      "title": "Rufar dos Tambores"
+    },
+    {
+      "id": 221,
+      "title": "Bastão de Hermod"
+    },
+    {
+      "id": 222,
+      "title": "Controle de Marionete"
+    },
+    {
+      "id": 223,
+      "title": "Destino nas Cartas"
+    },
+    {
+      "id": 224,
+      "title": "Grito de Liberdade",
+      "redirect": true,
+      "target": 9353
+    },
+    {
+      "id": 225,
+      "title": "Vulcão de Flechas"
+    },
+    {
+      "id": 226,
+      "title": "Bênção Protetora"
+    },
+    {
+      "id": 227,
+      "title": "Ativar Ressonância"
+    },
+    {
+      "id": 228,
+      "title": "Balada Sinfônica"
+    },
+    {
+      "id": 229,
+      "title": "Canção de Frigga"
+    },
+    {
+      "id": 230,
+      "title": "Canto da Sereia"
+    },
+    {
+      "id": 231,
+      "title": "Domínio Musical"
+    },
+    {
+      "id": 232,
+      "title": "Improviso"
+    },
+    {
+      "id": 233,
+      "title": "Melodia de Morfeu"
+    },
+    {
+      "id": 234,
+      "title": "Ode a Hela"
+    },
+    {
+      "id": 235,
+      "title": "Poema de Nifflheim"
+    },
+    {
+      "id": 236,
+      "title": "Réquiem de Orfeu"
+    },
+    {
+      "id": 237,
+      "title": "Ressonância"
+    },
+    {
+      "id": 238,
+      "title": "Ritmo Contagiante"
+    },
+    {
+      "id": 239,
+      "title": "Ruído Estridente"
+    },
+    {
+      "id": 240,
+      "title": "Serenata ao Luar"
+    },
+    {
+      "id": 241,
+      "title": "Sibilo de Eir"
+    },
+    {
+      "id": 242,
+      "title": "Temporal de Mil Flechas",
+      "redirect": true,
+      "target": 9160
+    },
+    {
+      "id": 243,
+      "title": "Brado de Odin"
+    },
+    {
+      "id": 244,
+      "title": "Canção de Alfheim"
+    },
+    {
+      "id": 245,
+      "title": "Cântico da Iluminação"
+    },
+    {
+      "id": 246,
+      "title": "Clamor de Batalha"
+    },
+    {
+      "id": 247,
+      "title": "Dança com Lobos"
+    },
+    {
+      "id": 248,
+      "title": "Embalos de Sábado a Noite"
+    },
+    {
+      "id": 249,
+      "title": "Murmúrio Perene"
+    },
+    {
+      "id": 250,
+      "title": "Orvalho de Idun"
+    },
+    {
+      "id": 251,
+      "title": "Prelúdio do Ragnarök"
+    },
+    {
+      "id": 252,
+      "title": "Assovio"
+    },
+    {
+      "id": 253,
+      "title": "Crepúsculo Sangrento"
+    },
+    {
+      "id": 254,
+      "title": "Dissonância"
+    },
+    {
+      "id": 255,
+      "title": "Flecha Melódica"
+    },
+    {
+      "id": 256,
+      "title": "Lições de Música"
+    },
+    {
+      "id": 257,
+      "title": "Maçãs de Idun"
+    },
+    {
+      "id": 258,
+      "title": "Piada Infame"
+    },
+    {
+      "id": 259,
+      "title": "Poema de Bragi"
+    },
+    {
+      "id": 260,
+      "title": "Voz Dolorosa"
+    },
+    {
+      "id": 261,
+      "title": "Canção de Balder"
+    },
+    {
+      "id": 262,
+      "title": "Harmonizar"
+    },
+    {
+      "id": 263,
+      "title": "Sinfonia dos Ventos"
+    },
+    {
+      "id": 264,
+      "title": "Avanço Ofensivo"
+    },
+    {
+      "id": 265,
+      "title": "Brandir Lança"
+    },
+    {
+      "id": 266,
+      "title": "Contra-Ataque"
+    },
+    {
+      "id": 267,
+      "title": "Estocada"
+    },
+    {
+      "id": 268,
+      "title": "Impacto de Tyr"
+    },
+    {
+      "id": 269,
+      "title": "Lança Bumerangue"
+    },
+    {
+      "id": 270,
+      "title": "Montaria"
+    },
+    {
+      "id": 271,
+      "title": "Perfurar"
+    },
+    {
+      "id": 272,
+      "title": "Perícia com Lança"
+    },
+    {
+      "id": 273,
+      "title": "Perícia em Montaria"
+    },
+    {
+      "id": 274,
+      "title": "Rapidez com Duas Mãos"
+    },
+    {
+      "id": 275,
+      "title": "Rapidez com Uma Mão"
+    },
+    {
+      "id": 276,
+      "title": "Aparar Golpe"
+    },
+    {
+      "id": 277,
+      "title": "Ataque Vital"
+    },
+    {
+      "id": 278,
+      "title": "Dedicação"
+    },
+    {
+      "id": 279,
+      "title": "Frenesi"
+    },
+    {
+      "id": 280,
+      "title": "Golpe Traumático"
+    },
+    {
+      "id": 281,
+      "title": "Lâmina de Aura"
+    },
+    {
+      "id": 282,
+      "title": "Perfurar em Espiral"
+    },
+    {
+      "id": 283,
+      "title": "Relaxar"
+    },
+    {
+      "id": 284,
+      "title": "Adestrar Dragão"
+    },
+    {
+      "id": 285,
+      "title": "Arpão"
+    },
+    {
+      "id": 286,
+      "title": "Encantar Lâmina"
+    },
+    {
+      "id": 287,
+      "title": "Impacto Flamejante"
+    },
+    {
+      "id": 288,
+      "title": "Lança das Mil Pontas"
+    },
+    {
+      "id": 289,
+      "title": "Onda de Choque"
+    },
+    {
+      "id": 290,
+      "title": "Perícia em Runas"
+    },
+    {
+      "id": 291,
+      "title": "Revidar Dano"
+    },
+    {
+      "id": 292,
+      "title": "Rugido do Dragão"
+    },
+    {
+      "id": 293,
+      "title": "Sopro de Gelo",
+      "redirect": true,
+      "target": 9032
+    },
+    {
+      "id": 294,
+      "title": "Sopro do Dragão"
+    },
+    {
+      "id": 295,
+      "title": "Vento Cortante"
+    },
+    {
+      "id": 296,
+      "title": "Aura de Combate"
+    },
+    {
+      "id": 297,
+      "title": "Escamas Rochosas"
+    },
+    {
+      "id": 298,
+      "title": "Escudos Milenares"
+    },
+    {
+      "id": 299,
+      "title": "Explosão Rúnica"
+    },
+    {
+      "id": 300,
+      "title": "Força Titânica"
+    },
+    {
+      "id": 301,
+      "title": "Golpe Titânico"
+    },
+    {
+      "id": 302,
+      "title": "Luz da Alma"
+    },
+    {
+      "id": 303,
+      "title": "Purificação"
+    },
+    {
+      "id": 304,
+      "title": "Regeneração Espiritual"
+    },
+    {
+      "id": 305,
+      "title": "Vitalidade Rúnica"
+    },
+    {
+      "id": 306,
+      "title": "Aura Sagrada"
+    },
+    {
+      "id": 307,
+      "title": "Bloqueio"
+    },
+    {
+      "id": 308,
+      "title": "Crux Divinum"
+    },
+    {
+      "id": 310,
+      "title": "Curar"
+    },
+    {
+      "id": 311,
+      "title": "Divina Providência"
+    },
+    {
+      "id": 312,
+      "title": "Escudo Bumerangue"
+    },
+    {
+      "id": 313,
+      "title": "Escudo Refletor"
+    },
+    {
+      "id": 314,
+      "title": "Fé"
+    },
+    {
+      "id": 315,
+      "title": "Flagelo do Mal"
+    },
+    {
+      "id": 316,
+      "title": "Medicar"
+    },
+    {
+      "id": 317,
+      "title": "Proteção Divina"
+    },
+    {
+      "id": 318,
+      "title": "Punição Divina"
+    },
+    {
+      "id": 319,
+      "title": "Rapidez com Lança"
+    },
+    {
+      "id": 320,
+      "title": "Redenção"
+    },
+    {
+      "id": 321,
+      "title": "Submissão"
+    },
+    {
+      "id": 322,
+      "title": "Canto de Batalha"
+    },
+    {
+      "id": 323,
+      "title": "Choque Rápido"
+    },
+    {
+      "id": 324,
+      "title": "Gloria Domini"
+    },
+    {
+      "id": 325,
+      "title": "Sacrifício do Mártir"
+    },
+    {
+      "id": 326,
+      "title": "Aegis Domini"
+    },
+    {
+      "id": 327,
+      "title": "Aegis Inferi"
+    },
+    {
+      "id": 328,
+      "title": "Consagração"
+    },
+    {
+      "id": 329,
+      "title": "Devoção"
+    },
+    {
+      "id": 330,
+      "title": "Disparo Perfurante"
+    },
+    {
+      "id": 331,
+      "title": "Escudo Compressor"
+    },
+    {
+      "id": 332,
+      "title": "Espiral Lunar"
+    },
+    {
+      "id": 333,
+      "title": "Estocada Precisa"
+    },
+    {
+      "id": 334,
+      "title": "Exceder Limite"
+    },
+    {
+      "id": 335,
+      "title": "Formação Real"
+    },
+    {
+      "id": 336,
+      "title": "Graça Real"
+    },
+    {
+      "id": 337,
+      "title": "Lança do Destino"
+    },
+    {
+      "id": 338,
+      "title": "Luz da Criação (Guardião Real)",
+      "redirect": true,
+      "target": 918
+    },
+    {
+      "id": 339,
+      "title": "Pisotear Armadilha"
+    },
+    {
+      "id": 340,
+      "title": "Prestígio Divino"
+    },
+    {
+      "id": 341,
+      "title": "Proteção da Vanguarda"
+    },
+    {
+      "id": 342,
+      "title": "Reflexão Amplificada",
+      "redirect": true,
+      "target": 9687
+    },
+    {
+      "id": 343,
+      "title": "Retribuição da Vanguarda"
+    },
+    {
+      "id": 344,
+      "title": "Toque do Oblívio"
+    },
+    {
+      "id": 345,
+      "title": "Trindade"
+    },
+    {
+      "id": 346,
+      "title": "Envenenar Arma"
+    },
+    {
+      "id": 347,
+      "title": "Explosão Tóxica"
+    },
+    {
+      "id": 348,
+      "title": "Faca Envenenada"
+    },
+    {
+      "id": 349,
+      "title": "Furtividade"
+    },
+    {
+      "id": 350,
+      "title": "Lâminas Aceleradas"
+    },
+    {
+      "id": 351,
+      "title": "Lâminas Destruidoras"
+    },
+    {
+      "id": 352,
+      "title": "Névoa Tóxica"
+    },
+    {
+      "id": 353,
+      "title": "Perícia com Katar"
+    },
+    {
+      "id": 354,
+      "title": "Perícia com Mão Direita"
+    },
+    {
+      "id": 355,
+      "title": "Perícia com Mão Esquerda"
+    },
+    {
+      "id": 356,
+      "title": "Refletir Veneno"
+    },
+    {
+      "id": 357,
+      "title": "Tocaia"
+    },
+    {
+      "id": 358,
+      "title": "Criar Veneno Mortal"
+    },
+    {
+      "id": 359,
+      "title": "Destruidor de Almas"
+    },
+    {
+      "id": 360,
+      "title": "Encantar com Veneno Mortal"
+    },
+    {
+      "id": 361,
+      "title": "Impacto Meteoro"
+    },
+    {
+      "id": 362,
+      "title": "Perícia com Katar Avançada"
+    },
+    {
+      "id": 363,
+      "title": "Ameaça Fantasma"
+    },
+    {
+      "id": 365,
+      "title": "Aplicar Toxina"
+    },
+    {
+      "id": 366,
+      "title": "Castigo de Loki"
+    },
+    {
+      "id": 367,
+      "title": "Criar Toxina"
+    },
+    {
+      "id": 368,
+      "title": "Estilhaçar Arma"
+    },
+    {
+      "id": 369,
+      "title": "Garra Sombria"
+    },
+    {
+      "id": 370,
+      "title": "Intoxicar"
+    },
+    {
+      "id": 371,
+      "title": "Lâminas de Loki"
+    },
+    {
+      "id": 372,
+      "title": "Lâminas Retalhadoras"
+    },
+    {
+      "id": 373,
+      "title": "Nevoeiro Tóxico"
+    },
+    {
+      "id": 374,
+      "title": "Ocultação"
+    },
+    {
+      "id": 375,
+      "title": "Passo Sombrio"
+    },
+    {
+      "id": 376,
+      "title": "Passos da Ilusão"
+    },
+    {
+      "id": 377,
+      "title": "Pesquisa de Toxinas"
+    },
+    {
+      "id": 378,
+      "title": "Potencializar Veneno"
+    },
+    {
+      "id": 379,
+      "title": "Reflexo de Combate"
+    },
+    {
+      "id": 380,
+      "title": "Retaliação"
+    },
+    {
+      "id": 381,
+      "title": "Afanar"
+    },
+    {
+      "id": 382,
+      "title": "Apunhalar"
+    },
+    {
+      "id": 383,
+      "title": "Ataque Surpresa"
+    },
+    {
+      "id": 384,
+      "title": "Confinamento"
+    },
+    {
+      "id": 385,
+      "title": "Extorquir"
+    },
+    {
+      "id": 386,
+      "title": "Faxina"
+    },
+    {
+      "id": 387,
+      "title": "Graffiti"
+    },
+    {
+      "id": 388,
+      "title": "Malandragem"
+    },
+    {
+      "id": 389,
+      "title": "Mãos Leves"
+    },
+    {
+      "id": 390,
+      "title": "Olhos de Águia"
+    },
+    {
+      "id": 391,
+      "title": "Perícia com Espada"
+    },
+    {
+      "id": 392,
+      "title": "Pichar"
+    },
+    {
+      "id": 393,
+      "title": "Plágio"
+    },
+    {
+      "id": 394,
+      "title": "Rajada de Flechas"
+    },
+    {
+      "id": 395,
+      "title": "Rapto"
+    },
+    {
+      "id": 396,
+      "title": "Remover Arma"
+    },
+    {
+      "id": 397,
+      "title": "Remover Armadura"
+    },
+    {
+      "id": 398,
+      "title": "Remover Capacete"
+    },
+    {
+      "id": 399,
+      "title": "Remover Escudo"
+    },
+    {
+      "id": 400,
+      "title": "Túnel de Fuga"
+    },
+    {
+      "id": 401,
+      "title": "Espreitar"
+    },
+    {
+      "id": 402,
+      "title": "Instinto de Defesa"
+    },
+    {
+      "id": 403,
+      "title": "Preservar"
+    },
+    {
+      "id": 404,
+      "title": "Remoção Total"
+    },
+    {
+      "id": 405,
+      "title": "Acerto de Contas",
+      "redirect": true,
+      "target": 9156
+    },
+    {
+      "id": 406,
+      "title": "Borrifar Tinta"
+    },
+    {
+      "id": 407,
+      "title": "Cópia Explosiva"
+    },
+    {
+      "id": 408,
+      "title": "Desejo das Sombras"
+    },
+    {
+      "id": 409,
+      "title": "Disparo Triplo"
+    },
+    {
+      "id": 410,
+      "title": "Escapar"
+    },
+    {
+      "id": 411,
+      "title": "Forma Etérea"
+    },
+    {
+      "id": 412,
+      "title": "Máscara da Fraqueza"
+    },
+    {
+      "id": 413,
+      "title": "Máscara da Melancolia"
+    },
+    {
+      "id": 414,
+      "title": "Máscara da Ociosidade"
+    },
+    {
+      "id": 415,
+      "title": "Máscara da Tolice"
+    },
+    {
+      "id": 416,
+      "title": "Máscara da Vulnerabilidade"
+    },
+    {
+      "id": 417,
+      "title": "Máscara do Infortúnio"
+    },
+    {
+      "id": 418,
+      "title": "Mimetismo"
+    },
+    {
+      "id": 419,
+      "title": "Pestilência"
+    },
+    {
+      "id": 420,
+      "title": "Pintar Armadilha"
+    },
+    {
+      "id": 421,
+      "title": "Porta Dimensional"
+    },
+    {
+      "id": 422,
+      "title": "Redemoinho de Absorção"
+    },
+    {
+      "id": 423,
+      "title": "Remover Acessório"
+    },
+    {
+      "id": 424,
+      "title": "Sede de Sangue (Renegado)",
+      "redirect": true,
+      "target": 920
+    },
+    {
+      "id": 425,
+      "title": "Símbolo do Caos"
+    },
+    {
+      "id": 426,
+      "title": "Vínculo Sombrio"
+    },
+    {
+      "id": 427,
+      "title": "Barreira de Gelo"
+    },
+    {
+      "id": 428,
+      "title": "Chuva de Meteoros"
+    },
+    {
+      "id": 429,
+      "title": "Coluna de Fogo"
+    },
+    {
+      "id": 430,
+      "title": "Coluna de Pedra"
+    },
+    {
+      "id": 431,
+      "title": "Congelar"
+    },
+    {
+      "id": 432,
+      "title": "Esfera d'Água"
+    },
+    {
+      "id": 433,
+      "title": "Explosão Protetora"
+    },
+    {
+      "id": 434,
+      "title": "Fúria da Terra"
+    },
+    {
+      "id": 435,
+      "title": "Ira de Thor"
+    },
+    {
+      "id": 436,
+      "title": "Nevasca"
+    },
+    {
+      "id": 437,
+      "title": "Pântano dos Mortos"
+    },
+    {
+      "id": 438,
+      "title": "Sentido Sobrenatural"
+    },
+    {
+      "id": 439,
+      "title": "Supernova"
+    },
+    {
+      "id": 440,
+      "title": "Trovão de Júpiter"
+    },
+    {
+      "id": 441,
+      "title": "Amplificação Mística"
+    },
+    {
+      "id": 442,
+      "title": "Campo Gravitacional"
+    },
+    {
+      "id": 443,
+      "title": "Dreno de Alma"
+    },
+    {
+      "id": 444,
+      "title": "Esmagamento Mágico"
+    },
+    {
+      "id": 445,
+      "title": "Ganbantein"
+    },
+    {
+      "id": 446,
+      "title": "Vulcão Napalm"
+    },
+    {
+      "id": 447,
+      "title": "Abalo Sísmico"
+    },
+    {
+      "id": 448,
+      "title": "Chamas de Hela"
+    },
+    {
+      "id": 449,
+      "title": "Cometa"
+    },
+    {
+      "id": 450,
+      "title": "Corrente Elétrica"
+    },
+    {
+      "id": 451,
+      "title": "Disparo Arcano",
+      "redirect": true,
+      "target": 9613
+    },
+    {
+      "id": 452,
+      "title": "Distorção Arcana",
+      "redirect": true,
+      "target": 9157
+    },
+    {
+      "id": 453,
+      "title": "Drenar Vida"
+    },
+    {
+      "id": 454,
+      "title": "Esquife de Gelo"
+    },
+    {
+      "id": 455,
+      "title": "Estudo Arcano",
+      "redirect": true,
+      "target": 9603
+    },
+    {
+      "id": 456,
+      "title": "Estudo Arcano Avançado"
+    },
+    {
+      "id": 457,
+      "title": "Exílio"
+    },
+    {
+      "id": 458,
+      "title": "Expansão Arcana",
+      "redirect": true,
+      "target": 9158
+    },
+    {
+      "id": 459,
+      "title": "Fúria da Medusa"
+    },
+    {
+      "id": 460,
+      "title": "Impacto Espiritual"
+    },
+    {
+      "id": 461,
+      "title": "Invocar Esfera de Água"
+    },
+    {
+      "id": 462,
+      "title": "Invocar Esfera de Fogo"
+    },
+    {
+      "id": 463,
+      "title": "Invocar Esfera de Terra"
+    },
+    {
+      "id": 464,
+      "title": "Invocar Esfera de Vento"
+    },
+    {
+      "id": 465,
+      "title": "Maestria Arcana"
+    },
+    {
+      "id": 466,
+      "title": "Meteoro Escarlate"
+    },
+    {
+      "id": 467,
+      "title": "Pântano de Nifflheim"
+    },
+    {
+      "id": 468,
+      "title": "Telecinesia"
+    },
+    {
+      "id": 469,
+      "title": "Tetra Vortex"
+    },
+    {
+      "id": 470,
+      "title": "Zero Absoluto"
+    },
+    {
+      "id": 471,
+      "title": "Abracadabra"
+    },
+    {
+      "id": 472,
+      "title": "Cancelar Magia"
+    },
+    {
+      "id": 473,
+      "title": "Conjuração Livre"
+    },
+    {
+      "id": 474,
+      "title": "Criar Conversor Elemental"
+    },
+    {
+      "id": 475,
+      "title": "Desconcentrar"
+    },
+    {
+      "id": 476,
+      "title": "Desejo Arcano"
+    },
+    {
+      "id": 477,
+      "title": "Desencantar"
+    },
+    {
+      "id": 478,
+      "title": "Dilúvio"
+    },
+    {
+      "id": 479,
+      "title": "Dragonologia"
+    },
+    {
+      "id": 480,
+      "title": "Encantar com Chama"
+    },
+    {
+      "id": 481,
+      "title": "Encantar com Geada"
+    },
+    {
+      "id": 482,
+      "title": "Encantar com Terremoto"
+    },
+    {
+      "id": 483,
+      "title": "Encantar com Ventania"
+    },
+    {
+      "id": 484,
+      "title": "Espelho Mágico"
+    },
+    {
+      "id": 485,
+      "title": "Estudo de Livros"
+    },
+    {
+      "id": 486,
+      "title": "Furacão"
+    },
+    {
+      "id": 487,
+      "title": "Mudança Elemental"
+    },
+    {
+      "id": 488,
+      "title": "Proteger Terreno"
+    },
+    {
+      "id": 489,
+      "title": "Vulcão"
+    },
+    {
+      "id": 490,
+      "title": "Bruma Ofuscante"
+    },
+    {
+      "id": 491,
+      "title": "Enlouquecedor"
+    },
+    {
+      "id": 492,
+      "title": "Exalar Alma"
+    },
+    {
+      "id": 493,
+      "title": "Indulgir"
+    },
+    {
+      "id": 494,
+      "title": "Lanças Duplas"
+    },
+    {
+      "id": 495,
+      "title": "Presciência"
+    },
+    {
+      "id": 496,
+      "title": "Prisão de Teia"
+    },
+    {
+      "id": 497,
+      "title": "Sifão de Alma"
+    },
+    {
+      "id": 498,
+      "title": "Aquecer Terreno"
+    },
+    {
+      "id": 499,
+      "title": "Castigo de Nerthus"
+    },
+    {
+      "id": 500,
+      "title": "Encanto de Órion"
+    },
+    {
+      "id": 501,
+      "title": "Escudo Elemental"
+    },
+    {
+      "id": 502,
+      "title": "Implosão Tóxica"
+    },
+    {
+      "id": 503,
+      "title": "Lanças dos Aesir"
+    },
+    {
+      "id": 504,
+      "title": "Maldição de Jormungand"
+    },
+    {
+      "id": 505,
+      "title": "Onda Hipnótica",
+      "redirect": true,
+      "target": 9805
+    },
+    {
+      "id": 506,
+      "title": "Onda Psíquica"
+    },
+    {
+      "id": 507,
+      "title": "Passos de Salamandra"
+    },
+    {
+      "id": 508,
+      "title": "Passos de Sílfide"
+    },
+    {
+      "id": 509,
+      "title": "Pó de Diamante"
+    },
+    {
+      "id": 510,
+      "title": "Punho Arcano"
+    },
+    {
+      "id": 511,
+      "title": "Tornado"
+    },
+    {
+      "id": 512,
+      "title": "Análise Elemental"
+    },
+    {
+      "id": 513,
+      "title": "Domínio Elemental"
+    },
+    {
+      "id": 514,
+      "title": "Empatia Elemental"
+    },
+    {
+      "id": 515,
+      "title": "Incitar Elemental"
+    },
+    {
+      "id": 516,
+      "title": "Insígnia da Água"
+    },
+    {
+      "id": 517,
+      "title": "Insígnia da Terra"
+    },
+    {
+      "id": 518,
+      "title": "Insígnia do Fogo"
+    },
+    {
+      "id": 519,
+      "title": "Insígnia do Vento"
+    },
+    {
+      "id": 520,
+      "title": "Invocar Agni"
+    },
+    {
+      "id": 521,
+      "title": "Invocar Chandra"
+    },
+    {
+      "id": 522,
+      "title": "Invocar Varuna"
+    },
+    {
+      "id": 523,
+      "title": "Invocar Vayu"
+    },
+    {
+      "id": 524,
+      "title": "Troca Espiritual"
+    },
+    {
+      "id": 525,
+      "title": "Adrenalina Concentrada"
+    },
+    {
+      "id": 526,
+      "title": "Adrenalina Pura"
+    },
+    {
+      "id": 527,
+      "title": "Amplificar Poder"
+    },
+    {
+      "id": 529,
+      "title": "Encontrar Minério"
+    },
+    {
+      "id": 530,
+      "title": "Força Violenta"
+    },
+    {
+      "id": 531,
+      "title": "Ganância"
+    },
+    {
+      "id": 532,
+      "title": "Manejo Perfeito"
+    },
+    {
+      "id": 533,
+      "title": "Martelo de Thor"
+    },
+    {
+      "id": 534,
+      "title": "Perícia com Oridecon"
+    },
+    {
+      "id": 535,
+      "title": "Perícia em Armamento"
+    },
+    {
+      "id": 536,
+      "title": "Punho Firme"
+    },
+    {
+      "id": 537,
+      "title": "Resistência ao Fogo"
+    },
+    {
+      "id": 538,
+      "title": "Venda Duvidosa"
+    },
+    {
+      "id": 539,
+      "title": "Forjar Adaga"
+    },
+    {
+      "id": 541,
+      "title": "Forjar Espada"
+    },
+    {
+      "id": 542,
+      "title": "Forjar Lança"
+    },
+    {
+      "id": 543,
+      "title": "Forjar Espada de Duas Mãos"
+    },
+    {
+      "id": 544,
+      "title": "Forjar Maça"
+    },
+    {
+      "id": 545,
+      "title": "Forjar Machado"
+    },
+    {
+      "id": 546,
+      "title": "Forjar Soqueira"
+    },
+    {
+      "id": 547,
+      "title": "Produzir Pedra Fundamental"
+    },
+    {
+      "id": 548,
+      "title": "Trabalhar Aço"
+    },
+    {
+      "id": 549,
+      "title": "Trabalhar Ferro"
+    },
+    {
+      "id": 550,
+      "title": "Aprimorar Armamento"
+    },
+    {
+      "id": 551,
+      "title": "Choque do Carrinho"
+    },
+    {
+      "id": 552,
+      "title": "Força Violentíssima"
+    },
+    {
+      "id": 553,
+      "title": "Golpe Estilhaçante"
+    },
+    {
+      "id": 554,
+      "title": "Impulso no Carrinho"
+    },
+    {
+      "id": 555,
+      "title": "Aceleração"
+    },
+    {
+      "id": 556,
+      "title": "Analisar"
+    },
+    {
+      "id": 557,
+      "title": "Arremesso de Machado"
+    },
+    {
+      "id": 558,
+      "title": "Artilharia Arcana"
+    },
+    {
+      "id": 559,
+      "title": "Artilharia Caçadora"
+    },
+    {
+      "id": 560,
+      "title": "Autodestruição (Mecânico)",
+      "redirect": true,
+      "target": 3331
+    },
+    {
+      "id": 561,
+      "title": "Bate Estaca"
+    },
+    {
+      "id": 562,
+      "title": "Brandir Machado"
+    },
+    {
+      "id": 563,
+      "title": "Campo de Invisibilidade"
+    },
+    {
+      "id": 564,
+      "title": "Campo Magnético"
+    },
+    {
+      "id": 565,
+      "title": "Campo Protetor"
+    },
+    {
+      "id": 566,
+      "title": "Canhão"
+    },
+    {
+      "id": 567,
+      "title": "Erupção de Magma"
+    },
+    {
+      "id": 568,
+      "title": "Fúria do Furacão"
+    },
+    {
+      "id": 569,
+      "title": "Gás Criogênico"
+    },
+    {
+      "id": 570,
+      "title": "Lança Chamas"
+    },
+    {
+      "id": 571,
+      "title": "Licença de Pilotagem"
+    },
+    {
+      "id": 572,
+      "title": "Maestria com Machados"
+    },
+    {
+      "id": 573,
+      "title": "Metralhadora"
+    },
+    {
+      "id": 574,
+      "title": "Planar"
+    },
+    {
+      "id": 575,
+      "title": "Propulsão Dianteira"
+    },
+    {
+      "id": 576,
+      "title": "Propulsão Traseira"
+    },
+    {
+      "id": 577,
+      "title": "Punho Foguete"
+    },
+    {
+      "id": 578,
+      "title": "Reconfigurar Elemento"
+    },
+    {
+      "id": 579,
+      "title": "Reforçar Estrutura"
+    },
+    {
+      "id": 580,
+      "title": "Remover Artilharia"
+    },
+    {
+      "id": 581,
+      "title": "Reparar"
+    },
+    {
+      "id": 582,
+      "title": "Resfriamento"
+    },
+    {
+      "id": 583,
+      "title": "Sabedoria de Hefesto"
+    },
+    {
+      "id": 584,
+      "title": "Sensor Infravermelho"
+    },
+    {
+      "id": 585,
+      "title": "Arremessar Poção da Fúria Selvagem"
+    },
+    {
+      "id": 586,
+      "title": "Arremessar Poção"
+    },
+    {
+      "id": 587,
+      "title": "Criação Espiritual de Poções I"
+    },
+    {
+      "id": 588,
+      "title": "Criação Espiritual de Poções II"
+    },
+    {
+      "id": 589,
+      "title": "Criação Espiritual de Poções III"
+    },
+    {
+      "id": 590,
+      "title": "Criar Esfera Marinha"
+    },
+    {
+      "id": 591,
+      "title": "Criar Monstro Planta"
+    },
+    {
+      "id": 592,
+      "title": "Fogo Grego"
+    },
+    {
+      "id": 593,
+      "title": "Perícia com Machado e Espada"
+    },
+    {
+      "id": 594,
+      "title": "Pesquisa de Poções"
+    },
+    {
+      "id": 595,
+      "title": "Preparar Poção"
+    },
+    {
+      "id": 596,
+      "title": "Revestir Arma"
+    },
+    {
+      "id": 597,
+      "title": "Revestir Armadura"
+    },
+    {
+      "id": 598,
+      "title": "Revestir Capacete"
+    },
+    {
+      "id": 599,
+      "title": "Revestir Escudo"
+    },
+    {
+      "id": 600,
+      "title": "Terror Ácido"
+    },
+    {
+      "id": 601,
+      "title": "Bioética"
+    },
+    {
+      "id": 602,
+      "title": "Criar Homunculus",
+      "redirect": true,
+      "target": 9812
+    },
+    {
+      "id": 603,
+      "title": "Ressuscitar Homunculus"
+    },
+    {
+      "id": 604,
+      "title": "Vaporizar"
+    },
+    {
+      "id": 605,
+      "title": "Arremessar Poção Compacta"
+    },
+    {
+      "id": 606,
+      "title": "Bomba Ácida"
+    },
+    {
+      "id": 607,
+      "title": "Cultivar Planta"
+    },
+    {
+      "id": 608,
+      "title": "Proteção Química Total"
+    },
+    {
+      "id": 609,
+      "title": "Alucinógeno"
+    },
+    {
+      "id": 610,
+      "title": "Aprimorar Carrinho"
+    },
+    {
+      "id": 611,
+      "title": "Armadilha de Espinhos"
+    },
+    {
+      "id": 612,
+      "title": "Arremessar Item"
+    },
+    {
+      "id": 613,
+      "title": "Bomba Napalm"
+    },
+    {
+      "id": 614,
+      "title": "Canhão de Prótons"
+    },
+    {
+      "id": 615,
+      "title": "Catalisador Alquímico"
+    },
+    {
+      "id": 616,
+      "title": "Criar Bomba Orgânica"
+    },
+    {
+      "id": 617,
+      "title": "Culinária Avançada"
+    },
+    {
+      "id": 618,
+      "title": "Erva Daninha"
+    },
+    {
+      "id": 619,
+      "title": "Esporo Explosivo"
+    },
+    {
+      "id": 620,
+      "title": "Farmacologia Avançada"
+    },
+    {
+      "id": 621,
+      "title": "Grito da Mandrágora"
+    },
+    {
+      "id": 622,
+      "title": "Muralha de Espinhos"
+    },
+    {
+      "id": 623,
+      "title": "Perícia em Esgrima"
+    },
+    {
+      "id": 624,
+      "title": "Planta Infernal"
+    },
+    {
+      "id": 625,
+      "title": "Planta Sanguessuga"
+    },
+    {
+      "id": 626,
+      "title": "Propulsão do Carrinho"
+    },
+    {
+      "id": 627,
+      "title": "Reação Alquímica"
+    },
+    {
+      "id": 628,
+      "title": "Tornado de Carrinho"
+    },
+    {
+      "id": 629,
+      "title": "Aspersio"
+    },
+    {
+      "id": 630,
+      "title": "Aumentar Recuperação de SP"
+    },
+    {
+      "id": 631,
+      "title": "Benedictio Sanctissimi Sacramenti"
+    },
+    {
+      "id": 632,
+      "title": "Esconjurar"
+    },
+    {
+      "id": 633,
+      "title": "Escudo Mágico"
+    },
+    {
+      "id": 634,
+      "title": "Glória"
+    },
+    {
+      "id": 635,
+      "title": "Graça Divina"
+    },
+    {
+      "id": 636,
+      "title": "Impositio Manus"
+    },
+    {
+      "id": 637,
+      "title": "Kyrie Eleison"
+    },
+    {
+      "id": 638,
+      "title": "Lex Aeterna"
+    },
+    {
+      "id": 639,
+      "title": "Lex Divina"
+    },
+    {
+      "id": 640,
+      "title": "Magnificat"
+    },
+    {
+      "id": 641,
+      "title": "Magnus Exorcismus"
+    },
+    {
+      "id": 642,
+      "title": "Martírio"
+    },
+    {
+      "id": 643,
+      "title": "Perícia com Maça"
+    },
+    {
+      "id": 644,
+      "title": "Ressuscitar"
+    },
+    {
+      "id": 645,
+      "title": "Retardar Veneno"
+    },
+    {
+      "id": 646,
+      "title": "Santuário"
+    },
+    {
+      "id": 647,
+      "title": "Suffragium"
+    },
+    {
+      "id": 648,
+      "title": "Assumptio"
+    },
+    {
+      "id": 649,
+      "title": "Basílica"
+    },
+    {
+      "id": 650,
+      "title": "Meditatio"
+    },
+    {
+      "id": 651,
+      "title": "Riqueza de Espírito"
+    },
+    {
+      "id": 652,
+      "title": "Adoramus"
+    },
+    {
+      "id": 653,
+      "title": "Canto Candidus"
+    },
+    {
+      "id": 654,
+      "title": "Clementia"
+    },
+    {
+      "id": 655,
+      "title": "Criar Ancilla"
+    },
+    {
+      "id": 656,
+      "title": "Curatio"
+    },
+    {
+      "id": 657,
+      "title": "Epiclesis"
+    },
+    {
+      "id": 658,
+      "title": "Eucaristia"
+    },
+    {
+      "id": 659,
+      "title": "Expiatio"
+    },
+    {
+      "id": 660,
+      "title": "Gemini Lumen"
+    },
+    {
+      "id": 661,
+      "title": "Gênese"
+    },
+    {
+      "id": 662,
+      "title": "Judex"
+    },
+    {
+      "id": 663,
+      "title": "Lauda Agnus"
+    },
+    {
+      "id": 664,
+      "title": "Lauda Ramus"
+    },
+    {
+      "id": 665,
+      "title": "Offertorium"
+    },
+    {
+      "id": 666,
+      "title": "Oratio"
+    },
+    {
+      "id": 667,
+      "title": "Praefatio"
+    },
+    {
+      "id": 668,
+      "title": "Renovatio"
+    },
+    {
+      "id": 669,
+      "title": "Sacramentum"
+    },
+    {
+      "id": 670,
+      "title": "Silentium"
+    },
+    {
+      "id": 671,
+      "title": "Sopro Divino"
+    },
+    {
+      "id": 672,
+      "title": "Absorver Esferas Espirituais"
+    },
+    {
+      "id": 673,
+      "title": "Cair das Pétalas"
+    },
+    {
+      "id": 674,
+      "title": "Combo Quádruplo"
+    },
+    {
+      "id": 675,
+      "title": "Combo Triplo"
+    },
+    {
+      "id": 676,
+      "title": "Concessão Espiritual"
+    },
+    {
+      "id": 677,
+      "title": "Corpo Fechado"
+    },
+    {
+      "id": 678,
+      "title": "Dilema"
+    },
+    {
+      "id": 679,
+      "title": "Disparo de Esferas Espirituais"
+    },
+    {
+      "id": 680,
+      "title": "Fúria Interior"
+    },
+    {
+      "id": 681,
+      "title": "Impacto Psíquico"
+    },
+    {
+      "id": 682,
+      "title": "Invocar Esfera Espiritual"
+    },
+    {
+      "id": 683,
+      "title": "Meditação"
+    },
+    {
+      "id": 684,
+      "title": "O Último Dragão"
+    },
+    {
+      "id": 685,
+      "title": "Passo Etéreo"
+    },
+    {
+      "id": 686,
+      "title": "Punho Supremo de Asura"
+    },
+    {
+      "id": 687,
+      "title": "Punhos de Ferro"
+    },
+    {
+      "id": 688,
+      "title": "Punhos Intensos"
+    },
+    {
+      "id": 689,
+      "title": "Combo Esmagador"
+    },
+    {
+      "id": 690,
+      "title": "Golpe da Palma em Fúria"
+    },
+    {
+      "id": 691,
+      "title": "Punho do Tigre"
+    },
+    {
+      "id": 692,
+      "title": "Zen"
+    },
+    {
+      "id": 693,
+      "title": "Absorção Espiritual"
+    },
+    {
+      "id": 694,
+      "title": "Campo Amaldiçoado"
+    },
+    {
+      "id": 695,
+      "title": "Chakra da Cura"
+    },
+    {
+      "id": 696,
+      "title": "Chakra da Fúria"
+    },
+    {
+      "id": 697,
+      "title": "Chakra da Energia"
+    },
+    {
+      "id": 698,
+      "title": "Chakra do Silêncio"
+    },
+    {
+      "id": 699,
+      "title": "Chakra do Vigor"
+    },
+    {
+      "id": 700,
+      "title": "Combo Rápido"
+    },
+    {
+      "id": 701,
+      "title": "Cotovelada Ascendente"
+    },
+    {
+      "id": 702,
+      "title": "Dragão Ascendente"
+    },
+    {
+      "id": 703,
+      "title": "Explosão Espiritual"
+    },
+    {
+      "id": 704,
+      "title": "Garra de Tigre"
+    },
+    {
+      "id": 705,
+      "title": "Impacto Sísmico"
+    },
+    {
+      "id": 706,
+      "title": "Investida de Shura",
+      "redirect": true,
+      "target": 9155
+    },
+    {
+      "id": 707,
+      "title": "Portões do Inferno"
+    },
+    {
+      "id": 708,
+      "title": "Punho do Dragão"
+    },
+    {
+      "id": 709,
+      "title": "Rasteira (Shura)",
+      "redirect": true,
+      "target": 9031
+    },
+    {
+      "id": 710,
+      "title": "Renúncia Espiritual"
+    },
+    {
+      "id": 711,
+      "title": "Rugido do Leão"
+    },
+    {
+      "id": 712,
+      "title": "Ruína"
+    },
+    {
+      "id": 713,
+      "title": "Salto Relâmpago"
+    },
+    {
+      "id": 714,
+      "title": "Soco Furacão"
+    },
+    {
+      "id": 715,
+      "title": "Tempestade Espiritual"
+    },
+    {
+      "id": 716,
+      "title": "Bênção Lunar"
+    },
+    {
+      "id": 717,
+      "title": "Calor Lunar"
+    },
+    {
+      "id": 718,
+      "title": "Fúria Lunar"
+    },
+    {
+      "id": 719,
+      "title": "Proteção Lunar"
+    },
+    {
+      "id": 720,
+      "title": "Bênção Solar"
+    },
+    {
+      "id": 721,
+      "title": "Calor Solar"
+    },
+    {
+      "id": 722,
+      "title": "Fúria Solar"
+    },
+    {
+      "id": 723,
+      "title": "Proteção Solar"
+    },
+    {
+      "id": 724,
+      "title": "Bênção Estelar"
+    },
+    {
+      "id": 725,
+      "title": "Calor Estelar"
+    },
+    {
+      "id": 726,
+      "title": "Fúria Estelar"
+    },
+    {
+      "id": 727,
+      "title": "Proteção Estelar"
+    },
+    {
+      "id": 729,
+      "title": "Auxílio Solar, Lunar e Estelar"
+    },
+    {
+      "id": 730,
+      "title": "Milagre Solar, Lunar e Estelar"
+    },
+    {
+      "id": 731,
+      "title": "Oposição Solar, Lunar e Estelar"
+    },
+    {
+      "id": 732,
+      "title": "Percepção Solar, Lunar e Estelar"
+    },
+    {
+      "id": 733,
+      "title": "Sombra Solar, Lunar e Estelar"
+    },
+    {
+      "id": 734,
+      "title": "Transmissão Solar, Lunar e Estelar"
+    },
+    {
+      "id": 735,
+      "title": "União Solar, Lunar e Estelar"
+    },
+    {
+      "id": 736,
+      "title": "Espírito do Alquimista"
+    },
+    {
+      "id": 737,
+      "title": "Espírito do Arruaceiro"
+    },
+    {
+      "id": 739,
+      "title": "Espírito do Bruxo"
+    },
+    {
+      "id": 740,
+      "title": "Espírito do Caçador"
+    },
+    {
+      "id": 741,
+      "title": "Espírito do Cavaleiro"
+    },
+    {
+      "id": 742,
+      "title": "Espírito do Espiritualista"
+    },
+    {
+      "id": 743,
+      "title": "Espírito do Ferreiro"
+    },
+    {
+      "id": 744,
+      "title": "Espírito do Mercenário"
+    },
+    {
+      "id": 745,
+      "title": "Espírito do Mestre Taekwon"
+    },
+    {
+      "id": 746,
+      "title": "Espírito do Monge"
+    },
+    {
+      "id": 747,
+      "title": "Espírito do Sábio"
+    },
+    {
+      "id": 748,
+      "title": "Espírito do Sacerdote"
+    },
+    {
+      "id": 749,
+      "title": "Espírito do Superaprendiz"
+    },
+    {
+      "id": 750,
+      "title": "Espírito do Templário"
+    },
+    {
+      "id": 751,
+      "title": "Espírito dos Transcendentais"
+    },
+    {
+      "id": 752,
+      "title": "Kaahi"
+    },
+    {
+      "id": 753,
+      "title": "Kaina"
+    },
+    {
+      "id": 754,
+      "title": "Kaite"
+    },
+    {
+      "id": 755,
+      "title": "Kaizel"
+    },
+    {
+      "id": 756,
+      "title": "Kaupe"
+    },
+    {
+      "id": 757,
+      "title": "Eska"
+    },
+    {
+      "id": 758,
+      "title": "Eske"
+    },
+    {
+      "id": 759,
+      "title": "Esma"
+    },
+    {
+      "id": 760,
+      "title": "Estin"
+    },
+    {
+      "id": 761,
+      "title": "Estun"
+    },
+    {
+      "id": 762,
+      "title": "Eswoo"
+    },
+    {
+      "id": 763,
+      "title": "Ataque Certeiro"
+    },
+    {
+      "id": 764,
+      "title": "Ataque Concentrado"
+    },
+    {
+      "id": 765,
+      "title": "Ataque Gatling"
+    },
+    {
+      "id": 766,
+      "title": "Ataque Total"
+    },
+    {
+      "id": 767,
+      "title": "Ataque Triplo"
+    },
+    {
+      "id": 768,
+      "title": "Atirar Moedas"
+    },
+    {
+      "id": 769,
+      "title": "Aumentar Precisão"
+    },
+    {
+      "id": 770,
+      "title": "Bala Mágica"
+    },
+    {
+      "id": 771,
+      "title": "Cara ou Coroa"
+    },
+    {
+      "id": 772,
+      "title": "Controle de Multidão"
+    },
+    {
+      "id": 773,
+      "title": "Desarmar"
+    },
+    {
+      "id": 774,
+      "title": "Desperado"
+    },
+    {
+      "id": 775,
+      "title": "Disparo Espalhado"
+    },
+    {
+      "id": 776,
+      "title": "Ferir Alvo"
+    },
+    {
+      "id": 777,
+      "title": "Mina do Justiceiro"
+    },
+    {
+      "id": 778,
+      "title": "Olhos de Serpente"
+    },
+    {
+      "id": 779,
+      "title": "Pânico do Justiceiro"
+    },
+    {
+      "id": 780,
+      "title": "Rajada Certeira"
+    },
+    {
+      "id": 782,
+      "title": "Reação em Cadeia"
+    },
+    {
+      "id": 783,
+      "title": "Resistência Final"
+    },
+    {
+      "id": 784,
+      "title": "Tiro Bombinha"
+    },
+    {
+      "id": 785,
+      "title": "Arremessar Kunai"
+    },
+    {
+      "id": 786,
+      "title": "Arremessar Shuriken Huuma",
+      "redirect": true,
+      "target": 9393
+    },
+    {
+      "id": 787,
+      "title": "Arremessar Shuriken"
+    },
+    {
+      "id": 788,
+      "title": "Ataque Mortal"
+    },
+    {
+      "id": 789,
+      "title": "Aura Ninja"
+    },
+    {
+      "id": 790,
+      "title": "Brisa Cortante"
+    },
+    {
+      "id": 791,
+      "title": "Chuva de Moedas"
+    },
+    {
+      "id": 792,
+      "title": "Corte da Névoa"
+    },
+    {
+      "id": 793,
+      "title": "Corte das Sombras"
+    },
+    {
+      "id": 794,
+      "title": "Descarga Elétrica"
+    },
+    {
+      "id": 795,
+      "title": "Dragão Explosivo"
+    },
+    {
+      "id": 796,
+      "title": "Escudo de Chamas"
+    },
+    {
+      "id": 797,
+      "title": "Evasão Aquática"
+    },
+    {
+      "id": 798,
+      "title": "Grande Floco de Neve"
+    },
+    {
+      "id": 799,
+      "title": "Imagem Falsa"
+    },
+    {
+      "id": 800,
+      "title": "Lâmina de Vento"
+    },
+    {
+      "id": 801,
+      "title": "Lança Congelante"
+    },
+    {
+      "id": 802,
+      "title": "Perícia Ninja"
+    },
+    {
+      "id": 803,
+      "title": "Pétalas Flamejantes"
+    },
+    {
+      "id": 804,
+      "title": "Prática de Arremesso de Shuriken",
+      "redirect": true,
+      "target": 9395
+    },
+    {
+      "id": 805,
+      "title": "Salto das Sombras"
+    },
+    {
+      "id": 806,
+      "title": "Troca de Pele"
+    },
+    {
+      "id": 807,
+      "title": "Virar Tatami"
+    },
+    {
+      "id": 808,
+      "title": "Arremessar Amuleto Espiritual",
+      "redirect": true,
+      "target": 9434
+    },
+    {
+      "id": 809,
+      "title": "Corte Espiritual"
+    },
+    {
+      "id": 810,
+      "title": "Estrepes"
+    },
+    {
+      "id": 811,
+      "title": "Explosão de Moedas"
+    },
+    {
+      "id": 812,
+      "title": "Assalto das Sombras"
+    },
+    {
+      "id": 813,
+      "title": "Chamado da Morte"
+    },
+    {
+      "id": 814,
+      "title": "Clone das Sombras"
+    },
+    {
+      "id": 815,
+      "title": "Substituição"
+    },
+    {
+      "id": 816,
+      "title": "Impacto Cruzado"
+    },
+    {
+      "id": 817,
+      "title": "Inspiração"
+    },
+    {
+      "id": 818,
+      "title": "Kunai Explosiva"
+    },
+    {
+      "id": 819,
+      "title": "Perícia com a Mão Direita"
+    },
+    {
+      "id": 820,
+      "title": "Perícia com a Mão Esquerda"
+    },
+    {
+      "id": 821,
+      "title": "Purificação da Alma"
+    },
+    {
+      "id": 822,
+      "title": "Refúgio das Sombras"
+    },
+    {
+      "id": 823,
+      "title": "Turbilhão de Kunais"
+    },
+    {
+      "id": 824,
+      "title": "Turbilhão de Pétalas"
+    },
+    {
+      "id": 825,
+      "title": "Voragem Espiritual"
+    },
+    {
+      "id": 826,
+      "title": "Contrato das Sombras"
+    },
+    {
+      "id": 827,
+      "title": "Esmagamento Sombrio"
+    },
+    {
+      "id": 828,
+      "title": "Vazio das Sombras"
+    },
+    {
+      "id": 829,
+      "title": "Distorção Crescente"
+    },
+    {
+      "id": 830,
+      "title": "Ilusão do Luar"
+    },
+    {
+      "id": 831,
+      "title": "Luar Sinistro"
+    },
+    {
+      "id": 832,
+      "title": "Amuleto Espiritual de Água",
+      "redirect": true,
+      "target": 9430
+    },
+    {
+      "id": 833,
+      "title": "Amuleto Espiritual de Fogo",
+      "redirect": true,
+      "target": 9431
+    },
+    {
+      "id": 834,
+      "title": "Amuleto Espiritual de Terra",
+      "redirect": true,
+      "target": 9432
+    },
+    {
+      "id": 835,
+      "title": "Amuleto Espiritual de Vento",
+      "redirect": true,
+      "target": 9433
+    },
+    {
+      "id": 843,
+      "title": "Chuva de Flechas"
+    },
+    {
+      "id": 844,
+      "title": "Concentração",
+      "redirect": true
+    },
+    {
+      "id": 845,
+      "title": "Disparo Violento"
+    },
+    {
+      "id": 846,
+      "title": "Fabricar Flechas"
+    },
+    {
+      "id": 847,
+      "title": "Precisão (Arqueiro)",
+      "redirect": true,
+      "target": 9030
+    },
+    {
+      "id": 848,
+      "title": "Aumentar Recuperação de HP"
+    },
+    {
+      "id": 849,
+      "title": "Golpe Fulminante"
+    },
+    {
+      "id": 850,
+      "title": "Impacto Explosivo"
+    },
+    {
+      "id": 851,
+      "title": "Instinto de Sobrevivência"
+    },
+    {
+      "id": 852,
+      "title": "Perícia com Espada de Duas Mãos"
+    },
+    {
+      "id": 853,
+      "title": "Provocar"
+    },
+    {
+      "id": 854,
+      "title": "Recuperar HP em Movimento"
+    },
+    {
+      "id": 855,
+      "title": "Vigor"
+    },
+    {
+      "id": 856,
+      "title": "Ataque Fatal"
+    },
+    {
+      "id": 857,
+      "title": "Arremessar Pedra"
+    },
+    {
+      "id": 858,
+      "title": "Ataque Duplo"
+    },
+    {
+      "id": 859,
+      "title": "Chutar Areia"
+    },
+    {
+      "id": 860,
+      "title": "Desintoxicar"
+    },
+    {
+      "id": 861,
+      "title": "Envenenar"
+    },
+    {
+      "id": 862,
+      "title": "Esconderijo"
+    },
+    {
+      "id": 863,
+      "title": "Furto"
+    },
+    {
+      "id": 864,
+      "title": "Perícia em Esquiva"
+    },
+    {
+      "id": 865,
+      "title": "Procurar Pedras"
+    },
+    {
+      "id": 866,
+      "title": "Recuar"
+    },
+    {
+      "id": 867,
+      "title": "Ataque Espiritual"
+    },
+    {
+      "id": 868,
+      "title": "Barreira de Fogo"
+    },
+    {
+      "id": 869,
+      "title": "Bolas de Fogo"
+    },
+    {
+      "id": 870,
+      "title": "Chama Reveladora"
+    },
+    {
+      "id": 871,
+      "title": "Espíritos Anciões"
+    },
+    {
+      "id": 872,
+      "title": "Lanças de Fogo"
+    },
+    {
+      "id": 873,
+      "title": "Lanças de Gelo"
+    },
+    {
+      "id": 874,
+      "title": "Petrificar"
+    },
+    {
+      "id": 875,
+      "title": "Proteção Arcana"
+    },
+    {
+      "id": 876,
+      "title": "Rajada Congelante"
+    },
+    {
+      "id": 877,
+      "title": "Relâmpago"
+    },
+    {
+      "id": 878,
+      "title": "Tempestade de Raios"
+    },
+    {
+      "id": 879,
+      "title": "Aumentar Capacidade de Carga"
+    },
+    {
+      "id": 880,
+      "title": "Cavalo-de-Pau"
+    },
+    {
+      "id": 881,
+      "title": "Comércio"
+    },
+    {
+      "id": 882,
+      "title": "Desconto"
+    },
+    {
+      "id": 883,
+      "title": "Grito de Guerra"
+    },
+    {
+      "id": 884,
+      "title": "Identificar Item"
+    },
+    {
+      "id": 885,
+      "title": "Mammonita"
+    },
+    {
+      "id": 886,
+      "title": "Personalizar Carrinho"
+    },
+    {
+      "id": 887,
+      "title": "Superfaturar"
+    },
+    {
+      "id": 888,
+      "title": "Usar Carrinho"
+    },
+    {
+      "id": 889,
+      "title": "Angelus"
+    },
+    {
+      "id": 890,
+      "title": "Aqua Benedicta"
+    },
+    {
+      "id": 891,
+      "title": "Aumentar Agilidade"
+    },
+    {
+      "id": 892,
+      "title": "Bênção"
+    },
+    {
+      "id": 893,
+      "title": "Diminuir Agilidade"
+    },
+    {
+      "id": 894,
+      "title": "Escudo Sagrado"
+    },
+    {
+      "id": 895,
+      "title": "Luz Divina"
+    },
+    {
+      "id": 896,
+      "title": "Portal"
+    },
+    {
+      "id": 897,
+      "title": "Revelação"
+    },
+    {
+      "id": 898,
+      "title": "Signum Crucis"
+    },
+    {
+      "id": 899,
+      "title": "Teleporte"
+    },
+    {
+      "id": 900,
+      "title": "Brisa Leve"
+    },
+    {
+      "id": 901,
+      "title": "Cambalhota"
+    },
+    {
+      "id": 902,
+      "title": "Chute Aéreo"
+    },
+    {
+      "id": 903,
+      "title": "Chute do Tornado"
+    },
+    {
+      "id": 904,
+      "title": "Contrachute"
+    },
+    {
+      "id": 905,
+      "title": "Kihop"
+    },
+    {
+      "id": 906,
+      "title": "Corrida"
+    },
+    {
+      "id": 907,
+      "title": "Missão Taekwon"
+    },
+    {
+      "id": 908,
+      "title": "Patada Voadora"
+    },
+    {
+      "id": 909,
+      "title": "Postura da Patada Voadora"
+    },
+    {
+      "id": 910,
+      "title": "Postura da Rasteira"
+    },
+    {
+      "id": 911,
+      "title": "Postura do Contrachute"
+    },
+    {
+      "id": 912,
+      "title": "Postura do Tornado"
+    },
+    {
+      "id": 913,
+      "title": "Salto"
+    },
+    {
+      "id": 914,
+      "title": "Retiro Rápido"
+    },
+    {
+      "id": 915,
+      "title": "Trégua Rápida"
+    },
+    {
+      "id": 916,
+      "title": "Rasteira (Taekwon)",
+      "redirect": true,
+      "target": 919
+    },
+    {
+      "id": 917,
+      "title": "Precisão"
+    },
+    {
+      "id": 918,
+      "title": "Luz da Criação"
+    },
+    {
+      "id": 919,
+      "title": "Rasteira"
+    },
+    {
+      "id": 920,
+      "title": "Sede de Sangue"
+    },
+    {
+      "id": 921,
+      "title": "Fortaleza"
+    },
+    {
+      "id": 922,
+      "title": "Pele de Adamantium"
+    },
+    {
+      "id": 923,
+      "title": "Sede de Sangue (Amistr)",
+      "redirect": true,
+      "target": 9029
+    },
+    {
+      "id": 924,
+      "title": "Troca de Lugar"
+    },
+    {
+      "id": 925,
+      "title": "Pica-Pau"
+    },
+    {
+      "id": 926,
+      "title": "S.B.R.44"
+    },
+    {
+      "id": 927,
+      "title": "Vôo Acelerado",
+      "redirect": true,
+      "target": 9039
+    },
+    {
+      "id": 928,
+      "title": "Vôo Frenético",
+      "redirect": true,
+      "target": 9038
+    },
+    {
+      "id": 929,
+      "title": "Bater em Retirada"
+    },
+    {
+      "id": 930,
+      "title": "Cirurgia Cerebral"
+    },
+    {
+      "id": 931,
+      "title": "Cura pelas Mãos"
+    },
+    {
+      "id": 932,
+      "title": "Esforço Mental"
+    },
+    {
+      "id": 933,
+      "title": "Autodestruição (Vanilmirth)",
+      "redirect": true,
+      "target": 9028
+    },
+    {
+      "id": 934,
+      "title": "Bênção Caótica"
+    },
+    {
+      "id": 935,
+      "title": "Capricho"
+    },
+    {
+      "id": 936,
+      "title": "Mudança de Planos"
+    },
+    {
+      "id": 937,
+      "title": "Fúria Iluminada"
+    },
+    {
+      "id": 938,
+      "title": "Illuminatus"
+    },
+    {
+      "id": 939,
+      "title": "Impacto Preciso"
+    },
+    {
+      "id": 940,
+      "title": "Luz Salvadora"
+    },
+    {
+      "id": 941,
+      "title": "Raiva Iluminada"
+    },
+    {
+      "id": 942,
+      "title": "Armadura de Granito"
+    },
+    {
+      "id": 943,
+      "title": "Cinzas Vulcânicas"
+    },
+    {
+      "id": 944,
+      "title": "Derretimento com Lava"
+    },
+    {
+      "id": 945,
+      "title": "Inundação de Magma"
+    },
+    {
+      "id": 946,
+      "title": "Tremor de Fogo",
+      "redirect": true,
+      "target": 9806
+    },
+    {
+      "id": 947,
+      "title": "Brisa da Calmaria"
+    },
+    {
+      "id": 948,
+      "title": "Choque Supersônico"
+    },
+    {
+      "id": 949,
+      "title": "Esquiva Especial",
+      "redirect": true,
+      "target": 9050
+    },
+    {
+      "id": 950,
+      "title": "Luz da Criação (Eira)",
+      "redirect": true,
+      "target": 9033
+    },
+    {
+      "id": 951,
+      "title": "Onda Supersônica"
+    },
+    {
+      "id": 952,
+      "title": "Delírio Noturno"
+    },
+    {
+      "id": 953,
+      "title": "Dreno Traumático"
+    },
+    {
+      "id": 954,
+      "title": "Estado Traumático"
+    },
+    {
+      "id": 955,
+      "title": "Estilo de Luta"
+    },
+    {
+      "id": 956,
+      "title": "Garra Supersônica"
+    },
+    {
+      "id": 957,
+      "title": "Quebra-Costelas"
+    },
+    {
+      "id": 958,
+      "title": "Rastro Brilhante"
+    },
+    {
+      "id": 959,
+      "title": "Analgésico"
+    },
+    {
+      "id": 960,
+      "title": "Convocação"
+    },
+    {
+      "id": 961,
+      "title": "Névoa Venenosa"
+    },
+    {
+      "id": 962,
+      "title": "Ponto de Paralisia"
+    },
+    {
+      "id": 963,
+      "title": "Para Eclage"
+    },
+    {
+      "id": 964,
+      "title": "Para El Dicastes"
+    },
+    {
+      "id": 965,
+      "title": "Arremessar Tomahawk"
+    },
+    {
+      "id": 966,
+      "title": "Aumentar Capacidade de Carga Especial"
+    },
+    {
+      "id": 967,
+      "title": "Erva-Mate"
+    },
+    {
+      "id": 968,
+      "title": "Gardênia"
+    },
+    {
+      "id": 969,
+      "title": "Luz Protetora"
+    },
+    {
+      "id": 970,
+      "title": "Noite Feliz"
+    },
+    {
+      "id": 971,
+      "title": "Peônia"
+    },
+    {
+      "id": 972,
+      "title": "Poder de Odin"
+    },
+    {
+      "id": 974,
+      "title": "Pó de Yggdrasil"
+    },
+    {
+      "id": 975,
+      "title": "Restauração"
+    },
+    {
+      "id": 976,
+      "title": "Regeneração"
+    },
+    {
+      "id": 977,
+      "title": "Chamado Urgente"
+    },
+    {
+      "id": 978,
+      "title": "Autorização Oficial"
+    },
+    {
+      "id": 979,
+      "title": "Comando de Batalha"
+    },
+    {
+      "id": 980,
+      "title": "Contrato com Kafra"
+    },
+    {
+      "id": 981,
+      "title": "Comandar Guardiões"
+    },
+    {
+      "id": 982,
+      "title": "Expandir Clã"
+    },
+    {
+      "id": 983,
+      "title": "Grande Liderança"
+    },
+    {
+      "id": 984,
+      "title": "Ferimentos de Glória"
+    },
+    {
+      "id": 985,
+      "title": "Coração Frio"
+    },
+    {
+      "id": 986,
+      "title": "Olhar Apurado"
+    },
+    {
+      "id": 987,
+      "title": "Fortalecer Guardiões"
+    },
+    {
+      "id": 988,
+      "title": "Desenvolvimento Permanente"
+    },
+    {
+      "id": 1743,
+      "title": "Espadachins"
+    },
+    {
+      "id": 1744,
+      "title": "Cavaleiros"
+    },
+    {
+      "id": 1745,
+      "title": "Templários"
+    },
+    {
+      "id": 1746,
+      "title": "Lordes"
+    },
+    {
+      "id": 1747,
+      "title": "Cavaleiros Rúnicos"
+    },
+    {
+      "id": 1748,
+      "title": "Guardiões Reais"
+    },
+    {
+      "id": 1749,
+      "title": "Gatunos"
+    },
+    {
+      "id": 1750,
+      "title": "Mercenários"
+    },
+    {
+      "id": 1751,
+      "title": "Arruaceiros"
+    },
+    {
+      "id": 1752,
+      "title": "Algozes"
+    },
+    {
+      "id": 1753,
+      "title": "Paladinos"
+    },
+    {
+      "id": 1754,
+      "title": "Desordeiros"
+    },
+    {
+      "id": 1755,
+      "title": "Sicários"
+    },
+    {
+      "id": 1756,
+      "title": "Renegados"
+    },
+    {
+      "id": 1757,
+      "title": "Arqueiros"
+    },
+    {
+      "id": 1758,
+      "title": "Caçadores"
+    },
+    {
+      "id": 1759,
+      "title": "Atiradores de Elite"
+    },
+    {
+      "id": 1760,
+      "title": "Menestréis"
+    },
+    {
+      "id": 1761,
+      "title": "Ciganas"
+    },
+    {
+      "id": 1762,
+      "title": "Sentinelas"
+    },
+    {
+      "id": 1763,
+      "title": "Trovadores"
+    },
+    {
+      "id": 1764,
+      "title": "Bardos"
+    },
+    {
+      "id": 1765,
+      "title": "Odaliscas"
+    },
+    {
+      "id": 1766,
+      "title": "Musas"
+    },
+    {
+      "id": 1767,
+      "title": "Magos"
+    },
+    {
+      "id": 1768,
+      "title": "Bruxos"
+    },
+    {
+      "id": 1769,
+      "title": "Arquimagos"
+    },
+    {
+      "id": 1770,
+      "title": "Arcanos"
+    },
+    {
+      "id": 1771,
+      "title": "Sábios"
+    },
+    {
+      "id": 1772,
+      "title": "Professores"
+    },
+    {
+      "id": 1773,
+      "title": "Feiticeiros"
+    },
+    {
+      "id": 1774,
+      "title": "Mercadores"
+    },
+    {
+      "id": 1775,
+      "title": "Noviços"
+    },
+    {
+      "id": 1776,
+      "title": "Ferreiros"
+    },
+    {
+      "id": 1777,
+      "title": "Sacerdotes"
+    },
+    {
+      "id": 1778,
+      "title": "Alquimistas"
+    },
+    {
+      "id": 1779,
+      "title": "Monges"
+    },
+    {
+      "id": 1780,
+      "title": "Mestres-Ferreiros"
+    },
+    {
+      "id": 1781,
+      "title": "Sumo Sacerdotes"
+    },
+    {
+      "id": 1782,
+      "title": "Criadores"
+    },
+    {
+      "id": 1783,
+      "title": "Mestres"
+    },
+    {
+      "id": 1784,
+      "title": "Mecânicos"
+    },
+    {
+      "id": 1785,
+      "title": "Arcebispos"
+    },
+    {
+      "id": 1786,
+      "title": "Bioquímicos"
+    },
+    {
+      "id": 1788,
+      "title": "Shuras"
+    },
+    {
+      "id": 1789,
+      "title": "Taekwons"
+    },
+    {
+      "id": 1790,
+      "title": "Justiceiros"
+    },
+    {
+      "id": 1791,
+      "title": "Ninjas"
+    },
+    {
+      "id": 1792,
+      "title": "Mestres Taekwons"
+    },
+    {
+      "id": 1793,
+      "title": "Espiritualistas"
+    },
+    {
+      "id": 1794,
+      "title": "Aprendizes"
+    },
+    {
+      "id": 1795,
+      "title": "Superaprendizes"
+    },
+    {
+      "id": 1796,
+      "title": "Kagerou"
+    },
+    {
+      "id": 1797,
+      "title": "Oboro"
+    },
+    {
+      "id": 1808,
+      "title": "BROWiki"
+    },
+    {
+      "id": 1809,
+      "title": "HP",
+      "redirect": true
+    },
+    {
+      "id": 1810,
+      "title": "SP",
+      "redirect": true
+    },
+    {
+      "id": 1811,
+      "title": "Conjuração",
+      "redirect": true
+    },
+    {
+      "id": 1812,
+      "title": "Alcance",
+      "redirect": true
+    },
+    {
+      "id": 1813,
+      "title": "INT",
+      "redirect": true
+    },
+    {
+      "id": 1814,
+      "title": "DES",
+      "redirect": true
+    },
+    {
+      "id": 1815,
+      "title": "AGI",
+      "redirect": true
+    },
+    {
+      "id": 1816,
+      "title": "FOR",
+      "redirect": true
+    },
+    {
+      "id": 1817,
+      "title": "VIT",
+      "redirect": true
+    },
+    {
+      "id": 1818,
+      "title": "SOR",
+      "redirect": true
+    },
+    {
+      "id": 1819,
+      "title": "Drop",
+      "redirect": true
+    },
+    {
+      "id": 1820,
+      "title": "ASPD",
+      "redirect": true
+    },
+    {
+      "id": 1821,
+      "title": "ATQ",
+      "redirect": true
+    },
+    {
+      "id": 1822,
+      "title": "DEF",
+      "redirect": true
+    },
+    {
+      "id": 1823,
+      "title": "Crítico",
+      "redirect": true
+    },
+    {
+      "id": 1824,
+      "title": "Agilidade",
+      "redirect": true
+    },
+    {
+      "id": 1825,
+      "title": "ATQM",
+      "redirect": true
+    },
+    {
+      "id": 1826,
+      "title": "Destreza",
+      "redirect": true
+    },
+    {
+      "id": 1827,
+      "title": "Atributo",
+      "redirect": true,
+      "target": 66
+    },
+    {
+      "id": 1828,
+      "title": "Inteligência",
+      "redirect": true
+    },
+    {
+      "id": 1829,
+      "title": "Velocidade de Ataque",
+      "redirect": true
+    },
+    {
+      "id": 1830,
+      "title": "Defesa",
+      "redirect": true
+    },
+    {
+      "id": 1831,
+      "title": "EXP",
+      "redirect": true
+    },
+    {
+      "id": 1832,
+      "title": "Sorte",
+      "redirect": true
+    },
+    {
+      "id": 1833,
+      "title": "Vitalidade",
+      "redirect": true
+    },
+    {
+      "id": 1834,
+      "title": "Velocidade de ataque",
+      "redirect": true
+    },
+    {
+      "id": 1835,
+      "title": "Velocidade de movimento",
+      "redirect": true
+    },
+    {
+      "id": 1836,
+      "title": "Ataque Físico",
+      "redirect": true
+    },
+    {
+      "id": 1837,
+      "title": "Ataque",
+      "redirect": true
+    },
+    {
+      "id": 1838,
+      "title": "Defesa Mágica",
+      "redirect": true
+    },
+    {
+      "id": 1839,
+      "title": "Peso",
+      "redirect": true
+    },
+    {
+      "id": 1840,
+      "title": "Amorfo",
+      "redirect": true
+    },
+    {
+      "id": 1841,
+      "title": "Anjo",
+      "redirect": true
+    },
+    {
+      "id": 1842,
+      "title": "Bruto",
+      "redirect": true
+    },
+    {
+      "id": 1843,
+      "title": "Demônio",
+      "redirect": true
+    },
+    {
+      "id": 1844,
+      "title": "Dragão",
+      "redirect": true
+    },
+    {
+      "id": 1845,
+      "title": "Dragões",
+      "redirect": true
+    },
+    {
+      "id": 1846,
+      "title": "Humanoide",
+      "redirect": true
+    },
+    {
+      "id": 1847,
+      "title": "Inseto",
+      "redirect": true
+    },
+    {
+      "id": 1848,
+      "title": "Morto-Vivo",
+      "redirect": true
+    },
+    {
+      "id": 1849,
+      "title": "Mortos-Vivos",
+      "redirect": true
+    },
+    {
+      "id": 1850,
+      "title": "Peixe",
+      "redirect": true
+    },
+    {
+      "id": 1851,
+      "title": "Planta",
+      "redirect": true
+    },
+    {
+      "id": 1852,
+      "title": "Neutro",
+      "redirect": true
+    },
+    {
+      "id": 1853,
+      "title": "Fogo",
+      "redirect": true
+    },
+    {
+      "id": 1854,
+      "title": "Vento",
+      "redirect": true
+    },
+    {
+      "id": 1855,
+      "title": "Terra",
+      "redirect": true
+    },
+    {
+      "id": 1856,
+      "title": "Água",
+      "redirect": true
+    },
+    {
+      "id": 1857,
+      "title": "Sagrado",
+      "redirect": true
+    },
+    {
+      "id": 1858,
+      "title": "Sombrio",
+      "redirect": true
+    },
+    {
+      "id": 1859,
+      "title": "Maldito",
+      "redirect": true
+    },
+    {
+      "id": 1860,
+      "title": "Veneno",
+      "redirect": true
+    },
+    {
+      "id": 1861,
+      "title": "Fantasma",
+      "redirect": true
+    },
+    {
+      "id": 1862,
+      "title": "Mascote",
+      "redirect": true,
+      "target": 82
+    },
+    {
+      "id": 1863,
+      "title": "Amistr",
+      "redirect": true,
+      "target": 70
+    },
+    {
+      "id": 1864,
+      "title": "Filir",
+      "redirect": true,
+      "target": 70
+    },
+    {
+      "id": 1865,
+      "title": "Lif",
+      "redirect": true,
+      "target": 70
+    },
+    {
+      "id": 1906,
+      "title": "Vanilmirth",
+      "redirect": true,
+      "target": 70
+    },
+    {
+      "id": 1907,
+      "title": "Bayeri",
+      "redirect": true,
+      "target": 70
+    },
+    {
+      "id": 1908,
+      "title": "Dieter",
+      "redirect": true,
+      "target": 70
+    },
+    {
+      "id": 1909,
+      "title": "Eira",
+      "redirect": true,
+      "target": 70
+    },
+    {
+      "id": 1910,
+      "title": "Eleanor",
+      "redirect": true,
+      "target": 70
+    },
+    {
+      "id": 1911,
+      "title": "Sera",
+      "redirect": true,
+      "target": 70
+    },
+    {
+      "id": 1998,
+      "title": "Esgotos de Prontera"
+    },
+    {
+      "id": 1999,
+      "title": "Segredo das Chaves"
+    },
+    {
+      "id": 2000,
+      "title": "Lenda de Comodo"
+    },
+    {
+      "id": 2001,
+      "title": "Alimentação Saudável"
+    },
+    {
+      "id": 2002,
+      "title": "Selo de Sleipnir"
+    },
+    {
+      "id": 2003,
+      "title": "Selo de Megingjard"
+    },
+    {
+      "id": 2004,
+      "title": "Encantamentos Angelicais",
+      "redirect": true,
+      "target": 108
+    },
+    {
+      "id": 2042,
+      "title": "DEFM",
+      "redirect": true
+    },
+    {
+      "id": 2043,
+      "title": "Monstro",
+      "redirect": true,
+      "target": 77
+    },
+    {
+      "id": 2044,
+      "title": "Precisão (Atributo)",
+      "redirect": true
+    },
+    {
+      "id": 2045,
+      "title": "Esquiva",
+      "redirect": true
+    },
+    {
+      "id": 2046,
+      "title": "Nível de classe",
+      "redirect": true
+    },
+    {
+      "id": 2047,
+      "title": "Petrificação",
+      "redirect": true
+    },
+    {
+      "id": 2049,
+      "title": "NPC",
+      "redirect": true
+    },
+    {
+      "id": 2050,
+      "title": "Morto-vivo",
+      "redirect": true
+    },
+    {
+      "id": 2051,
+      "title": "Maldição",
+      "redirect": true
+    },
+    {
+      "id": 2052,
+      "title": "Mortos-vivos",
+      "redirect": true
+    },
+    {
+      "id": 2053,
+      "title": "Silêncio",
+      "redirect": true
+    },
+    {
+      "id": 2054,
+      "title": "Caos",
+      "redirect": true
+    },
+    {
+      "id": 2055,
+      "title": "Cegueira",
+      "redirect": true
+    },
+    {
+      "id": 2056,
+      "title": "Zumbificação",
+      "redirect": true
+    },
+    {
+      "id": 2057,
+      "title": "Atordoamento",
+      "redirect": true
+    },
+    {
+      "id": 2058,
+      "title": "Congelamento",
+      "redirect": true
+    },
+    {
+      "id": 2059,
+      "title": "Envenenamento",
+      "redirect": true
+    },
+    {
+      "id": 2060,
+      "title": "Sangramento",
+      "redirect": true
+    },
+    {
+      "id": 2061,
+      "title": "Efeito negativo",
+      "redirect": true,
+      "target": 74
+    },
+    {
+      "id": 2063,
+      "title": "Precisão (atributo)",
+      "redirect": true
+    },
+    {
+      "id": 2064,
+      "title": "CRIT",
+      "redirect": true
+    },
+    {
+      "id": 2065,
+      "title": "Ataque físico",
+      "redirect": true
+    },
+    {
+      "id": 2066,
+      "title": "Equipamento",
+      "redirect": true
+    },
+    {
+      "id": 2069,
+      "title": "Ataque mágico",
+      "redirect": true
+    },
+    {
+      "id": 2070,
+      "title": "Esquiva perfeita",
+      "redirect": true
+    },
+    {
+      "id": 2071,
+      "title": "Força",
+      "redirect": true
+    },
+    {
+      "id": 2072,
+      "title": "Nível de base",
+      "redirect": true
+    },
+    {
+      "id": 2078,
+      "title": "Conjuração variável",
+      "redirect": true
+    },
+    {
+      "id": 2079,
+      "title": "Coma",
+      "redirect": true
+    },
+    {
+      "id": 2080,
+      "title": "Incêndio",
+      "redirect": true
+    },
+    {
+      "id": 2081,
+      "title": "Hipotermia",
+      "redirect": true
+    },
+    {
+      "id": 2082,
+      "title": "Cristalização",
+      "redirect": true
+    },
+    {
+      "id": 2083,
+      "title": "Sono",
+      "redirect": true
+    },
+    {
+      "id": 2084,
+      "title": "Sono Profundo",
+      "redirect": true
+    },
+    {
+      "id": 2085,
+      "title": "Assistente",
+      "redirect": true,
+      "target": 69
+    },
+    {
+      "id": 2086,
+      "title": "Missões",
+      "redirect": true,
+      "target": 87
+    },
+    {
+      "id": 2087,
+      "title": "Ragnarök",
+      "redirect": true,
+      "target": 58
+    },
+    {
+      "id": 2088,
+      "title": "Classe",
+      "redirect": true,
+      "target": 64
+    },
+    {
+      "id": 2089,
+      "title": "Defesa física",
+      "redirect": true
+    },
+    {
+      "id": 2090,
+      "title": "Defesa mágica",
+      "redirect": true
+    },
+    {
+      "id": 2091,
+      "title": "Servidor",
+      "redirect": true
+    },
+    {
+      "id": 2124,
+      "title": "Síntese de Cristais"
+    },
+    {
+      "id": 2125,
+      "title": "Selos Divinos"
+    },
+    {
+      "id": 2126,
+      "title": "Desafio das Desilusões"
+    },
+    {
+      "id": 2127,
+      "title": "Guerreiras Mágicas"
+    },
+    {
+      "id": 2128,
+      "title": "Selo de Brisingamen"
+    },
+    {
+      "id": 2129,
+      "title": "Selo de Mjolnir"
+    },
+    {
+      "id": 2130,
+      "title": "Bardo Esquecido"
+    },
+    {
+      "id": 2131,
+      "title": "Fabricação de Chapéus"
+    },
+    {
+      "id": 2132,
+      "title": "Carrascos na Prisão"
+    },
+    {
+      "id": 2133,
+      "title": "Herói dos Orcs"
+    },
+    {
+      "id": 2134,
+      "title": "Espírito da Guilda"
+    },
+    {
+      "id": 2135,
+      "title": "Tintura"
+    },
+    {
+      "id": 2136,
+      "title": "Canção da Raposa"
+    },
+    {
+      "id": 2137,
+      "title": "Mestre do Sushi"
+    },
+    {
+      "id": 2138,
+      "title": "Faca Perdida"
+    },
+    {
+      "id": 2139,
+      "title": "Espada do Chefe"
+    },
+    {
+      "id": 2140,
+      "title": "História de Momotaro"
+    },
+    {
+      "id": 2141,
+      "title": "Conhecendo a Morte"
+    },
+    {
+      "id": 2142,
+      "title": "Teclas do Piano"
+    },
+    {
+      "id": 2143,
+      "title": "Disputa Doméstica"
+    },
+    {
+      "id": 2144,
+      "title": "Língua de Umbala"
+    },
+    {
+      "id": 2145,
+      "title": "Pedras da Xamã"
+    },
+    {
+      "id": 2146,
+      "title": "Renascimento"
+    },
+    {
+      "id": 2147,
+      "title": "Tigre Sa-mhing"
+    },
+    {
+      "id": 2148,
+      "title": "Sopa Tailandesa"
+    },
+    {
+      "id": 2149,
+      "title": "Anel de Noivado"
+    },
+    {
+      "id": 2150,
+      "title": "Pólvora de Louyang"
+    },
+    {
+      "id": 2151,
+      "title": "Erva Medicinal"
+    },
+    {
+      "id": 2152,
+      "title": "Rei dos Venenos"
+    },
+    {
+      "id": 2153,
+      "title": "Montanha do Grito"
+    },
+    {
+      "id": 2154,
+      "title": "Estilista"
+    },
+    {
+      "id": 2155,
+      "title": "Pai Solitário"
+    },
+    {
+      "id": 2156,
+      "title": "Ferreiros de Umbala"
+    },
+    {
+      "id": 2157,
+      "title": "O Passado deu Errado"
+    },
+    {
+      "id": 2158,
+      "title": "Os Amantes"
+    },
+    {
+      "id": 2159,
+      "title": "Fábrica de Einbroch"
+    },
+    {
+      "id": 2160,
+      "title": "Propriedade Maldita"
+    },
+    {
+      "id": 2161,
+      "title": "O Sinal"
+    },
+    {
+      "id": 2162,
+      "title": "Chef Orleans"
+    },
+    {
+      "id": 2163,
+      "title": "Olho de Hellion"
+    },
+    {
+      "id": 2165,
+      "title": "Segredo da Família Real"
+    },
+    {
+      "id": 2166,
+      "title": "Suprimento de Armas"
+    },
+    {
+      "id": 2167,
+      "title": "A Empresa"
+    },
+    {
+      "id": 2168,
+      "title": "Três Amigos"
+    },
+    {
+      "id": 2169,
+      "title": "O Presidente"
+    },
+    {
+      "id": 2170,
+      "title": "Segredos do Aeroplano"
+    },
+    {
+      "id": 2171,
+      "title": "Infiltrando na Rekenber"
+    },
+    {
+      "id": 2172,
+      "title": "Batedor de Carteiras"
+    },
+    {
+      "id": 2173,
+      "title": "Explorando Juperos"
+    },
+    {
+      "id": 2174,
+      "title": "Centro de Juperos"
+    },
+    {
+      "id": 2175,
+      "title": "Torre de Thanatos"
+    },
+    {
+      "id": 2176,
+      "title": "Lago do Abismo"
+    },
+    {
+      "id": 2177,
+      "title": "Academia Kiel Hyre"
+    },
+    {
+      "id": 2178,
+      "title": "Medicina de Hugel"
+    },
+    {
+      "id": 2179,
+      "title": "Memórias Póstumas"
+    },
+    {
+      "id": 2180,
+      "title": "A Biopesquisa"
+    },
+    {
+      "id": 2181,
+      "title": "Esconde-Esconde"
+    },
+    {
+      "id": 2182,
+      "title": "Noivo de Euslan"
+    },
+    {
+      "id": 2183,
+      "title": "Inspeção no Templo de Odin"
+    },
+    {
+      "id": 2184,
+      "title": "A Rebelião"
+    },
+    {
+      "id": 2185,
+      "title": "Vaquinha Bubu"
+    },
+    {
+      "id": 2186,
+      "title": "Entrega de Sopa"
+    },
+    {
+      "id": 2187,
+      "title": "Criança Desaparecida"
+    },
+    {
+      "id": 2188,
+      "title": "Santuário de Rachel"
+    },
+    {
+      "id": 2189,
+      "title": "Mago na Caverna de Gelo"
+    },
+    {
+      "id": 2190,
+      "title": "Mistério de Bruspetti"
+    },
+    {
+      "id": 2191,
+      "title": "Conto do Bardo"
+    },
+    {
+      "id": 2192,
+      "title": "Velho com Dores"
+    },
+    {
+      "id": 2193,
+      "title": "Irmãos em Veins"
+    },
+    {
+      "id": 2194,
+      "title": "Base no Vulcão"
+    },
+    {
+      "id": 2195,
+      "title": "Monastério Maldito"
+    },
+    {
+      "id": 2196,
+      "title": "Paz em Arunafeltz"
+    },
+    {
+      "id": 2197,
+      "title": "Consolidação da Dívida"
+    },
+    {
+      "id": 2198,
+      "title": "Diamante Roubado"
+    },
+    {
+      "id": 2199,
+      "title": "Esmeralda do Azar"
+    },
+    {
+      "id": 2200,
+      "title": "Procura-se a Gangue Z"
+    },
+    {
+      "id": 2201,
+      "title": "Investigação na Guilda"
+    },
+    {
+      "id": 2202,
+      "title": "Encontrando a Ilha-Baleia"
+    },
+    {
+      "id": 2203,
+      "title": "Covarde Mikhail"
+    },
+    {
+      "id": 2204,
+      "title": "Banindo o Inverno"
+    },
+    {
+      "id": 2205,
+      "title": "Ressurreição de Satã Morroc"
+    },
+    {
+      "id": 2206,
+      "title": "Sucessor do Trono"
+    },
+    {
+      "id": 2207,
+      "title": "Corvo do Destino"
+    },
+    {
+      "id": 2208,
+      "title": "Torre sem Fim"
+    },
+    {
+      "id": 2209,
+      "title": "Altar do Selo"
+    },
+    {
+      "id": 2210,
+      "title": "Outra Dimensão"
+    },
+    {
+      "id": 2211,
+      "title": "A Fada e a Árvore"
+    },
+    {
+      "id": 2212,
+      "title": "Nova Atitude"
+    },
+    {
+      "id": 2213,
+      "title": "Rivalidade na Aliança"
+    },
+    {
+      "id": 2214,
+      "title": "Descobrindo um Novo Ambiente"
+    },
+    {
+      "id": 2215,
+      "title": "Relatório ao Velho Mundo"
+    },
+    {
+      "id": 2216,
+      "title": "Caça ao Culto de Morroc"
+    },
+    {
+      "id": 2217,
+      "title": "Emprego Temporário"
+    },
+    {
+      "id": 2218,
+      "title": "Não Fuja da Realidade"
+    },
+    {
+      "id": 2219,
+      "title": "Tesouro do Anão"
+    },
+    {
+      "id": 2220,
+      "title": "Memorial dos Orcs",
+      "redirect": true,
+      "target": 7891
+    },
+    {
+      "id": 2221,
+      "title": "Loira do Banheiro"
+    },
+    {
+      "id": 2222,
+      "title": "Doce de Guaraná"
+    },
+    {
+      "id": 2223,
+      "title": "Vitória-Régia"
+    },
+    {
+      "id": 2224,
+      "title": "Ache o Cachorrinho"
+    },
+    {
+      "id": 2225,
+      "title": "Captura de Anêmonas"
+    },
+    {
+      "id": 2226,
+      "title": "Canto da Iara"
+    },
+    {
+      "id": 2227,
+      "title": "Serviço Felino"
+    },
+    {
+      "id": 2228,
+      "title": "Anel do Rei Sábio"
+    },
+    {
+      "id": 2229,
+      "title": "O Mensageiro"
+    },
+    {
+      "id": 2230,
+      "title": "Guardiã de Yggdrasil"
+    },
+    {
+      "id": 2231,
+      "title": "Pedido de Lin"
+    },
+    {
+      "id": 2232,
+      "title": "Coletando Ovos de Draco",
+      "redirect": true
+    },
+    {
+      "id": 2233,
+      "title": "Artesão Esplêndido",
+      "redirect": true
+    },
+    {
+      "id": 2234,
+      "title": "Perfume de Álfheim",
+      "redirect": true
+    },
+    {
+      "id": 2235,
+      "title": "A Pesquisa Continua",
+      "redirect": true
+    },
+    {
+      "id": 2236,
+      "title": "Mineral Misterioso",
+      "redirect": true
+    },
+    {
+      "id": 2237,
+      "title": "Investigação na Tribo",
+      "redirect": true
+    },
+    {
+      "id": 2238,
+      "title": "Prova de Bravura"
+    },
+    {
+      "id": 2239,
+      "title": "Ninho de Nidhogg"
+    },
+    {
+      "id": 2240,
+      "title": "Tribo dos Jaty"
+    },
+    {
+      "id": 2241,
+      "title": "Ajude o Velhote"
+    },
+    {
+      "id": 2242,
+      "title": "Arma Tradicional"
+    },
+    {
+      "id": 2243,
+      "title": "Para o Novo Mundo"
+    },
+    {
+      "id": 2244,
+      "title": "Visita do Manuk"
+    },
+    {
+      "id": 2245,
+      "title": "A Ordem Secreta de Doha"
+    },
+    {
+      "id": 2246,
+      "title": "Pedido de Frede"
+    },
+    {
+      "id": 2247,
+      "title": "Relíquias Desconhecidas"
+    },
+    {
+      "id": 2248,
+      "title": "Chamado de Cheshire"
+    },
+    {
+      "id": 2249,
+      "title": "Departamento de Exploradores"
+    },
+    {
+      "id": 2250,
+      "title": "Relatório de Theore"
+    },
+    {
+      "id": 2251,
+      "title": "Guardiã Perdida"
+    },
+    {
+      "id": 2252,
+      "title": "Lope e Euridi"
+    },
+    {
+      "id": 2253,
+      "title": "Pesquisador de Mora"
+    },
+    {
+      "id": 2254,
+      "title": "Aventuras na Vila"
+    },
+    {
+      "id": 2255,
+      "title": "Novo Dia de Cheshire"
+    },
+    {
+      "id": 2256,
+      "title": "Labirinto da Neblina"
+    },
+    {
+      "id": 2257,
+      "title": "Reunião Regular dos Gatos"
+    },
+    {
+      "id": 2258,
+      "title": "Coleta de Frutas",
+      "redirect": true
+    },
+    {
+      "id": 2259,
+      "title": "Reparando a Rachadura",
+      "redirect": true
+    },
+    {
+      "id": 2260,
+      "title": "Doce Estelar",
+      "redirect": true
+    },
+    {
+      "id": 2261,
+      "title": "Brincando com Gatinhos"
+    },
+    {
+      "id": 2262,
+      "title": "Máquina Barulhenta"
+    },
+    {
+      "id": 2263,
+      "title": "Corrida Duruduru"
+    },
+    {
+      "id": 2264,
+      "title": "Ache os Biscoitos"
+    },
+    {
+      "id": 2265,
+      "title": "Chef Nyas",
+      "redirect": true
+    },
+    {
+      "id": 2266,
+      "title": "Gatos em Perigo"
+    },
+    {
+      "id": 2267,
+      "title": "Humor dos Jogadores"
+    },
+    {
+      "id": 2268,
+      "title": "Caverna do Polvo"
+    },
+    {
+      "id": 2269,
+      "title": "Esgotos de Malangdo"
+    },
+    {
+      "id": 2270,
+      "title": "Rumores Sérios"
+    },
+    {
+      "id": 2271,
+      "title": "Laboratório de Wolfchev"
+    },
+    {
+      "id": 2272,
+      "title": "Vila Cautelosa"
+    },
+    {
+      "id": 2273,
+      "title": "O Velho e o Caldeirão",
+      "redirect": true
+    },
+    {
+      "id": 2274,
+      "title": "Jejeling e Jejellopy",
+      "redirect": true
+    },
+    {
+      "id": 2275,
+      "title": "Lâmina de Prata",
+      "redirect": true
+    },
+    {
+      "id": 2276,
+      "title": "Proteção Espiritual",
+      "redirect": true
+    },
+    {
+      "id": 2277,
+      "title": "Fantasma no Barco",
+      "redirect": true
+    },
+    {
+      "id": 2278,
+      "title": "Livre-se dos Jejelings",
+      "redirect": true
+    },
+    {
+      "id": 2279,
+      "title": "Olho por Olho",
+      "redirect": true
+    },
+    {
+      "id": 2280,
+      "title": "Filha de Maries",
+      "redirect": true
+    },
+    {
+      "id": 2281,
+      "title": "Ossos Purificados",
+      "redirect": true
+    },
+    {
+      "id": 2282,
+      "title": "Enfermeira em Porto Malaya"
+    },
+    {
+      "id": 2283,
+      "title": "Segredos na Floresta"
+    },
+    {
+      "id": 2284,
+      "title": "Livre-se de Bakonawa"
+    },
+    {
+      "id": 2285,
+      "title": "Rumor, Tempo e Lenda"
+    },
+    {
+      "id": 2286,
+      "title": "Festival de Pintados"
+    },
+    {
+      "id": 2287,
+      "title": "Hospital Abandonado"
+    },
+    {
+      "id": 2288,
+      "title": "Caverna de Buwaya"
+    },
+    {
+      "id": 2289,
+      "title": "Lago de Bakonawa"
+    },
+    {
+      "id": 2290,
+      "title": "Gato Suspeito"
+    },
+    {
+      "id": 2291,
+      "title": "Garoto Sonhador"
+    },
+    {
+      "id": 2292,
+      "title": "Aventuras em Eclage"
+    },
+    {
+      "id": 2293,
+      "title": "Fadas Travessas"
+    },
+    {
+      "id": 2294,
+      "title": "Rumores do Rei"
+    },
+    {
+      "id": 2295,
+      "title": "Pesquisador Avant"
+    },
+    {
+      "id": 2296,
+      "title": "Yai na Floresta",
+      "redirect": true
+    },
+    {
+      "id": 2297,
+      "title": "Entrega Esplêndida",
+      "redirect": true
+    },
+    {
+      "id": 2298,
+      "title": "Baderneiros Florais",
+      "redirect": true
+    },
+    {
+      "id": 2299,
+      "title": "Prisioneiro Suspeito"
+    },
+    {
+      "id": 2300,
+      "title": "Preocupações de Fada"
+    },
+    {
+      "id": 2301,
+      "title": "Memórias do Professor Fabre"
+    },
+    {
+      "id": 2302,
+      "title": "Roubo Misterioso"
+    },
+    {
+      "id": 2303,
+      "title": "Instrutor de Treino"
+    },
+    {
+      "id": 2304,
+      "title": "Caça no Calabouço"
+    },
+    {
+      "id": 2305,
+      "title": "Ocupe o Feudo"
+    },
+    {
+      "id": 2306,
+      "title": "Fábrica do Terror"
+    },
+    {
+      "id": 2307,
+      "title": "Reconstruindo Morroc"
+    },
+    {
+      "id": 2308,
+      "title": "Viagem Dimensional"
+    },
+    {
+      "id": 2309,
+      "title": "Coleta de Bradium"
+    },
+    {
+      "id": 2310,
+      "title": "Eliminando Riscos"
+    },
+    {
+      "id": 2311,
+      "title": "Adoradores do Infortúnio"
+    },
+    {
+      "id": 2312,
+      "title": "Pesadelo Musical",
+      "redirect": true,
+      "target": 9355
+    },
+    {
+      "id": 2313,
+      "title": "Ilha Bios"
+    },
+    {
+      "id": 2314,
+      "title": "Caverna de Mors"
+    },
+    {
+      "id": 2315,
+      "title": "Templo do Demônio Rei"
+    },
+    {
+      "id": 2316,
+      "title": "Mudança de Classe: Superaprendizes"
+    },
+    {
+      "id": 2317,
+      "title": "Mudança de Classe: Superaprendizes Ex",
+      "redirect": true,
+      "target": 2316
+    },
+    {
+      "id": 2318,
+      "title": "Novas habilidades: Espadachins e evoluções"
+    },
+    {
+      "id": 2320,
+      "title": "Novas habilidades: Arqueiros e evoluções"
+    },
+    {
+      "id": 2321,
+      "title": "Novas habilidades: Mercadores e evoluções"
+    },
+    {
+      "id": 2322,
+      "title": "Novas habilidades: Gatunos e evoluções"
+    },
+    {
+      "id": 2323,
+      "title": "Novas habilidades: Noviços e evoluções"
+    },
+    {
+      "id": 2324,
+      "title": "Mudança de Classe: Justiceiros"
+    },
+    {
+      "id": 2325,
+      "title": "Mudança de Classe: Ninjas"
+    },
+    {
+      "id": 2326,
+      "title": "Mudança de Classe: Cavaleiros"
+    },
+    {
+      "id": 2327,
+      "title": "Mudança de Classe: Templários"
+    },
+    {
+      "id": 2328,
+      "title": "Mudança de Classe: Bruxos"
+    },
+    {
+      "id": 2329,
+      "title": "Mudança de Classe: Sábios"
+    },
+    {
+      "id": 2330,
+      "title": "Mudança de Classe: Caçadores"
+    },
+    {
+      "id": 2331,
+      "title": "Mudança de Classe: Bardos"
+    },
+    {
+      "id": 2332,
+      "title": "Mudança de Classe: Odaliscas"
+    },
+    {
+      "id": 2333,
+      "title": "Mudança de Classe: Ferreiros"
+    },
+    {
+      "id": 2334,
+      "title": "Mudança de Classe: Alquimistas"
+    },
+    {
+      "id": 2335,
+      "title": "Mudança de Classe: Mercenários"
+    },
+    {
+      "id": 2336,
+      "title": "Mudança de Classe: Arruaceiros"
+    },
+    {
+      "id": 2337,
+      "title": "Mudança de Classe: Sacerdotes"
+    },
+    {
+      "id": 2338,
+      "title": "Mudança de Classe: Monges"
+    },
+    {
+      "id": 2339,
+      "title": "Mudança de Classe: Espiritualistas"
+    },
+    {
+      "id": 2340,
+      "title": "Mudança de Classe: Mestres Taekwons"
+    },
+    {
+      "id": 2341,
+      "title": "Mudança de Classe: Cavaleiros Rúnicos"
+    },
+    {
+      "id": 2342,
+      "title": "Mudança de Classe: Guardiões Reais"
+    },
+    {
+      "id": 2343,
+      "title": "Mudança de Classe: Arcanos"
+    },
+    {
+      "id": 2344,
+      "title": "Mudança de Classe: Feiticeiros"
+    },
+    {
+      "id": 2345,
+      "title": "Mudança de Classe: Sentinelas"
+    },
+    {
+      "id": 2346,
+      "title": "Mudança de Classe: Trovadores"
+    },
+    {
+      "id": 2347,
+      "title": "Mudança de Classe: Musas"
+    },
+    {
+      "id": 2348,
+      "title": "Mudança de Classe: Mecânicos"
+    },
+    {
+      "id": 2349,
+      "title": "Mudança de Classe: Bioquímicos"
+    },
+    {
+      "id": 2350,
+      "title": "Mudança de Classe: Sicários"
+    },
+    {
+      "id": 2351,
+      "title": "Mudança de Classe: Renegados"
+    },
+    {
+      "id": 2352,
+      "title": "Mudança de Classe: Arcebispos"
+    },
+    {
+      "id": 2353,
+      "title": "Mudança de Classe: Shuras"
+    },
+    {
+      "id": 2354,
+      "title": "Mudança de Classe: Kagerou e Oboro"
+    },
+    {
+      "id": 2355,
+      "title": "Equipamentos Ninja"
+    },
+    {
+      "id": 2356,
+      "title": "Novas habilidades: Magos e evoluções"
+    },
+    {
+      "id": 2357,
+      "title": "Criação de Armas de Fogo"
+    },
+    {
+      "id": 2358,
+      "title": "Mestres do Éden",
+      "redirect": true,
+      "target": 9136
+    },
+    {
+      "id": 2359,
+      "title": "Instrutor do Éden",
+      "redirect": true,
+      "target": 9136
+    },
+    {
+      "id": 2361,
+      "title": "Rastrear o Alvo"
+    },
+    {
+      "id": 2362,
+      "title": "PvM",
+      "redirect": true
+    },
+    {
+      "id": 2363,
+      "title": "Conjuração fixa",
+      "redirect": true
+    },
+    {
+      "id": 2364,
+      "title": "Medo",
+      "redirect": true
+    },
+    {
+      "id": 2428,
+      "title": "Espírito dos Artistas"
+    },
+    {
+      "id": 2484,
+      "title": "Raça",
+      "redirect": true
+    },
+    {
+      "id": 2494,
+      "title": "Conjuntos de Equipamentos",
+      "redirect": true
+    },
+    {
+      "id": 2495,
+      "title": "Lista de Cartas",
+      "redirect": true
+    },
+    {
+      "id": 2496,
+      "title": "Combos de Cartas",
+      "redirect": true
+    },
+    {
+      "id": 2497,
+      "title": "Separação de Cartas",
+      "redirect": true,
+      "target": 102
+    },
+    {
+      "id": 2499,
+      "title": "Armas",
+      "redirect": true
+    },
+    {
+      "id": 2501,
+      "title": "Sedução",
+      "redirect": true
+    },
+    {
+      "id": 2502,
+      "title": "Anel dos Nibelungos"
+    },
+    {
+      "id": 2566,
+      "title": "Arma",
+      "redirect": true
+    },
+    {
+      "id": 2567,
+      "title": "Armazém",
+      "redirect": true,
+      "target": 68
+    },
+    {
+      "id": 2568,
+      "title": "Habilidades Básicas"
+    },
+    {
+      "id": 2569,
+      "title": "Primeiros Socorros"
+    },
+    {
+      "id": 2570,
+      "title": "Fingir de Morto"
+    },
+    {
+      "id": 2575,
+      "title": "Instância",
+      "redirect": true,
+      "target": 89
+    },
+    {
+      "id": 2576,
+      "title": "Bardo",
+      "redirect": true,
+      "target": 1764
+    },
+    {
+      "id": 2577,
+      "title": "Odalisca",
+      "redirect": true,
+      "target": 1765
+    },
+    {
+      "id": 2578,
+      "title": "Sicário",
+      "redirect": true,
+      "target": 1755
+    },
+    {
+      "id": 2579,
+      "title": "Renegado",
+      "redirect": true,
+      "target": 1756
+    },
+    {
+      "id": 2580,
+      "title": "Trovador",
+      "redirect": true,
+      "target": 1763
+    },
+    {
+      "id": 2581,
+      "title": "Noviço",
+      "redirect": true,
+      "target": 1775
+    },
+    {
+      "id": 2582,
+      "title": "Taekwon",
+      "redirect": true,
+      "target": 1789
+    },
+    {
+      "id": 2583,
+      "title": "Musa",
+      "redirect": true,
+      "target": 1766
+    },
+    {
+      "id": 2584,
+      "title": "Bioquímico",
+      "redirect": true,
+      "target": 1786
+    },
+    {
+      "id": 2585,
+      "title": "Aprendiz",
+      "redirect": true,
+      "target": 1794
+    },
+    {
+      "id": 2586,
+      "title": "Alquimista",
+      "redirect": true,
+      "target": 1778
+    },
+    {
+      "id": 2587,
+      "title": "Mago",
+      "redirect": true,
+      "target": 1767
+    },
+    {
+      "id": 2588,
+      "title": "Mecânico",
+      "redirect": true,
+      "target": 1784
+    },
+    {
+      "id": 2589,
+      "title": "Habilidade",
+      "redirect": true,
+      "target": 67
+    },
+    {
+      "id": 2590,
+      "title": "Feiticeiro",
+      "redirect": true,
+      "target": 1773
+    },
+    {
+      "id": 2591,
+      "title": "Templário",
+      "redirect": true,
+      "target": 1745
+    },
+    {
+      "id": 2592,
+      "title": "Ninja",
+      "redirect": true,
+      "target": 1791
+    },
+    {
+      "id": 2593,
+      "title": "Sacerdote",
+      "redirect": true,
+      "target": 1777
+    },
+    {
+      "id": 2594,
+      "title": "Gatuno",
+      "redirect": true,
+      "target": 1749
+    },
+    {
+      "id": 2595,
+      "title": "Superaprendiz",
+      "redirect": true,
+      "target": 1795
+    },
+    {
+      "id": 2596,
+      "title": "Cavaleiro",
+      "redirect": true,
+      "target": 1744
+    },
+    {
+      "id": 2597,
+      "title": "Espadachim",
+      "redirect": true,
+      "target": 1743
+    },
+    {
+      "id": 2598,
+      "title": "Mercador",
+      "redirect": true,
+      "target": 1774
+    },
+    {
+      "id": 2599,
+      "title": "Sentinela",
+      "redirect": true,
+      "target": 1762
+    },
+    {
+      "id": 2600,
+      "title": "Guardião Real",
+      "redirect": true,
+      "target": 1748
+    },
+    {
+      "id": 2601,
+      "title": "Monge",
+      "redirect": true,
+      "target": 1779
+    },
+    {
+      "id": 2602,
+      "title": "Bruxo",
+      "redirect": true,
+      "target": 1768
+    },
+    {
+      "id": 2603,
+      "title": "Espiritualista",
+      "redirect": true,
+      "target": 1793
+    },
+    {
+      "id": 2604,
+      "title": "Sábio",
+      "redirect": true,
+      "target": 1771
+    },
+    {
+      "id": 2605,
+      "title": "Ferreiro",
+      "redirect": true,
+      "target": 1776
+    },
+    {
+      "id": 2606,
+      "title": "Arqueiro",
+      "redirect": true,
+      "target": 1757
+    },
+    {
+      "id": 2607,
+      "title": "Arcano",
+      "redirect": true,
+      "target": 1770
+    },
+    {
+      "id": 2608,
+      "title": "Justiceiro",
+      "redirect": true,
+      "target": 1790
+    },
+    {
+      "id": 2609,
+      "title": "Mercenário",
+      "redirect": true,
+      "target": 1750
+    },
+    {
+      "id": 2610,
+      "title": "Desordeiro",
+      "redirect": true,
+      "target": 1754
+    },
+    {
+      "id": 2611,
+      "title": "Menestrel",
+      "redirect": true,
+      "target": 1760
+    },
+    {
+      "id": 2612,
+      "title": "Mestre Taekwon",
+      "redirect": true,
+      "target": 1792
+    },
+    {
+      "id": 2613,
+      "title": "Criador",
+      "redirect": true,
+      "target": 1782
+    },
+    {
+      "id": 2614,
+      "title": "Cigana",
+      "redirect": true,
+      "target": 1761
+    },
+    {
+      "id": 2615,
+      "title": "Professor",
+      "redirect": true,
+      "target": 1772
+    },
+    {
+      "id": 2616,
+      "title": "Arquimago",
+      "redirect": true,
+      "target": 1769
+    },
+    {
+      "id": 2617,
+      "title": "Arcebispo",
+      "redirect": true,
+      "target": 1785
+    },
+    {
+      "id": 2618,
+      "title": "Mestre",
+      "redirect": true,
+      "target": 1783
+    },
+    {
+      "id": 2619,
+      "title": "Slot"
+    },
+    {
+      "id": 2658,
+      "title": "Episódio",
+      "redirect": true,
+      "target": 61
+    },
+    {
+      "id": 2668,
+      "title": "Rapidez com Arma",
+      "redirect": true
+    },
+    {
+      "id": 2669,
+      "title": "Alucinação",
+      "redirect": true
+    },
+    {
+      "id": 2670,
+      "title": "Amolecer",
+      "redirect": true
+    },
+    {
+      "id": 2671,
+      "title": "Bendição",
+      "redirect": true
+    },
+    {
+      "id": 2672,
+      "title": "Cura Mental",
+      "redirect": true
+    },
+    {
+      "id": 2673,
+      "title": "Recompor",
+      "redirect": true
+    },
+    {
+      "id": 2674,
+      "title": "Restabelecer",
+      "redirect": true
+    },
+    {
+      "id": 2675,
+      "title": "Compressa",
+      "redirect": true
+    },
+    {
+      "id": 2676,
+      "title": "Bode Expiatório",
+      "redirect": true
+    },
+    {
+      "id": 2677,
+      "title": "Impacto",
+      "redirect": true
+    },
+    {
+      "id": 2678,
+      "title": "Refino",
+      "redirect": true,
+      "target": 103
+    },
+    {
+      "id": 2682,
+      "title": "Kafra",
+      "redirect": true,
+      "target": 68
+    },
+    {
+      "id": 2692,
+      "title": "Experiência de Base",
+      "redirect": true
+    },
+    {
+      "id": 2693,
+      "title": "Experiência de Classe",
+      "redirect": true
+    },
+    {
+      "id": 2697,
+      "title": "Sono profundo",
+      "redirect": true
+    },
+    {
+      "id": 2701,
+      "title": "BGM",
+      "redirect": true
+    },
+    {
+      "id": 2705,
+      "title": "Chamado do Guardião"
+    },
+    {
+      "id": 2712,
+      "title": "Mãe, Pai, amo vocês!",
+      "redirect": true
+    },
+    {
+      "id": 2713,
+      "title": "Amor Eterno",
+      "redirect": true
+    },
+    {
+      "id": 2714,
+      "title": "Amor Verdadeiro",
+      "redirect": true
+    },
+    {
+      "id": 2715,
+      "title": "Saudades de Você",
+      "redirect": true
+    },
+    {
+      "id": 2716,
+      "title": "Mãe, Pai, cadê vocês?",
+      "redirect": true
+    },
+    {
+      "id": 2717,
+      "title": "Vem cá, filhote",
+      "redirect": true
+    },
+    {
+      "id": 2733,
+      "title": "Encantamentos",
+      "redirect": true,
+      "target": 108
+    },
+    {
+      "id": 2739,
+      "title": "Transclasse",
+      "redirect": true,
+      "target": 2146
+    },
+    {
+      "id": 2758,
+      "title": "Clãs",
+      "redirect": true,
+      "target": 97
+    },
+    {
+      "id": 2766,
+      "title": "Broadcast",
+      "redirect": true
+    },
+    {
+      "id": 2793,
+      "title": "Homunculus S",
+      "redirect": true,
+      "target": 70
+    },
+    {
+      "id": 2802,
+      "title": "GdE",
+      "redirect": true,
+      "target": 96
+    },
+    {
+      "id": 2804,
+      "title": "Quest",
+      "redirect": true,
+      "target": 87
+    },
+    {
+      "id": 2805,
+      "title": "KvM",
+      "redirect": true,
+      "target": 99
+    },
+    {
+      "id": 2806,
+      "title": "Reserva",
+      "redirect": true
+    },
+    {
+      "id": 2807,
+      "title": "Carta",
+      "redirect": true,
+      "target": 102
+    },
+    {
+      "id": 2808,
+      "title": "Munições",
+      "redirect": true
+    },
+    {
+      "id": 2809,
+      "title": "Schwartzwald",
+      "redirect": true
+    },
+    {
+      "id": 2810,
+      "title": "Arunafeltz",
+      "redirect": true
+    },
+    {
+      "id": 2811,
+      "title": "Armadura",
+      "redirect": true
+    },
+    {
+      "id": 2812,
+      "title": "Item",
+      "redirect": true,
+      "target": 72
+    },
+    {
+      "id": 2813,
+      "title": "Mestre-Ferreiro",
+      "redirect": true,
+      "target": 1780
+    },
+    {
+      "id": 2814,
+      "title": "Reino de Rune-Midgard",
+      "redirect": true
+    },
+    {
+      "id": 2815,
+      "title": "República de Schwartzwald",
+      "redirect": true
+    },
+    {
+      "id": 2816,
+      "title": "Sacro-Império de Arunafeltz",
+      "redirect": true
+    },
+    {
+      "id": 2817,
+      "title": "Aeroplano",
+      "redirect": true,
+      "target": 68
+    },
+    {
+      "id": 2818,
+      "title": "Rune-Midgard",
+      "redirect": true
+    },
+    {
+      "id": 2819,
+      "title": "Arqueiras",
+      "redirect": true,
+      "target": 1757
+    },
+    {
+      "id": 2820,
+      "title": "Encanto",
+      "redirect": true,
+      "target": 108
+    },
+    {
+      "id": 2821,
+      "title": "Experiência de base",
+      "redirect": true
+    },
+    {
+      "id": 2822,
+      "title": "Spot",
+      "redirect": true
+    },
+    {
+      "id": 2823,
+      "title": "Paladino",
+      "redirect": true,
+      "target": 1753
+    },
+    {
+      "id": 2824,
+      "title": "Tamanhos",
+      "redirect": true
+    },
+    {
+      "id": 2825,
+      "title": "Arqueira T.",
+      "redirect": true,
+      "target": 1757
+    },
+    {
+      "id": 2826,
+      "title": "Lorde",
+      "redirect": true,
+      "target": 1746
+    },
+    {
+      "id": 2827,
+      "title": "Drops",
+      "redirect": true
+    },
+    {
+      "id": 2828,
+      "title": "Arqueira",
+      "redirect": true,
+      "target": 1757
+    },
+    {
+      "id": 2829,
+      "title": "Estalagem",
+      "redirect": true,
+      "target": 68
+    },
+    {
+      "id": 2830,
+      "title": "Atirador de Elite",
+      "redirect": true,
+      "target": 1759
+    },
+    {
+      "id": 2831,
+      "title": "Armaduras",
+      "redirect": true
+    },
+    {
+      "id": 2832,
+      "title": "Munição",
+      "redirect": true
+    },
+    {
+      "id": 2833,
+      "title": "Propriedades",
+      "redirect": true
+    },
+    {
+      "id": 2834,
+      "title": "Bichinho de Estimação",
+      "redirect": true,
+      "target": 82
+    },
+    {
+      "id": 2835,
+      "title": "Bichos de Estimação",
+      "redirect": true,
+      "target": 82
+    },
+    {
+      "id": 2836,
+      "title": "Experiência de classe",
+      "redirect": true
+    },
+    {
+      "id": 2837,
+      "title": "Ataque Mágico",
+      "redirect": true
+    },
+    {
+      "id": 2838,
+      "title": "Defesa Física",
+      "redirect": true
+    },
+    {
+      "id": 2839,
+      "title": "Diel",
+      "redirect": true,
+      "target": 135
+    },
+    {
+      "id": 2840,
+      "title": "Agni",
+      "redirect": true,
+      "target": 520
+    },
+    {
+      "id": 2841,
+      "title": "Noviço T.",
+      "redirect": true,
+      "target": 1775
+    },
+    {
+      "id": 2842,
+      "title": "Varuna",
+      "redirect": true,
+      "target": 522
+    },
+    {
+      "id": 2843,
+      "title": "Chandra",
+      "redirect": true,
+      "target": 521
+    },
+    {
+      "id": 2844,
+      "title": "Bicho de Estimação",
+      "redirect": true,
+      "target": 82
+    },
+    {
+      "id": 2845,
+      "title": "Algoz",
+      "redirect": true,
+      "target": 1752
+    },
+    {
+      "id": 2846,
+      "title": "Mago T.",
+      "redirect": true,
+      "target": 1767
+    },
+    {
+      "id": 2847,
+      "title": "Cavaleiro Rúnico",
+      "redirect": true,
+      "target": 1747
+    },
+    {
+      "id": 2848,
+      "title": "Espadachim T.",
+      "redirect": true,
+      "target": 1743
+    },
+    {
+      "id": 2849,
+      "title": "Arqueiro T.",
+      "redirect": true,
+      "target": 1757
+    },
+    {
+      "id": 2850,
+      "title": "Tinturas",
+      "redirect": true,
+      "target": 2135
+    },
+    {
+      "id": 2851,
+      "title": "Mercador T.",
+      "redirect": true,
+      "target": 1774
+    },
+    {
+      "id": 2852,
+      "title": "Gatuno T.",
+      "redirect": true,
+      "target": 1749
+    },
+    {
+      "id": 2853,
+      "title": "Grupos",
+      "redirect": true,
+      "target": 98
+    },
+    {
+      "id": 2854,
+      "title": "Vayu",
+      "redirect": true,
+      "target": 523
+    },
+    {
+      "id": 2855,
+      "title": "Classes Transcendentais",
+      "redirect": true,
+      "target": 64
+    },
+    {
+      "id": 2856,
+      "title": "Guerras do Emperium",
+      "redirect": true,
+      "target": 96
+    },
+    {
+      "id": 2857,
+      "title": "Caçador",
+      "redirect": true,
+      "target": 1758
+    },
+    {
+      "id": 2858,
+      "title": "Shura",
+      "redirect": true,
+      "target": 1788
+    },
+    {
+      "id": 2859,
+      "title": "Ataques mágicos",
+      "redirect": true
+    },
+    {
+      "id": 2860,
+      "title": "Arruaceiro",
+      "redirect": true,
+      "target": 1751
+    },
+    {
+      "id": 2861,
+      "title": "Flecha",
+      "redirect": true
+    },
+    {
+      "id": 2870,
+      "title": "Leitura de Livros",
+      "redirect": true
+    },
+    {
+      "id": 2873,
+      "title": "Ícones",
+      "redirect": true
+    },
+    {
+      "id": 2874,
+      "title": "Níveis de classe",
+      "redirect": true,
+      "target": 65
+    },
+    {
+      "id": 2875,
+      "title": "Ícone",
+      "redirect": true
+    },
+    {
+      "id": 2876,
+      "title": "Críticos",
+      "redirect": true
+    },
+    {
+      "id": 2877,
+      "title": "Flechas",
+      "redirect": true
+    },
+    {
+      "id": 2878,
+      "title": "Conjuração fixo",
+      "redirect": true
+    },
+    {
+      "id": 2879,
+      "title": "Movimento",
+      "redirect": true
+    },
+    {
+      "id": 2880,
+      "title": "Ícones de Status",
+      "redirect": true
+    },
+    {
+      "id": 2881,
+      "title": "Escudo",
+      "redirect": true
+    },
+    {
+      "id": 2882,
+      "title": "Confusão",
+      "redirect": true
+    },
+    {
+      "id": 2883,
+      "title": "Acessório",
+      "redirect": true
+    },
+    {
+      "id": 2884,
+      "title": "Capa",
+      "redirect": true
+    },
+    {
+      "id": 2885,
+      "title": "Calçado",
+      "redirect": true
+    },
+    {
+      "id": 2886,
+      "title": "Projétil",
+      "redirect": true
+    },
+    {
+      "id": 2887,
+      "title": "Kunai",
+      "redirect": true
+    },
+    {
+      "id": 2888,
+      "title": "Shuriken",
+      "redirect": true
+    },
+    {
+      "id": 2889,
+      "title": "Manuk",
+      "redirect": true,
+      "target": 134
+    },
+    {
+      "id": 2970,
+      "title": "Equipamento para Cabeça",
+      "redirect": true
+    },
+    {
+      "id": 2971,
+      "title": "Acessórios",
+      "redirect": true
+    },
+    {
+      "id": 2972,
+      "title": "Capas",
+      "redirect": true
+    },
+    {
+      "id": 2973,
+      "title": "Brutos",
+      "redirect": true
+    },
+    {
+      "id": 2974,
+      "title": "Slots",
+      "redirect": true,
+      "target": 2619
+    },
+    {
+      "id": 2975,
+      "title": "Humanoides",
+      "redirect": true
+    },
+    {
+      "id": 2976,
+      "title": "Batalha Campal",
+      "redirect": true,
+      "target": 99
+    },
+    {
+      "id": 2977,
+      "title": "Calçados",
+      "redirect": true
+    },
+    {
+      "id": 2978,
+      "title": "Sumo Sacerdote",
+      "redirect": true,
+      "target": 1781
+    },
+    {
+      "id": 2979,
+      "title": "Mudança de Classe: Oboro",
+      "redirect": true,
+      "target": 2354
+    },
+    {
+      "id": 2980,
+      "title": "Insetos",
+      "redirect": true
+    },
+    {
+      "id": 3010,
+      "title": "AI",
+      "redirect": true
+    },
+    {
+      "id": 3011,
+      "title": "Abadia de Santa Capitolina"
+    },
+    {
+      "id": 3012,
+      "title": "Roupas",
+      "redirect": true,
+      "target": 2154
+    },
+    {
+      "id": 3013,
+      "title": "Mudança de Classe: Kagerou",
+      "redirect": true,
+      "target": 2354
+    },
+    {
+      "id": 3016,
+      "title": "Anti Magia"
+    },
+    {
+      "id": 3017,
+      "title": "Conjuração Lenta"
+    },
+    {
+      "id": 3018,
+      "title": "Beijo do Vampiro"
+    },
+    {
+      "id": 3019,
+      "title": "Espírito dos Amaldiçoados"
+    },
+    {
+      "id": 3020,
+      "title": "Atordoamento Titânico"
+    },
+    {
+      "id": 3021,
+      "title": "Beijo do Inverno"
+    },
+    {
+      "id": 3022,
+      "title": "Olhar da Medusa"
+    },
+    {
+      "id": 3023,
+      "title": "Som do Silêncio"
+    },
+    {
+      "id": 3024,
+      "title": "Sussurro de Morfeu"
+    },
+    {
+      "id": 3025,
+      "title": "Toque de Insanidade"
+    },
+    {
+      "id": 3026,
+      "title": "Ataque Guiado"
+    },
+    {
+      "id": 3027,
+      "title": "Ataque Sombrio"
+    },
+    {
+      "id": 3032,
+      "title": "Corrente da Vida"
+    },
+    {
+      "id": 3036,
+      "title": "Drenar SP"
+    },
+    {
+      "id": 3038,
+      "title": "Ferimento Mortal"
+    },
+    {
+      "id": 3039,
+      "title": "Golpe Avassalador"
+    },
+    {
+      "id": 3042,
+      "title": "Julgamento Infernal"
+    },
+    {
+      "id": 3045,
+      "title": "Pele Rochosa"
+    },
+    {
+      "id": 3046,
+      "title": "Poder Infernal"
+    },
+    {
+      "id": 3057,
+      "title": "Terra Amaldiçoada"
+    },
+    {
+      "id": 3058,
+      "title": "Terremoto"
+    },
+    {
+      "id": 3059,
+      "title": "Terror Draconiano"
+    },
+    {
+      "id": 3069,
+      "title": "BRO Wiki",
+      "redirect": true,
+      "target": 1808
+    },
+    {
+      "id": 3070,
+      "title": "Novo Mundo",
+      "redirect": true,
+      "target": 84
+    },
+    {
+      "id": 3071,
+      "title": "Superaquecimento",
+      "redirect": true,
+      "target": 582
+    },
+    {
+      "id": 3072,
+      "title": "NPCs",
+      "redirect": true
+    },
+    {
+      "id": 3073,
+      "title": "Zenys",
+      "redirect": true
+    },
+    {
+      "id": 3074,
+      "title": "Zeny",
+      "redirect": true
+    },
+    {
+      "id": 3075,
+      "title": "Transformação Orc"
+    },
+    {
+      "id": 3299,
+      "title": "Combos de Carta",
+      "redirect": true
+    },
+    {
+      "id": 3310,
+      "title": "Envenenamento Mortal",
+      "redirect": true
+    },
+    {
+      "id": 3327,
+      "title": "Montarias",
+      "redirect": true,
+      "target": 270
+    },
+    {
+      "id": 3328,
+      "title": "Gravity",
+      "redirect": true,
+      "target": 58
+    },
+    {
+      "id": 3329,
+      "title": "Renovação",
+      "redirect": true,
+      "target": 61
+    },
+    {
+      "id": 3330,
+      "title": "Equipamentos para Cabeça",
+      "redirect": true
+    },
+    {
+      "id": 3331,
+      "title": "Autodestruição"
+    },
+    {
+      "id": 3332,
+      "title": "Ajuda",
+      "redirect": true,
+      "target": 1808
+    },
+    {
+      "id": 3468,
+      "title": "Troca de Cabelo",
+      "redirect": true,
+      "target": 2154
+    },
+    {
+      "id": 4420,
+      "title": "Decorar Carrinho"
+    },
+    {
+      "id": 4421,
+      "title": "Loja de Compras"
+    },
+    {
+      "id": 4724,
+      "title": "Enfeitar Carrinho",
+      "redirect": true,
+      "target": 4420
+    },
+    {
+      "id": 4873,
+      "title": "Transclasses",
+      "redirect": true,
+      "target": 64
+    },
+    {
+      "id": 4874,
+      "title": "Primeiros Passos"
+    },
+    {
+      "id": 4875,
+      "title": "Mudança de Classe: Espadachins"
+    },
+    {
+      "id": 4876,
+      "title": "Mudança de Classe: Magos"
+    },
+    {
+      "id": 4877,
+      "title": "Mudança de Classe: Arqueiros"
+    },
+    {
+      "id": 4878,
+      "title": "Mudança de Classe: Mercadores"
+    },
+    {
+      "id": 4879,
+      "title": "Mudança de Classe: Gatunos"
+    },
+    {
+      "id": 4880,
+      "title": "Mudança de Classe: Noviços"
+    },
+    {
+      "id": 4881,
+      "title": "Mudança de Classe: Taekwons"
+    },
+    {
+      "id": 4883,
+      "title": "Navegação"
+    },
+    {
+      "id": 4982,
+      "title": "Links"
+    },
+    {
+      "id": 5006,
+      "title": "Game Master"
+    },
+    {
+      "id": 5421,
+      "title": "Genjutsu: Assalto das Sombras",
+      "redirect": true,
+      "target": 812
+    },
+    {
+      "id": 5422,
+      "title": "Genjutsu: Chamado da Morte",
+      "redirect": true,
+      "target": 813
+    },
+    {
+      "id": 5423,
+      "title": "Genjutsu: Clone das Sombras",
+      "redirect": true,
+      "target": 814
+    },
+    {
+      "id": 5424,
+      "title": "Genjutsu: Substituição",
+      "redirect": true,
+      "target": 815
+    },
+    {
+      "id": 5514,
+      "title": "VIP",
+      "redirect": true
+    },
+    {
+      "id": 5682,
+      "title": "GM",
+      "redirect": true,
+      "target": 5006
+    },
+    {
+      "id": 5709,
+      "title": "Consertar Armas"
+    },
+    {
+      "id": 5754,
+      "title": "Pós-conjuração",
+      "redirect": true
+    },
+    {
+      "id": 6114,
+      "title": "RolePlay"
+    },
+    {
+      "id": 6183,
+      "title": "Emoticons",
+      "redirect": true
+    },
+    {
+      "id": 6200,
+      "title": "Antídoto"
+    },
+    {
+      "id": 6358,
+      "title": "Torneio de Magia"
+    },
+    {
+      "id": 6359,
+      "title": "Memórias de Sarah"
+    },
+    {
+      "id": 6360,
+      "title": "Covil de Vermes"
+    },
+    {
+      "id": 6361,
+      "title": "Torre do Demônio"
+    },
+    {
+      "id": 6362,
+      "title": "Palácio das Mágoas"
+    },
+    {
+      "id": 6363,
+      "title": "Pessoas Infelizes",
+      "redirect": true,
+      "target": 6360
+    },
+    {
+      "id": 6378,
+      "title": "Equipamentos Sombrios",
+      "redirect": true
+    },
+    {
+      "id": 6489,
+      "title": "Cientista Maluco"
+    },
+    {
+      "id": 6493,
+      "title": "Para Nifflheim"
+    },
+    {
+      "id": 6497,
+      "title": "Retorno de Rayan Moore"
+    },
+    {
+      "id": 6501,
+      "title": "Charleston em Crise",
+      "redirect": true,
+      "target": 9356
+    },
+    {
+      "id": 6502,
+      "title": "Laboratório Central"
+    },
+    {
+      "id": 6503,
+      "title": "Sala Final"
+    },
+    {
+      "id": 6504,
+      "title": "Verus"
+    },
+    {
+      "id": 6526,
+      "title": "Recrutamento de Escavadores",
+      "redirect": true,
+      "target": 9886
+    },
+    {
+      "id": 6528,
+      "title": "Aventuras em Verus"
+    },
+    {
+      "id": 6529,
+      "title": "Sobrevivendo no Abrigo"
+    },
+    {
+      "id": 6530,
+      "title": "Investigando o Passado"
+    },
+    {
+      "id": 6531,
+      "title": "Contador de Histórias"
+    },
+    {
+      "id": 6532,
+      "title": "Posto Policial"
+    },
+    {
+      "id": 6533,
+      "title": "Brigan Mensal"
+    },
+    {
+      "id": 6534,
+      "title": "Registro de Memórias"
+    },
+    {
+      "id": 6535,
+      "title": "Operação Sucata",
+      "redirect": true,
+      "target": 9906
+    },
+    {
+      "id": 6635,
+      "title": "Envenenamento mortal",
+      "redirect": true
+    },
+    {
+      "id": 6636,
+      "title": "Teste"
+    },
+    {
+      "id": 6665,
+      "title": "Ferimento Crítico",
+      "redirect": true,
+      "target": 6892
+    },
+    {
+      "id": 6677,
+      "title": "Investigar"
+    },
+    {
+      "id": 6688,
+      "title": "Chefe",
+      "redirect": true,
+      "target": 81
+    },
+    {
+      "id": 6696,
+      "title": "Sangria"
+    },
+    {
+      "id": 6697,
+      "title": "Reflexão Mágica"
+    },
+    {
+      "id": 6702,
+      "title": "Ataque Crítico"
+    },
+    {
+      "id": 6704,
+      "title": "O Tigre Sa-mhing",
+      "redirect": true,
+      "target": 2147
+    },
+    {
+      "id": 6707,
+      "title": "Dor Máxima"
+    },
+    {
+      "id": 6709,
+      "title": "Drenar Sangue"
+    },
+    {
+      "id": 6710,
+      "title": "Invocar Escravos"
+    },
+    {
+      "id": 6711,
+      "title": "Zumbificar"
+    },
+    {
+      "id": 6712,
+      "title": "Ataque Maldito"
+    },
+    {
+      "id": 6713,
+      "title": "Sopro Sombrio"
+    },
+    {
+      "id": 6714,
+      "title": "Aumentar AGI"
+    },
+    {
+      "id": 6715,
+      "title": "Drenar Mente"
+    },
+    {
+      "id": 6716,
+      "title": "Metamorfose"
+    },
+    {
+      "id": 6717,
+      "title": "Energizar"
+    },
+    {
+      "id": 6718,
+      "title": "Reviver"
+    },
+    {
+      "id": 6719,
+      "title": "Fugir"
+    },
+    {
+      "id": 6720,
+      "title": "Explodir"
+    },
+    {
+      "id": 6721,
+      "title": "Ataque Sonífero"
+    },
+    {
+      "id": 6722,
+      "title": "Fumar",
+      "redirect": true,
+      "target": 6764
+    },
+    {
+      "id": 6723,
+      "title": "Falar"
+    },
+    {
+      "id": 6724,
+      "title": "Ataque Atordoante"
+    },
+    {
+      "id": 6725,
+      "title": "Invencibilidade"
+    },
+    {
+      "id": 6726,
+      "title": "Vento Uivante"
+    },
+    {
+      "id": 6728,
+      "title": "Resguarda"
+    },
+    {
+      "id": 6730,
+      "title": "Ataque Silenciador"
+    },
+    {
+      "id": 6748,
+      "title": "Parar"
+    },
+    {
+      "id": 6749,
+      "title": "Suicídio"
+    },
+    {
+      "id": 6752,
+      "title": "Clãs Reais"
+    },
+    {
+      "id": 6761,
+      "title": "Clã Real",
+      "redirect": true,
+      "target": 6752
+    },
+    {
+      "id": 6764,
+      "title": "Fumando"
+    },
+    {
+      "id": 6765,
+      "title": "Cheffênia",
+      "redirect": true,
+      "target": 9327
+    },
+    {
+      "id": 6772,
+      "title": "Interface"
+    },
+    {
+      "id": 6784,
+      "title": "Espalhar Dano"
+    },
+    {
+      "id": 6789,
+      "title": "Visuais",
+      "redirect": true
+    },
+    {
+      "id": 6791,
+      "title": "Neblina de Veneno"
+    },
+    {
+      "id": 6792,
+      "title": "Campo de Teia"
+    },
+    {
+      "id": 6795,
+      "title": "Crux Magnum"
+    },
+    {
+      "id": 6804,
+      "title": "Insurgentes"
+    },
+    {
+      "id": 6808,
+      "title": "Mudança de Classe: Insurgentes"
+    },
+    {
+      "id": 6810,
+      "title": "Insurgente",
+      "redirect": true,
+      "target": 6804
+    },
+    {
+      "id": 6832,
+      "title": "Armadilha Aderente"
+    },
+    {
+      "id": 6833,
+      "title": "Arremessar Granada"
+    },
+    {
+      "id": 6834,
+      "title": "Calibre Letal"
+    },
+    {
+      "id": 6835,
+      "title": "Descarregar Tambor"
+    },
+    {
+      "id": 6836,
+      "title": "Disparo Labareda"
+    },
+    {
+      "id": 6837,
+      "title": "Espiral Perfurante"
+    },
+    {
+      "id": 6838,
+      "title": "Execução"
+    },
+    {
+      "id": 6839,
+      "title": "Explosão Antimatéria"
+    },
+    {
+      "id": 6840,
+      "title": "Expurgar"
+    },
+    {
+      "id": 6841,
+      "title": "Farta Fortuna"
+    },
+    {
+      "id": 6842,
+      "title": "Furor"
+    },
+    {
+      "id": 6843,
+      "title": "Ignição"
+    },
+    {
+      "id": 6844,
+      "title": "Lançar Míssil"
+    },
+    {
+      "id": 6845,
+      "title": "Marcar em Brasa"
+    },
+    {
+      "id": 6846,
+      "title": "Proteção de Platina"
+    },
+    {
+      "id": 6847,
+      "title": "Rajada Estilhaçante"
+    },
+    {
+      "id": 6848,
+      "title": "Reação Ilimitada"
+    },
+    {
+      "id": 6849,
+      "title": "Salto Etéreo"
+    },
+    {
+      "id": 6850,
+      "title": "Saque Rápido"
+    },
+    {
+      "id": 6851,
+      "title": "Tiro Neutralizante"
+    },
+    {
+      "id": 6892,
+      "title": "Ferida Mortal"
+    },
+    {
+      "id": 6908,
+      "title": "Evento de Refino",
+      "redirect": true
+    },
+    {
+      "id": 6935,
+      "title": "Precisão perfeita",
+      "redirect": true
+    },
+    {
+      "id": 6970,
+      "title": "RODEX"
+    },
+    {
+      "id": 6987,
+      "title": "Bônus Aleatórios"
+    },
+    {
+      "id": 6988,
+      "title": "Bônus Aleatório",
+      "redirect": true,
+      "target": 6987
+    },
+    {
+      "id": 6997,
+      "title": "Armazém do Clã"
+    },
+    {
+      "id": 7075,
+      "title": "Aventuras em Malaya"
+    },
+    {
+      "id": 7076,
+      "title": "Aventuras no Novo Mundo"
+    },
+    {
+      "id": 7154,
+      "title": "Chefes",
+      "redirect": true,
+      "target": 81
+    },
+    {
+      "id": 7211,
+      "title": "Visual",
+      "redirect": true
+    },
+    {
+      "id": 7224,
+      "title": "Conquistas"
+    },
+    {
+      "id": 7226,
+      "title": "Sussurro Sombrio"
+    },
+    {
+      "id": 7227,
+      "title": "Salão de Ymir"
+    },
+    {
+      "id": 7229,
+      "title": "Banquete Real"
+    },
+    {
+      "id": 7230,
+      "title": "Ritual de Coroação"
+    },
+    {
+      "id": 7231,
+      "title": "As Famílias Reais"
+    },
+    {
+      "id": 7232,
+      "title": "Emergência Culinária"
+    },
+    {
+      "id": 7233,
+      "title": "Patrulha Prisional"
+    },
+    {
+      "id": 7234,
+      "title": "Aventuras na Prisão"
+    },
+    {
+      "id": 7235,
+      "title": "Salvando Vidas"
+    },
+    {
+      "id": 7236,
+      "title": "Conflito Familiar"
+    },
+    {
+      "id": 7237,
+      "title": "Valor Sentimental"
+    },
+    {
+      "id": 7238,
+      "title": "Para Prontera"
+    },
+    {
+      "id": 7266,
+      "title": "Conquista",
+      "redirect": true,
+      "target": 7224
+    },
+    {
+      "id": 7267,
+      "title": "Humano",
+      "redirect": true
+    },
+    {
+      "id": 7268,
+      "title": "Doram",
+      "redirect": true
+    },
+    {
+      "id": 7304,
+      "title": "Aventuras na Cozinha"
+    },
+    {
+      "id": 7420,
+      "title": "Comando",
+      "redirect": true,
+      "target": 60
+    },
+    {
+      "id": 7422,
+      "title": "Mapas"
+    },
+    {
+      "id": 7423,
+      "title": "Mapa",
+      "redirect": true,
+      "target": 7422
+    },
+    {
+      "id": 7470,
+      "title": "Lasagna"
+    },
+    {
+      "id": 7519,
+      "title": "Instintos Básicos"
+    },
+    {
+      "id": 7520,
+      "title": "Mordida"
+    },
+    {
+      "id": 7521,
+      "title": "Gato-Mia"
+    },
+    {
+      "id": 7522,
+      "title": "Arranhar"
+    },
+    {
+      "id": 7523,
+      "title": "Pulo do Gato"
+    },
+    {
+      "id": 7524,
+      "title": "Quatro Patas"
+    },
+    {
+      "id": 7525,
+      "title": "Invocar"
+    },
+    {
+      "id": 7526,
+      "title": "Ampliar Alcance"
+    },
+    {
+      "id": 7528,
+      "title": "Chuva de Mariscos"
+    },
+    {
+      "id": 7529,
+      "title": "Dádiva do Atum"
+    },
+    {
+      "id": 7530,
+      "title": "Proteção da Orla"
+    },
+    {
+      "id": 7531,
+      "title": "Poder das Marés"
+    },
+    {
+      "id": 7532,
+      "title": "Lambida"
+    },
+    {
+      "id": 7533,
+      "title": "Banho de Lambidas"
+    },
+    {
+      "id": 7534,
+      "title": "Festa do Camarão"
+    },
+    {
+      "id": 7535,
+      "title": "Invocação das Marés"
+    },
+    {
+      "id": 7536,
+      "title": "Lança Gateira"
+    },
+    {
+      "id": 7537,
+      "title": "Hera Venenosa"
+    },
+    {
+      "id": 7538,
+      "title": "Meteoros de Nepeta"
+    },
+    {
+      "id": 7539,
+      "title": "Pulverizar"
+    },
+    {
+      "id": 7540,
+      "title": "Poder da Selva"
+    },
+    {
+      "id": 7541,
+      "title": "Despertar"
+    },
+    {
+      "id": 7542,
+      "title": "Balaio de Gato"
+    },
+    {
+      "id": 7543,
+      "title": "Mato de Gato"
+    },
+    {
+      "id": 7544,
+      "title": "Invocação da Selva"
+    },
+    {
+      "id": 7545,
+      "title": "Chilique de Picky"
+    },
+    {
+      "id": 7546,
+      "title": "Impulso de Arclouse"
+    },
+    {
+      "id": 7547,
+      "title": "Ferida de Tarou"
+    },
+    {
+      "id": 7549,
+      "title": "Poder da Fauna"
+    },
+    {
+      "id": 7550,
+      "title": "Riscar Fósforo"
+    },
+    {
+      "id": 7551,
+      "title": "Intimidar"
+    },
+    {
+      "id": 7552,
+      "title": "Ataque Selvagem"
+    },
+    {
+      "id": 7553,
+      "title": "Invocação da Fauna"
+    },
+    {
+      "id": 7631,
+      "title": "Invocadores"
+    },
+    {
+      "id": 7636,
+      "title": "Invocador",
+      "redirect": true,
+      "target": 7631
+    },
+    {
+      "id": 7637,
+      "title": "Invocadora",
+      "redirect": true,
+      "target": 7631
+    },
+    {
+      "id": 7640,
+      "title": "Buongiorno"
+    },
+    {
+      "id": 7641,
+      "title": "Clube dos Farfelle"
+    },
+    {
+      "id": 7642,
+      "title": "História Perdida"
+    },
+    {
+      "id": 7643,
+      "title": "Maldição do Barqueiro"
+    },
+    {
+      "id": 7644,
+      "title": "Mundo de Sabores"
+    },
+    {
+      "id": 7645,
+      "title": "Aventura Esquisita"
+    },
+    {
+      "id": 7646,
+      "title": "Ensinando a Trabalhar"
+    },
+    {
+      "id": 7647,
+      "title": "Aventuras em Lasagna"
+    },
+    {
+      "id": 7697,
+      "title": "Camarão Fresquinho"
+    },
+    {
+      "id": 7698,
+      "title": "Cometas Lunáticos"
+    },
+    {
+      "id": 7703,
+      "title": "Logue e Ganhe"
+    },
+    {
+      "id": 7716,
+      "title": "Chocomania"
+    },
+    {
+      "id": 7744,
+      "title": "Tutorial",
+      "redirect": true,
+      "target": 4874
+    },
+    {
+      "id": 7745,
+      "title": "Campo de Treinamento",
+      "redirect": true,
+      "target": 4874
+    },
+    {
+      "id": 7746,
+      "title": "Guia de Iniciante",
+      "redirect": true,
+      "target": 4874
+    },
+    {
+      "id": 7748,
+      "title": "Ferimento crítico",
+      "redirect": true
+    },
+    {
+      "id": 7774,
+      "title": "Grito Ameaçador"
+    },
+    {
+      "id": 7775,
+      "title": "Magia Malévola"
+    },
+    {
+      "id": 7776,
+      "title": "Flecha do Cupido"
+    },
+    {
+      "id": 7777,
+      "title": "Combustão"
+    },
+    {
+      "id": 7778,
+      "title": "Avalanche"
+    },
+    {
+      "id": 7779,
+      "title": "Grande Geada"
+    },
+    {
+      "id": 7780,
+      "title": "Lex Regio"
+    },
+    {
+      "id": 7781,
+      "title": "Crux Malignum"
+    },
+    {
+      "id": 7782,
+      "title": "Bênção Maldita"
+    },
+    {
+      "id": 7854,
+      "title": "Browiki",
+      "redirect": true,
+      "target": 1808
+    },
+    {
+      "id": 7864,
+      "title": "Aventuras em Malangdo"
+    },
+    {
+      "id": 7866,
+      "title": "Câmera",
+      "redirect": true
+    },
+    {
+      "id": 7867,
+      "title": "Zoom",
+      "redirect": true
+    },
+    {
+      "id": 7868,
+      "title": "Tela",
+      "redirect": true,
+      "target": 6772
+    },
+    {
+      "id": 7869,
+      "title": "Inventário",
+      "redirect": true,
+      "target": 72
+    },
+    {
+      "id": 7880,
+      "title": "Bônus aleatórios",
+      "redirect": true,
+      "target": 6987
+    },
+    {
+      "id": 7890,
+      "title": "Vila dos Porings"
+    },
+    {
+      "id": 7891,
+      "title": "Batalha dos Orcs"
+    },
+    {
+      "id": 7893,
+      "title": "Instituto do Aprendiz",
+      "redirect": true,
+      "target": 4874
+    },
+    {
+      "id": 7894,
+      "title": "Gestão de Lojas"
+    },
+    {
+      "id": 7895,
+      "title": "Lojinha de Rua"
+    },
+    {
+      "id": 8027,
+      "title": "Kafra dos Biscoitos",
+      "redirect": true
+    },
+    {
+      "id": 8071,
+      "title": "Conjuntos",
+      "redirect": true
+    },
+    {
+      "id": 8072,
+      "title": "Conjunto",
+      "redirect": true
+    },
+    {
+      "id": 8075,
+      "title": "Memórias de Sara",
+      "redirect": true,
+      "target": 6359
+    },
+    {
+      "id": 8076,
+      "title": "Halloween"
+    },
+    {
+      "id": 8106,
+      "title": "Roupa",
+      "redirect": true,
+      "target": 2154
+    },
+    {
+      "id": 8107,
+      "title": "Tumba da Honra"
+    },
+    {
+      "id": 8108,
+      "title": "Invasão ao Aeroplano"
+    },
+    {
+      "id": 8109,
+      "title": "Sarah vs Fenrir"
+    },
+    {
+      "id": 8110,
+      "title": "Sara vs Fenrir",
+      "redirect": true,
+      "target": 8109
+    },
+    {
+      "id": 8119,
+      "title": "Casamento",
+      "redirect": true,
+      "target": 71
+    },
+    {
+      "id": 8120,
+      "title": "Adoção",
+      "redirect": true,
+      "target": 71
+    },
+    {
+      "id": 8121,
+      "title": "Puxar"
+    },
+    {
+      "id": 8122,
+      "title": "Puxão",
+      "redirect": true,
+      "target": 8121
+    },
+    {
+      "id": 8123,
+      "title": "Divórcio",
+      "redirect": true
+    },
+    {
+      "id": 8128,
+      "title": "Felizes Para Sempre",
+      "redirect": true
+    },
+    {
+      "id": 8129,
+      "title": "Em Família",
+      "redirect": true
+    },
+    {
+      "id": 8130,
+      "title": "Animar",
+      "redirect": true
+    },
+    {
+      "id": 8165,
+      "title": "Festival das Flores de Neve",
+      "redirect": true,
+      "target": 9973
+    },
+    {
+      "id": 8166,
+      "title": "Mudar de Elemento"
+    },
+    {
+      "id": 8167,
+      "title": "Baforada"
+    },
+    {
+      "id": 8168,
+      "title": "Combinação"
+    },
+    {
+      "id": 8213,
+      "title": "Deslocar"
+    },
+    {
+      "id": 8214,
+      "title": "Perda Total"
+    },
+    {
+      "id": 8215,
+      "title": "Gravidade Gradual"
+    },
+    {
+      "id": 8216,
+      "title": "Conversão de Dano"
+    },
+    {
+      "id": 8217,
+      "title": "Imunidade Elemental"
+    },
+    {
+      "id": 8229,
+      "title": "Marcar Território"
+    },
+    {
+      "id": 8230,
+      "title": "Grito de Batalha"
+    },
+    {
+      "id": 8231,
+      "title": "Disparada"
+    },
+    {
+      "id": 8237,
+      "title": "Kachua",
+      "redirect": true,
+      "target": 9680
+    },
+    {
+      "id": 8278,
+      "title": "Caçada Real"
+    },
+    {
+      "id": 8370,
+      "title": "Cheffenia",
+      "redirect": true,
+      "target": 9327
+    },
+    {
+      "id": 8371,
+      "title": "Base Militar"
+    },
+    {
+      "id": 8372,
+      "title": "Laboratório Werner"
+    },
+    {
+      "id": 8380,
+      "title": "Terra Gloria"
+    },
+    {
+      "id": 8381,
+      "title": "Operação Militar",
+      "redirect": true,
+      "target": 8380
+    },
+    {
+      "id": 8382,
+      "title": "Últimas Memórias"
+    },
+    {
+      "id": 8383,
+      "title": "Proibição dos Teleportes"
+    },
+    {
+      "id": 8386,
+      "title": "Clana Nemieri"
+    },
+    {
+      "id": 8388,
+      "title": "Gêmeos Levedev"
+    },
+    {
+      "id": 8389,
+      "title": "Autotroca",
+      "redirect": true
+    },
+    {
+      "id": 8390,
+      "title": "Aventuras na Base Militar",
+      "redirect": true
+    },
+    {
+      "id": 8438,
+      "title": "Brincando com os Irmãos",
+      "redirect": true
+    },
+    {
+      "id": 8445,
+      "title": "Agência de Aventuras",
+      "redirect": true
+    },
+    {
+      "id": 8503,
+      "title": "Quarto Crescente"
+    },
+    {
+      "id": 8529,
+      "title": "Ilusão da Lua"
+    },
+    {
+      "id": 8532,
+      "title": "Superaprendizes EX",
+      "redirect": true,
+      "target": 1795
+    },
+    {
+      "id": 8556,
+      "title": "Mestres Estelares"
+    },
+    {
+      "id": 8557,
+      "title": "Ceifadores de Almas"
+    },
+    {
+      "id": 8558,
+      "title": "Postura Lunar"
+    },
+    {
+      "id": 8559,
+      "title": "Postura Solar"
+    },
+    {
+      "id": 8560,
+      "title": "Postura Estelar"
+    },
+    {
+      "id": 8561,
+      "title": "Postura do Universo"
+    },
+    {
+      "id": 8562,
+      "title": "Registro Solar, Lunar e Estelar"
+    },
+    {
+      "id": 8563,
+      "title": "Livro das Dimensões"
+    },
+    {
+      "id": 8564,
+      "title": "Coletar Alma"
+    },
+    {
+      "id": 8565,
+      "title": "Ceifar Alma"
+    },
+    {
+      "id": 8566,
+      "title": "Necromancia"
+    },
+    {
+      "id": 8567,
+      "title": "Absorver Espírito"
+    },
+    {
+      "id": 8568,
+      "title": "Divisão de Alma"
+    },
+    {
+      "id": 8569,
+      "title": "Luz Lunar"
+    },
+    {
+      "id": 8570,
+      "title": "Luz Solar"
+    },
+    {
+      "id": 8571,
+      "title": "Luz Estelar"
+    },
+    {
+      "id": 8572,
+      "title": "Kaute"
+    },
+    {
+      "id": 8573,
+      "title": "União Espiritual"
+    },
+    {
+      "id": 8574,
+      "title": "Espírito das Sombras"
+    },
+    {
+      "id": 8575,
+      "title": "Espírito da Fada"
+    },
+    {
+      "id": 8576,
+      "title": "Espírito do Falcão"
+    },
+    {
+      "id": 8577,
+      "title": "Espírito do Golem"
+    },
+    {
+      "id": 8578,
+      "title": "Purificação Solar, Lunar e Estelar"
+    },
+    {
+      "id": 8579,
+      "title": "Perícia com Almas"
+    },
+    {
+      "id": 8580,
+      "title": "Eclipse Lunar"
+    },
+    {
+      "id": 8581,
+      "title": "Chute Lunar"
+    },
+    {
+      "id": 8582,
+      "title": "Chute Solar"
+    },
+    {
+      "id": 8583,
+      "title": "Explosão Solar"
+    },
+    {
+      "id": 8584,
+      "title": "Chute Estelar"
+    },
+    {
+      "id": 8585,
+      "title": "Hipernova"
+    },
+    {
+      "id": 8586,
+      "title": "Controle Gravitacional"
+    },
+    {
+      "id": 8587,
+      "title": "Advento Imperial"
+    },
+    {
+      "id": 8588,
+      "title": "Livro da Criação"
+    },
+    {
+      "id": 8589,
+      "title": "Esha"
+    },
+    {
+      "id": 8590,
+      "title": "Espa"
+    },
+    {
+      "id": 8591,
+      "title": "Eswhoo"
+    },
+    {
+      "id": 8592,
+      "title": "Necroexplosão"
+    },
+    {
+      "id": 8593,
+      "title": "Sifão Espiritual"
+    },
+    {
+      "id": 8594,
+      "title": "Chuva Estelar"
+    },
+    {
+      "id": 8595,
+      "title": "Mudança de Classe: Mestres Estelares"
+    },
+    {
+      "id": 8596,
+      "title": "Mudança de Classe: Ceifadores de Almas"
+    },
+    {
+      "id": 8694,
+      "title": "Diamantes da Kachua"
+    },
+    {
+      "id": 8698,
+      "title": "Ceifador de Almas",
+      "redirect": true,
+      "target": 8557
+    },
+    {
+      "id": 8701,
+      "title": "Cavernas Ilusionais"
+    },
+    {
+      "id": 8713,
+      "title": "Mestre Estelar",
+      "redirect": true,
+      "target": 8556
+    },
+    {
+      "id": 8742,
+      "title": "Centro de Treinamento",
+      "redirect": true
+    },
+    {
+      "id": 8743,
+      "title": "Centro de Treino",
+      "redirect": true
+    },
+    {
+      "id": 8764,
+      "title": "Festival das Mascotes"
+    },
+    {
+      "id": 8798,
+      "title": "Ilusão da Tartaruga"
+    },
+    {
+      "id": 8799,
+      "title": "Ilusão do Vampiro"
+    },
+    {
+      "id": 8818,
+      "title": "Feira do Melão"
+    },
+    {
+      "id": 8894,
+      "title": "Loja de estilos",
+      "redirect": true,
+      "target": 2154
+    },
+    {
+      "id": 8911,
+      "title": "Festa da Pipoca"
+    },
+    {
+      "id": 8925,
+      "title": "Anomalia Dimensional"
+    },
+    {
+      "id": 8926,
+      "title": "Central de Suporte"
+    },
+    {
+      "id": 8933,
+      "title": "Ilusión"
+    },
+    {
+      "id": 8934,
+      "title": "Aventuras no Distrito"
+    },
+    {
+      "id": 8935,
+      "title": "Ocupação OS"
+    },
+    {
+      "id": 8936,
+      "title": "Missão OS"
+    },
+    {
+      "id": 8937,
+      "title": "Memorial COR"
+    },
+    {
+      "id": 8938,
+      "title": "Equipamento Ilusión",
+      "redirect": true,
+      "target": 8944
+    },
+    {
+      "id": 8939,
+      "title": "Loja de Estilos",
+      "redirect": true,
+      "target": 2154
+    },
+    {
+      "id": 8940,
+      "title": "Procurando Patrick"
+    },
+    {
+      "id": 8944,
+      "title": "Equipamentos Ilusión"
+    },
+    {
+      "id": 9002,
+      "title": "Ilusão de Gelo",
+      "redirect": true,
+      "target": 9003
+    },
+    {
+      "id": 9003,
+      "title": "Ilusão do Gelo"
+    },
+    {
+      "id": 9012,
+      "title": "Ilusão do Ursinho"
+    },
+    {
+      "id": 9013,
+      "title": "Ilusão de Luanda"
+    },
+    {
+      "id": 9014,
+      "title": "Ilusão do Labirinto"
+    },
+    {
+      "id": 9016,
+      "title": "Festival das Cerejeiras"
+    },
+    {
+      "id": 9025,
+      "title": "Relíquias de Mora",
+      "redirect": true,
+      "target": 110
+    },
+    {
+      "id": 9028,
+      "title": "Bioexplosão"
+    },
+    {
+      "id": 9029,
+      "title": "Desejo por Sangue"
+    },
+    {
+      "id": 9030,
+      "title": "Olhos de Coruja"
+    },
+    {
+      "id": 9031,
+      "title": "Chute Rasteiro"
+    },
+    {
+      "id": 9032,
+      "title": "Bafo do Dragão"
+    },
+    {
+      "id": 9033,
+      "title": "Luz da Vida"
+    },
+    {
+      "id": 9034,
+      "title": "Adestrar Ave"
+    },
+    {
+      "id": 9038,
+      "title": "Voo Frenético"
+    },
+    {
+      "id": 9039,
+      "title": "Voo Acelerado"
+    },
+    {
+      "id": 9050,
+      "title": "Superestimular"
+    },
+    {
+      "id": 9089,
+      "title": "Caverna Ilusional",
+      "redirect": true,
+      "target": 8701
+    },
+    {
+      "id": 9090,
+      "title": "Equipamentos de Honra"
+    },
+    {
+      "id": 9109,
+      "title": "Para Thanatos"
+    },
+    {
+      "id": 9115,
+      "title": "Convenio"
+    },
+    {
+      "id": 9116,
+      "title": "Vituperatum"
+    },
+    {
+      "id": 9132,
+      "title": "Equipamento Esmeralda",
+      "redirect": true,
+      "target": 9137
+    },
+    {
+      "id": 9133,
+      "title": "Paramercado"
+    },
+    {
+      "id": 9134,
+      "title": "Rockridge"
+    },
+    {
+      "id": 9135,
+      "title": "Corrida de Monstros"
+    },
+    {
+      "id": 9136,
+      "title": "Instrutores do Éden"
+    },
+    {
+      "id": 9137,
+      "title": "Sindicato das Cidades"
+    },
+    {
+      "id": 9140,
+      "title": "Cripta"
+    },
+    {
+      "id": 9142,
+      "title": "Missão Regional de Hugel"
+    },
+    {
+      "id": 9143,
+      "title": "Missão Regional de Alberta"
+    },
+    {
+      "id": 9144,
+      "title": "Missão Regional de Comodo"
+    },
+    {
+      "id": 9145,
+      "title": "Missão Regional de Al De Baran"
+    },
+    {
+      "id": 9146,
+      "title": "Missão Regional de Einbroch"
+    },
+    {
+      "id": 9147,
+      "title": "Missão Regional de Morroc"
+    },
+    {
+      "id": 9148,
+      "title": "Missão Regional de Payon"
+    },
+    {
+      "id": 9149,
+      "title": "Missão Regional de Izlude"
+    },
+    {
+      "id": 9150,
+      "title": "Missão Regional de Prontera"
+    },
+    {
+      "id": 9153,
+      "title": "Festival do Macarrão"
+    },
+    {
+      "id": 9155,
+      "title": "Pancada Corporal"
+    },
+    {
+      "id": 9156,
+      "title": "Ofensiva Fatal"
+    },
+    {
+      "id": 9157,
+      "title": "Stasis"
+    },
+    {
+      "id": 9158,
+      "title": "Radius"
+    },
+    {
+      "id": 9159,
+      "title": "Concentrar"
+    },
+    {
+      "id": 9160,
+      "title": "Temporal de Flechas"
+    },
+    {
+      "id": 9233,
+      "title": "Túmulo do Monarca"
+    },
+    {
+      "id": 9235,
+      "title": "Além do Limite"
+    },
+    {
+      "id": 9242,
+      "title": "Festival da Colheita"
+    },
+    {
+      "id": 9285,
+      "title": "Espaço Infinito"
+    },
+    {
+      "id": 9289,
+      "title": "Ilusão Submarina",
+      "redirect": true,
+      "target": 9978
+    },
+    {
+      "id": 9327,
+      "title": "Corredor Fantasma"
+    },
+    {
+      "id": 9331,
+      "title": "Clarividência"
+    },
+    {
+      "id": 9352,
+      "title": "Aquecimento"
+    },
+    {
+      "id": 9353,
+      "title": "Vocação Musical"
+    },
+    {
+      "id": 9355,
+      "title": "Sonho Sombrio"
+    },
+    {
+      "id": 9356,
+      "title": "Aos Pés do Rei"
+    },
+    {
+      "id": 9357,
+      "title": "Encantos",
+      "redirect": true,
+      "target": 108
+    },
+    {
+      "id": 9358,
+      "title": "Refinos",
+      "redirect": true,
+      "target": 103
+    },
+    {
+      "id": 9374,
+      "title": "Para Lighthalzen"
+    },
+    {
+      "id": 9375,
+      "title": "STD",
+      "redirect": true
+    },
+    {
+      "id": 9376,
+      "title": "Std",
+      "redirect": true
+    },
+    {
+      "id": 9387,
+      "title": "Cansaço",
+      "redirect": true
+    },
+    {
+      "id": 9393,
+      "title": "Arremessar Huuma"
+    },
+    {
+      "id": 9395,
+      "title": "Perícia com Shuriken"
+    },
+    {
+      "id": 9400,
+      "title": "Para Glast Heim"
+    },
+    {
+      "id": 9401,
+      "title": "Rodex",
+      "redirect": true,
+      "target": 6970
+    },
+    {
+      "id": 9405,
+      "title": "Armas OS",
+      "redirect": true
+    },
+    {
+      "id": 9406,
+      "title": "Ilusão dos Gêmeos",
+      "redirect": true,
+      "target": 9977
+    },
+    {
+      "id": 9409,
+      "title": "Livros Fantásticos"
+    },
+    {
+      "id": 9415,
+      "title": "Base Secreta do Eggman"
+    },
+    {
+      "id": 9416,
+      "title": "Base Secreta do Dr. Eggman",
+      "redirect": true,
+      "target": 9415
+    },
+    {
+      "id": 9417,
+      "title": "Livro Fantástico",
+      "redirect": true,
+      "target": 9409
+    },
+    {
+      "id": 9426,
+      "title": "Ajuda Angelical"
+    },
+    {
+      "id": 9427,
+      "title": "Crescimento"
+    },
+    {
+      "id": 9428,
+      "title": "Transcendência"
+    },
+    {
+      "id": 9430,
+      "title": "Amuleto de Água"
+    },
+    {
+      "id": 9431,
+      "title": "Amuleto de Fogo"
+    },
+    {
+      "id": 9432,
+      "title": "Amuleto de Terra"
+    },
+    {
+      "id": 9433,
+      "title": "Amuleto de Vento"
+    },
+    {
+      "id": 9434,
+      "title": "Arremessar Amuleto"
+    },
+    {
+      "id": 9444,
+      "title": "Encantamento de Visual"
+    },
+    {
+      "id": 9445,
+      "title": "Encantamento de visual",
+      "redirect": true,
+      "target": 9444
+    },
+    {
+      "id": 9446,
+      "title": "Encanto de Visual",
+      "redirect": true,
+      "target": 9444
+    },
+    {
+      "id": 9455,
+      "title": "Encantamento de Visuais",
+      "redirect": true,
+      "target": 9444
+    },
+    {
+      "id": 9590,
+      "title": "Sociedade de Monstros"
+    },
+    {
+      "id": 9591,
+      "title": "Sociedade Juniana de Monstros",
+      "redirect": true,
+      "target": 9590
+    },
+    {
+      "id": 9592,
+      "title": "SJM",
+      "redirect": true,
+      "target": 9590
+    },
+    {
+      "id": 9598,
+      "title": "Edda do Biolaboratório"
+    },
+    {
+      "id": 9599,
+      "title": "Emoticon",
+      "redirect": true
+    },
+    {
+      "id": 9603,
+      "title": "Memorizar"
+    },
+    {
+      "id": 9610,
+      "title": "Milagre das Runas"
+    },
+    {
+      "id": 9613,
+      "title": "Lançar Magia"
+    },
+    {
+      "id": 9639,
+      "title": "Manufatura",
+      "redirect": true
+    },
+    {
+      "id": 9641,
+      "title": "Imunidade Mágica"
+    },
+    {
+      "id": 9664,
+      "title": "Profeta K"
+    },
+    {
+      "id": 9680,
+      "title": "JoyCoins"
+    },
+    {
+      "id": 9681,
+      "title": "JoyPoints",
+      "redirect": true,
+      "target": 9680
+    },
+    {
+      "id": 9684,
+      "title": "Glastheim"
+    },
+    {
+      "id": 9685,
+      "title": "Maldição de Glastheim"
+    },
+    {
+      "id": 9686,
+      "title": "Glastheim Sombria"
+    },
+    {
+      "id": 9687,
+      "title": "Escudo Supressor"
+    },
+    {
+      "id": 9693,
+      "title": "Bazar de Prontera",
+      "redirect": true
+    },
+    {
+      "id": 9793,
+      "title": "Banco",
+      "redirect": true
+    },
+    {
+      "id": 9803,
+      "title": "Academia Criatura",
+      "redirect": true
+    },
+    {
+      "id": 9805,
+      "title": "Arrullo"
+    },
+    {
+      "id": 9806,
+      "title": "Piroclástico"
+    },
+    {
+      "id": 9808,
+      "title": "Flecha Ilusória"
+    },
+    {
+      "id": 9812,
+      "title": "Despertar Homunculus"
+    },
+    {
+      "id": 9835,
+      "title": "Explorando o Mundo"
+    },
+    {
+      "id": 9862,
+      "title": "Távola Dourada"
+    },
+    {
+      "id": 9863,
+      "title": "Como Treinar seu Dragão"
+    },
+    {
+      "id": 9882,
+      "title": "Bazar de Payon",
+      "redirect": true
+    },
+    {
+      "id": 9883,
+      "title": "Bazar",
+      "redirect": true
+    },
+    {
+      "id": 9886,
+      "title": "Fantasmagórica"
+    },
+    {
+      "id": 9896,
+      "title": "Esconderijo dos Remanescentes",
+      "redirect": true
+    },
+    {
+      "id": 9897,
+      "title": "Kung Fu Panda"
+    },
+    {
+      "id": 9901,
+      "title": "Espada Escarlate"
+    },
+    {
+      "id": 9902,
+      "title": "Balestra Esmeralda"
+    },
+    {
+      "id": 9903,
+      "title": "Cajado Celeste"
+    },
+    {
+      "id": 9904,
+      "title": "Maça Dourada"
+    },
+    {
+      "id": 9906,
+      "title": "Equipamento Excelion"
+    },
+    {
+      "id": 9907,
+      "title": "Equipamentos Excelion",
+      "redirect": true,
+      "target": 9906
+    },
+    {
+      "id": 9908,
+      "title": "Fortaleza Voadora"
+    },
+    {
+      "id": 9910,
+      "title": "Laminas Retalhadoras",
+      "redirect": true,
+      "target": 372
+    },
+    {
+      "id": 9911,
+      "title": "Laminas Destruidoras",
+      "redirect": true,
+      "target": 351
+    },
+    {
+      "id": 9912,
+      "title": "Laminas Aceleradas",
+      "redirect": true,
+      "target": 350
+    },
+    {
+      "id": 9913,
+      "title": "Pericia em Esquiva",
+      "redirect": true,
+      "target": 864
+    },
+    {
+      "id": 9914,
+      "title": "Explosao Toxica",
+      "redirect": true,
+      "target": 347
+    },
+    {
+      "id": 9918,
+      "title": "Laminas de Loki",
+      "redirect": true,
+      "target": 371
+    },
+    {
+      "id": 9919,
+      "title": "Pericia Ninja",
+      "redirect": true,
+      "target": 802
+    },
+    {
+      "id": 9920,
+      "title": "Pericia em Runas",
+      "redirect": true,
+      "target": 290
+    },
+    {
+      "id": 9921,
+      "title": "RO Stars"
+    },
+    {
+      "id": 9922,
+      "title": "Ragnarök Online Stars",
+      "redirect": true,
+      "target": 9921
+    },
+    {
+      "id": 9923,
+      "title": "Ragnarok Online Stars",
+      "redirect": true,
+      "target": 9921
+    },
+    {
+      "id": 9924,
+      "title": "ROS",
+      "redirect": true,
+      "target": 9921
+    },
+    {
+      "id": 9925,
+      "title": "ROStars",
+      "redirect": true,
+      "target": 9921
+    },
+    {
+      "id": 9969,
+      "title": "Glastheim Infantil"
+    },
+    {
+      "id": 9970,
+      "title": "Fábrica Infantil"
+    },
+    {
+      "id": 9973,
+      "title": "Festival da Neve"
+    },
+    {
+      "id": 9975,
+      "title": "Equipamentos Iniciais",
+      "redirect": true,
+      "target": 9976
+    },
+    {
+      "id": 9976,
+      "title": "Equipamento Inicial"
+    },
+    {
+      "id": 9977,
+      "title": "Ilusão das Gêmeas"
+    },
+    {
+      "id": 9978,
+      "title": "Ilusão do Mar"
+    },
+    {
+      "id": 9981,
+      "title": "Loja Fashion",
+      "redirect": true,
+      "target": 9444
+    },
+    {
+      "id": 9982,
+      "title": "Superaprendiz EX",
+      "redirect": true,
+      "target": 1795
+    },
+    {
+      "id": 9983,
+      "title": "Búfalos Bandidos"
+    },
+    {
+      "id": 9984,
+      "title": "Pacificando a Família"
+    },
+    {
+      "id": 9985,
+      "title": "Cachorro Serelepe"
+    },
+    {
+      "id": 9986,
+      "title": "Aventuras em Rockridge"
+    },
+    {
+      "id": 10005,
+      "title": "Passe de Batalha"
+    },
+    {
+      "id": 10007,
+      "title": "Encantamentos de Visual",
+      "redirect": true,
+      "target": 9444
+    },
+    {
+      "id": 10008,
+      "title": "Tesouro Diário"
+    },
+    {
+      "id": 10011,
+      "title": "Edda de Glastheim"
+    },
+    {
+      "id": 10012,
+      "title": "Ruína de Glastheim"
+    },
+    {
+      "id": 10013,
+      "title": "Queda de Glastheim"
+    },
+    {
+      "id": 10039,
+      "title": "Encantamentos de Visuais",
+      "redirect": true,
+      "target": 9444
+    },
+    {
+      "id": 10040,
+      "title": "Encantos de Visuais",
+      "redirect": true,
+      "target": 9444
+    },
+    {
+      "id": 10041,
+      "title": "Encantos de Visual",
+      "redirect": true,
+      "target": 9444
+    },
+    {
+      "id": 10049,
+      "title": "Roleta"
+    },
+    {
+      "id": 10050,
+      "title": "Evento de Evolução"
+    },
+    {
+      "id": 10051,
+      "title": "Tabela Elemental",
+      "redirect": true
+    },
+    {
+      "id": 10052,
+      "title": "Carnaval"
+    },
+    {
+      "id": 10053,
+      "title": "Mansão de Varmunt"
+    },
+    {
+      "id": 10054,
+      "title": "Legado do Sábio"
+    },
+    {
+      "id": 10055,
+      "title": "Liga dos Desbravadores"
+    },
+    {
+      "id": 10076,
+      "title": "Corrida de Hugel",
+      "redirect": true,
+      "target": 9135
+    },
+    {
+      "id": 10077,
+      "title": "Corrida de monstros",
+      "redirect": true,
+      "target": 9135
+    },
+    {
+      "id": 10090,
+      "title": "16.1",
+      "redirect": true,
+      "target": 7229
+    },
+    {
+      "id": 10091,
+      "title": "16.2",
+      "redirect": true,
+      "target": 8380
+    },
+    {
+      "id": 10092,
+      "title": "17.1",
+      "redirect": true,
+      "target": 8933
+    },
+    {
+      "id": 10093,
+      "title": "15",
+      "redirect": true,
+      "target": 9886
+    },
+    {
+      "id": 10094,
+      "title": "17.2",
+      "redirect": true,
+      "target": 10054
+    },
+    {
+      "id": 10095,
+      "title": "Guias de Classe"
+    },
+    {
+      "id": 10096,
+      "title": "Builds",
+      "redirect": true,
+      "target": 10095
+    },
+    {
+      "id": 10097,
+      "title": "Equipamentos Automatron"
+    },
+    {
+      "id": 10099,
+      "title": "Silêncio na Biblioteca"
+    },
+    {
+      "id": 10100,
+      "title": "Aventuras na Mansão"
+    },
+    {
+      "id": 10101,
+      "title": "Segredo no Armazém"
+    },
+    {
+      "id": 10102,
+      "title": "Mistério na Sauna"
+    },
+    {
+      "id": 10103,
+      "title": "Jardim Secreto"
+    },
+    {
+      "id": 10104,
+      "title": "Ortus Aqua"
+    },
+    {
+      "id": 10105,
+      "title": "Duelo com Sweety"
+    },
+    {
+      "id": 10106,
+      "title": "Fazenda de Pitayas"
+    },
+    {
+      "id": 10108,
+      "title": "Salvando Elyumina"
+    },
+    {
+      "id": 10109,
+      "title": "Zona Restrita"
+    },
+    {
+      "id": 10110,
+      "title": "Aliviar"
+    },
+    {
+      "id": 10116,
+      "title": "Chuva Meteórica"
+    },
+    {
+      "id": 10117,
+      "title": "Ruptura Terrestre"
+    },
+    {
+      "id": 10118,
+      "title": "Laser Rastreador"
+    },
+    {
+      "id": 10200,
+      "title": "Refinar",
+      "redirect": true,
+      "target": 103
+    },
+    {
+      "id": 10201,
+      "title": "Equipamento Automatron",
+      "redirect": true,
+      "target": 10097
+    },
+    {
+      "id": 10202,
+      "title": "Gatchaman"
+    },
+    {
+      "id": 10214,
+      "title": "Guia de Classes",
+      "redirect": true,
+      "target": 10095
+    },
+    {
+      "id": 10215,
+      "title": "Memórias de Thanatos"
+    },
+    {
+      "id": 10216,
+      "title": "Glastheim Infernal"
+    },
+    {
+      "id": 10217,
+      "title": "Segredo da Torre"
+    },
+    {
+      "id": 10243,
+      "title": "Passe de Batalha 1"
+    },
+    {
+      "id": 10270,
+      "title": "Executor",
+      "redirect": true,
+      "target": 10300
+    },
+    {
+      "id": 10275,
+      "title": "Talentos"
+    },
+    {
+      "id": 10276,
+      "title": "Druida",
+      "redirect": true,
+      "target": 11075
+    },
+    {
+      "id": 10277,
+      "title": "Magus"
+    },
+    {
+      "id": 10281,
+      "title": "Mudança de Classe: Magus"
+    },
+    {
+      "id": 10283,
+      "title": "Autocast",
+      "redirect": true
+    },
+    {
+      "id": 10285,
+      "title": "Falcão do Vento",
+      "redirect": true,
+      "target": 10305
+    },
+    {
+      "id": 10286,
+      "title": "Grau"
+    },
+    {
+      "id": 10300,
+      "title": "Executores"
+    },
+    {
+      "id": 10305,
+      "title": "Falcões do Vento"
+    },
+    {
+      "id": 10308,
+      "title": "Engenheiros"
+    },
+    {
+      "id": 10312,
+      "title": "Mudança de Classe: Falcões do Vento"
+    },
+    {
+      "id": 10313,
+      "title": "Mudança de Classe: Engenheiros"
+    },
+    {
+      "id": 10314,
+      "title": "Mudança de Classe: Executores"
+    },
+    {
+      "id": 10315,
+      "title": "Engenheiro",
+      "redirect": true,
+      "target": 10308
+    },
+    {
+      "id": 10316,
+      "title": "Engenheira",
+      "redirect": true,
+      "target": 10308
+    },
+    {
+      "id": 10318,
+      "title": "Cavaleiros Draconianos"
+    },
+    {
+      "id": 10321,
+      "title": "Mudança de Classe: Cavaleiros Draconianos"
+    },
+    {
+      "id": 10323,
+      "title": "Cavaleiro Draconiano",
+      "redirect": true,
+      "target": 10318
+    },
+    {
+      "id": 10324,
+      "title": "Cavaleira Draconiana",
+      "redirect": true,
+      "target": 10318
+    },
+    {
+      "id": 10340,
+      "title": "Niflheim"
+    },
+    {
+      "id": 10352,
+      "title": "Guardiões Imperiais"
+    },
+    {
+      "id": 10353,
+      "title": "Elementalistas"
+    },
+    {
+      "id": 10354,
+      "title": "Mandraques"
+    },
+    {
+      "id": 10355,
+      "title": "Cientistas"
+    },
+    {
+      "id": 10356,
+      "title": "Cardeais"
+    },
+    {
+      "id": 10357,
+      "title": "Inquisidores"
+    },
+    {
+      "id": 10358,
+      "title": "Maestros"
+    },
+    {
+      "id": 10359,
+      "title": "Divas"
+    },
+    {
+      "id": 10376,
+      "title": "Mudança de Classe: Guardiões Imperiais"
+    },
+    {
+      "id": 10377,
+      "title": "Mudança de Classe: Elementalistas"
+    },
+    {
+      "id": 10378,
+      "title": "Mudança de Classe: Mandraques"
+    },
+    {
+      "id": 10379,
+      "title": "Mudança de Classe: Cientistas"
+    },
+    {
+      "id": 10380,
+      "title": "Mudança de Classe: Inquisidores"
+    },
+    {
+      "id": 10381,
+      "title": "Mudança de Classe: Maestros"
+    },
+    {
+      "id": 10382,
+      "title": "Mudança de Classe: Divas"
+    },
+    {
+      "id": 10383,
+      "title": "Mudança de Classe: Cardeais"
+    },
+    {
+      "id": 10390,
+      "title": "Guardião Imperial",
+      "redirect": true,
+      "target": 10352
+    },
+    {
+      "id": 10391,
+      "title": "Guardiã Imperial",
+      "redirect": true,
+      "target": 10352
+    },
+    {
+      "id": 10392,
+      "title": "Elementalista",
+      "redirect": true,
+      "target": 10353
+    },
+    {
+      "id": 10393,
+      "title": "Mandraque",
+      "redirect": true,
+      "target": 10354
+    },
+    {
+      "id": 10394,
+      "title": "Mandrake",
+      "redirect": true,
+      "target": 10354
+    },
+    {
+      "id": 10395,
+      "title": "Cientista",
+      "redirect": true,
+      "target": 10355
+    },
+    {
+      "id": 10396,
+      "title": "Cardeal",
+      "redirect": true,
+      "target": 10356
+    },
+    {
+      "id": 10397,
+      "title": "Inquisidor",
+      "redirect": true,
+      "target": 10357
+    },
+    {
+      "id": 10398,
+      "title": "Inquisidora",
+      "redirect": true,
+      "target": 10357
+    },
+    {
+      "id": 10399,
+      "title": "Inquisitor",
+      "redirect": true,
+      "target": 10357
+    },
+    {
+      "id": 10400,
+      "title": "Maestro",
+      "redirect": true,
+      "target": 10358
+    },
+    {
+      "id": 10401,
+      "title": "Diva",
+      "redirect": true,
+      "target": 10359
+    },
+    {
+      "id": 10405,
+      "title": "Espada Alada"
+    },
+    {
+      "id": 10406,
+      "title": "Marca Alada"
+    },
+    {
+      "id": 10407,
+      "title": "Impulsão Alada"
+    },
+    {
+      "id": 10408,
+      "title": "Demolição Alada"
+    },
+    {
+      "id": 10409,
+      "title": "Dilacerar"
+    },
+    {
+      "id": 10410,
+      "title": "Defesa de Duas Mãos"
+    },
+    {
+      "id": 10411,
+      "title": "Determinação"
+    },
+    {
+      "id": 10412,
+      "title": "Corte e Massacre"
+    },
+    {
+      "id": 10413,
+      "title": "Acumular Poder"
+    },
+    {
+      "id": 10414,
+      "title": "Cólera Esmagadora"
+    },
+    {
+      "id": 10415,
+      "title": "Aura Draconiana"
+    },
+    {
+      "id": 10416,
+      "title": "Maestria da Guarda"
+    },
+    {
+      "id": 10417,
+      "title": "Posição de Ataque"
+    },
+    {
+      "id": 10418,
+      "title": "Posição de Defesa"
+    },
+    {
+      "id": 10419,
+      "title": "Golpe do Destino"
+    },
+    {
+      "id": 10420,
+      "title": "Projeção Maldita"
+    },
+    {
+      "id": 10421,
+      "title": "Tufão Destrutivo"
+    },
+    {
+      "id": 10422,
+      "title": "Cascata de Cristal"
+    },
+    {
+      "id": 10423,
+      "title": "Portal do Submundo"
+    },
+    {
+      "id": 10424,
+      "title": "Pilares de Pedra"
+    },
+    {
+      "id": 10425,
+      "title": "Espíritos Ancestrais"
+    },
+    {
+      "id": 10426,
+      "title": "Stratum Tremor"
+    },
+    {
+      "id": 10427,
+      "title": "Florescer"
+    },
+    {
+      "id": 10428,
+      "title": "Cacos de Gelo"
+    },
+    {
+      "id": 10429,
+      "title": "Ciclone"
+    },
+    {
+      "id": 10430,
+      "title": "Perícia com Cajado de Duas Mãos"
+    },
+    {
+      "id": 10431,
+      "title": "Vereda Floral Incandescente"
+    },
+    {
+      "id": 10432,
+      "title": "Colisão Astral"
+    },
+    {
+      "id": 10433,
+      "title": "Potencializar Magia"
+    },
+    {
+      "id": 10434,
+      "title": "Deslize de Pedras"
+    },
+    {
+      "id": 10435,
+      "title": "Lufada de Vento"
+    },
+    {
+      "id": 10436,
+      "title": "Flecha Escarlate"
+    },
+    {
+      "id": 10437,
+      "title": "Gelo Cortante"
+    },
+    {
+      "id": 10438,
+      "title": "Mantra da Força"
+    },
+    {
+      "id": 10439,
+      "title": "Mantra da Saúde"
+    },
+    {
+      "id": 10440,
+      "title": "Caminhos da Fé"
+    },
+    {
+      "id": 10441,
+      "title": "Oleum Sanctum"
+    },
+    {
+      "id": 10442,
+      "title": "Mantra da Energia"
+    },
+    {
+      "id": 10443,
+      "title": "Punho Labareda"
+    },
+    {
+      "id": 10444,
+      "title": "Técnica da Mão Explosiva"
+    },
+    {
+      "id": 10445,
+      "title": "Estigma"
+    },
+    {
+      "id": 10446,
+      "title": "Auréola do Poder"
+    },
+    {
+      "id": 10447,
+      "title": "Auréola do Juiz"
+    },
+    {
+      "id": 10448,
+      "title": "Palma Fervorosa"
+    },
+    {
+      "id": 10449,
+      "title": "Golpe Pantocrator"
+    },
+    {
+      "id": 10450,
+      "title": "Toque Intercessor"
+    },
+    {
+      "id": 10451,
+      "title": "Soco Guilhotina"
+    },
+    {
+      "id": 10452,
+      "title": "Fogueira Espiritual"
+    },
+    {
+      "id": 10453,
+      "title": "Veredicto"
+    },
+    {
+      "id": 10454,
+      "title": "Auréola das Chamas"
+    },
+    {
+      "id": 10455,
+      "title": "Escudo Guardião"
+    },
+    {
+      "id": 10456,
+      "title": "Perícia com Escudo"
+    },
+    {
+      "id": 10457,
+      "title": "Ultimato"
+    },
+    {
+      "id": 10458,
+      "title": "Escudo Divino"
+    },
+    {
+      "id": 10459,
+      "title": "Lança da Justiça"
+    },
+    {
+      "id": 10460,
+      "title": "Crux Judicium"
+    },
+    {
+      "id": 10461,
+      "title": "Arremessar Escudo"
+    },
+    {
+      "id": 10462,
+      "title": "Crux Tempestas"
+    },
+    {
+      "id": 10463,
+      "title": "Remissão"
+    },
+    {
+      "id": 10464,
+      "title": "Reparatio"
+    },
+    {
+      "id": 10465,
+      "title": "Mediale Votum"
+    },
+    {
+      "id": 10466,
+      "title": "Maestria Litúrgica"
+    },
+    {
+      "id": 10467,
+      "title": "Argutus Vita"
+    },
+    {
+      "id": 10468,
+      "title": "Argutus Telum"
+    },
+    {
+      "id": 10469,
+      "title": "Arbitrium"
+    },
+    {
+      "id": 10470,
+      "title": "Presens Acies"
+    },
+    {
+      "id": 10471,
+      "title": "Fidus Animus"
+    },
+    {
+      "id": 10472,
+      "title": "Effligo"
+    },
+    {
+      "id": 10473,
+      "title": "Competentia"
+    },
+    {
+      "id": 10474,
+      "title": "Chuva Milagrosa"
+    },
+    {
+      "id": 10475,
+      "title": "Prece Divina"
+    },
+    {
+      "id": 10476,
+      "title": "Religio"
+    },
+    {
+      "id": 10477,
+      "title": "Benedictum"
+    },
+    {
+      "id": 10478,
+      "title": "Petitio"
+    },
+    {
+      "id": 10479,
+      "title": "Flamen"
+    },
+    {
+      "id": 10480,
+      "title": "Carrasco Sombrio"
+    },
+    {
+      "id": 10481,
+      "title": "Adagas Voadoras"
+    },
+    {
+      "id": 10482,
+      "title": "Impacto Brutal"
+    },
+    {
+      "id": 10483,
+      "title": "Senso das Sombras"
+    },
+    {
+      "id": 10484,
+      "title": "Talho Eterno"
+    },
+    {
+      "id": 10485,
+      "title": "Adulterar Veneno"
+    },
+    {
+      "id": 10486,
+      "title": "Facada"
+    },
+    {
+      "id": 10487,
+      "title": "Impacto Cratera"
+    },
+    {
+      "id": 10488,
+      "title": "Profanar Arma"
+    },
+    {
+      "id": 10489,
+      "title": "Revoada Sombria"
+    },
+    {
+      "id": 10490,
+      "title": "Machado Esmagador"
+    },
+    {
+      "id": 10491,
+      "title": "Avanço Sísmico"
+    },
+    {
+      "id": 10492,
+      "title": "Criar Máquina"
+    },
+    {
+      "id": 10493,
+      "title": "Ativar Robô Atacante"
+    },
+    {
+      "id": 10494,
+      "title": "Ativar Robô Defensor"
+    },
+    {
+      "id": 10495,
+      "title": "Defesa com Machado"
+    },
+    {
+      "id": 10496,
+      "title": "Mecatrônica"
+    },
+    {
+      "id": 10497,
+      "title": "Fabricar Soldado"
+    },
+    {
+      "id": 10498,
+      "title": "Fabricar Canhoneiro"
+    },
+    {
+      "id": 10499,
+      "title": "Fabricar Curandeira"
+    },
+    {
+      "id": 10500,
+      "title": "Fabricar Escoteiro"
+    },
+    {
+      "id": 10501,
+      "title": "Versatilidade"
+    },
+    {
+      "id": 10502,
+      "title": "Lâmina Mágica"
+    },
+    {
+      "id": 10503,
+      "title": "Remoção Sombria Total"
+    },
+    {
+      "id": 10504,
+      "title": "Ofensiva Abissal"
+    },
+    {
+      "id": 10505,
+      "title": "Salto Revés"
+    },
+    {
+      "id": 10506,
+      "title": "Disparo em Cadeia"
+    },
+    {
+      "id": 10507,
+      "title": "Invocação do Abismo"
+    },
+    {
+      "id": 10508,
+      "title": "Sangue-Frio"
+    },
+    {
+      "id": 10509,
+      "title": "Meteoro Ômega"
+    },
+    {
+      "id": 10510,
+      "title": "Esfaquear"
+    },
+    {
+      "id": 10511,
+      "title": "Fenda do Abismo"
+    },
+    {
+      "id": 10512,
+      "title": "Rajada Frenética"
+    },
+    {
+      "id": 10513,
+      "title": "Armadilha Avançada"
+    },
+    {
+      "id": 10514,
+      "title": "Sinal do Vento"
+    },
+    {
+      "id": 10515,
+      "title": "Amigo da Natureza"
+    },
+    {
+      "id": 10516,
+      "title": "Mergulho Aéreo"
+    },
+    {
+      "id": 10517,
+      "title": "Chamar Ave"
+    },
+    {
+      "id": 10518,
+      "title": "Ventos Sinistros"
+    },
+    {
+      "id": 10519,
+      "title": "Aterrissagem"
+    },
+    {
+      "id": 10520,
+      "title": "Vendaval de Flechas"
+    },
+    {
+      "id": 10521,
+      "title": "Armadilha Sombria"
+    },
+    {
+      "id": 10522,
+      "title": "Armadilha Terrestre"
+    },
+    {
+      "id": 10523,
+      "title": "Armadilha Zéfira"
+    },
+    {
+      "id": 10524,
+      "title": "Tiro Crescente"
+    },
+    {
+      "id": 10525,
+      "title": "Armadilha Ardente"
+    },
+    {
+      "id": 10526,
+      "title": "Manipular Poção"
+    },
+    {
+      "id": 10527,
+      "title": "Botânica"
+    },
+    {
+      "id": 10528,
+      "title": "Proteção Química Coletiva"
+    },
+    {
+      "id": 10529,
+      "title": "Proteção Sombria Total"
+    },
+    {
+      "id": 10530,
+      "title": "Atirar Ácido Álgido"
+    },
+    {
+      "id": 10531,
+      "title": "Atirar Ácido Sólido"
+    },
+    {
+      "id": 10532,
+      "title": "Atirar Ácido Gasoso"
+    },
+    {
+      "id": 10533,
+      "title": "Atirar Ácido Inflamável"
+    },
+    {
+      "id": 10534,
+      "title": "Cultivar Bárbaro"
+    },
+    {
+      "id": 10535,
+      "title": "Cultivar Fada"
+    },
+    {
+      "id": 10536,
+      "title": "Cultivar Vinha"
+    },
+    {
+      "id": 10537,
+      "title": "Eureka"
+    },
+    {
+      "id": 10538,
+      "title": "Cultivar Árvore Infernal"
+    },
+    {
+      "id": 10539,
+      "title": "Presença de Palco"
+    },
+    {
+      "id": 10540,
+      "title": "Retrospectiva"
+    },
+    {
+      "id": 10541,
+      "title": "Sinfonia Mística"
+    },
+    {
+      "id": 10542,
+      "title": "Sonata de Kvasir"
+    },
+    {
+      "id": 10543,
+      "title": "Atirar Rosas"
+    },
+    {
+      "id": 10544,
+      "title": "Disparo Rítmico"
+    },
+    {
+      "id": 10545,
+      "title": "Fúria Estridente"
+    },
+    {
+      "id": 10546,
+      "title": "Arranjo Musical"
+    },
+    {
+      "id": 10547,
+      "title": "Recital de Geffenia"
+    },
+    {
+      "id": 10548,
+      "title": "Caprichos de Loki"
+    },
+    {
+      "id": 10549,
+      "title": "Rapsódia do Minerador"
+    },
+    {
+      "id": 10550,
+      "title": "Interlúdio"
+    },
+    {
+      "id": 10551,
+      "title": "Serenata de Jawaii"
+    },
+    {
+      "id": 10552,
+      "title": "Réquiem de Niflheim"
+    },
+    {
+      "id": 10553,
+      "title": "Marcha de Prontera"
+    },
+    {
+      "id": 10554,
+      "title": "Estudo Elemental"
+    },
+    {
+      "id": 10555,
+      "title": "Enfeitiçar"
+    },
+    {
+      "id": 10556,
+      "title": "Exaurir"
+    },
+    {
+      "id": 10557,
+      "title": "Canalizar Energia"
+    },
+    {
+      "id": 10558,
+      "title": "Execução Aurora"
+    },
+    {
+      "id": 10559,
+      "title": "Tormenta"
+    },
+    {
+      "id": 10560,
+      "title": "Poço Venenoso"
+    },
+    {
+      "id": 10561,
+      "title": "Conflagração"
+    },
+    {
+      "id": 10562,
+      "title": "Tremor de Terra"
+    },
+    {
+      "id": 10563,
+      "title": "Maestria Elemental"
+    },
+    {
+      "id": 10564,
+      "title": "Invocar Ardor"
+    },
+    {
+      "id": 10565,
+      "title": "Invocar Diluvium"
+    },
+    {
+      "id": 10566,
+      "title": "Invocar Procella"
+    },
+    {
+      "id": 10567,
+      "title": "Invocar Terremotus"
+    },
+    {
+      "id": 10568,
+      "title": "Invocar Serpens"
+    },
+    {
+      "id": 10569,
+      "title": "Círculo Elemental"
+    },
+    {
+      "id": 10570,
+      "title": "Véu Elemental"
+    },
+    {
+      "id": 10737,
+      "title": "P.ATQ",
+      "redirect": true
+    },
+    {
+      "id": 10738,
+      "title": "TEN",
+      "redirect": true
+    },
+    {
+      "id": 10739,
+      "title": "TENM",
+      "redirect": true
+    },
+    {
+      "id": 10740,
+      "title": "S.ATQM",
+      "redirect": true
+    },
+    {
+      "id": 10741,
+      "title": "C.Mais",
+      "redirect": true
+    },
+    {
+      "id": 10742,
+      "title": "T.CRIT",
+      "redirect": true
+    },
+    {
+      "id": 10743,
+      "title": "AP",
+      "redirect": true
+    },
+    {
+      "id": 10744,
+      "title": "Poder",
+      "redirect": true
+    },
+    {
+      "id": 10745,
+      "title": "Stamina",
+      "redirect": true
+    },
+    {
+      "id": 10746,
+      "title": "Sabedoria",
+      "redirect": true
+    },
+    {
+      "id": 10747,
+      "title": "Feitiço",
+      "redirect": true
+    },
+    {
+      "id": 10748,
+      "title": "Criatividade",
+      "redirect": true
+    },
+    {
+      "id": 10749,
+      "title": "POD",
+      "redirect": true
+    },
+    {
+      "id": 10750,
+      "title": "STA",
+      "redirect": true
+    },
+    {
+      "id": 10751,
+      "title": "SAB",
+      "redirect": true
+    },
+    {
+      "id": 10752,
+      "title": "FEI",
+      "redirect": true
+    },
+    {
+      "id": 10753,
+      "title": "CON",
+      "redirect": true
+    },
+    {
+      "id": 10754,
+      "title": "CRV",
+      "redirect": true
+    },
+    {
+      "id": 10755,
+      "title": "Talento",
+      "redirect": true,
+      "target": 10275
+    },
+    {
+      "id": 10756,
+      "title": "Tenacidade",
+      "redirect": true
+    },
+    {
+      "id": 10757,
+      "title": "Tenacidade Mágica",
+      "redirect": true
+    },
+    {
+      "id": 10758,
+      "title": "Cura Mais",
+      "redirect": true
+    },
+    {
+      "id": 10759,
+      "title": "Taxa de Dano Crítico",
+      "redirect": true
+    },
+    {
+      "id": 10760,
+      "title": "Chifre Iluminado"
+    },
+    {
+      "id": 10761,
+      "title": "Ponta Reluzente"
+    },
+    {
+      "id": 10762,
+      "title": "Equitatio"
+    },
+    {
+      "id": 10763,
+      "title": "Couro Dourado"
+    },
+    {
+      "id": 10764,
+      "title": "Lava Quente"
+    },
+    {
+      "id": 10765,
+      "title": "Grande Fornalha"
+    },
+    {
+      "id": 10766,
+      "title": "Têmpera"
+    },
+    {
+      "id": 10767,
+      "title": "Corte Supersônico"
+    },
+    {
+      "id": 10768,
+      "title": "Zéfiro Absoluto"
+    },
+    {
+      "id": 10769,
+      "title": "Voo Elegante"
+    },
+    {
+      "id": 10770,
+      "title": "Garras Afiadas"
+    },
+    {
+      "id": 10771,
+      "title": "Veloz e Furiosa"
+    },
+    {
+      "id": 10772,
+      "title": "Lutadora Ascendente"
+    },
+    {
+      "id": 10773,
+      "title": "Ferrão Polido"
+    },
+    {
+      "id": 10774,
+      "title": "Toxina de Mandara"
+    },
+    {
+      "id": 10775,
+      "title": "Ferroada"
+    },
+    {
+      "id": 10797,
+      "title": "Escuridão",
+      "redirect": true
+    },
+    {
+      "id": 10798,
+      "title": "Esfriamento",
+      "redirect": true
+    },
+    {
+      "id": 10799,
+      "title": "Ardência",
+      "redirect": true
+    },
+    {
+      "id": 10800,
+      "title": "Azar",
+      "redirect": true
+    },
+    {
+      "id": 10801,
+      "title": "Concretação",
+      "redirect": true
+    },
+    {
+      "id": 10802,
+      "title": "Eletrificação",
+      "redirect": true
+    },
+    {
+      "id": 10803,
+      "title": "Intoxicação",
+      "redirect": true
+    },
+    {
+      "id": 10804,
+      "title": "Letargia",
+      "redirect": true
+    },
+    {
+      "id": 10805,
+      "title": "Quietude",
+      "redirect": true
+    },
+    {
+      "id": 10806,
+      "title": "Tristeza",
+      "redirect": true
+    },
+    {
+      "id": 10916,
+      "title": "Serpens",
+      "redirect": true,
+      "target": 10568
+    },
+    {
+      "id": 10917,
+      "title": "Ardor",
+      "redirect": true,
+      "target": 10564
+    },
+    {
+      "id": 10918,
+      "title": "Diluvium",
+      "redirect": true,
+      "target": 10565
+    },
+    {
+      "id": 10919,
+      "title": "Procella",
+      "redirect": true,
+      "target": 10566
+    },
+    {
+      "id": 10920,
+      "title": "Terremotus",
+      "redirect": true,
+      "target": 10567
+    },
+    {
+      "id": 10939,
+      "title": "Reforma"
+    },
+    {
+      "id": 10940,
+      "title": "Reputação"
+    },
+    {
+      "id": 10957,
+      "title": "Caminho da Oração"
+    },
+    {
+      "id": 10963,
+      "title": "Aldeia do Lobo Cinzento"
+    },
+    {
+      "id": 10966,
+      "title": "Aventuras na Aldeia"
+    },
+    {
+      "id": 10969,
+      "title": "Mansão da Desilusão"
+    },
+    {
+      "id": 10970,
+      "title": "Purificação do Santuário"
+    },
+    {
+      "id": 10972,
+      "title": "Cetros do Mau-Olhado"
+    },
+    {
+      "id": 11031,
+      "title": "Pessoas de Rachel"
+    },
+    {
+      "id": 11032,
+      "title": "Equipamentos Cinzentos"
+    },
+    {
+      "id": 11039,
+      "title": "Kumamon"
+    },
+    {
+      "id": 11047,
+      "title": "Torre da Constelação"
+    },
+    {
+      "id": 11048,
+      "title": "Torre Submersa"
+    },
+    {
+      "id": 11068,
+      "title": "Mestres Celestiais"
+    },
+    {
+      "id": 11069,
+      "title": "Ascetas das Almas"
+    },
+    {
+      "id": 11070,
+      "title": "Hiperaprendizes"
+    },
+    {
+      "id": 11071,
+      "title": "Guerrilheiros"
+    },
+    {
+      "id": 11072,
+      "title": "Shinkiro"
+    },
+    {
+      "id": 11073,
+      "title": "Shiranui"
+    },
+    {
+      "id": 11074,
+      "title": "Animistas"
+    },
+    {
+      "id": 11075,
+      "title": "Druidas"
+    },
+    {
+      "id": 11076,
+      "title": "Karnos"
+    },
+    {
+      "id": 11077,
+      "title": "Alitea"
+    },
+    {
+      "id": 11098,
+      "title": "Mestre Celestial",
+      "redirect": true,
+      "target": 11068
+    },
+    {
+      "id": 11099,
+      "title": "Asceta das Almas",
+      "redirect": true,
+      "target": 11069
+    },
+    {
+      "id": 11100,
+      "title": "Hiperaprendiz",
+      "redirect": true,
+      "target": 11070
+    },
+    {
+      "id": 11101,
+      "title": "Guerrilheiro",
+      "redirect": true,
+      "target": 11071
+    },
+    {
+      "id": 11102,
+      "title": "Guerrilheira",
+      "redirect": true,
+      "target": 11071
+    },
+    {
+      "id": 11103,
+      "title": "Animista",
+      "redirect": true,
+      "target": 11074
+    },
+    {
+      "id": 11114,
+      "title": "Mudança de Classe: Mestres Celestiais"
+    },
+    {
+      "id": 11115,
+      "title": "Mudança de Classe: Ascetas das Almas"
+    },
+    {
+      "id": 11116,
+      "title": "Mudança de Classe: Hiperaprendizes"
+    },
+    {
+      "id": 11117,
+      "title": "Mudança de Classe: Guerrilheiros"
+    },
+    {
+      "id": 11118,
+      "title": "Mudança de Classe: Animistas"
+    },
+    {
+      "id": 11119,
+      "title": "Mudança de Classe: Shinkiro e Shiranui"
+    },
+    {
+      "id": 11120,
+      "title": "Mudança de Classe: Shinkiro",
+      "redirect": true,
+      "target": 11119
+    },
+    {
+      "id": 11121,
+      "title": "Mudança de Classe: Shiranui",
+      "redirect": true,
+      "target": 11119
+    },
+    {
+      "id": 11122,
+      "title": "Mausoléu das Mágoas"
+    },
+    {
+      "id": 11213,
+      "title": "A.D.P"
+    },
+    {
+      "id": 11214,
+      "title": "Mira Focalizada"
+    },
+    {
+      "id": 11215,
+      "title": "Perícia com Explosivos"
+    },
+    {
+      "id": 11216,
+      "title": "Fragmentação"
+    },
+    {
+      "id": 11217,
+      "title": "Vigília Noturna"
+    },
+    {
+      "id": 11218,
+      "title": "Tiro Único"
+    },
+    {
+      "id": 11219,
+      "title": "Atirar em Espiral"
+    },
+    {
+      "id": 11220,
+      "title": "Artilharia Pesada"
+    },
+    {
+      "id": 11221,
+      "title": "Fogo de Supressão"
+    },
+    {
+      "id": 11222,
+      "title": "Arremessar Explosivo"
+    },
+    {
+      "id": 11223,
+      "title": "Explosão Gradual"
+    },
+    {
+      "id": 11224,
+      "title": "Detonação Total"
+    },
+    {
+      "id": 11225,
+      "title": "Disparo Automático"
+    },
+    {
+      "id": 11226,
+      "title": "Carta na Manga"
+    },
+    {
+      "id": 11227,
+      "title": "Bombardeio"
+    },
+    {
+      "id": 11247,
+      "title": "Perícia com Talismãs"
+    },
+    {
+      "id": 11248,
+      "title": "Maestria com Almas"
+    },
+    {
+      "id": 11249,
+      "title": "Talismã do Protetor"
+    },
+    {
+      "id": 11250,
+      "title": "Talismã do Guerreiro"
+    },
+    {
+      "id": 11251,
+      "title": "Talismã do Mago"
+    },
+    {
+      "id": 11252,
+      "title": "Convocar Almas"
+    },
+    {
+      "id": 11253,
+      "title": "Totem de Tutela"
+    },
+    {
+      "id": 11254,
+      "title": "Talismã dos Elementos"
+    },
+    {
+      "id": 11255,
+      "title": "Talismã do Ceifeiro"
+    },
+    {
+      "id": 11256,
+      "title": "Exorcizar Assombração"
+    },
+    {
+      "id": 11257,
+      "title": "Talismã do Dragão"
+    },
+    {
+      "id": 11258,
+      "title": "Talismã do Tigre"
+    },
+    {
+      "id": 11259,
+      "title": "Talismã da Fênix"
+    },
+    {
+      "id": 11260,
+      "title": "Talismã do Jabuti"
+    },
+    {
+      "id": 11261,
+      "title": "Talismã das Divindades"
+    },
+    {
+      "id": 11262,
+      "title": "Mandala das Feras"
+    },
+    {
+      "id": 11263,
+      "title": "Reencarnação das Almas"
+    },
+    {
+      "id": 11305,
+      "title": "Físico Autodidata"
+    },
+    {
+      "id": 11306,
+      "title": "Mágico Autodidata"
+    },
+    {
+      "id": 11307,
+      "title": "Golpe de Tyr"
+    },
+    {
+      "id": 11308,
+      "title": "Lâminas Devastadoras"
+    },
+    {
+      "id": 11309,
+      "title": "Choque Violento"
+    },
+    {
+      "id": 11310,
+      "title": "Cortar em Espiral"
+    },
+    {
+      "id": 11311,
+      "title": "Chuva de Meteoritos"
+    },
+    {
+      "id": 11312,
+      "title": "Tempestade de Júpiter"
+    },
+    {
+      "id": 11313,
+      "title": "Esquife Congelante"
+    },
+    {
+      "id": 11314,
+      "title": "Ira da Terra"
+    },
+    {
+      "id": 11315,
+      "title": "Zona Gravitacional"
+    },
+    {
+      "id": 11316,
+      "title": "Espectro Napalm"
+    },
+    {
+      "id": 11317,
+      "title": "Anjo do Poder"
+    },
+    {
+      "id": 11318,
+      "title": "Anjo da Magia"
+    },
+    {
+      "id": 11323,
+      "title": "Pacto com Tigre"
+    },
+    {
+      "id": 11324,
+      "title": "Maestria Mística"
+    },
+    {
+      "id": 11325,
+      "title": "Unhas de Tigre"
+    },
+    {
+      "id": 11326,
+      "title": "Rugido do Tigre"
+    },
+    {
+      "id": 11327,
+      "title": "Patada Felina"
+    },
+    {
+      "id": 11328,
+      "title": "Pacto com Tartaruga"
+    },
+    {
+      "id": 11329,
+      "title": "Esguichar Água"
+    },
+    {
+      "id": 11330,
+      "title": "Festival Marinho"
+    },
+    {
+      "id": 11331,
+      "title": "Luau nas Areias"
+    },
+    {
+      "id": 11332,
+      "title": "Ira da Tartaruga"
+    },
+    {
+      "id": 11333,
+      "title": "Pacto com Cervo"
+    },
+    {
+      "id": 11334,
+      "title": "Cores do Arco-Íris"
+    },
+    {
+      "id": 11335,
+      "title": "Brisa Silvestre"
+    },
+    {
+      "id": 11336,
+      "title": "Lança Galhada"
+    },
+    {
+      "id": 11337,
+      "title": "Aliança Animal"
+    },
+    {
+      "id": 11338,
+      "title": "Bênção da Natureza"
+    },
+    {
+      "id": 11372,
+      "title": "Amanhecer"
+    },
+    {
+      "id": 11373,
+      "title": "Entardecer"
+    },
+    {
+      "id": 11374,
+      "title": "Explosão Crepuscular"
+    },
+    {
+      "id": 11375,
+      "title": "Anoitecer"
+    },
+    {
+      "id": 11376,
+      "title": "Chute Meia-Lua"
+    },
+    {
+      "id": 11377,
+      "title": "Alvorada"
+    },
+    {
+      "id": 11378,
+      "title": "Constelação"
+    },
+    {
+      "id": 11379,
+      "title": "Colapso Estelar"
+    },
+    {
+      "id": 11380,
+      "title": "Explosão Galática"
+    },
+    {
+      "id": 11381,
+      "title": "Perícia com Livro"
+    },
+    {
+      "id": 11382,
+      "title": "Maestria Celestial"
+    },
+    {
+      "id": 11383,
+      "title": "Elo Celestial"
+    },
+    {
+      "id": 11384,
+      "title": "Firmamento"
+    },
+    {
+      "id": 11385,
+      "title": "Miragem"
+    },
+    {
+      "id": 11386,
+      "title": "Infiltrar"
+    },
+    {
+      "id": 11387,
+      "title": "Derreter"
+    },
+    {
+      "id": 11388,
+      "title": "Devorar Pesadelo"
+    },
+    {
+      "id": 11389,
+      "title": "Kunai Distorcida"
+    },
+    {
+      "id": 11390,
+      "title": "Kunai Rotatória"
+    },
+    {
+      "id": 11391,
+      "title": "Kunai Refratada"
+    },
+    {
+      "id": 11392,
+      "title": "Huuma Aderente"
+    },
+    {
+      "id": 11393,
+      "title": "Mahou da Escuridão"
+    },
+    {
+      "id": 11394,
+      "title": "Lâmina das Trevas"
+    },
+    {
+      "id": 11395,
+      "title": "Dança das Trevas"
+    },
+    {
+      "id": 11396,
+      "title": "Centelha das Trevas"
+    },
+    {
+      "id": 11397,
+      "title": "Huuma Andarilho"
+    },
+    {
+      "id": 11398,
+      "title": "Mahou da Chama Vermelha"
+    },
+    {
+      "id": 11399,
+      "title": "Mahou da Névoa Fria"
+    },
+    {
+      "id": 11400,
+      "title": "Mahou da Trovoada"
+    },
+    {
+      "id": 11401,
+      "title": "Mahou do Dragão Áureo"
+    },
+    {
+      "id": 11402,
+      "title": "Pesadelo das Trevas"
+    },
+    {
+      "id": 11403,
+      "title": "Kunai do Pesadelo"
+    },
+    {
+      "id": 11404,
+      "title": "Mahou do Pesadelo"
+    },
+    {
+      "id": 11588,
+      "title": "Aura Assassina"
+    },
+    {
+      "id": 11589,
+      "title": "Arena Noturna"
+    },
+    {
+      "id": 11590,
+      "title": "Queda do Aeroplano"
+    },
+    {
+      "id": 11602,
+      "title": "Praga Mortal"
+    },
+    {
+      "id": 11606,
+      "title": "Armadilha de Sementes"
+    },
+    {
+      "id": 11774,
+      "title": "Falcão dos Ventos",
+      "redirect": true,
+      "target": 10305
+    },
+    {
+      "id": 11775,
+      "title": "Falcões dos Ventos",
+      "redirect": true,
+      "target": 10305
+    },
+    {
+      "id": 11823,
+      "title": "Lápide do Viajante",
+      "redirect": true
+    },
+    {
+      "id": 11824,
+      "title": "Baby Shark"
+    },
+    {
+      "id": 11838,
+      "title": "Ecosfera"
+    },
+    {
+      "id": 11839,
+      "title": "Ecoesfera",
+      "redirect": true,
+      "target": 11838
+    },
+    {
+      "id": 11840,
+      "title": "Ecosferas",
+      "redirect": true,
+      "target": 11838
+    },
+    {
+      "id": 11842,
+      "title": "Estâmina",
+      "redirect": true
+    },
+    {
+      "id": 11845,
+      "title": "Festival Gastronômico"
+    },
+    {
+      "id": 11849,
+      "title": "Issgard"
+    },
+    {
+      "id": 11850,
+      "title": "Equipamento Invernal",
+      "redirect": true,
+      "target": 11875
+    },
+    {
+      "id": 11851,
+      "title": "Castelo de Gelo"
+    },
+    {
+      "id": 11852,
+      "title": "Patrulha da Águia"
+    },
+    {
+      "id": 11853,
+      "title": "Batalha de Simulação"
+    },
+    {
+      "id": 11854,
+      "title": "Operação Destruição"
+    },
+    {
+      "id": 11861,
+      "title": "Pólen Explosivo"
+    },
+    {
+      "id": 11862,
+      "title": "Espinhos Furiosos"
+    },
+    {
+      "id": 11863,
+      "title": "Poder Esmagador"
+    },
+    {
+      "id": 11864,
+      "title": "Explosão de Faíscas"
+    },
+    {
+      "id": 11865,
+      "title": "Laser Triplo"
+    },
+    {
+      "id": 11866,
+      "title": "Baforada Draconiana"
+    },
+    {
+      "id": 11875,
+      "title": "Equipamentos Invernais"
+    },
+    {
+      "id": 11876,
+      "title": "Isgard",
+      "redirect": true,
+      "target": 11849
+    },
+    {
+      "id": 11877,
+      "title": "18",
+      "redirect": true,
+      "target": 10957
+    },
+    {
+      "id": 11878,
+      "title": "19",
+      "redirect": true,
+      "target": 11849
+    },
+    {
+      "id": 11880,
+      "title": "Missões Diárias de Issgard",
+      "redirect": true,
+      "target": 11881
+    },
+    {
+      "id": 11881,
+      "title": "Aventuras em Issgard"
+    },
+    {
+      "id": 11897,
+      "title": "Santa da Purificação"
+    },
+    {
+      "id": 11898,
+      "title": "Esconderijo Subterrâneo"
+    },
+    {
+      "id": 11899,
+      "title": "Mar Congelado"
+    },
+    {
+      "id": 11900,
+      "title": "Procura-se Ajuda"
+    },
+    {
+      "id": 11901,
+      "title": "Ninho da Serpente"
+    },
+    {
+      "id": 12007,
+      "title": "Passe de Batalha 2"
+    },
+    {
+      "id": 12008,
+      "title": "Booster",
+      "redirect": true,
+      "target": 10050
+    },
+    {
+      "id": 12009,
+      "title": "Booster Event",
+      "redirect": true,
+      "target": 10050
+    }
+  ]
+}

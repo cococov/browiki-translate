@@ -1,0 +1,858 @@
+{
+  "skillTitles": {
+    "3026": {
+      "en": "Guided Attack",
+      "es": "Ataque guiado"
+    },
+    "3027": {
+      "en": "Dark Strike",
+      "es": "Golpe oscuro"
+    },
+    "6702": {
+      "en": "Critical Attack",
+      "es": "Ataque crítico"
+    },
+    "6709": {
+      "en": "Blood Drain",
+      "es": "Drenar sangre"
+    },
+    "6710": {
+      "en": "Summon Slaves",
+      "es": "Invocar esbirros"
+    },
+    "6711": {
+      "en": "Change Undead",
+      "es": "Zombificar"
+    },
+    "6712": {
+      "en": "Curse Attack",
+      "es": "Ataque maldito"
+    },
+    "6713": {
+      "en": "Dark Breath",
+      "es": "Aliento oscuro"
+    },
+    "6714": {
+      "en": "Increase AGI",
+      "es": "Aumentar AGI"
+    },
+    "6715": {
+      "en": "Mind Drain",
+      "es": "Drenar mente"
+    },
+    "6716": {
+      "en": "Metamorphosis",
+      "es": "Metamorfosis"
+    },
+    "6717": {
+      "en": "Power Up",
+      "es": "Potenciar"
+    },
+    "6718": {
+      "en": "Rebirth",
+      "es": "Renacer"
+    },
+    "6719": {
+      "en": "Escape",
+      "es": "Escapar"
+    },
+    "6720": {
+      "en": "Self Destruction",
+      "es": "Autodestrucción"
+    },
+    "6721": {
+      "en": "Sleep Attack",
+      "es": "Ataque somnífero"
+    },
+    "6723": {
+      "en": "Talk",
+      "es": "Hablar"
+    },
+    "6724": {
+      "en": "Stun Attack",
+      "es": "Ataque aturdidor"
+    },
+    "6725": {
+      "en": "Invincibility",
+      "es": "Invencibilidad"
+    },
+    "6728": {
+      "en": "Keeping",
+      "es": "Resguardo"
+    },
+    "6730": {
+      "en": "Silence Attack",
+      "es": "Ataque silenciador"
+    },
+    "6748": {
+      "en": "Stop",
+      "es": "Detener"
+    },
+    "6749": {
+      "en": "Suicide",
+      "es": "Sacrificio"
+    },
+    "6764": {
+      "en": "Smoking",
+      "es": "Fumar"
+    },
+    "7781": {
+      "en": "Grand Darkness",
+      "es": "Gran oscuridad"
+    },
+    "7782": {
+      "en": "Dark Blessing",
+      "es": "Bendición maldita"
+    },
+    "8213": {
+      "en": "Relocate",
+      "es": "Desplazar"
+    },
+    "8214": {
+      "en": "Full Strip",
+      "es": "Despojo total"
+    },
+    "8215": {
+      "en": "Gradual Gravity",
+      "es": "Gravedad gradual"
+    },
+    "8216": {
+      "en": "Damage Conversion",
+      "es": "Conversión de daño"
+    },
+    "10110": {
+      "en": "Relieve",
+      "es": "Aliviar"
+    },
+    "10118": {
+      "en": "Tracking Laser",
+      "es": "Láser rastreador"
+    },
+    "10972": {
+      "en": "Evil Eye Scepters",
+      "es": "Cetros del mal de ojo"
+    },
+    "11588": {
+      "en": "Killing Aura",
+      "es": "Aura asesina"
+    },
+    "11606": {
+      "en": "Seed Trap",
+      "es": "Trampa de semillas"
+    }
+  },
+  "phrases": {
+    "Tipo": [
+      "Type",
+      "Tipo"
+    ],
+    "Pré-requisitos": [
+      "Skill requirements",
+      "Requisitos de skill"
+    ],
+    "Alvo": [
+      "Target",
+      "Objetivo"
+    ],
+    "Recarga": [
+      "Cooldown",
+      "Recarga"
+    ],
+    "Conjuração": [
+      "Cast time",
+      "Tiempo de cast"
+    ],
+    "Duração": [
+      "Duration",
+      "Duración"
+    ],
+    "Pós-conjuração": [
+      "After cast delay",
+      "Delay después del cast"
+    ],
+    "Alcance": [
+      "Range",
+      "Alcance"
+    ],
+    "Nv. da habilidade": [
+      "skill level",
+      "nivel de la habilidad"
+    ],
+    "Nv. da hab.": [
+      "skill level",
+      "nivel de la habilidad"
+    ],
+    "Nv. da habil.": [
+      "skill level",
+      "nivel de la habilidad"
+    ],
+    "Nv. da hab": [
+      "skill level",
+      "nivel de la habilidad"
+    ],
+    "Nv da hab.": [
+      "skill level",
+      "nivel de la habilidad"
+    ],
+    "Nv. da habb.": [
+      "skill level",
+      "nivel de la habilidad"
+    ],
+    "Nv. da habe": [
+      "skill level",
+      "nivel de la habilidad"
+    ],
+    "Nv. de habilidade": [
+      "skill level",
+      "nivel de la habilidad"
+    ],
+    "Nv. de habilidades": [
+      "skill level",
+      "nivel de la habilidad"
+    ],
+    "Nv. dahabilidade": [
+      "skill level",
+      "nivel de la habilidad"
+    ],
+    "Nv. habilidade": [
+      "skill level",
+      "nivel de la habilidad"
+    ],
+    "Nv. hab.": [
+      "skill level",
+      "nivel de la habilidad"
+    ],
+    "Nv. da hbilidade": [
+      "skill level",
+      "nivel de la habilidad"
+    ],
+    "Nv. de": [
+      "level of",
+      "nivel de"
+    ],
+    "Nv.": [
+      "level",
+      "nivel"
+    ],
+    "Nível": [
+      "Level",
+      "Nivel"
+    ],
+    "Nv": [
+      "Lv",
+      "Nv"
+    ],
+    "Nível | Redução de dano": [
+      "Level | Damage reduction",
+      "Nivel | Reducción de daño"
+    ],
+    "Redução de dano físico e mágico recebido.": [
+      "Reduces incoming physical and magic damage.",
+      "Reduce el daño físico y mágico recibido."
+    ],
+    "segundos": [
+      "seconds",
+      "segundos"
+    ],
+    "segundo": [
+      "second",
+      "segundo"
+    ],
+    "seg.": [
+      "s",
+      "s"
+    ],
+    "minutos": [
+      "minutes",
+      "minutos"
+    ],
+    "células": [
+      "cells",
+      "celdas"
+    ],
+    "célula": [
+      "cell",
+      "celda"
+    ],
+    "Aleatório": [
+      "Random",
+      "Aleatorio"
+    ],
+    "Armadilha": [
+      "Trap",
+      "Trampa"
+    ],
+    "Artilharia": [
+      "Artillery",
+      "Artillería"
+    ],
+    "Brutos": [
+      "Brutes",
+      "Brutos"
+    ],
+    "Bruto": [
+      "Brute",
+      "Bruto"
+    ],
+    "Insetos": [
+      "Insects",
+      "Insectos"
+    ],
+    "Inseto": [
+      "Insect",
+      "Insecto"
+    ],
+    "Chão": [
+      "Ground",
+      "Suelo"
+    ],
+    "Classe": [
+      "Class",
+      "Clase"
+    ],
+    "Grupo": [
+      "Party",
+      "Party"
+    ],
+    "Membros do Grupo": [
+      "Party members",
+      "Miembros de la party"
+    ],
+    "Líder do clã": [
+      "Guild leader",
+      "Líder del clan"
+    ],
+    "Mestre": [
+      "Champion",
+      "Campeón"
+    ],
+    "Monstro": [
+      "Monster",
+      "Monstruo"
+    ],
+    "Monstros": [
+      "Monsters",
+      "Monstruos"
+    ],
+    "Oponente": [
+      "Opponent",
+      "Oponente"
+    ],
+    "Oponentes": [
+      "Opponents",
+      "Oponentes"
+    ],
+    "Personagem": [
+      "Character",
+      "Personaje"
+    ],
+    "Personagens": [
+      "Characters",
+      "Personajes"
+    ],
+    "Usuário": [
+      "Self",
+      "Usuario"
+    ],
+    "Usuária": [
+      "Self",
+      "Usuario"
+    ],
+    "familiares": [
+      "spirits",
+      "espíritus"
+    ],
+    "evoluções": [
+      "advanced classes",
+      "clases avanzadas"
+    ],
+    "Ativa": [
+      "Active",
+      "Activa"
+    ],
+    "Ofensiva": [
+      "Offensive",
+      "Ofensiva"
+    ],
+    "Passiva": [
+      "Passive",
+      "Pasiva"
+    ],
+    "Suporte": [
+      "Support",
+      "Soporte"
+    ],
+    "Até levantar-se": [
+      "Until standing up",
+      "Hasta levantarse"
+    ],
+    "Até o HP chegar a": [
+      "Until HP reaches",
+      "Hasta que el HP llegue a"
+    ],
+    "Até o SP chegar a zero": [
+      "Until SP reaches zero",
+      "Hasta que el SP llegue a cero"
+    ],
+    "Indefinida": [
+      "Indefinite",
+      "Indefinida"
+    ],
+    "Infinita": [
+      "Infinite",
+      "Infinita"
+    ],
+    "Limitada pelo SP": [
+      "Limited by SP",
+      "Limitada por el SP"
+    ],
+    "Permanente": [
+      "Permanent",
+      "Permanente"
+    ],
+    "Próximos": [
+      "Next",
+      "Próximos"
+    ],
+    "Ver tabela": [
+      "See table",
+      "Ver tabla"
+    ],
+    "Até": [
+      "Up to",
+      "Hasta"
+    ],
+    "ataques": [
+      "attacks",
+      "ataques"
+    ],
+    "magias": [
+      "spells",
+      "hechizos"
+    ],
+    "golpes": [
+      "hits",
+      "golpes"
+    ],
+    "Amuletos": [
+      "Charms",
+      "Amuletos"
+    ],
+    "Nenhum": [
+      "None",
+      "Ninguno"
+    ],
+    "Missão": [
+      "Quest",
+      "Misión"
+    ],
+    "Quests": [
+      "Quests",
+      "Misiones"
+    ],
+    "Quest": [
+      "Quest",
+      "Misión"
+    ],
+    "Noviços": [
+      "Acolytes",
+      "Acólitos"
+    ],
+    "Alquimistas": [
+      "Alchemists",
+      "Alquimistas"
+    ],
+    "Espiritualistas": [
+      "Soul Linkers",
+      "Enlazadores de almas"
+    ],
+    "Templários": [
+      "Crusaders",
+      "Cruzados"
+    ],
+    "Superaprendizes": [
+      "Super Novices",
+      "Supernovatos"
+    ],
+    "Mercenários": [
+      "Assassins",
+      "Asesinos"
+    ],
+    "Cavaleiros": [
+      "Knights",
+      "Caballeros"
+    ],
+    "Paladinos": [
+      "Paladins",
+      "Paladines"
+    ],
+    "Sacerdotes": [
+      "Priests",
+      "Sacerdotes"
+    ],
+    "Mestre Taekown": [
+      "Taekwon Master",
+      "Maestro Taekwon"
+    ],
+    "ATQ": [
+      "ATK",
+      "ATQ"
+    ],
+    "ATQM": [
+      "MATK",
+      "ATQM"
+    ],
+    "DES": [
+      "DEX",
+      "DES"
+    ],
+    "FOR": [
+      "STR",
+      "FUE"
+    ],
+    "SOR": [
+      "LUK",
+      "SUE"
+    ],
+    "e": [
+      "and",
+      "y"
+    ],
+    "ou": [
+      "or",
+      "o"
+    ],
+    "com": [
+      "with",
+      "con"
+    ],
+    "de": [
+      "of",
+      "de"
+    ],
+    "do": [
+      "of",
+      "de"
+    ],
+    "da": [
+      "of",
+      "de"
+    ],
+    "o": [
+      "the",
+      "el"
+    ],
+    "a": [
+      "to",
+      "a"
+    ],
+    "em": [
+      "in",
+      "en"
+    ],
+    "por": [
+      "per",
+      "por"
+    ],
+    "no": [
+      "on",
+      "en"
+    ],
+    "na": [
+      "on",
+      "en"
+    ],
+    "31x31": [
+      "31×31",
+      "31×31"
+    ],
+    "Condenação": [
+      "Condemnation",
+      "Condena"
+    ],
+    "M.E.C.H.A.": [
+      "M.E.C.H.A.",
+      "M.E.C.H.A."
+    ],
+    "Taekown": [
+      "Taekwon",
+      "Taekwon"
+    ],
+    "Nv. da ha.": [
+      "skill level",
+      "nivel de la habilidad"
+    ],
+    "evoluído": [
+      "evolved",
+      "evolucionado"
+    ],
+    "evoluída": [
+      "evolved",
+      "evolucionada"
+    ],
+    "Completar Missão ao lado!": [
+      "Complete the associated quest!",
+      "¡Completa la misión asociada!"
+    ],
+    "Nenhuma": [
+      "None",
+      "Ninguna"
+    ],
+    "Nível base": [
+      "Base level",
+      "Nivel base"
+    ],
+    "Encerramento": [
+      "Ending",
+      "Finalización"
+    ],
+    "Bayeri": [
+      "Bayeri",
+      "Bayeri"
+    ],
+    "Dieter": [
+      "Dieter",
+      "Dieter"
+    ],
+    "Eira": [
+      "Eira",
+      "Eira"
+    ],
+    "Eleanor": [
+      "Eleanor",
+      "Eleanor"
+    ],
+    "Sera": [
+      "Sera",
+      "Sera"
+    ],
+    "Amistr": [
+      "Amistr",
+      "Amistr"
+    ],
+    "Filir": [
+      "Filir",
+      "Filir"
+    ],
+    "Lif": [
+      "Lif",
+      "Lif"
+    ],
+    "Vanilmirth": [
+      "Vanilmirth",
+      "Vanilmirth"
+    ],
+    "Mago": [
+      "Mage",
+      "Mago"
+    ],
+    "Arqueiro": [
+      "Archer",
+      "Arquero"
+    ],
+    "Noviço": [
+      "Acolyte",
+      "Acólito"
+    ],
+    "Cavaleiro": [
+      "Knight",
+      "Caballero"
+    ],
+    "Sacerdote": [
+      "Priest",
+      "Sacerdote"
+    ],
+    "Bruxo": [
+      "Wizard",
+      "Hechicero"
+    ],
+    "Ferreiro": [
+      "Blacksmith",
+      "Herrero"
+    ],
+    "Caçador": [
+      "Hunter",
+      "Cazador"
+    ],
+    "Mercenário": [
+      "Assassin",
+      "Asesino"
+    ],
+    "Templário": [
+      "Crusader",
+      "Cruzado"
+    ],
+    "Monge": [
+      "Monk",
+      "Monje"
+    ],
+    "Sábio": [
+      "Sage",
+      "Sabio"
+    ],
+    "Arruaceiro": [
+      "Rogue",
+      "Pícaro"
+    ],
+    "Alquimista": [
+      "Alchemist",
+      "Alquimista"
+    ],
+    "Bardo": [
+      "Bard",
+      "Bardo"
+    ],
+    "Odalisca": [
+      "Dancer",
+      "Bailarina"
+    ],
+    "Superaprendiz": [
+      "Super Novice",
+      "Superprincipiante"
+    ],
+    "Justiceiro": [
+      "Gunslinger",
+      "Pistolero"
+    ],
+    "Ninja": [
+      "Ninja",
+      "Ninja"
+    ],
+    "Cigana": [
+      "Destiny Dancer",
+      "Gitana"
+    ],
+    "Taekwon": [
+      "TaeKwon Boy",
+      "Taekwon"
+    ],
+    "Mestre Taekwon": [
+      "Taekwon Master",
+      "Maestro de Taekwon"
+    ],
+    "Espiritualista": [
+      "Soul Linker",
+      "Vinculador de Almas"
+    ],
+    "Arcano": [
+      "Warlock",
+      "Brujo"
+    ],
+    "Trovador": [
+      "Troubadour",
+      "Trovador"
+    ],
+    "Musa": [
+      "Wanderer",
+      "Nómada"
+    ],
+    "Arqueiros": [
+      "Archers",
+      "Arqueros"
+    ],
+    "Arruaceiros": [
+      "Rogues",
+      "Pícaros"
+    ],
+    "Caçadores": [
+      "Hunters",
+      "Cazadores"
+    ],
+    "Bardos": [
+      "Bards",
+      "Bardos"
+    ],
+    "Odaliscas": [
+      "Dancers",
+      "Bailarinas"
+    ],
+    "Menestréis": [
+      "Minstrels",
+      "Ministriles"
+    ],
+    "Ciganas": [
+      "Destiny Dancers",
+      "Gitanas"
+    ],
+    "Bruxos": [
+      "Wizards",
+      "Hechiceros"
+    ],
+    "Sábios": [
+      "Sages",
+      "Sabios"
+    ],
+    "Magos": [
+      "Mages",
+      "Magos"
+    ],
+    "Trovadores": [
+      "Troubadours",
+      "Trovadores"
+    ],
+    "Musas": [
+      "Wanderers",
+      "Nómadas"
+    ],
+    "Corrente_Elétrica": [
+      "Chain Lightning",
+      "Relámpago de Cadena"
+    ],
+    "Vôo Frenético": [
+      "Flitting",
+      "Revoloteo"
+    ],
+    "Bis": [
+      "Encore",
+      "Una más"
+    ],
+    "Impulso no Carrinho": [
+      "Cart Boost",
+      "Potenciador de Carreta"
+    ],
+    "Caprichos de Loki": [
+      "Loki Capriccio",
+      "Capricho de Loki"
+    ],
+    "Maestria Elemental": [
+      "Elemental Spirit Mastery",
+      "Maestría Elemental"
+    ],
+    "Mammonita": [
+      "Mammonite",
+      "Mammonita"
+    ],
+    "Coma": [
+      "Coma",
+      "Coma"
+    ],
+    "Ragnarök": [
+      "Ragnarok",
+      "Ragnarok"
+    ],
+    "Frenético": [
+      "Berserk Kaizer",
+      "Káiser Berserk"
+    ],
+    "Cristal": [
+      "Crystal",
+      "Cristal"
+    ],
+    "Réquiem de Niflheim": [
+      "Nifflheim Requiem",
+      "Réquiem de Nifflheim"
+    ],
+    "Execução Aurora": [
+      "Diamond Storm",
+      "Tormenta de Diamantes"
+    ],
+    "Tremor de Terra": [
+      "Terra Drive",
+      "Impulso de Tierra"
+    ],
+    "Impacto": [
+      "Crash",
+      "Choque"
+    ]
+  }
+}
