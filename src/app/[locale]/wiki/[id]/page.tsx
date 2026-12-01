@@ -7,7 +7,7 @@ import { ArticleBody } from "@/components/article-body";
 import { ArticleNavigation } from "@/components/article-navigation";
 import { getPresentation } from "@/lib/article-presentation";
 import { SourceLink, WikiShell } from "@/components/wiki-shell";
-import { articlePath, entryPath, getEntry, getPublishedArticles, getReference, getTitle, getTranslation, historyUrl, home, license, revisionUrl } from "@/lib/catalog";
+import { articlePath, entries, entryPath, getEntry, getPublishedArticles, getReference, getTitle, getTranslation, historyUrl, home, license, revisionUrl } from "@/lib/catalog";
 import { copy, isLocale, readingLocales } from "@/lib/locales";
 import { getInfoboxes, getNewerRevision, getRevisionDate, revisionsCheckedAt } from "@/lib/article-revisions";
 
@@ -16,7 +16,9 @@ type Props = { params: Promise<{ locale: string; id: string }> };
 export const dynamic = "force-static";
 
 export function generateStaticParams() {
-  return readingLocales.flatMap(locale => getPublishedArticles(locale).map(({ id }) => ({ locale, id: String(id) })));
+  const aliases = entries.filter(entry => entry.redirect && entry.target);
+  return readingLocales.flatMap(locale => [...getPublishedArticles(locale), ...aliases]
+    .map(({ id }) => ({ locale, id: String(id) })));
 }
 
 async function resolveArticle({ params }: Props) {
@@ -24,12 +26,6 @@ async function resolveArticle({ params }: Props) {
   if (!isLocale(locale) || !/^[1-9]\d*$/.test(id)) notFound();
   const entry = getEntry(id);
   if (!entry) notFound();
-  if (entry.id === home.id) permanentRedirect(articlePath(locale, entry.id));
-  if (locale !== "pt" && entry.redirect) {
-    const destination = entryPath(locale, entry);
-    if (destination.startsWith("/")) permanentRedirect(destination);
-    redirect(destination);
-  }
   return { locale, entry };
 }
 
@@ -37,6 +33,7 @@ export async function generateMetadata(props: Props): Promise<Metadata> {
   const { locale, entry } = await resolveArticle(props);
   const title = getTitle(entry, locale);
   if (locale === "pt") return { title, robots: { index: false, follow: true } };
+  if (entry.redirect || entry.id === home.id) return {};
 
   const article = getTranslation(entry.id, locale) ?? getReference(entry.id, locale);
   const other = locale === "es" ? "en" : "es";
@@ -54,6 +51,12 @@ export async function generateMetadata(props: Props): Promise<Metadata> {
 
 export default async function WikiArticle(props: Props) {
   const { locale, entry } = await resolveArticle(props);
+  if (entry.id === home.id) permanentRedirect(articlePath(locale, entry.id));
+  if (locale !== "pt" && entry.redirect) {
+    const destination = entryPath(locale, entry);
+    if (destination.startsWith("/")) permanentRedirect(destination);
+    redirect(destination);
+  }
   const text = copy[locale];
   if (locale === "pt") return <WikiShell entry={entry} locale={locale}>
     <div className="article-heading simple"><h1>{entry.title}</h1><SourceLink entry={entry} locale={locale} /></div>
