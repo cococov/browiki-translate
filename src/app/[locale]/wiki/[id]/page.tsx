@@ -1,5 +1,5 @@
 import { readFile } from "node:fs/promises";
-import { ChevronRight } from "lucide-react";
+import { CalendarDays, ChevronRight, History } from "lucide-react";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound, permanentRedirect } from "next/navigation";
@@ -7,6 +7,7 @@ import { ArticleBody } from "@/components/article-body";
 import { SourceLink, WikiShell } from "@/components/wiki-shell";
 import { articlePath, getEntry, getPublishedArticles, getReference, getTitle, getTranslation, historyUrl, home, license, revisionUrl } from "@/lib/catalog";
 import { copy, isLocale, readingLocales } from "@/lib/locales";
+import { getInfoboxes, getNewerRevision, getRevisionDate, revisionsCheckedAt } from "@/lib/article-revisions";
 
 type Props = { params: Promise<{ locale: string; id: string }> };
 
@@ -56,6 +57,9 @@ export default async function WikiArticle(props: Props) {
   const translation = getTranslation(entry.id, locale);
   const guide = translation ?? getReference(entry.id, locale);
   const htmlFile = translation?.htmlFile;
+  const modified = translation && getRevisionDate(translation.sourceRevision);
+  const newer = modified && getNewerRevision(entry.id, modified);
+  const dateFormat = new Intl.DateTimeFormat(locale, { dateStyle: "long", timeZone: "UTC" });
   const content = htmlFile
     ? await readFile(`${process.cwd()}/data/article-bodies/${htmlFile}`, "utf8")
     : guide?.markdown;
@@ -68,18 +72,31 @@ export default async function WikiArticle(props: Props) {
         <ChevronRight size={14} aria-hidden="true" />
         <span aria-current="page" lang={!guide && title === entry.title ? "pt-BR" : undefined}>{title}</span>
       </nav>
-      <div className="article-heading">
+      <div className="article-heading" id="wiki-start">
         {guide && <p className="article-kind">{translation?.automatic ? reading.machineTranslation : translation ? reading.translation : reading.summary}</p>}
         <h1 lang={!guide && title === entry.title ? "pt-BR" : undefined}>{title}</h1>
         {guide ? (!htmlFile && <p className="article-description">{guide.description}</p>) : <p className="article-description">{reading.unavailable}</p>}
         <SourceLink entry={entry} locale={locale} />
+        {modified && <div className="article-dates">
+          <span><CalendarDays size={15} aria-hidden="true" />{reading.sourceModified}
+            <time dateTime={modified}>{dateFormat.format(new Date(modified))}</time>
+          </span>
+          {newer && <a href={revisionUrl(newer.id)} hrefLang="pt-BR">
+            <History size={15} aria-hidden="true" />{reading.newerRevision}
+            <time dateTime={newer.timestamp}>{dateFormat.format(new Date(newer.timestamp))}</time>
+          </a>}
+        </div>}
         {!guide && related && <Link className="button button-outline related" href={articlePath(locale, related.id)}>{getTitle(related, locale)}</Link>}
       </div>
-      {content && <ArticleBody content={content} locale={locale} html={Boolean(htmlFile)} />}
+      {content && <ArticleBody content={content} locale={locale} html={Boolean(htmlFile)}
+        infoboxes={translation && getInfoboxes(translation.sourceRevision)} />}
       <aside className="source-note">
         <span>{text.credit} <a href={historyUrl(entry)} hrefLang="pt-BR">bROWiki · {reading.contributors}</a>. {text.role}</span>
         <a href={license} rel="license">CC BY 3.0</a>
         {translation && <a href={revisionUrl(translation.sourceRevision)} hrefLang="pt-BR">{reading.revision}</a>}
+        {modified && <span>{reading.sourceChecked}{" "}
+          <time dateTime={revisionsCheckedAt}>{dateFormat.format(new Date(revisionsCheckedAt))}</time>
+        </span>}
       </aside>
     </article>
   </WikiShell>;

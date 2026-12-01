@@ -1,0 +1,253 @@
+import type { Element, ElementContent, Root, RootContent, Text } from "hast";
+import itemNames from "../../data/item-names.json" with { type: "json" };
+import terminology from "../../data/terminology.json" with { type: "json" };
+import type { ReadingLocale } from "./locales.ts";
+
+const skillTitles: Record<string, unknown> = terminology.skillTitles;
+const names: Record<string, Partial<Record<ReadingLocale, string>>> = itemNames;
+const itemLinks = [
+  /^https?:\/\/(?:www\.)?divine-pride\.net\/database\/item\/([1-9]\d*)(?:[/?#]|$)/i,
+  /^https?:\/\/ro\.gnjoy(?:americas|latam)\.com\/(?:(?:en|es|pt)\/)?intro\/database\/(?:armor|weapon|consumable|card|etc|costume)\/detail\/([1-9]\d*)(?:[/?#]|$)/i,
+];
+
+// These links illustrate equipment types in bROWiki's attack-speed tables.
+const equipmentTypes: Record<string, Record<ReadingLocale, string>> = {
+  2103: { en: "Shield", es: "Escudo" },
+  13035: { en: "Dagger", es: "Daga" },
+  1503: { en: "Mace", es: "Maza" },
+  1101: { en: "Sword", es: "Espada" },
+  1612: { en: "Staff", es: "Báculo" },
+  1303: { en: "Axe", es: "Hacha" },
+  2001: { en: "Two-handed Staff", es: "Báculo de dos manos" },
+  1703: { en: "Bow", es: "Arco" },
+  1362: { en: "Two-handed Axe", es: "Hacha de dos manos" },
+  1550: { en: "Book", es: "Libro" },
+  21042: { en: "Two-handed Sword", es: "Espada de dos manos" },
+  1409: { en: "Spear", es: "Lanza" },
+  1461: { en: "Two-handed Spear", es: "Lanza de dos manos" },
+  1807: { en: "Knuckle", es: "Nudillera" },
+  13034: { en: "Left-hand Dagger", es: "Daga en la mano izquierda" },
+  13301: { en: "Huuma Shuriken", es: "Shuriken Huuma" },
+  1903: { en: "Instrument", es: "Instrumento musical" },
+  1261: { en: "Katar", es: "Katar" },
+  1957: { en: "Whip", es: "Látigo" },
+  13100: { en: "Revolver", es: "Pistola" },
+  13153: { en: "Rifle", es: "Rifle" },
+  13157: { en: "Gatling Gun", es: "Ametralladora" },
+  13173: { en: "Shotgun", es: "Escopeta" },
+  13162: { en: "Grenade Launcher", es: "Lanzagranadas" },
+};
+
+type Section = { id: string; label: string; level: number; children: Section[] };
+type Options = {
+  locale: ReadingLocale;
+  infoboxes: readonly number[];
+  index: string;
+  start: string;
+  details: string;
+  overview: string;
+  mount: string;
+};
+
+const text = (value: string): Text => ({ type: "text", value });
+const element = (tagName: string, properties: Element["properties"] = {}, children: ElementContent[] = []): Element =>
+  ({ type: "element", tagName, properties, children });
+
+function textNodes(node: Element): Text[] {
+  return node.children.flatMap(child => child.type === "text" ? [child] : child.type === "element" ? textNodes(child) : []);
+}
+
+function childId(node: Element): string | undefined {
+  return typeof node.properties.id === "string" ? node.properties.id
+    : node.children.filter((child): child is Element => child.type === "element").map(childId).find(Boolean);
+}
+
+function childrenOf(parent: Element, tag: string): Element[] {
+  return parent.children.filter((child): child is Element => child.type === "element" && child.tagName === tag);
+}
+
+function allElements(parent: Element | Root): Element[] {
+  const children: RootContent[] = parent.children;
+  return children.filter((child): child is Element => child.type === "element");
+}
+
+function normalizeSpritePanels(node: Element, group: string, mount: string) {
+  if (node.tagName !== "div") return false;
+  const [header] = childrenOf(node, "header");
+  const [section] = childrenOf(node, "section");
+  if (!header || !section || allElements(node).length !== 2) return false;
+  const [navigation] = childrenOf(header, "nav");
+  const panels = childrenOf(section, "article");
+  if (!navigation || !panels.length || panels.length !== allElements(section).length) return false;
+
+  const labels = new Map(childrenOf(navigation, "a").flatMap(link => {
+    const href = link.properties.href;
+    if (typeof href !== "string" || !href.startsWith("#tabber-")) return [];
+    const label = href === "#tabber-Montaria" ? mount : textNodes(link).map(part => part.value).join("").trim();
+    return [[`user-content-${href.slice(1)}`, label]];
+  }));
+  if (panels.some(panel => typeof panel.properties.id !== "string" || !labels.get(panel.properties.id))) return false;
+
+  node.properties.className = ["wiki-sprites"];
+  node.children = panels.map((panel, index) => {
+    const id = String(panel.properties.id);
+    return element("details", { id, name: group, open: index === 0 }, [
+      element("summary", { className: ["wiki-sprite-toggle"] }, [text(labels.get(id)!)]),
+      ...panel.children,
+    ]);
+  });
+  return true;
+}
+
+function skillList(table: Element) {
+  const [body] = childrenOf(table, "tbody");
+  if (!body || allElements(table).length !== 1) return undefined;
+  const rows = childrenOf(body, "tr");
+  if (rows.length !== allElements(body).length) return undefined;
+  const skills: Element[] = [];
+
+  for (const row of rows) {
+    const cells = childrenOf(row, "td");
+    if (cells.length < 2 || cells.length !== allElements(row).length) return undefined;
+    for (let index = 0; index < cells.length; index += 2) {
+      const marker = cells[index];
+      if (allElements(marker).length || textNodes(marker).some(part => part.value.trim())) return undefined;
+      const cell = cells[index + 1];
+      if (!cell) continue;
+      const [inner] = childrenOf(cell, "table");
+      if (!inner && !allElements(cell).length && !textNodes(cell).some(part => part.value.trim())) continue;
+      if (!inner || allElements(cell).length !== 1) return undefined;
+      const [innerBody] = childrenOf(inner, "tbody");
+      const [line] = innerBody ? childrenOf(innerBody, "tr") : [];
+      if (!innerBody || !line || allElements(innerBody).length !== 1) return undefined;
+      const [iconCell, labelCell] = childrenOf(line, "td");
+      if (!iconCell || !labelCell || allElements(line).length !== 2) return undefined;
+      const [label] = childrenOf(labelCell, "a");
+      const href = label?.properties.href;
+      const id = typeof href === "string" ? /^\/wiki\/([1-9]\d*)$/.exec(href)?.[1] : undefined;
+      if (!id || !skillTitles[id] || allElements(labelCell).length !== 1) return undefined;
+      const icon = allElements(iconCell).flatMap(node => node.tagName === "a" ? [node] : childrenOf(node, "a"))[0];
+      if (!icon || icon.properties.href !== href || childrenOf(icon, "img").length !== 1) return undefined;
+      skills.push(element("li", {}, [
+        element("a", { href }, [...icon.children, ...label.children]),
+      ]));
+    }
+  }
+  if (skills.length < 2) return undefined;
+  return element("ul", { className: ["wiki-skill-list"] }, skills);
+}
+
+function isAttackSpeedTable(table: Element): boolean {
+  const header = table.children.find(child => child.type === "element" && child.tagName === "tbody");
+  const row = header?.type === "element" && header.children.find(child => child.type === "element" && child.tagName === "tr");
+  if (!row || row.type !== "element") return false;
+  return row.children.some(cell => cell.type === "element" &&
+    cell.children.some(part => part.type === "element" && part.properties.href === "/wiki/1834"));
+}
+
+function localizeItem(anchor: Element, locale: ReadingLocale, attackSpeed: boolean) {
+  const href = anchor.properties.href;
+  if (typeof href !== "string") return;
+  const item = itemLinks.map(pattern => pattern.exec(href)?.[1]).find(Boolean);
+  const name = item && (attackSpeed ? equipmentTypes[item] : names[item])?.[locale];
+  if (!name) return;
+  const label = textNodes(anchor).filter(fragment => fragment.value.trim());
+  if (label.length !== 1 || !/\p{L}/u.test(label[0].value)) return;
+  const original = label[0].value;
+  const slot = original.trimEnd().match(/\s*\[[0-4]\]$/)?.[0];
+  const leading = original.slice(0, original.length - original.trimStart().length);
+  const trailing = original.slice(original.trimEnd().length);
+  label[0].value = leading + name + (slot ?? "") + trailing;
+}
+
+function sectionList(sections: Section[]): Element {
+  return element("ul", {}, sections.map(({ id, label, children }) => element("li", {}, [
+    element("a", { href: `#${id}` }, [text(label)]),
+    ...(children.length ? [sectionList(children)] : []),
+  ])));
+}
+
+export function layoutWikiContent(options: Options) {
+  return (tree: Root) => {
+    const offsets = new Set(options.infoboxes);
+    const sections: Section[] = [];
+    const ancestry: Section[] = [];
+    const tables: { parent: Root | Element; table: Element; boxed: boolean }[] = [];
+    let tableOffset = 0;
+    let generatedHeading = 0;
+    let spriteGroup = 0;
+
+    function inspect(parent: Root | Element, insideTable = false, attackSpeed = false) {
+      for (const node of parent.children) {
+        if (node.type !== "element") continue;
+        if (node.tagName === "table") {
+          const boxed = offsets.has(tableOffset++);
+          if (!insideTable) tables.push({ parent, table: node, boxed });
+          inspect(node, true, attackSpeed || isAttackSpeedTable(node));
+          continue;
+        }
+        if (node.tagName === "a") localizeItem(node, options.locale, attackSpeed);
+        if (node.tagName === "th" && node.children.length === 1) {
+          const [label] = node.children;
+          if (label.type === "text" && label.value.trim() === "Sprita") label.value = "Sprite";
+        }
+        if (insideTable && normalizeSpritePanels(node, `wiki-sprites-${spriteGroup + 1}`, options.mount)) spriteGroup++;
+        if (!insideTable && /^h[1-6]$/.test(node.tagName)) {
+          if (node.tagName === "h1") node.tagName = "h2";
+          const level = Number(node.tagName[1]);
+          const label = textNodes(node).map(fragment => fragment.value).join("").trim().replace(/\s+/g, " ");
+          if (label) {
+            const existingId = childId(node);
+            const id = existingId ?? `wiki-heading-${++generatedHeading}`;
+            if (!existingId) node.properties.id = id;
+            const section = { id, label, level, children: [] };
+            while (ancestry.length && ancestry[ancestry.length - 1].level >= level) ancestry.pop();
+            (ancestry.at(-1)?.children ?? sections).push(section);
+            ancestry.push(section);
+          }
+        }
+        inspect(node, insideTable, attackSpeed);
+      }
+    }
+
+    inspect(tree);
+    const boxes = tables.filter(({ boxed }) => boxed);
+    const primary = boxes.length === 1 ? boxes[0] : undefined;
+    const tableFrame = (table: Element) => element("div", { className: ["table-scroll"], tabIndex: 0 }, [table]);
+    for (const entry of tables) {
+      const { parent, table, boxed } = entry;
+      const index = parent.children.indexOf(table);
+      if (entry === primary) {
+        parent.children.splice(index, 1);
+      } else {
+        const frame = (boxed ? undefined : skillList(table)) ?? tableFrame(table);
+        parent.children[index] = boxed ? element("div", { className: ["wiki-inline-facts"] }, [frame]) : frame;
+      }
+    }
+
+    const hasProse = tree.children.some(node => node.type === "element" && textNodes(node).some(part => part.value.trim()));
+    if (!sections.length && hasProse) {
+      sections.push({ id: "wiki-overview", label: options.overview, level: 2, children: [] });
+      if (primary) tree.children.unshift(element("h2", {}, [text(options.overview)]));
+    }
+    const links = [
+      { id: "wiki-start", label: options.start, level: 1, children: [] },
+      ...sections,
+      ...(primary ? [{ id: "wiki-details", label: options.details, level: 2, children: [] }] : []),
+    ];
+    const nav = element("nav", { className: ["wiki-contents"], ariaLabel: options.index }, [
+      element("details", { open: true }, [
+        element("summary", { className: ["wiki-contents-title"] }, [text(options.index)]),
+        sectionList(links),
+      ]),
+    ]);
+    const facts = primary && element("aside", {
+      id: "wiki-details", className: ["wiki-facts", "prose"], ariaLabel: options.details,
+    }, [tableFrame(primary.table)]);
+    const prose = element("div", { className: ["wiki-prose", "prose"], id: "wiki-overview" },
+      tree.children.filter((child): child is ElementContent => child.type !== "doctype"));
+    tree.children = [element("div", {
+      className: ["wiki-columns", ...(facts ? ["wiki-columns-with-facts"] : [])],
+    }, [nav, ...(facts ? [facts] : []), prose])];
+  };
+}

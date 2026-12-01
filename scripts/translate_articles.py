@@ -49,7 +49,14 @@ def numbers(value):
     return [re.sub(r"[\s.,]", "", token) for token in NUMBER.findall(value)]
 
 
-def localize_links(document):
+def is_infobox(element):
+    return (
+        "infobox" in element.get("class", "").split()
+        or bool(re.search(r"(?:^|;)\s*float\s*:\s*right\b", element.get("style", ""), re.IGNORECASE))
+    )
+
+
+def localize_links(document, mark_infoboxes):
     for element in document.iter():
         if not isinstance(element.tag, str):
             continue
@@ -57,6 +64,8 @@ def localize_links(document):
         src = element.get("src")
         keep = {key: value for key, value in element.attrib.items()
                 if key in {"alt", "colspan", "height", "id", "rowspan", "scope", "width"}}
+        if mark_infoboxes and element.tag == "table" and is_infobox(element):
+            keep["class"] = "wiki-infobox"
         element.attrib.clear()
         element.attrib.update(keep)
         if href and not href.startswith("#"):
@@ -78,14 +87,14 @@ def localize_links(document):
                 element.drop_tree()
 
 
-def prepare(source):
+def prepare(source, *, mark_infoboxes=False):
     document = html.fragment_fromstring(source["html"], create_parent="div")
     etree.strip_elements(document, etree.Comment, *MARKUP, with_tail=False)
     chrome = "contains(concat(' ', normalize-space(@class), ' '), ' {} ')"
     excluded = " or ".join(chrome.format(name) for name in ("mw-editsection", "navbox", "toc"))
     for element in document.xpath(f".//*[{excluded}]"):
         element.drop_tree()
-    localize_links(document)
+    localize_links(document, mark_infoboxes)
     return document
 
 
