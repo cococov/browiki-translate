@@ -37,7 +37,9 @@ Para importar una edición revisada, usa un JSON con una entrada por par ID e id
 ]
 ```
 
-Markdown admite listas, tablas y enlaces. Para enlaces locales usa `/wiki/<id>`. Para imágenes con permiso, guarda el archivo en `public/media/` y usa su ruta `/media/…`. Verifica nombres de clases, habilidades e ítems contra el cliente LATAM correspondiente. `data/terminology.json` conserva el glosario de habilidades de ROLA Tools para consultar términos y localizar títulos por ID.
+Markdown admite listas, tablas y enlaces. Para enlaces locales usa `/wiki/<id>`. Verifica nombres de clases, habilidades e ítems contra el cliente LATAM correspondiente. `data/terminology.json` conserva el glosario de habilidades de ROLA Tools para consultar términos y localizar títulos por ID.
+
+Para ilustraciones de bROWiki, usa la URL HTTPS de `media.browiki.org` en Markdown y enlaza la ficha del archivo para conservar su atribución. El navegador descarga la imagen directamente. Las rutas locales `/media/…` siguen disponibles para archivos propios.
 
 ## Despliegue
 

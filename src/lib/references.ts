@@ -111,6 +111,8 @@ Size can also affect weapon damage. When comparing elements, check the level of 
 
 Habla con la Oficial del Edén en una ciudad para entrar. Registra a tu personaje con Lenore para obtener el Emblema del Edén.
 
+[![Lenore en la sede del Grupo del Edén](https://media.browiki.org/f/f9/Valhalla2.png)](https://browiki.org/wiki/Arquivo:Valhalla2.png)
+
 Los instructores orientan sobre el equipo y los tablones del vestíbulo reúnen misiones diarias. Consulta la guía original para comprobar qué misiones corresponden al nivel de tu personaje.`,
     },
     en: {
@@ -119,6 +121,8 @@ Los instructores orientan sobre el equipo y los tablones del vestíbulo reúnen 
       markdown: `## Entering Eden
 
 Speak to an Eden officer in a town to enter. Register your character with Lenore to receive the Eden Group Mark.
+
+[![Lenore at the Eden Group headquarters](https://media.browiki.org/f/f9/Valhalla2.png)](https://browiki.org/wiki/Arquivo:Valhalla2.png)
 
 Instructors can help with equipment and the lobby boards list daily quests. Check the original guide to see which quests are available at your character’s level.`,
     },
