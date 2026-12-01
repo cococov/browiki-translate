@@ -4,6 +4,7 @@ import json
 import re
 import sqlite3
 import time
+from copy import deepcopy
 from itertools import batched
 from pathlib import Path
 from urllib.parse import unquote, urljoin, urlsplit
@@ -11,6 +12,8 @@ from urllib.parse import unquote, urljoin, urlsplit
 import ctranslate2
 import sentencepiece
 from lxml import etree, html
+
+from translation_case import capitalize_title, restore_capitalization
 
 PROJECT = Path(__file__).resolve().parents[1]
 SOURCE = "https://browiki.org"
@@ -193,13 +196,15 @@ def save_editions(engine, batch, output):
         useful.extend(value for _, _, value in selection)
     translated = engine.lookup(useful)
     for (source, document), selection in zip(grouped, nodes, strict=True):
+        original = deepcopy(document)
         for element, attribute, value in selection:
             result = preserve_space(value, translated[normalize(value)])
             if attribute == "alt":
                 element.set(attribute, result)
             else:
                 setattr(element, attribute, result)
-        title = engine.names.get(source["id"]) or translated[normalize(source["title"])]
+        restore_capitalization(original, document, engine.locale)
+        title = engine.names.get(source["id"]) or capitalize_title(source["title"], translated[normalize(source["title"])])
         paragraphs = [normalize(p.text_content()) for p in document.xpath(".//p")]
         description = next((p for p in paragraphs if len(p) >= 45), "")
         if len(description) > 180:

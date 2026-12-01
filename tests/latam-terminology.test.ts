@@ -54,6 +54,22 @@ test("Episodes uses Gravity and links the localized socket update to Slot", () =
   assert.match(body(11315, "es"), /Gravedad/u);
 });
 
+test("localized wiki blocks start with capitals and keep inline skill links intact", () => {
+  for (const [locale, label, skill, difficulty] of [
+    ["en", "Level of", "Relieve", "Difficulty"],
+    ["es", "Nivel de", "Aliviar", "Dificultad"],
+  ] as const) {
+    const article = body(11047, locale);
+    const skillLink = `<a href="/wiki/10110">${skill}</a>`;
+    assert.ok(article.includes(`<th>${label} ${skillLink}`));
+    assert.match(article, new RegExp(`<th colspan="6">${difficulty}\\s*</th>`, "u"));
+    assert.ok(article.includes(` ${locale === "en" ? "the" : "el"} ${label.toLowerCase()} ${skillLink}`));
+  }
+  assert.ok(body(2147, "es").includes('de la misión. Su objetivo'));
+  assert.ok(body(2147, "es").includes('>ayo_fild02</span>'));
+  assert.match(body(87, "es"), /<th[^>]*>Recompensa/u);
+});
+
 test("the Maps guide uses the same form of address and keeps its navigation link", () => {
   const article = body(7422, "es");
   assert.ok(article.includes('Para no perderse, utilice la <a href="/wiki/4883">Navegación</a>'));

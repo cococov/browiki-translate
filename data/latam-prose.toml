@@ -1091,3 +1091,11 @@
 ", os" = [", its", ", los"]
 "cartas" = ["cards", "cartas"]
 "contidas nele." = [".", "que tenía."]
+
+[constellation_tower.shared]
+
+[constellation_tower.11047]
+"Significado" = ["Effects by difficulty", "Efectos por dificultad"]
+"Dificuldade" = ["Difficulty", "Dificultad"]
+"Regen. de" = ["Regeneration of", "Regeneración de"]
+"Nv. de" = ["Level of", "Nivel de"]

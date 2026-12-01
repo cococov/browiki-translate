@@ -5,6 +5,8 @@ from pathlib import Path
 
 from lxml import html
 
+from translation_case import restore_capitalization
+
 from translate_articles import ARTICLES, GAME_TERMS, LANGUAGES, normalize, numbers, prepare, preserve_space
 
 CORRECTIONS = {
@@ -64,6 +66,8 @@ def inspect(source, edition, locale):
             else:
                 setattr(new, attribute, target)
             changed = True
+    case_changes = restore_capitalization(original, result, locale)
+    changed = changed or bool(case_changes)
     if changed:
         edition["html"] = html.tostring(result, encoding="unicode")
         paragraphs = [normalize(p.text_content()) for p in result.xpath(".//p")]
