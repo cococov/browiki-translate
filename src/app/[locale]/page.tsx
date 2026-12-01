@@ -1,31 +1,74 @@
-import { ArrowRight, ArrowUpRight, Backpack, BookOpen, Castle, Compass, Gem, Map, Network, ScrollText, Sparkles, Swords, Users } from "lucide-react";
+import { ArrowRight, ArrowUpRight, BookOpen, Castle, Gem, Sparkles } from "lucide-react";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound, redirect } from "next/navigation";
 import { CatalogSearch } from "@/components/catalog-search";
 import { SourceLink, WikiShell } from "@/components/wiki-shell";
-import { articlePath, entryPath, getEntry, getTitle, home, sourceSite } from "@/lib/catalog";
-import { copy, isLocale, type ReadingLocale } from "@/lib/locales";
+import { articlePath, entryPath, getEntry, home, sourceSite } from "@/lib/catalog";
+import { copy, isLocale } from "@/lib/locales";
 
 type Props = {
   params: Promise<{ locale: string }>;
   searchParams: Promise<{ q?: string | string[]; page?: string | string[] }>;
 };
 
-const topics = [
-  { id: 64, icon: Network, es: ["Clases", "Ramas de clase y progresión del personaje."], en: ["Jobs", "Job paths and character progression."] },
-  { id: 66, icon: Swords, es: ["Atributos", "Estadísticas base y cómo afectan al combate."], en: ["Stats", "Base stats and how they affect combat."] },
-  { id: 67, icon: Sparkles, es: ["Habilidades", "Conjuración, recarga e íconos de estado."], en: ["Skills", "Casting, cooldowns, and status icons."] },
-  { id: 89, icon: Castle, es: ["Instancias", "Acceso, requisitos y tiempos de espera."], en: ["Instances", "Access, requirements, and cooldowns."] },
-  { id: 88, icon: BookOpen, es: ["Grupo del Edén", "Misiones y equipo del Edén para progresar."], en: ["Eden Group", "Eden quests and equipment for leveling."] },
-  { id: 72, icon: Backpack, es: ["Objetos", "Inventario, equipamiento y visuales."], en: ["Items", "Inventory, equipment, and costumes."] },
-  { id: 2086, icon: ScrollText, es: ["Misiones", "Misiones para avanzar y obtener recompensas."], en: ["Quests", "Quests to progress and earn rewards."] },
-  { id: 7422, icon: Map, es: ["Mapas", "Regiones y rutas de Rune-Midgard."], en: ["Maps", "Regions and routes across Rune-Midgard."] },
-  { id: 4883, icon: Compass, es: ["Navegación", "Cómo encontrar mapas, NPC y coordenadas."], en: ["Navigation", "How to find maps, NPCs, and coordinates."] },
-  { id: 98, icon: Users, es: ["Grupos", "Cómo jugar en grupo y compartir experiencia."], en: ["Parties", "Play in a party and share experience."] },
-  { id: 103, icon: Gem, es: ["Refinamiento", "Materiales y riesgos al refinar equipo."], en: ["Refinement", "Materials and risks when refining gear."] },
-  { id: 81, icon: Swords, es: ["MVP", "Jefes, recompensas y mecánicas de combate."], en: ["MVPs", "Bosses, rewards, and combat mechanics."] },
-];
+const wikiMedia = "https://media.browiki.org/";
+
+const featuredGuides = [
+  {
+    id: 9242, image: "6/6f/HarvestFestival.jpg", endedOn: "2026-11-23",
+    es: { title: "Festival de la Cosecha", description: "Consulta las misiones y recompensas del festival de Alberta." },
+    en: { title: "Harvest Festival", description: "Browse the quests and rewards from Alberta’s Harvest Festival." },
+  },
+  {
+    id: 64, image: "thumb/2/2a/Classes4EX.png/640px-Classes4EX.png",
+    es: { title: "Rebalanceo de habilidades", description: "La actualización ajustó más de 153 habilidades y añadió 6 nuevas." },
+    en: { title: "Skill rebalance", description: "The update rebalanced more than 153 skills and added 6 new ones." },
+  },
+  {
+    id: 11849, image: "thumb/2/23/CastelodeGelo.png/640px-CastelodeGelo.png",
+    es: { title: "Episodio 19 · Issgard", description: "Explora Issgard y consulta las misiones principales del episodio." },
+    en: { title: "Episode 19 · Issgard", description: "Explore Issgard and find the episode’s main quests." },
+  },
+] as const;
+
+const quickGuides = [
+  [64, "thumb/6/69/Profiss%C3%B5es2.jpg/250px-Profiss%C3%B5es2.jpg", "Clases", "Jobs"],
+  [88, "6/6a/Inicial_Eden.png", "Grupo del Edén", "Eden Group"],
+  [89, "thumb/4/4a/Airplane.png/250px-Airplane.png", "Instancias", "Instances"],
+  [81, "e/ea/MvPlro.png", "MVP", "MVP"],
+  [96, "1/19/Fotogde00.jpg", "Guerra del Emperium", "War of Emperium"],
+] as const;
+
+const mainGuides = [
+  [66, "3/35/Bt_status.png", "Atributos", "Stats"],
+  [72, "a/a8/Bt_equip.png", "Inventario", "Inventory", "Inventário"],
+  [67, "a/a7/Bt_skill.png", "Habilidades", "Skills"],
+  [7422, "0/0d/Bt_booking.png", "Dónde subir de nivel", "Where to level", "Mapas_para_evoluir"],
+  [82, "0/0c/Bt_status_doram.png", "Mascotas", "Pets"],
+  [2682, "f/ff/Bt_item.png", "Kafra", "Kafra", "Corporação_Kafra"],
+  [7422, "e/e9/Bt_map.png", "Mapas", "Maps"],
+  [87, "c/c7/Bt_quest.png", "Misiones", "Quests"],
+  [97, "7/72/Bt_guild.png", "Clan", "Guild"],
+  [98, "6/69/Bt_party.png", "Grupo", "Party"],
+  [7224, "d/df/Bt_archievment.png", "Logros", "Achievements"],
+  [99, "6/63/Bt_battle.png", "Batallas campales", "Battlegrounds"],
+  [6772, "3/3c/Bt_interface.png", "Interfaz", "Interface"],
+  [60, "9/92/Bt_option.png", "Comandos", "Commands"],
+  [6970, "f/f2/Bt_mail.png", "RODEX", "RODEX"],
+  [7703, "2/2a/Bt_attendance.png", "Recompensas de inicio de sesión", "Login rewards"],
+  [4883, "0/0e/Bt_navigation.png", "Navegación", "Navigation"],
+  [9793, "c/cc/Bt_bank.png", "Banco", "Banking"],
+  [9680, "c/c0/Bt_shop.png", "JoyCoins", "JoyCoins"],
+  [10055, "d/d5/Bt_talentpoint.png", "Liga de Exploradores", "Explorers League"],
+  [63, "4/44/Bt_tips.png", "Glosario", "Glossary"],
+  [10940, "2/2c/Bt_repute.png", "Reputación", "Reputation"],
+  [103, "f/fd/Bt_rune_press.png", "Refinamiento", "Refinement"],
+  [6987, "9/91/Bt_probability.png", "Bonificaciones aleatorias", "Random Options"],
+  [61, "9/91/Bt_adventureguide_press.png", "Episodios", "Episodes"],
+  [73, "2/2e/Bt_rec.png", "Replay", "Replay"],
+  [10095, "3/39/Bt_sns.png", "Builds", "Builds"],
+] as const;
 
 const guideGroups = [
   { es: "Mecánicas", en: "Mechanics", entries: [[6772, "Interfaz", "Interface"], [60, "Comandos", "Commands"], [74, "Efectos negativos", "Status Effects"], [72, "Inventario", "Inventory", "Inventário"], [97, "Clan", "Guild"], [63, "Glosario", "Glossary"], [82, "Mascotas", "Pets"]] },
@@ -62,6 +105,8 @@ export default async function WikiHome({ params, searchParams }: Props) {
   if (typeof legacy.q === "string" && legacy.q) query.set("q", legacy.q);
   if (typeof legacy.page === "string" && legacy.page) query.set("page", legacy.page);
   if (query.size) redirect(`/${locale}/index?${query}`);
+  const quests = getEntry(87);
+  const eventDate = new Intl.DateTimeFormat(locale, { dateStyle: "medium", timeZone: "UTC" });
 
   return <WikiShell locale={locale}>
     <section className="hero">
@@ -80,20 +125,55 @@ export default async function WikiHome({ params, searchParams }: Props) {
       </div>
     </section>
 
-    <section className="topic-section" aria-labelledby="topic-heading">
-      <h2 id="topic-heading">{text.topics}</h2>
-      <div className="topic-grid">
-        {topics.map(({ id, icon: Icon, ...labels }) => {
+    <section className="featured-guides" aria-labelledby="featured-heading">
+      <h2 id="featured-heading">{text.featured}</h2>
+      <div className="featured-grid">
+        {featuredGuides.map(guide => {
+          const { id, image } = guide;
           const entry = getEntry(id);
           if (!entry) return null;
-          const [title, description] = labels[locale];
-          return <Link className="topic-card" href={entryPath(locale, entry)} key={id}>
-            <div className="topic-top"><span className="topic-icon"><Icon size={21} aria-hidden="true" /></span><ArrowRight size={17} className="topic-arrow" aria-hidden="true" /></div>
-            <h3>{title}</h3>
-            <p>{description}</p>
+          const { title, description } = guide[locale];
+          return <Link className="featured-card" href={entryPath(locale, entry)} key={id} prefetch={false}>
+            <img className="featured-cover" src={wikiMedia + image} width={640} height={300} alt="" loading="lazy" decoding="async" />
+            <div className="featured-body">
+              <div className="featured-status">{"endedOn" in guide ? <>
+                {text.eventEnded} <time dateTime={guide.endedOn}>{eventDate.format(new Date(guide.endedOn))}</time>
+              </> : text.update}</div>
+              <div className="featured-title"><h3>{title}</h3><ArrowRight size={19} aria-hidden="true" /></div>
+              <p>{description}</p>
+            </div>
           </Link>;
         })}
       </div>
+      <ul className="quick-guides" aria-label={text.quickGuides}>
+        {quickGuides.map(([id, image, es, en]) => {
+          const entry = getEntry(id);
+          if (!entry) return null;
+          return <li key={id}><Link href={entryPath(locale, entry)} prefetch={false}>
+            <img src={wikiMedia + image} width={250} height={86} alt="" loading="lazy" decoding="async" />
+            <span>{locale === "es" ? es : en}</span>
+          </Link></li>;
+        })}
+      </ul>
+    </section>
+
+    <section className="main-guides" aria-labelledby="main-guides-heading">
+      <div className="main-guides-heading">
+        <h2 id="main-guides-heading">{text.topics}</h2>
+        {quests && <Link href={entryPath(locale, quests, "Eventos")} prefetch={false}>
+          {text.eventCalendar}<ArrowRight size={15} aria-hidden="true" />
+        </Link>}
+      </div>
+      <ul className="main-guide-list">
+        {mainGuides.map(([id, image, es, en, fragment]) => {
+          const entry = getEntry(id);
+          if (!entry) return null;
+          return <li key={`${id}/${fragment ?? ""}`}><Link href={entryPath(locale, entry, fragment)} prefetch={false}>
+            <img src={wikiMedia + image} width={30} height={30} alt="" loading="lazy" decoding="async" />
+            <span>{locale === "es" ? es : en}</span>
+          </Link></li>;
+        })}
+      </ul>
     </section>
 
     <section className="other-guides" aria-labelledby="other-guides-heading">
