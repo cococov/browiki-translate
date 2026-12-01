@@ -276,6 +276,7 @@ h2 { margin: 0; letter-spacing: -.02em; line-height: 1.2; font-size: clamp(1.4re
 .wiki-reference-links a { padding: .05em .45em; border: 1px solid var(--line-strong); border-radius: 4px; background: var(--panel); font-size: .88em; line-height: 1.5; text-decoration: none; }
 .wiki-reference-links a:is(:hover, :focus-visible) { text-decoration: underline; }
 .prose blockquote { margin-inline: 0; padding-inline-start: 15px; border-inline-start: 3px solid var(--line-strong); color: var(--muted); }
+.prose hr { border: 0; border-block-start: 1px solid var(--line-strong); }
 .table-scroll { max-width: 100%; overflow-x: auto; margin-block: 0 .9em; border: 1px solid var(--line-strong); border-radius: var(--radius); }
 .wiki-table-group { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); gap: 10px; align-items: start; }
 .wiki-table-group > .table-scroll { min-width: 0; }
@@ -306,6 +307,8 @@ h2 { margin: 0; letter-spacing: -.02em; line-height: 1.2; font-size: clamp(1.4re
 .wiki-episode-number { color: var(--muted); font-size: .73rem; font-weight: 650; }
 .wiki-episode-title { font-size: .86rem; font-weight: 710; }
 .prose table { width: 100%; border-collapse: collapse; background: var(--panel); font-size: .875rem; line-height: 1.47; font-variant-numeric: tabular-nums; }
+/* Let the scroll frame draw the perimeter and the cells draw the interior grid. */
+.prose .table-scroll > table { border-style: hidden; }
 .prose :is(th, td) { text-align: start; vertical-align: middle; padding: 7px 9px; overflow-wrap: normal; }
 .prose th { background: var(--table-header-bg); color: var(--table-header-text); font-weight: 700; }
 .prose :is(th, td) + :is(th, td) { border-inline-start: 1px solid var(--line); }
@@ -318,6 +321,8 @@ h2 { margin: 0; letter-spacing: -.02em; line-height: 1.2; font-size: clamp(1.4re
   tbody > tr:has(> th):not(:has(> td)) + tr:has(> td[rowspan]:only-child) + tr
 ) { border-block-start: 1px solid var(--table-header-divider, var(--line-strong)); }
 .prose :is(th, td)[rowspan]:not([rowspan="1"]) { border-inline-end: 1px solid var(--table-header-divider, var(--line-strong)); }
+.prose td[rowspan]:not([rowspan="1"]):has(> :is(p, ul, ol)) { vertical-align: top; }
+.prose td[rowspan]:not([rowspan="1"]) > :is(p, ul, ol):first-child { margin-block-start: 0; }
 .prose table:not(:has(table)) > tbody > tr:nth-child(even) > td:not([data-wiki-tint]) { background: var(--panel-3); }
 .prose caption { padding: 7px; background: var(--panel-2); color: var(--text); font-weight: 700; }
 .prose :is(th, td) > p:last-child, .prose :is(th, td) > ul:last-child { margin-bottom: 0; }
