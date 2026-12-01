@@ -1,0 +1,128 @@
+"""Apply verified LATAM names to article titles and matching source labels."""
+import argparse
+import json
+import re
+from pathlib import Path
+
+from lxml import html
+
+from audit_translations import protected_attrs
+from translate_articles import ARTICLES, CATALOG, LANGUAGES, PROJECT, TERMINOLOGY, normalize, numbers, prepare, preserve_space
+
+GUIDES = {
+    64: ("Classes, job changes, and transcendent jobs in Ragnarok Online LATAM.",
+         "Clases, cambios de clase y renacimiento en Ragnarok Online LATAM."),
+    67: ("The Skill Window, shortcuts, skill reset, casting, cooldowns, and status icons.",
+         "La ventana de habilidades, los atajos, el reinicio, la conjuración, la recarga y los íconos de estado."),
+    89: ("Instance entry, level requirements, rewards, and cooldowns.",
+         "Acceso a instancias, niveles requeridos, recompensas y tiempos de recarga."),
+}
+LINK = re.compile(r"^/wiki/([1-9]\d*)(?:#.*)?$")
+
+
+def read(path):
+    return json.loads(path.read_text())
+
+
+def edition_fields(old, new):
+    yield "text", old.text, new.text
+    yield "tail", old.tail, new.tail
+    yield "alt", old.get("alt"), new.get("alt")
+
+
+def canonical_names():
+    names = {int(key): value for key, value in TERMINOLOGY["skillTitles"].items()}
+    for section in read(PROJECT / "data/latam-names.json").values():
+        names.update({int(key): value for key, value in section.items()})
+    aliases = {key: {normalize(value.get("pt", "")).casefold()} for key, value in names.items()}
+    for entry in CATALOG["pages"]:
+        target = entry.get("target", entry["id"])
+        if target in aliases:
+            aliases[target].add(normalize(entry["title"]).casefold())
+    return names, aliases
+
+
+def review(entry, original, translated, names, aliases, phrases):
+    page_id, locale = entry["id"], entry["locale"]
+    order = LANGUAGES.index(locale)
+    corrections = {
+        normalize(source): target[order]
+        for source, target in {**phrases["shared"], **phrases.get(str(page_id), {})}.items()
+    }
+    folded = {source.casefold(): target for source, target in corrections.items()}
+    changes = {}
+
+    for old, new in zip(original.iter(), translated.iter(), strict=True):
+        if old.tag != new.tag or protected_attrs(old) != protected_attrs(new):
+            raise ValueError(f"Source structure differs for {locale}/{page_id}")
+        anchor = LINK.match(old.get("href", "")) if old.tag == "a" else None
+        linked = int(anchor[1]) if anchor else None
+
+        for attribute, source, current in edition_fields(old, new):
+            if not source or not source.strip():
+                continue
+            normalized = normalize(source)
+            key = normalized.casefold()
+            label = corrections.get(normalized, folded.get(key))
+            if label is None and attribute == "text" and key in aliases.get(linked, ()):
+                label = names[linked][locale]
+            if label is None and key in aliases.get(page_id, ()):
+                label = names[page_id][locale]
+            if label is None or numbers(source) != numbers(label):
+                continue
+            updated = preserve_space(source, label)
+            if label.startswith((".", ",")):
+                updated = updated.lstrip()
+            if current == updated:
+                continue
+            if attribute == "alt":
+                new.set("alt", updated)
+            else:
+                setattr(new, attribute, updated)
+            changes[key] = label
+    return changes
+
+
+def main():
+    cli = argparse.ArgumentParser(description=__doc__)
+    cli.add_argument("source", type=Path)
+    cli.add_argument("output", type=Path)
+    args = cli.parse_args()
+
+    names, aliases = canonical_names()
+    phrases = read(PROJECT / "data/latam-phrases.json")
+    revisions = read(PROJECT / "data/translations.json")
+    changed = dict.fromkeys(LANGUAGES, 0)
+    labels = dict.fromkeys(LANGUAGES, 0)
+    for locale in LANGUAGES:
+        (args.output / locale).mkdir(parents=True, exist_ok=True)
+
+    for entry in revisions:
+        page_id, locale = entry["id"], entry["locale"]
+        if page_id not in ARTICLES or (page_id not in GUIDES and page_id not in names):
+            continue
+        if not entry.get("automatic") or not entry.get("htmlFile"):
+            continue
+        source = read(args.source / f"{page_id}.json")
+        if source["sourceRevision"] != entry["sourceRevision"]:
+            raise ValueError(f"Source revision differs for {locale}/{page_id}")
+        original = html.fromstring(html.tostring(prepare(source), encoding="unicode"))
+        translated = html.fromstring((PROJECT / "data/article-bodies" / entry["htmlFile"]).read_text())
+        applied = review(entry, original, translated, names, aliases, phrases)
+
+        title = names.get(page_id, {}).get(locale, entry["title"])
+        description = GUIDES[page_id][LANGUAGES.index(locale)] if page_id in GUIDES else entry["description"]
+        if not applied and title == entry["title"] and description == entry["description"]:
+            continue
+        updated = {key: value for key, value in entry.items() if key != "htmlFile"}
+        updated.update(title=title, description=description, html=html.tostring(translated, encoding="unicode"))
+        (args.output / locale / f"{page_id}.json").write_text(json.dumps(updated, ensure_ascii=False) + "\n")
+        changed[locale] += 1
+        labels[locale] += len(applied)
+
+    for locale in LANGUAGES:
+        print(f"{locale}: {changed[locale]} editions updated, {labels[locale]} article/term pairs corrected")
+
+
+if __name__ == "__main__":
+    main()

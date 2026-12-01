@@ -1,0 +1,678 @@
+{
+  "shared": {
+    "Aprendiz T.": [
+      "High Novice",
+      "Principiante T."
+    ],
+    "Aprendizes T.": [
+      "High Novices",
+      "Principiantes T."
+    ],
+    "Nível de base": [
+      "Base Level",
+      "Nivel base"
+    ],
+    "Nível de Classe": [
+      "Job Level",
+      "Nivel de clase"
+    ],
+    "Níveis de classe": [
+      "Job Levels",
+      "Niveles de clase"
+    ],
+    "Classe 1": [
+      "1st Job",
+      "1.ª clase"
+    ],
+    "Classe 2": [
+      "2nd Job",
+      "2.ª clase"
+    ],
+    "Classe 3": [
+      "3rd Job",
+      "3.ª clase"
+    ],
+    "Classe 4": [
+      "4th Job",
+      "4.ª clase"
+    ],
+    "Mudança de Classe": [
+      "Job Change",
+      "Cambio de clase"
+    ],
+    "Classes Expandidas": [
+      "Expanded Jobs",
+      "Clases expandidas"
+    ],
+    "Transclasse": [
+      "Transcendent Job",
+      "Clase trascendente"
+    ],
+    "Transclasses": [
+      "Transcendent Jobs",
+      "Clases trascendentes"
+    ],
+    "Renascimento": [
+      "Rebirth",
+      "Renacimiento"
+    ],
+    "Habilidades": [
+      "Skills",
+      "Habilidades"
+    ],
+    "Habilidade": [
+      "Skill",
+      "Habilidad"
+    ],
+    "Nível da habilidade": [
+      "Skill Level",
+      "Nivel de habilidad"
+    ],
+    "Barra de Atalhos": [
+      "Shortcut Bar",
+      "Barra de atajos"
+    ],
+    "Conjuração": [
+      "Casting",
+      "Conjuración"
+    ],
+    "Conjuração fixa": [
+      "Fixed Casting",
+      "Conjuración Fija"
+    ],
+    "Conjuração variável": [
+      "Variable Casting",
+      "Conjuración Variable"
+    ],
+    "Pós-conjuração": [
+      "Post-cast Delay",
+      "Post-conjuración"
+    ],
+    "Recarga": [
+      "Cooldown",
+      "Recarga"
+    ],
+    "Consumo de SP": [
+      "SP Cost",
+      "Consumo de SP"
+    ],
+    "Custo de SP": [
+      "SP Cost",
+      "Consumo de SP"
+    ],
+    "Pré-requisitos": [
+      "Prerequisites",
+      "Prerrequisitos"
+    ],
+    "Passiva": [
+      "Passive",
+      "Pasiva"
+    ],
+    "Ativa": [
+      "Active",
+      "Activa"
+    ],
+    "Efeito": [
+      "Effect",
+      "Efecto"
+    ],
+    "grupo": [
+      "party",
+      "grupo"
+    ]
+  },
+  "64": {
+    "As classes são como profissões e funcionam como uma linha de evolução com": [
+      "Each job follows a progression path and has its own",
+      "Cada clase tiene su propia ruta de progresión y sus propias"
+    ],
+    "exclusivas.": [
+      ".",
+      "."
+    ],
+    "Todos os personagens humanos em": [
+      "All human characters in",
+      "Todos los personajes humanos de"
+    ],
+    "começam como": [
+      "start as",
+      "empiezan como"
+    ],
+    "Após dar seus": [
+      "After completing your",
+      "Después de dar tus"
+    ],
+    "Primeiros Passos": [
+      "First Steps",
+      "Primeros pasos"
+    ],
+    ", você pode decidir seu caminho a partir do Nível de Classe 10.": [
+      ", you can choose a job at Job Level 10.",
+      ", puedes elegir una clase a partir del nivel de clase 10."
+    ],
+    "Uma vez escolhida, a classe não pode ser alterada, por exemplo,": [
+      "Your choice is permanent. For example, an",
+      "Una vez que eliges una clase, la decisión es permanente. Por ejemplo, un"
+    ],
+    "não pode trocar para": [
+      "cannot become a",
+      "no puede cambiar a"
+    ],
+    "Classes Transcendentais": [
+      "Transcendent Jobs",
+      "Las clases trascendentes"
+    ],
+    "são personagens que alcançaram o nível base 99 e poderão renascer como Aprendizes T.": [
+      "are available after characters reach Base Level 99 and are reborn as High Novices.",
+      "están disponibles cuando el personaje llega al nivel base 99 y renace como Principiante T."
+    ],
+    "Toda classe possui um": [
+      "Your previous job determines your",
+      "Tu clase anterior determina tu"
+    ],
+    "da vida anterior, uma vez que você escolhe ser": [
+      ". For example, if you rebirth after becoming an",
+      ". Por ejemplo, si renaces después de elegir la clase"
+    ],
+    "e renasce, não poderá mudar para": [
+      ", you cannot switch to",
+      ", no podrás cambiar a"
+    ],
+    "Renascer garante maiores benefícios:": [
+      "Rebirth grants these benefits:",
+      "Renacer otorga los siguientes beneficios:"
+    ],
+    "Bônus de 25% de": [
+      "25% more",
+      "Bonificación de 25% de"
+    ],
+    "Recebem 100 pontos para distribuir seus": [
+      "You receive 100 points to allocate to your",
+      "Recibes 100 puntos para distribuir entre tus"
+    ],
+    ", ao invés de 48 pontos.": [
+      " instead of 48.",
+      " en lugar de 48."
+    ],
+    "retornarão para 1.": [
+      "reset to 1.",
+      "vuelven a 1."
+    ],
+    "O personagem volta ao nível 1 de base e classe.": [
+      "Both your Base Level and Job Level reset to 1.",
+      "El nivel base y el nivel de clase vuelven a 1."
+    ],
+    "Para se tornar uma Transclasse, será necessário completar a missão de": [
+      "To unlock a Transcendent Job, complete the quest titled",
+      "Para obtener una clase trascendente, completa la misión de"
+    ],
+    "→ Classes Expandidas não podem renascer.": [
+      "Expanded Jobs cannot rebirth.",
+      "Las clases expandidas no pueden renacer."
+    ],
+    "Superaprendizes EX": [
+      "Super Novice EX",
+      "Superprincipiante Ex."
+    ],
+    "Cada personagem possui uma missão para mudar de classe, algumas mais longas que outras.": [
+      "Each job has a job change quest. Some quests take longer than others.",
+      "Cada clase tiene una misión de cambio de clase. Algunas son más largas que otras."
+    ],
+    "A mudança paga funcionará mesmo se você estiver na metade da sua missão de Mudança de Classe.": [
+      "You can pay to change jobs even after starting the job change quest.",
+      "Puedes pagar por el cambio de clase incluso si ya comenzaste su misión."
+    ],
+    "para mudar para a 3ª Classe.": [
+      "to change to a 3rd Job.",
+      "para cambiar a una 3.ª clase."
+    ],
+    "habilidades": [
+      "skills",
+      "habilidades"
+    ],
+    "Aprendizes": [
+      "Novices",
+      "Principiantes"
+    ],
+    "Karma": [
+      "karma",
+      "karma"
+    ],
+    "e novas": [
+      "and new",
+      "y nuevas"
+    ],
+    "atributos": [
+      "stats",
+      "atributos"
+    ],
+    "aprendidas por": [
+      " learned through",
+      " aprendidas mediante"
+    ],
+    "missões": [
+      "quests",
+      "misiones"
+    ],
+    "já ficam ativas ao falar com o": [
+      "are restored when you speak to the",
+      "se vuelven a activar al hablar con el"
+    ],
+    "de mudança de classe.": [
+      "for your job change.",
+      "del cambio de clase."
+    ],
+    "Todos os": [
+      "All",
+      "Todos los"
+    ],
+    "Recebe uma": [
+      "You receive an",
+      "Recibes una"
+    ],
+    "para ajudar na sua nova jornada.": [
+      "to help you start again.",
+      "para ayudarte a empezar de nuevo."
+    ],
+    "Há uma opção para pular essas": [
+      "You can skip these",
+      "Puedes omitir estas"
+    ],
+    "quests": [
+      "quests",
+      "misiones"
+    ],
+    ", encontrando-se com a": [
+      " by speaking to the",
+      " hablando con la"
+    ],
+    "Você não receberá as recompensas da missão": [
+      "You will forfeit the quest rewards",
+      "No recibirás las recompensas de la misión"
+    ],
+    "Você precisa ser": [
+      "You must be a",
+      "Debes tener una"
+    ],
+    "Classe Transcendental": [
+      "Transcendent Job",
+      "clase trascendente"
+    ],
+    "Personagens": [
+      "Characters who have been",
+      "Los personajes"
+    ],
+    "adotados": [
+      "adopted",
+      "adoptados"
+    ],
+    "não podem usar este serviço.": [
+      "cannot use this service.",
+      "no pueden usar este servicio."
+    ]
+  },
+  "67": {
+    "Habilidades são ações aprendidas no seu personagem.": [
+      "Your character can learn and use skills.",
+      "Tu personaje puede aprender y usar habilidades."
+    ],
+    "São acessadas na Janela de Habilidades pelo comando": [
+      "Open the Skill Window with",
+      "Abre la ventana de habilidades con"
+    ],
+    "Essa janela divide-se em algumas abas laterais, que vão aumentando conforme seu personagem muda de": [
+      "The Skill Window adds tabs as your character changes",
+      "La ventana de habilidades agrega pestañas cuando tu personaje cambia de"
+    ],
+    "ver a descrição": [
+      "read the description",
+      "leer la descripción"
+    ],
+    "de uma habilidade, clique com o botão direito em cima dela.": [
+      "of a skill, select its icon.",
+      "de una habilidad, selecciona su ícono."
+    ],
+    "Algumas habilidades possuem níveis selecionáveis, verifique as setas azuis abaixo da habilidade.": [
+      "Some skills let you choose their level using the blue arrows below the icon.",
+      "En algunas habilidades puedes elegir el nivel con las flechas azules debajo del ícono."
+    ],
+    "As habilidades podem ser passivas ou ativas, onde as passivas não precisam de gasto de": [
+      "Skills can be active or passive. Passive skills cost no",
+      "Las habilidades pueden ser activas o pasivas. Las pasivas no consumen"
+    ],
+    "As passivas não podem ser arrastadas para sua": [
+      "Passive skills cannot be placed on the",
+      "Las habilidades pasivas no se pueden colocar en la"
+    ],
+    "Invista pontos na habilidade desejada.": [
+      "Spend Skill Points on the skill you want.",
+      "Invierte puntos de habilidad en la habilidad que quieras aprender."
+    ],
+    "Arraste o ícone de uma habilidade para a barra de atalhos.": [
+      "Drag a skill icon onto the Shortcut Bar.",
+      "Arrastra el ícono de una habilidad a la barra de atajos."
+    ],
+    "Para usar o atalho, não esqueça de configurar uma tecla em:": [
+      "Assign a key to the shortcut in the settings.",
+      "Asigna una tecla al atajo en la configuración."
+    ],
+    "Botão ESC → Teclas de Atalho": [
+      "Esc → Shortcut Keys",
+      "Esc → Teclas de atajo"
+    ],
+    "Reset": [
+      "Skill Reset",
+      "Reinicio de habilidades"
+    ],
+    "Você pode resetar suas habilidades pelas seguintes maneiras:": [
+      "You can reset your skills in several ways.",
+      "Puedes reiniciar tus habilidades de varias formas."
+    ],
+    "Fases": [
+      "Skill Phases",
+      "Fases de una habilidad"
+    ],
+    "Início": [
+      "Activation",
+      "Activación"
+    ],
+    "O nome da habilidade aparece em cima do personagem.": [
+      "The skill name appears above your character.",
+      "El nombre de la habilidad aparece sobre tu personaje."
+    ],
+    "O nome da habilidade aparece novamente em cima do personagem.": [
+      "The skill name appears above your character again.",
+      "El nombre de la habilidad vuelve a aparecer sobre tu personaje."
+    ],
+    "Se a habilidade não tem conjuração, ela é executada instantaneamente.": [
+      "Skills with no cast time activate instantly.",
+      "Las habilidades sin tiempo de conjuración se ejecutan al instante."
+    ],
+    "Você pode ver o tempo de conjuração ao clicar no ícone": [
+      "To see Fixed Casting and Variable Casting, select the clock icon",
+      "Para consultar la Conjuración Fija y la Conjuración Variable, selecciona el ícono del reloj"
+    ],
+    "A habilidade é executada, aparecendo uma animação.": [
+      "The skill takes effect and plays its animation.",
+      "La habilidad se ejecuta y muestra su animación."
+    ],
+    "Seu personagem estará impedido de usar todas as habilidades nesse tempo.": [
+      "During this delay, your character cannot use other skills.",
+      "Durante este retraso, tu personaje no puede usar otras habilidades."
+    ],
+    "Você pode ver o tempo de pós-conjuração ao clicar no ícone": [
+      "To see the Post-cast Delay, select the clock icon",
+      "Para consultar la Post-conjuración, selecciona el ícono del reloj"
+    ],
+    "Será necessário esperar o tempo de recarga dela terminar.": [
+      "Wait for the skill's Cooldown to end before using it again.",
+      "Espera a que termine la Recarga para volver a usar esa habilidad."
+    ],
+    "Entretanto, outras habilidades estão liberadas para o uso.": [
+      "You can use other skills while this one is on cooldown.",
+      "Puedes usar otras habilidades durante la recarga."
+    ],
+    "Você pode ver o tempo de recarga ao clicar no ícone": [
+      "To see the Cooldown, select the clock icon",
+      "Para consultar la Recarga, selecciona el ícono del reloj"
+    ],
+    "Ícones": [
+      "Status Icons",
+      "Íconos de estado"
+    ],
+    "Abaixo, a lista de alguns ícones e seus efeitos.": [
+      "The tables below list some status icons and their effects.",
+      "Las tablas siguientes muestran algunos íconos de estado y sus efectos."
+    ],
+    "classe": [
+      "jobs",
+      "clase"
+    ],
+    "Para": [
+      "To",
+      "Para"
+    ],
+    ", acessada pelo": [
+      ", which you can open with the",
+      ", que puedes abrir con el"
+    ],
+    "comando": [
+      "shortcut ",
+      "atajo "
+    ],
+    "Existem duas barras de habilidades que podem ser alternadas.": [
+      "You can switch between two skill bars.",
+      "Puedes alternar entre dos barras de habilidades."
+    ],
+    "A linha de uma barra pode ser alterada por": [
+      "Change the current bar's row with",
+      "Cambia la fila de la barra con"
+    ],
+    "Somente para": [
+      "Only available to",
+      "Solo para"
+    ],
+    "invocadores": [
+      "Summoners",
+      "Invocadores"
+    ],
+    "até o nível base 49.": [
+      "up to Base Level 49.",
+      "hasta el nivel base 49."
+    ],
+    "Somente para personagens Classe 1 sem restrição de nível (não inclui Transclasses 1).": [
+      "Available to 1st Jobs at any level, excluding transcendent 1st Jobs.",
+      "Disponible para personajes de 1.ª clase de cualquier nivel, excepto los de 1.ª clase trascendente."
+    ],
+    "Classes expandidas até o nível base 50.": [
+      "Expanded Jobs up to Base Level 50.",
+      "Clases expandidas hasta el nivel base 50."
+    ],
+    "É nessa etapa que os requisitos da habilidade, como": [
+      "At this stage, the skill consumes resources such as",
+      "En esta fase se consumen recursos como"
+    ],
+    "itens": [
+      "items",
+      "objetos"
+    ],
+    "tipo Gema Azul, são consumidos.": [
+      "such as Blue Gemstones.",
+      "como las Gemas Azules."
+    ],
+    "Uma espécie de \"barra de": [
+      "A",
+      "Aparece una"
+    ],
+    "download": [
+      "cast bar",
+      "barra de conjuración"
+    ],
+    "\" aparece.": [
+      " appears.",
+      "."
+    ],
+    "É o término da conjuração, também chamada de \"": [
+      "The delay starts after casting and is also called the ",
+      "El retraso empieza al terminar la conjuración y también se conoce como "
+    ],
+    "delay": [
+      "after-cast delay",
+      "post-conjuración"
+    ],
+    "\" ou \"": [
+      " or ",
+      " o "
+    ],
+    "global cooltime": [
+      "global delay",
+      "retraso global"
+    ],
+    "\".": [
+      ".",
+      "."
+    ],
+    "Um cronômetro aparece em cima de todas as habilidades na": [
+      "A timer appears over your skills on the",
+      "Un temporizador aparece sobre las habilidades de la"
+    ],
+    "Vem do inglês \"": [
+      "During the ",
+      "Durante la "
+    ],
+    "cooldown": [
+      "Cooldown",
+      "Recarga"
+    ],
+    "\", onde a habilidade executada não pode ser conjurada novamente.": [
+      ", you cannot use the same skill again.",
+      ", no puedes volver a usar esa misma habilidad."
+    ],
+    "Quando for alvo de alguma habilidade que altera o estado normal do personagem, algumas vezes um ícone é exibido na lateral direita da sua tela.": [
+      "When a skill changes your character’s status, an icon may appear on the right side of the screen.",
+      "Cuando una habilidad cambia el estado de tu personaje, puede aparecer un ícono a la derecha de la pantalla."
+    ],
+    "Esses ícones podem indicar": [
+      "These icons can indicate",
+      "Estos íconos pueden indicar"
+    ],
+    "efeitos negativos": [
+      "negative effects",
+      "efectos negativos"
+    ],
+    ", positivos, alterações de": [
+      ", positive effects, changes to your",
+      ", efectos positivos, cambios de"
+    ],
+    "propriedade": [
+      "elemental property",
+      "propiedad elemental"
+    ],
+    "e até mesmo se o personagem estiver sentado.": [
+      "or simply that your character is sitting.",
+      "o que tu personaje está sentado."
+    ],
+    "Assim que um ícone surgir, você pode passar o mouse sobre ele para ler sua descrição.": [
+      "Hover over a status icon to read its description.",
+      "Pasa el cursor sobre un ícono de estado para leer su descripción."
+    ],
+    "Você pode mostrar/esconder a descrição dos ícones usando": [
+      "Show or hide the descriptions with",
+      "Muestra u oculta las descripciones con"
+    ]
+  },
+  "89": {
+    "Instâncias são mapas exclusivos para seu": [
+      "Instances are maps reserved for your",
+      "Las instancias son mapas reservados para tu"
+    ],
+    "Elas precisam ser completadas dentro de um tempo.": [
+      "You must complete them within a time limit.",
+      "Debes completarlas dentro de un límite de tiempo."
+    ],
+    "Basta falar com o": [
+      "Talk to the",
+      "Habla con el"
+    ],
+    "de entrada e aguardar em uma fila.": [
+      "at the entrance and wait in the queue.",
+      "de entrada y espera en la fila."
+    ],
+    "Assim que a instância abrir, fale com o": [
+      "Once the instance opens, talk to the",
+      "Cuando se abra la instancia, habla con el"
+    ],
+    "novamente para entrar.": [
+      "again to enter.",
+      "de nuevo para entrar."
+    ],
+    "É obrigatório estar em um": [
+      "You must be in a",
+      "Debes pertenecer a un"
+    ],
+    ". Se houver membros offline, você não poderá entrar.": [
+      ". You cannot enter if any party members are offline.",
+      ". Si algún integrante está desconectado, no podrás entrar."
+    ],
+    "Dentro da instância, você não pode mudar a liderança, convidar ou retirar membros do": [
+      "Inside the instance, you cannot transfer leadership, invite characters or remove members from the",
+      "Dentro de la instancia no puedes transferir el liderazgo, invitar personajes ni expulsar integrantes del"
+    ],
+    "Informações da fila e tempo limite são acessados pelo comando": [
+      "Check the queue and time limit with",
+      "Consulta la fila y el límite de tiempo con"
+    ],
+    "Se você for desconectado ou seu personagem for deslogado, você reaparecerá de volta na instância se o tempo limite ainda não tiver acabado. Caso contrário, seu personagem voltará ao ponto de retorno.": [
+      "If you disconnect or log out, you return to the instance when you reconnect while its time limit is still active. Once it expires, you return to your save point.",
+      "Si te desconectas o cierras sesión, volverás a la instancia al reconectarte si el límite de tiempo sigue vigente. Si ya venció, volverás al punto de guardado."
+    ],
+    "Não é possível retornar à instância após sair voluntariamente.": [
+      "If you leave the instance voluntarily, you cannot re-enter.",
+      "Si sales de la instancia voluntariamente, no podrás volver a entrar."
+    ],
+    "Retorno diário": [
+      "Daily Cooldown",
+      "Recarga diaria"
+    ],
+    "Retorno em 3 dias": [
+      "3-day Cooldown",
+      "Recarga de 3 días"
+    ],
+    "Retorno em horas": [
+      "Hourly Cooldown",
+      "Recarga en horas"
+    ],
+    "Retorno semanal": [
+      "Weekly Cooldown",
+      "Recarga semanal"
+    ],
+    "Retorno": [
+      "Cooldown",
+      "Recarga"
+    ],
+    "Nível": [
+      "Level",
+      "Nivel"
+    ],
+    "Modo": [
+      "Mode",
+      "Modo"
+    ],
+    "Dificuldade": [
+      "Difficulty",
+      "Dificultad"
+    ],
+    "Requisito": [
+      "Requirement",
+      "Requisito"
+    ],
+    "Premiação principal": [
+      "Main Rewards",
+      "Recompensas principales"
+    ],
+    "Itens": [
+      "Items",
+      "Los objetos"
+    ],
+    "e habilidades de": [
+      "and skills that use",
+      "y las habilidades de"
+    ],
+    "Teleporte": [
+      "Teleport",
+      "Teletransporte"
+    ],
+    "como Asa de Mosca e": [
+      "such as Fly Wings and",
+      "como las Alas de Mosca y"
+    ],
+    "são proibidos.": [
+      "are disabled.",
+      "están deshabilitados."
+    ],
+    "Outros": [
+      "Other Instances",
+      "Otras instancias"
+    ]
+  }
+}
