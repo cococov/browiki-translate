@@ -1,6 +1,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { articlePath, entries, getEntry, getReference, getTitle, home, pageSize, searchCatalog, sourceUrl } from "../src/lib/catalog.ts";
+import { articlePath, entries, getEntry, getPublishedArticles, getReference, getTitle, getTranslation, home, pageSize, searchCatalog, sourceUrl } from "../src/lib/catalog.ts";
+import { readingLocales } from "../src/lib/locales.ts";
 
 test("page IDs are unique and the source is the LATAM wiki", () => {
   assert.equal(new Set(entries.map(entry => entry.id)).size, entries.length);
@@ -35,4 +36,16 @@ test("all locales share the article ID and Portuguese keeps the source title", (
   assert.equal(getTitle(entry, "pt"), "Instâncias");
   assert.equal(getReference(entry.id, "en")?.title, "Instances");
   assert.equal(sourceUrl(entry), "https://browiki.org/wiki/Inst%C3%A2ncias");
+});
+
+test("the build only selects articles with an edition in the requested reading language", () => {
+  for (const locale of readingLocales) {
+    const published = new Set(getPublishedArticles(locale).map(({ id }) => id));
+    assert.ok(published.has(66));
+    assert.ok(!published.has(home.id));
+    for (const { id } of entries) {
+      if (id === home.id) continue;
+      assert.equal(published.has(id), Boolean(getReference(id, locale) || getTranslation(id, locale)));
+    }
+  }
 });

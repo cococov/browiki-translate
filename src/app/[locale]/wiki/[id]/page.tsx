@@ -4,10 +4,16 @@ import Link from "next/link";
 import { notFound, permanentRedirect } from "next/navigation";
 import { ArticleBody } from "@/components/article-body";
 import { SourceLink, WikiShell } from "@/components/wiki-shell";
-import { articlePath, getEntry, getReference, getTitle, getTranslation, historyUrl, home, license, revisionUrl } from "@/lib/catalog";
-import { copy, isLocale } from "@/lib/locales";
+import { articlePath, getEntry, getPublishedArticles, getReference, getTitle, getTranslation, historyUrl, home, license, revisionUrl } from "@/lib/catalog";
+import { copy, isLocale, readingLocales } from "@/lib/locales";
 
 type Props = { params: Promise<{ locale: string; id: string }> };
+
+export const dynamic = "force-static";
+
+export function generateStaticParams() {
+  return readingLocales.flatMap(locale => getPublishedArticles(locale).map(({ id }) => ({ locale, id: String(id) })));
+}
 
 async function resolveArticle({ params }: Props) {
   const { locale, id } = await params;

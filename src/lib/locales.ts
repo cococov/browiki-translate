@@ -1,6 +1,7 @@
-export const locales = ["es", "en", "pt"] as const;
+export const readingLocales = ["es", "en"] as const;
+export const locales = [...readingLocales, "pt"] as const;
 export type Locale = (typeof locales)[number];
-export type ReadingLocale = Exclude<Locale, "pt">;
+export type ReadingLocale = (typeof readingLocales)[number];
 
 export const languages = {
   es: { label: "Español", tag: "es" },

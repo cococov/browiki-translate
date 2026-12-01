@@ -1,7 +1,7 @@
 import snapshot from "../../data/catalog.json" with { type: "json" };
 import terminology from "../../data/terminology.json" with { type: "json" };
 import imported from "../../data/translations.json" with { type: "json" };
-import type { Locale, ReadingLocale } from "./locales.ts";
+import { readingLocales, type Locale, type ReadingLocale } from "./locales.ts";
 import { references } from "./references.ts";
 
 export type Entry = { id: number; title: string; redirect?: boolean; target?: number };
@@ -31,6 +31,10 @@ export const articlePath = (locale: Locale, id: number) => id === home.id ? `/${
 export const getTranslation = (id: number, locale: ReadingLocale) => translations.get(`${id}:${locale}`);
 export const getReference = (id: number, locale: ReadingLocale) => references[id]?.[locale];
 
+export function getPublishedArticles(locale: ReadingLocale) {
+  return entries.filter(({ id }) => id !== home.id && (getTranslation(id, locale) || getReference(id, locale)));
+}
+
 export function getTitle(entry: Entry, locale: Locale) {
   return locale === "pt"
     ? entry.title
@@ -51,7 +55,7 @@ for (const entry of entries) {
 
 export const pageSize = 24;
 const indexedEntries = entries.filter(entry => entry.id !== home.id && !entry.target);
-const indexes = Object.fromEntries((["es", "en"] as const).map(locale => {
+const indexes = Object.fromEntries(readingLocales.map(locale => {
   const collator = new Intl.Collator(locale, { numeric: true, sensitivity: "base" });
   const articles = indexedEntries.map(entry => {
     const title = getTitle(entry, locale);
