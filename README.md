@@ -42,3 +42,9 @@ Markdown admite listas, tablas y enlaces. Para enlaces locales usa `/wiki/<id>`.
 ## Despliegue
 
 El Dockerfile construye la salida standalone de Next.js con el catálogo local. Sirve por el puerto 3000. En Dokploy se puede usar una aplicación separada con el Dockerfile y configurar el dominio `wiki.rolatools.com` con HTTPS. El registro DNS debe dirigir el subdominio al destino de esa aplicación.
+
+## Licencia del código
+
+© 2026 Juan Carlos Lamas. El código fuente propio de ROLA Tools Wiki se distribuye bajo [Creative Commons Atribución 3.0 Unported](https://creativecommons.org/licenses/by/3.0/). El [texto legal está en LICENSE](LICENSE).
+
+El contenido atribuido a bROWiki y las dependencias se rigen por sus respectivas licencias. La tipografía Barlow se distribuye bajo la [SIL Open Font License 1.1](public/OFL.txt).
