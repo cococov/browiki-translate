@@ -1,3 +1,4 @@
+import { readFile } from "node:fs/promises";
 import { ChevronRight } from "lucide-react";
 import type { Metadata } from "next";
 import Link from "next/link";
@@ -54,6 +55,10 @@ export default async function WikiArticle(props: Props) {
   const title = getTitle(entry, locale);
   const translation = getTranslation(entry.id, locale);
   const guide = translation ?? getReference(entry.id, locale);
+  const htmlFile = translation?.htmlFile;
+  const content = htmlFile
+    ? await readFile(`${process.cwd()}/data/article-bodies/${htmlFile}`, "utf8")
+    : guide?.markdown;
   const related = entry.target ? getEntry(entry.target) : undefined;
 
   return <WikiShell entry={entry} locale={locale}>
@@ -64,13 +69,13 @@ export default async function WikiArticle(props: Props) {
         <span aria-current="page" lang={!guide && title === entry.title ? "pt-BR" : undefined}>{title}</span>
       </nav>
       <div className="article-heading">
-        {guide && <p className="article-kind">{translation ? reading.translation : reading.summary}</p>}
+        {guide && <p className="article-kind">{translation?.automatic ? reading.machineTranslation : translation ? reading.translation : reading.summary}</p>}
         <h1 lang={!guide && title === entry.title ? "pt-BR" : undefined}>{title}</h1>
-        {guide ? <p className="article-description">{guide.description}</p> : <p className="article-description">{reading.unavailable}</p>}
+        {guide ? (!htmlFile && <p className="article-description">{guide.description}</p>) : <p className="article-description">{reading.unavailable}</p>}
         <SourceLink entry={entry} locale={locale} />
         {!guide && related && <Link className="button button-outline related" href={articlePath(locale, related.id)}>{getTitle(related, locale)}</Link>}
       </div>
-      {guide && <ArticleBody markdown={guide.markdown} locale={locale} />}
+      {content && <ArticleBody content={content} locale={locale} html={Boolean(htmlFile)} />}
       <aside className="source-note">
         <span>{text.credit} <a href={historyUrl(entry)} hrefLang="pt-BR">bROWiki · {reading.contributors}</a>. {text.role}</span>
         <a href={license} rel="license">CC BY 3.0</a>

@@ -11,8 +11,8 @@ export type Translation = {
   sourceRevision: number;
   title: string;
   description: string;
-  markdown: string;
-};
+  automatic?: boolean;
+} & ({ markdown: string; htmlFile?: never } | { htmlFile: string; markdown?: never });
 
 export const sourceSite = "https://browiki.org";
 export const license = "https://creativecommons.org/licenses/by/3.0/";
@@ -36,9 +36,10 @@ export function getPublishedArticles(locale: ReadingLocale) {
 }
 
 export function getTitle(entry: Entry, locale: Locale) {
-  return locale === "pt"
-    ? entry.title
-    : getTranslation(entry.id, locale)?.title ?? getReference(entry.id, locale)?.title ?? skillTitles[entry.id]?.[locale] ?? entry.title;
+  if (locale === "pt") return entry.title;
+  const edition = getTranslation(entry.id, locale);
+  if (edition && !edition.automatic) return edition.title;
+  return getReference(entry.id, locale)?.title ?? skillTitles[entry.id]?.[locale] ?? edition?.title ?? entry.title;
 }
 
 function normalize(value: string) {

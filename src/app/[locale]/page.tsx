@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { SourceLink, WikiShell } from "@/components/wiki-shell";
-import { articlePath, getEntry, getReference, getTranslation, home, searchCatalog, sourceSite } from "@/lib/catalog";
+import { articlePath, getEntry, getReference, getTitle, getTranslation, home, searchCatalog, sourceSite } from "@/lib/catalog";
 import { copy, isLocale, type ReadingLocale } from "@/lib/locales";
 
 type Props = {
@@ -81,11 +81,12 @@ export default async function WikiHome({ params, searchParams }: Props) {
       <h2 id="topic-heading">{text.topics}</h2>
       <div className="topic-grid">
         {topics.map(({ id, icon: Icon }) => {
-          const guide = getTranslation(id, locale) ?? getReference(id, locale);
-          if (!guide || !getEntry(id)) return null;
+          const entry = getEntry(id);
+          const guide = getReference(id, locale) ?? getTranslation(id, locale);
+          if (!guide || !entry) return null;
           return <Link className="topic-card" href={articlePath(locale, id)} key={id}>
             <div className="topic-top"><span className="topic-icon"><Icon size={21} aria-hidden="true" /></span><ArrowRight size={17} className="topic-arrow" aria-hidden="true" /></div>
-            <h3>{guide.title}</h3>
+            <h3>{getTitle(entry, locale)}</h3>
             <p>{guide.description}</p>
           </Link>;
         })}
@@ -99,7 +100,8 @@ export default async function WikiHome({ params, searchParams }: Props) {
       </div>
       {results.length ? <ul className="index-list">
         {results.map(({ entry, title }) => {
-          const edition = getTranslation(entry.id, locale) ? text.translation : getReference(entry.id, locale) ? text.summary : text.sourceOnly;
+          const translation = getTranslation(entry.id, locale);
+          const edition = translation?.automatic ? text.machineTranslation : translation ? text.translation : getReference(entry.id, locale) ? text.summary : text.sourceOnly;
           return <li key={entry.id}><Link href={articlePath(locale, entry.id)} prefetch={false}>
             <span lang={title === entry.title && edition === text.sourceOnly ? "pt-BR" : undefined}>{title}</span>
             <small>{edition}</small>

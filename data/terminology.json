@@ -1,5 +1,3185 @@
 {
   "skillTitles": {
+    "156": {
+      "en": "Detect",
+      "es": "Detección"
+    },
+    "157": {
+      "en": "Land Mine",
+      "es": "Mina Terrestre"
+    },
+    "158": {
+      "en": "Freezing Trap",
+      "es": "Trampa Congelante"
+    },
+    "159": {
+      "en": "Skid Trap",
+      "es": "Trampa de Empuje"
+    },
+    "160": {
+      "en": "Claymore Trap",
+      "es": "Trampa Explosiva"
+    },
+    "161": {
+      "en": "Shockwave Trap",
+      "es": "Trampa de Drenaje"
+    },
+    "162": {
+      "en": "Flasher",
+      "es": "Trampa de Luz"
+    },
+    "163": {
+      "en": "Sandman",
+      "es": "Hombre de Arena"
+    },
+    "164": {
+      "en": "Blitz Beat",
+      "es": "Bombardeo Feroz"
+    },
+    "165": {
+      "en": "Beast Charge",
+      "es": "Embestida Bestial"
+    },
+    "166": {
+      "en": "Spring Trap",
+      "es": "Desactivar Trampa"
+    },
+    "167": {
+      "en": "Beastbane",
+      "es": "Azote Bestial"
+    },
+    "169": {
+      "en": "Steel Crow",
+      "es": "Garra de Acero"
+    },
+    "170": {
+      "en": "Anklesnare",
+      "es": "Trampa de Tobillo"
+    },
+    "171": {
+      "en": "Blast Mine",
+      "es": "Mina Explosiva"
+    },
+    "172": {
+      "en": "Talkie Box",
+      "es": "Trampa de Mensajes"
+    },
+    "173": {
+      "en": "Remove Trap",
+      "es": "Remover Trampa"
+    },
+    "174": {
+      "en": "Falcon Assault",
+      "es": "Asalto del Halcón"
+    },
+    "175": {
+      "en": "Wind Walker",
+      "es": "Caminante del Viento"
+    },
+    "176": {
+      "en": "Focused Arrow Strike",
+      "es": "Tiro Certero"
+    },
+    "177": {
+      "en": "Falcon Eyes",
+      "es": "Visión Total"
+    },
+    "178": {
+      "en": "Warg Mastery",
+      "es": "Dominio de Worg"
+    },
+    "179": {
+      "en": "Cobalt Trap",
+      "es": "Trampa Cobalto"
+    },
+    "180": {
+      "en": "Electric Shock",
+      "es": "Trampa Eléctrica"
+    },
+    "181": {
+      "en": "Magenta Trap",
+      "es": "Trampa Magenta"
+    },
+    "182": {
+      "en": "Verdure Trap",
+      "es": "Trampa Vegetal"
+    },
+    "183": {
+      "en": "Ice Trap",
+      "es": "Trampa de Hielo"
+    },
+    "184": {
+      "en": "Fire Trap",
+      "es": "Trampa de Fuego"
+    },
+    "185": {
+      "en": "Maze Trap",
+      "es": "Trampa Terrestre"
+    },
+    "186": {
+      "en": "Warg Dash",
+      "es": "Asalto de Worg"
+    },
+    "187": {
+      "en": "Cluster Bomb",
+      "es": "Bomba de Tiempo"
+    },
+    "188": {
+      "en": "Camouflage",
+      "es": "Camuflaje"
+    },
+    "189": {
+      "en": "Detonator",
+      "es": "Detonador"
+    },
+    "190": {
+      "en": "Aimed Bolt",
+      "es": "Flecha Dirigida"
+    },
+    "191": {
+      "en": "Fear Breeze",
+      "es": "Viento Aterrador"
+    },
+    "192": {
+      "en": "Keen Nose",
+      "es": "Olfato Agudo"
+    },
+    "193": {
+      "en": "No Limits",
+      "es": "Sin Límites"
+    },
+    "194": {
+      "en": "Warg Strike",
+      "es": "Golpe de Worg"
+    },
+    "195": {
+      "en": "Full Throttle",
+      "es": "Velocidad Máxima"
+    },
+    "196": {
+      "en": "Warg Ride",
+      "es": "Cabalgada de Worg"
+    },
+    "197": {
+      "en": "Warg Bite",
+      "es": "Mordisco de Worg"
+    },
+    "198": {
+      "en": "Trap Research",
+      "es": "Investigación de Trampas"
+    },
+    "199": {
+      "en": "Warg Teeth",
+      "es": "Diente de Worg"
+    },
+    "200": {
+      "en": "Main Ranger",
+      "es": "Tácticas de Supervivencia"
+    },
+    "201": {
+      "en": "Arrow Storm",
+      "es": "Tormenta de Flechas"
+    },
+    "202": {
+      "en": "Lady Luck",
+      "es": "Beso de Diosa"
+    },
+    "204": {
+      "en": "Gypsy's Kiss",
+      "es": "Servicio para Ti"
+    },
+    "205": {
+      "en": "Hip Shaker",
+      "es": "Baile Feo"
+    },
+    "207": {
+      "en": "Dazzler",
+      "es": "Deslumbrante"
+    },
+    "208": {
+      "en": "Slinging Arrow",
+      "es": "Flecha Honda"
+    },
+    "209": {
+      "en": "Dance Lessons",
+      "es": "Lecciones de Baile"
+    },
+    "210": {
+      "en": "Slow Grace",
+      "es": "Nomeolvides"
+    },
+    "211": {
+      "en": "Charming Wink",
+      "es": "Guiño Encantador"
+    },
+    "212": {
+      "en": "Focus Ballet",
+      "es": "Ballet en Foco"
+    },
+    "214": {
+      "en": "Mental Sensing",
+      "es": "Percepción Mental"
+    },
+    "215": {
+      "en": "Lullaby",
+      "es": "Canción de Cuna"
+    },
+    "216": {
+      "en": "Power Cord",
+      "es": "Acorde Potente"
+    },
+    "217": {
+      "en": "Classical Pluck",
+      "es": "Punteo Clásico"
+    },
+    "218": {
+      "en": "Acoustic Rhythm",
+      "es": "Ritmo Acústico"
+    },
+    "219": {
+      "en": "Down Tempo",
+      "es": "Ritmo Lento"
+    },
+    "220": {
+      "en": "Battle Theme",
+      "es": "Tambor Ensordecedor"
+    },
+    "221": {
+      "en": "Hermode's Rod",
+      "es": "Báculo de Hermode"
+    },
+    "222": {
+      "en": "Marionette Control",
+      "es": "Control de Marionetas"
+    },
+    "223": {
+      "en": "Tarot Card of Fate",
+      "es": "Tarot del Destino"
+    },
+    "225": {
+      "en": "Arrow Vulcan",
+      "es": "Volcán Flecha"
+    },
+    "226": {
+      "en": "Sheltering Bliss",
+      "es": "Dicha Protectora"
+    },
+    "227": {
+      "en": "Dominion Impulse",
+      "es": "Detonación Sísmica"
+    },
+    "228": {
+      "en": "Lover Symphony",
+      "es": "Sinfonía del Amante"
+    },
+    "229": {
+      "en": "Frigg's Song",
+      "es": "Canción de Frigg"
+    },
+    "230": {
+      "en": "Siren's Voice",
+      "es": "Voz de Sirena"
+    },
+    "231": {
+      "en": "Voice Lessons",
+      "es": "Lecciones de Voz"
+    },
+    "232": {
+      "en": "Improvised Song",
+      "es": "Canción Improvisada"
+    },
+    "233": {
+      "en": "Deep Sleep Lullaby",
+      "es": "Canción de Descanso"
+    },
+    "234": {
+      "en": "Gloomy Shyness",
+      "es": "Timidez Sombría"
+    },
+    "235": {
+      "en": "Song of Despair",
+      "es": "Canción de la Desesperación"
+    },
+    "236": {
+      "en": "Death Valley",
+      "es": "Canción de Regreso"
+    },
+    "237": {
+      "en": "Reverberation",
+      "es": "Reverberación"
+    },
+    "238": {
+      "en": "Swing Dance",
+      "es": "Baile Swing"
+    },
+    "239": {
+      "en": "Metallic Sound",
+      "es": "Sonido Metálico"
+    },
+    "240": {
+      "en": "Moonlight Serenade",
+      "es": "Serenata de Luz de Luna"
+    },
+    "241": {
+      "en": "Circle of Nature",
+      "es": "Círculo de la Naturaleza"
+    },
+    "243": {
+      "en": "Great Echo",
+      "es": "Gran Eco"
+    },
+    "244": {
+      "en": "Song Of Mana",
+      "es": "Canción de Maná"
+    },
+    "245": {
+      "en": "Sinking Melody",
+      "es": "Melodía Debilitadora"
+    },
+    "246": {
+      "en": "Warcry from Beyond",
+      "es": "Lloro de Guerra"
+    },
+    "247": {
+      "en": "Dances with Wargs",
+      "es": "Bailes con Worgs"
+    },
+    "248": {
+      "en": "Saturday Night Fever",
+      "es": "Fiebre de Sábado por la Noche"
+    },
+    "249": {
+      "en": "Infinite Humming",
+      "es": "Zumbido Infinito"
+    },
+    "250": {
+      "en": "Lerad's Dew",
+      "es": "Rocío de Lerad"
+    },
+    "251": {
+      "en": "Song of Destruction",
+      "es": "Canción de la Destrucción"
+    },
+    "252": {
+      "en": "Perfect Tablature",
+      "es": "Tablatura Perfecta"
+    },
+    "253": {
+      "en": "Impressive Riff",
+      "es": "Asesino del Desierto"
+    },
+    "254": {
+      "en": "Unchained Serenade",
+      "es": "Disonancia"
+    },
+    "255": {
+      "en": "Melody Strike",
+      "es": "Ataque Musical"
+    },
+    "256": {
+      "en": "Music Lessons",
+      "es": "Lecciones de Música"
+    },
+    "257": {
+      "en": "Song of Lutie",
+      "es": "Manzanas de Idun"
+    },
+    "258": {
+      "en": "Unbarring Octave",
+      "es": "Octava Disonante"
+    },
+    "259": {
+      "en": "Magic Strings",
+      "es": "Poema de Bragi"
+    },
+    "260": {
+      "en": "Pang Voice",
+      "es": "Voz Chillona"
+    },
+    "261": {
+      "en": "Echo Song",
+      "es": "Canción del Eco"
+    },
+    "262": {
+      "en": "Harmonize",
+      "es": "Armonizar"
+    },
+    "263": {
+      "en": "Windmill Rush",
+      "es": "Sinfonía de los Vientos"
+    },
+    "264": {
+      "en": "Charge Attack",
+      "es": "Ataque Rápido"
+    },
+    "265": {
+      "en": "Brandish Spear",
+      "es": "Blandir Lanza"
+    },
+    "266": {
+      "en": "Counter Attack",
+      "es": "Contraataque"
+    },
+    "267": {
+      "en": "Spear Stab",
+      "es": "Puñalada de Lanza"
+    },
+    "268": {
+      "en": "Bowling Bash",
+      "es": "Golpe Expansivo"
+    },
+    "269": {
+      "en": "Spear Boomerang",
+      "es": "Lanza Bumerán"
+    },
+    "270": {
+      "en": "Peco Peco Ride",
+      "es": "Montar Peco Peco"
+    },
+    "271": {
+      "en": "Pierce",
+      "es": "Perforar"
+    },
+    "272": {
+      "en": "Spear Mastery",
+      "es": "Maestría de Lanza"
+    },
+    "273": {
+      "en": "Cavalier Mastery",
+      "es": "Maestría de Caballería"
+    },
+    "274": {
+      "en": "Two Hand Quicken",
+      "es": "Mandoble Acelerado"
+    },
+    "275": {
+      "en": "One Handed Quicken",
+      "es": "Aceleración de Una Mano"
+    },
+    "276": {
+      "en": "Parry",
+      "es": "Desvío"
+    },
+    "277": {
+      "en": "Vital Strike",
+      "es": "Golpe Vital"
+    },
+    "278": {
+      "en": "Spear Dynamo",
+      "es": "Lanza Dínamo"
+    },
+    "279": {
+      "en": "Frenzy",
+      "es": "Berserk"
+    },
+    "280": {
+      "en": "Traumatic Blow",
+      "es": "Golpe Traumático"
+    },
+    "281": {
+      "en": "Aura Blade",
+      "es": "Aura de Espada"
+    },
+    "282": {
+      "en": "Clashing Spiral",
+      "es": "Espiral Perforante"
+    },
+    "283": {
+      "en": "Relax",
+      "es": "Relajarse"
+    },
+    "284": {
+      "en": "Dragon Training",
+      "es": "Adiestramiento de Dragones"
+    },
+    "285": {
+      "en": "Phantom Thrust",
+      "es": "Propulsión Espectral"
+    },
+    "286": {
+      "en": "Enchant Blade",
+      "es": "Encantar Espada"
+    },
+    "287": {
+      "en": "Ignition Break",
+      "es": "Explosión Ígnea"
+    },
+    "288": {
+      "en": "Hundred Spears",
+      "es": "Cien Lanzas"
+    },
+    "289": {
+      "en": "Sonic Wave",
+      "es": "Onda Sónica"
+    },
+    "290": {
+      "en": "Rune Mastery",
+      "es": "Maestría en Runas"
+    },
+    "291": {
+      "en": "Death Bound",
+      "es": "Reflejar Daño"
+    },
+    "292": {
+      "en": "Dragon Howling",
+      "es": "Rugido de Dragón"
+    },
+    "294": {
+      "en": "Dragon's Breath",
+      "es": "Aliento de Dragón"
+    },
+    "295": {
+      "en": "Wind Cutter",
+      "es": "Ráfaga Cortante"
+    },
+    "296": {
+      "en": "Determination",
+      "es": "Determinación"
+    },
+    "297": {
+      "en": "Skin of Stone",
+      "es": "Piel de Piedra"
+    },
+    "298": {
+      "en": "Millenium Shield",
+      "es": "Escudo Millenium"
+    },
+    "299": {
+      "en": "Storm Blast",
+      "es": "Ráfaga de Tormentas"
+    },
+    "300": {
+      "en": "Giant Growth",
+      "es": "Crecimiento Agigantado"
+    },
+    "301": {
+      "en": "Crushing Strike",
+      "es": "Golpe Arrasador"
+    },
+    "302": {
+      "en": "Lux Anima",
+      "es": "Lux Anima"
+    },
+    "303": {
+      "en": "Refresh",
+      "es": "Refrescar"
+    },
+    "304": {
+      "en": "Abundance",
+      "es": "Abundancia"
+    },
+    "305": {
+      "en": "Vitality Activation",
+      "es": "Activación de Vitalidad"
+    },
+    "306": {
+      "en": "Defending Aura",
+      "es": "Defensor"
+    },
+    "307": {
+      "en": "Guard",
+      "es": "Guardia"
+    },
+    "308": {
+      "en": "Holy Cross",
+      "es": "Cruz Sagrada"
+    },
+    "310": {
+      "en": "Heal",
+      "es": "Curar"
+    },
+    "311": {
+      "en": "Resistant Souls",
+      "es": "Providencia"
+    },
+    "312": {
+      "en": "Shield Boomerang",
+      "es": "Escudo Bumerán"
+    },
+    "313": {
+      "en": "Shield Reflect",
+      "es": "Escudo Reflectante"
+    },
+    "314": {
+      "en": "Faith",
+      "es": "Fe"
+    },
+    "315": {
+      "en": "Demon Bane",
+      "es": "Flagelo del Demonio"
+    },
+    "316": {
+      "en": "Cure",
+      "es": "Medicar"
+    },
+    "317": {
+      "en": "Divine Protection",
+      "es": "Protección Divina"
+    },
+    "318": {
+      "en": "Smite",
+      "es": "Golpe de Escudo"
+    },
+    "319": {
+      "en": "Spear Quicken",
+      "es": "Aceleración de Lanza"
+    },
+    "320": {
+      "en": "Sacrifice",
+      "es": "Devoción"
+    },
+    "321": {
+      "en": "Shrink",
+      "es": "Encoger"
+    },
+    "322": {
+      "en": "Battle Chant",
+      "es": "Canto de Batalla"
+    },
+    "323": {
+      "en": "Rapid Smiting",
+      "es": "Impacto Rápido"
+    },
+    "324": {
+      "en": "Gloria Domini",
+      "es": "Gloria Domini"
+    },
+    "325": {
+      "en": "Martyr's Reckoning",
+      "es": "Sacrificio del Mártir"
+    },
+    "326": {
+      "en": "Shield Spell",
+      "es": "Hechizo de Escudo"
+    },
+    "327": {
+      "en": "Earth Drive",
+      "es": "Golpe de Tierra"
+    },
+    "328": {
+      "en": "Inspiration",
+      "es": "Inspiración"
+    },
+    "329": {
+      "en": "Piety",
+      "es": "Piedad"
+    },
+    "330": {
+      "en": "Cannon Spear",
+      "es": "Lanza Cañón"
+    },
+    "331": {
+      "en": "Shield Press",
+      "es": "Presión de Escudo"
+    },
+    "332": {
+      "en": "Moonslasher",
+      "es": "Degollador Lunar"
+    },
+    "333": {
+      "en": "Pinpoint Attack",
+      "es": "Ataque Certero"
+    },
+    "334": {
+      "en": "Exceed Break",
+      "es": "Superación de Límites"
+    },
+    "335": {
+      "en": "Banding",
+      "es": "Formación Real"
+    },
+    "336": {
+      "en": "King's Grace",
+      "es": "Gracia de Rey"
+    },
+    "337": {
+      "en": "Overbrand",
+      "es": "Marca Dominante"
+    },
+    "339": {
+      "en": "Trample",
+      "es": "Pisotear"
+    },
+    "340": {
+      "en": "Prestige",
+      "es": "Prestigio"
+    },
+    "341": {
+      "en": "Vanguard Force",
+      "es": "Fuerza de Vanguardia"
+    },
+    "343": {
+      "en": "Burst Attack",
+      "es": "Ataque de Vanguardia"
+    },
+    "344": {
+      "en": "Vanishing Point",
+      "es": "Punto de Fuga"
+    },
+    "345": {
+      "en": "Hesperus Lit",
+      "es": "Hesperus Lit"
+    },
+    "346": {
+      "en": "Enchant Poison",
+      "es": "Imbuir Veneno"
+    },
+    "347": {
+      "en": "Venom Splasher",
+      "es": "Estallido Venenoso"
+    },
+    "348": {
+      "en": "Venom Knife",
+      "es": "Cuchillo Venenoso"
+    },
+    "349": {
+      "en": "Cloaking",
+      "es": "Ocultamiento"
+    },
+    "350": {
+      "en": "Sonic Acceleration",
+      "es": "Aceleración Sónica"
+    },
+    "351": {
+      "en": "Sonic Blow",
+      "es": "Impacto Sónico"
+    },
+    "352": {
+      "en": "Venom Dust",
+      "es": "Polvo de Veneno"
+    },
+    "353": {
+      "en": "Katar Mastery",
+      "es": "Maestría de Katar"
+    },
+    "354": {
+      "en": "Righthand Mastery",
+      "es": "Maestría de Mano Derecha"
+    },
+    "355": {
+      "en": "Lefthand Mastery",
+      "es": "Maestría de Mano Izquierda"
+    },
+    "356": {
+      "en": "Poison React",
+      "es": "Reacción Venenosa"
+    },
+    "357": {
+      "en": "Grimtooth",
+      "es": "Colmillo Sombrío"
+    },
+    "358": {
+      "en": "Create Deadly Poison",
+      "es": "Crear Veneno Mortal"
+    },
+    "359": {
+      "en": "Soul Destroyer",
+      "es": "Destructor de Almas"
+    },
+    "360": {
+      "en": "Enchant Deadly Poison",
+      "es": "Imbuir Veneno Mortal"
+    },
+    "361": {
+      "en": "Meteor Assault",
+      "es": "Asalto Meteórico"
+    },
+    "362": {
+      "en": "Advanced Katar Mastery",
+      "es": "Maestría de Katar Avanzada"
+    },
+    "363": {
+      "en": "Phantom Menace",
+      "es": "Amenaza de Fantasma"
+    },
+    "365": {
+      "en": "Poisonous Weapon",
+      "es": "Arma Venenosa"
+    },
+    "366": {
+      "en": "Cross Ripper Slasher",
+      "es": "Hoja Cruzada Giratoria"
+    },
+    "367": {
+      "en": "New Poison Creation",
+      "es": "Creación de Veneno Nuevo"
+    },
+    "368": {
+      "en": "Weapon Crush",
+      "es": "Golpe Desarmador"
+    },
+    "369": {
+      "en": "Dark Claw",
+      "es": "Garra Tenebrosa"
+    },
+    "370": {
+      "en": "Venom Pressure",
+      "es": "Presión de Veneno"
+    },
+    "371": {
+      "en": "Rolling Cutter",
+      "es": "Espiral Cortante"
+    },
+    "372": {
+      "en": "Cross Impact",
+      "es": "Impacto Cruzado"
+    },
+    "373": {
+      "en": "Poisonous Smoke",
+      "es": "Humo Venenoso"
+    },
+    "374": {
+      "en": "Cloaking Exceed",
+      "es": "Senda Secreta"
+    },
+    "375": {
+      "en": "Dark Illusion",
+      "es": "Ilusión Oscura"
+    },
+    "376": {
+      "en": "Hallucination Walk",
+      "es": "Marcha Alucinador"
+    },
+    "377": {
+      "en": "New Poison Research",
+      "es": "Investigación de Veneno Nuevo"
+    },
+    "378": {
+      "en": "Venom Impression",
+      "es": "Impresión Venenosa"
+    },
+    "379": {
+      "en": "Weapon Blocking",
+      "es": "Bloqueo de Arma"
+    },
+    "380": {
+      "en": "Counter Slash",
+      "es": "Contragolpe"
+    },
+    "381": {
+      "en": "Mug",
+      "es": "Robar Moneda"
+    },
+    "382": {
+      "en": "Back Stab",
+      "es": "Puñalada por la Espalda"
+    },
+    "383": {
+      "en": "Sightless Mind",
+      "es": "Asalto"
+    },
+    "384": {
+      "en": "Close Confine",
+      "es": "Confinamiento"
+    },
+    "385": {
+      "en": "Haggle",
+      "es": "Extorsionar"
+    },
+    "386": {
+      "en": "Remover",
+      "es": "Removedor"
+    },
+    "387": {
+      "en": "Scribble",
+      "es": "Grafiti"
+    },
+    "388": {
+      "en": "Slyness",
+      "es": "Paraíso de Mafiosos"
+    },
+    "389": {
+      "en": "Gank",
+      "es": "Arrebatador"
+    },
+    "390": {
+      "en": "Vulture's Eye",
+      "es": "Ojo de Buitre"
+    },
+    "391": {
+      "en": "Sword Mastery",
+      "es": "Maestría de Espada"
+    },
+    "392": {
+      "en": "Piece",
+      "es": "Grafiti de Bandera"
+    },
+    "393": {
+      "en": "Intimidate",
+      "es": "Plagio"
+    },
+    "394": {
+      "en": "Double Strafe",
+      "es": "Disparo Doble"
+    },
+    "395": {
+      "en": "Snatch",
+      "es": "Intimidación"
+    },
+    "396": {
+      "en": "Divest Weapon",
+      "es": "Quitar Arma"
+    },
+    "397": {
+      "en": "Divest Armor",
+      "es": "Quitar Armadura"
+    },
+    "398": {
+      "en": "Divest Helm",
+      "es": "Quitar Yelmo"
+    },
+    "399": {
+      "en": "Divest Shield",
+      "es": "Quitar Escudo"
+    },
+    "400": {
+      "en": "Stalk",
+      "es": "Acechar"
+    },
+    "401": {
+      "en": "Stealth",
+      "es": "Sigilo"
+    },
+    "402": {
+      "en": "Counter Instinct",
+      "es": "Contrainstinto"
+    },
+    "403": {
+      "en": "Preserve",
+      "es": "Preservar"
+    },
+    "404": {
+      "en": "Full Divestment",
+      "es": "Despojo Total"
+    },
+    "406": {
+      "en": "Body Painting",
+      "es": "Pintura Corporal"
+    },
+    "407": {
+      "en": "Feint Bomb",
+      "es": "Bomba Finta"
+    },
+    "408": {
+      "en": "Shadow Spell",
+      "es": "Hechizo de Sombra"
+    },
+    "409": {
+      "en": "Triangle Shot",
+      "es": "Tiro Triangular"
+    },
+    "410": {
+      "en": "Urgent Escape",
+      "es": "Escape Urgente"
+    },
+    "411": {
+      "en": "Invisibility",
+      "es": "Invisibilidad"
+    },
+    "412": {
+      "en": "Masquerade-Enervation",
+      "es": "Mascarada: Enervación"
+    },
+    "413": {
+      "en": "Masquerade-Gloomy",
+      "es": "Mascarada: Melancólico"
+    },
+    "414": {
+      "en": "Masquerade-Laziness",
+      "es": "Mascarada: Pereza"
+    },
+    "415": {
+      "en": "Masquerade-Ignorance",
+      "es": "Mascarada: Ignorancia"
+    },
+    "416": {
+      "en": "Masquerade-Weakness",
+      "es": "Mascarada: Debilidad"
+    },
+    "417": {
+      "en": "Masquerade-Unlucky",
+      "es": "Mascarada: Mala Suerte"
+    },
+    "418": {
+      "en": "Reproduce",
+      "es": "Reproducir"
+    },
+    "419": {
+      "en": "Deadly Infection",
+      "es": "Infección Mortal"
+    },
+    "420": {
+      "en": "Manhole",
+      "es": "Boca de Acceso"
+    },
+    "421": {
+      "en": "Dimensional Door",
+      "es": "Puerta Dimensional"
+    },
+    "422": {
+      "en": "Maelstrom",
+      "es": "Redentor"
+    },
+    "423": {
+      "en": "Divest Accessory",
+      "es": "Descartar Accesorio"
+    },
+    "425": {
+      "en": "Chaos Panic",
+      "es": "Pánico Caótico"
+    },
+    "426": {
+      "en": "Shadow Formation",
+      "es": "Formación de Sombras"
+    },
+    "427": {
+      "en": "Ice Wall",
+      "es": "Barreira de Hielo"
+    },
+    "428": {
+      "en": "Meteor Storm",
+      "es": "Tormenta de Meteoros"
+    },
+    "429": {
+      "en": "Fire Pillar",
+      "es": "Pilar de Fuego"
+    },
+    "430": {
+      "en": "Earth Spike",
+      "es": "Pico de Tierra"
+    },
+    "431": {
+      "en": "Frost Nova",
+      "es": "Congelar"
+    },
+    "432": {
+      "en": "Waterball",
+      "es": "Bola de Agua"
+    },
+    "433": {
+      "en": "Sight Blaster",
+      "es": "Destello de Visión"
+    },
+    "434": {
+      "en": "Heaven's Drive",
+      "es": "Furia Terrenal"
+    },
+    "435": {
+      "en": "Lord of Vermilion",
+      "es": "Ira de Thor"
+    },
+    "436": {
+      "en": "Storm Gust",
+      "es": "Ventisca"
+    },
+    "437": {
+      "en": "Quagmire",
+      "es": "Pantano"
+    },
+    "438": {
+      "en": "Sense",
+      "es": "Sentido Sobrenatural"
+    },
+    "439": {
+      "en": "Sightrasher",
+      "es": "Explosión de Llamas"
+    },
+    "440": {
+      "en": "Jupitel Thunder",
+      "es": "Trueno de Jupitel"
+    },
+    "441": {
+      "en": "Mystical Amplification",
+      "es": "Amplificación Mística"
+    },
+    "442": {
+      "en": "Gravitational Field",
+      "es": "Campo Gravitatorio"
+    },
+    "443": {
+      "en": "Soul Drain",
+      "es": "Drenaje de Almas"
+    },
+    "444": {
+      "en": "Stave Crasher",
+      "es": "Golpe mágico"
+    },
+    "445": {
+      "en": "Ganbantein",
+      "es": "Ganbantein"
+    },
+    "446": {
+      "en": "Napalm Vulcan",
+      "es": "Vulcano Napalm"
+    },
+    "447": {
+      "en": "Earth Strain",
+      "es": "Temblor Sísmico"
+    },
+    "448": {
+      "en": "Hell Inferno",
+      "es": "Llamas de Hela"
+    },
+    "449": {
+      "en": "Comet",
+      "es": "Cometa"
+    },
+    "450": {
+      "en": "Chain Lightning",
+      "es": "Relámpago de Cadena"
+    },
+    "453": {
+      "en": "Drain Life",
+      "es": "Drenaje de Vida"
+    },
+    "454": {
+      "en": "Jack Frost",
+      "es": "Jack Escarcha"
+    },
+    "456": {
+      "en": "Freezing Spell",
+      "es": "Hechizo Congelante"
+    },
+    "457": {
+      "en": "White Imprison",
+      "es": "Exilio"
+    },
+    "459": {
+      "en": "Sienna Execrate",
+      "es": "Condena Petrificante"
+    },
+    "460": {
+      "en": "Soul Expansion",
+      "es": "Impacto Espiritual"
+    },
+    "461": {
+      "en": "Summon Water Ball",
+      "es": "Invocar Esfera de Agua"
+    },
+    "462": {
+      "en": "Summon Fire Ball",
+      "es": "Invocar Esfera de Fuego"
+    },
+    "463": {
+      "en": "Summon Stone",
+      "es": "Invocar Esfera de Tierra"
+    },
+    "464": {
+      "en": "Summon Lightning Ball",
+      "es": "Invocar Esfera de Viento"
+    },
+    "465": {
+      "en": "Recognized Spell",
+      "es": "Hechizo Reconocido"
+    },
+    "466": {
+      "en": "Crimson Rock",
+      "es": "Roca Carmesí"
+    },
+    "467": {
+      "en": "Marsh Of Abyss",
+      "es": "Pantano del Abismo"
+    },
+    "468": {
+      "en": "Intensification",
+      "es": "Intensificación"
+    },
+    "469": {
+      "en": "Tetra Vortex",
+      "es": "Tetra Vortex"
+    },
+    "470": {
+      "en": "Frost Misty",
+      "es": "Niebla Congelante"
+    },
+    "471": {
+      "en": "Hocus-pocus",
+      "es": "Abracadabra"
+    },
+    "472": {
+      "en": "Cast Cancel",
+      "es": "Cancelar Lanzamiento"
+    },
+    "473": {
+      "en": "Free Cast",
+      "es": "Lanzamiento Libre"
+    },
+    "474": {
+      "en": "Create Elemental Converter",
+      "es": "Crear Convertidor Elemental"
+    },
+    "475": {
+      "en": "Spell Breaker",
+      "es": "Rompehechizos"
+    },
+    "476": {
+      "en": "Hindsight",
+      "es": "Auto Hechizo"
+    },
+    "477": {
+      "en": "Dispell",
+      "es": "Desencantar"
+    },
+    "478": {
+      "en": "Deluge",
+      "es": "Diluvio"
+    },
+    "479": {
+      "en": "Dragonology",
+      "es": "Dragonología"
+    },
+    "480": {
+      "en": "Endow Blaze",
+      "es": "Dotar Brasa"
+    },
+    "481": {
+      "en": "Endow Tsunami",
+      "es": "Dotar Tsunami"
+    },
+    "482": {
+      "en": "Endow Quake",
+      "es": "Dotar Terremoto"
+    },
+    "483": {
+      "en": "Endow Tornado",
+      "es": "Dotar Tornado"
+    },
+    "484": {
+      "en": "Magic Rod",
+      "es": "Cetro Mágico"
+    },
+    "485": {
+      "en": "Study",
+      "es": "Estudio"
+    },
+    "486": {
+      "en": "Whirlwind",
+      "es": "Vendaval"
+    },
+    "487": {
+      "en": "Elemental Change - Water",
+      "es": "Cambio Elemental: Agua"
+    },
+    "488": {
+      "en": "Land Protector",
+      "es": "Área de Protección"
+    },
+    "489": {
+      "en": "Volcano",
+      "es": "Volcán"
+    },
+    "490": {
+      "en": "Blinding Mist",
+      "es": "Niebla Cegadora"
+    },
+    "491": {
+      "en": "Mind Breaker",
+      "es": "Rompementes"
+    },
+    "492": {
+      "en": "Soul Exhale",
+      "es": "Exhalación del Alma"
+    },
+    "493": {
+      "en": "Indulge",
+      "es": "Conversión de Salud"
+    },
+    "494": {
+      "en": "Double Bolt",
+      "es": "Duplicar Lanza"
+    },
+    "495": {
+      "en": "Foresight",
+      "es": "Previsión"
+    },
+    "496": {
+      "en": "Fiber Lock",
+      "es": "Bloqueo Arácnido"
+    },
+    "497": {
+      "en": "Soul Siphon",
+      "es": "Succionar Alma"
+    },
+    "498": {
+      "en": "Warmer",
+      "es": "Zona Cálida"
+    },
+    "499": {
+      "en": "Earth Grave",
+      "es": "Tumba de Tierra"
+    },
+    "500": {
+      "en": "Striking",
+      "es": "Potencia Ofensiva"
+    },
+    "501": {
+      "en": "Elemental Shield",
+      "es": "Escudo Elemental"
+    },
+    "502": {
+      "en": "Poison Burst",
+      "es": "Ráfaga Venenosa"
+    },
+    "503": {
+      "en": "Varetyr Spear",
+      "es": "Estocada Divina"
+    },
+    "504": {
+      "en": "Killing Cloud",
+      "es": "Nube Asesina"
+    },
+    "506": {
+      "en": "Psychic Wave",
+      "es": "Onda Psíquica"
+    },
+    "507": {
+      "en": "Fire Walk",
+      "es": "Camino de Fuego"
+    },
+    "508": {
+      "en": "Electric Walk",
+      "es": "Camino Eléctrico"
+    },
+    "509": {
+      "en": "Diamond Dust",
+      "es": "Polvo Diamantino"
+    },
+    "510": {
+      "en": "Spell Fist",
+      "es": "Puños Mágicos"
+    },
+    "511": {
+      "en": "Extreme Vacuum",
+      "es": "Vacío Extremo"
+    },
+    "512": {
+      "en": "Analyze Element",
+      "es": "Analizar Elemento"
+    },
+    "513": {
+      "en": "Spirit Control",
+      "es": "Control Espiritual"
+    },
+    "514": {
+      "en": "Spirit Sympathy",
+      "es": "Afinidad Espiritual"
+    },
+    "515": {
+      "en": "Elemental Action",
+      "es": "Acción Elemental"
+    },
+    "516": {
+      "en": "Water Insignia",
+      "es": "Insignia de Agua"
+    },
+    "517": {
+      "en": "Earth Insignia",
+      "es": "Insignia de Tierra"
+    },
+    "518": {
+      "en": "Fire Insignia",
+      "es": "Insignia de Fuego"
+    },
+    "519": {
+      "en": "Wind Insignia",
+      "es": "Insignia del Viento"
+    },
+    "520": {
+      "en": "Call Agni",
+      "es": "Invocar a Agni"
+    },
+    "521": {
+      "en": "Call Tera",
+      "es": "Invocar a Tera"
+    },
+    "522": {
+      "en": "Call Aqua",
+      "es": "Invocar a Aqua"
+    },
+    "523": {
+      "en": "Call Ventus",
+      "es": "Invocar a Ventus"
+    },
+    "524": {
+      "en": "Spirit Cure",
+      "es": "Cura Espiritual"
+    },
+    "525": {
+      "en": "Advanced Adrenaline Rush",
+      "es": "Ráfaga de Adrenalina Avanzada"
+    },
+    "526": {
+      "en": "Adrenaline Rush",
+      "es": "Ráfaga de Adrenalina"
+    },
+    "527": {
+      "en": "Maximize Power",
+      "es": "Poder Maximizado"
+    },
+    "529": {
+      "en": "Ore Discovery",
+      "es": "Descubrimiento de Minerales"
+    },
+    "530": {
+      "en": "Power Thrust",
+      "es": "Propulsión Máxima"
+    },
+    "531": {
+      "en": "Greed",
+      "es": "Codicia"
+    },
+    "532": {
+      "en": "Weapon Perfection",
+      "es": "Perfección de Arma"
+    },
+    "533": {
+      "en": "Hammerfall",
+      "es": "Martillo de Thor"
+    },
+    "534": {
+      "en": "Research Oridecon",
+      "es": "Investigación de Oridecon"
+    },
+    "535": {
+      "en": "Weaponry Research",
+      "es": "Investigación de Armamento"
+    },
+    "536": {
+      "en": "Hilt Binding",
+      "es": "Vinculación de Empuñadura"
+    },
+    "537": {
+      "en": "Skin Tempering",
+      "es": "Templado de Piel"
+    },
+    "538": {
+      "en": "Dubious Salesmanship",
+      "es": "Ventas Dudosas"
+    },
+    "539": {
+      "en": "Smith Dagger",
+      "es": "Forjar Daga"
+    },
+    "541": {
+      "en": "Smith Sword",
+      "es": "Forjar Espada"
+    },
+    "542": {
+      "en": "Smith Spear",
+      "es": "Forjar Lanza"
+    },
+    "543": {
+      "en": "Smith Two-handed Sword",
+      "es": "Forjar Mandoble"
+    },
+    "544": {
+      "en": "Smith Mace",
+      "es": "Forjar Maza"
+    },
+    "545": {
+      "en": "Smith Axe",
+      "es": "Forjar Hacha"
+    },
+    "546": {
+      "en": "Smith Knuckle",
+      "es": "Forjar Guante de Acero"
+    },
+    "547": {
+      "en": "Enchanted Stone Craft",
+      "es": "Creación de Piedra Encantada"
+    },
+    "548": {
+      "en": "Steel Tempering",
+      "es": "Templado de Acero"
+    },
+    "549": {
+      "en": "Iron Tempering",
+      "es": "Templado de Hierro"
+    },
+    "550": {
+      "en": "Upgrade Weapon",
+      "es": "Refinar Arma"
+    },
+    "551": {
+      "en": "High Speed Cart Ram",
+      "es": "Embestida de Carreta Veloz"
+    },
+    "552": {
+      "en": "Maximum Power-Thrust",
+      "es": "Propulsión de Poder Máximo"
+    },
+    "553": {
+      "en": "Shattering Strike",
+      "es": "Impacto Demoledor"
+    },
+    "554": {
+      "en": "Cart Boost",
+      "es": "Potenciador de Carreta"
+    },
+    "555": {
+      "en": "Acceleration",
+      "es": "Aceleración"
+    },
+    "556": {
+      "en": "Analyze",
+      "es": "Analizar"
+    },
+    "557": {
+      "en": "Axe Boomerang",
+      "es": "Hacha Bumerán"
+    },
+    "558": {
+      "en": "FAW Magic Decoy",
+      "es": "Francotirador Mágico"
+    },
+    "559": {
+      "en": "FAW Silver Sniper",
+      "es": "Francotirador Plateado"
+    },
+    "561": {
+      "en": "Pile Bunker",
+      "es": "Perforación de Acero"
+    },
+    "562": {
+      "en": "Power Swing",
+      "es": "Balanceo de Poder"
+    },
+    "563": {
+      "en": "Stealth Field",
+      "es": "Campo de Sigilo"
+    },
+    "564": {
+      "en": "Magnetic Field",
+      "es": "Campo Magnético"
+    },
+    "565": {
+      "en": "Neutral Barrier",
+      "es": "Barrera Neutral"
+    },
+    "566": {
+      "en": "Arm Cannon",
+      "es": "Cañón de Brazo"
+    },
+    "567": {
+      "en": "Lava Flow",
+      "es": "Flujo de Lava"
+    },
+    "568": {
+      "en": "Axe Tornado",
+      "es": "Tornado de Hacha"
+    },
+    "569": {
+      "en": "Ice Launcher",
+      "es": "Lanzador de Hielo"
+    },
+    "570": {
+      "en": "Flame Launcher",
+      "es": "Lanzallamas"
+    },
+    "571": {
+      "en": "Madogear License",
+      "es": "Licencia de Meca Mágico"
+    },
+    "572": {
+      "en": "Axe Mastery",
+      "es": "Maestría de Hacha"
+    },
+    "573": {
+      "en": "Vulcan Arm",
+      "es": "Brazo Vulcano"
+    },
+    "574": {
+      "en": "Hover",
+      "es": "Flotar"
+    },
+    "575": {
+      "en": "Back Slide",
+      "es": "Deslizamiento Trasero"
+    },
+    "576": {
+      "en": "Front Slide",
+      "es": "Deslizamiento Frontal"
+    },
+    "577": {
+      "en": "Knuckle Boost",
+      "es": "Propulsión de Puño de Acero"
+    },
+    "578": {
+      "en": "Elemental Shift",
+      "es": "Cambio Elemental"
+    },
+    "579": {
+      "en": "Remodel Mainframe",
+      "es": "Remodelar Estructura"
+    },
+    "580": {
+      "en": "Divest FAW",
+      "es": "Descartar Francotirador"
+    },
+    "581": {
+      "en": "Repair",
+      "es": "Reparar"
+    },
+    "582": {
+      "en": "Cooldown",
+      "es": "Enfriamiento"
+    },
+    "583": {
+      "en": "Fire Earth Research",
+      "es": "Investigación de Tierra y Fuego"
+    },
+    "584": {
+      "en": "Infrared Scan",
+      "es": "Exploración Infrarroja"
+    },
+    "585": {
+      "en": "Aid Berserk Potion",
+      "es": "Lanzar Poción Berserk"
+    },
+    "586": {
+      "en": "Aid Potion",
+      "es": "Lanzar Poción"
+    },
+    "587": {
+      "en": "Spiritual Potion Creation 1",
+      "es": "Creación de Poción Espiritual 1"
+    },
+    "588": {
+      "en": "Spiritual Potion Creation 2",
+      "es": "Creación de Poción Espiritual 2"
+    },
+    "589": {
+      "en": "Spiritual Potion Creation 3",
+      "es": "Creación de Poción Espiritual 3"
+    },
+    "590": {
+      "en": "Summon Marine Sphere",
+      "es": "Invocar a Esfera Marina"
+    },
+    "591": {
+      "en": "Summon Flora",
+      "es": "Invocar a Flora"
+    },
+    "592": {
+      "en": "Bomb",
+      "es": "Bomba"
+    },
+    "593": {
+      "en": "Axe Mastery",
+      "es": "Maestría de Hacha"
+    },
+    "594": {
+      "en": "Potion Research",
+      "es": "Aprendizaje de Pociones"
+    },
+    "595": {
+      "en": "Prepare Potion",
+      "es": "Preparación de Pociones"
+    },
+    "596": {
+      "en": "Alchemical Weapon",
+      "es": "Protección Química (Arma)"
+    },
+    "597": {
+      "en": "Synthetic Armor",
+      "es": "Protección Química (Armadura)"
+    },
+    "598": {
+      "en": "Biochemical Helm",
+      "es": "Protección Química (Yelmo)"
+    },
+    "599": {
+      "en": "Synthesized Shield",
+      "es": "Protección Química (Escudo)"
+    },
+    "600": {
+      "en": "Acid Terror",
+      "es": "Terror Ácido"
+    },
+    "601": {
+      "en": "Bioethics",
+      "es": "Bioética"
+    },
+    "603": {
+      "en": "Homunculus Resurrection",
+      "es": "Resurrección de Homúnculo"
+    },
+    "604": {
+      "en": "Vaporize",
+      "es": "Evaporización"
+    },
+    "605": {
+      "en": "Aid Condensed Potion",
+      "es": "Lanzar Poción Concentrada"
+    },
+    "606": {
+      "en": "Acid Bomb",
+      "es": "Bomba Ácida"
+    },
+    "607": {
+      "en": "Cultivate Plant",
+      "es": "Cultivar Planta"
+    },
+    "608": {
+      "en": "Full Chemical Protection",
+      "es": "Protección Química Total"
+    },
+    "609": {
+      "en": "Hallucination Drug",
+      "es": "Droga Alucinógena"
+    },
+    "610": {
+      "en": "Cart Remodeling",
+      "es": "Remodelación de Carreta"
+    },
+    "611": {
+      "en": "Thorn Trap",
+      "es": "Trampa de Espinas"
+    },
+    "612": {
+      "en": "Item Sling",
+      "es": "Honda de Objetos"
+    },
+    "613": {
+      "en": "Demonic Fire",
+      "es": "Fuego Demoníaco"
+    },
+    "614": {
+      "en": "Cart Cannon",
+      "es": "Cañón de Carreta"
+    },
+    "615": {
+      "en": "Fire Expansion",
+      "es": "Expansión del Fuego"
+    },
+    "616": {
+      "en": "Bomb Creation",
+      "es": "Creación de Bombas"
+    },
+    "617": {
+      "en": "Mixed Cooking",
+      "es": "Cocina Mixta"
+    },
+    "618": {
+      "en": "Crazy Vines",
+      "es": "Enredaderas Locas"
+    },
+    "619": {
+      "en": "Spore Explosion",
+      "es": "Explosión de Espora"
+    },
+    "620": {
+      "en": "Special Pharmacy",
+      "es": "Farmacia Especial"
+    },
+    "621": {
+      "en": "Mandragora Howl",
+      "es": "Rugido de Mandrágora"
+    },
+    "622": {
+      "en": "Thorn Wall",
+      "es": "Muro de Espinas"
+    },
+    "623": {
+      "en": "Sword Mastery",
+      "es": "Entrenamiento con Espada"
+    },
+    "624": {
+      "en": "Hell Plant",
+      "es": "Planta Infernal"
+    },
+    "625": {
+      "en": "Blood Sucker",
+      "es": "Chupasangre"
+    },
+    "626": {
+      "en": "Geneticist Cart Boost",
+      "es": "Propulsión de Carreta"
+    },
+    "627": {
+      "en": "Change Material",
+      "es": "Cambiar Material"
+    },
+    "628": {
+      "en": "Cart Tornado",
+      "es": "Tornado de Carreta"
+    },
+    "629": {
+      "en": "Aspersio",
+      "es": "Aspersio"
+    },
+    "630": {
+      "en": "Increase SP Recovery",
+      "es": "Aumentar Recuperación de SP"
+    },
+    "631": {
+      "en": "B.S Sacramenti",
+      "es": "Benedictio Sanctissimi Sacramenti"
+    },
+    "632": {
+      "en": "Turn Undead",
+      "es": "Exorcizar"
+    },
+    "633": {
+      "en": "Safety Wall",
+      "es": "Barrera de Protección"
+    },
+    "634": {
+      "en": "Gloria",
+      "es": "Gloria"
+    },
+    "635": {
+      "en": "Status Recovery",
+      "es": "Recuperación"
+    },
+    "636": {
+      "en": "Impositio Manus",
+      "es": "Impositio Manus"
+    },
+    "637": {
+      "en": "Kyrie Eleison",
+      "es": "Kyrie Eleison"
+    },
+    "638": {
+      "en": "Lex Aeterna",
+      "es": "Lex Aeterna"
+    },
+    "639": {
+      "en": "Lex Divina",
+      "es": "Lex Divina"
+    },
+    "640": {
+      "en": "Magnificat",
+      "es": "Magníficat"
+    },
+    "641": {
+      "en": "Magnus Exorcismus",
+      "es": "Magnus Exorcismus"
+    },
+    "642": {
+      "en": "Redemptio",
+      "es": "Redención"
+    },
+    "643": {
+      "en": "Mace Mastery",
+      "es": "Maestría de Maza"
+    },
+    "644": {
+      "en": "Resurrection",
+      "es": "Resurrección"
+    },
+    "645": {
+      "en": "Slow Poison",
+      "es": "Veneno Lento"
+    },
+    "646": {
+      "en": "Sanctuary",
+      "es": "Santuario"
+    },
+    "647": {
+      "en": "Suffragium",
+      "es": "Suffragium"
+    },
+    "648": {
+      "en": "Assumptio",
+      "es": "Assumptio"
+    },
+    "649": {
+      "en": "Basilica",
+      "es": "Basílica"
+    },
+    "650": {
+      "en": "Meditation",
+      "es": "Meditación"
+    },
+    "651": {
+      "en": "Spiritual Thrift",
+      "es": "Ahorro Espiritual"
+    },
+    "652": {
+      "en": "Adoramus",
+      "es": "Adoramus"
+    },
+    "653": {
+      "en": "Cantocandidus",
+      "es": "Cantocandidus"
+    },
+    "654": {
+      "en": "Clementia",
+      "es": "Clementia"
+    },
+    "655": {
+      "en": "Ancilla",
+      "es": "Ancilla"
+    },
+    "656": {
+      "en": "High Heal",
+      "es": "Sanación Suprema"
+    },
+    "657": {
+      "en": "Epiclesis",
+      "es": "Epiclesis"
+    },
+    "658": {
+      "en": "Eucharistica",
+      "es": "Eucarística"
+    },
+    "659": {
+      "en": "Expiatio",
+      "es": "Expiación"
+    },
+    "660": {
+      "en": "Duple Light",
+      "es": "Gemini Lumen"
+    },
+    "661": {
+      "en": "Clearance",
+      "es": "Limpieza"
+    },
+    "662": {
+      "en": "Judex",
+      "es": "Judex"
+    },
+    "663": {
+      "en": "Lauda Agnus",
+      "es": "Lauda Agnus"
+    },
+    "664": {
+      "en": "Lauda Ramus",
+      "es": "Lauda Ramus"
+    },
+    "665": {
+      "en": "Offertorium",
+      "es": "Offertorium"
+    },
+    "666": {
+      "en": "Oratio",
+      "es": "Oratio"
+    },
+    "667": {
+      "en": "Praefatio",
+      "es": "Praefatio"
+    },
+    "668": {
+      "en": "Renovatio",
+      "es": "Renovatio"
+    },
+    "669": {
+      "en": "Sacrament",
+      "es": "Sacramentum"
+    },
+    "670": {
+      "en": "Silentium",
+      "es": "Silentium"
+    },
+    "671": {
+      "en": "Coluseo Heal",
+      "es": "Curación Masiva"
+    },
+    "672": {
+      "en": "Spiritual Sphere Absorption",
+      "es": "Absorber Esferas Espirituales"
+    },
+    "673": {
+      "en": "Flee",
+      "es": "Maestría en Esquivar"
+    },
+    "674": {
+      "en": "Raging Quadruple Blow",
+      "es": "Golpe Furioso Cuádruple"
+    },
+    "675": {
+      "en": "Raging Trifecta Blow",
+      "es": "Golpe Trifecta Furiosa"
+    },
+    "676": {
+      "en": "Spiritual Bestowment",
+      "es": "Don Espiritual"
+    },
+    "677": {
+      "en": "Mental Strength",
+      "es": "Armadura Espiritual"
+    },
+    "678": {
+      "en": "Root",
+      "es": "Interceptar"
+    },
+    "679": {
+      "en": "Throw Spirit Sphere",
+      "es": "Disparo de Esferas Espirituales"
+    },
+    "680": {
+      "en": "Fury",
+      "es": "Furia"
+    },
+    "681": {
+      "en": "Occult Impaction",
+      "es": "Impacto Oculto"
+    },
+    "682": {
+      "en": "Summon Spirit Sphere",
+      "es": "Invocar Esfera Espiritual"
+    },
+    "683": {
+      "en": "Spiritual Cadence",
+      "es": "Restauración Espiritual"
+    },
+    "684": {
+      "en": "Raging Thrust",
+      "es": "Remate Furioso"
+    },
+    "685": {
+      "en": "Snap",
+      "es": "Salto Espiritual"
+    },
+    "686": {
+      "en": "Guillotine Fist",
+      "es": "Puño Supremo de Asura"
+    },
+    "687": {
+      "en": "Iron Fists",
+      "es": "Puños de Hierro"
+    },
+    "688": {
+      "en": "Excruciating Palm",
+      "es": "Palma del Dolor"
+    },
+    "689": {
+      "en": "Chain Crush Combo",
+      "es": "Combo Demoledor"
+    },
+    "690": {
+      "en": "Raging Palm Strike",
+      "es": "Golpe de Palma Furioso"
+    },
+    "691": {
+      "en": "Glacier Fist",
+      "es": "Puño Glaciar"
+    },
+    "692": {
+      "en": "Zen",
+      "es": "Zen"
+    },
+    "693": {
+      "en": "Power Absorb",
+      "es": "Absorción de Poder"
+    },
+    "694": {
+      "en": "Cursed Circle",
+      "es": "Círculo Maldito"
+    },
+    "695": {
+      "en": "Gentle Touch-Cure",
+      "es": "Toque Suave: Cura"
+    },
+    "696": {
+      "en": "Gentle Touch-Convert",
+      "es": "Toque Suave: Conversión"
+    },
+    "697": {
+      "en": "Gentle Touch-Energy Gain",
+      "es": "Toque Suave: Aumento de Energía"
+    },
+    "698": {
+      "en": "Gentle Touch-Silence",
+      "es": "Toque Suave: Silencio"
+    },
+    "699": {
+      "en": "Gentle Touch-Revitalize",
+      "es": "Toque Suave: Revitalizar"
+    },
+    "700": {
+      "en": "Flash Combo",
+      "es": "Combo de Destello"
+    },
+    "701": {
+      "en": "Crescent Elbow",
+      "es": "Codo Creciente"
+    },
+    "702": {
+      "en": "Rising Dragon",
+      "es": "Dragón Ascendente"
+    },
+    "703": {
+      "en": "Rampage Blast",
+      "es": "Ráfaga de Explosiones"
+    },
+    "704": {
+      "en": "Tiger Cannon",
+      "es": "Cañón de Tigre"
+    },
+    "705": {
+      "en": "Earth Shaker",
+      "es": "Agitador de Tierra"
+    },
+    "707": {
+      "en": "Gates of Hell",
+      "es": "Puertas del Infierno"
+    },
+    "708": {
+      "en": "Dragon Combo",
+      "es": "Combo de Dragón"
+    },
+    "710": {
+      "en": "Power Implantation",
+      "es": "Implantación de Poder"
+    },
+    "711": {
+      "en": "Lion's Howl",
+      "es": "Rugido de León"
+    },
+    "712": {
+      "en": "Fallen Empire",
+      "es": "Imperio Caído"
+    },
+    "713": {
+      "en": "Lightning Walk",
+      "es": "Paseo Relámpago"
+    },
+    "714": {
+      "en": "Sky Blow",
+      "es": "Impacto del Cielo"
+    },
+    "715": {
+      "en": "Lightning Ride",
+      "es": "Ataque Relámpago"
+    },
+    "716": {
+      "en": "Lunar Blessings",
+      "es": "Bendiciones Lunares"
+    },
+    "717": {
+      "en": "Lunar Heat",
+      "es": "Calor Lunar"
+    },
+    "718": {
+      "en": "Lunar Wrath",
+      "es": "Ira Lunar"
+    },
+    "719": {
+      "en": "Lunar Protection",
+      "es": "Protección Lunar"
+    },
+    "720": {
+      "en": "Solar Blessings",
+      "es": "Bendiciones Solares"
+    },
+    "721": {
+      "en": "Solar Heat",
+      "es": "Calor Solar"
+    },
+    "722": {
+      "en": "Solar Wrath",
+      "es": "Ira Solar"
+    },
+    "723": {
+      "en": "Solar Protection",
+      "es": "Protección Solar"
+    },
+    "724": {
+      "en": "Stellar Blessings",
+      "es": "Bendiciones Estelares"
+    },
+    "725": {
+      "en": "Stellar Heat",
+      "es": "Calor Estelar"
+    },
+    "726": {
+      "en": "Stellar Wrath",
+      "es": "Ira Estelar"
+    },
+    "727": {
+      "en": "Stellar Protection",
+      "es": "Protección Estelar"
+    },
+    "729": {
+      "en": "Solar, Lunar and Stellar Team-Up",
+      "es": "Alianza Solar, Lunar y Estelar"
+    },
+    "731": {
+      "en": "Solar, Lunar and Stellar Opposition",
+      "es": "Oposición Solar, Lunar y Estelar"
+    },
+    "732": {
+      "en": "Solar, Lunar and Stellar Perception",
+      "es": "Percepción Solar, Lunar y Estelar"
+    },
+    "733": {
+      "en": "Solar, Lunar and Stellar Shadow",
+      "es": "Sombra Solar, Lunar y Estelar"
+    },
+    "734": {
+      "en": "Solar, Lunar and Stellar Courier",
+      "es": "Mensajero Solar, Lunar y Estelar"
+    },
+    "735": {
+      "en": "Solar, Lunar and Stellar Union",
+      "es": "Unión Solar, Lunar y Estelar"
+    },
+    "736": {
+      "en": "Alchemist Spirit",
+      "es": "Espíritu de Alquimista"
+    },
+    "737": {
+      "en": "Rogue Spirit",
+      "es": "Espíritu de Pícaro"
+    },
+    "739": {
+      "en": "Wizard Spirit",
+      "es": "Espíritu de Hechicero"
+    },
+    "740": {
+      "en": "Hunter Spirit",
+      "es": "Espíritu de Cazador"
+    },
+    "741": {
+      "en": "Knight Spirit",
+      "es": "Espíritu de Caballero"
+    },
+    "742": {
+      "en": "Soul Linker Spirit",
+      "es": "Espíritu de Vinculador de Almas"
+    },
+    "743": {
+      "en": "Blacksmith Spirit",
+      "es": "Espíritu de Herrero"
+    },
+    "744": {
+      "en": "Assassin Spirit",
+      "es": "Espíritu de Asesino"
+    },
+    "745": {
+      "en": "Taekwon Master Spirit",
+      "es": "Espíritu de Maestro de Taekwon"
+    },
+    "746": {
+      "en": "Monk Spirit",
+      "es": "Espíritu de Monje"
+    },
+    "747": {
+      "en": "Sage Spirit",
+      "es": "Espíritu de Sabio"
+    },
+    "748": {
+      "en": "Priest Spirit",
+      "es": "Espíritu de Sacerdote"
+    },
+    "749": {
+      "en": "Super Novice Spirit",
+      "es": "Espíritu de Superprincipiante"
+    },
+    "750": {
+      "en": "Crusader Spirit",
+      "es": "Espíritu de Cruzado"
+    },
+    "751": {
+      "en": "1st Transcendent Spirit",
+      "es": "Espíritu de Trascendente"
+    },
+    "752": {
+      "en": "Kaahi",
+      "es": "Kaahi"
+    },
+    "753": {
+      "en": "Kaina",
+      "es": "Kaina"
+    },
+    "754": {
+      "en": "Kaite",
+      "es": "Kaite"
+    },
+    "755": {
+      "en": "Kaizel",
+      "es": "Kaizel"
+    },
+    "756": {
+      "en": "Kaupe",
+      "es": "Kaupe"
+    },
+    "757": {
+      "en": "Eska",
+      "es": "Eska"
+    },
+    "758": {
+      "en": "Eske",
+      "es": "Eske"
+    },
+    "759": {
+      "en": "Esma",
+      "es": "Esma"
+    },
+    "760": {
+      "en": "Estin",
+      "es": "Estin"
+    },
+    "761": {
+      "en": "Estun",
+      "es": "Estun"
+    },
+    "762": {
+      "en": "Eswoo",
+      "es": "Eswoo"
+    },
+    "763": {
+      "en": "Bull's Eye",
+      "es": "Ojo de Toro"
+    },
+    "764": {
+      "en": "Single Action",
+      "es": "Acción Simple"
+    },
+    "765": {
+      "en": "Gatling Fever",
+      "es": "Metralleta en Frenesí"
+    },
+    "766": {
+      "en": "Full Blast",
+      "es": "Explosión Total"
+    },
+    "767": {
+      "en": "Triple Action",
+      "es": "Acción Triple"
+    },
+    "768": {
+      "en": "Coin Fling",
+      "es": "Lanzamiento de Monedas"
+    },
+    "769": {
+      "en": "Increase Accuracy",
+      "es": "Aumentar Precisión"
+    },
+    "770": {
+      "en": "Magical Bullet",
+      "es": "Bala Mágica"
+    },
+    "771": {
+      "en": "Coin Flip",
+      "es": "Cara o Cruz"
+    },
+    "772": {
+      "en": "Crowd Control Shot",
+      "es": "Disparo Dominante"
+    },
+    "773": {
+      "en": "Disarm",
+      "es": "Desarme"
+    },
+    "774": {
+      "en": "Desperado",
+      "es": "Desperado"
+    },
+    "775": {
+      "en": "Spread Attack",
+      "es": "Ataque Generalizado"
+    },
+    "776": {
+      "en": "Wounding Shot",
+      "es": "Disparo Lacerante"
+    },
+    "777": {
+      "en": "Gunslinger Mine",
+      "es": "Mina de Pistolero"
+    },
+    "778": {
+      "en": "Snake Eyes",
+      "es": "Ojos de Serpiente"
+    },
+    "779": {
+      "en": "Gunslinger's Panic",
+      "es": "Pánico de Pistolero"
+    },
+    "780": {
+      "en": "Trigger Happy Shot",
+      "es": "Secuencia Frenética"
+    },
+    "782": {
+      "en": "Chain Action",
+      "es": "Acción en Cadena"
+    },
+    "783": {
+      "en": "Last Stand",
+      "es": "Última Línea"
+    },
+    "784": {
+      "en": "Cracker",
+      "es": "Descarga"
+    },
+    "785": {
+      "en": "Throw Kunai",
+      "es": "Arrojar Kunai"
+    },
+    "787": {
+      "en": "Throw Shuriken",
+      "es": "Arrojar Shuriken"
+    },
+    "788": {
+      "en": "Killing Strike",
+      "es": "Golpe Letal"
+    },
+    "789": {
+      "en": "Ninja Aura",
+      "es": "Aura de Ninja"
+    },
+    "790": {
+      "en": "First Wind",
+      "es": "Primer Viento"
+    },
+    "791": {
+      "en": "Throw Coins",
+      "es": "Arrojar Monedas"
+    },
+    "792": {
+      "en": "Haze Slasher",
+      "es": "Tajo de Niebla"
+    },
+    "793": {
+      "en": "Shadow Slash",
+      "es": "Golpe de Sombra"
+    },
+    "794": {
+      "en": "Lightning Jolt",
+      "es": "Descarga Relámpago"
+    },
+    "795": {
+      "en": "Exploding Dragon",
+      "es": "Dragón Explosivo"
+    },
+    "796": {
+      "en": "Blaze Shield",
+      "es": "Escudo de Brasas"
+    },
+    "797": {
+      "en": "Watery Evasion",
+      "es": "Evasión Acuática"
+    },
+    "798": {
+      "en": "Snow Flake Draft",
+      "es": "Ráfaga de Copos de Nieve"
+    },
+    "799": {
+      "en": "Mirror Image",
+      "es": "Clone de Sombra"
+    },
+    "800": {
+      "en": "Wind Blade",
+      "es": "Espada de Viento"
+    },
+    "801": {
+      "en": "Freezing Spear",
+      "es": "Lanza Gélida"
+    },
+    "802": {
+      "en": "Ninja Mastery",
+      "es": "Maestría de Ninja"
+    },
+    "803": {
+      "en": "Flaming Petals",
+      "es": "Pétalos de Fuego"
+    },
+    "805": {
+      "en": "Shadow Leap",
+      "es": "Salto Sombrío"
+    },
+    "806": {
+      "en": "Cicada Skin Shed",
+      "es": "Muda de Cigarra"
+    },
+    "807": {
+      "en": "Flip Tatami",
+      "es": "Voltear Tatami"
+    },
+    "809": {
+      "en": "Soul Cutter",
+      "es": "Cúter de Almas"
+    },
+    "810": {
+      "en": "Makibishi",
+      "es": "Makibishi"
+    },
+    "811": {
+      "en": "Rapid Throw",
+      "es": "Lanzamiento Rápido"
+    },
+    "812": {
+      "en": "Illusion - Shock",
+      "es": "Ilusión: Choque"
+    },
+    "813": {
+      "en": "Illusion - Death",
+      "es": "Ilusión: Muerte"
+    },
+    "814": {
+      "en": "Illusion - Shadow",
+      "es": "Ilusión: Sombra"
+    },
+    "815": {
+      "en": "Illusion - Bewitch",
+      "es": "Ilusión: Embrujo"
+    },
+    "816": {
+      "en": "Cross Slash",
+      "es": "Tajo Cruzado"
+    },
+    "817": {
+      "en": "16th Night",
+      "es": "Noche 16"
+    },
+    "818": {
+      "en": "Kunai Explosion",
+      "es": "Explosión de Kunai"
+    },
+    "819": {
+      "en": "Righthand Mastery",
+      "es": "Maestría de Mano Derecha"
+    },
+    "820": {
+      "en": "Lefthand Mastery",
+      "es": "Maestría de Mano Izquierda"
+    },
+    "821": {
+      "en": "Pure Soul",
+      "es": "Alma Pura"
+    },
+    "822": {
+      "en": "Shadow Hiding",
+      "es": "Ocultarse de Sombra"
+    },
+    "823": {
+      "en": "Kunai Splash",
+      "es": "Salpicadura de Kunai"
+    },
+    "824": {
+      "en": "Swirling Petal",
+      "es": "Pétalo Arremolinado"
+    },
+    "825": {
+      "en": "Cast Ninja Spell",
+      "es": "Lanzar Hechizo de Ninja"
+    },
+    "826": {
+      "en": "Shadow Warrior",
+      "es": "Guerrero de las Sombras"
+    },
+    "827": {
+      "en": "Shadow Trampling",
+      "es": "Pisoteo de Sombra"
+    },
+    "828": {
+      "en": "Empty Shadow",
+      "es": "Sombra Vacía"
+    },
+    "829": {
+      "en": "Distorted Crescent",
+      "es": "Luna Distorcionada"
+    },
+    "830": {
+      "en": "Moonlight Fantasy",
+      "es": "Fantasía de Luna"
+    },
+    "831": {
+      "en": "Ominous Moonlight",
+      "es": "Luz de Luna Siniestra"
+    },
+    "843": {
+      "en": "Arrow Shower",
+      "es": "Lluvia de Flechas"
+    },
+    "845": {
+      "en": "Arrow Repel",
+      "es": "Flecha de Empuje"
+    },
+    "846": {
+      "en": "Arrow Crafting",
+      "es": "Fabricar Flechas"
+    },
+    "848": {
+      "en": "Increase HP Recovery",
+      "es": "Aumentar Recuperación de HP"
+    },
+    "849": {
+      "en": "Bash",
+      "es": "Golpe Fulminante"
+    },
+    "850": {
+      "en": "Magnum Break",
+      "es": "Impacto Explosivo"
+    },
+    "851": {
+      "en": "Berserk",
+      "es": "Instinto de Supervivencia"
+    },
+    "852": {
+      "en": "Two Handed Sword Mastery",
+      "es": "Maestría de Mandoble"
+    },
+    "853": {
+      "en": "Provoke",
+      "es": "Provocar"
+    },
+    "854": {
+      "en": "HP Recovery While Moving",
+      "es": "Recuperación de HP al Moverse"
+    },
+    "855": {
+      "en": "Endure",
+      "es": "Aguante"
+    },
+    "856": {
+      "en": "Fatal Blow",
+      "es": "Golpe Fatal"
+    },
+    "857": {
+      "en": "Stone Fling",
+      "es": "Lanzamiento de Piedras"
+    },
+    "858": {
+      "en": "Double Attack",
+      "es": "Doble Ataque"
+    },
+    "859": {
+      "en": "Sand Attack",
+      "es": "Ataque de Arena"
+    },
+    "860": {
+      "en": "Detoxify",
+      "es": "Desintoxicación"
+    },
+    "861": {
+      "en": "Envenom",
+      "es": "Envenenamiento"
+    },
+    "862": {
+      "en": "Hiding",
+      "es": "Ocultarse"
+    },
+    "863": {
+      "en": "Steal",
+      "es": "Robar"
+    },
+    "864": {
+      "en": "Improve Dodge",
+      "es": "Evasión Mejorada"
+    },
+    "865": {
+      "en": "Find Stone",
+      "es": "Encontrar Piedra"
+    },
+    "866": {
+      "en": "Back Slide",
+      "es": "Retroceso"
+    },
+    "867": {
+      "en": "Napalm Beat",
+      "es": "Golpe Napalm"
+    },
+    "868": {
+      "en": "Fire Wall",
+      "es": "Barrera de Fuego"
+    },
+    "869": {
+      "en": "Fire Ball",
+      "es": "Bola de Fuego"
+    },
+    "870": {
+      "en": "Sight",
+      "es": "Visión"
+    },
+    "871": {
+      "en": "Soul Strike",
+      "es": "Golpe de Alma"
+    },
+    "872": {
+      "en": "Fire Bolt",
+      "es": "Lanzas de Fuego"
+    },
+    "873": {
+      "en": "Cold Bolt",
+      "es": "Lanzas de Hielo"
+    },
+    "874": {
+      "en": "Stone Curse",
+      "es": "Petrificar"
+    },
+    "875": {
+      "en": "Energy Coat",
+      "es": "Protección Arcana"
+    },
+    "876": {
+      "en": "Frost Driver",
+      "es": "Congelación"
+    },
+    "877": {
+      "en": "Lightning Bolt",
+      "es": "Relámpago"
+    },
+    "878": {
+      "en": "Thunder Storm",
+      "es": "Tormenta de Rayo"
+    },
+    "879": {
+      "en": "Enlarge Weight Limit",
+      "es": "Aumentar Límite de Peso"
+    },
+    "880": {
+      "en": "Cart Revolution",
+      "es": "Revolución Rodante"
+    },
+    "881": {
+      "en": "Vending",
+      "es": "Vender"
+    },
+    "882": {
+      "en": "Discount",
+      "es": "Descuento"
+    },
+    "883": {
+      "en": "Crazy Uproar",
+      "es": "Rugido de Batalla"
+    },
+    "884": {
+      "en": "Item Appraisal",
+      "es": "Identificar Objeto"
+    },
+    "886": {
+      "en": "Change Cart",
+      "es": "Modificación de Carreta"
+    },
+    "887": {
+      "en": "Overcharge",
+      "es": "Sobreprecio"
+    },
+    "888": {
+      "en": "Pushcart",
+      "es": "Uso de Carreta"
+    },
+    "889": {
+      "en": "Angelus",
+      "es": "Ángelus"
+    },
+    "890": {
+      "en": "Aqua Benedicta",
+      "es": "Aqua Benedicta"
+    },
+    "891": {
+      "en": "Increase Agility",
+      "es": "Aumentar AGI"
+    },
+    "892": {
+      "en": "Blessing",
+      "es": "Bendición"
+    },
+    "893": {
+      "en": "Decrease Agility",
+      "es": "Disminuir AGI"
+    },
+    "894": {
+      "en": "Pneuma",
+      "es": "Pneuma"
+    },
+    "895": {
+      "en": "Holy Light",
+      "es": "Luz Sagrada"
+    },
+    "896": {
+      "en": "Warp Portal",
+      "es": "Portal"
+    },
+    "897": {
+      "en": "Ruwach",
+      "es": "Revelación"
+    },
+    "898": {
+      "en": "Signum Crucis",
+      "es": "Signum Crucis"
+    },
+    "899": {
+      "en": "Teleport",
+      "es": "Teletransportación"
+    },
+    "900": {
+      "en": "Mild Wind",
+      "es": "Viento Suave"
+    },
+    "901": {
+      "en": "Tumbling",
+      "es": "Desplante"
+    },
+    "902": {
+      "en": "Flying Kick",
+      "es": "Patada Voladora"
+    },
+    "903": {
+      "en": "Tornado Kick",
+      "es": "Patada Torbellino"
+    },
+    "904": {
+      "en": "Counter Kick",
+      "es": "Contrapatada"
+    },
+    "905": {
+      "en": "Kihop",
+      "es": "Kihop"
+    },
+    "906": {
+      "en": "Sprint",
+      "es": "Velocidad"
+    },
+    "907": {
+      "en": "Taekwon Mission",
+      "es": "Misión de Taekwon"
+    },
+    "908": {
+      "en": "Heel Drop",
+      "es": "Patada de Talón"
+    },
+    "909": {
+      "en": "Heel Drop Stance",
+      "es": "Postura de Patada de Talón"
+    },
+    "910": {
+      "en": "Roundhouse Stance",
+      "es": "Postura de Patada Remolino"
+    },
+    "911": {
+      "en": "Counter Kick Stance",
+      "es": "Postura de Contrapatada"
+    },
+    "912": {
+      "en": "Tornado Stance",
+      "es": "Postura Torbellino"
+    },
+    "913": {
+      "en": "Leap",
+      "es": "Salto"
+    },
+    "914": {
+      "en": "Happy Break",
+      "es": "Feliz Descanso"
+    },
+    "915": {
+      "en": "Peaceful Break",
+      "es": "Descanso Tranquilo"
+    },
+    "918": {
+      "en": "Genesis Ray",
+      "es": "Rayo Génesis"
+    },
+    "919": {
+      "en": "Roundhouse",
+      "es": "Patada Remolino"
+    },
+    "920": {
+      "en": "Bloody Lust",
+      "es": "Lujuria Sangrienta"
+    },
+    "921": {
+      "en": "Amistr Bulwark",
+      "es": "Bastión de Amistr"
+    },
+    "922": {
+      "en": "Adamantium Skin",
+      "es": "Piel de Adamantio"
+    },
+    "924": {
+      "en": "Castling",
+      "es": "Cambio de Lugar"
+    },
+    "925": {
+      "en": "Moonlight",
+      "es": "Luz de Luna"
+    },
+    "926": {
+      "en": "S.B.R.44",
+      "es": "S.B.R.44"
+    },
+    "929": {
+      "en": "Urgent Escape",
+      "es": "Escape Urgente"
+    },
+    "930": {
+      "en": "Brain Surgery",
+      "es": "Cirugía Cerebral"
+    },
+    "931": {
+      "en": "Healing Hands",
+      "es": "Manos Sanadoras"
+    },
+    "932": {
+      "en": "Mental Charge",
+      "es": "Carga Mental"
+    },
+    "934": {
+      "en": "Chaotic Blessings",
+      "es": "Bendiciones Caóticas"
+    },
+    "935": {
+      "en": "Caprice",
+      "es": "Capricho"
+    },
+    "936": {
+      "en": "Instruction Change",
+      "es": "Cambio de Instrucciones"
+    },
+    "937": {
+      "en": "Goldene Ferse",
+      "es": "Furia Iluminada"
+    },
+    "938": {
+      "en": "Heilage Stange",
+      "es": "Cetro Sagrado"
+    },
+    "939": {
+      "en": "Stahl Horn",
+      "es": "Impacto Preciso"
+    },
+    "940": {
+      "en": "Stein Wand",
+      "es": "Báculo de Stein"
+    },
+    "941": {
+      "en": "Angriffs Modus",
+      "es": "Modo Angriffs"
+    },
+    "942": {
+      "en": "Granitic Armor",
+      "es": "Armadura Granítica"
+    },
+    "943": {
+      "en": "Volcanic Ash",
+      "es": "Ceniza Volcánica"
+    },
+    "944": {
+      "en": "Lava Slide",
+      "es": "Deslizamiento de Lava"
+    },
+    "945": {
+      "en": "Magma Flow",
+      "es": "Flujo de Magma"
+    },
+    "947": {
+      "en": "Silent Breeze",
+      "es": "Brisa Silenciosa"
+    },
+    "948": {
+      "en": "Eraser Cutter",
+      "es": "Cúter Borrador"
+    },
+    "951": {
+      "en": "Xeno Slasher",
+      "es": "Xenotajo"
+    },
+    "952": {
+      "en": "Midnight Frenzy",
+      "es": "Frenesí de Medianoche"
+    },
+    "953": {
+      "en": "C.B.C : Continual Break Combo",
+      "es": "Combo de Pausa Continua"
+    },
+    "954": {
+      "en": "E.Q.C : Eternal Quick Combo",
+      "es": "Combo Eterno Rápido"
+    },
+    "955": {
+      "en": "Style Change",
+      "es": "Cambio de Estilo"
+    },
+    "956": {
+      "en": "Sonic Claw",
+      "es": "Garra Sónica"
+    },
+    "957": {
+      "en": "Tinder Breaker",
+      "es": "Rompepiernas"
+    },
+    "958": {
+      "en": "Silvervein Rush",
+      "es": "Ráfaga Trepadora"
+    },
+    "959": {
+      "en": "Pain Killer",
+      "es": "Analgésico"
+    },
+    "960": {
+      "en": "Summon Legion",
+      "es": "Invocar a Legión"
+    },
+    "961": {
+      "en": "Poison Mist",
+      "es": "Neblina Venenosa"
+    },
+    "962": {
+      "en": "Needle of Paralysis",
+      "es": "Aguja de Parálisis"
+    },
+    "963": {
+      "en": "To Eclage",
+      "es": "Ir a Eclage"
+    },
+    "964": {
+      "en": "To El Dicastes",
+      "es": "A El Dicastes"
+    },
+    "965": {
+      "en": "Tomahawk Throwing",
+      "es": "Lanzamiento de Tomahawk"
+    },
+    "966": {
+      "en": "Increase Capacity",
+      "es": "Aumentar Capacidad"
+    },
+    "967": {
+      "en": "Slapping Herb",
+      "es": "Hierba Intensa"
+    },
+    "968": {
+      "en": "Snow Flip",
+      "es": "Giro Nevado"
+    },
+    "969": {
+      "en": "Luz Protetora",
+      "es": "Luz Protetora"
+    },
+    "970": {
+      "en": "Marry Xmas",
+      "es": "Feliz Navidad"
+    },
+    "971": {
+      "en": "Peony Mommy",
+      "es": "Madre Peonía"
+    },
+    "972": {
+      "en": "Power of Odin",
+      "es": "El Poder de Odín"
+    },
+    "974": {
+      "en": "Yggdrasil Dust",
+      "es": "Polvo de Yggdrasil"
+    },
+    "975": {
+      "en": "Restoration",
+      "es": "Restauración"
+    },
+    "976": {
+      "en": "Regeneration",
+      "es": "Regeneración"
+    },
+    "977": {
+      "en": "Urgent Call",
+      "es": "Llamada Urgente"
+    },
+    "978": {
+      "en": "Official Guild Approval",
+      "es": "Aprobación como Gremio Oficial"
+    },
+    "979": {
+      "en": "Battle Command",
+      "es": "Comando de Batalla"
+    },
+    "980": {
+      "en": "Contract With Kafra",
+      "es": "Contrato con Kafra"
+    },
+    "981": {
+      "en": "Guardian Research",
+      "es": "Investigación de Guardianes"
+    },
+    "982": {
+      "en": "Guild Extension",
+      "es": "Ampliación del Gremio"
+    },
+    "983": {
+      "en": "Guild Leadership",
+      "es": "Liderazgo del Gremio"
+    },
+    "984": {
+      "en": "Glorious Wounds",
+      "es": "Heridas Gloriosas"
+    },
+    "985": {
+      "en": "Cold Heart",
+      "es": "Corazón Frío"
+    },
+    "986": {
+      "en": "Sharp Gaze",
+      "es": "Mirada Aguda"
+    },
+    "987": {
+      "en": "Strengthen Guardians",
+      "es": "Mejorar Guardianes"
+    },
+    "988": {
+      "en": "Permanent Development",
+      "es": "Desarrollo Permanente"
+    },
+    "2361": {
+      "en": "Tracking",
+      "es": "Seguimiento"
+    },
+    "2428": {
+      "en": "Bard and Dancer Spirits",
+      "es": "Espíritus de Bardo y Bailarina"
+    },
+    "2502": {
+      "en": "Harmonic Lick",
+      "es": "Fraseo Armónico"
+    },
+    "2568": {
+      "en": "Basic Skill",
+      "es": "Habilidad Básica"
+    },
+    "2569": {
+      "en": "First Aid",
+      "es": "Primeros Auxilios"
+    },
+    "2570": {
+      "en": "Play Dead",
+      "es": "Hacerse el Muerto"
+    },
+    "2705": {
+      "en": "Call of Guardian",
+      "es": "Llamada del Guardián"
+    },
+    "3016": {
+      "en": "Deadzone",
+      "es": "Zona Muerta"
+    },
+    "3017": {
+      "en": "Slow Cast",
+      "es": "Lanzamiento Lento"
+    },
+    "3018": {
+      "en": "Vampire's Gift",
+      "es": "Regalo de Vampiro"
+    },
+    "3019": {
+      "en": "Cursed Fate",
+      "es": "Destino Maldito"
+    },
+    "3020": {
+      "en": "Demonic Mass Stun",
+      "es": "Aturdimiento Masivo Demoníaco"
+    },
+    "3021": {
+      "en": "Demonic Mass Freeze",
+      "es": "Congelación Masiva Demoníaca"
+    },
+    "3022": {
+      "en": "Demonic Mass Stone",
+      "es": "Piedra Masiva Demoníaca"
+    },
+    "3023": {
+      "en": "Demonic Mass Silence",
+      "es": "Silencio Masivo Demoníaco"
+    },
+    "3024": {
+      "en": "Demonic Mass Sleep",
+      "es": "Sueño Masivo Demoníaco"
+    },
+    "3025": {
+      "en": "Confusion Rule",
+      "es": "Regla de la Confusión"
+    },
     "3026": {
       "en": "Guided Attack",
       "es": "Ataque guiado"
@@ -8,9 +3188,85 @@
       "en": "Dark Strike",
       "es": "Golpe oscuro"
     },
+    "3032": {
+      "en": "Full Heal",
+      "es": "Curación Completa"
+    },
+    "3036": {
+      "en": "Souless Defeat",
+      "es": "Derrota sin Alma"
+    },
+    "3038": {
+      "en": "Critical Wounds",
+      "es": "Heridas Críticas"
+    },
+    "3039": {
+      "en": "Pulse Strike",
+      "es": "Golpe de Pulso"
+    },
+    "3042": {
+      "en": "Hell's Judgement",
+      "es": "Juicio del Infierno"
+    },
+    "3045": {
+      "en": "Stone Skin",
+      "es": "Piel de Piedra"
+    },
+    "3046": {
+      "en": "Hell's Power",
+      "es": "Poder del Infierno"
+    },
+    "3057": {
+      "en": "Demonic Evil Land",
+      "es": "Tierra del Mal Demoníaca"
+    },
+    "3058": {
+      "en": "Earthquake",
+      "es": "Terremoto"
+    },
+    "3059": {
+      "en": "Dragon Fear",
+      "es": "Miedo Draconiano"
+    },
+    "3075": {
+      "en": "Grampus Morph",
+      "es": "Transformación de Orco"
+    },
+    "3331": {
+      "en": "Suicidal Destruction",
+      "es": "Destrucción Suicida"
+    },
+    "4421": {
+      "en": "Open Buying Store",
+      "es": "Abrir Tienda de Compras"
+    },
+    "5709": {
+      "en": "Repair Weapon",
+      "es": "Reparar Arma"
+    },
+    "6200": {
+      "en": "Antidote",
+      "es": "Antídoto"
+    },
+    "6493": {
+      "en": "The World of the Dead",
+      "es": "El Mundo de los Muertos"
+    },
+    "6696": {
+      "en": "Demonic Mass Bleeding",
+      "es": "Sangrado Masivo Demoníaco"
+    },
+    "6697": {
+      "en": "Magic Mirror",
+      "es": "Espejo Mágico"
+    },
     "6702": {
       "en": "Critical Attack",
       "es": "Ataque crítico"
+    },
+    "6707": {
+      "en": "Max Pain",
+      "es": "Dolor Máxima"
     },
     "6709": {
       "en": "Blood Drain",
@@ -76,6 +3332,10 @@
       "en": "Invincibility",
       "es": "Invencibilidad"
     },
+    "6726": {
+      "en": "Blowing Wind",
+      "es": "Viento Imparable"
+    },
     "6728": {
       "en": "Keeping",
       "es": "Resguardo"
@@ -96,6 +3356,278 @@
       "en": "Smoking",
       "es": "Fumar"
     },
+    "6791": {
+      "en": "Venom fog",
+      "es": "Niebla Venenosa"
+    },
+    "6792": {
+      "en": "Wide web",
+      "es": "Red Amplia"
+    },
+    "6795": {
+      "en": "Grand Cross",
+      "es": "Gran Cruz"
+    },
+    "6832": {
+      "en": "Binding Trap",
+      "es": "Trampa Vinculante"
+    },
+    "6833": {
+      "en": "Howling Mine",
+      "es": "Lanzar Granada"
+    },
+    "6834": {
+      "en": "Slug Shot",
+      "es": "Destrucción Primordial"
+    },
+    "6835": {
+      "en": "Fire Dance",
+      "es": "Baile de Fuego"
+    },
+    "6836": {
+      "en": "Fire Rain",
+      "es": "Lluvia de Fuego"
+    },
+    "6837": {
+      "en": "Mass Spiral",
+      "es": "Espiral de Masas"
+    },
+    "6838": {
+      "en": "God's Hammer",
+      "es": "Martillo de los Dioses"
+    },
+    "6839": {
+      "en": "Anti Material Blast",
+      "es": "Explosión Antimaterial"
+    },
+    "6840": {
+      "en": "Round Trip",
+      "es": "Expurgar"
+    },
+    "6841": {
+      "en": "Rich's Coin",
+      "es": "Moneda de los Ricos"
+    },
+    "6842": {
+      "en": "Hit Barrel",
+      "es": "Golpear el Barril"
+    },
+    "6843": {
+      "en": "Flicker",
+      "es": "Parpadeo"
+    },
+    "6844": {
+      "en": "Dragon Tail",
+      "es": "Cola de Dragón"
+    },
+    "6845": {
+      "en": "Crimson Marker",
+      "es": "Marcador Carmesí"
+    },
+    "6846": {
+      "en": "Platinum Altar",
+      "es": "Altar Platino"
+    },
+    "6847": {
+      "en": "Shattering Storm",
+      "es": "Tormenta Destructora"
+    },
+    "6848": {
+      "en": "Eternal Chain",
+      "es": "Cadena Eterna"
+    },
+    "6849": {
+      "en": "Fallen Angel",
+      "es": "Ángel Caído"
+    },
+    "6850": {
+      "en": "Quick Draw Shot",
+      "es": "Tiro Rápido"
+    },
+    "6851": {
+      "en": "Vanishing Buster",
+      "es": "Disparo Neutralizador"
+    },
+    "6892": {
+      "en": "Ferida Mortal",
+      "es": "Ferida Mortal"
+    },
+    "6997": {
+      "en": "Guild Storage",
+      "es": "Almacén del Gremio"
+    },
+    "7238": {
+      "en": "To Prontera",
+      "es": "Ir a Prontera"
+    },
+    "7519": {
+      "en": "New Basic Skill",
+      "es": "Nueva Habilidad Básica"
+    },
+    "7520": {
+      "en": "Bite",
+      "es": "Morder"
+    },
+    "7521": {
+      "en": "Hide",
+      "es": "Ocultar"
+    },
+    "7522": {
+      "en": "Scratch",
+      "es": "Rasguño"
+    },
+    "7523": {
+      "en": "Lope",
+      "es": "Zancada"
+    },
+    "7524": {
+      "en": "Stoop",
+      "es": "Agacharse"
+    },
+    "7525": {
+      "en": "Sprite Mable",
+      "es": "Canica de Espíritus"
+    },
+    "7526": {
+      "en": "Soul Attack",
+      "es": "Ampliar el Alcance"
+    },
+    "7528": {
+      "en": "Bunch of Shrimp",
+      "es": "Manojo de Camarones"
+    },
+    "7529": {
+      "en": "Tuna Belly",
+      "es": "Vientre de Atún"
+    },
+    "7530": {
+      "en": "Tuna Party",
+      "es": "Banquete de Atún"
+    },
+    "7531": {
+      "en": "Power of Sea",
+      "es": "Poder de Océano"
+    },
+    "7532": {
+      "en": "Grooming",
+      "es": "Lamber"
+    },
+    "7533": {
+      "en": "Purring",
+      "es": "Ronroneo"
+    },
+    "7534": {
+      "en": "Tasty Shrimp Party",
+      "es": "Fiesta de Camarones"
+    },
+    "7535": {
+      "en": "Spirit Of Sea",
+      "es": "Espíritu de Mar"
+    },
+    "7536": {
+      "en": "Silvervine Stem Spear",
+      "es": "Lanza de Tallo"
+    },
+    "7537": {
+      "en": "Silvervine Root Twist",
+      "es": "Entrelazamiento"
+    },
+    "7538": {
+      "en": "Catnip Meteor",
+      "es": "Meteoro de Gatera"
+    },
+    "7539": {
+      "en": "Catnip Powdering",
+      "es": "Polvo de Hierba Gatera"
+    },
+    "7540": {
+      "en": "Power of Land",
+      "es": "Fuerza de Tierra"
+    },
+    "7541": {
+      "en": "Chattering",
+      "es": "Maullido sin Fin"
+    },
+    "7542": {
+      "en": "Meow Meow",
+      "es": "Miau, Miau"
+    },
+    "7543": {
+      "en": "Nyang Grass",
+      "es": "Hierba de Gatera"
+    },
+    "7544": {
+      "en": "Spirit Of Land",
+      "es": "Espíritu de Tierra"
+    },
+    "7545": {
+      "en": "Picky Peck",
+      "es": "Picoteo de Pollito"
+    },
+    "7546": {
+      "en": "Arclouse Dash",
+      "es": "Impulso de Arclouse"
+    },
+    "7547": {
+      "en": "Scar of Tarou",
+      "es": "Cicatriz de Tarou"
+    },
+    "7549": {
+      "en": "Power of Life",
+      "es": "Poder de Vida"
+    },
+    "7550": {
+      "en": "Hiss",
+      "es": "Siseo"
+    },
+    "7551": {
+      "en": "Power Of Lock",
+      "es": "Gato Imitador"
+    },
+    "7552": {
+      "en": "Sprit Of Savage",
+      "es": "Espíritu de Salvaje"
+    },
+    "7553": {
+      "en": "Spirit Of Life",
+      "es": "Espíritu de Vida"
+    },
+    "7697": {
+      "en": "Fresh Shrimp",
+      "es": "Camarones Frescos"
+    },
+    "7698": {
+      "en": "Lunatic Carrot Beat",
+      "es": "Zanahoria Lunática"
+    },
+    "7774": {
+      "en": "Wide area fear",
+      "es": "Miedo a las zonas Amplias"
+    },
+    "7775": {
+      "en": "Wide area deep sleep",
+      "es": "Sueño profundo de las zonas Amplias"
+    },
+    "7776": {
+      "en": "Wide area fascination",
+      "es": "Fascinación por las zonas Amplias"
+    },
+    "7777": {
+      "en": "Wide area burnning",
+      "es": "Fuego en las zonas Amplias"
+    },
+    "7778": {
+      "en": "Wide area frost misty",
+      "es": "Niebla Congelante de las zonas Amplias"
+    },
+    "7779": {
+      "en": "Wide area freeze",
+      "es": "Congelación de las zonas Amplias"
+    },
+    "7780": {
+      "en": "Wide area Lex Aeterna",
+      "es": "Zona Amplia de Lex AEterna"
+    },
     "7781": {
       "en": "Grand Darkness",
       "es": "Gran oscuridad"
@@ -103,6 +3635,10 @@
     "7782": {
       "en": "Dark Blessing",
       "es": "Bendición maldita"
+    },
+    "8121": {
+      "en": "Death Grip",
+      "es": "Puxar"
     },
     "8213": {
       "en": "Relocate",
@@ -120,25 +3656,1401 @@
       "en": "Damage Conversion",
       "es": "Conversión de daño"
     },
+    "8217": {
+      "en": "Elemental Immunity",
+      "es": "Inmunidad Elemental"
+    },
+    "8229": {
+      "en": "Thrust Flag",
+      "es": "Marcar Territorio"
+    },
+    "8230": {
+      "en": "Ringing Thrust",
+      "es": "Grito de Batalla"
+    },
+    "8231": {
+      "en": "Emergency Move",
+      "es": "Movimiento de Emergencia"
+    },
+    "8558": {
+      "en": "Lunar Stance",
+      "es": "Postura Lunar"
+    },
+    "8559": {
+      "en": "Solar Stance",
+      "es": "Postura Solar"
+    },
+    "8560": {
+      "en": "Stellar Stance",
+      "es": "Postura Estelar"
+    },
+    "8561": {
+      "en": "Universal Stance",
+      "es": "Postura Universal"
+    },
+    "8562": {
+      "en": "Solar, Lunar, and Stellar Record",
+      "es": "Registro Solar, Lunar y Estelar"
+    },
+    "8563": {
+      "en": "Book of Dimensions",
+      "es": "Libro de Dimensiones"
+    },
+    "8564": {
+      "en": "Soul Collection",
+      "es": "Colección de Almas"
+    },
+    "8565": {
+      "en": "Soul Harvest",
+      "es": "Cosecha de Almas"
+    },
+    "8566": {
+      "en": "Evil Soul Curse",
+      "es": "Maldición de Alma Maligna"
+    },
+    "8567": {
+      "en": "Soul Circulation",
+      "es": "Circulación de Almas"
+    },
+    "8568": {
+      "en": "Soul Division",
+      "es": "División del Alma"
+    },
+    "8569": {
+      "en": "Lunar Luminance",
+      "es": "Luminancia Lunar"
+    },
+    "8570": {
+      "en": "Solar Luminance",
+      "es": "Luminancia Solar"
+    },
+    "8571": {
+      "en": "Stellar Luminance",
+      "es": "Luminancia Estelar"
+    },
+    "8572": {
+      "en": "Kaute",
+      "es": "Kaute"
+    },
+    "8573": {
+      "en": "Soul Bind",
+      "es": "Lazo de Almas"
+    },
+    "8574": {
+      "en": "Shadow Soul",
+      "es": "Alma Sombría"
+    },
+    "8575": {
+      "en": "Fairy Soul",
+      "es": "Alma de Hada"
+    },
+    "8576": {
+      "en": "Falcon Soul",
+      "es": "Alma de Halcón"
+    },
+    "8577": {
+      "en": "Golem Soul",
+      "es": "Alma de Gólem"
+    },
+    "8578": {
+      "en": "Solar, Lunar, and Stellar Purification",
+      "es": "Purificación Solar, Lunar y Estelar"
+    },
+    "8579": {
+      "en": "Soul Energy Research",
+      "es": "Investigación de Almas"
+    },
+    "8580": {
+      "en": "New Moon Kick",
+      "es": "Patada de Luna Nueva"
+    },
+    "8581": {
+      "en": "Full Moon Kick",
+      "es": "Patada de Luna Llena"
+    },
+    "8582": {
+      "en": "Blaze Kick",
+      "es": "Patada Abrasadora"
+    },
+    "8583": {
+      "en": "Solar Explosion",
+      "es": "Explosión Solar"
+    },
+    "8584": {
+      "en": "Flash Kick",
+      "es": "Patada Destellante"
+    },
+    "8585": {
+      "en": "Nova Explosion",
+      "es": "Explosión Nova"
+    },
+    "8586": {
+      "en": "Gravity Control",
+      "es": "Control de la Gravedad"
+    },
+    "8587": {
+      "en": "Star Emperor's Descent",
+      "es": "El Descenso del Emperador Estelar"
+    },
+    "8588": {
+      "en": "Star Creator's Book",
+      "es": "Libro del Creador de Estrellas"
+    },
+    "8589": {
+      "en": "Esha",
+      "es": "Esha"
+    },
+    "8590": {
+      "en": "Espa",
+      "es": "Espa"
+    },
+    "8591": {
+      "en": "Eswhoo",
+      "es": "Eswhoo"
+    },
+    "8592": {
+      "en": "Curse Explosion",
+      "es": "Explosión de Maldiciones"
+    },
+    "8593": {
+      "en": "Soul Explosion",
+      "es": "Explosión del Alma"
+    },
+    "8594": {
+      "en": "Falling Stars",
+      "es": "Estrellas Fugaces"
+    },
+    "9028": {
+      "en": "Self-Destruction",
+      "es": "Autodestrucción"
+    },
+    "9029": {
+      "en": "Blood Lust",
+      "es": "Lujuria de Sangre"
+    },
+    "9030": {
+      "en": "Owl's Eye",
+      "es": "Ojo de Búho"
+    },
+    "9031": {
+      "en": "Windmill",
+      "es": "Molino de Viento"
+    },
+    "9032": {
+      "en": "Water Dragon Breath",
+      "es": "Aliento de Dragón de Agua"
+    },
+    "9033": {
+      "en": "Light of Regeneration",
+      "es": "Luz de Regeneración"
+    },
+    "9034": {
+      "en": "Falconry Mastery",
+      "es": "Maestría en Ave de Presa"
+    },
+    "9038": {
+      "en": "Flitting",
+      "es": "Revoloteo"
+    },
+    "9039": {
+      "en": "Accelerated Flight",
+      "es": "Vuelo Acelerado"
+    },
+    "9050": {
+      "en": "Over Boost",
+      "es": "Sobreimpulso"
+    },
+    "9115": {
+      "en": "Convenio",
+      "es": "Convenio"
+    },
+    "9116": {
+      "en": "Vituperatum",
+      "es": "Vituperatum"
+    },
+    "9155": {
+      "en": "Knuckle Arrow",
+      "es": "Nudillos de Acero"
+    },
+    "9156": {
+      "en": "Fatal Menace",
+      "es": "Amenaza Mortal"
+    },
+    "9157": {
+      "en": "Stasis",
+      "es": "Stasis"
+    },
+    "9158": {
+      "en": "Radius",
+      "es": "Radius"
+    },
+    "9159": {
+      "en": "Improve Concentration",
+      "es": "Mejorar Concentración"
+    },
+    "9160": {
+      "en": "Severe Rainstorm",
+      "es": "Gran Tormenta"
+    },
+    "9352": {
+      "en": "Amp",
+      "es": "Sutileza"
+    },
+    "9353": {
+      "en": "Skilled Special Singer",
+      "es": "Cantante Especial Experto"
+    },
+    "9393": {
+      "en": "Throw Huuma Shuriken",
+      "es": "Arrojar Huuma Shuriken"
+    },
+    "9395": {
+      "en": "Dagger Throwing Practice",
+      "es": "Práctica de Lanzamiento de Dagas"
+    },
+    "9400": {
+      "en": "Call of Glastheim",
+      "es": "Regreso a Glastheim"
+    },
+    "9426": {
+      "en": "Help, Angel!",
+      "es": "¡Ayuda, Ángel!"
+    },
+    "9427": {
+      "en": "Breakthrough",
+      "es": "Superación"
+    },
+    "9428": {
+      "en": "Transcendence",
+      "es": "Trascendencia"
+    },
+    "9430": {
+      "en": "Ice Charm",
+      "es": "Amuleto de Hielo"
+    },
+    "9431": {
+      "en": "Fire Charm",
+      "es": "Amuleto de Fuego"
+    },
+    "9432": {
+      "en": "Earth Charm",
+      "es": "Amuleto de Tierra"
+    },
+    "9433": {
+      "en": "Wind Charm",
+      "es": "Amuleto del Viento"
+    },
+    "9434": {
+      "en": "Release Ninja Spell",
+      "es": "Liberar Amuleto"
+    },
+    "9603": {
+      "en": "Reading Spell Book",
+      "es": "Leer Libro de Hechizos"
+    },
+    "9613": {
+      "en": "Release",
+      "es": "Liberación"
+    },
+    "9687": {
+      "en": "Reflect Damage",
+      "es": "Reflejo de Daño"
+    },
+    "9806": {
+      "en": "Pyroclastic",
+      "es": "Piroclástico"
+    },
+    "9808": {
+      "en": "Phantasmic Arrow",
+      "es": "Flecha Ilusoria"
+    },
+    "9812": {
+      "en": "Call Homunculus",
+      "es": "Invocar Homúnculo"
+    },
     "10110": {
       "en": "Relieve",
       "es": "Aliviar"
+    },
+    "10116": {
+      "en": "RAIN OF METEOR",
+      "es": "RAIN OF METEOR"
+    },
+    "10117": {
+      "en": "GROUND DRIVE",
+      "es": "GROUND DRIVE"
     },
     "10118": {
       "en": "Tracking Laser",
       "es": "Láser rastreador"
     },
+    "10405": {
+      "en": "Servant Weapon",
+      "es": "Espada Alada"
+    },
+    "10406": {
+      "en": "Servant Weapon - Sign",
+      "es": "Marca Alada"
+    },
+    "10407": {
+      "en": "Servant Weapon - Phantom",
+      "es": "Impulso Alado"
+    },
+    "10408": {
+      "en": "Servant Weapon - Demolition",
+      "es": "Demolición Alada"
+    },
+    "10409": {
+      "en": "Storm Slash",
+      "es": "Tajo de Tormenta"
+    },
+    "10410": {
+      "en": "Two-handed Defense",
+      "es": "Defensa de Dos Manos"
+    },
+    "10411": {
+      "en": "Vigor",
+      "es": "Determinación"
+    },
+    "10412": {
+      "en": "Hack and Slash",
+      "es": "Corte y Tajo"
+    },
+    "10413": {
+      "en": "Charging Pierce",
+      "es": "Acumular Poder"
+    },
+    "10414": {
+      "en": "Madness Crusher",
+      "es": "Cólera Aplastante"
+    },
+    "10415": {
+      "en": "Dragonic Aura",
+      "es": "Aura de Dragón"
+    },
+    "10416": {
+      "en": "Spear Sword Mastery",
+      "es": "Maestría de Guardia"
+    },
+    "10417": {
+      "en": "Attack Stance",
+      "es": "Posición de Ataque"
+    },
+    "10418": {
+      "en": "Guard Stance",
+      "es": "Postura de Defensa"
+    },
+    "10419": {
+      "en": "Overslash",
+      "es": "Golpe del Destino"
+    },
+    "10420": {
+      "en": "Deadly Projection",
+      "es": "Proyección Mortal"
+    },
+    "10421": {
+      "en": "Destructive Hurricane",
+      "es": "Huracán Destructor"
+    },
+    "10422": {
+      "en": "Crystal Rain",
+      "es": "Lluvia de Cristal"
+    },
+    "10423": {
+      "en": "Mystery Illusion",
+      "es": "Ilusión Misteriosa"
+    },
+    "10424": {
+      "en": "Violent Quake",
+      "es": "Terremoto Violento"
+    },
+    "10425": {
+      "en": "Soul Vulcan Strike",
+      "es": "Espíritus Ancestrales"
+    },
+    "10426": {
+      "en": "Stratum Tremor",
+      "es": "Temblor Geológico"
+    },
+    "10427": {
+      "en": "All Bloom",
+      "es": "Explosión Floreciente"
+    },
+    "10428": {
+      "en": "Crystal Impact",
+      "es": "Impacto de Cristal"
+    },
+    "10429": {
+      "en": "Tornado Storm",
+      "es": "Ciclón"
+    },
+    "10430": {
+      "en": "Two-handed Staff Mastery",
+      "es": "Maestría de Báculo de Dos Manos"
+    },
+    "10431": {
+      "en": "Floral Flare Road",
+      "es": "Camino Floral Abrasador"
+    },
+    "10432": {
+      "en": "Astral Strike",
+      "es": "Golpe Astral"
+    },
+    "10433": {
+      "en": "Climax",
+      "es": "Potenciación"
+    },
+    "10434": {
+      "en": "Rock Down",
+      "es": "Desprendimiento de Rocas"
+    },
+    "10435": {
+      "en": "Storm Cannon",
+      "es": "Cañón de Tormenta"
+    },
+    "10436": {
+      "en": "Crimson Arrow",
+      "es": "Flecha Carmesí"
+    },
+    "10437": {
+      "en": "Frozen Slash",
+      "es": "Tajo Helado"
+    },
+    "10438": {
+      "en": "Powerful Faith",
+      "es": "Mantra de Fuerza"
+    },
+    "10439": {
+      "en": "Firm Faith",
+      "es": "Mantra de Salud"
+    },
+    "10440": {
+      "en": "Will of Faith",
+      "es": "Voluntad de Fe"
+    },
+    "10441": {
+      "en": "Oleum Sanctum",
+      "es": "Oleum Sanctum"
+    },
+    "10442": {
+      "en": "Sincere Faith",
+      "es": "Mantra de Energía"
+    },
+    "10443": {
+      "en": "Massive Flame Blaster",
+      "es": "Lanzallamas Masivo"
+    },
+    "10444": {
+      "en": "Explosion Blaster",
+      "es": "Destello Explosivo"
+    },
+    "10445": {
+      "en": "First Brand",
+      "es": "Estigma"
+    },
+    "10446": {
+      "en": "First Faith Power",
+      "es": "Aureola del Poder"
+    },
+    "10447": {
+      "en": "Judgment",
+      "es": "Aureola del Juez"
+    },
+    "10448": {
+      "en": "Second Flame",
+      "es": "Palma Ardiente"
+    },
+    "10449": {
+      "en": "Second Faith",
+      "es": "Golpe Pantocrátor"
+    },
+    "10450": {
+      "en": "Second Judgment",
+      "es": "Toque Intercesor"
+    },
+    "10451": {
+      "en": "Third Punishment",
+      "es": "Puño Guillotina"
+    },
+    "10452": {
+      "en": "Third Flame Bomb",
+      "es": "Llama Espiritual"
+    },
+    "10453": {
+      "en": "Third Consecration",
+      "es": "Veredicto"
+    },
+    "10454": {
+      "en": "Third Exorcism Flame",
+      "es": "Aureola de Llamas"
+    },
+    "10455": {
+      "en": "Guardian Shield",
+      "es": "Escudo Guardián"
+    },
+    "10456": {
+      "en": "Shield Mastery",
+      "es": "Maestría de Escudo"
+    },
+    "10457": {
+      "en": "Ultimate Sacrifice",
+      "es": "Ultimátum"
+    },
+    "10458": {
+      "en": "Holy Shield",
+      "es": "Escudo Sagrado"
+    },
+    "10459": {
+      "en": "Grand Judgment",
+      "es": "Gran Juicio"
+    },
+    "10460": {
+      "en": "Judgement Cross",
+      "es": "Crux Judicium"
+    },
+    "10461": {
+      "en": "Shield Shooting",
+      "es": "Lanzamiento de Escudo"
+    },
+    "10462": {
+      "en": "Cross Rain",
+      "es": "Crux Tempestas"
+    },
+    "10463": {
+      "en": "Rebound Shield",
+      "es": "Escudo de Rebote"
+    },
+    "10464": {
+      "en": "Reparatio",
+      "es": "Reparatio"
+    },
+    "10465": {
+      "en": "Mediale Votum",
+      "es": "Mediale Votum"
+    },
+    "10466": {
+      "en": "Mace Book Mastery",
+      "es": "Maestría Litúrgica"
+    },
+    "10467": {
+      "en": "Argutus Vita",
+      "es": "Argutus Vita"
+    },
+    "10468": {
+      "en": "Argutus Telum",
+      "es": "Argutus Telum"
+    },
+    "10469": {
+      "en": "Arbitrium",
+      "es": "Arbitrium"
+    },
+    "10470": {
+      "en": "Presens Acies",
+      "es": "Presens Acies"
+    },
+    "10471": {
+      "en": "Fidus Animus",
+      "es": "Fidus Animus"
+    },
+    "10472": {
+      "en": "Effligo",
+      "es": "Effligo"
+    },
+    "10473": {
+      "en": "Competentia",
+      "es": "Competentia"
+    },
+    "10475": {
+      "en": "Dilectio Heal",
+      "es": "Curación Dilectio"
+    },
+    "10476": {
+      "en": "Religio",
+      "es": "Religio"
+    },
+    "10477": {
+      "en": "Benedictum",
+      "es": "Benedictum"
+    },
+    "10478": {
+      "en": "Petitio",
+      "es": "Petitio"
+    },
+    "10479": {
+      "en": "Flamen",
+      "es": "Flamen"
+    },
+    "10480": {
+      "en": "Shadow Exceed",
+      "es": "Verdugo Sombrío"
+    },
+    "10481": {
+      "en": "Dancing Knife",
+      "es": "Cuchillo Danzante"
+    },
+    "10482": {
+      "en": "Savage Impact",
+      "es": "Impacto Salvaje"
+    },
+    "10483": {
+      "en": "Shadow Sense",
+      "es": "Sentido de la Sombra"
+    },
+    "10484": {
+      "en": "Eternal Slash",
+      "es": "Tajo Eterno"
+    },
+    "10485": {
+      "en": "Potent Venom",
+      "es": "Veneno Potente"
+    },
+    "10486": {
+      "en": "Shadow Stab",
+      "es": "Puñalada Sombría"
+    },
+    "10487": {
+      "en": "Impact Crater",
+      "es": "Impacto Cráter"
+    },
+    "10488": {
+      "en": "Enchanting Shadow",
+      "es": "Profanar Arma"
+    },
+    "10489": {
+      "en": "Fatal Shadow Claw",
+      "es": "Garra Sombría Fatal"
+    },
+    "10490": {
+      "en": "Axe Stomp",
+      "es": "Hachazo Aplastante"
+    },
+    "10491": {
+      "en": "Rush Quake",
+      "es": "Avance Sísmico"
+    },
+    "10492": {
+      "en": "Manufacture Machine",
+      "es": "Crear Máquina"
+    },
+    "10493": {
+      "en": "Activate Attack Device",
+      "es": "Activar Máquina de Ataque"
+    },
+    "10494": {
+      "en": "Activate Defense Device",
+      "es": "Activar Máquina de Defensa"
+    },
+    "10495": {
+      "en": "Two-handed Axe Defense",
+      "es": "Defensa con Hacha"
+    },
+    "10496": {
+      "en": "ABR Mastery",
+      "es": "Maestría de ABR"
+    },
+    "10497": {
+      "en": "ABR: Battle Warrior",
+      "es": "ABR: Guerrero de Batalla"
+    },
+    "10498": {
+      "en": "ABR: Dual Cannon",
+      "es": "ABR: Cañón Doble"
+    },
+    "10500": {
+      "en": "ABR: Infinity",
+      "es": "ABR: Infinito"
+    },
+    "10501": {
+      "en": "Dagger Bow Mastery",
+      "es": "Versatilidad"
+    },
+    "10502": {
+      "en": "Magic Sword Mastery",
+      "es": "Maestría de Espada Mágica"
+    },
+    "10503": {
+      "en": "Divest Shadow",
+      "es": "Descarte Sombrío"
+    },
+    "10504": {
+      "en": "Abyss Dagger",
+      "es": "Ofensiva Abisal"
+    },
+    "10505": {
+      "en": "Misfortune Rush",
+      "es": "Salto del Infortunio"
+    },
+    "10506": {
+      "en": "Chain Reaction Shot",
+      "es": "Disparo en Cadena"
+    },
+    "10507": {
+      "en": "From the Abyss",
+      "es": "Llamado del Abismo"
+    },
+    "10508": {
+      "en": "Abyss Slayer",
+      "es": "Exterminador del Abismo"
+    },
+    "10509": {
+      "en": "Omega Abyss Strike",
+      "es": "Meteoro Omega"
+    },
+    "10510": {
+      "en": "Deft Stab",
+      "es": "Puñalada Hábil"
+    },
+    "10511": {
+      "en": "Abyss Square",
+      "es": "Grieta del Abismo"
+    },
+    "10512": {
+      "en": "Frenzy Shot",
+      "es": "Tiro Frenético"
+    },
+    "10513": {
+      "en": "Advanced Trap",
+      "es": "Trampa Avanzada"
+    },
+    "10514": {
+      "en": "Wind Sign",
+      "es": "Marca del Viento"
+    },
+    "10515": {
+      "en": "Nature's Friend",
+      "es": "Amigo de la Naturaleza"
+    },
+    "10516": {
+      "en": "Hawk Rush",
+      "es": "Ofensiva Aérea"
+    },
+    "10517": {
+      "en": "Hawk Mastery",
+      "es": "Invocar Ave"
+    },
+    "10518": {
+      "en": "Calamity Gale",
+      "es": "Vendaval Catastrófico"
+    },
+    "10519": {
+      "en": "Hawk Boomerang",
+      "es": "Aterrizaje"
+    },
+    "10520": {
+      "en": "Gale Storm",
+      "es": "Vendaval de Flechas"
+    },
+    "10521": {
+      "en": "Deep Blind Trap",
+      "es": "Trampa Sombría"
+    },
+    "10522": {
+      "en": "Solid Trap",
+      "es": "Trampa Sólida"
+    },
+    "10523": {
+      "en": "Swift Trap",
+      "es": "Trampa Veloz"
+    },
+    "10524": {
+      "en": "Crescive Bolt",
+      "es": "Rayo Creciente"
+    },
+    "10525": {
+      "en": "Flame Trap",
+      "es": "Trampa de Llamas"
+    },
+    "10526": {
+      "en": "Bionic Pharmacy",
+      "es": "Manipular Poción"
+    },
+    "10527": {
+      "en": "Bionics Mastery",
+      "es": "Botánica"
+    },
+    "10528": {
+      "en": "Group Protection",
+      "es": "Protección Química Colectiva"
+    },
+    "10529": {
+      "en": "Full Shadow Protection",
+      "es": "Protección Sombría Total"
+    },
+    "10530": {
+      "en": "Acidified Zone (Water)",
+      "es": "Zona Acidificada (Agua)"
+    },
+    "10531": {
+      "en": "Acidified Zone (Earth)",
+      "es": "Zona Acidificada (Tierra)"
+    },
+    "10532": {
+      "en": "Acidified Zone (Wind)",
+      "es": "Zona Acidificada (Viento)"
+    },
+    "10533": {
+      "en": "Acidified Zone (Fire)",
+      "es": "Zona Acidificada (Fuego)"
+    },
+    "10534": {
+      "en": "Create Wooden Warrior",
+      "es": "Crear Guerrero de Madera"
+    },
+    "10535": {
+      "en": "Create Wooden Fairy",
+      "es": "Crear Hada de Madera"
+    },
+    "10536": {
+      "en": "Create Creeper",
+      "es": "Crear Enredadera"
+    },
+    "10537": {
+      "en": "Research Report",
+      "es": "Eureka"
+    },
+    "10538": {
+      "en": "Create Hell Tree",
+      "es": "Crear Árbol del Infierno"
+    },
+    "10539": {
+      "en": "Stage Etiquette",
+      "es": "Presencia Escénica"
+    },
+    "10540": {
+      "en": "Retrospection",
+      "es": "Retrospectiva"
+    },
+    "10541": {
+      "en": "Mystic Symphony",
+      "es": "Sinfonía Mística"
+    },
+    "10542": {
+      "en": "Kvasir Sonata",
+      "es": "Sonata de Kvasir"
+    },
+    "10543": {
+      "en": "Rose Blossom",
+      "es": "Lluvia de Rosas"
+    },
+    "10544": {
+      "en": "Rhythm Shooting",
+      "es": "Disparo Rítmico"
+    },
+    "10545": {
+      "en": "Metallic Fury",
+      "es": "Furia Metálica"
+    },
+    "10546": {
+      "en": "Sound Blend",
+      "es": "Mezcla de Sonidos"
+    },
+    "10547": {
+      "en": "Geffenia Nocturne",
+      "es": "Recital de Geffenia"
+    },
+    "10549": {
+      "en": "Miner Rhapsody",
+      "es": "Rapsodia del Minero"
+    },
+    "10550": {
+      "en": "Musical Interlude",
+      "es": "Interludio Musical"
+    },
+    "10554": {
+      "en": "Magic Book Mastery",
+      "es": "Maestría del Libro Mágico"
+    },
+    "10555": {
+      "en": "Spell Enchanting",
+      "es": "Encantamiento de Hechizos"
+    },
+    "10556": {
+      "en": "AP Burn",
+      "es": "Quema de AP"
+    },
+    "10557": {
+      "en": "Increase AP",
+      "es": "Canalizar EnergÍa"
+    },
+    "10559": {
+      "en": "Lightning Land",
+      "es": "Tierra de Relámpagos"
+    },
+    "10560": {
+      "en": "Venom Swamp",
+      "es": "Pantano Venenoso"
+    },
+    "10561": {
+      "en": "Conflagration",
+      "es": "Conflagración"
+    },
+    "10563": {
+      "en": "Elemental Spirit Mastery",
+      "es": "Maestría Elemental"
+    },
+    "10564": {
+      "en": "Summon Elemental: Ador",
+      "es": "Invocar Elemental: Ardor"
+    },
+    "10565": {
+      "en": "Summon Elemental: Diluvio",
+      "es": "Invocar Elemental: Diluvio"
+    },
+    "10566": {
+      "en": "Summon Elemental: Procella",
+      "es": "Invocar Elemental: Procella"
+    },
+    "10567": {
+      "en": "Summon Elemental: Terremotus",
+      "es": "Invocar Elemental: Terremotus"
+    },
+    "10568": {
+      "en": "Summon Elemental: Serpens",
+      "es": "Invocar Elemental: Serpens"
+    },
+    "10569": {
+      "en": "Elemental Buster",
+      "es": "Círculo Elemental"
+    },
+    "10570": {
+      "en": "Elemental Veil",
+      "es": "Velo Elemental"
+    },
+    "10760": {
+      "en": "Licht Gehorn",
+      "es": "Cuerno Iluminado"
+    },
+    "10761": {
+      "en": "Glanzen Spies",
+      "es": "Punta Reluciente"
+    },
+    "10762": {
+      "en": "Heilige Pferd",
+      "es": "Equitatio"
+    },
+    "10763": {
+      "en": "Goldene Tone",
+      "es": "Cuero Dorado"
+    },
+    "10764": {
+      "en": "Blazing Lava",
+      "es": "Lava Ardiente"
+    },
+    "10765": {
+      "en": "Blast Forge",
+      "es": "Gran Forja"
+    },
+    "10766": {
+      "en": "Tempering",
+      "es": "Temple"
+    },
+    "10767": {
+      "en": "Twister Cutter",
+      "es": "Tajo Supersónico"
+    },
+    "10768": {
+      "en": "Absolute Zephyr",
+      "es": "Céfiro Absoluto"
+    },
+    "10769": {
+      "en": "Classy Flutter",
+      "es": "Vuelo Elegante"
+    },
+    "10770": {
+      "en": "Brushup Claw",
+      "es": "Garras Afiladas"
+    },
+    "10771": {
+      "en": "Blazing And Furious",
+      "es": "Veloz y Furiosa"
+    },
+    "10772": {
+      "en": "The One Fighter Rises",
+      "es": "Luchadora Ascendente"
+    },
+    "10773": {
+      "en": "Polishing Needle",
+      "es": "Aguijón Pulido"
+    },
+    "10774": {
+      "en": "Toxin Of Mandara",
+      "es": "Toxina de Mandara"
+    },
+    "10775": {
+      "en": "Needle Stinger",
+      "es": "Aguijonazo"
+    },
     "10972": {
       "en": "Evil Eye Scepters",
       "es": "Cetros del mal de ojo"
+    },
+    "11213": {
+      "en": "P.F.I",
+      "es": "A.D.P"
+    },
+    "11214": {
+      "en": "Intensive Aim",
+      "es": "Puntería Concentrada"
+    },
+    "11215": {
+      "en": "Grenade Mastery",
+      "es": "Maestría de Granadas"
+    },
+    "11216": {
+      "en": "Grenade Fragment",
+      "es": "Fragmento de Granada"
+    },
+    "11217": {
+      "en": "The Vigilante at Night",
+      "es": "Vigilia Nocturna"
+    },
+    "11218": {
+      "en": "Only One Bullet",
+      "es": "Una Sola Bala"
+    },
+    "11220": {
+      "en": "Magazine for One",
+      "es": "Artillería Pesada"
+    },
+    "11221": {
+      "en": "Wild Fire",
+      "es": "Fuego Salvaje"
+    },
+    "11222": {
+      "en": "Basic Grenade",
+      "es": "Lanzar Explosivo"
+    },
+    "11223": {
+      "en": "Hasty Fire in the Hole",
+      "es": "Explosión Gradual"
+    },
+    "11224": {
+      "en": "Grenades Dropping",
+      "es": "Detonación Total"
+    },
+    "11225": {
+      "en": "Auto Firing Launcher",
+      "es": "Disparo Automático"
+    },
+    "11226": {
+      "en": "Hidden Card",
+      "es": "Carta Oculta"
+    },
+    "11227": {
+      "en": "Mission Bombard",
+      "es": "Operación Bombardeo"
+    },
+    "11247": {
+      "en": "Talisman Mastery",
+      "es": "Maestría de Talismanes"
+    },
+    "11248": {
+      "en": "Soul Mastery",
+      "es": "Maestría de Almas"
+    },
+    "11250": {
+      "en": "Talisman of Warrior",
+      "es": "Talismán del Guerrero"
+    },
+    "11251": {
+      "en": "Talisman of Magician",
+      "es": "Talismán del Mago"
+    },
+    "11252": {
+      "en": "Soul Gathering",
+      "es": "Convocar Almas"
+    },
+    "11253": {
+      "en": "Totem of Tutelary",
+      "es": "Tótem del Tutelar"
+    },
+    "11258": {
+      "en": "Talisman of White Tiger",
+      "es": "Talismán del Tigre"
+    },
+    "11262": {
+      "en": "Circle of Directions and Elementals",
+      "es": "Círculo de los Elementos"
+    },
+    "11263": {
+      "en": "Soul of Heaven and Earth",
+      "es": "Recuperación de Alma"
+    },
+    "11305": {
+      "en": "Self Study Tactics",
+      "es": "Físico Autodidacta"
+    },
+    "11306": {
+      "en": "Self Study Sorcery",
+      "es": "Hechicería Autodidacta"
+    },
+    "11307": {
+      "en": "Double Bowling Bash",
+      "es": "Golpe Expansivo Doble"
+    },
+    "11308": {
+      "en": "Mega Sonic Blow",
+      "es": "Mega Impacto Sónico"
+    },
+    "11309": {
+      "en": "Shield Chain Rush",
+      "es": "Impacto Violento"
+    },
+    "11310": {
+      "en": "Spiral Pierce Max",
+      "es": "Espiral Perforante Máxima"
+    },
+    "11311": {
+      "en": "Meteor Storm Buster",
+      "es": "Tormenta de Meteoritos"
+    },
+    "11312": {
+      "en": "Jupitel Thunderstorm",
+      "es": "Tormenta de Júpiter"
+    },
+    "11313": {
+      "en": "Jack Frost Nova",
+      "es": "Esfera Gélida"
+    },
+    "11314": {
+      "en": "Hell's Drive",
+      "es": "Furia Infernal"
+    },
+    "11315": {
+      "en": "Ground Gravitation",
+      "es": "Zona Gravitacional"
+    },
+    "11316": {
+      "en": "Napalm Vulcan Strike",
+      "es": "Espectro Napalm"
+    },
+    "11317": {
+      "en": "Breaking Limit",
+      "es": "Ángel del Poder"
+    },
+    "11318": {
+      "en": "Rule Break",
+      "es": "Ángel de la Magia"
+    },
+    "11323": {
+      "en": "Commune with Cheol-ho",
+      "es": "Pacto del Tigre"
+    },
+    "11324": {
+      "en": "Mystical Creature Mastery",
+      "es": "Maestría Mística"
+    },
+    "11325": {
+      "en": "Cheol-ho Sonic Claw",
+      "es": "Garras del Tigre"
+    },
+    "11326": {
+      "en": "Howling of Cheol-ho",
+      "es": "Rugido del Tigre"
+    },
+    "11327": {
+      "en": "Hogogong Strike",
+      "es": "Patada Felina"
+    },
+    "11328": {
+      "en": "Commune with Gwisul",
+      "es": "Pacto de la Tortuga"
+    },
+    "11329": {
+      "en": "Gwisul Water Spraying",
+      "es": "Rocío de Agua"
+    },
+    "11332": {
+      "en": "Gwisul Rampage",
+      "es": "Ira de la Tortuga"
+    },
+    "11333": {
+      "en": "Commune with Hyunrok",
+      "es": "Pacto del Ciervo"
+    },
+    "11334": {
+      "en": "Colors of Hyunrok",
+      "es": "Colores del Arcoíris"
+    },
+    "11335": {
+      "en": "Hyunrok Breeze",
+      "es": "Brisa Silvestre"
+    },
+    "11336": {
+      "en": "Hyunrok Cannon",
+      "es": "Lanza Ramificada"
+    },
+    "11337": {
+      "en": "Temporary Communion",
+      "es": "Comunión Temporal"
+    },
+    "11372": {
+      "en": "Rising Sun",
+      "es": "Amanecer"
+    },
+    "11373": {
+      "en": "Noon Blast",
+      "es": "Explosión del Atardecer"
+    },
+    "11374": {
+      "en": "Sunset Blast",
+      "es": "Explosión del Crepúsculo"
+    },
+    "11375": {
+      "en": "Rising Moon",
+      "es": "Anochecer"
+    },
+    "11376": {
+      "en": "Midnight Kick",
+      "es": "Patada de Medianoche"
+    },
+    "11377": {
+      "en": "Dawn Break",
+      "es": "Alborada"
+    },
+    "11378": {
+      "en": "Twinkling Galaxy",
+      "es": "Constelación"
+    },
+    "11379": {
+      "en": "Star Burst",
+      "es": "Explosión Estelar"
+    },
+    "11380": {
+      "en": "Star Cannon",
+      "es": "Cañón Estelar"
+    },
+    "11381": {
+      "en": "War Book Mastery",
+      "es": "Maestría del Libro de Guerra"
+    },
+    "11382": {
+      "en": "Sky Mastery",
+      "es": "Maestría Celestial"
+    },
+    "11383": {
+      "en": "Enchanting Sky",
+      "es": "Vínculo Celestial"
+    },
+    "11384": {
+      "en": "All in the Sky",
+      "es": "Firmamento"
+    },
+    "11385": {
+      "en": "Mirage",
+      "es": "Espejismo"
+    },
+    "11386": {
+      "en": "Infiltrate",
+      "es": "Infiltrarse"
+    },
+    "11387": {
+      "en": "Melt Away",
+      "es": "Derretir"
+    },
+    "11388": {
+      "en": "Nightmare Erasion",
+      "es": "Devorar Pesadilla"
+    },
+    "11389": {
+      "en": "Kunai - Distortion",
+      "es": "Kunai: Distorsión"
+    },
+    "11390": {
+      "en": "Kunai - Rotation",
+      "es": "Kunai: Rotación"
+    },
+    "11391": {
+      "en": "Kunai - Refraction",
+      "es": "Kunai: Refracción"
+    },
+    "11392": {
+      "en": "Huuma Shuriken - Grasp",
+      "es": "Huuma Shuriken: Suelo"
+    },
+    "11393": {
+      "en": "Darkening Cannon",
+      "es": "Cañón de la Oscuridad"
+    },
+    "11394": {
+      "en": "Shadow Hunting",
+      "es": "Cacería Sombría"
+    },
+    "11395": {
+      "en": "Shadow Dance",
+      "es": "Baile de Sombras"
+    },
+    "11396": {
+      "en": "Shadow Flash",
+      "es": "Destello de Sombras"
+    },
+    "11397": {
+      "en": "Huuma Shuriken - Construct",
+      "es": "Huuma Shuriken: Línea Recta"
+    },
+    "11398": {
+      "en": "Red Flame Cannon",
+      "es": "Cañón de Llamas Rojas"
+    },
+    "11399": {
+      "en": "Cold Blooded Cannon",
+      "es": "Cañón Implacable"
+    },
+    "11400": {
+      "en": "Thundering Cannon",
+      "es": "Cañón Atronador"
+    },
+    "11401": {
+      "en": "Golden Dragon Cannon",
+      "es": "Cañón del Dragón Dorado"
+    },
+    "11402": {
+      "en": "Shadow - Nightmare",
+      "es": "Pesadilla Tenebrosa"
+    },
+    "11403": {
+      "en": "Kunai - Nightmare",
+      "es": "Kunai: Pesadilla"
+    },
+    "11404": {
+      "en": "Dark Dragon - Nightmare",
+      "es": "Dragón Sombrío: Pesadilla"
     },
     "11588": {
       "en": "Killing Aura",
       "es": "Aura asesina"
     },
+    "11602": {
+      "en": "Wide Deadly Curse",
+      "es": "Amplia Maldición Mortal"
+    },
     "11606": {
       "en": "Seed Trap",
       "es": "Trampa de semillas"
+    },
+    "11861": {
+      "en": "Explosive Powder",
+      "es": "Polen Explosivo"
+    },
+    "11862": {
+      "en": "Mayhemic Thorns",
+      "es": "Espinas Frenéticas"
+    },
+    "11863": {
+      "en": "Mighty Smash",
+      "es": "Poder Aplastante"
+    },
+    "11864": {
+      "en": "Spark Blaster",
+      "es": "Explosión de Chispas"
+    },
+    "11865": {
+      "en": "Triple Laser",
+      "es": "Láser Triple"
+    },
+    "11866": {
+      "en": "Dragonic Breath",
+      "es": "Exhalación de Dragón"
     }
   },
   "phrases": {

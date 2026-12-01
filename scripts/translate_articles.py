@@ -1,0 +1,244 @@
+"""Translate the text of an authorized bROWiki HTML export without changing its structure."""
+import argparse
+import json
+import re
+import sqlite3
+import time
+from itertools import batched
+from pathlib import Path
+from urllib.parse import unquote, urljoin, urlsplit
+
+import ctranslate2
+import sentencepiece
+from lxml import etree, html
+
+PROJECT = Path(__file__).resolve().parents[1]
+SOURCE = "https://browiki.org"
+LANGUAGES = ("en", "es")
+LETTER = re.compile(r"[^\W\d_]", re.UNICODE)
+NUMBER = re.compile(r"\d+(?:[\s.,]\d+)*")
+MARKUP = ("script", "style", "noscript", "iframe", "form", "object", "svg", "math")
+SKIP_TEXT = {"code", "kbd", "pre", "samp"}
+CATALOG = json.loads((PROJECT / "data/catalog.json").read_text())
+TERMINOLOGY = json.loads((PROJECT / "data/terminology.json").read_text())
+ARTICLES = {row["id"]: row for row in CATALOG["pages"] if not row.get("redirect") and row["id"] != CATALOG["home"]}
+PAGE_IDS = {row["title"]: row.get("target", row["id"]) for row in CATALOG["pages"]}
+GAME_TERMS = {
+    "Aprendiz": ("Novice", "Principiante"),
+    "Efeito": ("Effect", "Efecto"),
+    "Instância": ("Instance", "Instancia"),
+    "Instâncias": ("Instances", "Instancias"),
+    "Modo": ("Mode", "Modo"),
+    "Requisitos": ("Requirements", "Requisitos"),
+    "Notas": ("Notes", "Notas"),
+    "Conjuração": ("Cast time", "Casteo"),
+    "Pós-conjuração": ("After-cast delay", "Delay global"),
+    "Recarga": ("Cooldown", "Recarga"),
+}
+
+
+def normalize(value):
+    return re.sub(r"\s+", " ", value).strip()
+
+
+def literal(value):
+    return not LETTER.search(value) or bool(re.fullmatch(r"(?:[a-z]+_\w+|[A-Z]{1,4})(?:\s+\d+)*", value))
+
+
+def numbers(value):
+    return [re.sub(r"[\s.,]", "", token) for token in NUMBER.findall(value)]
+
+
+def localize_links(document):
+    for element in document.iter():
+        if not isinstance(element.tag, str):
+            continue
+        href = element.get("href")
+        src = element.get("src")
+        keep = {key: value for key, value in element.attrib.items()
+                if key in {"alt", "colspan", "height", "id", "rowspan", "scope", "width"}}
+        element.attrib.clear()
+        element.attrib.update(keep)
+        if href and not href.startswith("#"):
+            absolute = urljoin(SOURCE, href)
+            url = urlsplit(absolute)
+            if url.netloc == "browiki.org" and url.path.startswith("/wiki/"):
+                title = unquote(url.path.removeprefix("/wiki/")).replace("_", " ")
+                page_id = PAGE_IDS.get(title)
+                if page_id:
+                    absolute = f"/wiki/{page_id}" + (f"#{url.fragment}" if url.fragment else "")
+            element.set("href", absolute)
+        elif href:
+            element.set("href", href)
+        if src:
+            absolute = urljoin(SOURCE, src)
+            if urlsplit(absolute).netloc == "media.browiki.org":
+                element.set("src", absolute.replace("http://", "https://", 1) if absolute.startswith("http://") else absolute)
+            elif element.tag == "img":
+                element.drop_tree()
+
+
+def prepare(source):
+    document = html.fragment_fromstring(source["html"], create_parent="div")
+    etree.strip_elements(document, etree.Comment, *MARKUP, with_tail=False)
+    chrome = "contains(concat(' ', normalize-space(@class), ' '), ' {} ')"
+    excluded = " or ".join(chrome.format(name) for name in ("mw-editsection", "navbox", "toc"))
+    for element in document.xpath(f".//*[{excluded}]"):
+        element.drop_tree()
+    localize_links(document)
+    return document
+
+
+def fields(document):
+    for node in document.iter():
+        if not isinstance(node.tag, str):
+            continue
+        if node.get("alt"):
+            yield node, "alt", node.get("alt")
+        if node.tag not in SKIP_TEXT and node.text:
+            yield node, "text", node.text
+        if node.tail:
+            yield node, "tail", node.tail
+
+
+class Translator:
+    def __init__(self, model, locale, cache, threads, device):
+        self.locale = locale
+        self.prefix = f"__{locale}__"
+        self.encoder = sentencepiece.SentencePieceProcessor(model_file=str(model / "sentencepiece.bpe.model"))
+        self.engine = ctranslate2.Translator(str(model), device=device, compute_type="int8", inter_threads=threads, intra_threads=2)
+        self.db = sqlite3.connect(cache)
+        self.db.execute("create table if not exists segments (source text primary key, target text not null)")
+        position = LANGUAGES.index(locale)
+        self.exact = {key.casefold(): value[position] for key, value in TERMINOLOGY["phrases"].items() if value[position]}
+        self.exact.update({key.casefold(): value[position] for key, value in GAME_TERMS.items()})
+        self.names = {int(page_id): labels[locale] for page_id, labels in TERMINOLOGY["skillTitles"].items() if labels.get(locale)}
+        for page_id, name in self.names.items():
+            if page_id in ARTICLES:
+                self.exact[ARTICLES[page_id]["title"].casefold()] = name
+
+    def direct(self, inputs):
+        if not inputs:
+            return []
+        tokens = self.encoder.encode(inputs, out_type=str)
+        sources = [["__pt__", *words, "</s>"] for words in tokens]
+        results = self.engine.translate_batch(
+            sources, target_prefix=[[self.prefix]] * len(sources), beam_size=1,
+            max_batch_size=2048, batch_type="tokens", max_input_length=400, max_decoding_length=400,
+            repetition_penalty=1.05, return_end_token=False,
+        )
+        return [self.encoder.decode(result.hypotheses[0][1:]).strip() for result in results]
+
+    def lookup(self, texts):
+        pending = []
+        translated = {}
+        for source in set(map(normalize, texts)):
+            exact = self.exact.get(source.casefold())
+            if exact or literal(source):
+                translated[source] = exact or source
+            else:
+                hit = self.db.execute("select target from segments where source = ?", (source,)).fetchone()
+                if hit:
+                    translated[source] = hit[0]
+                else:
+                    pending.append(source)
+        pending.sort(key=lambda source: (len(source), source))
+        for group in batched(pending, 768):
+            candidates = self.direct(list(group))
+            repairs = {}
+            for source, candidate in zip(group, candidates, strict=True):
+                if numbers(source) != numbers(candidate):
+                    repairs[source] = list(re.split(r"(\d+(?:[\s.,]\d+)*)", source))
+                else:
+                    translated[source] = candidate or source
+            parts = list(dict.fromkeys(normalize(part) for repair in repairs.values() for part in repair
+                                       if LETTER.search(part) and not literal(normalize(part))))
+            replacements = dict(zip(parts, self.direct(parts), strict=True))
+            for source, repair in repairs.items():
+                translated[source] = "".join(preserve_space(part, replacements.get(normalize(part), normalize(part))) for part in repair)
+            self.db.executemany("insert or replace into segments values (?, ?)", ((source, translated[source]) for source in group))
+            self.db.commit()
+        return translated
+
+
+def preserve_space(source, replacement):
+    if not source.strip():
+        return source
+    return source[:len(source) - len(source.lstrip())] + replacement + source[len(source.rstrip()):]
+
+
+def save_editions(engine, batch, output):
+    grouped = [(source, prepare(source)) for source in batch]
+    useful = [source["title"] for source in batch]
+    nodes = [list(fields(document)) for _, document in grouped]
+    for selection in nodes:
+        useful.extend(value for _, _, value in selection)
+    translated = engine.lookup(useful)
+    for (source, document), selection in zip(grouped, nodes, strict=True):
+        for element, attribute, value in selection:
+            result = preserve_space(value, translated[normalize(value)])
+            if attribute == "alt":
+                element.set(attribute, result)
+            else:
+                setattr(element, attribute, result)
+        title = engine.names.get(source["id"]) or translated[normalize(source["title"])]
+        paragraphs = [normalize(p.text_content()) for p in document.xpath(".//p")]
+        description = next((p for p in paragraphs if len(p) >= 45), "")
+        if len(description) > 180:
+            description = description[:177].rsplit(" ", 1)[0] + "…"
+        edition = {
+            "id": source["id"], "locale": engine.locale, "sourceRevision": source["sourceRevision"],
+            "title": title, "description": description, "html": html.tostring(document, encoding="unicode"),
+            "automatic": True,
+        }
+        target = output / f'{source["id"]}.json'
+        temporary = target.with_suffix(".tmp")
+        temporary.write_text(json.dumps(edition, ensure_ascii=False) + "\n")
+        temporary.replace(target)
+
+
+def main():
+    cli = argparse.ArgumentParser(description=__doc__)
+    cli.add_argument("source", type=Path)
+    cli.add_argument("destination", type=Path)
+    cli.add_argument("model", type=Path)
+    cli.add_argument("locale", choices=LANGUAGES)
+    cli.add_argument("--ids", type=int, nargs="+")
+    cli.add_argument("--watch", action="store_true")
+    cli.add_argument("--threads", type=int, default=4)
+    cli.add_argument("--device", choices=("cpu", "mps"), default="cpu")
+    args = cli.parse_args()
+
+    output = args.destination / args.locale
+    output.mkdir(parents=True, exist_ok=True)
+    engine = Translator(args.model, args.locale, output / "segments.sqlite", args.threads, args.device)
+    ids = sorted(args.ids or ARTICLES)
+    remaining = set(ids)
+    while remaining:
+        batch = []
+        for page_id in ids:
+            if page_id not in remaining:
+                continue
+            path = args.source / f"{page_id}.json"
+            if not path.is_file():
+                continue
+            source = json.loads(path.read_text())
+            published = output / f"{page_id}.json"
+            if published.is_file() and json.loads(published.read_text())["sourceRevision"] == source["sourceRevision"]:
+                remaining.remove(page_id)
+                continue
+            batch.append(source)
+            if len(batch) >= 8:
+                break
+        if batch:
+            save_editions(engine, batch, output)
+            remaining.difference_update(source["id"] for source in batch)
+            print(f"{args.locale}: {len(ids) - len(remaining)}/{len(ids)}", flush=True)
+        elif not args.watch or not remaining:
+            break
+        else:
+            time.sleep(4)
+
+
+if __name__ == "__main__":
+    main()

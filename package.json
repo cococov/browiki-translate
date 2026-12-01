@@ -15,7 +15,8 @@
     "lint": "next typegen && tsc --noEmit",
     "test": "node --test tests/*.test.ts",
     "catalog:sync": "node scripts/sync-catalog.mjs",
-    "content:import": "node scripts/import-translations.mjs"
+    "content:import": "node scripts/import-translations.mjs",
+    "content:extract": "node scripts/extract-articles.mjs"
   },
   "dependencies": {
     "lucide-react": "^0.577.0",
@@ -23,6 +24,8 @@
     "react": "19.3.1",
     "react-dom": "19.3.1",
     "react-markdown": "10.1.0",
+    "rehype-raw": "7.0.0",
+    "rehype-sanitize": "6.0.0",
     "remark-gfm": "4.0.1"
   },
   "devDependencies": {

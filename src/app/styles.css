@@ -146,8 +146,9 @@ h2 { margin: 0; letter-spacing: -.02em; line-height: 1.2; font-size: clamp(1.4re
 .article-heading .related { margin-inline-start: 9px; }
 .article-description { max-width: 65ch; margin: 14px 0 0; color: var(--muted); font-size: 1.09rem; }
 .article-kind { margin: 0 0 10px; color: var(--accent-strong); font-size: .8rem; font-weight: 700; }
-.prose { font-size: 1rem; line-height: 1.7; overflow-wrap: anywhere; }
+.prose { margin-top: 22px; font-size: 1rem; line-height: 1.7; overflow-wrap: anywhere; }
 .prose h2, .prose h3 { margin-block: 28px 12px; }
+.prose figure { margin: 1rem 0; }
 .prose img { max-width: 100%; height: auto; }
 .prose li + li { margin-top: 6px; }
 .prose pre { overflow-x: auto; background: var(--panel); padding: 12px; border-radius: var(--radius); }

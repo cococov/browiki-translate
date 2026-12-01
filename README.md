@@ -18,9 +18,26 @@ pnpm build
 
 ## Traducciones
 
-[bROWiki declara CC BY 3.0 para sus contribuciones](https://browiki.org/wiki/BROWiki%3ADireitos_de_autor). Su [robots.txt](https://browiki.org/robots.txt) declara `use=reference`. El catálogo usa esa fuente como referencia y enlaza a sus autores. Para ampliar la cobertura con artículos completos se necesita una exportación o fuente autorizada para su reproducción y, para material de terceros, los permisos correspondientes.
+[bROWiki declara CC BY 3.0 para sus contribuciones](https://browiki.org/wiki/BROWiki%3ADireitos_de_autor). Su [robots.txt](https://browiki.org/robots.txt) declara `use=reference`. La extracción masiva de artículos requiere autorización de bROWiki. Cada ficha enlaza al original y al historial de colaboradores.
 
-El proyecto incluye siete referencias breves propias en ambos idiomas. Las fichas distinguen estas referencias, las traducciones completas importadas y los artículos que solo tienen el original. Todas enlazan a bROWiki. Las traducciones también enlazan a la revisión de partida y al historial de colaboradores.
+Las fichas distinguen las referencias breves, las traducciones automáticas, las traducciones revisadas y los artículos que solo tienen el original. Las traducciones enlazan a la revisión de partida.
+
+### Lotes autorizados
+
+`pnpm content:extract .cache/browiki-source` guarda el HTML renderizado y la revisión de cada ficha del catálogo. Puede recibir IDs al final para extraer solo esas páginas. Mantén los originales en `.cache/`.
+
+La traducción por lotes usa [M2M100 418M en CTranslate2](https://huggingface.co/auralmira/m2m100-418M-ct2-int8). Descarga `config.json`, `model.bin`, `sentencepiece.bpe.model` y `shared_vocabulary.json` del modelo. Con Python 3.12 o superior y las dependencias de `scripts/translation-requirements.txt`, ejecuta el siguiente comando para `es` y para `en`.
+
+```sh
+python scripts/translate_articles.py .cache/browiki-source .cache/browiki-editions /ruta/al/modelo es
+python scripts/translate_articles.py .cache/browiki-source .cache/browiki-editions /ruta/al/modelo en
+python scripts/audit_translations.py .cache/browiki-source .cache/browiki-editions
+pnpm content:import .cache/browiki-editions
+```
+
+La traducción conserva las tablas y los enlaces internos, usa el glosario de ROLA Tools para nombres conocidos y mantiene las imágenes de `media.browiki.org` como enlaces. La auditoría coteja cada edición con la revisión de origen y conserva los fragmentos originales cuando cambiarían sus cifras. La importación guarda el HTML por edición y conserva las traducciones revisadas existentes. Para localizar nombres de habilidades, `data/terminology.json` usa los IDs de página y las revisiones que coinciden entre los catálogos de ROLA Tools y bROWiki.
+
+### Ediciones revisadas
 
 Para importar una edición revisada, usa un JSON con una entrada por par ID e idioma y ejecuta `pnpm content:import /ruta/ediciones.json`.
 
