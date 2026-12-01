@@ -189,6 +189,7 @@ h2 { margin: 0; letter-spacing: -.02em; line-height: 1.2; font-size: clamp(1.4re
 .prose figure { margin: 1rem 0; }
 .prose img { max-width: 100%; height: auto; }
 .prose img[width]:not([width=""]) { vertical-align: middle; }
+.prose .wiki-item-icon { width: 24px; height: 24px; margin-inline-end: .2em; object-fit: contain; vertical-align: middle; }
 .prose a { text-decoration-thickness: .06em; }
 .prose :is(ul, ol) { padding-inline-start: 1.4em; margin-block: .55em 1em; }
 .prose li + li { margin-top: 5px; }

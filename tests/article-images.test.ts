@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { articleImageSource } from "../src/lib/article-images.ts";
+import { articleImageSource, isItemIconSource } from "../src/lib/article-images.ts";
 
 test("article images can load directly from bROWiki or use local media", () => {
   const valid = [
@@ -9,6 +9,12 @@ test("article images can load directly from bROWiki or use local media", () => {
     "/media/eden/map.webp",
   ];
   for (const source of valid) assert.equal(articleImageSource(source), source);
+});
+
+test("the wiki renders original item icons from the upstream CDN", () => {
+  const source = "https://static.divine-pride.net/images/items/item/24832.png";
+  assert.equal(articleImageSource(source), source);
+  assert.equal(isItemIconSource(source), true);
 });
 
 test("article images require an allowed host, protocol and image path", () => {
@@ -22,6 +28,11 @@ test("article images require an allowed host, protocol and image path", () => {
     "https://media.browiki.org/page?filename=file.png",
     "/media/../file.png",
     "data:image/png;base64,YQ==",
+    "http://static.divine-pride.net/images/items/item/24832.png",
+    "https://static.divine-pride.net/images/items/collection/24832.png",
+    "https://static.divine-pride.net/images/items/item/24832.png?redirect=somewhere",
+    "https://static.divine-pride.net.example.org/images/items/item/24832.png",
+    "https://static.divine-pride.net/images/items/item/24832.svg",
   ];
   for (const source of invalid) assert.equal(articleImageSource(source), undefined);
 });

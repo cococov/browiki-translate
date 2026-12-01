@@ -14,6 +14,7 @@ from lxml import etree, html
 
 PROJECT = Path(__file__).resolve().parents[1]
 SOURCE = "https://browiki.org"
+ITEM_ICON = re.compile(r"https?://static\.divine-pride\.net/images/items/item/[1-9]\d*\.png")
 LANGUAGES = ("en", "es")
 LETTER = re.compile(r"[^\W\d_]", re.UNICODE)
 NUMBER = re.compile(r"\d+(?:[\s.,]\d+)*")
@@ -81,7 +82,12 @@ def localize_links(document, mark_infoboxes):
             element.set("href", href)
         if src:
             absolute = urljoin(SOURCE, src)
-            if urlsplit(absolute).netloc == "media.browiki.org":
+            if element.tag == "img" and ITEM_ICON.fullmatch(absolute):
+                element.set("src", "https:" + absolute.split(":", 1)[1])
+                element.set("alt", "")
+                element.set("width", "24")
+                element.set("height", "24")
+            elif urlsplit(absolute).netloc == "media.browiki.org":
                 element.set("src", absolute.replace("http://", "https://", 1) if absolute.startswith("http://") else absolute)
             elif element.tag == "img":
                 element.drop_tree()

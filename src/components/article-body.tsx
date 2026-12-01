@@ -3,7 +3,7 @@ import Markdown, { defaultUrlTransform } from "react-markdown";
 import rehypeRaw from "rehype-raw";
 import rehypeSanitize, { defaultSchema } from "rehype-sanitize";
 import remarkGfm from "remark-gfm";
-import { articleImageSource } from "@/lib/article-images";
+import { articleImageSource, isItemIconSource } from "@/lib/article-images";
 import { articlePath, getEntry, sourceSite } from "@/lib/catalog";
 import { copy, type ReadingLocale } from "@/lib/locales";
 import { layoutWikiContent } from "@/lib/wiki-content";
@@ -47,7 +47,8 @@ export function ArticleBody({ content, locale, infoboxes = [], html = false }: {
         {props.className === "wiki-contents-title" && <ListTree size={16} aria-hidden="true" />}
         {children}<ChevronDown size={15} aria-hidden="true" />
       </summary>,
-      img: ({ src, alt, width, height }) => src ? <img src={src} alt={alt ?? ""} width={width} height={height} loading="lazy" decoding="async" /> : alt,
+      img: ({ src, alt, width, height }) => src ? <img src={src} alt={alt ?? ""} width={width} height={height}
+        className={typeof src === "string" && isItemIconSource(src) ? "wiki-item-icon" : undefined} loading="lazy" decoding="async" /> : alt,
     }}>
     {content}
   </Markdown>;
