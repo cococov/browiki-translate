@@ -94,3 +94,9 @@ La compilación pregenera las fichas con contenido publicado en español e ingl�
 © 2026 Juan Carlos Lamas. El código fuente propio de ROLA Tools Wiki se distribuye bajo [Creative Commons Atribución 3.0 Unported](https://creativecommons.org/licenses/by/3.0/). El [texto legal está en LICENSE](LICENSE).
 
 El contenido atribuido a bROWiki y las dependencias se rigen por sus respectivas licencias. La tipografía Barlow se distribuye bajo la [SIL Open Font License 1.1](public/OFL.txt).
+
+## Integración continua
+
+La [tarea de la wiki en Jenkins](https://jenkins.juanlamas.dev/job/rolatools-wiki/) revisa el repositorio cada 15 minutos. Valida `main` y la combinación de cada PR del propio repositorio con su rama de destino. Para adelantar una revisión, usa **Scan Multibranch Pipeline Now** en Jenkins.
+
+El agente `rolatools-ci` instala las dependencias con el lockfile y ejecuta `pnpm test`, `pnpm lint` y `pnpm build`. El resultado y los registros de cada etapa están en la tarea de la rama o del PR. El despliegue de producción se ejecuta por separado en Dokploy.
