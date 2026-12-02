@@ -254,15 +254,17 @@ test("the glossary builds its index from the heading IDs and retains the symbol 
 test("wiki markup restores coordinates, table tints and spaces around links", () => {
   const tower = link("/wiki/11047", "Torre sin fin");
   const coordinates = el("span", [el("span", [txt("alberta")]), el("span", [txt("214")]), el("span", [txt("78")])]);
-  const health = el("th", [txt("Salud")]);
+  const emphasis = el("span", [txt("Salud")]);
+  const health = el("th", [emphasis]);
   const tree: Root = { type: "root", children: [el("p", [tower, txt("Naght Sieger"), coordinates]), table(row(health, cell(txt("200"))))] };
   layoutWikiContent({
     locale: "es", infoboxes: [], index: "En esta página", start: "Inicio", details: "Ficha", overview: "Guía",
-    mount: "Montura", presentation: { coordinates: [[0, ["alberta", "214", "78"]]], tints: [[1, "teal"]] },
+    mount: "Montura", presentation: { coordinates: [[0, ["alberta", "214", "78"]]], tints: [[1, "teal"]], inks: [[4, "rose"]] },
   })(tree);
   const lead = visit(tree).find(node => node.tagName === "p");
   assert.deepEqual(lead?.children[1], txt(" Naght Sieger"));
   assert.equal(coordinates.properties.dataWikiNavi, "alberta 214 78");
+  assert.equal(emphasis.properties.dataWikiInk, "rose");
   assert.equal(health.properties.dataWikiTint, "teal");
 });
 

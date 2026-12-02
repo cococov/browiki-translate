@@ -8,6 +8,7 @@ export type Presentation = {
   collapsedTables?: number[];
   sectionTables?: number[];
   tints?: [number, string][];
+  inks?: [number, string][];
   coordinates?: [number, [string, string, string]][];
   nav?: string[];
 };

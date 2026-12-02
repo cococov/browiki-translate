@@ -195,3 +195,19 @@ test("edited skill and instance prose preserves mechanics, commands and boss nam
   assert.match(body(8372, "es"), /la primera opción siempre es roja y la segunda, azul/);
   assert.match(body(8372, "en").replace(/<[^>]+>/g, ""), /Battle Mode \(fight Cutie\)/);
 });
+
+test("combo, autocast and talent guides retain the terms and punctuation across inline markup", () => {
+  const en = body(72, "en");
+  const es = body(72, "es");
+  assert.match(en, />Combos<\/span>/);
+  assert.match(en, /will <b>not<\/b> receive the combo bonus twice/);
+  assert.match(en, /<i>Proc<\/i>\) is an effect/);
+  assert.match(es, /<i>Proc<\/i>\) es un efecto/);
+  assert.match(en, />Monster transformation Autocast</);
+  assert.match(es, />Autoconjuración de habilidades</);
+  assert.match(es, />Autoconjuración de efecto</);
+  assert.equal(getTitle(getEntry(10275)!, "en"), "Talents");
+  assert.doesNotMatch(body(10275, "en"), /T\.CR[IÍ]T/);
+  assert.match(body(10275, "es"), /10 de T\.CRIT/);
+  assert.match(body(88, "en"), /Talita<br>/);
+});
