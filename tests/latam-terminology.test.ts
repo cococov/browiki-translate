@@ -211,3 +211,25 @@ test("combo, autocast and talent guides retain the terms and punctuation across 
   assert.match(body(10275, "es"), /10 de T\.CRIT/);
   assert.match(body(88, "en"), /Talita<br>/);
 });
+
+test("Constellation Tower distinguishes Naght Sieger's soul from the reward chests", () => {
+  for (const [locale, soul, chests] of [
+    ["en", "rewards you with just 1×", "These reward chests do not appear when you defeat"],
+    ["es", "te da únicamente 1×", "Estos cofres de recompensa no aparecen al derrotar a"],
+  ] as const) {
+    const article = body(11047, locale);
+    assert.ok(article.includes(soul));
+    assert.ok(article.includes(chests));
+    assert.doesNotMatch(article, /by (?:zenys?|Naght Sieger)/iu);
+  }
+});
+
+test("Knight exam monster names link to the correct species in both editions", () => {
+  for (const locale of ["en", "es"] as const) {
+    const guide = body(2326, locale);
+    for (const [id, name] of [[1160, "Piere"], [1119, "Frilldora"]] as const) {
+      assert.ok(guide.includes(`/database/monster/${id}/">${name}</a>`));
+    }
+    assert.ok(body(9374, locale).includes("ALL_LIGHTHALZEN_RECALL (3045)"));
+  }
+});

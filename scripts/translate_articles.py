@@ -99,6 +99,15 @@ def localize_links(document, mark_infoboxes=False, preserve_presentation=False):
                 element.drop_tree()
 
 
+def knight_monster_href(page, label, href):
+    # The source links six different species to Dustiness in the Knight exam.
+    species = {"Andres": 1095, "Pieres": 1160, "Deniros": 1105, "Argos": 1100,
+               "Frilldoras": 1119, "Drainliares": 1111}
+    if page == 2326 and href == "http://www.divine-pride.net/database/monster/1114/" and label in species:
+        return f"http://www.divine-pride.net/database/monster/{species[label]}/"
+    return href
+
+
 def prepare(source, *, mark_infoboxes=False, preserve_presentation=False):
     document = html.fragment_fromstring(source["html"], create_parent="div")
     etree.strip_elements(document, etree.Comment, *MARKUP, with_tail=False)
@@ -107,6 +116,11 @@ def prepare(source, *, mark_infoboxes=False, preserve_presentation=False):
     for element in document.xpath(f".//*[{excluded}]"):
         element.drop_tree()
     localize_links(document, mark_infoboxes, preserve_presentation)
+    if source.get("id") == 2326:
+        for link in document.iter("a"):
+            href = link.get("href")
+            if href:
+                link.set("href", knight_monster_href(2326, link.text, href))
     return document
 
 

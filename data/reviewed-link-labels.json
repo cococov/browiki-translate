@@ -1,0 +1,776 @@
+{
+  "/wiki/10340": {
+    "Nifflheim": [
+      "Niflheim",
+      "Niflheim"
+    ]
+  },
+  "/wiki/10359": {
+    "Diva": [
+      "Diva",
+      "Diva"
+    ],
+    "Divas": [
+      "Diva",
+      "Diva"
+    ]
+  },
+  "/wiki/10459": {
+    "Cicatriz": [
+      "Grand Judgment",
+      "Gran Juicio"
+    ]
+  },
+  "/wiki/10534": {
+    "Bárbaro": [
+      "Create Wooden Warrior",
+      "Crear Guerrero de Madera"
+    ]
+  },
+  "/wiki/10535#habilidades": {
+    "Pó de Fada": [
+      "Fairy Dust",
+      "Polvo de hada"
+    ]
+  },
+  "/wiki/10800": {
+    "Azar": [
+      "Bad Luck",
+      "Mala suerte"
+    ]
+  },
+  "/wiki/135": {
+    "Diel": [
+      "Diel",
+      "Diel"
+    ]
+  },
+  "/wiki/1785": {
+    "Arcebispo": [
+      "Arch Bishop",
+      "Arzobispo"
+    ]
+  },
+  "/wiki/483": {
+    "Ventania": [
+      "Endow Tornado",
+      "Dotar Tornado"
+    ]
+  },
+  "/wiki/63#U": {
+    "Upar": [
+      "Level up",
+      "Subir de nivel"
+    ]
+  },
+  "/wiki/6833": {
+    "Granada": [
+      "Howling Mine",
+      "Lanzar Granada"
+    ]
+  },
+  "/wiki/7268": {
+    "Dorams": [
+      "Dorams",
+      "Dorams"
+    ]
+  },
+  "/wiki/8580": {
+    "Penumbra": [
+      "New Moon Kick",
+      "Patada de Luna Nueva"
+    ]
+  },
+  "/wiki/88": {
+    "Éden": [
+      "Eden Group",
+      "Grupo del Edén"
+    ]
+  },
+  "/wiki/9680": {
+    "ROPs": [
+      "ROPs",
+      "ROPs"
+    ]
+  },
+  "http://irowiki.org/wiki/Main_Page": {
+    "iRO Wiki": [
+      "iRO Wiki",
+      "iRO Wiki"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/1000608/": {
+    "Pétala": [
+      "Snow Flower Petal",
+      "Pétalo de Copo de Nieve"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/1002/": {
+    "Porings": [
+      "Porings",
+      "Porings"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/1062/": {
+    "Zé-Lanterna": [
+      "Jack o' Pumpkin",
+      "Calabaza de Halloween"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/1123/": {
+    "Haedonggun": [
+      "Haedonggum",
+      "Haedonggum"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/11611/": {
+    "Pipocas": [
+      "Popcorn",
+      "Palomita de Maíz"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/12387/": {
+    "Rubis Arco-Íris": [
+      "Rainbow Ruby",
+      "Rubí arcoíris"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/12718/": {
+    "Vípera": [
+      "Leech End",
+      "Fluido de Sanguijuela"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/12725/": {
+    "Nauthiz": [
+      "Nosiege Runestone",
+      "Piedra rúnica Nosiege"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/12730/": {
+    "Uruz": [
+      "Urj Runestone",
+      "Piedra Rúnica Urj"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/1299/": {
+    "Katar TE": [
+      "[Rental] WoE TE Katar",
+      "[Alquiler] Katar TE"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/18733/": {
+    "Elmo TE": [
+      "[Rental] TE WoE Bone Helm",
+      "[Alquiler] Yelmo de Hueso TE"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/480503/": {
+    "(Visual) Stella Gratia": [
+      "[Costume] Stella Gratia",
+      "[Disfraz] Stella Gratia"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/4808/": {
+    "E.L. 4": [
+      "Fighting Spirit 4",
+      "Espíritu de Lucha 4"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/480810/": {
+    "(Visual) Magnus Dominus": [
+      "[Costume] Magnus Dominus",
+      "[Disfraz] Magnus Dominus"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/4809/": {
+    "E.L. 3": [
+      "Fighting Spirit 3",
+      "Espíritu de Lucha 3"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/4812/": {
+    "P.E. 4": [
+      "Spell 4",
+      "Piedra de Encantamiento 4"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/4834/": {
+    "M.A. 3": [
+      "Expert Archer 3",
+      "Arquero Experto 3"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/4835/": {
+    "M.A. 4": [
+      "Expert Archer 4",
+      "Arquero Experto 4"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/510052/": {
+    "Lâmina": [
+      "Wicked Edge",
+      "Filo Malevolente"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/510055/": {
+    "Lâmina": [
+      "Relapse Edge",
+      "Filo Decadente"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/518/": {
+    "Méis": [
+      "Honey",
+      "Miel"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/530009/": {
+    "Pique": [
+      "Fortified Spear",
+      "Lanza Fortificada"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/530023/": {
+    "Pique": [
+      "Solid Spear",
+      "Lanza Solidificada"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/535/": {
+    "Zé-Lanterna": [
+      "Pumpkin",
+      "Calabaza"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/550027/": {
+    "Rabo-de-Gato": [
+      "Adulter Fides Foxtail Wand",
+      "Cola de Gato Mágico Adulter Fides"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/550065/": {
+    "Rabo-de-Gato": [
+      "Vivatus Fides Foxtail Wand",
+      "Cola de Gato Mágico Vivatus Fides"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/570021/": {
+    "Violino Lírico": [
+      "Eden Group Bard Violin",
+      "Violín Lírico del Edén"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/600017/": {
+    "Bastarda": [
+      "Adulter Fides Two-Handed Sword",
+      "Espada Bastarda Adulter Fides"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/600018/": {
+    "Bastarda": [
+      "Vivatus Fides Two-Handed Sword",
+      "Espada Bastarda Vivatus Fides"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/606/": {
+    "Aloevera": [
+      "Aloe Vera",
+      "Aloe Vera"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/6431/": {
+    "Baldes": [
+      "Bucket",
+      "Cubo"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/6498/": {
+    "Jejellopys": [
+      "Jejellopy",
+      "Jejellopy"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/691/": {
+    "pergaminhos": [
+      "scrolls",
+      "pergaminos"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/7054/": {
+    "Brigans": [
+      "Brigan",
+      "Brigan"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/725/": {
+    "Perídoto": [
+      "Sardonyx",
+      "Sardónice"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/7436/": {
+    "Frag. de Agonia": [
+      "Fragment of Agony",
+      "Fragmento de la agonía"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/9053/": {
+    "Golem": [
+      "Golem",
+      "Gólem"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/909/": {
+    "jellopys": [
+      "Jellopy",
+      "Jellopy"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/9170/": {
+    "Angelgolt": [
+      "Angelgolt",
+      "Angelgolt"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/9187/": {
+    "Skeggiold": [
+      "Skeggiold",
+      "Skeggiold"
+    ]
+  },
+  "http://www.divine-pride.net/database/map/abbey01/": {
+    "abbey01": [
+      "abbey01",
+      "abbey01"
+    ]
+  },
+  "http://www.divine-pride.net/database/map/abbey02/": {
+    "abbey02": [
+      "abbey02",
+      "abbey02"
+    ]
+  },
+  "http://www.divine-pride.net/database/map/abbey03/": {
+    "abbey03": [
+      "abbey03",
+      "abbey03"
+    ]
+  },
+  "http://www.divine-pride.net/database/map/anthell02/": {
+    "anthell02": [
+      "anthell02",
+      "anthell02"
+    ]
+  },
+  "http://www.divine-pride.net/database/map/com_d02_i/": {
+    "Luanda": [
+      "Northern Cave Luanda",
+      "Ilusión de Luanda"
+    ]
+  },
+  "http://www.divine-pride.net/database/map/gld2_ald/": {
+    "gld2_ald": [
+      "gld2_ald",
+      "gld2_ald"
+    ]
+  },
+  "http://www.divine-pride.net/database/map/lhz_d_n2/": {
+    "Sanctum": [
+      "Space of Thoughts",
+      "Espacio de pensamientos"
+    ]
+  },
+  "http://www.divine-pride.net/database/map/rockmi1/": {
+    "rockmi1": [
+      "rockmi1",
+      "rockmi1"
+    ]
+  },
+  "http://www.divine-pride.net/database/monster/1002/": {
+    "Porings": [
+      "Poring",
+      "Poring"
+    ]
+  },
+  "http://www.divine-pride.net/database/monster/1024/": {
+    "Rabo-de-Verme": [
+      "Worm Tail",
+      "Cola de Gusano"
+    ]
+  },
+  "http://www.divine-pride.net/database/monster/1095/": {
+    "Andres": [
+      "Andre",
+      "Andre"
+    ]
+  },
+  "http://www.divine-pride.net/database/monster/1100/": {
+    "Argos": [
+      "Argos",
+      "Argos"
+    ]
+  },
+  "http://www.divine-pride.net/database/monster/1101/": {
+    "Bafomé Jr": [
+      "Baphomet Jr.",
+      "Baphomet Jr."
+    ]
+  },
+  "http://www.divine-pride.net/database/monster/1105/": {
+    "Deniros": [
+      "Deniro",
+      "Deniro"
+    ]
+  },
+  "http://www.divine-pride.net/database/monster/1111/": {
+    "Drainliares": [
+      "Drainliar",
+      "Drainliar"
+    ]
+  },
+  "http://www.divine-pride.net/database/monster/1119/": {
+    "Frilldoras": [
+      "Frilldora",
+      "Frilldora"
+    ]
+  },
+  "http://www.divine-pride.net/database/monster/1121/": {
+    "Giearths": [
+      "Giearth",
+      "Giearth"
+    ]
+  },
+  "http://www.divine-pride.net/database/monster/1122/": {
+    "Goblin Adaga": [
+      "Knife Goblin",
+      "Duende con Cuchillo"
+    ]
+  },
+  "http://www.divine-pride.net/database/monster/1125/": {
+    "Goblin Martelo": [
+      "Hammer Goblin",
+      "Duende con Martillo"
+    ]
+  },
+  "http://www.divine-pride.net/database/monster/1129/": {
+    "Horongs": [
+      "Horong",
+      "Horong"
+    ]
+  },
+  "http://www.divine-pride.net/database/monster/1134/": {
+    "Kobold Martelo": [
+      "Hammer Kobold",
+      "Kobold (Martillo)"
+    ]
+  },
+  "http://www.divine-pride.net/database/monster/1144/": {
+    "Marses": [
+      "Marse",
+      "Marse"
+    ]
+  },
+  "http://www.divine-pride.net/database/monster/1160/": {
+    "Pieres": [
+      "Piere",
+      "Piere"
+    ]
+  },
+  "http://www.divine-pride.net/database/monster/1163/": {
+    "Raydrics": [
+      "Raydric",
+      "Raydric"
+    ]
+  },
+  "http://www.divine-pride.net/database/monster/1201/": {
+    "Rybios": [
+      "Rybio",
+      "Rybio"
+    ]
+  },
+  "http://www.divine-pride.net/database/monster/1215/": {
+    "Talo-de-verme": [
+      "Stem Worm",
+      "Gusano de Tallo"
+    ]
+  },
+  "http://www.divine-pride.net/database/monster/1275/": {
+    "Alices": [
+      "Alice",
+      "Alice"
+    ]
+  },
+  "http://www.divine-pride.net/database/monster/1301/": {
+    "Am Muts": [
+      "Am Mut",
+      "Am Mut"
+    ]
+  },
+  "http://www.divine-pride.net/database/monster/1309/": {
+    "Gajomarts": [
+      "Gajomart",
+      "Gajomart"
+    ]
+  },
+  "http://www.divine-pride.net/database/monster/1311/": {
+    "Gullinbrustis": [
+      "Gullinbursti",
+      "Gullinbursti"
+    ]
+  },
+  "http://www.divine-pride.net/database/monster/1423/": {
+    "Astaroth I": [
+      "Astaroth I",
+      "Astaroth I"
+    ]
+  },
+  "http://www.divine-pride.net/database/monster/1564/": {
+    "Paimon": [
+      "Paimon",
+      "Paimon"
+    ]
+  },
+  "http://www.divine-pride.net/database/monster/1584/": {
+    "Tamruam": [
+      "Tamruan",
+      "Tamruan"
+    ]
+  },
+  "http://www.divine-pride.net/database/monster/1592/": {
+    "Brutamontes": [
+      "Brutamontes",
+      "Brutamontes"
+    ]
+  },
+  "http://www.divine-pride.net/database/monster/1612/": {
+    "Yao Juns": [
+      "Yao Jun",
+      "Yao Jun"
+    ]
+  },
+  "http://www.divine-pride.net/database/monster/1714/": {
+    "Ferus Escarlate": [
+      "Red Ferus",
+      "Ferus rojo"
+    ],
+    "Ferus Escarlates": [
+      "Red Ferus",
+      "Ferus rojo"
+    ]
+  },
+  "http://www.divine-pride.net/database/monster/1735/": {
+    "Alicels": [
+      "Alicel",
+      "Alicel"
+    ]
+  },
+  "http://www.divine-pride.net/database/monster/1754/": {
+    "Skeggiold Marrom": [
+      "Brown Skeggiold",
+      "Skeggiold marrón"
+    ]
+  },
+  "http://www.divine-pride.net/database/monster/1796/": {
+    "Aunoes": [
+      "Aunoe",
+      "Aunoe"
+    ]
+  },
+  "http://www.divine-pride.net/database/monster/20073/": {
+    "Siroma Natalino": [
+      "Christmas Siroma",
+      "Siroma navideño"
+    ]
+  },
+  "http://www.divine-pride.net/database/monster/2031/": {
+    "Dandelion": [
+      "Dandelion",
+      "Diente de León"
+    ]
+  },
+  "http://www.divine-pride.net/database/monster/20388/": {
+    "Khalitzburgs": [
+      "Khalitzburg",
+      "Khalitzburg"
+    ]
+  },
+  "http://www.divine-pride.net/database/monster/20522/": {
+    "Agnes": [
+      "Chaotic Anes",
+      "Anes Caótica"
+    ]
+  },
+  "http://www.divine-pride.net/database/monster/20523/": {
+    "Silvano": [
+      "Chaotic Silvano",
+      "Silvano Caótico"
+    ]
+  },
+  "http://www.divine-pride.net/database/monster/20524/": {
+    "Cecília": [
+      "Chaotic Cecilia",
+      "Cecilia Caótica"
+    ]
+  },
+  "http://www.divine-pride.net/database/monster/20641/": {
+    "Ômega": [
+      "Broken Omega Cleaner",
+      "Omega Rota"
+    ]
+  },
+  "http://www.divine-pride.net/database/monster/20665/": {
+    "Verporta": [
+      "Verporta",
+      "Verporta"
+    ]
+  },
+  "http://www.divine-pride.net/database/monster/20666/": {
+    "Verporte": [
+      "Verporte",
+      "Verporte"
+    ]
+  },
+  "http://www.divine-pride.net/database/monster/2071/": {
+    "Mula-Sem-Cabeça": [
+      "Headless Mule",
+      "Mula sin Cabeza"
+    ]
+  },
+  "http://www.divine-pride.net/database/monster/20859/": {
+    "Valentão": [
+      "Bully",
+      "Matón"
+    ]
+  },
+  "http://www.divine-pride.net/database/monster/2132/": {
+    "Aracnídeo": [
+      "Pom Spider",
+      "Araña Pom"
+    ]
+  },
+  "http://www.divine-pride.net/database/monster/2134/": {
+    "Chapim": [
+      "Chapim",
+      "Chapim"
+    ]
+  },
+  "http://www.divine-pride.net/database/monster/2137/": {
+    "Remi": [
+      "Remi",
+      "Remi"
+    ]
+  },
+  "http://www.divine-pride.net/database/monster/21446/": {
+    "Seo": [
+      "Teacher Seo",
+      "Señor Seo"
+    ]
+  },
+  "http://www.divine-pride.net/database/monster/2314/": {
+    "Tiyanaks": [
+      "Tiyanak",
+      "Tiyanak"
+    ]
+  },
+  "http://www.divine-pride.net/database/monster/2332/": {
+    "Buwayas": [
+      "Buwaya",
+      "Buwaya"
+    ]
+  },
+  "http://www.divine-pride.net/database/monster/2542/": {
+    "Lorde Irine": [
+      "Lord Irine",
+      "Lord Irine"
+    ]
+  },
+  "http://www.divine-pride.net/database/monster/2562/": {
+    "Atria": [
+      "Atria",
+      "Atria"
+    ]
+  },
+  "http://www.divine-pride.net/database/monster/2565/": {
+    "Alfonso": [
+      "Alfonso",
+      "Alfonso"
+    ]
+  },
+  "http://www.divine-pride.net/database/monster/2566/": {
+    "Alfonsos Jr.": [
+      "Alfonso Jr.",
+      "Alfonso Jr."
+    ]
+  },
+  "http://www.divine-pride.net/database/monster/3028/": {
+    "Sonias": [
+      "Sonia",
+      "Sonia"
+    ]
+  },
+  "http://www.divine-pride.net/database/monster/3190/": {
+    "Sara Irine": [
+      "Sarah Irine",
+      "Sarah Irine"
+    ],
+    "Sarah Irine": [
+      "Sarah Irine",
+      "Sarah Irine"
+    ]
+  },
+  "http://www.divine-pride.net/database/monster/3621/": {
+    "Fofinho": [
+      "Cutie",
+      "Fofinho"
+    ]
+  },
+  "http://www.divine-pride.net/database/monster/3817/": {
+    "Melorings": [
+      "Meloring",
+      "Meloring"
+    ]
+  },
+  "http://www.divine-pride.net/database/monster/3826/": {
+    "YSF01": [
+      "YSF01",
+      "YSF01"
+    ]
+  },
+  "http://www.divine-pride.net/database/monster/3881/": {
+    "Melancia": [
+      "Watermelon",
+      "Sandía"
+    ]
+  },
+  "http://www.divine-pride.net/database/monster/3911/": {
+    "Gibbet": [
+      "Gibbet",
+      "Gibbet"
+    ]
+  },
+  "http://www.divine-pride.net/database/monster/601/": {
+    "Lorde Irine": [
+      "Lord Irine",
+      "Lord Irine"
+    ]
+  },
+  "http://x1225x.web.fc2.com/cat_aa.htm": {
+    "x1225x": [
+      "x1225x",
+      "x1225x"
+    ]
+  },
+  "https://costume.irowiki.org/": {
+    "iROWiki": [
+      "iRO Wiki",
+      "iRO Wiki"
+    ]
+  },
+  "https://www.divine-pride.net/database/search?q=Sino+Prateado": {
+    "Sino de Mordomo": [
+      "Butler's Bell",
+      "Campana de mayordomo"
+    ]
+  }
+}

@@ -8,7 +8,7 @@ import { ArticleNavigation } from "@/components/article-navigation";
 import { WikiHeading } from "@/components/wiki-heading";
 import { getPresentation } from "@/lib/article-presentation";
 import { SourceLink, WikiShell } from "@/components/wiki-shell";
-import { articleLanguages, articlePath, articleSegment, entries, entryPath, getEntry, getEntryBySegment, getPublishedArticles, getReference, getTitle, getTranslation, historyUrl, home, license, revisionUrl } from "@/lib/catalog";
+import { articleLanguages, articlePath, articleSegment, entries, entryPath, getEntry, getEntryBySegment, getPublishedArticles, getReference, getTitle, getTranslation, historyUrl, home, license, previousArticleSegments, revisionUrl } from "@/lib/catalog";
 import { copy, isLocale, readingLocales } from "@/lib/locales";
 import { getInfoboxes, getNewerRevision, getRevisionDate, revisionsCheckedAt } from "@/lib/article-revisions";
 import { headingSlug } from "@/lib/heading-slug";
@@ -19,8 +19,10 @@ export const dynamic = "force-static";
 
 export function generateStaticParams() {
   const aliases = entries.filter(entry => entry.redirect && entry.target);
-  return readingLocales.flatMap(locale => [...getPublishedArticles(locale), ...aliases]
-    .map(({ id }) => ({ locale, slug: articleSegment(id) })));
+  return readingLocales.flatMap(locale => {
+    const published = [...getPublishedArticles(locale), ...aliases].map(({ id }) => articleSegment(id));
+    return [...published, ...previousArticleSegments].map(slug => ({ locale, slug }));
+  });
 }
 
 async function resolveArticle({ params }: Props) {

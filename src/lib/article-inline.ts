@@ -11,15 +11,20 @@ const itemLink = [
   /^https?:\/\/ro\.gnjoy(?:americas|latam)\.com\/(?:(?:en|es|pt)\/)?intro\/database\/(?:armor|weapon|consumable|card|etc|costume)\/detail\/([1-9]\d*)(?:[/?#]|$)/i,
 ];
 
-// bROWiki uses these items as references for entire weapon families.
-const weaponFamilyLabels: Record<string, readonly string[]> = {
+// Some labels describe a family, a pet or a monster and link to an example item.
+const exampleItemLabels: Record<string, readonly string[]> = {
+  691: ["scrolls", "pergaminos"],
+  1002: ["Porings"],
+  9053: ["Golem", "Gólem"],
+  9170: ["Angelgolt"],
+  9187: ["Skeggiold"],
   23806: ["Ancestral Weapons", "Armas Ancestrales"],
   100742: ["Awakened Weapons", "Armas Primordiales"],
   510041: ["Awakened Weapons", "Armas Primordiales"],
 };
 
-export function isWeaponFamilyLink(item: string, label: string) {
-  return weaponFamilyLabels[item]?.includes(label.trim()) ?? false;
+export function isExampleItemLink(item: string, label: string) {
+  return exampleItemLabels[item]?.includes(label.trim()) ?? false;
 }
 
 export function linkedItemId(href: unknown) {
@@ -140,7 +145,7 @@ function repairInline(root: Root) {
 
       if (anchor && inCell && /\p{L}/u.test(value)) {
         const id = linkedItemId(anchor.properties.href);
-        if (id && !isWeaponFamilyLink(id, value) && icons.has(Number(id)) && precedingIcon !== id && !rowIcons?.has(id)
+        if (id && !isExampleItemLink(id, value) && icons.has(Number(id)) && precedingIcon !== id && !rowIcons?.has(id)
             && elements(anchor).every(child => child.tagName !== "img")) {
           anchor.children.unshift({
             type: "element", tagName: "img", children: [],
