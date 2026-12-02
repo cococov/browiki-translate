@@ -46,6 +46,7 @@ function iconId(src?: string) {
 
 export function decorateArticle(tree: Root, presentation?: Presentation) {
   const tints = new Map(presentation?.tints);
+  const inks = new Map(presentation?.inks);
   const coordinates = new Map(presentation?.coordinates);
   let rowCell = 0;
   let spanOffset = 0;
@@ -62,6 +63,8 @@ export function decorateArticle(tree: Root, presentation?: Presentation) {
         }
       }
       if (node.tagName === "span") {
+        const ink = inks.get(spanOffset);
+        if (ink) node.properties.dataWikiInk = ink;
         const coordinate = coordinates.get(spanOffset++);
         if (coordinate) {
           const parts = elements(node);

@@ -1,0 +1,141 @@
+"""Review localized text against the matching Portuguese revision and export changed editions."""
+import argparse
+import json
+import re
+import tomllib
+from pathlib import Path
+
+from lxml import html
+
+from audit_translations import protected_attrs
+from review_latam_names import edition_fields, read
+from translate_articles import LANGUAGES, PROJECT, SKIP_TEXT, normalize, prepare, preserve_space
+
+INLINE = {"a", "b", "strong", "em", "i", "span", "u", "small", "code", "font", "big"}
+PETS = re.compile(r"\bmascot(?:tes?|es?|ts?|s)?\b", re.I)
+with (PROJECT / "data/stat-terminology.toml").open("rb") as stream:
+    stat_labels = tomllib.load(stream)["labels"]
+EN_STATS = {key: en for key, (en, _) in stat_labels.items()
+            if key != en and (key.isupper() or key == "C.Mais")}
+EN_STATS["T.CRÍT"] = EN_STATS["T.CRIT"]
+STAT = re.compile(r"(?<![\w.])(" + "|".join(map(re.escape, EN_STATS)) + r")(?!\w)")
+
+
+def correct(source, current, locale, phrases):
+    label = phrases.get(normalize(source))
+    if label:
+        return preserve_space(source, label[LANGUAGES.index(locale)])
+    if match := re.fullmatch(r"Nv\.\s*(\d+)", source.strip(), re.I):
+        return preserve_space(source, ("Lv. " if locale == "en" else "Nv. ") + match[1])
+    if match := re.fullmatch(r"(Caçar|Derrote) (\d+)", source.strip()):
+        return preserve_space(source, ("Defeat " if locale == "en" else "Derrota a ") + match[2])
+    if match := re.fullmatch(r":\s*(\d[.,\d]*z)", source.strip()):
+        amount = match[1].replace(".", "," if locale == "en" else ".")
+        return preserve_space(source, ": " + amount)
+    if locale == "es":
+        return re.sub(r"autoconstruc+ión", lambda m: "Autoconjuración" if m[0][0].isupper() else "autoconjuración", current, flags=re.I)
+    result = PETS.sub(lambda m: ("Pet" if m[0][0].isupper() else "pet") + ("s" if m[0].lower().endswith("s") else ""), current)
+    result = re.sub(r"\bself-(?:construction|conjuration)\b", lambda m: "Autocast" if m[0][0].isupper() else "autocast", result, flags=re.I)
+    for ending, replacement in (("conjured", "autocast"), ("conjurate", "autocast"), ("conjuring", "autocasting")):
+        result = re.sub(r"\bself-" + ending + r"\b", lambda m: replacement.capitalize() if m[0][0].isupper() else replacement,
+                        result, flags=re.I)
+    return STAT.sub(lambda m: m[0] if m[0] == "FOR" else EN_STATS[m[0]], result)
+
+
+FORMULA_TERMS = {
+    "Nv. de base": ("Base Level", "nivel base"), "Nv. base": ("Base Level", "nivel base"),
+    "Nv. de classe": ("Job Level", "nivel de clase"), "Dano base": ("Base damage", "Daño base"),
+    "Dano": ("Damage", "Daño"), "Fator": ("Factor", "Factor"),
+}
+FORMULA_WORD = re.compile(r"(?<!\w)(" + "|".join(map(re.escape, FORMULA_TERMS)) + r")(?!\w)")
+
+
+def formula_text(source, current, locale):
+    # Limit substitutions to arithmetic. Other code spans contain commands, IDs or player input.
+    if not re.search(r"[×÷=]", source):
+        return current
+    target = FORMULA_WORD.sub(lambda m: FORMULA_TERMS[m[0]][LANGUAGES.index(locale)], current)
+    return STAT.sub(lambda m: EN_STATS[m[0]], target) if locale == "en" else target
+
+
+def repair_tail(source, target, node):
+    # Translation fragments beside inline markup can lose their leading delimiter.
+    match = re.match(r'^([\]\)"][,.:;]?|[,;:.])\s+', source)
+    if match and re.match(r"^[^\W_]", target) and not node.text_content().rstrip().endswith(match[1]):
+        delimiter = match[1]
+        if delimiter.startswith('"'):
+            previous = node.getprevious()
+            lead = (previous.tail if previous is not None else node.getparent().text) or ""
+            # Match a translated opening quote if it survived in the preceding fragment.
+            closing = next((close for opening, close in (("«", "»"), ("“", "”"), ('"', '"'), ("”", "”"))
+                            if lead.rstrip().endswith(opening)), "")
+            delimiter = closing + delimiter[1:]
+        first = target.split(maxsplit=1)[0]
+        if match[1] != "." and first in {"It", "The", "You", "But", "This", "El", "La", "Se", "Es", "Si", "De"}:
+            target = target[:1].lower() + target[1:]
+        return delimiter + " " + target
+    if source.startswith(" ") and target[:1].isalnum():
+        return " " + target
+    return target
+
+
+def main():
+    cli = argparse.ArgumentParser(description=__doc__)
+    cli.add_argument("source", type=Path)
+    cli.add_argument("output", type=Path)
+    args = cli.parse_args()
+    with (PROJECT / "data/article-language.toml").open("rb") as stream:
+        phrases = tomllib.load(stream)
+    changed = 0
+    for entry in read(PROJECT / "data/translations.json"):
+        if not entry.get("automatic") or not entry.get("htmlFile"):
+            continue
+        page, locale = entry["id"], entry["locale"]
+        source = read(args.source / f"{page}.json")
+        if source["sourceRevision"] != entry["sourceRevision"]:
+            raise ValueError(f"Revision mismatch for {page}")
+        labels = phrases["shared"] | phrases.get(str(page), {})
+        original = html.fromstring(html.tostring(prepare(source), encoding="unicode"))
+        body = (PROJECT / "data/article-bodies" / entry["htmlFile"]).read_text()
+        translated = html.fromstring(body)
+        before = [normalize(n.text_content()) for n in translated.iter("p")]
+        dirty = False
+        for old, new in zip(original.iter(), translated.iter(), strict=True):
+            if old.tag != new.tag or protected_attrs(old) != protected_attrs(new):
+                raise ValueError(f"Structure mismatch in {locale}/{page}")
+            for attr, src, current in edition_fields(old, new):
+                if not src or not current or not src.strip():
+                    continue
+                if attr == "text" and old.tag in SKIP_TEXT and normalize(src) not in labels:
+                    target = formula_text(src, current, locale) if old.tag == "code" else current
+                else:
+                    target = correct(src, current, locale, labels)
+                if attr == "tail" and old.tag in INLINE and normalize(src) not in labels:
+                    target = repair_tail(src, target, new)
+                if current == target:
+                    continue
+                dirty = True
+                if attr == "alt":
+                    new.set(attr, target)
+                else:
+                    setattr(new, attr, target)
+        title = correct(source["title"], entry["title"], locale, labels)
+        description = correct("", entry["description"], locale, {})
+        for previous, node in zip(before, translated.iter("p"), strict=True):
+            if previous and (previous == entry["description"] or
+                             (entry["description"].endswith("…") and previous.startswith(entry["description"][:-1]))):
+                paragraph = normalize(node.text_content())
+                description = paragraph if len(paragraph) <= 180 else paragraph[:177].rsplit(" ", 1)[0] + "…"
+                break
+        if dirty or title != entry["title"] or description != entry["description"]:
+            edition = {k: v for k, v in entry.items() if k != "htmlFile"}
+            edition.update(title=title, description=description, html=html.tostring(translated, encoding="unicode"))
+            directory = args.output / locale
+            directory.mkdir(parents=True, exist_ok=True)
+            (directory / f"{page}.json").write_text(json.dumps(edition, ensure_ascii=False) + "\n")
+            changed += 1
+    print(f"{changed} changed editions")
+
+
+if __name__ == "__main__":
+    main()

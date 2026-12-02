@@ -40,6 +40,7 @@ test("all locales use the English title in article paths and retain numeric look
     assert.equal(articlePath(locale, 10939), `/${locale}/wiki/reform`);
   }
   assert.equal(getTitle(getEntry(10939)!, "en"), "Reform");
+  assert.equal(getEntryBySegment("talented"), getEntry(10275));
   assert.equal(getEntryBySegment("reform"), getEntryBySegment("10939"));
   assert.equal(getEntryBySegment("the-real-clans"), getEntryBySegment("royal-clans"));
   assert.equal(getEntryBySegment("royal-clans"), getEntry(6752));
@@ -87,6 +88,6 @@ test("resolved equipment aliases lead to the relevant localized article section"
   assert.equal(entryPath("en", getEntry(1820)!), "/en/wiki/stats#Velocidade_de_Ataque");
   assert.equal(entryPath("es", getEntry(6378)!), "/es/wiki/items#Equipamentos");
   assert.equal(entryPath("en", getEntry(7748)!), "/en/wiki/mortal-wound#Ferimento_Cr%C3%ADtico");
-  assert.equal(entryPath("es", getEntry(10745)!), "/es/wiki/talented#Est%C3%A2mina");
+  assert.equal(entryPath("es", getEntry(10745)!), "/es/wiki/talents#Est%C3%A2mina");
   assert.equal(entryPath("en", getEntry(96)!, "Terceira_Edição"), "/en/wiki/war-of-emperium#Guerra_do_Emperium%3A_Terceira_Edi%C3%A7%C3%A3o");
 });

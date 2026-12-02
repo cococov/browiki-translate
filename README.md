@@ -47,6 +47,8 @@ Para revisar las fichas de habilidades y sus menciones enlazadas en otras págin
 
 Para revisar los términos de atributos y los bonos numéricos, ejecuta `python scripts/review_latam_names.py .cache/browiki-source .cache/latam-stats --stats` e importa las ediciones generadas. Los rótulos de ROLA Tools se guardan en `data/stat-terminology.toml`, y los modificadores se conservan como aparecen en el original.
 
+Para repetir la revisión bilingüe de términos, títulos y puntuación entre etiquetas, ejecuta `python scripts/review_article_language.py .cache/browiki-source .cache/article-language` sobre las revisiones publicadas. Importa las ediciones generadas con `pnpm content:import .cache/article-language`. Las correcciones por fragmento de origen se mantienen en `data/article-language.toml`. El catálogo de presentación conserva también los colores de énfasis del texto para los temas claro y oscuro.
+
 ### Fichas y revisiones del original
 
 El índice general está en `/es/index` y `/en/index`. El índice de cada ficha usa los encabezados del artículo. Los enlaces y las redirecciones de bROWiki conservan la sección de destino. Los recuadros se detectan en el HTML original de bROWiki. Para regenerar el índice de recuadros y los nombres por ID, guarda las tablas del cliente LATAM en un directorio con los archivos `en.json` y `es.json`, y ejecuta `python scripts/sync-article-data.py .cache/browiki-source .cache/client-items`. Los [datos del cliente exportados por ragassets](https://github.com/adsonpleal/ragassets) ofrecen ambas tablas. Las fichas consultan solo el catálogo local al mostrar los nombres.

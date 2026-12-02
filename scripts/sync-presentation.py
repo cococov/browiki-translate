@@ -36,6 +36,14 @@ COLOR_NAMES = {
 }
 NAMED_TINTS = {name: tone for tone, names in COLOR_NAMES.items() for name in names.split()}
 NAV_LABELS = {
+    "Elementais": ("Elementals", "Elementales"), "Homunculus": ("Homunculus", "Homúnculos"),
+    "Norte": ("North", "Norte"), "Fauna": ("Fauna", "Fauna"), "Forja": ("Forging", "Forja"),
+    "Temporários": ("Temporary", "Temporales"),
+    "Jogador contra Jogador em Ragnarök Online": ("Player vs. Player in Ragnarök Online", "Jugador contra jugador en Ragnarök Online"),
+    "Bônus": ("Bonuses", "Bonos"), "Episódios": ("Episodes", "Episodios"),
+    "Ilha-Nação": ("Island Nation", "Nación insular"), "Selva": ("Jungle", "Selva"),
+    "Sistemas": ("Systems", "Sistemas"),
+    "Monstros em Ragnarök Online": ("Monsters in Ragnarök Online", "Monstruos en Ragnarök Online"),
     "Ragnarök Online": ("Ragnarök Online", "Ragnarök Online"),
     "Classes de Ragnarök Online": ("Ragnarök Online Jobs", "Clases de Ragnarök Online"),
     "Aprendiz": ("Novice", "Principiante"),
@@ -72,9 +80,12 @@ NAV_LABELS = {
     **{name: (name, name) for name in ["Cheol-ho", "Gwisul", "Hyunrok", "Rune-Midgard", "Schwartzwald", "Arunafeltz", "Maré"]},
 }
 
-def background(node):
-    match = BACKGROUND.search(node.get("style", ""))
-    raw = (match[1] if match else node.get("bgcolor", "")).lower()
+FOREGROUND = re.compile(r"(?:^|;)\s*color\s*:\s*([#\w]+)", re.IGNORECASE)
+
+def tone(raw, *, foreground=False):
+    raw = raw.lower()
+    if foreground and raw in {"darkorange", "orangered", "orange", "coral"}:
+        return "orange"
     if raw in NAMED_TINTS:
         return NAMED_TINTS[raw]
     raw = CSS_COLORS.get(raw, raw)
@@ -89,7 +100,14 @@ def background(node):
         if lightness > .9:
             return None
         return "slate"
+    if foreground and 12 <= hue * 360 < 42:
+        return "orange"
     return next((color for limit, color in [(18, "rose"), (69, "amber"), (160, "green"), (197, "teal"), (251, "blue"), (291, "violet"), (329, "pink")] if hue * 360 < limit), "rose")
+
+
+def background(node):
+    match = BACKGROUND.search(node.get("style", ""))
+    return tone(match[1] if match else node.get("bgcolor", ""))
 
 
 def wiki_destination(anchor, current):
@@ -170,6 +188,9 @@ def main():
             layout["sectionTables" if page_id == 10939 else "collapsedTables"] = collapsed
         if tones := [[i, tint] for i, node in enumerate(original.xpath(".//tr|.//th|.//td")) if (tint := background(node))]:
             layout["tints"] = tones
+        if inks := [[i, ink] for i, node in enumerate(original.iter("span"))
+                    if (match := FOREGROUND.search(node.get("style", ""))) and (ink := tone(match[1], foreground=True))]:
+            layout["inks"] = inks
         coordinates = []
         for i, node in enumerate(original.iter("span")):
             if "navi-copy" not in node.get("class", "").split():

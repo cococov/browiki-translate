@@ -1,3 +1,4 @@
+import previousPaths from "../../data/previous-article-paths.json" with { type: "json" };
 import snapshot from "../../data/catalog.json" with { type: "json" };
 import terminology from "../../data/terminology.json" with { type: "json" };
 import imported from "../../data/translations.json" with { type: "json" };
@@ -91,6 +92,7 @@ export function getTitle(entry: Entry, locale: Locale) {
 const segments = new Map<number, string>();
 // Previously published English titles.
 const bySegment = new Map<string, Entry>([
+  ...Object.entries(previousPaths).map(([path, id]): [string, Entry] => [path, byId.get(id)!]),
   ["the-real-clans", byId.get(6752)!],
   ["the-empire-war", byId.get(96)!],
   ["the-slot", byId.get(2619)!],
