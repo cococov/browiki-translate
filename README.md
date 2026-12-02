@@ -49,6 +49,9 @@ Para revisar los términos de atributos y los bonos numéricos, ejecuta `python 
 
 Para repetir la revisión bilingüe de términos, títulos y puntuación entre etiquetas, ejecuta `python scripts/review_article_language.py .cache/browiki-source .cache/article-language` sobre las revisiones publicadas. Importa las ediciones generadas con `pnpm content:import .cache/article-language`. Las correcciones por fragmento de origen se mantienen en `data/article-language.toml`. El catálogo de presentación conserva también los colores de énfasis del texto para los temas claro y oscuro.
 
+Para cotejar los nombres de objetos, monstruos y habilidades con el cliente LATAM, genera el manifiesto desde el repositorio de ROLA Tools con `node scripts/build-client-assets.mjs --grf /ruta/data.grf --system-dir /ruta/System --no-images --out-dir /tmp/rola-client`. Añade `--client-manifest /tmp/rola-client/manifest.json` al comando de revisión. Las excepciones que dependen tanto del destino de un enlace como de su etiqueta portuguesa se guardan en `data/reviewed-link-labels.json`.
+
+
 ### Fichas y revisiones del original
 
 El índice general está en `/es/index` y `/en/index`. El índice de cada ficha usa los encabezados del artículo. Los enlaces y las redirecciones de bROWiki conservan la sección de destino. Los recuadros se detectan en el HTML original de bROWiki. Para regenerar el índice de recuadros y los nombres por ID, guarda las tablas del cliente LATAM en un directorio con los archivos `en.json` y `es.json`, y ejecuta `python scripts/sync-article-data.py .cache/browiki-source .cache/client-items`. Los [datos del cliente exportados por ragassets](https://github.com/adsonpleal/ragassets) ofrecen ambas tablas. Las fichas consultan solo el catálogo local al mostrar los nombres.

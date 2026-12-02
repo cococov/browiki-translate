@@ -3,7 +3,7 @@ import itemNames from "../../data/item-names.json" with { type: "json" };
 import terminology from "../../data/terminology.json" with { type: "json" };
 import type { ReadingLocale } from "./locales.ts";
 
-import { decorateArticle, isWeaponFamilyLink, linkedItemId } from "./article-inline.ts";
+import { decorateArticle, isExampleItemLink, linkedItemId } from "./article-inline.ts";
 import { headingSlug } from "./heading-slug.ts";
 import type { Presentation } from "./article-presentation.ts";
 
@@ -401,7 +401,7 @@ function localizeItem(anchor: Element, locale: ReadingLocale, attackSpeed: boole
   const label = textNodes(anchor).filter(fragment => fragment.value.trim());
   if (label.length !== 1 || !/\p{L}/u.test(label[0].value)) return;
   const original = label[0].value;
-  if (isWeaponFamilyLink(item, original)) return;
+  if (isExampleItemLink(item, original)) return;
   const slot = original.trimEnd().match(/\s*\[[0-4]\]$/)?.[0];
   const leading = original.slice(0, original.length - original.trimStart().length);
   const trailing = original.slice(original.trimEnd().length);

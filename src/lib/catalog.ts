@@ -97,6 +97,8 @@ const bySegment = new Map<string, Entry>([
   ["the-empire-war", byId.get(96)!],
   ["the-slot", byId.get(2619)!],
 ]);
+export const previousArticleSegments = [...bySegment.keys()];
+
 // Canonical articles get first choice of slug. Redirects have no edition of their own.
 for (const entry of [...entries].sort((a, b) => Number(Boolean(a.redirect)) - Number(Boolean(b.redirect)) || a.id - b.id)) {
   const title = headingSlug(entry.redirect ? entry.title : getTitle(entry, "en"));

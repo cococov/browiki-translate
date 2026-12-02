@@ -7,9 +7,10 @@ from pathlib import Path
 
 from lxml import html
 
+from semantic_terms import BONUS, ClientNames, coordinate, experience, localized_fragment, reward_amount
 from audit_translations import protected_attrs
 from review_latam_names import edition_fields, read
-from translate_articles import LANGUAGES, PROJECT, SKIP_TEXT, normalize, prepare, preserve_space
+from translate_articles import LANGUAGES, PROJECT, SKIP_TEXT, knight_monster_href, normalize, prepare, preserve_space
 
 INLINE = {"a", "b", "strong", "em", "i", "span", "u", "small", "code", "font", "big"}
 PETS = re.compile(r"\bmascot(?:tes?|es?|ts?|s)?\b", re.I)
@@ -25,6 +26,9 @@ def correct(source, current, locale, phrases):
     label = phrases.get(normalize(source))
     if label:
         return preserve_space(source, label[LANGUAGES.index(locale)])
+    if match := BONUS.fullmatch(source.strip()):
+        names = stat_labels.get(match[1], (match[1], match[1]))
+        return preserve_space(source, names[LANGUAGES.index(locale)] + " " + match[2])
     if match := re.fullmatch(r"Nv\.\s*(\d+)", source.strip(), re.I):
         return preserve_space(source, ("Lv. " if locale == "en" else "Nv. ") + match[1])
     if match := re.fullmatch(r"(Caçar|Derrote) (\d+)", source.strip()):
@@ -83,9 +87,12 @@ def main():
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument("source", type=Path)
     cli.add_argument("output", type=Path)
+    cli.add_argument("--client-manifest", type=Path, help="Names from the ROLA Tools LATAM client asset export")
     args = cli.parse_args()
+    client = ClientNames(args.client_manifest) if args.client_manifest else None
     with (PROJECT / "data/article-language.toml").open("rb") as stream:
         phrases = tomllib.load(stream)
+    reviewed_links = read(PROJECT / "data/reviewed-link-labels.json")
     changed = 0
     for entry in read(PROJECT / "data/translations.json"):
         if not entry.get("automatic") or not entry.get("htmlFile"):
@@ -101,17 +108,39 @@ def main():
         before = [normalize(n.text_content()) for n in translated.iter("p")]
         dirty = False
         for old, new in zip(original.iter(), translated.iter(), strict=True):
+            if page == 2326 and new.tag == "a" and new.get("href"):
+                href = knight_monster_href(page, old.text, new.get("href"))
+                if href != new.get("href"):
+                    new.set("href", href)
+                    dirty = True
             if old.tag != new.tag or protected_attrs(old) != protected_attrs(new):
                 raise ValueError(f"Structure mismatch in {locale}/{page}")
+            exp = experience(old, locale)
+            anchor = old if old.tag == "a" else old.getparent()
+            linked_labels = reviewed_links.get(anchor.get("href"), {}) if anchor is not None and anchor.tag == "a" else {}
             for attr, src, current in edition_fields(old, new):
                 if not src or not current or not src.strip():
                     continue
                 if attr == "text" and old.tag in SKIP_TEXT and normalize(src) not in labels:
-                    target = formula_text(src, current, locale) if old.tag == "code" else current
+                    target = localized_fragment(src, formula_text(src, current, locale), locale) if old.tag == "code" else current
                 else:
-                    target = correct(src, current, locale, labels)
+                    target = localized_fragment(src, correct(src, current, locale, labels), locale)
                 if attr == "tail" and old.tag in INLINE and normalize(src) not in labels:
                     target = repair_tail(src, target, new)
+                if exp and attr in ("text", "tail"):
+                    target = exp[0 if attr == "text" else 1]
+                elif attr == "text" and coordinate(old):
+                    target = src
+                elif attr == "text" and old.tag in {"td", "th"} and not len(old) and normalize(src) == "Não":
+                    target = preserve_space(src, "No")
+                elif attr == "text" and not len(old) and (pair := linked_labels.get(normalize(src))):
+                    target = preserve_space(src, pair[LANGUAGES.index(locale)])
+                elif attr == "text" and client and (name := client.linked(old, src, locale)):
+                    target = name
+                elif attr in ("text", "tail"):
+                    anchor = old.getnext() if attr == "tail" else next(iter(old), None)
+                    if anchor is not None and anchor.get("href") in {"/wiki/114", "/wiki/1831", "/wiki/3073", "/wiki/3074"}:
+                        target = reward_amount(src, locale) or target
                 if current == target:
                     continue
                 dirty = True
