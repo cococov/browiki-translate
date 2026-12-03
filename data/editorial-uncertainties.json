@@ -1611,6 +1611,17 @@
     }
   },
   {
+    "page": 2570,
+    "revision": 39329,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:143": "The client lists enemy attacks among the ways to cancel this stance. bROWiki states that the stance prevents attacks and records a hit during activation as an exception."
+    }
+  },
+  {
     "page": 3075,
     "revision": 38552,
     "locales": [
@@ -2182,6 +2193,17 @@
     ],
     "notes": {
       "skill:3045": "bROWiki oldid=34179 gives ALL_LIGHTHALZEN_RECALL (3044) in the skill header. LATAM SkillInfoList maps the exact Portuguese page title to ALL_LIGHTHALZEN_RECALL (3045). The localized header uses that identity."
+    }
+  },
+  {
+    "page": 9395,
+    "revision": 50518,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:522": "The client describes shuriken and kunai damage. The source lists Throw Huuma Shuriken as a third affected skill. The wiki attributes the broader list to bROWiki."
     }
   },
   {
@@ -2884,6 +2906,17 @@
     }
   },
   {
+    "page": 10529,
+    "revision": 50838,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:5339": "The three regional descriptions and the source level table give durations of 90, 120, 150 and 180 seconds. The source sidebar gives 60 plus 10 seconds per level. The regional tooltip explicitly confirms Divest Shadow protection. The Portuguese page also describes breakage protection from skills and the exception when refining."
+    }
+  },
+  {
     "page": 10552,
     "revision": 46211,
     "locales": [
@@ -3069,6 +3102,17 @@
     ],
     "notes": {
       "skill:5421": "SOA_SOUL_GATHERING: both the original level table and the client specify cooldowns of 5, 4, 3, 2, 1 seconds. The sidebar formula is 6 minus skill level."
+    }
+  },
+  {
+    "page": 11900,
+    "revision": 51925,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "quest:18134": "The regional journal gives separate glacier and plains titles in entries 18134 and 18135. The local text describes the digging action without claiming an exact dialogue label."
     }
   }
 ]

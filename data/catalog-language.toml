@@ -3071,3 +3071,8 @@ description = ["Fire an arrow that gains damage and costs more SP on consecutive
 revision = 46047
 source = "Canalizar Energia"
 title = ["Increase AP", "Canalizar Energía"]
+
+["9353"]
+revision = 46687
+source = "Vocação Musical"
+description = ["Remove the Fatigue you receive after performing an ensemble. Normally it lasts 10 seconds and prevents you from using skills.", "Elimina la Fatiga que recibes al terminar un dueto. Normalmente dura 10 segundos y te impide usar habilidades."]

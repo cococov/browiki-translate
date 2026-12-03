@@ -459,6 +459,20 @@
 [2352]
 "O local estará marcado em seu mini-mapa. Utilize um santuário ou Magnus Exorcismus um pouco antes de chegar, então com o alt mande o assistente para dentro da sua magia enquanto lura o Pesadelo da Valquíria é uma boa tática." = ["The spot is marked on your minimap. Before you reach it, cast Sanctuary or Magnus Exorcismus. Use Alt to send your mercenary into the spell while you lure Pesadelo da Valquíria toward it.", "El lugar aparece marcado en el minimapa. Antes de llegar, lanza Santuario o Magnus Exorcismus. Usa Alt para enviar a tu mercenario al área del hechizo mientras atraes hacia ella a Pesadelo da Valquíria."]
 
+# bROWiki oldid=46365
+[2568]
+"Habilita a" = ["Lets you", "Permite"]
+"negociação" = ["trade", "comerciar"]
+"emoticons" = ["emotes", "emoticonos"]
+
+# bROWiki oldid=39329
+[2570]
+"Usar a habilidade novamente cancela o efeito." = ["Use the skill again to get up. The client also says an enemy attack can end the effect.", "Vuelve a usar la habilidad para levantarte. El cliente indica que un ataque enemigo también puede terminar el efecto."]
+"e pelo dreno de" = ["or the loss of", "o la pérdida de"]
+"do" = ["from", "causada por"]
+"Se receber um ataque no momento em que ativa a habilidade, ela será cancelada." = ["If you take a hit while activating the skill, the effect ends.", "Si recibes un golpe al activar la habilidad, pierdes el efecto."]
+"Deita no chão para evitar qualquer tipo de ataque, seja de" = ["Lie down and feign death to avoid attacks by", "Recuéstate y finge tu muerte para evitar ataques de"]
+
 # bROWiki oldid=44057
 [3017]
 "Itens relacionados:" = ["Related items:", "Objetos relacionados:"]
@@ -527,6 +541,25 @@
 [6361]
 ", aceite a missão da Historiadora Shepit" = [", accept the quest from Historian Shep", ", acepta la misión del Historiador Shep"]
 "No" = ["In the", "En la"]
+
+# bROWiki oldid=27803
+[6489]
+"O projeto barulhento de um cientista tem incomodado pessoas na vizinhança! Será que você é capaz de impedir esse experimento?" = ["A scientist’s noisy experiment is disturbing the neighborhood. Can you stop it?", "El ruidoso experimento de un científico está molestando a los vecinos. ¿Puedes detenerlo?"]
+"Gemas Aleatórias" = ["Random gemstones", "Gemas al azar"]
+"Encontre Meto" = ["Find Metto", "Busca a Metto"]
+"Fale com Weigon" = ["Speak with Wagan", "Habla con Wagan"]
+"Retorne a Meto." = ["Return to Metto.", "Vuelve con Metto."]
+"Interrompa o experimento de Stangle" = ["Interrupt Stangckle’s experiment", "Interrumpe el experimento de Stangckle"]
+"Interrompa o experimento de Kapto" = ["Interrupt Kato’s experiment", "Interrumpe el experimento de Kato"]
+"Dirija-se a Shisui" = ["Go to CiCi", "Ve con CiCi"]
+"Volte a Weigon para receber 10" = ["Return to Wagan to receive 10", "Vuelve con Wagan para recibir 10"]
+
+# bROWiki oldid=42404
+[6497]
+", fale com Kidd" = [", speak to Mr. Kidd", ", habla con el Sr. Kidd"]
+"Encontre Echinacea, a Líder do Grupo" = ["Meet Echinacea, listed as Pursuit Party Leader", "Reúnete con Echinacea, que figura como «Líder del Grupo de Búsqueda»"]
+", aproxime-se das coordenadas" = [", walk up to the coordinates below", ", acércate a las coordenadas indicadas"]
+". Seu personagem será levado para dentro de um Yai. Fale com Rayan Moore." = [". You will be taken inside a yai. Speak with Rayan Moore there.", ". Entrarás a un yai. Habla con Rayan Moore allí."]
 
 # bROWiki oldid=42637
 [6504]
@@ -1196,6 +1229,29 @@
 "atual" = ["remaining", "restantes"]
 "Bônus no dano" = ["Damage bonus", "Bonificación de daño"]
 
+# bROWiki oldid=27860
+[7642]
+"Tudo o que acontece no navio Conchiolina deve ser registrado em um relatório por um Arquivista." = ["An archivist records everything that happens aboard the Conchiolina.", "Un archivista registra todo lo que sucede a bordo del Conchiolina."]
+"O problema é que algumas histórias não estão batendo..." = ["Some of the accounts do not match.", "Algunos relatos no coinciden."]
+"Dentro do Conchiolina, aceite ajudar o Arquivista." = ["Agree to help the archivist aboard the Conchiolina.", "Acepta ayudar al archivista a bordo del Conchiolina."]
+"Procure o Capitão Gamberi." = ["Find Captain Gamberi.", "Busca al Capitán Gamberi."]
+"Retorne ao Arquivista, ele indicará um prédio chamado Clube dos Aventureiros." = ["Return to the archivist, who will point you toward the Adventurers’ Club.", "Vuelve con el archivista. Te indicará dónde está el Club de Aventureros."]
+"Dirija-se até uma casa em" = ["Visit the house in", "Dirígete a la casa en"]
+"e converse com o Chefe Peperocino" = ["and speak to Chief Peperoncino", "y habla con el Jefe Peperoncino"]
+"Volte a falar com o Arquivista." = ["Speak to the archivist again.", "Vuelve a hablar con el archivista."]
+"Encontre Mill Enair" = ["Find Mill Enair, listed as Grandma", "Busca a Mill Enair, que figura como «Abuela»"]
+"De volta ao Conchiolina, reporte a situação ao Arquivista." = ["Report what happened to the archivist aboard the Conchiolina.", "Informa al archivista de lo ocurrido a bordo del Conchiolina."]
+
+# bROWiki oldid=25260
+[7645]
+"Uma nova rota comercial se abriu entre" = ["A new trade route has opened between", "Se ha abierto una ruta comercial entre"]
+"! E é óbvio que os cozinheiros de todo o continente estão de olho nos novos ingredientes!" = [". Cooks throughout the continent are eager to try the new ingredients.", ". Los cocineros de todo el continente quieren probar los nuevos ingredientes."]
+", aceite ajudar Caris Kisito" = [", agree to help Caris Kisito, who appears as Suspicious Person", ", acepta ayudar a Caris Kisito, que figura como «Persona Sospechosa»"]
+", o" = [", the", ", el"]
+"teleportará você para" = ["teleports you to", "te teletransporta a"]
+"Retorne ao Caris Kisito com 100" = ["Return to Caris Kisito with 100", "Vuelve con Caris Kisito con 100 unidades de"]
+"Dirija-se ao Palácio de Prontera e aproxime-se da Chef Mestra" = ["Go to Prontera Palace and approach the Royal Head Chef", "Ve al palacio de Prontera y acércate al Jefe de Cocina"]
+
 # bROWiki oldid=50481
 [7697]
 "Abençoa um alvo com o poder de regenerar o" = ["Bless one target to restore its", "Bendice a un objetivo para que recupere"]
@@ -1248,6 +1304,57 @@
 "Puxão" = ["Global Death Grip", "Puxão"]
 "monstro" = ["monster", "monstruo"]
 
+# bROWiki oldid=44276
+[8166]
+"NPC_CHANGE (Vários)" = ["NPC_CHANGE (multiple skills)", "NPC_CHANGE (varias habilidades)"]
+"propriedade" = ["element", "elemento"]
+"elemental." = ["when it uses the skill.", "al usar la habilidad."]
+"O efeito é permanente ou até usar outra habilidade de mudança elemental." = ["The new element lasts until the monster uses an element-changing skill again.", "El nuevo elemento se mantiene hasta que el monstruo vuelva a usar una habilidad de cambio de elemento."]
+"A habilidade possui vários nomes, conforme a" = ["Each variant takes its name from the", "Cada variante recibe su nombre del"]
+"que usam" = ["that use it", "que la usan"]
+"Confira a lista" = ["See the list", "Ver la lista"]
+"Não há indicação gráfica do uso da" = ["There is no visual cue when the monster uses the", "El monstruo no muestra señales visuales al usar la"]
+"habilidade" = ["skill", "habilidad"]
+"ou mudança visual no" = ["or changes the appearance of the", "ni cambios en el aspecto del"]
+"O número elemental é alterado de maneira aleatória, se o monstro for" = ["The game chooses the new elemental level at random. If a monster starts at", "El juego elige al azar el nivel del nuevo elemento. Si el monstruo empieza como"]
+"4 e mudar para" = ["4 and changes to", "4 y cambia a"]
+", ele poderá ser" = [", it could become", ", podría quedar como"]
+"2, por exemplo." = ["2, for example.", "2, por ejemplo."]
+"NPC_CHANGEWATER" = ["NPC_CHANGEWATER", "NPC_CHANGEWATER"]
+"NPC_CHANGEGROUND" = ["NPC_CHANGEGROUND", "NPC_CHANGEGROUND"]
+"NPC_CHANGEFIRE" = ["NPC_CHANGEFIRE", "NPC_CHANGEFIRE"]
+"NPC_CHANGEWIND" = ["NPC_CHANGEWIND", "NPC_CHANGEWIND"]
+"NPC_CHANGEPOISON" = ["NPC_CHANGEPOISON", "NPC_CHANGEPOISON"]
+"NPC_CHANGEHOLY" = ["NPC_CHANGEHOLY", "NPC_CHANGEHOLY"]
+"NPC_CHANGEDARKNESS" = ["NPC_CHANGEDARKNESS", "NPC_CHANGEDARKNESS"]
+"NPC_CHANGETELEKINESIS" = ["NPC_CHANGETELEKINESIS", "NPC_CHANGETELEKINESIS"]
+"NPC_ATTRICHANGE" = ["NPC_ATTRICHANGE", "NPC_ATTRICHANGE"]
+"altera a" = ["changes its", "cambia su"]
+"ID:" = ["ID:", "ID:"]
+"Níveis:" = ["Levels:", "Niveles:"]
+"monstro." = ["monster.", "monstruo."]
+
+# bROWiki oldid=51610
+[8167]
+"NPC_BREATH (Vários)" = ["NPC_BREATH (multiple skills)", "NPC_BREATH (varias habilidades)"]
+"Níveis:" = ["Levels:", "Niveles:"]
+"Alcance:" = ["Range:", "Alcance:"]
+"Causa dano físico a distância em linha reta, na área de 3x14 células." = ["The monster deals ranged physical damage along a straight line, covering 3 × 14 cells.", "El monstruo inflige daño físico a distancia en línea recta, en un área de 3 × 14 celdas."]
+"do dano varia de acordo com a habilidade usada." = ["of the damage depends on the skill used.", "del daño depende de la habilidad que use el monstruo."]
+"que usam" = ["that use it", "que la usan"]
+"NPC_FIREBREATH" = ["NPC_FIREBREATH", "NPC_FIREBREATH"]
+"Confira a lista" = ["See the list", "Ver la lista"]
+"NPC ICEBREATH" = ["NPC_ICEBREATH", "NPC_ICEBREATH"]
+"NPC_THUNDERBREATH" = ["NPC_THUNDERBREATH", "NPC_THUNDERBREATH"]
+"NPC_ACIDBREATH" = ["NPC_ACIDBREATH", "NPC_ACIDBREATH"]
+"NPC_DARKNESSBREATH" = ["NPC_DARKNESSBREATH", "NPC_DARKNESSBREATH"]
+"Ignora" = ["Bypasses", "Ignora"]
+"Não exibe células vermelhas ao ser conjurada." = ["The cast gives no red warning cells.", "La conjuración no marca en rojo las celdas afectadas."]
+"Não confundir" = ["This family includes", "Esta familia incluye"]
+"com" = ["and distinguishes it from", "y se distingue de"]
+"NPC_DARKBREATH" = ["NPC_DARKBREATH", "NPC_DARKBREATH"]
+"ID:" = ["ID:", "ID:"]
+
 # bROWiki oldid=24203
 [8213]
 "monstro" = ["monster", "monstruo"]
@@ -1258,6 +1365,18 @@
 "monstro" = ["monster", "monstruo"]
 "não recebe nenhum dano de uma determinada" = ["takes no damage from attacks of a particular", "no recibe daño de los ataques de un determinado"]
 "propriedade" = ["element", "elemento"]
+
+# bROWiki oldid=41632
+[8382]
+"Realize o último pedido de Y.S.F.01 e entregue os pertences dos seus amigos aos respectivos familiares." = ["Fulfill Y.S.F.01’s last request by delivering his friends’ belongings to their families.", "Cumple la última petición de Y.S.F.01 y entrega las pertenencias de sus amigos a sus familiares."]
+"no modo história e ter recebido a" = ["in story mode and receiving the", "en modo historia y recibir la"]
+", você deverá entregar os itens aos seus respectivos" = [", deliver each belonging to the indicated", ", entrega cada pertenencia a los"]
+"Cada entrega garante 100.000 de" = ["Each hand-in grants 100,000", "Cada entrega te da 100.000 de"]
+"deverão ser entregues falando mais de uma vez com o Cavaleiro Windsor" = ["go to Knight Windsor. Speak to him more than once", "se entregan al Caballero Windsor. Habla con él más de una vez"]
+"deve ser entregue para a Irmã Magaleta" = ["goes to Sister Margaret", "se entrega a Margaret"]
+"deverão ser entregues para a Caçadora Sherine" = ["go to Hunter Sherine", "se entregan a la Cazadora Sherine"]
+"deve ser entregue para Marovitz Guile" = ["goes to Guile Marovitz", "se entrega a Guile Marovitz"]
+"deve ser entregue para o Ferreiro" = ["goes to Blacksmith Cleaver", "se entrega al Herrero Cleaver"]
 
 # bROWiki oldid=47205
 [8558]
@@ -1611,10 +1730,42 @@
 "detecta:" = ["detect opponents hidden by these skills.", "detectar a los enemigos ocultos con estas habilidades."]
 "Consumíveis relacionados:" = ["Related consumables:", "Consumibles relacionados:"]
 
+# bROWiki oldid=46687
+[9353]
+"Pelo seu talento na arte, o início de um dueto não será tão puxado para você." = ["Recover immediately after performing an ensemble.", "Recupérate de inmediato después de un dueto."]
+"Remove o efeito de Cansaço do usuário." = ["Removes the Fatigue status from you.", "Elimina tu estado de Fatiga."]
+"Cansaço" = ["Fatigue", "Fatiga"]
+"Dura 10 segundos." = ["Lasts 10 seconds.", "Dura 10 segundos."]
+"Recebe essa condição logo após ativar um dueto." = ["Fatigue begins immediately after you perform an ensemble.", "La fatiga empieza en cuanto activas un dueto."]
+"Enquanto estiver ativa, o usuário terá os seguintes efeitos:" = ["While you are fatigued:", "Mientras estás bajo el efecto de Fatiga:"]
+"Não pode usar" = ["You cannot use", "No puedes usar"]
+"habilidades" = ["skills", "habilidades"]
+"Velocidade de movimento -30%." = ["Movement speed −30%.", "Velocidad de movimiento −30 %."]
+"Não pode ser removida por" = ["Fatigue cannot be removed by", "La fatiga no se puede eliminar con"]
+", mas é cancelada ao morrer." = [", but it ends on death.", ", pero termina al morir."]
+"Nova versão da antiga habilidade" = ["bROWiki records an earlier version under the name", "bROWiki registra una versión anterior con el nombre"]
+"Grito de Liberdade" = ["Grito de Liberdade", "Grito de Liberdade"]
+
 # bROWiki oldid=47503
 [9356]
 ", há um Aviso para iniciar a missão de caçada dos" = [", read the notice to start the quest to hunt", ", lee el aviso para iniciar la misión de caza de"]
 "Roborings" = ["Roborings", "Roborings"]
+
+# bROWiki oldid=50518
+[9395]
+"Melhora suas práticas de arremesso com lâminas." = ["Practice throwing blades to deal more damage with shuriken and kunai.", "Practica el lanzamiento de hojas para infligir más daño con shuriken y kunai."]
+"de perícia das seguintes habilidades:" = ["bonus for throwing skills. bROWiki lists these skills among those affected:", "adicional al lanzar armas. bROWiki incluye estas habilidades entre las afectadas:"]
+
+# bROWiki oldid=38840
+[9409]
+"Livros Fantásticos são pequenas histórias, na maiora das vezes em formato de" = ["The Fantastic Books contain short stories, usually presented as an", "Los Libros Fantásticos contienen relatos breves, por lo general en forma de"]
+"instância" = ["instance", "instancia"]
+", onde os jogadores poderão conhecer personagens principais de" = [", where you can meet key characters from", ", en los que puedes conocer a personajes importantes de"]
+"Os livros usam um método mágico de" = ["The books use a kind of magic called", "Los libros usan una magia llamada"]
+"iagem" = ["irtual", "iaje"]
+"ealista (VR) e por isso, o usuário consegue entrar na história contida no livro." = ["eality (VR), which lets you step inside each story.", "ealista (VR) que te permite entrar en la historia de cada libro."]
+"Há recompensas especiais para quem lê livros diariamente:" = ["Read the books daily to earn these rewards:", "Lee los libros a diario para obtener estas recompensas:"]
+"Os Livros Fantásticos ficam na Biblioteca oeste de" = ["Find the Fantastic Books in the library on the west side of", "Encuentra los Libros Fantásticos en la biblioteca del oeste de"]
 
 # bROWiki oldid=35608
 [9427]
@@ -1703,6 +1854,37 @@
 # bROWiki oldid=41614
 [9978]
 "Ajude um grupo de Pescadores a descobrir o paradeiro do seu amigo. Tudo começa a ficar mais estranho quando uma Vara de Pesca surge no meio do mar de Izlude." = ["Help a group of fishers find their missing friend. Things take a strange turn when a fishing rod appears in the sea off Izlude.", "Ayuda a un grupo de pescadores a encontrar a un amigo desaparecido. Todo se vuelve más extraño cuando aparece una caña de pescar en el mar de Izlude."]
+
+# bROWiki oldid=43599
+[9984]
+"Encontre Kacteron" = ["Find Cacteron", "Busca a Cacteron"]
+"e colete 5" = ["and collect 5 units of", "y recoge 5 unidades de"]
+"Coiotes" = ["Coyotes", "Coyotes"]
+"Para conseguir os" = ["To obtain", "Para obtener"]
+", fale com os seguintes" = [", interact with the following", ", interactúa con los siguientes"]
+"Volte a falar com Kacteron" = ["Speak to Cacteron again", "Vuelve a hablar con Cacteron"]
+"Você receberá 2" = ["You receive 2", "Recibes 2"]
+"e sua recompensa em" = ["and your reward in", "y tu recompensa de"]
+"Agora você pode fazer a missão diária." = ["This unlocks the daily quest.", "Esto desbloquea la misión diaria."]
+"experiência" = ["experience", "experiencia"]
+
+# bROWiki oldid=43604
+[9985]
+"Aceite ajudar a Sra. McPhy" = ["Agree to help Mrs. McPhy", "Acepta ayudar a la Sra. McPhy"]
+"Clique no Buraco" = ["Click the Hole", "Haz clic en el Agujero"]
+"Volte a falar com a Sra. McPhy" = ["Speak with Mrs. McPhy again", "Vuelve a hablar con la Sra. McPhy"]
+"Você recebe 1" = ["You receive 1", "Recibes 1"]
+"e libera as missões diárias." = ["and unlock the daily quests.", "y desbloqueas las misiones diarias."]
+"Cavador de Buracos" = ["Baduki, That Won’t Do", "Baedugi, así no se puede"]
+"Clique nos Buracos até o diálogo indicar que encontrou algo." = ["Click the Holes until the dialogue says you found something.", "Haz clic en los Agujeros hasta que el diálogo indique que encontraste algo."]
+"Volte para a Mrs.McPhy." = ["Return to Mrs. McPhy.", "Vuelve con la Sra. McPhy."]
+"Vingando o Cachorro" = ["Revenge for Baduki", "Venganza por Baedugi"]
+"Eliminar 3" = ["Defeat 3", "Derrota a 3"]
+"Búfalo Pistoleiro" = ["Buffalo Bandit Duelists", "Bandidos búfalo duelistas"]
+"14.498" = ["14,498", "14.498"]
+"13.862" = ["13,862", "13.862"]
+"Búfalo Ladrão" = ["Bowie Buffalo Bandits", "Bandidos búfalo de Bowie"]
+"Búfalo Bandido" = ["Buffalo Bandit Sharpshooters", "Bandidos búfalo tiradores"]
 
 # bROWiki oldid=49012
 [10011]
@@ -2368,6 +2550,21 @@
 "de efeitos semelhantes." = ["with similar effects.", "con efectos similares."]
 "A habilidade também aparece na fórmula de dano de" = ["The skill level also affects the damage dealt by", "El nivel de esta habilidad también influye en el daño de"]
 
+# bROWiki oldid=50838
+[10529]
+"60 + (Nv. da hab. × 10) segundos" = ["60 + (30 × skill level) seconds", "60 + (30 × nivel de habilidad) segundos"]
+"Reveste todos os Equipamentos Sombrios do alvo selecionado." = ["Coat one target’s shadow equipment.", "Recubre el equipo sombrío de un objetivo."]
+"Impede que os equipamentos sombrios sejam removidos ou quebrados por" = ["The client specifies protection against Divest Shadow. bROWiki also lists protection against breakage caused by", "El cliente indica protección contra Descarte Sombrío. bROWiki también menciona protección contra roturas causadas por"]
+"habilidades" = ["skills", "habilidades"]
+"Sombrios mesmo se não estiverem equipados." = ["gains the coating even before it is equipped.", "sombrío recibe el recubrimiento aunque todavía no lo tengas equipado."]
+"O estado é cancelado se o personagem morrer." = ["The effect ends when the target dies.", "El efecto termina cuando el objetivo muere."]
+"Sombrios ainda podem ser quebrados em tentativas de" = ["can still break during", "sombrío aún se puede romper al intentar el"]
+"Usuário ou" = ["Yourself or one member of your", "Tú o un miembro de tu"]
+"Reveste os" = ["Your shadow", "Tu"]
+"Os" = ["Your shadow", "Tu"]
+"refinamento" = ["refinement", "refinamiento"]
+"Item" = ["Item", "Objeto"]
+
 # bROWiki oldid=46170
 [10539]
 "Arco ou Chicote ou Instrumento musical" = ["Bow, whip or musical instrument", "Arco, látigo o instrumento musical"]
@@ -2450,6 +2647,16 @@
 "do" = ["for your", "del"]
 "Potencializa o brilho do chifre do" = ["Makes the horn glow more brightly on", "Intensifica el brillo del cuerno de"]
 
+# bROWiki oldid=49572
+[10761]
+"Lança o chifre contra um único alvo." = ["Bayeri strikes one enemy with its horn.", "Bayeri golpea a un enemigo con su cuerno."]
+"O dano é afetado pela" = ["The damage scales with the", "El daño aumenta con la"]
+
+# bROWiki oldid=49573
+[10762]
+"Galopeia fortemente o chão, atingindo oponentes próximos." = ["Bayeri strikes the ground with its hooves and hits nearby enemies.", "Bayeri golpea el suelo con las pezuñas y alcanza a los enemigos cercanos."]
+"O dano é afetado pela" = ["The damage scales with the", "El daño aumenta con la"]
+
 # bROWiki oldid=49574
 [10763]
 "Emana luz através da pele, afetando seu dono." = ["Bayeri’s hide glows and grants a bonus to its owner.", "La piel de Bayeri brilla y otorga una bonificación a su dueño."]
@@ -2479,6 +2686,13 @@
 "Mestre e Homunculus" = ["Homunculus and owner", "Homúnculo y dueño"]
 "Aumenta o" = ["Temporarily increases the", "Aumenta temporalmente el"]
 "do mestre temporariamente." = ["of the homunculus’s owner.", "del dueño del homúnculo."]
+
+# bROWiki oldid=49558
+[10767]
+"Cria uma pressão de ar contra um alvo único." = ["Eira compresses the air around one target.", "Eira comprime el aire alrededor de un objetivo."]
+"A" = ["The damage scales with", "El daño aumenta con la"]
+"e o nível base do" = ["and the base level of the", "y el nivel base del"]
+"influenciam no dano." = ["casting the skill.", "que usa la habilidad."]
 
 # bROWiki oldid=49541
 [10769]
@@ -2548,3 +2762,23 @@
 # bROWiki oldid=48880
 [11324]
 "Aumenta o" = ["Increases", "Aumenta el"]
+
+# bROWiki oldid=51925
+[11900]
+"Ajude pessoas que furaram a barreira de" = ["Help travelers who crossed the barrier of", "Ayuda a los viajeros que atravesaron la barrera de"]
+"e acabaram se perdendo nas escamas congeladas." = ["and got lost in the Frozen Scales.", "y se perdieron en las Escamas Congeladas."]
+"8% (Nv. 200)" = ["8% at base level 200", "8 % al nivel base 200"]
+"+5 para o" = ["+5 with the", "+5 con el"]
+"Localize Lehar no" = ["Find Lehar inside the", "Busca a Lehar dentro del"]
+"Converse com o Guardião Leon" = ["Speak to Guardian Leon", "Habla con el Guardián Leon"]
+"Ao lado de Leon, fale com Miriam" = ["Speak to Miriam next to Leon", "Habla con Miriam al lado de Leon"]
+"Agora você pode fazer a missão diária abaixo." = ["This unlocks the daily quest below.", "Esto desbloquea la misión diaria indicada abajo."]
+"Busca por Desaparecidos" = ["Searching for Survivors", "Búsqueda de desaparecidos"]
+"Selecione entre procurar nas Geleiras ou nas Planícies." = ["Choose to search the Frozen Scale Glacier or the Frozen Scale Plains.", "Elige entre buscar en el Glaciar de Escamas Congeladas o en la Llanura de Escamas Congeladas."]
+"Procure por sobreviventes clicando nos Buracos e selecionando \"" = ["Look for survivors. Click the holes and choose the option to", "Busca a los sobrevivientes. Haz clic en los agujeros y elige la opción de"]
+"Cavar o buraco" = [" dig", " cavar"]
+"Quando encontrar, converse com Maram" = ["Once you find the survivors, speak to Maram", "Cuando encuentres a los sobrevivientes, habla con Maram"]
+"Você receberá sua recompensa." = ["You will receive your reward.", "Recibirás tu recompensa."]
+"Castelo de Gelo" = ["Ice Castle", "Castillo de Hielo"]
+"Issgard" = ["Issgard", "Issgard"]
+"\"." = [".", "."]

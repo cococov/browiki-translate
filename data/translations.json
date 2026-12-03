@@ -18295,8 +18295,7 @@
     "sourceRevision": 46365,
     "title": "Basic Skill",
     "description": "Unlocks basic interface actions as you level it up.",
-    "automatic": true,
-    "htmlFile": "en/2568-d027dcdd2261f10e95e2.html"
+    "htmlFile": "en/2568-72dbb6cb587062a62d6d.html"
   },
   {
     "id": 2568,
@@ -18304,8 +18303,7 @@
     "sourceRevision": 46365,
     "title": "Habilidad Básica",
     "description": "Desbloquea acciones básicas de la interfaz a medida que subes la habilidad de nivel.",
-    "automatic": true,
-    "htmlFile": "es/2568-cd43c2c8e12cc9f949e3.html"
+    "htmlFile": "es/2568-e1707ce209955eb794c9.html"
   },
   {
     "id": 2569,
@@ -18328,18 +18326,16 @@
     "locale": "en",
     "sourceRevision": 39329,
     "title": "Play Dead",
-    "description": "The user lies on the ground to avoid all attacks from monsters, MVPs or other players. Using the skill again ends the effect.",
-    "automatic": true,
-    "htmlFile": "en/2570-c684aadc9f7ca076ef6d.html"
+    "description": "Lie down and feign death to avoid attacks by monsters, MVPs or other players. Use the skill again to get up. The client also says an enemy attack can end the effect.",
+    "htmlFile": "en/2570-ce91ed5aab16f597ac53.html"
   },
   {
     "id": 2570,
     "locale": "es",
     "sourceRevision": 39329,
     "title": "Hacerse el Muerto",
-    "description": "El usuario se tumba en el suelo para evitar cualquier ataque de monstruos, MVP u otros jugadores. Volver a usar la habilidad cancela el efecto.",
-    "automatic": true,
-    "htmlFile": "es/2570-cbbb76de3ca76bb0a9a2.html"
+    "description": "Recuéstate y finge tu muerte para evitar ataques de monstruos, MVP u otros jugadores.",
+    "htmlFile": "es/2570-c4fa1624e8f7034365cb.html"
   },
   {
     "id": 2619,
@@ -19127,8 +19123,7 @@
     "sourceRevision": 27803,
     "title": "The Mad Scientist",
     "description": "Begin with the NPC “Metto” at yuno_in03 (26, 39).",
-    "automatic": true,
-    "htmlFile": "en/6489-188e50828e557789743a.html"
+    "htmlFile": "en/6489-afbcb9c678e8c1033a1c.html"
   },
   {
     "id": 6489,
@@ -19136,8 +19131,7 @@
     "sourceRevision": 27803,
     "title": "El científico loco",
     "description": "Empieza con el personaje «Metto» en yuno_in03 (26, 39).",
-    "automatic": true,
-    "htmlFile": "es/6489-75d99ccdad1d438793dc.html"
+    "htmlFile": "es/6489-fa1974e491acb4348f38.html"
   },
   {
     "id": 6493,
@@ -19161,8 +19155,7 @@
     "sourceRevision": 42404,
     "title": "Return of Rayan Moore",
     "description": "Begin with the NPC “Mr. Kidd” at mid_camp (199, 311). The quest requires base level 120.",
-    "automatic": true,
-    "htmlFile": "en/6497-f91da53b7d6788cca507.html"
+    "htmlFile": "en/6497-bcdbfa504a2568d4e0f4.html"
   },
   {
     "id": 6497,
@@ -19170,8 +19163,7 @@
     "sourceRevision": 42404,
     "title": "El regreso de Rayan Moore",
     "description": "Empieza con el personaje «Sr. Kidd» en mid_camp (199, 311). Necesitas nivel base 120.",
-    "automatic": true,
-    "htmlFile": "es/6497-408a31ebf08d92ed91b7.html"
+    "htmlFile": "es/6497-c427067116453886a02f.html"
   },
   {
     "id": 6502,
@@ -21265,8 +21257,7 @@
     "sourceRevision": 27860,
     "title": "Lost History",
     "description": "Help the archivist aboard the Conchiolina investigate discrepancies in the ship’s records.",
-    "automatic": true,
-    "htmlFile": "en/7642-b54b2c8a1d49a1eb6c1f.html"
+    "htmlFile": "en/7642-24ecc5a25ca00cb6ea94.html"
   },
   {
     "id": 7642,
@@ -21274,8 +21265,7 @@
     "sourceRevision": 27860,
     "title": "Historia perdida",
     "description": "Ayuda al archivista del Conchiolina a investigar las discrepancias en los registros del barco.",
-    "automatic": true,
-    "htmlFile": "es/7642-ef0894ad6d0104b370e0.html"
+    "htmlFile": "es/7642-70f96e4362f7c61fa275.html"
   },
   {
     "id": 7643,
@@ -21319,8 +21309,7 @@
     "sourceRevision": 25260,
     "title": "A Strange Adventure",
     "description": "Help Caris Kisito investigate the ingredients arriving through the new trade route between Lasagna and Rune-Midgard.",
-    "automatic": true,
-    "htmlFile": "en/7645-10cf7bbbdc4111ba9034.html"
+    "htmlFile": "en/7645-6515b76e291971d1c4a0.html"
   },
   {
     "id": 7645,
@@ -21328,8 +21317,7 @@
     "sourceRevision": 25260,
     "title": "Una aventura extraña",
     "description": "Ayuda a Caris Kisito a investigar los ingredientes que llegan por la nueva ruta comercial entre Lasagna y Rune-Midgard.",
-    "automatic": true,
-    "htmlFile": "es/7645-72b6bdae50845b8f9326.html"
+    "htmlFile": "es/7645-fdd2fe782c640f45b131.html"
   },
   {
     "id": 7646,
@@ -21761,8 +21749,7 @@
     "sourceRevision": 44276,
     "title": "Change of element",
     "description": "Monsters use different versions of this skill to change their own elemental property.",
-    "automatic": true,
-    "htmlFile": "en/8166-901ab51afa9c812d3c0d.html"
+    "htmlFile": "en/8166-1eedc201ae8ba826a135.html"
   },
   {
     "id": 8166,
@@ -21770,8 +21757,7 @@
     "sourceRevision": 44276,
     "title": "Cambiar de elemento",
     "description": "Los monstruos usan distintas versiones de esta habilidad para cambiar su propia propiedad elemental.",
-    "automatic": true,
-    "htmlFile": "es/8166-091984f77dbd374a6766.html"
+    "htmlFile": "es/8166-52d4630f1f18961a7487.html"
   },
   {
     "id": 8167,
@@ -21779,8 +21765,7 @@
     "sourceRevision": 51610,
     "title": "Breath Attack",
     "description": "The monster deals ranged physical damage in a straight line covering a 3 × 14 area.",
-    "automatic": true,
-    "htmlFile": "en/8167-68ec8a5feabda81bc64c.html"
+    "htmlFile": "en/8167-6637168e4ef28b6fa3ff.html"
   },
   {
     "id": 8167,
@@ -21788,8 +21773,7 @@
     "sourceRevision": 51610,
     "title": "Ataque de aliento",
     "description": "El monstruo inflige daño físico a distancia en línea recta, en un área de 3 × 14 celdas.",
-    "automatic": true,
-    "htmlFile": "es/8167-d885dabcfdd68779f7b2.html"
+    "htmlFile": "es/8167-d563a81e6a2fad2feb24.html"
   },
   {
     "id": 8168,
@@ -22015,8 +21999,7 @@
     "sourceRevision": 41632,
     "title": "The Last Memories",
     "description": "Fulfill Y.S.F.01’s last request after the story at Werner Laboratory by returning personal belongings to their owners’ families.",
-    "automatic": true,
-    "htmlFile": "en/8382-1d04f317853884d4d413.html"
+    "htmlFile": "en/8382-a5d47c7cecd4a9cdf51c.html"
   },
   {
     "id": 8382,
@@ -22024,8 +22007,7 @@
     "sourceRevision": 41632,
     "title": "Últimas Memorias",
     "description": "Cumple la última petición de Y.S.F.01 tras la historia del Laboratorio Werner y devuelve las pertenencias de sus amigos a sus respectivas familias.",
-    "automatic": true,
-    "htmlFile": "es/8382-339f3c5f8693e9225983.html"
+    "htmlFile": "es/8382-f4f33aa7248f7116e650.html"
   },
   {
     "id": 8383,
@@ -23233,7 +23215,6 @@
     "sourceRevision": 50238,
     "title": "Owl's Eye",
     "description": "Increases DEX.",
-    "automatic": true,
     "htmlFile": "en/9030-a18c7c4c2ed46a8c06ea.html"
   },
   {
@@ -23242,7 +23223,6 @@
     "sourceRevision": 50238,
     "title": "Ojo de Búho",
     "description": "Aumenta la DES.",
-    "automatic": true,
     "htmlFile": "es/9030-073d4eb380b9efc9cb73.html"
   },
   {
@@ -23952,18 +23932,16 @@
     "locale": "en",
     "sourceRevision": 46687,
     "title": "Skilled Special Singer",
-    "description": "Because of your talent in art, the beginning of a duet will not be so pulled for you. Remove the user’s fatigue effect. Icon:",
-    "automatic": true,
-    "htmlFile": "en/9353-05b69ca8f7fe4535c02b.html"
+    "description": "Remove the Fatigue you receive after performing an ensemble. Normally it lasts 10 seconds and prevents you from using skills.",
+    "htmlFile": "en/9353-75a6fe38ddea43329fee.html"
   },
   {
     "id": 9353,
     "locale": "es",
     "sourceRevision": 46687,
     "title": "Cantante Especial Experto",
-    "description": "Por su talento en el arte, el comienzo de un dueto no será tan atraído para usted. Elimina el efecto de cansancio del usuario. Icono:",
-    "automatic": true,
-    "htmlFile": "es/9353-64355c47da358d382c4e.html"
+    "description": "Elimina la Fatiga que recibes al terminar un dueto. Normalmente dura 10 segundos y te impide usar habilidades.",
+    "htmlFile": "es/9353-5d26ff04bae0e34e5471.html"
   },
   {
     "id": 9355,
@@ -24040,18 +24018,16 @@
     "locale": "en",
     "sourceRevision": 50518,
     "title": "Dagger Throwing Practice",
-    "description": "Improve your throwing practices with laminates. Increases the ATK Experience with the following skills:",
-    "automatic": true,
-    "htmlFile": "en/9395-ede03129c6538bb8d1b8.html"
+    "description": "Practice throwing blades to deal more damage with shuriken and kunai. Increases the ATK bonus for throwing skills. bROWiki lists these skills among those affected:",
+    "htmlFile": "en/9395-525e29d677b9084fe621.html"
   },
   {
     "id": 9395,
     "locale": "es",
     "sourceRevision": 50518,
     "title": "Práctica de Lanzamiento de Dagas",
-    "description": "Mejora sus prácticas de arremesa con láminas. Aumenta el ATQ Experiencia de las siguientes habilidades:",
-    "automatic": true,
-    "htmlFile": "es/9395-be87a7985f10ff52c14a.html"
+    "description": "Practica el lanzamiento de hojas para infligir más daño con shuriken y kunai. Aumenta el ATQ adicional al lanzar armas. bROWiki incluye estas habilidades entre las afectadas:",
+    "htmlFile": "es/9395-eb3a874c024f1593ae01.html"
   },
   {
     "id": 9400,
@@ -24074,18 +24050,16 @@
     "locale": "en",
     "sourceRevision": 38840,
     "title": "Fantastic books",
-    "description": "Fantastic books are small stories, mostly in the form of Instance, the players will be able to meet the main characters of Ragnarök Online.",
-    "automatic": true,
-    "htmlFile": "en/9409-6d9f09963b953ce92557.html"
+    "description": "The Fantastic Books contain short stories, usually presented as an instance, where you can meet key characters from Ragnarök Online.",
+    "htmlFile": "en/9409-36e238e1bcbfb9b654c9.html"
   },
   {
     "id": 9409,
     "locale": "es",
     "sourceRevision": 38840,
     "title": "Libros Fantásticos",
-    "description": "Los libros fantásticos son pequeñas historias, en la mayoría de las veces en formato de Instancia, Los jugadores podrán conocer a los personajes principales de Ragnarök Online.",
-    "automatic": true,
-    "htmlFile": "es/9409-05d1c94b1f313d9363b6.html"
+    "description": "Los Libros Fantásticos contienen relatos breves, por lo general en forma de instancia, en los que puedes conocer a personajes importantes de Ragnarök Online.",
+    "htmlFile": "es/9409-bf86e62757047da80894.html"
   },
   {
     "id": 9415,
@@ -24877,8 +24851,7 @@
     "sourceRevision": 43599,
     "title": "Making Peace in the Family",
     "description": "Begin with the NPC “Cacteron” at rockrdg1 (341, 133). The quest requires base level 100.",
-    "automatic": true,
-    "htmlFile": "en/9984-7409132a02f2f9e014e5.html"
+    "htmlFile": "en/9984-ea411594da648c5ff54d.html"
   },
   {
     "id": 9984,
@@ -24886,8 +24859,7 @@
     "sourceRevision": 43599,
     "title": "Hacer las paces en familia",
     "description": "Empieza con el personaje «Cacteron» en rockrdg1 (341, 133). Necesitas nivel base 100.",
-    "automatic": true,
-    "htmlFile": "es/9984-63d3911e8ace9c9bacc8.html"
+    "htmlFile": "es/9984-1f08ac9d6a6722c714cc.html"
   },
   {
     "id": 9985,
@@ -24895,8 +24867,7 @@
     "sourceRevision": 43604,
     "title": "The Playful Dog",
     "description": "Help Mrs. McPhy in Rock Ridge with her lively dog.",
-    "automatic": true,
-    "htmlFile": "en/9985-3c8385a452cbb436b25a.html"
+    "htmlFile": "en/9985-8e7e37f5ae68575e5c3e.html"
   },
   {
     "id": 9985,
@@ -24904,8 +24875,7 @@
     "sourceRevision": 43604,
     "title": "El perro juguetón",
     "description": "Ayuda a la señora McPhy de Rockridge con su perro juguetón.",
-    "automatic": true,
-    "htmlFile": "es/9985-7823cf9789432dd64260.html"
+    "htmlFile": "es/9985-89dcb2108490f370bb41.html"
   },
   {
     "id": 9986,
@@ -28008,18 +27978,16 @@
     "locale": "en",
     "sourceRevision": 50838,
     "title": "Full Shadow Protection",
-    "description": "Coats all of the selected target’s shadow equipment. It prevents the dark equipment from being removed or broken by Skills.",
-    "automatic": true,
-    "htmlFile": "en/10529-90c736b6ce7af6eb204c.html"
+    "description": "Coat one target’s shadow equipment. The client specifies protection against Divest Shadow. bROWiki also lists protection against breakage caused by skills.",
+    "htmlFile": "en/10529-67cde6af74e564d0d5d4.html"
   },
   {
     "id": 10529,
     "locale": "es",
     "sourceRevision": 50838,
     "title": "Protección Sombría Total",
-    "description": "Recubre todo el equipo sombrío del objetivo seleccionado. Evita que los equipos oscuros sean eliminados o rotos por Habilidades.",
-    "automatic": true,
-    "htmlFile": "es/10529-6e5fad6869a3d5b2ab05.html"
+    "description": "Recubre el equipo sombrío de un objetivo. El cliente indica protección contra Descarte Sombrío. bROWiki también menciona protección contra roturas causadas por habilidades.",
+    "htmlFile": "es/10529-618de1fabd05f23da1d0.html"
   },
   {
     "id": 10530,
@@ -28764,36 +28732,32 @@
     "locale": "en",
     "sourceRevision": 49572,
     "title": "Glanzen Spies",
-    "description": "Shot the spoon against one goal. Deals melee physical damage of the element Holy that ignores DEF. The damage is affected by VIT and the Base Level of the Homunculus.",
-    "automatic": true,
-    "htmlFile": "en/10761-33377a7cb9ab28d2c1de.html"
+    "description": "Bayeri strikes one enemy with its horn. Deals melee physical damage of the element Holy that ignores DEF. The damage scales with the VIT and the Base Level of the Homunculus.",
+    "htmlFile": "en/10761-7858b0d2b37dac7c6c97.html"
   },
   {
     "id": 10761,
     "locale": "es",
     "sourceRevision": 49572,
     "title": "Punta Reluciente",
-    "description": "Lanzar el cuchillo contra un solo objetivo. Inflige daño físico cuerpo a cuerpo de elemento Sagrado que ignora DEF. El daño se afecta por VIT y el nivel base del Homúnculo.",
-    "automatic": true,
-    "htmlFile": "es/10761-3afa8c1b2c0ac828f732.html"
+    "description": "Bayeri golpea a un enemigo con su cuerno. Inflige daño físico cuerpo a cuerpo de elemento Sagrado que ignora DEF. El daño aumenta con la VIT y el nivel base del Homúnculo.",
+    "htmlFile": "es/10761-6fcad3c1f2bc8974baf3.html"
   },
   {
     "id": 10762,
     "locale": "en",
     "sourceRevision": 49573,
     "title": "Heilige Pferd",
-    "description": "Galopeia strongly the ground, touching close opponents. Deals magic damage of the element Holy that ignores MDEF.",
-    "automatic": true,
-    "htmlFile": "en/10762-4c95b050da787ec475da.html"
+    "description": "Bayeri strikes the ground with its hooves and hits nearby enemies. Deals magic damage of the element Holy that ignores MDEF.",
+    "htmlFile": "en/10762-fbea651ed3332135a230.html"
   },
   {
     "id": 10762,
     "locale": "es",
     "sourceRevision": 49573,
     "title": "Equitatio",
-    "description": "Galopeía fuertemente el suelo, alcanzando a los oponentes cercanos. Inflige daño mágico de elemento Sagrado que ignora DEFM.",
-    "automatic": true,
-    "htmlFile": "es/10762-e6143089684af4fba107.html"
+    "description": "Bayeri golpea el suelo con las pezuñas y alcanza a los enemigos cercanos. Inflige daño mágico de elemento Sagrado que ignora DEFM.",
+    "htmlFile": "es/10762-719279ba55bdcb1c7e34.html"
   },
   {
     "id": 10763,
@@ -28864,18 +28828,16 @@
     "locale": "en",
     "sourceRevision": 49558,
     "title": "Twister Cutter",
-    "description": "It creates a pressure of air against a single target. Deals magic damage of the element Wind that ignores MDEF. To INT The basic level of Homunculus They influence damage.",
-    "automatic": true,
-    "htmlFile": "en/10767-f6d8b1536923d60b1772.html"
+    "description": "Eira compresses the air around one target. Deals magic damage of the element Wind that ignores MDEF.",
+    "htmlFile": "en/10767-b3b09a6885b1bfabb6cc.html"
   },
   {
     "id": 10767,
     "locale": "es",
     "sourceRevision": 49558,
     "title": "Tajo Supersónico",
-    "description": "Crea una presión de aire contra un único objetivo. Inflige daño mágico de elemento Viento que ignora DEFM. A INT y el nivel básico de Homúnculo influyen en el daño.",
-    "automatic": true,
-    "htmlFile": "es/10767-0cafb918094dd5e030a8.html"
+    "description": "Eira comprime el aire alrededor de un objetivo. Inflige daño mágico de elemento Viento que ignora DEFM.",
+    "htmlFile": "es/10767-dd240d86ff0da967827a.html"
   },
   {
     "id": 10768,
@@ -31493,8 +31455,7 @@
     "sourceRevision": 51925,
     "title": "Seeking help",
     "description": "Find Lehar in the Ice Castle and help the travelers who got lost after passing through Issgard’s barrier.",
-    "automatic": true,
-    "htmlFile": "en/11900-50354c957d9f87f78980.html"
+    "htmlFile": "en/11900-6e9282726bde8f954ff1.html"
   },
   {
     "id": 11900,
@@ -31502,8 +31463,7 @@
     "sourceRevision": 51925,
     "title": "Se busca ayuda",
     "description": "Busca a Lehar en el castillo de hielo y ayuda a los viajeros que se extraviaron tras atravesar la barrera de Issgard.",
-    "automatic": true,
-    "htmlFile": "es/11900-45f179bdc339b1fdd911.html"
+    "htmlFile": "es/11900-c843db06ebe7c914bce8.html"
   },
   {
     "id": 11901,
