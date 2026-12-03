@@ -19786,18 +19786,16 @@
     "locale": "en",
     "sourceRevision": 45534,
     "title": "Splash Damage",
-    "description": "Physical attacks deal splash damage in a 3 × 3 area around the target.",
-    "automatic": true,
-    "htmlFile": "en/6784-82e3e0b7b4ba78788444.html"
+    "description": "Basic physical attacks can also damage enemies in a 3×3 area centered on the target.",
+    "htmlFile": "en/6784-eb36198c2e048efe05ca.html"
   },
   {
     "id": 6784,
     "locale": "es",
     "sourceRevision": 45534,
     "title": "Daño en área",
-    "description": "Los ataques físicos infligen daño en un área de 3 × 3 celdas alrededor del objetivo.",
-    "automatic": true,
-    "htmlFile": "es/6784-af50b81eadcfc67fe245.html"
+    "description": "Los ataques físicos básicos también pueden dañar a los enemigos en un área de 3×3 celdas centrada en el objetivo.",
+    "htmlFile": "es/6784-3326beea9e851f7c697c.html"
   },
   {
     "id": 6791,
@@ -19938,18 +19936,16 @@
     "locale": "en",
     "sourceRevision": 51428,
     "title": "Fire Dance",
-    "description": "Turn the revolver drum to start a fire-shoot dance. Deals ranged physical damage in a 7x7-cell area around you.",
-    "automatic": true,
-    "htmlFile": "en/6835-7962602b7002998e1f11.html"
+    "description": "Consumes 3 bullets to deal ranged physical damage to enemies in a 7×7 area around you.",
+    "htmlFile": "en/6835-2d30a5f3bf617bc44567.html"
   },
   {
     "id": 6835,
     "locale": "es",
     "sourceRevision": 51428,
     "title": "Baile de Fuego",
-    "description": "Gira el tambor del revólver para iniciar una danza de disparos de fuego. Inflige daño físico a distancia en un área de 7x7 celdas a tu alrededor.",
-    "automatic": true,
-    "htmlFile": "es/6835-6b2c8b951252f9bae42a.html"
+    "description": "Consume 3 balas para infligir daño físico a distancia a los enemigos en un área de 7×7 celdas a tu alrededor.",
+    "htmlFile": "es/6835-e6bfef5d74f663c80084.html"
   },
   {
     "id": 6836,
@@ -22420,18 +22416,16 @@
     "locale": "en",
     "sourceRevision": 51421,
     "title": "Full Moon Kick",
-    "description": "It can only be used in the state of New Moon Kick. Cancelled the status of New Moon Kick. Deals melee physical damage to enemies in a 7x7-cell area around you.",
-    "automatic": true,
-    "htmlFile": "en/8581-413c5c7ab16c117c1a11.html"
+    "description": "Ends New Moon mode and hits enemies in a 7×7 area around you, with a chance to blind them.",
+    "htmlFile": "en/8581-605057a326c43d20a793.html"
   },
   {
     "id": 8581,
     "locale": "es",
     "sourceRevision": 51421,
     "title": "Patada de Luna Llena",
-    "description": "Sólo se puede utilizar en el estado de Patada de Luna Nueva. Cancela el estatus de Patada de Luna Nueva.",
-    "automatic": true,
-    "htmlFile": "es/8581-04d8ae4d635c8eb1b5c5.html"
+    "description": "Termina el modo Luna nueva y golpea a los enemigos en un área de 7×7 celdas a tu alrededor, con una probabilidad de cegarlos.",
+    "htmlFile": "es/8581-440bec860b2139494770.html"
   },
   {
     "id": 8582,
@@ -27740,18 +27734,16 @@
     "locale": "en",
     "sourceRevision": 46109,
     "title": "Bionics Mastery",
-    "description": "Increases the attributes of the cultivated plants.",
-    "automatic": true,
-    "htmlFile": "en/10527-3bcac4235f52c231ec01.html"
+    "description": "Raises the stats of a Biolo’s summoned plants.",
+    "htmlFile": "en/10527-0b537a5cdf32794bd8b2.html"
   },
   {
     "id": 10527,
     "locale": "es",
     "sourceRevision": 46109,
     "title": "Botánica",
-    "description": "Aumenta los atributos de las plantas cultivadas.",
-    "automatic": true,
-    "htmlFile": "es/10527-635a641d1eb0473aa9bc.html"
+    "description": "Aumenta los atributos de las plantas invocadas por el Biólogo.",
+    "htmlFile": "es/10527-9a10d007da9e74be580f.html"
   },
   {
     "id": 10528,
@@ -28072,18 +28064,16 @@
     "locale": "en",
     "sourceRevision": 46305,
     "title": "Geffenia Nocturne",
-    "description": "He makes a dramatic presentation. It gives you a chance to reduce a part of the MRES of all the enemies around you. This music has a Special Participation.",
-    "automatic": true,
-    "htmlFile": "en/10547-7da6411be2ddc60d2c18.html"
+    "description": "Has a chance to lower nearby enemies’ Magic Resistance for 30 seconds. A partner within range strengthens the effect.",
+    "htmlFile": "en/10547-00b7018ffaf9ae42a678.html"
   },
   {
     "id": 10547,
     "locale": "es",
     "sourceRevision": 46305,
     "title": "Recital de Geffenia",
-    "description": "Hacen una presentación dramática. Se ofrece una oportunidad de reducir parte de TENM de todos los enemigos que te rodean. Esta música tiene una Participación Especial.",
-    "automatic": true,
-    "htmlFile": "es/10547-e2b73094c5122b1766dc.html"
+    "description": "Puede reducir la resistencia mágica de los enemigos cercanos durante 30 segundos. Otro intérprete cercano aumenta el efecto.",
+    "htmlFile": "es/10547-584c9fd0356c22f02563.html"
   },
   {
     "id": 10548,

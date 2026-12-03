@@ -1434,7 +1434,7 @@ description = ["This passive effect ignores the target’s DEF and increases the
 revision = 45534
 source = "Espalhar Dano"
 title = ["Splash Damage", "Daño en área"]
-description = ["Physical attacks deal splash damage in a 3 × 3 area around the target.", "Los ataques físicos infligen daño en un área de 3 × 3 celdas alrededor del objetivo."]
+description = ["Basic physical attacks can also damage enemies in a 3×3 area centered on the target.", "Los ataques físicos básicos también pueden dañar a los enemigos en un área de 3×3 celdas centrada en el objetivo."]
 
 ["6804"]
 revision = 50014
@@ -3196,3 +3196,23 @@ description = ["Fires one equipped arrow to deal magic damage. Its blast grows s
 revision = 46509
 source = "Stasis"
 description = ["Prevents affected characters from casting certain skills. Outside PvP maps, Stasis affects only monsters.", "Impide que los personajes afectados lancen ciertas habilidades. Fuera de los mapas de PvP, Stasis solo afecta a los monstruos."]
+
+["6835"]
+revision = 51428
+source = "Descarregar Tambor"
+description = ["Consumes 3 bullets to deal ranged physical damage to enemies in a 7×7 area around you.", "Consume 3 balas para infligir daño físico a distancia a los enemigos en un área de 7×7 celdas a tu alrededor."]
+
+["8581"]
+revision = 51421
+source = "Chute Lunar"
+description = ["Ends New Moon mode and hits enemies in a 7×7 area around you, with a chance to blind them.", "Termina el modo Luna nueva y golpea a los enemigos en un área de 7×7 celdas a tu alrededor, con una probabilidad de cegarlos."]
+
+["10527"]
+revision = 46109
+source = "Botânica"
+description = ["Raises the stats of a Biolo’s summoned plants.", "Aumenta los atributos de las plantas invocadas por el Biólogo."]
+
+["10547"]
+revision = 46305
+source = "Recital de Geffenia"
+description = ["Has a chance to lower nearby enemies’ Magic Resistance for 30 seconds. A partner within range strengthens the effect.", "Puede reducir la resistencia mágica de los enemigos cercanos durante 30 segundos. Otro intérprete cercano aumenta el efecto."]

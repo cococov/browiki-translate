@@ -2444,8 +2444,8 @@ id	locale	source_revision	edition_sha256	source_fields	changed_text	changed_tail
 6764	es	37521	fb3cd055213311d08a9d1326904dfbe4d48ba9ec7d02d1915c7ed60cc97850ba	19	5	0	0	0	description				skill:195	reviewed
 6772	en	47066	ffbc2ac5bdee9bdc88ab178800f23e280734bc8c6a3c49365cd6340c7a93403f	167	7	0	0	0					guide:6752,guide:96	screened
 6772	es	47066	d098a9b2704af66dcfa9f89225532753a3fce598ccc5c59c3dc09cfc808e2548	167	8	0	0	0			corrected=1		guide:6752,guide:96	screened
-6784	en	45534	58aca7a3c90a92c7e40129f9b2342a5c41144b49d9ceee1d757ee4c8628aa7b1	117	4	1	0	0	title,description			skill:unspecified	skill:unspecified	screened
-6784	es	45534	9f97a73b179e8cf9a5d1a343480c82516bbf2760b7e423d057a3faa445804706	117	4	1	0	0	title,description			skill:unspecified	skill:unspecified	screened
+6784	en	45534	fa3f39ea0fc70eeeff88fd9c5ba24a8561dcf7c93ad88907a9248bb03fd59941	117	38	20	0	0	title,description			skill:unspecified	skill:unspecified	reviewed
+6784	es	45534	b44e10272dd0a0ae9f177b15ecfec43e026e2944606c1d3a52c156c50b0fd31b	117	33	16	0	0	title,description			skill:unspecified	skill:unspecified	reviewed
 6791	en	42344	0827d5ebd7a49d84ea1baf6754758bd4065ae4469c3be8729ba4196472813d50	49	4	2	0	0	description				instance:covil_vermes	reviewed
 6791	es	42344	55e0f4418f60f408c1d43b7d016e4e08fdaf3a8bb6bfed337bf389f6ba7f5dae	49	6	1	0	0	description				instance:covil_vermes	reviewed
 6792	en	21168	7b8d9c66cf0d0166bef6583b992b05c2deae656eae67e88d5e5b9e029f1f6566	16	1	3	0	0	description					reviewed
@@ -2462,8 +2462,8 @@ id	locale	source_revision	edition_sha256	source_fields	changed_text	changed_tail
 6833	es	51313	d2f1f0789c4bc450161295eb98b1a0b46061518205ee50921305f8a8789a94d7	121	21	5	0	0	description			item:7664,skill:2562		reviewed
 6834	en	50529	4ef7d9c788442e3465c19093f92d1c86776d81905e6506d7e35e4df6372d6d14	97	27	5	0	0	description			skill:2570		reviewed
 6834	es	50529	6dcbb81842ea457220b56ccd881a6590006e39ad7905e185f35d4d54dcf41302	97	20	4	0	0	description		corrected=2	skill:2570		reviewed
-6835	en	51428	3286c989b676af5403b698c784236ec64df6883a61ac31c216cde2ed3662bbf7	180	11	0	0	0	description				guide:10939,instance:glastheim_infernal,instance:mausoleu_magoas	screened
-6835	es	51428	539df4c03ab0d18bf66106bb81190ddaf7379597e66732307229da3886bea7be	180	10	0	0	0	description				guide:10939,instance:glastheim_infernal,instance:mausoleu_magoas	screened
+6835	en	51428	17a2037806d68d881d59acb3028b42f6ee8dcee1fd180f8d8630c6bd9c08ee7f	180	18	1	0	0	description			skill:2561	guide:10939,instance:glastheim_infernal,instance:mausoleu_magoas	reviewed
+6835	es	51428	c658c616c6dfaf02575883495f295b54a98eb1800c1b9fbcf062584b1f0a193b	180	16	1	0	0	description			skill:2561	guide:10939,instance:glastheim_infernal,instance:mausoleu_magoas	reviewed
 6836	en	51312	b8b2b6772c8bcf87c8f7a619c1f902ee1aa3421d63cfdd04f40dbcafe270e649	297	11	0	0	0	description					screened
 6836	es	51312	e2b4294f7a898dfec7c5990ccd41aa3947b8e9d4b5afa15101e355edfe61cdb5	297	12	0	0	0	description					screened
 6837	en	50530	a8b1936b53ef560c1a212d6d1555165b2f006ffe15d9eda56750e775c2dcbceb	70	11	3	0	0	description					reviewed
@@ -2762,8 +2762,8 @@ id	locale	source_revision	edition_sha256	source_fields	changed_text	changed_tail
 8579	es	50598	221af2f124c1c80ca816396ca9a4aef8ab54b7e4fa094ebc9619538fcd824a84	28	5	0	0	0	description					reviewed
 8580	en	51422	48f0ce4318862359271edfc07ce101cdd0e0dc755826fa0732dd225ba3acf571	134	30	5	0	0	description			skill:2579		reviewed
 8580	es	51422	09e3ee05ceaf263be1112bf82e0dceb2e8a305c694283989d8cbe395c9c781a2	134	29	5	0	0	description			skill:2579		reviewed
-8581	en	51421	1e1859825067604b0e4a66f79639576800635d8e6e0452c6de62598bbae93a3a	184	22	0	0	0	description				instance:mausoleu_magoas	screened
-8581	es	51421	e2c7a62dd6a15324e129f24d653a6e1c9630be7fcca164293b52d347becfcb4b	184	12	0	0	0	description				instance:mausoleu_magoas	screened
+8581	en	51421	2637fb7adba5d8851edc4dcf30617efe32e14af22949d1835b53fe95c3826e5f	184	33	2	0	0	description			skill:2576	instance:mausoleu_magoas	reviewed
+8581	es	51421	42003119433a4bff045ecfe2d41f13a77d6e9897aae08e47dd8cdc91b0a5bece	184	22	2	0	0	description			skill:2576	instance:mausoleu_magoas	reviewed
 8582	en	51417	95f4429820914c5868b36d38f8a32bf40f1458781b25242de88708f3362a3b2f	122	21	3	0	0	description			skill:2593	guide:10939	reviewed
 8582	es	51417	0328deb9886058cfc7158c36c3f0005563948d58ccd885a3da1b7fb34ecccd90	122	24	3	0	0	description			skill:2593	guide:10939	reviewed
 8583	en	51418	6eb4d8493cd7c4e50181df5a50422c00f602ffed4f70cbd64e27b865f4418cc7	172	23	1	0	0	description			skill:2592,2593	guide:10939,instance:mausoleu_magoas	reviewed
@@ -3400,8 +3400,8 @@ id	locale	source_revision	edition_sha256	source_fields	changed_text	changed_tail
 10525	es	52001	ba17d821265d62a0188539628bf5f3309f9e414696ff7f45ce55ea2035c135e7	97	23	2	0	0	description		corrected=1			reviewed
 10526	en	51617	dfff94c8e2dc7329297054e4f66d94a1fe5f2168f43abe0053a0b8b1efdee5f2	222	24	1	0	0	description					screened
 10526	es	51617	e9adc009522d89d04a502f1269c0b7899fb6c07ea2a74651d92ec7487eb62b51	222	25	1	0	0	description		corrected=3			screened
-10527	en	46109	ea9ce43a65f597266055258e7221bd51512a255ea672c22efe2ace6b4b4ff19f	162	24	0	0	0						screened
-10527	es	46109	b60ea42a5c8bf7fbd168e3bf23ff35dc5ca5a5676d4cb45afe05d3faf1091956	162	2	0	0	0						screened
+10527	en	46109	1458d4a27f2197e4ca6bf336116225ea8545c9be112333f2825689ae4cba0e5c	162	27	28	0	0	description			attribute:MATK	attribute:MATK	reviewed
+10527	es	46109	c7759c558ef01f697a8dabdfe9cda44be4bac0f3f80d287828cffb47f02e0945	162	5	28	0	0	description			attribute:MATK	attribute:MATK	reviewed
 10528	en	46112	2e12fa5bee445a26d4b214ad2d623d8e7a843015b1f3f861c61c4999bc0e81f7	80	15	5	0	0	description					reviewed
 10528	es	46112	dfaa94eed3616a5e0e8b33818f72a81c901a1215cf0e65adfc4ec74767c84a21	80	20	5	0	0	description		corrected=1			reviewed
 10529	en	50838	45e21f63e9747c32f4ba7e571d37dc2c788b2f6763ef61ff999d18793df622a8	70	14	2	0	0	description			skill:5339		reviewed
@@ -3440,8 +3440,8 @@ id	locale	source_revision	edition_sha256	source_fields	changed_text	changed_tail
 10545	es	51509	3fa79d125c8078611637b026daced78ce82d3bbf3d15b2be089eb2281717420d	146	26	3	0	0	description			skill:5356	instance:mausoleu_magoas	reviewed
 10546	en	50959	8a4af00beac32ab3931a0d72bffb2f849af8a3b64e706804f46e2f4c56624394	94	19	4	0	0	description			skill:5357		reviewed
 10546	es	50959	1633cb744cb487d91a37b4e372a0899d004dc338bafb4563301e7a9ff1f2f590	94	20	4	0	0	description			skill:5357		reviewed
-10547	en	46305	b0993d4dd7872d0852011676afc72c2296d0dc24157e9a44a90ce58230297fb3	125	5	1	0	0	description					screened
-10547	es	46305	91ffb9a4de5fb501c6412015892df08dd80425aa95ab9373ad1904d573d01ef6	125	10	2	0	0	description					screened
+10547	en	46305	972f4a3f2faa74d8cc5133507c9af34ee2e03d40bfe92cbb585bc7c087b69dcd	125	32	13	0	0	description			skill:5358		reviewed
+10547	es	46305	8d78e629fa1cb53dace0b67c41b1d4d336211979ffbdb616674fbd0d5e3ee199	125	36	14	0	0	description			skill:5358		reviewed
 10548	en	46213	2947197d2100536133c79911038c0a93497f06f7e40641761092e54efcab9b20	115	42	13	0	0	description			skill:5359	guide:96	reviewed
 10548	es	46213	beb6ac6b5a0714fe8e39916f47e5377ac0bfc5030c68e9026f4119c97abdc353	115	40	13	0	0	description			skill:5359	guide:96	reviewed
 10549	en	46306	8b5f5fa33f2fa35dca31d9216af8de22aa6443e1621a2131769e1d3a0b383abd	125	5	1	0	0	description					screened

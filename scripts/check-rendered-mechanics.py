@@ -89,6 +89,11 @@ CASES = (
     (11031, 49118, "li", r"^Pó Secreto 6g$", r"^Add 6 g\.$", r"^Poner 6 g\.$"),
     (7232, 37393, "li", r"Manteiga \(losango\): Gosto suave",
      r"Giantaurus Butter \(diamond\) for a soft taste", r"Mantequilla \(rombo\) para un sabor suave"),
+    (6835, 51428, "td", r"^5 Projéteis$", r"^3 bullets$", r"^3 balas$"),
+    (8581, 51421, "block", r"Cancela o status de Penumbra",
+     r"Using the skill ends New Moon mode", r"Al usarla, termina el modo Luna nueva"),
+    (6784, 45534, "li", r"atinge armadilhas e oponentes",
+     r"hits traps and enemies", r"alcanza a las trampas y a los enemigos"),
 )
 
 

@@ -2101,6 +2101,17 @@
     }
   },
   {
+    "page": 6835,
+    "revision": 51428,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:2561": "Revision 51428 says five projectiles. The LATAM SkillDescript for Fire Dance / Baile de Fuego / Descarregar Tambor says three bullets in EN, ES and PT-BR and identifies the weapon as a revolver (pistol)."
+    }
+  },
+  {
     "page": 6839,
     "revision": 50534,
     "locales": [
@@ -2631,6 +2642,17 @@
     ],
     "notes": {
       "skill:2579": "The three SkillDescript tables give 800%, 900% and 1,000% at levels 1–3. bROWiki revision 51422 lists 700%, 800% and 900% there. The client calls the state New Moon / Luna nueva / Penumbra and confirms the 1 SP each second, 15-second window and seven-hit limit."
+    }
+  },
+  {
+    "page": 8581,
+    "revision": 51421,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:2576": "The LATAM SkillDescript names the prerequisite skill New Moon Kick / Patada de Luna Nueva / Eclipse Lunar at level 7, and its required and consumed mode New Moon / Luna nueva / Penumbra."
     }
   },
   {
@@ -3948,6 +3970,20 @@
     }
   },
   {
+    "page": 10527,
+    "revision": 46109,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "attribute:MATK": "Revision 46109 includes a plant MATK bonus of +300 at level 1 through +1,650 at level 10. None of the three LATAM skill 5337 tooltips lists that column. Its figures remain as documented by bROWiki."
+    },
+    "provisionalTerms": [
+      "attribute:MATK"
+    ]
+  },
+  {
     "page": 10529,
     "revision": 50838,
     "locales": [
@@ -4064,6 +4100,17 @@
     ],
     "notes": {
       "skill:5357": "SkillDescript names Sound Stigma / Marca Sonora / Desarranjo Musical. It identifies the projectile as an arrow and confirms the equipped arrow at the time damage is dealt. The PT tooltip explicitly consumes one equipped arrow. The guide preserves the timing and dispel rules from the source and uses the client SPL/HEC/FEI abbreviation."
+    }
+  },
+  {
+    "page": 10547,
+    "revision": 46305,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:5358": "The LATAM tooltip confirms 30 seconds, 20 AP recovery, boss immunity, one Throat Lozenge, and the nearby party partner. The EN tooltip writes Magic Resistance (MTENA); the wiki uses the stat abbreviation MRES."
     }
   },
   {

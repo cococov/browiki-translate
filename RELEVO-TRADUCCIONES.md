@@ -8,9 +8,9 @@ Retoma en `/Users/cococov/code/browiki-translate`, rama `fix/revision-trilingue-
 |---|---:|
 | Revisiones portuguesas cotejadas | 1.912 |
 | Ediciones ES/EN cotejadas con el original | 3.824 |
-| Lectura completa y firma válida para el contenido guardado | 3.190 |
-| Lectura pendiente | 634 |
-| Artículos pendientes | 317, en ambos idiomas |
+| Lectura completa y firma válida para el contenido guardado | 3.200 |
+| Lectura pendiente | 624 |
+| Artículos pendientes | 312, en ambos idiomas |
 
 El commit de relevo original, `deb215d7`, tenía 2.816 firmas. El registro durable de cobertura está en `data/editorial-review.tsv` y los hashes de cada lectura en `data/editorial-signoffs.json`. La cola vigente está en `.cache/editorial-audit/relevo/pendientes.tsv`, con ID, títulos, revisión e idioma. `.cache/editorial-audit/relevo/inventario.py` genera una vista ordenada por número de palabras en portugués.
 
@@ -18,17 +18,17 @@ El commit de relevo original, `deb215d7`, tenía 2.816 firmas. El registro durab
 
 Se verificaron en cada idioma los botones `/navi mosk_in 131/92`, del zar en la misión 2202 (bROWiki 43891, Navi_Npc 17898), y `/navi rachel 106/134`, del encargado de mecas en la ficha 132 (bROWiki 47468, Navi_Npc 21585). El script local `.cache/editorial-audit/relevo/check-navi.py` comprueba las páginas compiladas, incluida la ausencia de las coordenadas anteriores.
 
-La captura `.cache/editorial-audit/clean104` corresponde a las 3.190 ediciones firmadas. Su registro `captured104.log` verifica 8.973 IDs de objetos con cero discrepancias. Para compilar y comprobar rutas, secciones, coordenadas y mecánicas:
+La captura `.cache/editorial-audit/clean105a` corresponde a las 3.200 ediciones firmadas. Su registro `captured105.log` verifica 8.973 IDs de objetos con cero discrepancias. Para compilar y comprobar rutas, secciones, coordenadas y mecánicas:
 
 ```sh
 audit=.cache/editorial-audit
 py=/tmp/browiki-mt/bin/python
 node scripts/article-paths.mjs update "$audit/relevo/rutas-publicadas.json"
-node scripts/article-paths.mjs snapshot "$audit/routes104.json"
+node scripts/article-paths.mjs snapshot "$audit/routes105.json"
 pnpm build
-"$py" -B scripts/section-aliases.py update .next/server/app "$audit/routes104.json" "$audit/previous-sections.json"
+"$py" -B scripts/section-aliases.py update .next/server/app "$audit/routes105.json" "$audit/previous-sections.json"
 pnpm build
-"$py" -B scripts/section-aliases.py check .next/server/app "$audit/routes104.json" "$audit/previous-sections.json"
+"$py" -B scripts/section-aliases.py check .next/server/app "$audit/routes105.json" "$audit/previous-sections.json"
 node scripts/article-paths.mjs check "$audit/relevo/rutas-publicadas.json"
 "$py" -B scripts/check-rendered-mechanics.py .cache/browiki-source
 "$py" -B "$audit/relevo/check-navi.py"
@@ -48,7 +48,8 @@ pnpm lint
 - Se firmaron 148, 8595, 10535, 11117, 9136, 9805, 9897, 10013, 10559, 8583, 6847 y 10551. Se comprobó la bala de escopeta de Tormenta Destructora, la ventana de combo de Explosión Solar, el grupo de una persona para Guerrillero y los nombres de sus NPC según el diálogo.
 - Se firmaron 11114, 10553, 8592, 8371, 9976, 11219, 8383, 8580, 8590, 7890, 2502 y 10548. Las pruebas cubren las cinco marcas de la aguja en la misión de Emperador Celestial, el consumo de seis balas de Tiro en Espiral, el daño de Patada de Luna Nueva y Espa, y las cuatro Gran Naturaleza que pide Arivero al ir a Juno.
 - Se firmaron 10340, 9142, 9146, 10552, 10543, 6851, 8937, 10538, 10545, 9157, 11031 y 7232. Se comprobó el coste decreciente de AP de Árbol del Infierno, la flecha equipada de Lluvia de Rosas y Furia Metálica, y las opciones del cliente para recolectar la Media Flor y preparar la salsa del castillo de Prontera.
-- El siguiente lote está en `.cache/editorial-audit/relevo/cortos104` y `.cache/editorial-audit/cortos104-fields.json`. Incluye 8581, 10356, 11852, 10527, 9285, 10308, 6835, 10202, 10300, 6784, 10355 y 10547.
+- Se firmaron 8581, 10527, 6835, 6784 y 10547. Se comprobó el modo Luna nueva de Patada de Luna Llena, el consumo de tres balas de Baile de Fuego y que el daño en área alcanza trampas. El ATQM adicional de Botánica se conserva según la revisión portuguesa y queda documentado como provisional.
+- Las fichas de Cardenal, Meister, Ejecutor y Biólogo tienen reglas preparadas en `.cache/editorial-audit/cortos105-classes`. También están pendientes Patrulla del Águila (11852), Espacio Infinito (9285) y Gatchaman (10202). Los textos cotejados están en `.cache/editorial-audit/relevo/cortos104`; las opciones localizadas del cliente están en `.cache/editorial-audit/relevo/diario105.json`.
 - Sigue usando los nombres de navegación para localizar al personaje y los del diario al citar el texto del juego. Si difieren el cliente, la revisión portuguesa o los idiomas, registra el conflicto en `data/editorial-uncertainties.json`. Las correcciones persistentes se aplican durante la regeneración.
 
 ## Rutina para un modelo de menor coste
@@ -58,8 +59,8 @@ pnpm lint
    /tmp/browiki-mt/bin/python -B .cache/editorial-audit/monster-pack.py 132 133
    ```
 2. Resuelve nombres por ID del juego, código de mapa, coordenada o diario. `data/game-terms.json` conserva nombres y procedencia por idioma. El manifiesto del cliente está en `.cache/editorial-audit/relevo/manifest.json`. Los originales están en `.cache/browiki-source`, los catálogos de objetos en `.cache/client-items` y los nombres de navegación en `.cache/navigation-terms.json`. Para `data/context-missions.toml`, el generador de trabajo `context-regenerate.py` lee `extra-siblings` y las decisiones previas. Añade allí las correcciones si vuelves a usar ese generador.
-3. Regenera en un directorio nuevo con `scripts/check-regeneration.py .cache/browiki-source --client-manifest .cache/editorial-audit/relevo/manifest.json --keep .cache/editorial-audit/clean55`. Un informe de diferencias antes de importar es esperable. Compara los cambios de ediciones ya firmadas con `signed-delta.py` en la caché. Las correcciones y firmas exactas de los lotes anteriores están en los archivos `*complete.json`.
-4. Importa mediante `pnpm content:import`. `import-approved.py` comprueba los cambios de ediciones que ya tenían firma. `collect-signatures.py --write` solo recoge firmas que coincidan con las ediciones importadas. Para aprobar una lectura nueva usa `scripts/sign_editions.py --record ID:en ID:es` tras comprobar el contenido completo. Actualiza el registro con `scripts/audit_editions.py .cache/browiki-source --write`.
-5. Antes de actualizar el borrador, contrasta la página compilada, ejecuta las pruebas y repite la regeneración desde la base histórica en un árbol limpio. `scripts/audit_editions.py .cache/browiki-source --require-reviewed` controla el cierre editorial. Su resultado debe seguir siendo negativo mientras falte una sola edición.
+3. Regenera en un directorio nuevo con `/tmp/browiki-mt/bin/python -B scripts/check-regeneration.py .cachebrowiki-source --client-manifest .cache/editorial-audit/relevo/manifest.json --keep .cache/editorial-audit/clean55`. Un informe de diferencias antes de importar es esperable. Compara los cambios de ediciones ya firmadas con `signed-delta.py` en la caché. Las correcciones y firmas exactas de los lotes anteriores están en los archivos `*complete.json`.
+4. Importa mediante `pnpm content:import`. `import-approved.py` comprueba los cambios de ediciones que ya tenían firma. `collect-signatures.py --write` solo recoge firmas que coincidan con las ediciones importadas. Para aprobar una lectura nueva usa `scripts/sign_editions.py --record ID:en ID:es` tras comprobar el contenido completo. Actualiza el registro con `/tmp/browiki-mt/bin/python -B scripts/audit_editions.py .cache/browiki-source --write`.
+5. Antes de actualizar el borrador, contrasta la página compilada, ejecuta las pruebas y repite la regeneración desde la base histórica en un árbol limpio. `/tmp/browiki-mt/bin/python -B scripts/audit_editions.py .cache/browiki-source --require-reviewed` controla el cierre editorial. Su resultado debe seguir siendo negativo mientras falte una sola edición.
 
 Si desaparece el entorno temporal `/tmp/browiki-mt`, crea un entorno Python 3.12 o superior e instala `ctranslate2`, `sentencepiece` y `lxml`. La copia local del manifiesto y la lista histórica de rutas se guardaron junto a la cola para que sobrevivan a la limpieza de los directorios temporales.
