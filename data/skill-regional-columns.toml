@@ -170,3 +170,21 @@ infobox = "Alvo"
 source = "Usuário"
 en = "Your evolved elemental"
 es = "Tu elemental evolucionado"
+
+[[9159]]
+skill = 45
+revision = 50640
+infobox = "Área"
+source = "7x7 células"
+en = "3×3 cells"
+es = "3×3 celdas"
+
+[[10774]]
+skill = 8053
+revision = 49569
+table = 1
+column = 2
+header = "Área"
+source = ["3x3 células", "3x3 células", "3x3 células", "3x3 células", "5x5 células", "5x5 células", "7x7 células", "7x7 células", "7x7 células", "9x9 células"]
+en = ["3×3 cells", "3×3 cells", "3×3 cells", "5×5 cells", "5×5 cells", "5×5 cells", "7×7 cells", "7×7 cells", "7×7 cells", "9×9 cells"]
+es = ["3×3 celdas", "3×3 celdas", "3×3 celdas", "5×5 celdas", "5×5 celdas", "5×5 celdas", "7×7 celdas", "7×7 celdas", "7×7 celdas", "9×9 celdas"]

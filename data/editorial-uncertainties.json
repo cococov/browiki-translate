@@ -1754,6 +1754,18 @@
     }
   },
   {
+    "page": 6531,
+    "revision": 27840,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "item:12263": "The source calls the reward Manuais de Campo, but it links to item 12263. Regional names for that ID are [Event] Combat Manual / [Evento] Manual de Combate.",
+      "npc:22813": "Client Navi_Npc places the Bard in verus03 at (129, 21). bROWiki points to the adjacent tile at (129, 22)."
+    }
+  },
+  {
     "page": 6677,
     "revision": 44059,
     "locales": [
@@ -2182,6 +2194,17 @@
     }
   },
   {
+    "page": 9159,
+    "revision": 50640,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:45": "All three LATAM tooltips specify a 3×3 detection area and Vulture’s Eye level 1 as the direct prerequisite. bROWiki gives 7×7 and also shows Owl’s Eye level 3, which is the prerequisite of Vulture’s Eye (skill 44)."
+    }
+  },
+  {
     "page": 9331,
     "revision": 38642,
     "locales": [
@@ -2215,6 +2238,17 @@
     ],
     "notes": {
       "skill:522": "The client describes shuriken and kunai damage. The source lists Throw Huuma Shuriken as a third affected skill. The wiki attributes the broader list to bROWiki."
+    }
+  },
+  {
+    "page": 9432,
+    "revision": 47497,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:3018": "LATAM describes one Earth Spirit per item and weapon property Earth at ten. bROWiki records extra equipment DEF, physical damage, earth resistance and extra damage against wind enemies, without confirming those effects in the regional tooltip."
     }
   },
   {
@@ -2307,6 +2341,30 @@
     }
   },
   {
+    "page": 10099,
+    "revision": 43684,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:24523": "The client labels Tamarin at ba_maison (70, 145), as does the source daily-quest table. The introduction points one tile away at (71, 145).",
+      "npc:24552": "The client labels Library Manager Beta / Bibliotecaria Beta at ba_lib (157, 19), as does the source daily-quest table. Both main quest steps use the adjacent (157, 18)."
+    }
+  },
+  {
+    "page": 10106,
+    "revision": 43721,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:Silka": "The client event dialogue key btfoBw identifies the escort as Silk / Seda / Silka.",
+      "instance:Pitaya Farm": "Client dialogue WyCyDA uses Pitaya Farm / Granja de Pitayas / Fazenda de Pitayas. The follow-up by Cotton / Algodón / Macieza (NPC 24434, mAHVBw) points to Estufa de Pitayas, labeled Lost Valley Ranch / Criadero del Valle Perdido in the instance list (urjeDQ). The Cotton dialogue also uses Pitaya’s Farm / Menagerie Olvidada por el Tiempo (dAHVBw)."
+    }
+  },
+  {
     "page": 10108,
     "revision": 43711,
     "locales": [
@@ -2315,6 +2373,17 @@
     ],
     "notes": {
       "monster:20667": "The regional hunting journal entries 16429, 16431 and 16432 name the monster Silva Papilia in EN and Papilia Violeta in ES and PT. The Spanish story journal and the article title use Elyumina; Navi_Npc 24372 displays Eliumina."
+    }
+  },
+  {
+    "page": 10313,
+    "revision": 49603,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:27230": "The regional NPC list spells the first actor Rody and names Máquina-E as E-type Gear / Engranaje tipo E. The regional dialogue SHVtDA names Maura and 8PtuDA names Maura Dash."
     }
   },
   {
@@ -2327,6 +2396,20 @@
     "notes": {
       "npc:27281": "The regional quest journal entries 3430–3439 identify Knight of Devotion and Knight of Armament as both the NPCs and the duel opponents. Navi_Npc 27281 places Knight of Armament at prontera 276/355."
     }
+  },
+  {
+    "page": 10378,
+    "revision": 49593,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "monster:20828": "The client confirms Verkhasel as the character’s name (SpEB), and bROWiki links Verkhasel Possuído to 4JOB_VERKHASEL (20828). The localized possessed-form labels are descriptive, pending a native combat label."
+    },
+    "provisionalTerms": [
+      "monster:20828"
+    ]
   },
   {
     "page": 10407,
@@ -2950,6 +3033,17 @@
     }
   },
   {
+    "page": 10536,
+    "revision": 46101,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "item:1000281": "The English Create Creeper tooltip calls the reagent Advanced Plant Bottle. The linked inventory item ID 1000281 is Terrarium Bottle / Frasco de Terrario / Frasco de Terrário."
+    }
+  },
+  {
     "page": 10552,
     "revision": 46211,
     "locales": [
@@ -3013,6 +3107,17 @@
     ],
     "notes": {
       "skill:8044": "The ES/EN descriptions specify two Fire hits once a second for five seconds. The guide and PT-BR tooltip omit the number of hits and element."
+    }
+  },
+  {
+    "page": 10774,
+    "revision": 49569,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:8053": "All three LATAM tooltips place level 4 in a 5×5 area. bROWiki groups it under 3×3. The EN and ES tooltips refer to Neurotoxin Mandara / Neurotoxina Mandara. The Spanish tooltip table displays RES for the physical resistance attribute (TEN), and the Portuguese tooltip displays RES where bROWiki uses TEN."
     }
   },
   {
@@ -3138,6 +3243,17 @@
     }
   },
   {
+    "page": 11338,
+    "revision": 51091,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:5448": "The English tooltip and bROWiki list skill 5438 (Commune with Gwisul / Pacto de la Tortuga / Pacto com Tartaruga). The ES and PT-BR tooltips list skill 5443 (Commune with Hyunrok / Pacto del Ciervo / Pacto com Cervo). The English tooltip says AP is set to 200. The ES and PT-BR tooltips and bROWiki say 200 AP is restored. bROWiki excludes Doram, the English tooltip mentions the Doram tribe, and ES and PT-BR describe a party member without a race restriction. The actual server prerequisite, AP behavior and race restriction are unverified."
+    }
+  },
+  {
     "page": 11853,
     "revision": 51950,
     "locales": [
@@ -3145,11 +3261,9 @@
       "es"
     ],
     "notes": {
-      "monster:21533": "The original gives Juncea de Simulação for monster 21533. Simulated Juncea and Juncea de simulación are editorial translations of that label pending verification in the regional monster display. Navi_Npc 28318 places Arorong at jor_nest 66/260."
+      "monster:21533": "Client db code EP19_MD_JUNCEA_S and the name dialog record d5IB identify Simulation Juncea / Juncea de Simulación. The instance dialogue cbb7DQ uses a Spanish variant, Junca de simulación."
     },
-    "provisionalTerms": [
-      "monster:21533"
-    ]
+    "provisionalTerms": []
   },
   {
     "page": 11900,

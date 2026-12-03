@@ -266,6 +266,12 @@ REVIEWED_COORDINATES = {
     # Regional navigation markers for the quest actors Arorong, Knight of Armament, Rensiz and Nid.
     (11853, 51950): {("jor_nest", "65", "259"): ("jor_nest", "66", "260")},
     (10376, 49146): {("prontera", "277", "354"): ("prontera", "276", "355")},
+    (6531, 27840): {("verus03", "129", "22"): ("verus03", "129", "21")},  # Bard (22813)
+    (10378, 49593): {("s_atelier", "123", "59"): ("s_atelier", "122", "59")},  # Vicente (27250)
+    (10099, 43684): {
+        ("ba_maison", "71", "145"): ("ba_maison", "70", "145"),  # Tamarin (24523)
+        ("ba_lib", "157", "18"): ("ba_lib", "157", "19"),  # Library Manager Beta (24552)
+    },
     (10108, 43711): {
         ("ba_pw02", "41", "267"): ("ba_pw02", "42", "267"),
         ("ba_maison", "170", "270"): ("ba_maison", "169", "270"),

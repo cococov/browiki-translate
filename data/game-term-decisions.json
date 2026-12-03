@@ -1981,6 +1981,66 @@
       "ptAliases": [
         "Membros da Dandelion"
       ]
+    },
+    "21533": {
+      "key": "d5IB",
+      "code": "EP19_MD_JUNCEA_S",
+      "sourcePage": 11853,
+      "pt": "Juncea de Simulação"
+    },
+    "20827": {
+      "key": "NAlyDA",
+      "code": "4JOB_DOOMK",
+      "sourcePage": 10314,
+      "pt": "Dumk Possuído"
+    },
+    "20667": {
+      "key": "U17qBw",
+      "code": "MD_SILVA_PAPILIA",
+      "sourcePage": 10108,
+      "pt": "Papilia Violeta"
+    },
+    "20659": {
+      "key": "e5AB",
+      "code": "MD_PITAYA_BOSS",
+      "sourcePage": 10106,
+      "pt": "Chefe Pitaya",
+      "ptAliases": [
+        "Árvore de Pitaya"
+      ]
+    },
+    "20660": {
+      "key": "fZAB",
+      "code": "MD_PITAYA_R",
+      "sourcePage": 10106,
+      "pt": "Pitaya Vermelha"
+    },
+    "20661": {
+      "key": "f5AB",
+      "code": "MD_PITAYA_Y",
+      "sourcePage": 10106,
+      "pt": "Pitaya Amarela"
+    },
+    "20662": {
+      "key": "epAB",
+      "code": "MD_PITAYA_B",
+      "sourcePage": 10106,
+      "pt": "Pitaya Azul"
+    },
+    "20663": {
+      "key": "fpAB",
+      "code": "MD_PITAYA_V",
+      "sourcePage": 10106,
+      "pt": "Pitaya Violeta",
+      "ptAliases": [
+        "Pitaya Roxa"
+      ]
+    },
+    "20664": {
+      "key": "fJAB",
+      "code": "MD_PITAYA_G",
+      "sourcePage": 10106,
+      "pt": "Pitaya Verde"
     }
   },
   "statTooltips": {

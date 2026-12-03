@@ -1550,7 +1550,8 @@ description = ["Speak to the boatman aboard the Conchiolina to begin this repeat
 ["7644"]
 revision = 22647
 source = "Mundo de Sabores"
-description = ["Help the sous-chef aboard the Conchiolina collect four Mastela Fruits and a ship’s biscuit.", "Ayuda al segundo de cocina del Conchiolina a reunir cuatro frutas de mastela y una galleta de barco."]
+title = ["Whole new world of taste", "Un nuevo mundo de sabores"]
+description = ["Help the sous-chef aboard the Conchiolina collect four Mastela Fruits and a Cat’s Ship Biscuit.", "Ayuda al segundo de cocina del Conchiolina a reunir cuatro Frutas de Mastela y una Galleta Marinera Gatuna."]
 
 ["7645"]
 revision = 25260
@@ -3076,3 +3077,18 @@ title = ["Increase AP", "Canalizar Energía"]
 revision = 46687
 source = "Vocação Musical"
 description = ["Remove the Fatigue you receive after performing an ensemble. Normally it lasts 10 seconds and prevents you from using skills.", "Elimina la Fatiga que recibes al terminar un dueto. Normalmente dura 10 segundos y te impide usar habilidades."]
+
+["9352"]
+revision = 46661
+source = "Aquecimento"
+description = ["Reduce the SP cost of songs, dances and ensembles by 20% for three minutes. The discount stacks with Encore.", "Reduce un 20 % el costo de SP de las canciones, los bailes y los duetos durante tres minutos. El descuento se acumula con Una más."]
+
+["10541"]
+revision = 46184
+source = "Sinfonia Mística"
+description = ["Spend 125 AP to double damage from Sound Blend, Rhythm Shooting and Rose Blossom for 150 seconds. Also boosts damage against Fish and Demi-Human targets.", "Usa 125 AP para duplicar el daño de Mezcla de Sonidos, Disparo Rítmico y Lluvia de Rosas durante 150 segundos. También aumenta el daño contra Pez y Humanoide."]
+
+["9432"]
+revision = 47497
+source = "Amuleto de Terra"
+description = ["Use one Earth Amulet to summon an Earth Spirit. At ten spirits, your weapon changes to Earth, according to the regional client.", "Usa un Encanto de tierra para invocar a un espíritu de tierra. Con diez espíritus, tu arma adquiere el elemento Tierra según el cliente regional."]

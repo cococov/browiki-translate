@@ -309,7 +309,7 @@
     "sourceRevision": 51945,
     "title": "MVP",
     "description": "How to recognize MVP monsters, who receives the MVP reward, and how its bonus EXP and item drops work.",
-    "htmlFile": "en/81-82e041253234f9f9b4de.html"
+    "htmlFile": "en/81-3c14a36fb25bb41f0219.html"
   },
   {
     "id": 81,
@@ -317,7 +317,7 @@
     "sourceRevision": 51945,
     "title": "MVP",
     "description": "Cómo reconocer a los monstruos MVP, quién recibe la recompensa y cómo se reparten los objetos y la EXP adicional.",
-    "htmlFile": "es/81-4dba7eca36eb13b2a9ef.html"
+    "htmlFile": "es/81-b51b86505c4227033be9.html"
   },
   {
     "id": 82,
@@ -362,7 +362,7 @@
     "title": "Quests",
     "description": "Find quests and learn how to complete them to earn rewards.",
     "automatic": true,
-    "htmlFile": "en/87-be44c98baa7080cb9fd6.html"
+    "htmlFile": "en/87-44fc37c6774b2accd201.html"
   },
   {
     "id": 87,
@@ -371,7 +371,7 @@
     "title": "Misiones",
     "description": "Encuentra misiones y consulta cómo completarlas para obtener recompensas.",
     "automatic": true,
-    "htmlFile": "es/87-7f8fc31a7cdaa7ef30d3.html"
+    "htmlFile": "es/87-70fb9cb4aed30c5a5486.html"
   },
   {
     "id": 88,
@@ -18240,18 +18240,16 @@
     "locale": "en",
     "sourceRevision": 50391,
     "title": "Tracking",
-    "description": "Look at a target to cause physical damage to a distance.",
-    "automatic": true,
-    "htmlFile": "en/2361-d6d97bb4038f16c9caab.html"
+    "description": "Aim at one enemy with a pistol or rifle and deal ranged physical damage. Both damage and cast time rise with skill level.",
+    "htmlFile": "en/2361-3fddcd48b23f3bd651ab.html"
   },
   {
     "id": 2361,
     "locale": "es",
     "sourceRevision": 50391,
     "title": "Seguimiento",
-    "description": "Mirar en un objetivo para causar daño físico a distancia.",
-    "automatic": true,
-    "htmlFile": "es/2361-52546eb2280cc2ea5f15.html"
+    "description": "Apunta a un enemigo con una pistola o un rifle e inflige daño físico a distancia. El daño y el tiempo de conjuración aumentan con el nivel.",
+    "htmlFile": "es/2361-948eb245aee7439d912d.html"
   },
   {
     "id": 2428,
@@ -19279,8 +19277,7 @@
     "sourceRevision": 27840,
     "title": "Wandering Bard",
     "description": "Share your adventures with a traveling bard in Verus who wants to turn real events into songs.",
-    "automatic": true,
-    "htmlFile": "en/6531-5da519a535bbf0ac0662.html"
+    "htmlFile": "en/6531-f24725ba0deb1322eafb.html"
   },
   {
     "id": 6531,
@@ -19288,8 +19285,7 @@
     "sourceRevision": 27840,
     "title": "Bardo errante",
     "description": "Cuéntale tus aventuras a un bardo errante en Verus que quiere convertir hechos reales en canciones.",
-    "automatic": true,
-    "htmlFile": "es/6531-a7200964945c3af90fbb.html"
+    "htmlFile": "es/6531-a2f6aa051104ed5dc430.html"
   },
   {
     "id": 6532,
@@ -19315,8 +19311,7 @@
     "sourceRevision": 41079,
     "title": "Monthly Brigan",
     "description": "Begin with the NPC “Krotzel” at verus02 (79, 31). The quest requires base level 140.",
-    "automatic": true,
-    "htmlFile": "en/6533-84b19a70d307e3a65d20.html"
+    "htmlFile": "en/6533-be5451b9ebf079e60aa6.html"
   },
   {
     "id": 6533,
@@ -19324,8 +19319,7 @@
     "sourceRevision": 41079,
     "title": "Brigan mensual",
     "description": "Empieza con el personaje «Krotzel» en verus02 (79, 31). Necesitas nivel base 140.",
-    "automatic": true,
-    "htmlFile": "es/6533-74c862c6f78f470e6d65.html"
+    "htmlFile": "es/6533-c1edc2e3da4098dd40fc.html"
   },
   {
     "id": 6534,
@@ -20658,7 +20652,7 @@
     "title": "Lasagna",
     "description": "Lasagna is the first city that players have contact after completing the tutorial Buongiorno, the capital of the catlike Doram people.",
     "automatic": true,
-    "htmlFile": "en/7470-bb5d88e312fec27e2bdb.html"
+    "htmlFile": "en/7470-b48583a3422708817181.html"
   },
   {
     "id": 7470,
@@ -20667,7 +20661,7 @@
     "title": "Lasagna",
     "description": "Lasagna es la primera ciudad que los jugadores tienen contacto después de completar el tutorial Buongiorno, capital de los Doram, un pueblo de aspecto felino.",
     "automatic": true,
-    "htmlFile": "es/7470-f317322b134f81df10eb.html"
+    "htmlFile": "es/7470-3c09dd6e923d6d15b532.html"
   },
   {
     "id": 7519,
@@ -21240,7 +21234,7 @@
     "title": "The Farfelle Club",
     "description": "Help the Farfelle in Lasagna find out why the Conchiolina has not set sail.",
     "automatic": true,
-    "htmlFile": "en/7641-ead683b4f19e23958491.html"
+    "htmlFile": "en/7641-3c349212c80000ce4bc5.html"
   },
   {
     "id": 7641,
@@ -21249,7 +21243,7 @@
     "title": "El Club de los Farfelle",
     "description": "Ayuda a los Farfelle de Lasagna a averiguar por qué el Conchiolina sigue sin zarpar.",
     "automatic": true,
-    "htmlFile": "es/7641-682df363cd71d8fd259a.html"
+    "htmlFile": "es/7641-78ed7b8e5f8f68164adc.html"
   },
   {
     "id": 7642,
@@ -21289,19 +21283,17 @@
     "id": 7644,
     "locale": "en",
     "sourceRevision": 22647,
-    "title": "The world of flavours",
-    "description": "Help the sous-chef aboard the Conchiolina collect four Mastela Fruits and a ship’s biscuit.",
-    "automatic": true,
-    "htmlFile": "en/7644-6f0a2daf646398263cf2.html"
+    "title": "Whole new world of taste",
+    "description": "Help the sous-chef aboard the Conchiolina collect four Mastela Fruits and a Cat’s Ship Biscuit.",
+    "htmlFile": "en/7644-ded6e87e9218962b5db6.html"
   },
   {
     "id": 7644,
     "locale": "es",
     "sourceRevision": 22647,
-    "title": "Mundo de sabores",
-    "description": "Ayuda al segundo de cocina del Conchiolina a reunir cuatro frutas de mastela y una galleta de barco.",
-    "automatic": true,
-    "htmlFile": "es/7644-81905d033f3098b914a8.html"
+    "title": "Un nuevo mundo de sabores",
+    "description": "Ayuda al segundo de cocina del Conchiolina a reunir cuatro Frutas de Mastela y una Galleta Marinera Gatuna.",
+    "htmlFile": "es/7644-6ac39e25f712690aa09b.html"
   },
   {
     "id": 7645,
@@ -22726,18 +22718,16 @@
     "locale": "en",
     "sourceRevision": 50599,
     "title": "Soul Explosion",
-    "description": "Consume 10 Souls to burn the spirit of the opponent. It causes a large explosion that drinks the HP of the target. The goal must be with some Spirit active to work.",
-    "automatic": true,
-    "htmlFile": "en/8593-f778201f26aa29051447.html"
+    "description": "Consumes 10 Soul Energy to detonate the soul bestowed on the opponent. The explosion depletes 30–70% of the current HP of the target. The target needs an active Soul effect.",
+    "htmlFile": "en/8593-2592daf336381f536d08.html"
   },
   {
     "id": 8593,
     "locale": "es",
     "sourceRevision": 50599,
     "title": "Explosión del Alma",
-    "description": "Consume 10 Almas para queimar el espíritu del oponente. Causa una gran explosión que drena el HP del objetivo. El objetivo debe estar con algún Espíritu activos para funcionar.",
-    "automatic": true,
-    "htmlFile": "es/8593-af564e07be3562aecdfe.html"
+    "description": "Consume 10 unidades de Energía del alma para detonar el alma otorgada al oponente. La explosión reduce entre un 30 % y un 70 % los HP actuales del objetivo.",
+    "htmlFile": "es/8593-e1177d28de5bd0ad21b1.html"
   },
   {
     "id": 8594,
@@ -23764,18 +23754,16 @@
     "locale": "en",
     "sourceRevision": 50640,
     "title": "Improve Concentration",
-    "description": "Improves the user's concentration. Increases DEX and AGI. Reveals enemies using Hiding around the user.",
-    "automatic": true,
-    "htmlFile": "en/9159-2243161b767d3229a271.html"
+    "description": "Focus to temporarily improve your stats. Increases DEX and AGI. Reveals enemies using Hiding within a 3×3 area centered on you.",
+    "htmlFile": "en/9159-0438d628ce26c15dcbe2.html"
   },
   {
     "id": 9159,
     "locale": "es",
     "sourceRevision": 50640,
     "title": "Mejorar Concentración",
-    "description": "Mejora la concentración del usuario. Aumenta la DES y la AGI. Revela a los enemigos que estén usando Ocultarse alrededor del usuario.",
-    "automatic": true,
-    "htmlFile": "es/9159-42def552d601d670d271.html"
+    "description": "Concéntrate para mejorar temporalmente tus atributos. Aumenta la DES y la AGI. Revela a los enemigos que estén usando Ocultarse en un área de 3×3 celdas a tu alrededor.",
+    "htmlFile": "es/9159-7025f897393a18c194cc.html"
   },
   {
     "id": 9160,
@@ -23906,18 +23894,16 @@
     "locale": "en",
     "sourceRevision": 46661,
     "title": "Amp",
-    "description": "Heat is used to adapt to the circumstances. For 3 minutes, reduces the amount of SP spent on performances by 20%.",
-    "automatic": true,
-    "htmlFile": "en/9352-1d8cbdb92e3a4824d95a.html"
+    "description": "Reduce the SP cost of songs, dances and ensembles by 20% for three minutes. The discount stacks with Encore.",
+    "htmlFile": "en/9352-7ad2974242100f16b25a.html"
   },
   {
     "id": 9352,
     "locale": "es",
     "sourceRevision": 46661,
     "title": "Sutileza",
-    "description": "Hacer un calentamiento para adaptarse a las circunstancias. Durante 3 minutos, reduce un 20% el consumo de SP de las actuaciones.",
-    "automatic": true,
-    "htmlFile": "es/9352-5bd11b669cb4566fdc27.html"
+    "description": "Reduce un 20 % el costo de SP de las canciones, los bailes y los duetos durante tres minutos. El descuento se acumula con Una más.",
+    "htmlFile": "es/9352-07859d7e80fbb4e30486.html"
   },
   {
     "id": 9353,
@@ -24160,18 +24146,16 @@
     "locale": "en",
     "sourceRevision": 47497,
     "title": "Earth Charm",
-    "description": "Use an amulet to invoke up to 10 Souls of the Earth. Each amulet increases the Physical damage, and a DEF Two equipment Resistance to the attack of property Earth.",
-    "automatic": true,
-    "htmlFile": "en/9432-312b17b197c63b5295af.html"
+    "description": "Use one Earth Amulet to summon an Earth Spirit. At ten spirits, your weapon changes to Earth, according to the regional client.",
+    "htmlFile": "en/9432-9f6c9c10702bf7177662.html"
   },
   {
     "id": 9432,
     "locale": "es",
     "sourceRevision": 47497,
     "title": "Amuleto de Tierra",
-    "description": "Utilice un amuleto para invocar hasta 10 Espíritus de la Tierra. Cada amuleto aumenta el Daño físico, a DEF dos equipo Resistencia a los ataques de la propiedad Tierra.",
-    "automatic": true,
-    "htmlFile": "es/9432-a8ac3a0e389032774290.html"
+    "description": "Usa un Encanto de tierra para invocar a un espíritu de tierra. Con diez espíritus, tu arma adquiere el elemento Tierra según el cliente regional.",
+    "htmlFile": "es/9432-a5fb4ebabadee34e7836.html"
   },
   {
     "id": 9433,
@@ -25074,7 +25058,7 @@
     "title": "League of Explorers",
     "description": "A group of different dimensions are looking for experienced adventurers.",
     "automatic": true,
-    "htmlFile": "en/10055-ec59f19e86b7c94c7453.html"
+    "htmlFile": "en/10055-eb59713be3f96b47fe4b.html"
   },
   {
     "id": 10055,
@@ -25083,7 +25067,7 @@
     "title": "Liga de los Exploradores",
     "description": "Un grupo de seres de otra dimensión están buscando aventureros experimentados.",
     "automatic": true,
-    "htmlFile": "es/10055-18aca28a902f64c1d86f.html"
+    "htmlFile": "es/10055-99b3133c8c316436aee3.html"
   },
   {
     "id": 10095,
@@ -25127,8 +25111,7 @@
     "sourceRevision": 43684,
     "title": "Silence in the Library",
     "description": "Speak to Tamarin in Varmunt’s mansion to begin the investigation in the library.",
-    "automatic": true,
-    "htmlFile": "en/10099-7d83de547eb6d02a04fa.html"
+    "htmlFile": "en/10099-8566625191386d455b93.html"
   },
   {
     "id": 10099,
@@ -25136,8 +25119,7 @@
     "sourceRevision": 43684,
     "title": "Silencio en la Biblioteca",
     "description": "Habla con Tamarin en la mansión de Varmunt para empezar la investigación de la biblioteca.",
-    "automatic": true,
-    "htmlFile": "es/10099-5fefa29150a4ea4d6a81.html"
+    "htmlFile": "es/10099-70d5b16e818ad5f84cc1.html"
   },
   {
     "id": 10100,
@@ -25218,7 +25200,7 @@
     "title": "Floating Garden",
     "description": "Meet the automaton Seiyu in Varmunt’s mansion and choose from daily requests, with hunting tasks at base levels 130 and 180.",
     "automatic": true,
-    "htmlFile": "en/10104-34bfd5edfc6a71e62a9c.html"
+    "htmlFile": "en/10104-af3f801dff95a6d079cd.html"
   },
   {
     "id": 10104,
@@ -25227,7 +25209,7 @@
     "title": "Jardín Flotante",
     "description": "Busca al autómata Seiyu en la mansión de Varmunt y elige entre sus encargos diarios, con misiones de caza de nivel base 130 y 180.",
     "automatic": true,
-    "htmlFile": "es/10104-b33daf1a78dec48b9bce.html"
+    "htmlFile": "es/10104-43805ee45b75c2a2e887.html"
   },
   {
     "id": 10105,
@@ -25253,8 +25235,7 @@
     "sourceRevision": 43721,
     "title": "Pitaya Farm",
     "description": "Meet Luynan in Varmunt’s mansion to reach the Pitaya Farm instance.",
-    "automatic": true,
-    "htmlFile": "en/10106-fe80c603bc6c5cee9ee6.html"
+    "htmlFile": "en/10106-474c74ea73451d08b136.html"
   },
   {
     "id": 10106,
@@ -25262,8 +25243,7 @@
     "sourceRevision": 43721,
     "title": "Granja de Pitayas",
     "description": "Busca a Luynan en la mansión de Varmunt para acceder a la instancia Granja de Pitayas.",
-    "automatic": true,
-    "htmlFile": "es/10106-2a93d07c52cc518afecf.html"
+    "htmlFile": "es/10106-afb448952a3cf998e201.html"
   },
   {
     "id": 10108,
@@ -25601,8 +25581,7 @@
     "sourceRevision": 49603,
     "title": "Meister Job Change",
     "description": "Advance from Mechanic to Meister. You need base level 200 and job level 70 to take the job change quest.",
-    "automatic": true,
-    "htmlFile": "en/10313-a1824d0cd37905acef3a.html"
+    "htmlFile": "en/10313-36961c830ebfebf0db93.html"
   },
   {
     "id": 10313,
@@ -25610,8 +25589,7 @@
     "sourceRevision": 49603,
     "title": "Cambio de clase a Meister",
     "description": "Completa el cambio de Mecánico a Meister. Para aceptar la misión necesitas nivel base 200 y nivel de clase 70.",
-    "automatic": true,
-    "htmlFile": "es/10313-1858d47ec8629d744f80.html"
+    "htmlFile": "es/10313-9071345974b0c54463e9.html"
   },
   {
     "id": 10314,
@@ -25619,8 +25597,7 @@
     "sourceRevision": 49594,
     "title": "Shadow Cross Job Change",
     "description": "Advance from Glt. Cross to Shadow Cross. You need base level 200 and job level 70 to take the job change quest.",
-    "automatic": true,
-    "htmlFile": "en/10314-b05fa0e5ea3a5066cbe3.html"
+    "htmlFile": "en/10314-f6f629ecb15f606ae191.html"
   },
   {
     "id": 10314,
@@ -25628,8 +25605,7 @@
     "sourceRevision": 49594,
     "title": "Cambio de clase a Ejecutor",
     "description": "Completa el cambio de Cortador de Cruces a Ejecutor. Para aceptar la misión necesitas nivel base 200 y nivel de clase 70.",
-    "automatic": true,
-    "htmlFile": "es/10314-63f3395c54c1a47656b4.html"
+    "htmlFile": "es/10314-ca52e92d7e4d546e980d.html"
   },
   {
     "id": 10318,
@@ -25869,8 +25845,7 @@
     "sourceRevision": 49593,
     "title": "Abyss Chaser Job Change",
     "description": "Advance from Shadow Chaser to Abyss Chaser. You need base level 200 and job level 70 to take the job change quest.",
-    "automatic": true,
-    "htmlFile": "en/10378-9ce812b0e72f31d9fd92.html"
+    "htmlFile": "en/10378-81c0fbf103cf2b00c4fd.html"
   },
   {
     "id": 10378,
@@ -25878,8 +25853,7 @@
     "sourceRevision": 49593,
     "title": "Cambio de clase a Perseguidor Abisal",
     "description": "Completa el cambio de Perseguidor de Sombras a Perseguidor Abisal. Para aceptar la misión necesitas nivel base 200 y nivel de clase 70.",
-    "automatic": true,
-    "htmlFile": "es/10378-36956da19e8cd5ed62be.html"
+    "htmlFile": "es/10378-4e09ca058e70956423f4.html"
   },
   {
     "id": 10379,
@@ -27948,18 +27922,16 @@
     "locale": "en",
     "sourceRevision": 46112,
     "title": "Group Protection",
-    "description": "Coats the weapon, shield, headgear and armor of the members of your party near you. It prevents the removal or breakdown of these pieces of equipment. Skills.",
-    "automatic": true,
-    "htmlFile": "en/10528-db49a6e56fd4271776c3.html"
+    "description": "Coats your weapon, shield, headgear and armor, as well as the gear of members of your party within range.",
+    "htmlFile": "en/10528-2b3bcb08092ad8d0b1ad.html"
   },
   {
     "id": 10528,
     "locale": "es",
     "sourceRevision": 46112,
     "title": "Protección Química Colectiva",
-    "description": "Recubre el arma, el escudo, el casco y la armadura de los miembros de tu grupo que estén cerca de ti. Impide que estos equipos sean eliminados o rotos por Habilidades.",
-    "automatic": true,
-    "htmlFile": "es/10528-5252493a108b9ad1b363.html"
+    "description": "Recubre tu arma, tu escudo, tu casco y tu armadura, y los de los miembros de tu grupo que estén dentro del área.",
+    "htmlFile": "es/10528-0f71a891f573354bbd03.html"
   },
   {
     "id": 10529,
@@ -28090,18 +28062,16 @@
     "locale": "en",
     "sourceRevision": 46101,
     "title": "Create Creeper",
-    "description": "A cultivated vineyard is ready for battle.",
-    "automatic": true,
-    "htmlFile": "en/10536-bc3b9b5bdee42d83fa61.html"
+    "description": "Summons a creeper that attacks monsters. Casting the skill restores 10 AP.",
+    "htmlFile": "en/10536-c799795af686cd618b1f.html"
   },
   {
     "id": 10536,
     "locale": "es",
     "sourceRevision": 46101,
     "title": "Crear Enredadera",
-    "description": "Despertar una Vina Cultivada Listo para la batalla.",
-    "automatic": true,
-    "htmlFile": "es/10536-1b0ce78222c76bf90251.html"
+    "description": "Invoca una enredadera que ataca monstruos. Al lanzarla, recuperas 10 AP.",
+    "htmlFile": "es/10536-679ed0f11ffa72d951f6.html"
   },
   {
     "id": 10537,
@@ -28176,18 +28146,16 @@
     "locale": "en",
     "sourceRevision": 46184,
     "title": "Mystic Symphony",
-    "description": "He makes a spectacular presentation. In the state of [Mystic Symphony]. As long as you are active:",
-    "automatic": true,
-    "htmlFile": "en/10541-e8c4fef543d2315f5422.html"
+    "description": "Spend 125 AP to double damage from Sound Blend, Rhythm Shooting and Rose Blossom for 150 seconds. Also boosts damage against Fish and Demi-Human targets.",
+    "htmlFile": "en/10541-81b32bc7f2455d87170e.html"
   },
   {
     "id": 10541,
     "locale": "es",
     "sourceRevision": 46184,
     "title": "Sinfonía Mística",
-    "description": "Hacen una presentación espectacular. Entra en estado de [Sinfonía Mística]. Siempre que esté activa:",
-    "automatic": true,
-    "htmlFile": "es/10541-efab096e43e7933eef23.html"
+    "description": "Usa 125 AP para duplicar el daño de Mezcla de Sonidos, Disparo Rítmico y Lluvia de Rosas durante 150 segundos. También aumenta el daño contra Pez y Humanoide.",
+    "htmlFile": "es/10541-7f0dccc973490486da22.html"
   },
   {
     "id": 10542,
@@ -28928,18 +28896,16 @@
     "locale": "en",
     "sourceRevision": 49569,
     "title": "Toxin Of Mandara",
-    "description": "A powerful poison is put around the Sera. Deals melee physical damage of the element Neutral to the opponents. The damage bypasses DEF Two of enemies.",
-    "automatic": true,
-    "htmlFile": "en/10774-98be26384a5b48a94433.html"
+    "description": "Releases a powerful poison around Sera. Deals melee physical damage of the element Neutral to nearby enemies. The damage ignores the DEF of enemies hit.",
+    "htmlFile": "en/10774-9ad6ba444fe885d4afb4.html"
   },
   {
     "id": 10774,
     "locale": "es",
     "sourceRevision": 49569,
     "title": "Toxina de Mandara",
-    "description": "Se desgasta un potente veneno alrededor de la Sera. Inflige daño físico cuerpo a cuerpo de elemento Neutral en los oponentes. El daño ignora la DEF dos enemigos.",
-    "automatic": true,
-    "htmlFile": "es/10774-6160291c42f90cbd37d3.html"
+    "description": "Libera un veneno potente alrededor de Sera. Inflige daño físico cuerpo a cuerpo de elemento Neutral a los enemigos cercanos. El daño ignora la DEF de los enemigos alcanzados.",
+    "htmlFile": "es/10774-76e6488659989ec807ed.html"
   },
   {
     "id": 10775,
@@ -30476,18 +30442,16 @@
     "locale": "en",
     "sourceRevision": 51091,
     "title": "Blessing of Mystical Creatures",
-    "description": "Bless a man with the power of the Mystic Creatures. When the blessing is given, the party will have:",
-    "automatic": true,
-    "htmlFile": "en/11338-472fe27dd8665354d99e.html"
+    "description": "Blesses one other party member with the power of mystical creatures. The member of your party who receives the blessing gains these effects:",
+    "htmlFile": "en/11338-e1b884f59a7c67d559cc.html"
   },
   {
     "id": 11338,
     "locale": "es",
     "sourceRevision": 51091,
     "title": "Bendición de la Naturaleza",
-    "description": "Bendeza a un hombre con el poder de las Creaturas Místicas. Al recibir la bendición, el miembro del grupo tendrá:",
-    "automatic": true,
-    "htmlFile": "es/11338-520c273669311c4e19da.html"
+    "description": "Bendice a otro miembro del grupo con el poder de los espíritus animales. El miembro de tu grupo que recibe la bendición obtiene estos efectos:",
+    "htmlFile": "es/11338-692f4517a5e2f1a022a4.html"
   },
   {
     "id": 11372,
@@ -31215,7 +31179,7 @@
     "sourceRevision": 51950,
     "title": "Simulation Battle",
     "description": "Find Arorong in the Serpent’s Nest, activate the summoning device and battle the simulated Juncea.",
-    "htmlFile": "en/11853-4383a3420dabc190b84f.html"
+    "htmlFile": "en/11853-5bcffad9dc9e31dfdc36.html"
   },
   {
     "id": 11853,
@@ -31223,7 +31187,7 @@
     "sourceRevision": 51950,
     "title": "Combate de Simulación",
     "description": "Busca a Arorong en el Nido de la Serpiente, activa el dispositivo de invocación y combate contra la simulación de Juncea.",
-    "htmlFile": "es/11853-bc4a9b57d4df32262d4d.html"
+    "htmlFile": "es/11853-26fbb2c148afaea7d819.html"
   },
   {
     "id": 11854,
