@@ -1545,7 +1545,7 @@ description = ["Help the archivist aboard the Conchiolina investigate discrepanc
 ["7643"]
 revision = 27858
 source = "Maldição do Barqueiro"
-description = ["Speak to the boatman aboard the Conchiolina to begin this repeatable quest.", "Habla con el barquero a bordo del Conchiolina para empezar esta misión repetible."]
+description = ["Speak to the Boatswain aboard the Conchiolina to start the repeatable quest.", "Habla con el Contramaestre a bordo del Conchiolina para empezar la misión repetible."]
 
 ["7644"]
 revision = 22647
@@ -2117,6 +2117,7 @@ description = ["Meet the automaton Seiyu in Varmunt’s mansion and choose from 
 ["10105"]
 revision = 43722
 source = "Duelo com Sweety"
+title = ["Hey, Sweety!", "Duelo contra Sweety"]
 description = ["Accept Sweety’s challenge and put her strength to the test in a duel.", "Acepta el desafío de Sweety y pon a prueba su fuerza en un duelo."]
 
 ["10106"]

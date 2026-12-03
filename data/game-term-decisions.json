@@ -1052,6 +1052,10 @@
     "7242": [
       2261,
       "malangdo"
+    ],
+    "18022": [
+      10105,
+      "Sweety"
     ]
   },
   "questWikiAliases": {
@@ -2041,6 +2045,15 @@
       "code": "MD_PITAYA_G",
       "sourcePage": 10106,
       "pt": "Pitaya Verde"
+    },
+    "20699": {
+      "key": "4uTrBw",
+      "code": "G_BELLARE3",
+      "sourcePage": 10105,
+      "pt": "Caça-Coração Emboscador",
+      "ptAliases": [
+        "Emboscadores"
+      ]
     }
   },
   "statTooltips": {

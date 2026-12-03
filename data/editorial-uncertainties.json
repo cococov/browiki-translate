@@ -1996,6 +1996,17 @@
     }
   },
   {
+    "page": 7643,
+    "revision": 27858,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:24600": "Client Navi_Npc places Boatswain / Contramaestre / Barqueiro aboard the Conchiolina at conch_in (181, 61). The three daily variants use separate client quest titles 14560, 14561 and 14562."
+    }
+  },
+  {
     "page": 7697,
     "revision": 50481,
     "locales": [
@@ -2037,6 +2048,18 @@
     ],
     "notes": {
       "skill:SJ_UNIVERSESTANCE": "The English and Spanish client describe access to all stances; bROWiki describes only Universe skills. The guide attributes each reading to its source."
+    }
+  },
+  {
+    "page": 8566,
+    "revision": 50675,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:2601": "The ES tooltip lists a 20% Shadow resistance penalty against bosses and players. The Portuguese source excludes players and the EN/PT-BR tooltips mention only boss monsters for the lower penalty. The current server targeting restriction is unverified.",
+      "status:1125": "EFST_SOULCURSE is Soul Curse / Maldición de Alma / Assombração. The English skill tooltip calls it Evil Curse."
     }
   },
   {
@@ -2125,6 +2148,17 @@
     ],
     "notes": {
       "skill:2596": "EN and ES skill descriptions exclude targets with a different active spirit. PT-BR specifies one spirit at a time. The wiki claims a new spirit replaces the old. The note attributes both readings."
+    }
+  },
+  {
+    "page": 8585,
+    "revision": 47221,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:2582": "All three regional descriptions specify that other skills cannot be cast for two seconds. The source describes immobility removable by Book of Dimensions and a mode-wide damage reduction in WoE. The special damage formula including Skill Level − 6 is attested only in the bROWiki revision. The client confirms maximum HP and SP affect damage. The presence of movement lock and WoE reduction on the LATAM server remain unverified."
     }
   },
   {
@@ -2241,6 +2275,30 @@
     }
   },
   {
+    "page": 9430,
+    "revision": 41578,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:3016": "The regional skill descriptions specify one spirit per cast and change the weapon element to match at ten spirits. Resistances and numeric skill bonuses follow the Portuguese source where specified in the article.",
+      "item:6513": "The EN tooltip calls the reagent a Charm. The article uses the inventory name for the individual item."
+    }
+  },
+  {
+    "page": 9431,
+    "revision": 41579,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:3015": "The regional skill descriptions specify one spirit per cast and change the weapon element to match at ten spirits. Resistances and numeric skill bonuses follow the Portuguese source where specified in the article.",
+      "item:6512": "The EN tooltip calls the reagent a Charm. The article uses the inventory name for the individual item."
+    }
+  },
+  {
     "page": 9432,
     "revision": 47497,
     "locales": [
@@ -2250,6 +2308,22 @@
     "notes": {
       "skill:3018": "LATAM describes one Earth Spirit per item and weapon property Earth at ten. bROWiki records extra equipment DEF, physical damage, earth resistance and extra damage against wind enemies, without confirming those effects in the regional tooltip."
     }
+  },
+  {
+    "page": 9610,
+    "revision": 37327,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "item:19317": "The LATAM inventory export has no matching item for this ID. The edition keeps the Portuguese source label.",
+      "item:400177": "The LATAM inventory export has no matching item for this ID. The edition keeps the Portuguese source label."
+    },
+    "provisionalTerms": [
+      "item:19317",
+      "item:400177"
+    ]
   },
   {
     "page": 9641,
@@ -2341,6 +2415,21 @@
     }
   },
   {
+    "page": 10008,
+    "revision": 52069,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:Vidente": "The NPC shown at geffen (110, 104) in bROWiki revision 52069 has no matching regional Navi_Npc marker. The localized prose uses the descriptive Fortune Teller / adivino.",
+      "probability": "The source gives rounded reward rates. The relationship between the displayed random donation bound and the final donation is not specified more precisely."
+    },
+    "provisionalTerms": [
+      "npc:Vidente"
+    ]
+  },
+  {
     "page": 10099,
     "revision": 43684,
     "locales": [
@@ -2350,6 +2439,17 @@
     "notes": {
       "npc:24523": "The client labels Tamarin at ba_maison (70, 145), as does the source daily-quest table. The introduction points one tile away at (71, 145).",
       "npc:24552": "The client labels Library Manager Beta / Bibliotecaria Beta at ba_lib (157, 19), as does the source daily-quest table. Both main quest steps use the adjacent (157, 18)."
+    }
+  },
+  {
+    "page": 10105,
+    "revision": 43722,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "quest:18022": "LATAM quest 18022 identifies the main instance as Hey, Sweety! / Duelo contra Sweety / Duelo com Sweety. Quest 18024 identifies the subquest as Core Collection / Recolección de núcleos / Coleta de Núcleos. Beta Almond / Beta Almendra comes from Navi_Npc 24472 and dialogue uuTrBw."
     }
   },
   {
@@ -3044,6 +3144,18 @@
     }
   },
   {
+    "page": 10537,
+    "revision": 50844,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:5347": "The regional skill tooltips describe increased direct Acidified Zone damage without a 50% coefficient. bROWiki gives a 50% increase plus a separate Formless/Plant formula and says the effect does not apply to damage from the zone left on the ground. The PT-BR tooltips for skills 5340–5343 distinguish the initial hits from the separate zone created against player targets.",
+      "status:1248": "English and Portuguese status labels match the skill. The separate Spanish status EFST_RESEARCHREPORT displays Informe de Investigación."
+    }
+  },
+  {
     "page": 10552,
     "revision": 46211,
     "locales": [
@@ -3085,6 +3197,17 @@
     ],
     "notes": {
       "skill:2463": "The source revision lists no prerequisite. All three regional tooltips require Spirit Sympathy / Afinidad Espiritual / Empatia Elemental at level 1."
+    }
+  },
+  {
+    "page": 10569,
+    "revision": 50891,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:5380": "All three tooltips list Summon Elemental: Serpens Lv. 1 as a sixth prerequisite. The table omits it. The tooltip also specifies that one summoned advanced elemental is enough to cast. Names of summoned entities are presented without the summon skill prefix."
     }
   },
   {

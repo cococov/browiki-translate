@@ -465,6 +465,23 @@
 "Pistola ou Rifle" = ["Pistol or rifle", "Pistola o rifle"]
 "Mira em um alvo para causar dano físico a distância." = ["Aim at one enemy with a pistol or rifle and deal ranged physical damage. Both damage and cast time rise with skill level.", "Apunta a un enemigo con una pistola o un rifle e inflige daño físico a distancia. El daño y el tiempo de conjuración aumentan con el nivel."]
 
+# bROWiki oldid=50571
+[2428]
+"Bardo, Odalisca e evoluções" = ["Bards, Dancers and their advanced jobs", "Bardos, Bailarinas y sus clases avanzadas"]
+"Invoca o espírito dos maiores Artistas de todos os tempos." = ["Summons the spirit of a great performer.", "Invoca el espíritu de un gran intérprete."]
+"Concede efeitos positivos temporariamente a um" = ["Temporarily grants its abilities to one", "Otorga temporalmente sus habilidades a un"]
+"e suas evoluções." = ["of any tier.", "o a una de sus clases avanzadas."]
+"Aumenta a" = ["Increases", "Aumenta la"]
+"durante uma performance." = ["while you perform. The client also says performers receive the same benefits as their party members from songs or dances.", "durante las actuaciones. El cliente también indica que recibes los mismos beneficios que tu grupo al cantar o bailar."]
+"aprendam danças de" = ["use the corresponding skills of", "usen las habilidades equivalentes de las"]
+"e vice-versa, de acordo com as habilidades maximizadas:" = ["and vice versa. To unlock the counterpart, you must know your own skill at level 10:", "y viceversa. Para usar la habilidad equivalente, necesitas la tuya al nivel 10:"]
+"Nv. 10 ←→" = ["Lv. 10 ↔", "Nv. 10 ↔"]
+"Essas habilidades consumirão 50% a mais de" = ["These borrowed skills cost 50% more", "Estas habilidades prestadas consumen un 50 % más de"]
+"Permite que" = ["Allows", "Permite que los"]
+"Bardos" = ["Bards", "Bardos"]
+"Odaliscas" = ["Dancers", "Bailarinas"]
+"velocidade de movimento" = ["movement speed", "velocidad de movimiento"]
+
 # bROWiki oldid=46365
 [2568]
 "Habilita a" = ["Lets you", "Permite"]
@@ -1279,6 +1296,24 @@
 "Encontre Mill Enair" = ["Find Mill Enair, listed as Grandma", "Busca a Mill Enair, que figura como «Abuela»"]
 "De volta ao Conchiolina, reporte a situação ao Arquivista." = ["Report what happened to the archivist aboard the Conchiolina.", "Informa al archivista de lo ocurrido a bordo del Conchiolina."]
 
+# bROWiki oldid=27858
+[7643]
+"A partir de" = ["Available again from", "Vuelve a estar disponible desde las"]
+"3 horas da manhã" = ["3:00 AM", "3:00 a. m."]
+", a quest pode ser repetida" = [", when the daily quest resets.", ", cuando se reinicia la misión diaria."]
+"Dentro do Conchiolina, aceite ajudar o Barqueiro." = ["Aboard the Conchiolina, agree to help the Boatswain.", "A bordo del Conchiolina, acepta ayudar al Contramaestre."]
+", procure pelo Miáugico" = [", find Shaman Meow", ", busca al Chamán Miau"]
+"Retorne ao Barqueiro, que pedirá 5" = ["Return to the Boatswain. He asks for 5", "Vuelve con el Contramaestre. Te pedirá 5"]
+"Você consegue" = ["You can get", "Puedes conseguir"]
+"eliminando" = ["by defeating", "al derrotar"]
+"Basiliscos Guerreiros" = ["Combat Basilisks", "Basiliscos de Combate"]
+"Ao entregar os itens, você receberá 1.200.000 de" = ["Hand in the materials for 1,200,000", "Entrega los materiales para recibir 1.200.000 de"]
+"Agora você pode fazer a missão diária!" = ["You can now accept the daily quest.", "Ya puedes aceptar la misión diaria."]
+"Quest Diária" = ["Daily quest", "Misión diaria"]
+"Converse com o Miáugico" = ["Speak to Shaman Meow", "Habla con el Chamán Miau"]
+"Existem 3 tipos diferentes de amuleto, os itens necessários são pedidos de maneira aleatória, por dia." = ["Each day, Shaman Meow asks for the materials for one of three charms at random:", "Cada día, el Chamán Miau te pide al azar los materiales para uno de tres amuletos:"]
+"Entregue os itens ao Barqueiro, no Conchiolina." = ["Deliver the materials to the Boatswain aboard the Conchiolina.", "Entrega los materiales al Contramaestre a bordo del Conchiolina."]
+
 # bROWiki oldid=22647
 [7644]
 "Essa missão pode ser realizada mais de uma vez!" = ["You can repeat this quest daily.", "Puedes repetir esta misión a diario."]
@@ -1508,6 +1543,22 @@
 "Ao realizar ataques físicos ou mágicos, haverá uma chance de conseguir 1 Alma." = ["Physical and magical attacks then have a chance to restore 1 Soul Energy.", "Tus ataques físicos y mágicos pueden restaurar 1 punto de Energía del alma."]
 "Também ativa com ataques refletidos." = ["Reflected attacks can also trigger the effect.", "Los ataques reflejados también pueden activar el efecto."]
 
+# bROWiki oldid=50675
+[8566]
+"3 Almas" = ["3 Soul Energy", "3 unidades de Energía del alma"]
+"Usa a técnica de manipulação dos mortos." = ["Commands evil souls and consumes 3 Soul Energy.", "Controla almas malignas y consume 3 unidades de Energía del alma."]
+"Tem uma chance de infligir" = ["Has a chance to inflict", "Puede infligir"]
+"Assombração" = ["Soul Curse", "Maldición de Alma"]
+"no alvo e oponentes ao redor." = ["on the target and enemies within 7×7 cells of it.", "al objetivo y a los enemigos en 7×7 celdas a su alrededor."]
+"Em monstros normais: Resistência à propriedade" = ["Normal monsters: resistance to the element", "Monstruos normales: resistencia al elemento"]
+"Em monstros chefes: Resistência à propriedade" = ["Boss monsters: resistance to the element", "Monstruos jefes: resistencia al elemento"]
+"As chances de sofrer o efeito não são reduzidas pelo nível de base nem pelas tolerâncias do alvo." = ["The target’s Base Level and resistances do not lower the chance to apply Soul Curse.", "El nivel base y las resistencias del objetivo no reducen la probabilidad de aplicar Maldición de Alma."]
+"Não funciona contra jogadores," = ["bROWiki excludes players, although the Spanish tooltip lists a 20% reduction against them. bROWiki also excludes", "bROWiki excluye a los jugadores, aunque el cliente en español menciona una reducción del 20 % contra ellos. bROWiki también excluye"]
+"espíritos elementais" = ["elemental spirits", "a los espíritus elementales"]
+"homunculus" = ["homunculi", "homúnculos"]
+"artilharias" = ["turrets", "torretas"]
+"assistentes" = ["mercenaries", "mercenarios"]
+
 # bROWiki oldid=50585
 [8567]
 "Usuário e membros do" = ["You and members of your", "Tú y los miembros de tu"]
@@ -1630,6 +1681,20 @@
 "Aumenta o número máximo de Almas capturadas por" = ["Raises the maximum number of souls you can collect with", "Aumenta el número máximo de almas que puedes reunir con"]
 "Limite" = ["Soul limit", "Límite de almas"]
 "Almas acumuladas aumentam de tamanho e mudam de cor." = ["Stored souls grow larger and change color as you collect more.", "Las almas acumuladas aumentan de tamaño y cambian de color a medida que reúnes más."]
+
+# bROWiki oldid=47221
+[8585]
+"Universo" = ["Universe", "Universo"]
+"Cria uma grande explosão estelar." = ["Creates a nova explosion that consumes your Universal energy.", "Genera una explosión nova que consume toda tu energía universal."]
+"Causa dano físico de propriedade" = ["Deals fixed melee physical damage of the element", "Inflige daño físico fijo cuerpo a cuerpo de elemento"]
+"que não pode ser reduzido." = ["that the client describes as irreducible.", "que el cliente describe como irreducible."]
+"Você ficará imobilizado por 2 segundos após o uso." = ["You cannot use other skills for 2 seconds afterward.", "Durante los 2 segundos siguientes no puedes usar otras habilidades."]
+"ATQ = (Dano base) + (Dano especial)" = ["ATK = (Base damage) + (Special damage)", "ATQ = (Daño base) + (Daño especial)"]
+"Dano especial = [HP máx. ÷ (Nv. da habilidade - 6)] + [SP máx. ÷ (Nv. da habilidade × 2)]" = ["Special damage = [Max HP ÷ (Skill Level - 6)] + [Max SP ÷ (Skill Level × 2)]", "Daño especial = [HP máx. ÷ (nivel de habilidad - 6)] + [SP máx. ÷ (nivel de habilidad × 2)]"]
+"O dano especial é totalmente irredutível, exceto pela redução da" = ["bROWiki lists one exception to irreducible special damage, the mode-wide damage reduction in", "bROWiki cita una excepción para el daño especial por la reducción general de la"]
+"Os 2 segundos imóvel só podem ser removidos através do" = ["bROWiki describes a 2-second immobility effect that can only be removed by", "bROWiki describe un efecto de inmovilidad de 2 segundos que solo puede quitarse con"]
+"Os dois danos são forçadamente" = ["Both components always deal", "Ambos componentes infligen daño de elemento"]
+"Dano base" = ["Base damage", "Daño base"]
 
 # bROWiki oldid=47222
 [8586]
@@ -1891,6 +1956,15 @@
 ", há um Aviso para iniciar a missão de caçada dos" = [", read the notice to start the quest to hunt", ", lee el aviso para iniciar la misión de caza de"]
 "Roborings" = ["Roborings", "Roborings"]
 
+# bROWiki oldid=50502
+[9393]
+"Shuriken Huuma" = ["Huuma Shuriken", "Huuma Shuriken"]
+"Lança o Shuriken Huuma no alvo, atingindo oponentes ao redor dele." = ["Throws a Huuma Shuriken at an enemy and hits others nearby.", "Lanza un Huuma Shuriken contra un enemigo y alcanza a otros que estén cerca."]
+"Um arremesso pode atingir o alvo inúmeras vezes, causando dano físico a distância." = ["Deals ranged physical damage, divided among the enemies hit. Higher levels increase the number of strikes.", "Inflige daño físico a distancia, repartido entre los enemigos alcanzados. A mayor nivel, más golpes."]
+"não pode ser interrompida." = ["cannot be interrupted.", "no se puede interrumpir."]
+"Pode mudar de arma equipada enquanto conjura." = ["You can switch weapons while casting.", "Puedes cambiar de arma mientras conjuras."]
+"O personagem não perderá a arma ao atirá-la." = ["The weapon stays equipped when you throw it.", "El arma sigue en tu equipo cuando la lanzas."]
+
 # bROWiki oldid=50518
 [9395]
 "Melhora suas práticas de arremesso com lâminas." = ["Practice throwing blades to deal more damage with shuriken and kunai.", "Practica el lanzamiento de hojas para infligir más daño con shuriken y kunai."]
@@ -1919,6 +1993,34 @@
 "é dado por" = ["counts as a bonus from", "cuenta como una bonificación de"]
 "equipamentos" = ["equipment", "equipo"]
 
+# bROWiki oldid=41578
+[9430]
+"Usa um amuleto para invocar até 10 Espíritos da Água." = ["Consume one Ice Amulet to summon one Ice Spirit. You can have up to ten spirits at once.", "Consume un Encanto de hielo para invocar un espíritu de hielo. Puedes tener hasta diez espíritus a la vez."]
+"Cada amuleto aumenta o" = ["According to bROWiki, each spirit increases skill", "Según bROWiki, cada espíritu aumenta el"]
+"das habilidades e a resistência aos ataques da propriedade" = ["and resistance to", "de las habilidades y la resistencia al elemento"]
+"Ao atingir o número máximo de amuletos:" = ["At ten spirits, the client changes your weapon element to Water. bROWiki also lists this bonus:", "Con diez espíritus, el cliente indica que el arma pasa a ser de elemento Agua. bROWiki añade esta bonificación:"]
+"Dano físico contra oponentes de propriedade" = ["Physical damage against enemies of the element", "Daño físico contra oponentes de elemento"]
+"O bônus de dano não é acumulativo na fórmula final, ele altera o" = ["The bonus adds to the skill’s base", "La bonificación se suma al"]
+"base da habilidade." = ["coefficient.", "base de la habilidad."]
+"causa 70% do" = ["deals 70% of your", "inflige el 70 % de tu"]
+", com 10 amuletos, passa a causar 270% do" = [", and with ten spirits it deals 270% of your", ", y con diez espíritus inflige el 270 % de tu"]
+"Item" = ["Item", "Objeto"]
+", mas não por" = [", but not by", ", pero no por"]
+
+# bROWiki oldid=41579
+[9431]
+"Usa um amuleto para invocar até 10 Espíritos do Fogo." = ["Consume one Amulet of Fire to summon one Fire Spirit. You can have up to ten spirits at once.", "Consume un Encanto de fuego para invocar un espíritu de fuego. Puedes tener hasta diez espíritus a la vez."]
+"Cada amuleto aumenta o" = ["According to bROWiki, each spirit increases skill", "Según bROWiki, cada espíritu aumenta el"]
+"das habilidades e a resistência aos ataques da propriedade" = ["and resistance to", "de las habilidades y la resistencia al elemento"]
+"Ao atingir o número máximo de amuletos:" = ["At ten spirits, the client changes your weapon element to Fire. bROWiki also lists this bonus:", "Con diez espíritus, el cliente indica que el arma pasa a ser de elemento Fuego. bROWiki añade esta bonificación:"]
+"Dano físico contra oponentes de propriedade" = ["Physical damage against enemies of the element", "Daño físico contra oponentes de elemento"]
+"O bônus de dano não é acumulativo na fórmula final, ele altera o" = ["The bonus adds to the skill’s base", "La bonificación se suma al"]
+"base da habilidade." = ["coefficient.", "base de la habilidad."]
+"causa 90% do" = ["deals 90% of your", "inflige el 90 % de tu"]
+", com 10 amuletos, passa a causar 290% do" = [", and with ten spirits it deals 290% of your", ", y con diez espíritus inflige el 290 % de tu"]
+"Item" = ["Item", "Objeto"]
+", mas não por" = [", but not by", ", pero no por"]
+
 # bROWiki oldid=47497
 [9432]
 "Usa um amuleto para invocar até 10 Espíritos da Terra." = ["Consume one Earth Amulet per cast to summon one Earth Spirit. You can have up to ten spirits at once.", "Consume un Encanto de tierra por uso para invocar a un espíritu de tierra. Puedes tener hasta diez espíritus a la vez."]
@@ -1936,6 +2038,37 @@
 "Atira todos os amuletos contra um alvo." = ["Release all your summoned charms at one target.", "Lanza todos tus amuletos invocados contra un objetivo."]
 "Causando dano mágico de acordo com a propriedade do Amuleto." = ["The magic damage uses the element of the charms.", "El daño mágico tiene el mismo elemento que los amuletos."]
 "ATQM = {ATQM × [(200 × número de amuletos) × (Nv. de base ÷ 100)]}%" = ["Damage = MATK × [(200 × number of charms) × (Base Level ÷ 100)]%", "Daño = ATQM × [(200 × número de amuletos) × (nivel base ÷ 100)]%"]
+
+# bROWiki oldid=37327
+[9610]
+"Rune Miracle" = ["Rune Miracle", "Milagro de las Runas"]
+"Ao usar uma" = ["When you use a", "Al usar una"]
+", ativa efeitos extras." = [", the equipment adds the effects below.", ", el equipo añade los efectos indicados abajo."]
+"Thurisaz" = ["Turisus Runestone", "Piedra Rúnica Turisus"]
+"+30 e" = ["+30 and", "+30 e"]
+"Isa" = ["Isia Runestone", "Piedra Rúnica Isia"]
+"Regenera 500 de" = ["Restores 500", "Recupera 500 de"]
+"Hagalaz" = ["Hagalas Runestone", "Piedra Rúnica Hagalas"]
+"Reflete 10% do dano físico recebido." = ["Reflects 10% of physical damage taken.", "Refleja el 10 % del daño físico recibido."]
+"Drena 1.000 de" = ["Drains 1,000", "Drena 1.000 de"]
+"Othila" = ["Asir Runestone", "Piedra Rúnica Asir"]
+"+10 e" = ["+10 and", "+10 y"]
+"Regenera +40 de" = ["Restores 40", "Recupera 40 de"]
+"Raido" = ["Rhydo Runestone", "Piedra Rúnica Rhydo"]
+"O usuário não pode ser empurrado." = ["Prevents knockback.", "Impide que te empujen."]
+"Regenera 100% de" = ["Restores 100% of your", "Recupera el 100 % de tus"]
+"Remove" = ["Removes", "Elimina"]
+"Máscaras de Renegado" = ["Shadow Chaser masks", "máscaras de Perseguidor de Sombras"]
+"Conjuração fixa de" = ["Fixed cast time of", "Tiempo de conjuración fija de"]
+"Instantâneo" = ["Instant", "Instantáneo"]
+"Berkana" = ["Verkana Runestone", "Piedra Rúnica Verkana"]
+"Ao receber danos físicos, 10% de chance de autoconjurar" = ["Taking physical damage has a 10% chance to autocast", "Al recibir daño físico, tienes un 10 % de probabilidad de autolanzar"]
+"Elmo refinado no +6 ou mais: Chance de autoconjurar +20% adicional." = ["With the helmet refined to +6 or higher, adds 20 percentage points to the autocast chance.", "Con el casco refinado a +6 o más, añade 20 puntos porcentuales a la probabilidad de autolanzamiento."]
+"Elmo refinado no +8 ou mais: Chance de autoconjurar +20% adicional." = ["At +8 or higher, adds another 20 percentage points.", "A +8 o más, añade otros 20 puntos porcentuales."]
+"Desequipar o equipamento que fornece o Milagre das Runas remove os efeitos extras das runas." = ["Unequipping the gear that grants Rune Miracle removes the additional rune effects.", "Quitarte el equipo que otorga Milagro de las Runas elimina los efectos adicionales de las runas."]
+"ao usar a runa." = ["when you use the rune.", "al usar la runa."]
+"velocidade de ataque" = ["attack speed", "velocidad de ataque"]
+"Habilidade" = ["Skill", "Habilidad"]
 
 # bROWiki oldid=46497
 [9613]
@@ -2038,6 +2171,26 @@
 "Búfalo Ladrão" = ["Bowie Buffalo Bandits", "Bandidos búfalo de Bowie"]
 "Búfalo Bandido" = ["Buffalo Bandit Sharpshooters", "Bandidos búfalo tiradores"]
 
+# bROWiki oldid=52069
+[10008]
+"Espera:" = ["Reset:", "Reinicio:"]
+"4 da manhã." = ["4:00 a.m.", "4:00 a. m."]
+"Aproxime-se do Vidente" = ["Approach the fortune teller", "Acércate al adivino"]
+"se comunica apenas por aproximação. Ele pedirá zeny duas vezes para você." = ["only speaks to you when you approach. He asks for Zeny twice.", "solo te habla al acercarte. Te pide zenys dos veces."]
+"A quantidade de zeny pedida varia de acordo com a seguinte fórmula:" = ["The requested amount follows this formula:", "La cantidad que te pide sigue esta fórmula:"]
+"x" = ["x", "x"]
+"< [(Aleatório entre 10.000 e 12.500) × 100]" = ["< [(Random integer from 10,000 to 12,500) × 100]", "< [(número aleatorio entre 10.000 y 12.500) × 100]"]
+"Se seu zeny atual for menor que" = ["If you have less Zeny than", "Si tienes menos zenys que"]
+", você não poderá doar." = [", you cannot donate.", ", no puedes donar."]
+"Na segunda vez que pedir zeny, ele recompensará você com um" = ["After the second request, he gives you a", "Tras el segundo pedido, te entrega un"]
+"Prêmio Aleatório" = ["random reward", "premio al azar"]
+"Você pode repetir essa interação 3 vezes por dia." = ["You can repeat the interaction up to three times a day.", "Puedes repetir la interacción hasta tres veces al día."]
+"Item" = ["Item", "Objeto"]
+"Visuais anteriores" = ["Previous costumes", "Disfraces de ediciones anteriores"]
+"3ª Edição" = ["3rd edition", "3.ª edición"]
+"2ª Edição" = ["2nd edition", "2.ª edición"]
+"1ª Edição" = ["1st edition", "1.ª edición"]
+
 # bROWiki oldid=49012
 [10011]
 "Durante a troca, há 0,0056% de chance de conseguir 1 dos Visuais:" = ["Each exchange gives you a 0.0056% chance to receive one of the following costumes.", "En cada intercambio tienes un 0,0056 % de probabilidad de recibir uno de los siguientes objetos de disfraz."]
@@ -2071,6 +2224,19 @@
 "653.800" = ["653,800", "653.800"]
 "500.000" = ["500,000", "500.000"]
 "300.000" = ["300,000", "300.000"]
+
+# bROWiki oldid=43722
+[10105]
+"Aceite o duelo com Sweety enquanto Amêndoa observa." = ["Accept Sweety’s challenge while Beta Almond watches.", "Acepta el desafío de Sweety mientras observa Beta Almendra."]
+"Retorno" = ["Reset", "Reinicio"]
+"Reseta 4 horas da manhã" = ["Resets at 4:00 a.m.", "Se reinicia a las 4:00 a. m."]
+"Fale com Amêndoa" = ["Speak to Beta Almond", "Habla con Beta Almendra"]
+"Coletar Núcleos" = ["Core Collection", "Recolección de núcleos"]
+"com Amêndoa" = ["with Beta Almond", "con Beta Almendra"]
+"Para coletar, clique nas Autômatas Quebradas marcadas no mapa." = ["by clicking the broken automatons marked on the map.", "haciendo clic en los autómatas averiados marcados en el mapa."]
+"Emboscadores" = ["Heart Hunter Ambushers", "Cazacorazones Ambusher"]
+"Retorne para o mini aeroporto e fale com Amêndoa para sair da" = ["Return to the small airfield and speak to Beta Almond to leave the", "Vuelve al aeródromo y habla con Beta Almendra para salir de la"]
+", pegue sua recompensa com com Amêndoa" = [", claim your reward from Beta Almond", ", reclama tu recompensa con Beta Almendra"]
 
 # bROWiki oldid=43721
 [10106]
@@ -2896,6 +3062,22 @@
 "Regen. de" = ["Restores", "Recupera"]
 "Item" = ["Item", "Objeto"]
 
+# bROWiki oldid=50844
+[10537]
+"Faz uma descoberta e cria um reporte disso." = ["Applies the caster’s experimental research for 150 seconds.", "Aplica durante 150 segundos los resultados de la investigación del usuario."]
+"Entra em estado de [" = ["Grants [", "Otorga el estado ["]
+"], aumentando o dano de Atirar Ácidos em 50%." = ["] and increases the direct damage of Acidified Zone skills. bROWiki lists a 50% increase in the formula below.", "], que el cliente muestra como «Informe de Investigación». Aumenta el daño directo de Zona Acidificada. La fórmula de bROWiki indica un aumento del 50 %."]
+"Causa dano ainda maior contra as raças" = ["These skills deal extra damage to monsters of the following races:", "Estas habilidades infligen daño adicional a los monstruos de las razas"]
+"As habilidades de Atirar Ácido passam a consumir 1 frasco ao invés de 2." = ["Each Acidified Zone cast consumes one Acid Bottle, down from two.", "Cada lanzamiento de Zona Acidificada consume una botella de ácido en vez de dos."]
+"Sem Eureka:" = ["Without Research Report:", "Sin Eureka:"]
+"Com Eureka:" = ["With Research Report:", "Con Eureka:"]
+"Com Eureka e contra Amorfo e Planta:" = ["With Research Report against Formless and Plant monsters:", "Con Eureka contra monstruos Amorfo y Planta:"]
+"ATQ = [(Dano final) × 1,5] + {[POD × (1 + Nv. de Manipular Poção)] × 1,5}%" = ["ATK = [(Final damage) × 1.5] + {[POW × (1 + Bionic Pharmacy Level)] × 1.5}%", "ATQ = [(Daño final) × 1,5] + {[POD × (1 + nivel de Manipular Poción)] × 1,5}%"]
+"Se a conjuração for interrompida, não consome" = ["Interrupting the cast preserves your", "Interrumpir la conjuración conserva tus"]
+"Não afeta o dano causado pela Zona Acidificada." = ["According to bROWiki, the buff leaves damage from the acid field on the ground unchanged.", "Según bROWiki, el efecto no aumenta el daño del área de ácido que queda en el suelo."]
+"ATQ = (Dano final)%" = ["ATK = (Final damage)%", "ATQ = (Daño final)%"]
+"ATQ = [(Dano final) × 1,5]%" = ["ATK = [(Final damage) × 1.5]%", "ATQ = [(Daño final) × 1,5]%"]
+
 # bROWiki oldid=46170
 [10539]
 "Arco ou Chicote ou Instrumento musical" = ["Bow, whip or musical instrument", "Arco, látigo o instrumento musical"]
@@ -2977,6 +3159,26 @@
 "Agni" = ["Agni", "Agni"]
 "Chandra" = ["Tera", "Tera"]
 "Varuna" = ["Aqua", "Aqua"]
+
+# bROWiki oldid=50891
+[10569]
+"Elemental Evoluído" = ["Advanced elemental", "Elemental superior"]
+"Nv. 5" = ["Lv. 5. Also requires Summon Elemental: Serpens Lv. 1.", "Nv. 5. También requiere Invocar Elemental: Serpens Nv. 1."]
+"Oponentes na área receberão dano mágico." = ["Deals magic damage to opponents within 13×13 cells centered on you.", "Inflige daño mágico a los oponentes en 13×13 celdas a tu alrededor."]
+"Se forem de raça" = ["Deals additional damage to", "Inflige daño adicional a los enemigos de raza"]
+", há um bônus no dano causado." = [" monsters.", "."]
+"A" = ["The", "El"]
+"propriedade" = ["element", "elemento"]
+"do ataque depende do Elemental invocado." = ["of the attack matches the elemental you have summoned.", "del ataque coincide con el del elemental que hayas invocado."]
+"ATQM = {[(Dano base + (FEI × 10)] × (Nv. de base ÷ 100)}%" = ["MATK = {[Base damage + (SPL × 10)] × (Base Level ÷ 100)}%", "ATQM = {[Daño base + (HEC × 10)] × (nivel base ÷ 100)}%"]
+"Só pode ser conjurada se" = ["You need one advanced elemental active to cast this skill (", "Necesitas tener un elemental superior activo para lanzar esta habilidad ("]
+"Serpens" = ["Serpens", "Serpens"]
+"Ardor" = ["Ador", "Ardor"]
+"Diluvium" = ["Diluvio", "Diluvio"]
+"Procella" = ["Procella", "Procella"]
+"Terremotus" = ["Terremotus", "Terremotus"]
+"estiverem invocados." = [").", ")."]
+"do ataque é definido pelo Elemental:" = ["of the attack for each elemental:", "del ataque según el elemental:"]
 
 # bROWiki oldid=46056
 [10570]

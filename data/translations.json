@@ -309,7 +309,7 @@
     "sourceRevision": 51945,
     "title": "MVP",
     "description": "How to recognize MVP monsters, who receives the MVP reward, and how its bonus EXP and item drops work.",
-    "htmlFile": "en/81-3c14a36fb25bb41f0219.html"
+    "htmlFile": "en/81-ac69baee09efbc9380fa.html"
   },
   {
     "id": 81,
@@ -317,7 +317,7 @@
     "sourceRevision": 51945,
     "title": "MVP",
     "description": "Cómo reconocer a los monstruos MVP, quién recibe la recompensa y cómo se reparten los objetos y la EXP adicional.",
-    "htmlFile": "es/81-b51b86505c4227033be9.html"
+    "htmlFile": "es/81-e06721a78d68931f0b7d.html"
   },
   {
     "id": 82,
@@ -362,7 +362,7 @@
     "title": "Quests",
     "description": "Find quests and learn how to complete them to earn rewards.",
     "automatic": true,
-    "htmlFile": "en/87-44fc37c6774b2accd201.html"
+    "htmlFile": "en/87-58564837115f242fff31.html"
   },
   {
     "id": 87,
@@ -371,7 +371,7 @@
     "title": "Misiones",
     "description": "Encuentra misiones y consulta cómo completarlas para obtener recompensas.",
     "automatic": true,
-    "htmlFile": "es/87-70fb9cb4aed30c5a5486.html"
+    "htmlFile": "es/87-3b3121c496d915a5e8db.html"
   },
   {
     "id": 88,
@@ -398,7 +398,7 @@
     "title": "Instances",
     "description": "Instance entry, level requirements, rewards, and cooldowns.",
     "automatic": true,
-    "htmlFile": "en/89-4a51ba92fff82abb9146.html"
+    "htmlFile": "en/89-5194225efd29d7d7fb5b.html"
   },
   {
     "id": 89,
@@ -407,7 +407,7 @@
     "title": "Instancias",
     "description": "Acceso a instancias, niveles requeridos, recompensas y tiempos de recarga.",
     "automatic": true,
-    "htmlFile": "es/89-6659dd88466a2c735278.html"
+    "htmlFile": "es/89-24cd6a4532ff9acb128c.html"
   },
   {
     "id": 90,
@@ -18256,18 +18256,16 @@
     "locale": "en",
     "sourceRevision": 50571,
     "title": "Bard and Dancer Spirits",
-    "description": "He invokes the spirit of the greatest artists of all time. Temporarily buffs a character of the following job: Bard or Dancer and their advanced classes.",
-    "automatic": true,
-    "htmlFile": "en/2428-1cd23db4edb236ec86c7.html"
+    "description": "Summons the spirit of a great performer. Temporarily grants its abilities to one Bard or Dancer of any tier.",
+    "htmlFile": "en/2428-a53a271ddc5c5fb2132a.html"
   },
   {
     "id": 2428,
     "locale": "es",
     "sourceRevision": 50571,
     "title": "Espíritus de Bardo y Bailarina",
-    "description": "Invoca el espíritu de los mayores artistas de todos los tiempos.",
-    "automatic": true,
-    "htmlFile": "es/2428-b49bb6a25cc32d487831.html"
+    "description": "Invoca el espíritu de un gran intérprete. Otorga temporalmente sus habilidades a un Bardo o Bailarina o a una de sus clases avanzadas.",
+    "htmlFile": "es/2428-a2fcd90b97c8ad861e50.html"
   },
   {
     "id": 2502,
@@ -21266,18 +21264,16 @@
     "locale": "en",
     "sourceRevision": 27858,
     "title": "Boatman’s Curse",
-    "description": "Speak to the boatman aboard the Conchiolina to begin this repeatable quest.",
-    "automatic": true,
-    "htmlFile": "en/7643-c7768a36ce931304fb85.html"
+    "description": "Speak to the Boatswain aboard the Conchiolina to start the repeatable quest.",
+    "htmlFile": "en/7643-68ad30927fc20c812ca3.html"
   },
   {
     "id": 7643,
     "locale": "es",
     "sourceRevision": 27858,
     "title": "Maldición del barquero",
-    "description": "Habla con el barquero a bordo del Conchiolina para empezar esta misión repetible.",
-    "automatic": true,
-    "htmlFile": "es/7643-7594eb034eed6c4d591f.html"
+    "description": "Habla con el Contramaestre a bordo del Conchiolina para empezar la misión repetible.",
+    "htmlFile": "es/7643-45731f3c53b5229d7650.html"
   },
   {
     "id": 7644,
@@ -22262,18 +22258,16 @@
     "locale": "en",
     "sourceRevision": 50675,
     "title": "Evil Soul Curse",
-    "description": "It uses the technique of manipulation of the dead. You have a chance to inflict The Shadow The target and the opponents around.",
-    "automatic": true,
-    "htmlFile": "en/8566-03e145f5abbcdaa0ee7b.html"
+    "description": "Commands evil souls and consumes 3 Soul Energy. Has a chance to inflict Soul Curse on the target and enemies within 7×7 cells of it.",
+    "htmlFile": "en/8566-4eb866e384155fb9f052.html"
   },
   {
     "id": 8566,
     "locale": "es",
     "sourceRevision": 50675,
     "title": "Maldición de Alma Maligna",
-    "description": "Se utiliza la técnica de manipulación de los muertos. Tiene una oportunidad de infligir sombra en el objetivo y los oponentes alrededor.",
-    "automatic": true,
-    "htmlFile": "es/8566-dc9e39dccd7196b7edc6.html"
+    "description": "Controla almas malignas y consume 3 unidades de Energía del alma. Puede infligir Maldición de Alma al objetivo y a los enemigos en 7×7 celdas a su alrededor.",
+    "htmlFile": "es/8566-2513a7fc2e246a5fe175.html"
   },
   {
     "id": 8567,
@@ -22580,18 +22574,16 @@
     "locale": "en",
     "sourceRevision": 47221,
     "title": "Nova Explosion",
-    "description": "It produces a great star explosion. Cause of physical property damage Neutral which cannot be reduced. You will be immobilized for 2 seconds after use.",
-    "automatic": true,
-    "htmlFile": "en/8585-aeed1978449bf92cfcf0.html"
+    "description": "Creates a nova explosion that consumes your Universal energy. Deals fixed melee physical damage of the element Neutral that the client describes as irreducible.",
+    "htmlFile": "en/8585-cde8e1adf3c70cfe6bcc.html"
   },
   {
     "id": 8585,
     "locale": "es",
     "sourceRevision": 47221,
     "title": "Explosión Nova",
-    "description": "Crea una gran explosión estelar. Causa de daño físico de propiedad Neutral que no se puede reducir. Se quedará inmovilizado por 2 segundos después del uso.",
-    "automatic": true,
-    "htmlFile": "es/8585-58c31ad70a7ab3e15bc3.html"
+    "description": "Genera una explosión nova que consume toda tu energía universal. Inflige daño físico fijo cuerpo a cuerpo de elemento Neutral que el cliente describe como irreducible.",
+    "htmlFile": "es/8585-7c200a0a7f5e883eaef1.html"
   },
   {
     "id": 8586,
@@ -23978,18 +23970,16 @@
     "locale": "en",
     "sourceRevision": 50502,
     "title": "Throw Huuma Shuriken",
-    "description": "Shuriken Huuma is targeted by the opponents around him. A throw can reach the target many times, causing physical damage to the distance.",
-    "automatic": true,
-    "htmlFile": "en/9393-0c45b85d31347bf421af.html"
+    "description": "Throws a Huuma Shuriken at an enemy and hits others nearby. Deals ranged physical damage, divided among the enemies hit. Higher levels increase the number of strikes.",
+    "htmlFile": "en/9393-c2cec2de3b6652f53e4b.html"
   },
   {
     "id": 9393,
     "locale": "es",
     "sourceRevision": 50502,
     "title": "Arrojar Huuma Shuriken",
-    "description": "Lanzar el Shuriken Huuma en el objetivo, alcanzando a los oponentes alrededor de él. Un arremetamiento puede alcanzar el objetivo muchas veces, causando daño físico a distancia.",
-    "automatic": true,
-    "htmlFile": "es/9393-71f26a8d042f493b957d.html"
+    "description": "Lanza un Huuma Shuriken contra un enemigo y alcanza a otros que estén cerca. Inflige daño físico a distancia, repartido entre los enemigos alcanzados. A mayor nivel, más golpes.",
+    "htmlFile": "es/9393-d4830f36c8dbd91a6ac1.html"
   },
   {
     "id": 9395,
@@ -24110,36 +24100,32 @@
     "locale": "en",
     "sourceRevision": 41578,
     "title": "Ice Charm",
-    "description": "Use an amulet to invoke up to 10 Spirits of Water. Each amulet increases the MATK The ability and resistance to the attack of property Water.",
-    "automatic": true,
-    "htmlFile": "en/9430-9459631008bb8572513f.html"
+    "description": "Consume one Ice Amulet to summon one Ice Spirit. You can have up to ten spirits at once. According to bROWiki, each spirit increases skill MATK and resistance to Water.",
+    "htmlFile": "en/9430-769fb64ff98e806ed330.html"
   },
   {
     "id": 9430,
     "locale": "es",
     "sourceRevision": 41578,
     "title": "Amuleto de Hielo",
-    "description": "Utilice un amuleto para invocar hasta 10 Espíritus del Agua. Cada amuleto aumenta el ATQM las habilidades y la resistencia a los ataques de la propiedad Agua.",
-    "automatic": true,
-    "htmlFile": "es/9430-16cb11e903108899a297.html"
+    "description": "Consume un Encanto de hielo para invocar un espíritu de hielo. Puedes tener hasta diez espíritus a la vez.",
+    "htmlFile": "es/9430-e64f3a3543e011850e1b.html"
   },
   {
     "id": 9431,
     "locale": "en",
     "sourceRevision": 41579,
     "title": "Fire Charm",
-    "description": "Use an amulet to invoke up to 10 Fire Spirit. Each amulet increases the MATK The ability and resistance to the attack of property Fire. To reach the maximum number of amulets:",
-    "automatic": true,
-    "htmlFile": "en/9431-47fddadd24b3eece492a.html"
+    "description": "Consume one Amulet of Fire to summon one Fire Spirit. You can have up to ten spirits at once. According to bROWiki, each spirit increases skill MATK and resistance to Fire.",
+    "htmlFile": "en/9431-a84b346e851ca5cb8e49.html"
   },
   {
     "id": 9431,
     "locale": "es",
     "sourceRevision": 41579,
     "title": "Amuleto de Fuego",
-    "description": "Utilice un amuleto para invocar hasta 10 Espíritus del Fuego. Cada amuleto aumenta el ATQM las habilidades y la resistencia a los ataques de la propiedad Fuego.",
-    "automatic": true,
-    "htmlFile": "es/9431-95d9d8373d517008e753.html"
+    "description": "Consume un Encanto de fuego para invocar un espíritu de fuego. Puedes tener hasta diez espíritus a la vez.",
+    "htmlFile": "es/9431-6ef0134b1ce172c3f866.html"
   },
   {
     "id": 9432,
@@ -24269,8 +24255,7 @@
     "sourceRevision": 37327,
     "title": "The Miracle of the Runes",
     "description": "Learn which additional effects can activate when a character uses a rune.",
-    "automatic": true,
-    "htmlFile": "en/9610-908de00c2890bc45e3c0.html"
+    "htmlFile": "en/9610-a27176e8ff05d9ea392e.html"
   },
   {
     "id": 9610,
@@ -24278,8 +24263,7 @@
     "sourceRevision": 37327,
     "title": "El milagro de las runas",
     "description": "Consulta qué efectos adicionales pueden activarse cuando un personaje usa una runa.",
-    "automatic": true,
-    "htmlFile": "es/9610-68274eedb8ba646c7ddc.html"
+    "htmlFile": "es/9610-0eb1d5fdc8ed5a9be76d.html"
   },
   {
     "id": 9613,
@@ -24895,8 +24879,7 @@
     "sourceRevision": 52069,
     "title": "Daily Treasure",
     "description": "Find the fortune teller in Geffen to discover what he offers in exchange for payment.",
-    "automatic": true,
-    "htmlFile": "en/10008-245be5b9ecd035c3bf9c.html"
+    "htmlFile": "en/10008-8378fbbeb3592ad16613.html"
   },
   {
     "id": 10008,
@@ -24904,8 +24887,7 @@
     "sourceRevision": 52069,
     "title": "Tesoro diario",
     "description": "Busca al adivino en Geffen para descubrir qué ofrece a cambio de un pago.",
-    "automatic": true,
-    "htmlFile": "es/10008-f0947e288e513e1ee465.html"
+    "htmlFile": "es/10008-423ec80149cffb226ad4.html"
   },
   {
     "id": 10011,
@@ -25022,7 +25004,7 @@
     "title": "Varmunt’s Mansion",
     "description": "Savi Varmunt was born in a small rural village in the Republic of Schwartzwald, in 667 AD (After the War).",
     "automatic": true,
-    "htmlFile": "en/10053-e6d3eb5c4f836c99a380.html"
+    "htmlFile": "en/10053-8b271e8011d5887954d5.html"
   },
   {
     "id": 10053,
@@ -25031,7 +25013,7 @@
     "title": "Mansión de Varmunt",
     "description": "El Sábio Varmunt nació en un pequeño pueblo rural en la República de Schwartzwald, en 667 d.C. (Después de la Guerra).",
     "automatic": true,
-    "htmlFile": "es/10053-368edece8a11cdafc6d0.html"
+    "htmlFile": "es/10053-c8728762d8286d4a8416.html"
   },
   {
     "id": 10054,
@@ -25040,7 +25022,7 @@
     "title": "Legacy of the Sage",
     "description": "Begin with the NPC “Rookie” at sp_cor (255, 285). The quest requires base level 130.",
     "automatic": true,
-    "htmlFile": "en/10054-b6dc7da9694357856d5e.html"
+    "htmlFile": "en/10054-12baeaa63b6d168ed2a0.html"
   },
   {
     "id": 10054,
@@ -25049,7 +25031,7 @@
     "title": "El legado del sabio",
     "description": "Empieza con el personaje «Lukie» en sp_cor (255, 285). Necesitas nivel base 130.",
     "automatic": true,
-    "htmlFile": "es/10054-f2c525d19d7cab990212.html"
+    "htmlFile": "es/10054-eee189f87582ec854610.html"
   },
   {
     "id": 10055,
@@ -25215,19 +25197,17 @@
     "id": 10105,
     "locale": "en",
     "sourceRevision": 43722,
-    "title": "Hey, Sweetie!",
+    "title": "Hey, Sweety!",
     "description": "Accept Sweety’s challenge and put her strength to the test in a duel.",
-    "automatic": true,
-    "htmlFile": "en/10105-0ff75ee0e57059fb6846.html"
+    "htmlFile": "en/10105-9769995ec059c5aac9cd.html"
   },
   {
     "id": 10105,
     "locale": "es",
     "sourceRevision": 43722,
-    "title": "Duelo con Sweety",
+    "title": "Duelo contra Sweety",
     "description": "Acepta el desafío de Sweety y pon a prueba su fuerza en un duelo.",
-    "automatic": true,
-    "htmlFile": "es/10105-a9d8a24aea7b14690b08.html"
+    "htmlFile": "es/10105-706df5cd81a06ff52f79.html"
   },
   {
     "id": 10106,
@@ -28078,18 +28058,16 @@
     "locale": "en",
     "sourceRevision": 50844,
     "title": "Research Report",
-    "description": "He makes a discovery and makes a report of it. In the state of [Research Report], Increasing the damage of shooting acids by 50%.",
-    "automatic": true,
-    "htmlFile": "en/10537-c01303eedc113d7a96a1.html"
+    "description": "Applies the caster’s experimental research for 150 seconds.",
+    "htmlFile": "en/10537-921f0cf29f51b3ed2e9f.html"
   },
   {
     "id": 10537,
     "locale": "es",
     "sourceRevision": 50844,
     "title": "Eureka",
-    "description": "Hacer una descubrimiento y crear un informe de ello. Entra en estado de [Eureka], aumentando el daño de tiro ácido en un 50%. Causa más daño a las razas Amorfo y Planta.",
-    "automatic": true,
-    "htmlFile": "es/10537-9480aef3d76bf85c0e69.html"
+    "description": "Aplica durante 150 segundos los resultados de la investigación del usuario.",
+    "htmlFile": "es/10537-f40b2b37ef6428541692.html"
   },
   {
     "id": 10538,
@@ -28638,18 +28616,16 @@
     "locale": "en",
     "sourceRevision": 50891,
     "title": "Elemental Buster",
-    "description": "Draws a circle of the five elements around you. Opponents in the area will receive magical damage. If they are of race Dragon or Formless, There is a bonus on the damage caused.",
-    "automatic": true,
-    "htmlFile": "en/10569-650aa4d0577f0ce2c50f.html"
+    "description": "Draws a circle of the five elements around you. Deals magic damage to opponents within 13×13 cells centered on you. Deals additional damage to Dragon or Formless monsters.",
+    "htmlFile": "en/10569-15057a50487cc2b3bea2.html"
   },
   {
     "id": 10569,
     "locale": "es",
     "sourceRevision": 50891,
     "title": "Círculo Elemental",
-    "description": "Traza a tu alrededor un círculo de los cinco elementos. Los oponentes en la zona recibirán daños mágicos. Si es de raza Dragón o Amorfo, Hay una bonificación en el daño causado.",
-    "automatic": true,
-    "htmlFile": "es/10569-838e8718274b477f7ff4.html"
+    "description": "Traza a tu alrededor un círculo de los cinco elementos. Inflige daño mágico a los oponentes en 13×13 celdas a tu alrededor.",
+    "htmlFile": "es/10569-64b72cff7a6fe7a04169.html"
   },
   {
     "id": 10570,
