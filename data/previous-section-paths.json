@@ -5399,5 +5399,21 @@
     "user-content-Configura.C3.A7.C3.B5es": [
       "configuraciones"
     ]
+  },
+  "10565:en": {
+    "user-content-Status_do_Elemental": [
+      "the-elemental-status"
+    ],
+    "user-content-Diluvium": [
+      "summon-elemental-diluvio-2"
+    ]
+  },
+  "10565:es": {
+    "user-content-Status_do_Elemental": [
+      "el-estado-del-elemental"
+    ],
+    "user-content-Diluvium": [
+      "invocar-elemental-diluvio-2"
+    ]
   }
 }

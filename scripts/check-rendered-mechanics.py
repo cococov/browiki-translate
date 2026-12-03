@@ -160,6 +160,14 @@ CASES = (
     (11068, 48923, "tr", r"Anterior\s+Mestres Taekwons", r"Previous\s+Star Emperor", r"Anterior\s+Emperador Estelar"),
     (11072, 52016, "tr", r"Anterior\s+Ninjas", r"Previous\s+Kagerou", r"Anterior\s+Kagerou"),
     (11073, 49751, "tr", r"Anterior\s+Ninjas", r"Previous\s+Oboro", r"Anterior\s+Oboro"),
+    (6502, 49106, "td", r"^Reseta 4h da manhã$",
+     r"^Resets at 4:00 a\.m\.$", r"^Se reinicia a las 04:00\.$"),
+    (6502, 49106, "li", r"ligar os interruptores 2 e 4",
+     r"turn on switches 2 and 4", r"enciende los interruptores 2 y 4"),
+    (8936, 41365, "li", r"20 vezes o valor de CP do monstro",
+     r"ATK is 20 times Miguel’s CP", r"ATQ de los discos es 20 veces el CP de Miguel"),
+    (10565, 45986, "block", r"Usa uma Pedra para evoluir",
+     r"Consume 1 Ice Stone to upgrade Aqua", r"Consume 1 Piedra del Agua para evolucionar a Aqua"),
 )
 
 

@@ -58,7 +58,7 @@
     "title": "Glossary",
     "description": "Common abbreviations and terms used by Ragnarok Online players.",
     "automatic": true,
-    "htmlFile": "en/63-ffcf16deec205ffd29e7.html"
+    "htmlFile": "en/63-8f435aadc1df24c38311.html"
   },
   {
     "id": 63,
@@ -67,7 +67,7 @@
     "title": "Glosario",
     "description": "Términos y abreviaturas que usan los jugadores de Ragnarok Online.",
     "automatic": true,
-    "htmlFile": "es/63-5699adc1db634818dde4.html"
+    "htmlFile": "es/63-9443729fa580856f07d7.html"
   },
   {
     "id": 64,
@@ -307,7 +307,7 @@
     "sourceRevision": 51945,
     "title": "MVP",
     "description": "How to recognize MVP monsters, who receives the MVP reward, and how its bonus EXP and item drops work.",
-    "htmlFile": "en/81-0cc93b6641a85d9efc38.html"
+    "htmlFile": "en/81-a2a63a5f7eaa5e50dbe9.html"
   },
   {
     "id": 81,
@@ -315,7 +315,7 @@
     "sourceRevision": 51945,
     "title": "MVP",
     "description": "Cómo reconocer a los monstruos MVP, quién recibe la recompensa y cómo se reparten los objetos y la EXP adicional.",
-    "htmlFile": "es/81-5fa067cf7cf564f3805b.html"
+    "htmlFile": "es/81-d7b85eb1f1ee798cbae5.html"
   },
   {
     "id": 82,
@@ -19119,8 +19119,7 @@
     "sourceRevision": 49106,
     "title": "Central Laboratory",
     "description": "Witness a laboratory experiment in which the central computer begins issuing commands on its own.",
-    "automatic": true,
-    "htmlFile": "en/6502-27307527efa7d9e3e376.html"
+    "htmlFile": "en/6502-64031e591ae7c1d0dd5e.html"
   },
   {
     "id": 6502,
@@ -19128,8 +19127,7 @@
     "sourceRevision": 49106,
     "title": "Laboratorio Central",
     "description": "Presencia un experimento de laboratorio en el que la computadora central empieza a dar órdenes por su cuenta.",
-    "automatic": true,
-    "htmlFile": "es/6502-349069cba0bca4a7205c.html"
+    "htmlFile": "es/6502-b617e4981b0a8eb279e1.html"
   },
   {
     "id": 6503,
@@ -20369,8 +20367,7 @@
     "sourceRevision": 28609,
     "title": "Ritual of Coronation",
     "description": "Attend the coronation of Rune-Midgard’s new king and investigate what happened in the royal chamber in the past.",
-    "automatic": true,
-    "htmlFile": "en/7230-c3012b2da0c26b710b00.html"
+    "htmlFile": "en/7230-b6b9cc94dbbd6ec38138.html"
   },
   {
     "id": 7230,
@@ -20378,8 +20375,7 @@
     "sourceRevision": 28609,
     "title": "Ritual de coronación",
     "description": "Asiste a la coronación del nuevo rey de Rune-Midgard e investiga qué ocurrió en el pasado en la cámara real.",
-    "automatic": true,
-    "htmlFile": "es/7230-328703c71ef5f89cd293.html"
+    "htmlFile": "es/7230-51f75185d3fe67b77e2c.html"
   },
   {
     "id": 7231,
@@ -22865,8 +22861,7 @@
     "sourceRevision": 41365,
     "title": "OS Mission",
     "description": "Join the rebels on a mission to drive the monsters out of the OS district.",
-    "automatic": true,
-    "htmlFile": "en/8936-1072c75eac7d3166d91c.html"
+    "htmlFile": "en/8936-fa22876c44d01a655090.html"
   },
   {
     "id": 8936,
@@ -22874,8 +22869,7 @@
     "sourceRevision": 41365,
     "title": "Misión OS",
     "description": "Únete a los rebeldes en su misión para expulsar a los monstruos del distrito OS.",
-    "automatic": true,
-    "htmlFile": "es/8936-f5d727d69c69c15dd610.html"
+    "htmlFile": "es/8936-e403e5554c63d57314ba.html"
   },
   {
     "id": 8937,
@@ -23439,8 +23433,7 @@
     "sourceRevision": 39037,
     "title": "Morroc Regional Quest",
     "description": "Begin with the NPC “Old Scholar” at morocc (151, 86). The quest requires base level 50.",
-    "automatic": true,
-    "htmlFile": "en/9147-3a9d6dcb9d8e352ed3b4.html"
+    "htmlFile": "en/9147-120d56ab5ded2a8c06c1.html"
   },
   {
     "id": 9147,
@@ -23448,8 +23441,7 @@
     "sourceRevision": 39037,
     "title": "Misión regional de Morroc",
     "description": "Empieza con el personaje «Viejo erudito» en morocc (151, 86). Necesitas nivel base 50.",
-    "automatic": true,
-    "htmlFile": "es/9147-661a7898785c0d79a371.html"
+    "htmlFile": "es/9147-c2cc03996b024666b158.html"
   },
   {
     "id": 9148,
@@ -28284,18 +28276,16 @@
     "locale": "en",
     "sourceRevision": 45986,
     "title": "Summon Elemental: Diluvio",
-    "description": "You must have one Call Aqua Level 3 is invoked. Use a Stone to evolve your Elementary Spirit. The new elemental is called Diluvium, the spirit of the waters.",
-    "automatic": true,
-    "htmlFile": "en/10565-925c081680076e722df0.html"
+    "description": "You must have a level 3 Aqua summoned. Consume 1 Ice Stone to upgrade Aqua. The result is Diluvio, a stronger Water elemental.",
+    "htmlFile": "en/10565-218d640c416d51f1555c.html"
   },
   {
     "id": 10565,
     "locale": "es",
     "sourceRevision": 45986,
     "title": "Invocar Elemental: Diluvio",
-    "description": "Debe tener una Invocar a Aqua nivel 3 invocado. Utiliza una piedra para evolucionar tu Espíritu Elemental. El nuevo elemental se llama Diluvium, el espíritu de las aguas.",
-    "automatic": true,
-    "htmlFile": "es/10565-af79f51bd15d3d2196c6.html"
+    "description": "Debes tener una Aqua de nivel 3 invocada. Consume 1 Piedra del Agua para evolucionar a Aqua. El resultado es Diluvio, un elemental de Agua más poderoso.",
+    "htmlFile": "es/10565-907d7a9c0b92c79dab38.html"
   },
   {
     "id": 10566,

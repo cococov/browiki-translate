@@ -2075,6 +2075,22 @@
     ]
   },
   {
+    "page": 6502,
+    "revision": 49106,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "mechanic:reset": "The pinned original says 4h da manhã. The English translation had 4 p.m. Both editions now say 4 a.m.; the server reset time was not measured.",
+      "npc:interior": "Client dialogue pWZ2Bw and q2Z2Bw identifies the Senior researcher and Main switch in the Spanish client, too. It places the main switch near the entrance.",
+      "mechanic:monsters": "Gravity’s August 2025 development notes confirm the random MVP encounters at the Central Laboratory. Five monster names missing from the navigation export were resolved from game IDs and client name rows."
+    },
+    "provisionalTerms": [
+      "mechanic:reset"
+    ]
+  },
+  {
     "page": 6503,
     "revision": 40640,
     "locales": [
@@ -2342,6 +2358,20 @@
       "npc:23617": "Navi_Npc locates Friedrich S. Heine at prt_cas_q (21, 83). NPCs 23574 and 23577 identify Servant Bell and Court Mage Nillem in the indicated room.",
       "dialogue:ymir": "The instance dialogue eed44e8add6aa909b069b9311054ae8e67ca82ad4c11ce9198c4601c05da574e rows lQWbBw, lgWbBw, lwWbBw and mQWbBw identify the skeleton wave and Renovated Amdarais. The general monster name table uses Enhanced variants for these same targets."
     }
+  },
+  {
+    "page": 7230,
+    "revision": 28609,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:coronation": "Navi_Npc 23574, 23617 and 23626 identify Servant Bell / Sirviente Bell, Friedrich S. Heine and Spica Nerius. The latter two buttons use the client’s coordinates.",
+      "ui:time-machine": "Client dialogue mC+HBw names Dimension Warper Mk II / Máquina del Tiempo 3000 / Máquina do Tempo 3000. azCHBw gives Swaying Space / Espacio Oscilante / Distorção.",
+      "lore:star": "Client dialogue xS+HBw calls the jewel Star of Blessing / Estrella de bendición / Estrela Abençoada. Gravity’s episode 16.2 notice uses Blessing Star / Estrella de la Bendición."
+    },
+    "provisionalTerms": []
   },
   {
     "page": 7232,
@@ -2961,6 +2991,22 @@
     }
   },
   {
+    "page": 8936,
+    "revision": 41365,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "monster:20346-20350": "Client monster dialogue rows 9o4B, 7Y4B, 7o4B and 7I4B attest Miguel, A013-Capute / A013-Caput, A013-Dolor and A013-Bellare. English Capute is specific to this localization.",
+      "instance:mechanics": "The pinned Portuguese revision supplies the enemy ATK bonuses, the 20× CP fire-disc formula, the behavior outside Miguel’s area, the reset and EXP amounts. The exact server-side values remain unverified.",
+      "npc:operations": "Navi_Npc 24030 confirms Operations Officer / Oficial de Operaciones / Oficial de Operações at sp_cor (160, 55)."
+    },
+    "provisionalTerms": [
+      "instance:mechanics"
+    ]
+  },
+  {
     "page": 8937,
     "revision": 47261,
     "locales": [
@@ -3147,6 +3193,22 @@
     "notes": {
       "npc:21437–21443": "Navi_Npc lists Ernst and Friedrich Schumacher, Guard Atin, Guard Eisen and Guard Karl in EN/ES. Dialogue 47a6b39d419d3cee2c91d3895a6d168975223f3088747016da6838c9a9d0abe8 supplies Talk / Hablar and About Einbroch / Preguntar sobre Einbroch. The article retains the higher level gate for further daily hunts."
     }
+  },
+  {
+    "page": 9147,
+    "revision": 39037,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:route": "Navi_Npc 21461, 21462, 21465 and 21467 identifies Old Scholar, Wandering Boy / Chico, Member Ernest / Miembro Ernest and Leader Maxim / Líder Maxim.",
+      "quest:level": "Client dialogue Y/VxAw confirms base level 50 as the minimum.",
+      "reward:total": "The aggregate EXP figures in the Portuguese infobox do not match the sum of the rewards shown in the quest steps. The localized infobox directs readers to the per-step figures while the totals remain unverified."
+    },
+    "provisionalTerms": [
+      "reward:total"
+    ]
   },
   {
     "page": 9157,
@@ -4652,6 +4714,21 @@
     "notes": {
       "skill:2463": "The source revision lists no prerequisite. All three regional tooltips require Spirit Sympathy / Afinidad Espiritual / Empatia Elemental at level 1."
     }
+  },
+  {
+    "page": 10565,
+    "revision": 45986,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "item:1000295": "Client SkillDescript 5376 confirms one Ice Stone / Piedra del Agua / Pedra da Água, active level 3 Aqua / Varuna, +10% Water magic damage and +30% Diamond Storm damage in the ES and PT descriptions.",
+      "skill:sp": "The detailed spirit-mode SP costs, timings, unit formulas and attack properties are from the pinned source. The client confirms that the mode effects depend on Spirit Control but does not print their full figures."
+    },
+    "provisionalTerms": [
+      "skill:sp"
+    ]
   },
   {
     "page": 10569,

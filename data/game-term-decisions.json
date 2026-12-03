@@ -2256,6 +2256,186 @@
           ]
         ]
       }
+    },
+    "monster:20346": {
+      "code": "MD_MIGUEL",
+      "sourcePage": 8936,
+      "names": {
+        "pt": [
+          "Miguel",
+          "client-dialogue"
+        ],
+        "en": [
+          "Miguel",
+          "client-dialogue"
+        ],
+        "es": [
+          "Miguel",
+          "client-dialogue"
+        ]
+      },
+      "dialogueKey": "9o4B",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv"
+    },
+    "monster:20348": {
+      "code": "MD_A013_CAPUT",
+      "sourcePage": 8936,
+      "names": {
+        "pt": [
+          "A013-Caput",
+          "client-dialogue"
+        ],
+        "en": [
+          "A013-Capute",
+          "client-dialogue"
+        ],
+        "es": [
+          "A013-Caput",
+          "client-dialogue"
+        ]
+      },
+      "dialogueKey": "7Y4B",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv"
+    },
+    "monster:20349": {
+      "code": "MD_A013_DOLOR",
+      "sourcePage": 8936,
+      "names": {
+        "pt": [
+          "A013-Dolor",
+          "client-dialogue"
+        ],
+        "en": [
+          "A013-Dolor",
+          "client-dialogue"
+        ],
+        "es": [
+          "A013-Dolor",
+          "client-dialogue"
+        ]
+      },
+      "dialogueKey": "7o4B",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv"
+    },
+    "monster:20350": {
+      "code": "MD_A013_BELLARE",
+      "sourcePage": 8936,
+      "names": {
+        "pt": [
+          "A013-Bellare",
+          "client-dialogue"
+        ],
+        "en": [
+          "A013-Bellare",
+          "client-dialogue"
+        ],
+        "es": [
+          "A013-Bellare",
+          "client-dialogue"
+        ]
+      },
+      "dialogueKey": "7I4B",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv"
+    },
+    "monster:1373": {
+      "code": "LORD_OF_DEATH",
+      "sourcePage": 6502,
+      "names": {
+        "pt": [
+          "Senhor dos Mortos",
+          "client-dialogue"
+        ],
+        "en": [
+          "Lord of the Dead",
+          "client-dialogue"
+        ],
+        "es": [
+          "Señor de los Muertos",
+          "client-dialogue"
+        ]
+      },
+      "dialogueKey": "C4gB",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv"
+    },
+    "monster:1708": {
+      "code": "THANATOS",
+      "sourcePage": 6502,
+      "names": {
+        "pt": [
+          "Memória de Thanatos",
+          "client-dialogue"
+        ],
+        "en": [
+          "Memory of Thanatos",
+          "client-dialogue"
+        ],
+        "es": [
+          "Memoria de Thanatos",
+          "client-dialogue"
+        ]
+      },
+      "dialogueKey": "bYkB",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv"
+    },
+    "monster:1779": {
+      "code": "KTULLANUX",
+      "sourcePage": 6502,
+      "names": {
+        "pt": [
+          "Ktullanux",
+          "client-dialogue"
+        ],
+        "en": [
+          "Ktullanux",
+          "client-dialogue"
+        ],
+        "es": [
+          "Ktullanux",
+          "client-dialogue"
+        ]
+      },
+      "dialogueKey": "tIkB",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv"
+    },
+    "monster:1874": {
+      "code": "BEELZEBUB_",
+      "sourcePage": 6502,
+      "names": {
+        "pt": [
+          "Belzebu",
+          "client-dialogue"
+        ],
+        "en": [
+          "Beelzebub",
+          "client-dialogue"
+        ],
+        "es": [
+          "Belcebú",
+          "client-dialogue"
+        ]
+      },
+      "dialogueKey": "E4oB",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv"
+    },
+    "monster:1980": {
+      "code": "KUBLIN",
+      "sourcePage": 6502,
+      "names": {
+        "pt": [
+          "Kublin",
+          "client-dialogue"
+        ],
+        "en": [
+          "Kublin",
+          "client-dialogue"
+        ],
+        "es": [
+          "Kublin",
+          "client-dialogue"
+        ]
+      },
+      "dialogueKey": "XYoB",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv"
     }
   },
   "linkedForms": {
