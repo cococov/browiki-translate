@@ -2940,6 +2940,21 @@
     }
   },
   {
+    "page": 8591,
+    "revision": 51426,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:soul-energy": "LATAM SkillDescript 2604 confirms two units of Soul Energy, one at skill level 10 and the five-second Esma window.",
+      "skill:players": "The Spanish tooltip and the original Portuguese text restrict the skill to monsters. The English tooltip adds a self-Stun warning if used on players. It has not been confirmed whether the EN warning is still applied in LATAM."
+    },
+    "provisionalTerms": [
+      "skill:players"
+    ]
+  },
+  {
     "page": 8592,
     "revision": 51427,
     "locales": [
@@ -2961,6 +2976,22 @@
       "npc:22271,22276,22280,22330,22332–22334": "Navi_Npc identifies the Man in Star Emperor Uniform, Mountain Keeper, Disciple of Chosi, Ransis, Eunha, Ilgwang and Choseung. ES retains Hombre Bien Vestido, Guardián de la Montaña, Discípula de Choshi, Lansis, Cosmos, Aurora and Lunomoto. Main guide uses matching names for each locale even where the ES journal mixes in the English forms.",
       "quest:11573–11585": "Journal quests 11579 and 11581 identify the second floor of the Einbech Mine for 10 Mineral (ID 1614) and the third floor or deeper of Payon Dungeon for 50 Nine Tail / Nueve Colas (ID 1180). Dialogue dcd7a6470c7a408bb3d566325bc8518eaca4135e867cc564db688a2009811f09 rows kb4UBw and s74UBw give exact opening prompts."
     }
+  },
+  {
+    "page": 8596,
+    "revision": 43205,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "quest:labels": "Client dialogue 8DcTBw and 9TcTBw supplies the first two choices. pDgTBw and pTgTBw identify the entrance creation and starting the ritual. Munchkin is the Spanish and Portuguese label. English navigation shows Meow!, while some dialogue calls the cat Ya-eong-i.",
+      "quest:cost": "Client game dialogue gzgTBw confirms 44 Nine Tails, ID 1022. izgTBw asks the player to spend every remaining skill point.",
+      "monsters:ritual": "The Portuguese revision supplies the ritual spawn names and links. Several IDs share named templates with ordinary Ragnarok monsters, and Navi_Mob does not attest all seven localized labels. The article retains the encounter names."
+    },
+    "provisionalTerms": [
+      "monsters:ritual"
+    ]
   },
   {
     "page": 8764,
@@ -4731,6 +4762,36 @@
     ]
   },
   {
+    "page": 10566,
+    "revision": 49950,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:5377": "The three client descriptions identify active level 3 Ventus / Vayu and one Lightning Stone / Piedra del Trueno / Pedra do Trovão. The Spanish and Portuguese descriptions quantify the Lightning Land bonus as 30%.",
+      "skill:sp": "The Portuguese article is the evidence for the detailed SP costs and attack areas for each mode. The client confirms the modes, but its player tooltip does not include those tables."
+    },
+    "provisionalTerms": [
+      "skill:sp"
+    ]
+  },
+  {
+    "page": 10567,
+    "revision": 45999,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:5378": "The English tooltip uses Terra for the elemental and Earth Stone for item 1000292. All three descriptions confirm one stone and an active level 3 summon. Spanish and Portuguese specify +30% for Terra Drive.",
+      "skill:sp": "The Portuguese article is the evidence for the SP costs, seven hits and area of the offensive mode. The client tooltip does not show those mode-specific figures."
+    },
+    "provisionalTerms": [
+      "skill:sp"
+    ]
+  },
+  {
     "page": 10569,
     "revision": 50891,
     "locales": [
@@ -5055,6 +5116,23 @@
       "monster:21533": "Client db code EP19_MD_JUNCEA_S and the name dialog record d5IB identify Simulation Juncea / Juncea de Simulación. The instance dialogue cbb7DQ uses a Spanish variant, Junca de simulación."
     },
     "provisionalTerms": []
+  },
+  {
+    "page": 11897,
+    "revision": 51923,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "quest:11794-11813": "QuestInfo provides Purifying Saint / Santa de la Purificación / Santa da Purificação and A Day in Friederike’s Life / Un día de Friederike / Um Dia de Friederike.",
+      "quest:packing": "QuestInfo 11802–11807 gives the five bag locations and the separate dialogue with Copy Officer Alice. The Spanish travel option is Ir in PVgDDg.",
+      "npc:room": "QuestInfo 11810 gives icecastle (59, 213) for reaching Friederike’s room. The next quest points to Lehar at icas_in (35, 118). The daily uses Friederike at icas_in (32, 120), distinct from the initial approach.",
+      "reward:total": "The pinned Portuguese infobox lists 8 million Job EXP, while the guide assigns 4 million at each of three steps. The English and Spanish infoboxes direct readers to the steps while live rewards remain unverified."
+    },
+    "provisionalTerms": [
+      "reward:total"
+    ]
   },
   {
     "page": 11898,

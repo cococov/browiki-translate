@@ -360,7 +360,7 @@
     "title": "Quests",
     "description": "Find quests and learn how to complete them to earn rewards.",
     "automatic": true,
-    "htmlFile": "en/87-bfafc91f8ce2629c7702.html"
+    "htmlFile": "en/87-332a1e5910f6b2f39273.html"
   },
   {
     "id": 87,
@@ -369,7 +369,7 @@
     "title": "Misiones",
     "description": "Encuentra misiones y consulta cómo completarlas para obtener recompensas.",
     "automatic": true,
-    "htmlFile": "es/87-39f63e36fa278000960a.html"
+    "htmlFile": "es/87-ccccaf217cf76b3512cc.html"
   },
   {
     "id": 88,
@@ -22546,18 +22546,16 @@
     "locale": "en",
     "sourceRevision": 51426,
     "title": "Eswhoo",
-    "description": "It can only be used after Espa. Consumed 2 Souls to invoke circles of darkness. Deals magic damage to the target and nearby enemies.",
-    "automatic": true,
-    "htmlFile": "en/8591-9f706b7a8a386b71863c.html"
+    "description": "Cast Eswhoo after Espa to deal area magic damage. It spends 2 Soul Energy, or 1 at level 10, and enables Esma for 5 seconds.",
+    "htmlFile": "en/8591-adf83829549ecd5e6c2f.html"
   },
   {
     "id": 8591,
     "locale": "es",
     "sourceRevision": 51426,
     "title": "Eswhoo",
-    "description": "Sólo se puede utilizar después de Espa. Consumir 2 Almas para invocar círculos de las oscuras. Inflige daño mágico al objetivo y a los enemigos cercanos.",
-    "automatic": true,
-    "htmlFile": "es/8591-ab956ba3fa832c3ab62b.html"
+    "description": "Lanza Eswhoo después de Espa para infligir daño mágico en área. Consume 2 de Energía del alma, o 1 a nivel 10, y habilita Esma durante 5 segundos.",
+    "htmlFile": "es/8591-d1ad73f0c500ed5e2ceb.html"
   },
   {
     "id": 8592,
@@ -22631,8 +22629,7 @@
     "sourceRevision": 43205,
     "title": "Soul Reaper Job Change",
     "description": "Advance from Soul Linker to Soul Reaper. You need base level 99 and job level 50 to take the job change quest.",
-    "automatic": true,
-    "htmlFile": "en/8596-fe06114715290155266d.html"
+    "htmlFile": "en/8596-9fc1b041bf4f75e048b8.html"
   },
   {
     "id": 8596,
@@ -22640,8 +22637,7 @@
     "sourceRevision": 43205,
     "title": "Cambio de clase a Segador de Almas",
     "description": "Completa el cambio de Vinculador de Almas a Segador de Almas. Para aceptar la misión necesitas nivel base 99 y nivel de clase 50.",
-    "automatic": true,
-    "htmlFile": "es/8596-4930a7bea49c15a30620.html"
+    "htmlFile": "es/8596-9f071abd15030e1239d2.html"
   },
   {
     "id": 8694,
@@ -28292,36 +28288,32 @@
     "locale": "en",
     "sourceRevision": 49950,
     "title": "Summon Elemental: Procella",
-    "description": "You must have one Call Ventus Level 3 is invoked. Use a Stone to evolve your Elementary Spirit. The new elemental is called Procella, the spirit of the tornado.",
-    "automatic": true,
-    "htmlFile": "en/10566-64934d51c69bc97dfd70.html"
+    "description": "You must have a level 3 Ventus summoned. Consume 1 Lightning Stone to upgrade Ventus. The result is Procella, a stronger Wind elemental.",
+    "htmlFile": "en/10566-f9da1e01480fcf11d982.html"
   },
   {
     "id": 10566,
     "locale": "es",
     "sourceRevision": 49950,
     "title": "Invocar Elemental: Procella",
-    "description": "Debe tener un Invocar a Ventus nivel 3 invocado. Utiliza una piedra para evolucionar tu Espíritu Elemental. El nuevo elemental se llama Procella, el espíritu del tornado.",
-    "automatic": true,
-    "htmlFile": "es/10566-b61f574124df81821df5.html"
+    "description": "Debes tener un Ventus de nivel 3 invocado. Consume 1 Piedra del Trueno para evolucionar a Ventus. El resultado es Procella, un elemental de Viento más poderoso.",
+    "htmlFile": "es/10566-64aa603639129665dc17.html"
   },
   {
     "id": 10567,
     "locale": "en",
     "sourceRevision": 45999,
     "title": "Summon Elemental: Terremotus",
-    "description": "You must have one Call Tera Level 3 is invoked. Use a Stone to evolve your Elementary Spirit. The new elemental is called Terremotus, the spirit of the mountain.",
-    "automatic": true,
-    "htmlFile": "en/10567-09212b68ca38e5eff715.html"
+    "description": "You must have a level 3 Terra summoned. Consume 1 Earth Stone to upgrade Terra. The result is Terremotus, a stronger Earth elemental.",
+    "htmlFile": "en/10567-953ef0fb6ec40d8ef126.html"
   },
   {
     "id": 10567,
     "locale": "es",
     "sourceRevision": 45999,
     "title": "Invocar Elemental: Terremotus",
-    "description": "Debe tener un Invocar a Tera nivel 3 invocado. Utiliza una piedra para evolucionar tu Espíritu Elemental. El nuevo elemental se llama Terremotus, el espíritu de la montaña.",
-    "automatic": true,
-    "htmlFile": "es/10567-25dbf2a0112b476dbedb.html"
+    "description": "Debes tener un Tera de nivel 3 invocado. Consume 1 Piedra de la Hoja para evolucionar a Tera. El resultado es Terremotus, un elemental de Tierra más poderoso.",
+    "htmlFile": "es/10567-dfac8c0a526a8c8a8c6f.html"
   },
   {
     "id": 10568,
@@ -30806,7 +30798,7 @@
     "title": "Issgard",
     "description": "To ensure that he and his followers never again threaten the Midgard continent, the region was sealed by an impenetrating barrier.",
     "automatic": true,
-    "htmlFile": "en/11849-b2d0f74f9ffcafef20cd.html"
+    "htmlFile": "en/11849-b15f816902a06f8380ef.html"
   },
   {
     "id": 11849,
@@ -30815,7 +30807,7 @@
     "title": "Isgard",
     "description": "Para asegurarse de que él y sus seguidores nunca vuelvan a amenazar el continente de Midgard, la región fue segada por una barrera inmejorable.",
     "automatic": true,
-    "htmlFile": "es/11849-6f3ecc3ba97c17f6e11f.html"
+    "htmlFile": "es/11849-758cbfc6a33d94817659.html"
   },
   {
     "id": 11851,
@@ -30824,7 +30816,7 @@
     "title": "The Ice Castle",
     "description": "In a distant past, an isolated land beyond the sea and the Orm cordillera served as a prison for one of the greatest threats ever known: the evil god Jormungand.",
     "automatic": true,
-    "htmlFile": "en/11851-0184e13a3216aa3680b5.html"
+    "htmlFile": "en/11851-acbc8b5c486e094a6dcf.html"
   },
   {
     "id": 11851,
@@ -30833,7 +30825,7 @@
     "title": "Castillo de hielo",
     "description": "En un pasado lejano, una tierra aislada más allá del mar y de la cordillera de Orm sirvió de cárcel para una de las mayores amenazas ya conocidas: el dios maligno Jormungand.",
     "automatic": true,
-    "htmlFile": "es/11851-e941065a56ac8ef2b1c0.html"
+    "htmlFile": "es/11851-d9ac05e6d57be0284d82.html"
   },
   {
     "id": 11852,
@@ -31006,7 +30998,7 @@
     "title": "Adventures in Issgard",
     "description": "These are the daily missions found in Issgard Some of them are in the Snake.",
     "automatic": true,
-    "htmlFile": "en/11881-2f32583df41ca3c709ae.html"
+    "htmlFile": "en/11881-09bcef1536aeecf9dac6.html"
   },
   {
     "id": 11881,
@@ -31015,25 +31007,23 @@
     "title": "Aventuras en Issgard",
     "description": "Estas son las misiones diarias que se encuentran en Isgard y algunos en el Nino de la Serpiente.",
     "automatic": true,
-    "htmlFile": "es/11881-7c45524ca8abe7160e20.html"
+    "htmlFile": "es/11881-26448fed701ac1d03e4c.html"
   },
   {
     "id": 11897,
     "locale": "en",
     "sourceRevision": 51923,
-    "title": "Saint of Purification",
+    "title": "Purifying Saint",
     "description": "Find out why the cardinal who purifies Rgan cores in the Serpent’s Nest missed her appointment.",
-    "automatic": true,
-    "htmlFile": "en/11897-d897f49b7e45af4673df.html"
+    "htmlFile": "en/11897-566d74c8915cdfe7e48f.html"
   },
   {
     "id": 11897,
     "locale": "es",
     "sourceRevision": 51923,
-    "title": "La santa de la purificación",
+    "title": "Santa de la Purificación",
     "description": "Averigua qué le ocurrió a la cardenal que purifica núcleos de rgan en el Nido de la Serpiente y por qué faltó a la cita.",
-    "automatic": true,
-    "htmlFile": "es/11897-7aed8177b336f60b927f.html"
+    "htmlFile": "es/11897-99502185168d6886ec10.html"
   },
   {
     "id": 11898,
@@ -31058,7 +31048,7 @@
     "title": "The frozen sea",
     "description": "Begin with the NPC “Shururu” at icas_in (27, 116). The quest requires base level 200.",
     "automatic": true,
-    "htmlFile": "en/11899-20b752107ef85b7cb390.html"
+    "htmlFile": "en/11899-911368244b3661bd22f4.html"
   },
   {
     "id": 11899,
@@ -31067,7 +31057,7 @@
     "title": "El mar congelado",
     "description": "Empieza con el personaje «Syururu» en icas_in (27, 116). Necesitas nivel base 200.",
     "automatic": true,
-    "htmlFile": "es/11899-3c843386869ade1240f2.html"
+    "htmlFile": "es/11899-b797d12341e64bc629be.html"
   },
   {
     "id": 11900,

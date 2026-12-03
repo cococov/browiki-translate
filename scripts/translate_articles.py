@@ -275,6 +275,13 @@ def update_skill_prerequisite(document, page, revision):
 # Coordinates from client Navi_Npc, keyed by the bROWiki page, revision and source marker.
 # 17898 is the ruler of Moscovia. 21585 is Rachel's Madogear Manager.
 REVIEWED_COORDINATES = {
+    # The quest log distinguishes the main quest (11796, 11810) from the daily (11812–11813).
+    (11897, 51923): {
+        ("icas_in", "162", "224", "Após o diálogo, volte a falar com Voglinde"): ("icas_in", "164", "228"),
+        ("icecastle", "59", "212", "Vá ao quarto de Friederike"): ("icecastle", "59", "213"),
+        ("icecastle", "59", "212", "Aceite ajudar Friederike"): ("icas_in", "32", "120"),
+        ("icecastle", "59", "212", "Retorne a Friederike"): ("icas_in", "32", "120"),
+    },
     # Friedrich S. Heine and Spica Nerius, Navi_Npc 23617 and 23626.
     (7230, 28609): {
         ("prt_cas_q", "19", "84"): ("prt_cas_q", "21", "83"),
@@ -396,6 +403,11 @@ def reviewed_coordinate(page, revision, marker, point):
     if row is not None and len(row):
         label = normalize(row[0].text_content())
         if location := corrections.get((*point, label)):
+            return location
+    step = next(marker.iterancestors("li"), None)
+    if step is not None:
+        lead = normalize(step.text or "")
+        if location := corrections.get((*point, lead)):
             return location
     return corrections.get(point, point)
 

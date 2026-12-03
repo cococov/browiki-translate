@@ -168,6 +168,20 @@ CASES = (
      r"ATK is 20 times Miguel’s CP", r"ATQ de los discos es 20 veces el CP de Miguel"),
     (10565, 45986, "block", r"Usa uma Pedra para evoluir",
      r"Consume 1 Ice Stone to upgrade Aqua", r"Consume 1 Piedra del Agua para evolucionar a Aqua"),
+    (8591, 51426, "block", r"A partir do nível 10, consome apenas 1 Alma",
+     r"At skill level 10, it consumes just 1 Soul Energy",
+     r"Al nivel 10, consume solo 1 de Energía del alma"),
+    (8591, 51426, "block", r"5 segundos para usar Esma",
+     r"After Eswhoo, you have 5 seconds to use Esma",
+     r"Después de Eswhoo, tienes 5 segundos para usar Esma"),
+    (10566, 49950, "block", r"Usa uma Pedra para evoluir",
+     r"Consume 1 Lightning Stone to upgrade Ventus",
+     r"Consume 1 Piedra del Trueno para evolucionar a Ventus"),
+    (10567, 45999, "block", r"Atinge o oponente 7 vezes",
+     r"Hits each affected enemy seven times", r"Golpea siete veces a cada enemigo alcanzado"),
+    (8596, 43205, "li", r"mesmo que já as tenha no inventário, você ainda precisará seguir",
+     r"still need to visit the location the cat shows you",
+     r"Si ya las tienes, igual debes ir al lugar que te indica Munchkin"),
 )
 
 

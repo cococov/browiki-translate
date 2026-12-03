@@ -3103,11 +3103,17 @@
   "11897:en": {
     "wiki-start": [
       "holy-of-purification"
+    ],
+    "user-content-O_Dia_de_Friederike": [
+      "the-day-of-friederike"
     ]
   },
   "11897:es": {
     "wiki-start": [
       "santa-de-la-purificacion"
+    ],
+    "user-content-O_Dia_de_Friederike": [
+      "el-dia-de-friederike"
     ]
   },
   "11898:en": {
@@ -5414,6 +5420,38 @@
     ],
     "user-content-Diluvium": [
       "invocar-elemental-diluvio-2"
+    ]
+  },
+  "10566:en": {
+    "user-content-Status_do_Elemental": [
+      "the-elemental-status"
+    ],
+    "user-content-Procella": [
+      "summon-elemental-procella-2"
+    ]
+  },
+  "10566:es": {
+    "user-content-Status_do_Elemental": [
+      "el-estado-del-elemental"
+    ],
+    "user-content-Procella": [
+      "invocar-elemental-procella-2"
+    ]
+  },
+  "10567:en": {
+    "user-content-Status_do_Elemental": [
+      "the-elemental-status"
+    ],
+    "user-content-Terremotus": [
+      "summon-elemental-terremotus-2"
+    ]
+  },
+  "10567:es": {
+    "user-content-Status_do_Elemental": [
+      "el-estado-del-elemental"
+    ],
+    "user-content-Terremotus": [
+      "invocar-elemental-terremotus-2"
     ]
   }
 }

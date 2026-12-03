@@ -2449,7 +2449,7 @@ description = ["Bring materials from Issgard to Vellgunde’s laboratory inside 
 ["11897"]
 revision = 51923
 source = "Santa da Purificação"
-title = ["Saint of Purification", "La santa de la purificación"]
+title = ["Purifying Saint", "Santa de la Purificación"]
 description = ["Find out why the cardinal who purifies Rgan cores in the Serpent’s Nest missed her appointment.", "Averigua qué le ocurrió a la cardenal que purifica núcleos de rgan en el Nido de la Serpiente y por qué faltó a la cita."]
 
 ["11898"]
@@ -3150,6 +3150,11 @@ description = ["Fires one shotgun bullet to deal ranged physical damage. The shr
 revision = 46219
 source = "Serenata de Jawaii"
 description = ["Increases S.MATK and movement speed for you and nearby party members for 180 seconds. A nearby partner increases the effect.", "Aumenta tu S.ATQM y tu velocidad de movimiento y las de tu grupo cercano durante 180 segundos. Otro intérprete cercano aumenta el efecto."]
+
+["8591"]
+revision = 51426
+source = "Eswhoo"
+description = ["Cast Eswhoo after Espa to deal area magic damage. It spends 2 Soul Energy, or 1 at level 10, and enables Esma for 5 seconds.", "Lanza Eswhoo después de Espa para infligir daño mágico en área. Consume 2 de Energía del alma, o 1 a nivel 10, y habilita Esma durante 5 segundos."]
 
 ["8592"]
 revision = 51427

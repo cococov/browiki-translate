@@ -8,9 +8,9 @@ Retoma en `/Users/cococov/code/browiki-translate`, rama `fix/revision-trilingue-
 |---|---:|
 | Revisiones portuguesas cotejadas | 1.912 |
 | Ediciones ES/EN cotejadas con el original | 3.824 |
-| Lectura completa y firma válida para el contenido guardado | 3.294 |
-| Lectura pendiente | 530 |
-| Artículos pendientes | 265, en ambos idiomas |
+| Lectura completa y firma válida para el contenido guardado | 3.304 |
+| Lectura pendiente | 520 |
+| Artículos pendientes | 260, en ambos idiomas |
 
 El commit de relevo original, `deb215d7`, tenía 2.816 firmas. El registro durable de cobertura está en `data/editorial-review.tsv` y los hashes de cada lectura en `data/editorial-signoffs.json`. La cola vigente está en `.cache/editorial-audit/relevo/pendientes.tsv`, con ID, títulos, revisión e idioma. `.cache/editorial-audit/relevo/inventario.py` genera una vista ordenada por número de palabras en portugués.
 
@@ -18,17 +18,17 @@ El commit de relevo original, `deb215d7`, tenía 2.816 firmas. El registro durab
 
 Se verificaron en cada idioma los botones `/navi mosk_in 131/92`, del zar en la misión 2202 (bROWiki 43891, Navi_Npc 17898), y `/navi rachel 106/134`, del encargado de mecas en la ficha 132 (bROWiki 47468, Navi_Npc 21585). El script local `.cache/editorial-audit/relevo/check-navi.py` comprueba las páginas compiladas, incluida la ausencia de las coordenadas anteriores.
 
-La captura `.cache/editorial-audit/clean115b` corresponde a las 3.294 ediciones firmadas. Su registro `captured115.log` verifica 8.973 IDs de objetos con cero discrepancias. Para compilar y comprobar rutas, secciones, coordenadas y mecánicas:
+La captura `.cache/editorial-audit/clean116b` corresponde a las 3.304 ediciones firmadas. Su registro `captured116.log` verifica 8.973 IDs de objetos con cero discrepancias. Para compilar y comprobar rutas, secciones, coordenadas y mecánicas:
 
 ```sh
 audit=.cache/editorial-audit
 py=/tmp/browiki-mt/bin/python
 node scripts/article-paths.mjs update "$audit/relevo/rutas-publicadas.json"
-node scripts/article-paths.mjs snapshot "$audit/routes115.json"
+node scripts/article-paths.mjs snapshot "$audit/routes116.json"
 pnpm build
-"$py" -B scripts/section-aliases.py update .next/server/app "$audit/routes115.json" "$audit/previous-sections.json"
+"$py" -B scripts/section-aliases.py update .next/server/app "$audit/routes116.json" "$audit/previous-sections.json"
 pnpm build
-"$py" -B scripts/section-aliases.py check .next/server/app "$audit/routes115.json" "$audit/previous-sections.json"
+"$py" -B scripts/section-aliases.py check .next/server/app "$audit/routes116.json" "$audit/previous-sections.json"
 node scripts/article-paths.mjs check "$audit/relevo/rutas-publicadas.json"
 "$py" -B scripts/check-rendered-mechanics.py .cache/browiki-source
 "$py" -B "$audit/relevo/check-navi.py"
@@ -59,7 +59,8 @@ pnpm lint
 - Se firmaron Conflicto familiar (7236), los cambios a Diva (10382) y Maestro (10381), Alitea (11077) y Archimago (10277). Se cotejaron las respuestas de la bibliotecaria, los 12 altares y la obligación de asignar los puntos de habilidad. La ficha de Alitea presenta la información confirmada para Japón y conserva el material copiado de Maestro en un archivo plegado. Las pruebas confirmaron que sus tablas no salen del archivo en las dos páginas compiladas.
 - Se firmaron Repetición (73), Guardia Imperial (10352), Emperador Celestial (11068), Shinkiro (11072) y Shiranui (11073). Se corrigieron la opción para elegir el nombre de un archivo de repetición y las tres clases previas con sus enlaces. La guía oficial coreana confirma Kagerou y Oboro, que aparecen intercambiados en la noticia LATAM 368.
 - Se firmaron Ritual de coronación (7230), Misión OS (8936), Invocar Elemental: Diluvio (10565), Misión regional de Morroc (9147) y Laboratorio Central (6502). Se comprobaron los interruptores, las 04:00 de reinicio según la revisión original, el coste de una Piedra del Agua y los nombres de nueve monstruos por ID. El total de EXP de Morroc queda provisional por la diferencia entre la ficha y los pasos.
-- El siguiente lote comprende 11897, 8591, 10566, 10567 y 8596. Las vistas paralelas están en `.cache/editorial-audit/relevo/cortos115` y los diálogos en `.cache/editorial-audit/relevo/diario116.json`. El diario del cliente usa «Santa de la Purificación» y «Un día de Friederike». Los tooltips confirman los bonos de Procella y Terremotus, el coste de Eswhoo al nivel 10 y los cinco segundos para usar Esma.
+- Se firmaron 11897, 8591, 10566, 10567 y 8596. La Santa de la Purificación distingue la sala de la misión principal de la visita diaria de Friederike. Se verificó la redirección desde la URL anterior en los tres idiomas y los botones de cada ruta en español e inglés.
+- El siguiente lote comprende 84, 8388, 11069, 9415 y 11071. Las vistas paralelas están en `.cache/editorial-audit/relevo/cortos116` y el texto del cliente en `.cache/editorial-audit/relevo/diario117.json`.
 - Sigue usando los nombres de navegación para localizar al personaje y los del diario al citar el texto del juego. Si difieren el cliente, la revisión portuguesa o los idiomas, registra el conflicto en `data/editorial-uncertainties.json`. Las correcciones persistentes se aplican durante la regeneración.
 
 ## Rutina para un modelo de menor coste
