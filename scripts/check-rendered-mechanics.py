@@ -80,6 +80,15 @@ CASES = (
     (8383, 25587, "li", r"Juno com 3 Natureza Grandiosa",
      r"Juno with 4 Great Nature", r"Juno con 4 Gran Naturaleza"),
     (11219, 51633, "td", r"^6 Projéteis$", r"^6 equipped bullets$", r"^6 balas equipadas$"),
+    (10538, 48496, "td", r"110 \+ \(Nv\. da habilidade × 10\)",
+     r"110 − \(skill level × 10\)", r"110 − \(nivel de habilidad × 10\)"),
+    (10543, 51511, "td", r"^1 flecha$", r"^1 equipped arrow$", r"^1 flecha equipada$"),
+    (10545, 51509, "td", r"^1 flecha$", r"^1 equipped arrow$", r"^1 flecha equipada$"),
+    (10545, 51509, "li", r"Remove o estado de Desarranjo Musical",
+     r"The blast removes the Sound Stigma", r"La explosión elimina la Marca Sonora"),
+    (11031, 49118, "li", r"^Pó Secreto 6g$", r"^Add 6 g\.$", r"^Poner 6 g\.$"),
+    (7232, 37393, "li", r"Manteiga \(losango\): Gosto suave",
+     r"Giantaurus Butter \(diamond\) for a soft taste", r"Mantequilla \(rombo\) para un sabor suave"),
 )
 
 

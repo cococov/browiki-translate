@@ -60,7 +60,7 @@
 
 <tr>
 <td><b>Munición</b></td>
-<td><span><a href="/wiki/2808"><img width="24" height="24" src="https://media.browiki.org/a/ab/Over_Arrow.png"></a></span> 1 Armadura
+<td><span><a href="/wiki/2808"><img width="24" height="24" src="https://media.browiki.org/a/ab/Over_Arrow.png"></a></span> 1 flecha equipada
 </td></tr>
 
 
@@ -80,18 +80,18 @@
 <td colspan="2">
 <ul><li><span><a href="/wiki/10546"><img width="24" height="24" src="https://media.browiki.org/a/a8/Arranjo_Musical.png"></a></span> <a href="/wiki/10546">Mezcla de Sonidos</a> Nv. 1</li></ul>
 </td></tr></tbody></table>
-<p>Fue un disparo sonoro en un objetivo.
-</p><p>Inflige daño mágico en función de <a href="/wiki/80">Propiedad</a> de la armadura.
-</p><p>Si el objetivo está sufriendo <a href="/wiki/10546">Desarrollo Musical</a>:
+<p>Dispara una flecha mágica sonora contra un solo objetivo.
+</p><p>El daño mágico usa el <a href="/wiki/80">elemento</a> de la flecha equipada cuando se produce la explosión.
+</p><p>Si el objetivo tiene <a href="/wiki/10546">Marca Sonora</a>:
 </p>
-<ul><li>Aumenta el daño causado en 300% por nivel de la Fúria.</li>
-<li>Atinge a los oponentes alrededor del objetivo.</li>
-<li>Elimina el estado de <i>Desarrollo Musical</i></li></ul>
+<ul><li>Añade un 300% de ATQM por nivel de la habilidad.</li>
+<li>También alcanza a los enemigos cercanos al objetivo.</li>
+<li>La explosión elimina la <i>Marca Sonora</i></li></ul>
 <table>
 <tbody><tr>
 <th rowspan="2">Nv.</th>
 <th rowspan="2"><a href="/wiki/1825">ATQM</a></th>
-<th colspan="2"><a href="/wiki/10546">Descarga</a> ♬</th>
+<th colspan="2"><a href="/wiki/10546">Marca Sonora</a> ♬</th>
 <th rowspan="2"><a href="/wiki/1810">SP</a>
 </th></tr>
 <tr>
@@ -138,8 +138,8 @@
 </td></tr></tbody></table>
 
 
-<h3><span id="Escalamento">Escalado</span></h3>
-<p>Si hay más objetivos en <a href="/wiki/10546">Desarrollo Musical</a> alrededor del oponente marcado, el daño escala en hasta 5 veces.
+<h3><span id="Escalamento">Daño según el número de marcas</span></h3>
+<p>Si hay más enemigos con <a href="/wiki/10546">Marca Sonora</a> alrededor del objetivo marcado, el daño aumenta con el número de marcas, hasta cinco en total.
 </p>
 <table>
 <tbody><tr>
@@ -193,7 +193,7 @@
 <td>18.500%
 </td></tr></tbody></table>
 <h3><span id="F.C3.B3rmula"></span><span id="Fórmula">Fórmula</span></h3>
-<p><code>ATQM = {Daño + [(FEI x 1,5) x (Nv. de Presença de Palco)]} x (nivel base ÷ 100)%</code>
+<p><code>ATQM = {daño base + [(HEC × 1,5) × nivel de Presencia Escénica]} × (nivel base ÷ 100)%</code>
 </p>
 <h2><span id="Notas">Notas</span></h2>
 <ul><li>El alcance no puede aumentar por <a href="/wiki/390">Ojo de Buitre</a>.</li>

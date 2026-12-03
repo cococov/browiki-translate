@@ -2156,6 +2156,17 @@
     }
   },
   {
+    "page": 6851,
+    "revision": 51432,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:2554": "All three tooltips identify a shotgun and one bullet. EN and ES emphasize buffs; PT refers to active effects generally. Revision 51432 points to the Dispell list and distinguishes the direct target under Sacrifice/Devoción from the character protecting it."
+    }
+  },
+  {
     "page": 6987,
     "revision": 51770,
     "locales": [
@@ -2181,6 +2192,19 @@
       "map:1@mir": "LATAM mapInfo labels the map Ritual Chamber / Salón de Ymir / Salão de Ymir. EN quest journal 7705 uses Room of Consciousness for the same instance. The article uses the map title. Preserve the former ymir-hall route.",
       "npc:23617": "Navi_Npc locates Friedrich S. Heine at prt_cas_q (21, 83). NPCs 23574 and 23577 identify Servant Bell and Court Mage Nillem in the indicated room.",
       "dialogue:ymir": "The instance dialogue eed44e8add6aa909b069b9311054ae8e67ca82ad4c11ce9198c4601c05da574e rows lQWbBw, lgWbBw, lwWbBw and mQWbBw identify the skeleton wave and Renovated Amdarais. The general monster name table uses Enhanced variants for these same targets."
+    }
+  },
+  {
+    "page": 7232,
+    "revision": 37393,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:23682–23690,23700–23706": "Navi_Npc locates the Royal Chef at (213, 177), Royal Head Chef (309, 200), Grilled Griffon (358, 124), Dishwasher (302, 205), Dyu Rianne (111, 235) and Mark Ishar (82, 268). Quest 11424 gives a nearby dining-room arrival point, (361, 124), whereas the guide button targets the dish itself.",
+      "dialogue:sauce": "Dialogue ddd4a935df51738b6be0e5bfc89ed5ce7821d66bd064df6ee764c86b1b05f8e7 uses Royal Sauce Master / Maestro de Salsas as the name and Oriental Oyster / Maestro Ostra as the speaker. The Portuguese revision matches Giantaurus Butter to the diamond, Poring Jelly to the triangle, Muka Juice to the circle and Shining Plant to the square.",
+      "item:6935,monster:3455": "The kitchen hunt fights Plate / Plato Lujoso and awards the separate inventory item High-Class Dish / Plato Lujoso. The guide retains both linked entity IDs and the 15-item count."
     }
   },
   {
@@ -2711,6 +2735,18 @@
     }
   },
   {
+    "page": 8937,
+    "revision": 47261,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "quest:16361": "Navi_Npc 23974 and the regional quest journal identify the Rebellion NPC at sp_cor (113, 130). Navi_Npc names Elena Volkova / Elena Bolkova and Eliumina / Elyumina.",
+      "monster:20340–20345,20355,20356": "The regional client name table confirms EL-A17T, E-EA1L, E-EA2S, E-13EN0, Body Battery and Chemical Poison. The two Bellare IDs translate to Heart Hunter Bellare / Cazacorazones Bellare and High Hunter Bellare / Gran Cazador Bellare. Source distinguishes the optional spawned hazards and the four-battery trigger in the final fight."
+    }
+  },
+  {
     "page": 8940,
     "revision": 49584,
     "locales": [
@@ -2801,6 +2837,18 @@
     }
   },
   {
+    "page": 9142,
+    "revision": 32945,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:21451,21548–21550": "Official navigation data gives Fisherman Ein / Pescador Ein / Pescador Raimundo and places both Nahadan appearances. The first visit to the lake follows the 30 Ferus hunt and precedes the return to Hugel.",
+      "monster:1714,1074": "Client Mob IDs name Ferus and Shellfish / Molusco; the original distinguishes the red Ferus by its spawn variant. The fishing quest requires ten Shellfish and five Clam Flesh."
+    }
+  },
+  {
     "page": 9144,
     "revision": 38853,
     "locales": [
@@ -2809,6 +2857,28 @@
     ],
     "notes": {
       "quest:21401–21408": "The English and Spanish journal title is Korasera. Navi_Npc 21431–21433 supplies Chef BabiQ / Chef Dito Asadito / Churrasqueiro, Cerabi / Cerabi / Seravi, and BaniQ / Dita / Bunny. Spanish journal 21405 points to its house at comodo (189, 311). Journal 21407 and the source instead direct the player to Dita at (249, 300) to deliver the tentacles. Use the confirmed NPC position."
+    }
+  },
+  {
+    "page": 9146,
+    "revision": 32013,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:21437–21443": "Navi_Npc lists Ernst and Friedrich Schumacher, Guard Atin, Guard Eisen and Guard Karl in EN/ES. Dialogue 47a6b39d419d3cee2c91d3895a6d168975223f3088747016da6838c9a9d0abe8 supplies Talk / Hablar and About Einbroch / Preguntar sobre Einbroch. The article retains the higher level gate for further daily hunts."
+    }
+  },
+  {
+    "page": 9157,
+    "revision": 46509,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:2209": "PT SkillDescript clarifies that the affected target can be the caster, an ally or an opponent, and that VIT and DEX can shorten the effect. The skill list, monsters-only rule outside PvP, Stave Crasher exception and duration formula are taken from the original revision."
     }
   },
   {
@@ -3189,6 +3259,22 @@
     "notes": {
       "npc:27230": "The regional NPC list spells the first actor Rody and names Máquina-E as E-type Gear / Engranaje tipo E. The regional dialogue SHVtDA names Maura and 8PtuDA names Maura Dash."
     }
+  },
+  {
+    "page": 10340,
+    "revision": 51160,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "map:niflheim,nif_fild01,nif_fild02,yggdrasil01": "LATAM mapInfo confirms Niflheim, Skelington in EN and Skellington in ES, Valley of Gyoll and Hvergelmir’s Fountain. The two dungeon floors have distinct names: Banquet Hall of the Dead and Fallen Opera House.",
+      "npc:18415,18902,27321,27322": "Navi_Npc provides Deviruchi, Elder Scholar and Fatigued Corpse for the visible NPC names.",
+      "npc:18902": "The original labels the Armor Merchant cell as an ammunition shop; actual merchandise remains unverified."
+    },
+    "provisionalTerms": [
+      "npc:18902"
+    ]
   },
   {
     "page": 10376,
@@ -3911,6 +3997,21 @@
     }
   },
   {
+    "page": 10538,
+    "revision": 48496,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:5348": "All three SkillDescript tables set AP cost at 100/90/80/70/60, so the infobox formula is 110 − level × 10. Item ID 1000281 is the Terrarium Bottle. Its EN tooltip synonym is Advanced Plant Bottle.",
+      "summoned-actions": "The accessible skill name table has no exact action names for Grito do Inferno and Cheiro de Enxofre. The localized glosses appear alongside the attested Portuguese names."
+    },
+    "provisionalTerms": [
+      "summoned-actions"
+    ]
+  },
+  {
     "page": 10542,
     "revision": 46175,
     "locales": [
@@ -3922,6 +4023,17 @@
     }
   },
   {
+    "page": 10543,
+    "revision": 51511,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:5353": "SkillDescript specifies one equipped arrow, bow/whip/instrument, two ranged physical hits and extra damage without consuming Sound Stigma. Revision 51511 gives a 0.3-second delay and immediate explosion when the first hit kills the target."
+    }
+  },
+  {
     "page": 10544,
     "revision": 51510,
     "locales": [
@@ -3930,6 +4042,17 @@
     ],
     "notes": {
       "skill:5355": "The three SkillDescript entries require an equipped arrow and specify three ranged hits. The English and Spanish descriptions say the attack leaves the Sound Stigma / Marca Sonora active. Stage Etiquette / Presencia Escénica and CON affect damage."
+    }
+  },
+  {
+    "page": 10545,
+    "revision": 51509,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:5356": "SkillDescript resolves one equipped arrow, whip or instrument, and the arrow element at the explosion. The damage scales by the number of affected marks up to five, as shown by the damage table. The blast consumes the marks. The term Sound Stigma / Marca Sonora is distinct from the skill Sound Blend / Mezcla de Sonidos."
     }
   },
   {
@@ -3984,7 +4107,7 @@
       "es"
     ],
     "notes": {
-      "skill:5363": "bROWiki oldid=46211 gives TR_NIPELHEIM_REQUIEM (5359) in the skill header. LATAM SkillInfoList maps the exact Portuguese page title to TR_NIPELHEIM_REQUIEM (5363). The localized header uses that identity."
+      "skill:5363": "SkillInfoList uses Nifflheim Requiem / Réquiem de Nifflheim; the tooltip uses Niflheim in both languages and names Depression / Melancolía, with Curse / Maldición. All regional tooltips say PvP, while the Portuguese revision also lists WoE. Both are recorded in the article."
     }
   },
   {
@@ -4106,6 +4229,17 @@
     ],
     "notes": {
       "skill:8053": "All three LATAM tooltips place level 4 in a 5×5 area. bROWiki groups it under 3×3. The EN and ES tooltips refer to Neurotoxin Mandara / Neurotoxina Mandara. The Spanish tooltip table displays RES for the physical resistance attribute (TEN), and the Portuguese tooltip displays RES where bROWiki uses TEN."
+    }
+  },
+  {
+    "page": 11031,
+    "revision": 49118,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "quest:5935,5937": "Quest 5935 and dialogue 80da16f83df3a684b2fa829265473ee32248e568b78c72cfb6677d3f62798c59 confirm the practice menu sequence: cut at 20 degrees, leave four leaves, pour 30 ml and add 6 g. Quest 5937 and Navi_Npc preserve Half Flower / Media Flor and Manager Mejai. Navi_Npc confirms Dahil, Amodipin and Junok."
     }
   },
   {

@@ -265,6 +265,15 @@ def update_skill_prerequisite(document, page, revision):
 # Coordinates from client Navi_Npc, keyed by the bROWiki page, revision and source marker.
 # 17898 is the ruler of Moscovia. 21585 is Rachel's Madogear Manager.
 REVIEWED_COORDINATES = {
+    # Royal Chef, Head Chef, Grilled Griffon, Dyu Rianne, Mark Ishar and Dishwasher.
+    (7232, 37393): {
+        ("prt_cas", "213", "176"): ("prt_cas", "213", "177"),
+        ("prt_cas", "308", "200"): ("prt_cas", "309", "200"),
+        ("prt_cas", "361", "124"): ("prt_cas", "358", "124"),
+        ("prt_cas", "110", "235"): ("prt_cas", "111", "235"),
+        ("prt_cas", "82", "267"): ("prt_cas", "82", "268"),
+        ("prt_cas", "302", "204"): ("prt_cas", "302", "205"),
+    },
     (8371, 43648): {
         ("pub_cat", "85", "105"): ("pub_cat", "86", "105"),  # Court Magician Nillem (24489)
         ("ein_fild04", "281", "333"): ("ein_fild04", "281", "337"),  # Julian (23965)

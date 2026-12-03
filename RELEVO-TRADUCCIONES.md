@@ -8,9 +8,9 @@ Retoma en `/Users/cococov/code/browiki-translate`, rama `fix/revision-trilingue-
 |---|---:|
 | Revisiones portuguesas cotejadas | 1.912 |
 | Ediciones ES/EN cotejadas con el original | 3.824 |
-| Lectura completa y firma válida para el contenido guardado | 3.166 |
-| Lectura pendiente | 658 |
-| Artículos pendientes | 329, en ambos idiomas |
+| Lectura completa y firma válida para el contenido guardado | 3.190 |
+| Lectura pendiente | 634 |
+| Artículos pendientes | 317, en ambos idiomas |
 
 El commit de relevo original, `deb215d7`, tenía 2.816 firmas. El registro durable de cobertura está en `data/editorial-review.tsv` y los hashes de cada lectura en `data/editorial-signoffs.json`. La cola vigente está en `.cache/editorial-audit/relevo/pendientes.tsv`, con ID, títulos, revisión e idioma. `.cache/editorial-audit/relevo/inventario.py` genera una vista ordenada por número de palabras en portugués.
 
@@ -18,17 +18,17 @@ El commit de relevo original, `deb215d7`, tenía 2.816 firmas. El registro durab
 
 Se verificaron en cada idioma los botones `/navi mosk_in 131/92`, del zar en la misión 2202 (bROWiki 43891, Navi_Npc 17898), y `/navi rachel 106/134`, del encargado de mecas en la ficha 132 (bROWiki 47468, Navi_Npc 21585). El script local `.cache/editorial-audit/relevo/check-navi.py` comprueba las páginas compiladas, incluida la ausencia de las coordenadas anteriores.
 
-La captura `.cache/editorial-audit/clean101` corresponde a las 3.166 ediciones firmadas. Su registro `captured101.log` verifica 8.973 IDs de objetos con cero discrepancias. Para compilar y comprobar rutas, secciones, coordenadas y mecánicas:
+La captura `.cache/editorial-audit/clean104` corresponde a las 3.190 ediciones firmadas. Su registro `captured104.log` verifica 8.973 IDs de objetos con cero discrepancias. Para compilar y comprobar rutas, secciones, coordenadas y mecánicas:
 
 ```sh
 audit=.cache/editorial-audit
 py=/tmp/browiki-mt/bin/python
 node scripts/article-paths.mjs update "$audit/relevo/rutas-publicadas.json"
-node scripts/article-paths.mjs snapshot "$audit/routes101.json"
+node scripts/article-paths.mjs snapshot "$audit/routes104.json"
 pnpm build
-"$py" -B scripts/section-aliases.py update .next/server/app "$audit/routes101.json" "$audit/previous-sections.json"
+"$py" -B scripts/section-aliases.py update .next/server/app "$audit/routes104.json" "$audit/previous-sections.json"
 pnpm build
-"$py" -B scripts/section-aliases.py check .next/server/app "$audit/routes101.json" "$audit/previous-sections.json"
+"$py" -B scripts/section-aliases.py check .next/server/app "$audit/routes104.json" "$audit/previous-sections.json"
 node scripts/article-paths.mjs check "$audit/relevo/rutas-publicadas.json"
 "$py" -B scripts/check-rendered-mechanics.py .cache/browiki-source
 "$py" -B "$audit/relevo/check-navi.py"
@@ -47,7 +47,8 @@ pnpm lint
 - Se firmaron Sala Final (6503), Pantano Venenoso (10560), Salón de Ymir (7227), Moscovia (146), El secreto del almacén (10101), Leer Libro de Hechizos (9603), Interludio Musical (10550), Lanzar Granada (6833), Lazo de Almas (8573), Disparo Rítmico (10544), Ruina de Glast Heim (10012) y Conflagración (10561). El alias `ymir-hall` se mantiene.
 - Se firmaron 148, 8595, 10535, 11117, 9136, 9805, 9897, 10013, 10559, 8583, 6847 y 10551. Se comprobó la bala de escopeta de Tormenta Destructora, la ventana de combo de Explosión Solar, el grupo de una persona para Guerrillero y los nombres de sus NPC según el diálogo.
 - Se firmaron 11114, 10553, 8592, 8371, 9976, 11219, 8383, 8580, 8590, 7890, 2502 y 10548. Las pruebas cubren las cinco marcas de la aguja en la misión de Emperador Celestial, el consumo de seis balas de Tiro en Espiral, el daño de Patada de Luna Nueva y Espa, y las cuatro Gran Naturaleza que pide Arivero al ir a Juno.
-- El siguiente lote está en `.cache/editorial-audit/relevo/cortos102` y `.cache/editorial-audit/cortos102-fields.json`. Incluye 10340, 9142, 9146, 10552, 10543, 6851, 8937, 10538, 10545, 9157, 11031 y 7232.
+- Se firmaron 10340, 9142, 9146, 10552, 10543, 6851, 8937, 10538, 10545, 9157, 11031 y 7232. Se comprobó el coste decreciente de AP de Árbol del Infierno, la flecha equipada de Lluvia de Rosas y Furia Metálica, y las opciones del cliente para recolectar la Media Flor y preparar la salsa del castillo de Prontera.
+- El siguiente lote está en `.cache/editorial-audit/relevo/cortos104` y `.cache/editorial-audit/cortos104-fields.json`. Incluye 8581, 10356, 11852, 10527, 9285, 10308, 6835, 10202, 10300, 6784, 10355 y 10547.
 - Sigue usando los nombres de navegación para localizar al personaje y los del diario al citar el texto del juego. Si difieren el cliente, la revisión portuguesa o los idiomas, registra el conflicto en `data/editorial-uncertainties.json`. Las correcciones persistentes se aplican durante la regeneración.
 
 ## Rutina para un modelo de menor coste

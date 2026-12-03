@@ -20204,18 +20204,16 @@
     "locale": "en",
     "sourceRevision": 51432,
     "title": "Vanishing Buster",
-    "description": "Shoot 1 prothel to cause physical damage at a distance. There will be a chance to remove status effects Another bonus of the target.",
-    "automatic": true,
-    "htmlFile": "en/6851-2f4e3caf69e9c94cb75f.html"
+    "description": "Fires one shotgun bullet to deal ranged physical damage. A hit has a chance to remove certain buffs and other effects from the target.",
+    "htmlFile": "en/6851-122f37e74e17dd2cb15a.html"
   },
   {
     "id": 6851,
     "locale": "es",
     "sourceRevision": 51432,
     "title": "Disparo Neutralizador",
-    "description": "Disparar 1 Proyecto para causar daño físico a distancia. Hay una oportunidad de eliminar estados alterados Otro bono del objetivo.",
-    "automatic": true,
-    "htmlFile": "es/6851-cd8d11a6d8f7dd4478f3.html"
+    "description": "Dispara una bala de escopeta para infligir daño físico a distancia. Si acierta, puede eliminar ciertos beneficios y otros efectos del objetivo.",
+    "htmlFile": "es/6851-a56cea4715fa7e40d8dd.html"
   },
   {
     "id": 6892,
@@ -20431,8 +20429,7 @@
     "sourceRevision": 37393,
     "title": "Culinary Emergency",
     "description": "Help the kitchen staff in Prontera Castle prepare food for the banquet guests.",
-    "automatic": true,
-    "htmlFile": "en/7232-57434655a55b7424c0bb.html"
+    "htmlFile": "en/7232-e8f728d2e9845662fe9f.html"
   },
   {
     "id": 7232,
@@ -20440,8 +20437,7 @@
     "sourceRevision": 37393,
     "title": "Emergencia Culinaria",
     "description": "Ayuda al personal de cocina del castillo de Prontera a preparar la comida para los invitados al banquete.",
-    "automatic": true,
-    "htmlFile": "es/7232-c8e2e643e5ef2d9f9ebd.html"
+    "htmlFile": "es/7232-af213e518eeea5ac4a1b.html"
   },
   {
     "id": 7233,
@@ -22920,18 +22916,16 @@
     "locale": "en",
     "sourceRevision": 47261,
     "title": "COR Memorial",
-    "description": "Elyumina wants to test her robotic creations. Enter the COR Memorial to face her machines.",
-    "automatic": true,
-    "htmlFile": "en/8937-8255cca406344a300047.html"
+    "description": "Enter the COR Memorial and help Elena clear Eliumina’s traps and defeat EL-A17T.",
+    "htmlFile": "en/8937-de06c382d2244e46428b.html"
   },
   {
     "id": 8937,
     "locale": "es",
     "sourceRevision": 47261,
     "title": "Memorial COR",
-    "description": "Elyumina quiere poner a prueba sus creaciones robóticas. Entra en el Memorial COR para enfrentarte a sus máquinas.",
-    "automatic": true,
-    "htmlFile": "es/8937-b55c7eb45352bc20f275.html"
+    "description": "Entra en el Memorial COR y ayuda a Elena a desactivar las trampas de Elyumina y derrotar a EL-A17T.",
+    "htmlFile": "es/8937-7ea5badd508649d2067e.html"
   },
   {
     "id": 8940,
@@ -23396,18 +23390,16 @@
     "locale": "en",
     "sourceRevision": 32945,
     "title": "Hugel Regional Mission",
-    "description": "Begin with the NPC “Nahadan” at hugel (69, 121). The quest requires base level 120.",
-    "automatic": true,
-    "htmlFile": "en/9142-ba8dc6eb2f96db17239d.html"
+    "description": "Hugel has two Eden Group stories. Speak to Fisherman Ein from base level 40, or start Nahadan’s quest from base level 120.",
+    "htmlFile": "en/9142-af12ff393e57e792bd87.html"
   },
   {
     "id": 9142,
     "locale": "es",
     "sourceRevision": 32945,
     "title": "Misión Regional de Hugel",
-    "description": "Empieza con el personaje «Nahadan» en hugel (69, 121). Necesitas nivel base 120.",
-    "automatic": true,
-    "htmlFile": "es/9142-343e01c7f5151ea602d7.html"
+    "description": "Hugel ofrece dos historias del Grupo del Edén. Habla con el Pescador Ein desde el nivel base 40 o con Nahadan desde el nivel base 120.",
+    "htmlFile": "es/9142-8ea115df517f84723a06.html"
   },
   {
     "id": 9143,
@@ -23465,19 +23457,17 @@
     "id": 9146,
     "locale": "en",
     "sourceRevision": 32013,
-    "title": "The Einbroch Regional Mission",
-    "description": "Begin with the NPC “Ernst Schumacher” at yuno_fild08 (172, 194). The quest requires base level 80.",
-    "automatic": true,
-    "htmlFile": "en/9146-896a1a1516840dde477c.html"
+    "title": "Einbroch Regional Quest",
+    "description": "Talk to Ernst Schumacher at yuno_fild08 (172, 194) from base level 80. Help Friedrich and the city guards to unlock daily hunts.",
+    "htmlFile": "en/9146-681e5d782c871c0d274f.html"
   },
   {
     "id": 9146,
     "locale": "es",
     "sourceRevision": 32013,
     "title": "Misión Regional de Einbroch",
-    "description": "Empieza con el personaje «Ernst Schumacher» en yuno_fild08 (172, 194). Necesitas nivel base 80.",
-    "automatic": true,
-    "htmlFile": "es/9146-b9aeb555da4e68ba7a79.html"
+    "description": "Habla con Ernst Schumacher en yuno_fild08 (172, 194) desde el nivel base 80. Ayuda a Friedrich y a los guardias para desbloquear cacerías diarias.",
+    "htmlFile": "es/9146-df3dde388cf4452a8066.html"
   },
   {
     "id": 9147,
@@ -23608,18 +23598,16 @@
     "locale": "en",
     "sourceRevision": 46509,
     "title": "Stasis",
-    "description": "Disturb the air around you. You, your opponents and allies, can be unable to Skills. Duração = {[5 + (Nv. da habilidade × 10)] - [(VIT do alvo + DEX do alvo) ÷20]} segundos",
-    "automatic": true,
-    "htmlFile": "en/9157-566f9a93322883828bac.html"
+    "description": "Prevents affected characters from casting certain skills. Outside PvP maps, Stasis affects only monsters.",
+    "htmlFile": "en/9157-2ce98db025118453e775.html"
   },
   {
     "id": 9157,
     "locale": "es",
     "sourceRevision": 46509,
     "title": "Stasis",
-    "description": "Disturbe el aire alrededor de usted. Impide que usted, oponentes y aliados se unen Habilidades.",
-    "automatic": true,
-    "htmlFile": "es/9157-f346cc75a1b210a5cea5.html"
+    "description": "Impide que los personajes afectados lancen ciertas habilidades. Fuera de los mapas de PvP, Stasis solo afecta a los monstruos.",
+    "htmlFile": "es/9157-7987860fe36ee5225cbc.html"
   },
   {
     "id": 9158,
@@ -25504,18 +25492,16 @@
     "locale": "en",
     "sourceRevision": 51160,
     "title": "Niflheim",
-    "description": "The Kingdom of the Cold Cloud, home to the Anglo-deaths is known as Niflheim, one of the worlds among the roots of the Yggdrasil tree.",
-    "automatic": true,
-    "htmlFile": "en/10340-f7100399a843741f6e37.html"
+    "description": "Niflheim, the realm of cold mist, lies among the roots of Yggdrasil. It is home to those who died without glory.",
+    "htmlFile": "en/10340-7c156ceda110b49d3234.html"
   },
   {
     "id": 10340,
     "locale": "es",
     "sourceRevision": 51160,
     "title": "Niflheim",
-    "description": "El Reino de la Nube Fría, casa de los muertos inglóricos es conocido como Niflheim, uno de los mundos entre las raíces del árbol Yggdrasil.",
-    "automatic": true,
-    "htmlFile": "es/10340-62675b8bcf6e49530017.html"
+    "description": "Niflheim, el reino de la niebla fría, se encuentra entre las raíces de Yggdrasil. Allí habitan quienes murieron sin gloria.",
+    "htmlFile": "es/10340-3160df0e9e4ecbba9200.html"
   },
   {
     "id": 10352,
@@ -27942,18 +27928,16 @@
     "locale": "en",
     "sourceRevision": 48496,
     "title": "Create Hell Tree",
-    "description": "A tree grown in hell is ready for battle.",
-    "automatic": true,
-    "htmlFile": "en/10538-0cfd12b46833906de73b.html"
+    "description": "Summons one hell tree. It consumes three Terrarium Bottles, 100 SP and 60–100 AP depending on skill level.",
+    "htmlFile": "en/10538-9e259f31fd841bf52d0d.html"
   },
   {
     "id": 10538,
     "locale": "es",
     "sourceRevision": 48496,
     "title": "Crear Árbol del Infierno",
-    "description": "Despertar un árbol cultivado en el infierno listo para la batalla.",
-    "automatic": true,
-    "htmlFile": "es/10538-a25fc0754774c5adfbb6.html"
+    "description": "Invoca un Árbol del Infierno. Consume tres Frascos de Terrario, 100 SP y entre 60 y 100 AP, según el nivel de la habilidad.",
+    "htmlFile": "es/10538-82fc7c51959a74b3b7ea.html"
   },
   {
     "id": 10539,
@@ -28024,18 +28008,16 @@
     "locale": "en",
     "sourceRevision": 51511,
     "title": "Rose Blossom",
-    "description": "I am bound a flower on the flame. To Rose It will cause physical damage to a distance on a single target.",
-    "automatic": true,
-    "htmlFile": "en/10543-28695d67a58f8568175c.html"
+    "description": "Consumes one equipped arrow. The rose hits the target first, then explodes and hits nearby enemies. Sound Stigma increases damage.",
+    "htmlFile": "en/10543-33320e8737e05df2a553.html"
   },
   {
     "id": 10543,
     "locale": "es",
     "sourceRevision": 51511,
     "title": "Lluvia de Rosas",
-    "description": "Añadir una flor en la flecha. A Rosa Causará daño físico a distancia en un único objetivo. 0,3 segundos después, la flor se desmorona y explota, causando un segundo daño.",
-    "automatic": true,
-    "htmlFile": "es/10543-818e53e4ce0c0e3cbfde.html"
+    "description": "Consume una flecha equipada. La rosa golpea al objetivo y luego explota y alcanza a enemigos cercanos. Marca Sonora aumenta el daño.",
+    "htmlFile": "es/10543-49129c7483d6e71bd296.html"
   },
   {
     "id": 10544,
@@ -28058,18 +28040,16 @@
     "locale": "en",
     "sourceRevision": 51509,
     "title": "Metallic Fury",
-    "description": "A sound flame on a target. Deals magic damage based on Property of the flame. If the target is suffering The Musical Disappearance:",
-    "automatic": true,
-    "htmlFile": "en/10545-762282d13644d84ef943.html"
+    "description": "Fires one equipped arrow to deal magic damage. Its blast grows stronger with up to five targets marked by Sound Stigma and consumes those marks.",
+    "htmlFile": "en/10545-0a09f580ba3ae4eaddb5.html"
   },
   {
     "id": 10545,
     "locale": "es",
     "sourceRevision": 51509,
     "title": "Furia Metálica",
-    "description": "Fue un disparo sonoro en un objetivo. Inflige daño mágico en función de Propiedad de la armadura. Si el objetivo está sufriendo Desarrollo Musical:",
-    "automatic": true,
-    "htmlFile": "es/10545-d85181b9890ddebe6219.html"
+    "description": "Dispara una flecha equipada e inflige daño mágico. La explosión aumenta su daño con hasta cinco objetivos con Marca Sonora y consume esas marcas.",
+    "htmlFile": "es/10545-9caa6b19f0b805555483.html"
   },
   {
     "id": 10546,
@@ -28176,18 +28156,16 @@
     "locale": "en",
     "sourceRevision": 46211,
     "title": "Nifflheim Requiem",
-    "description": "Start a funeral presentation. Can only be used on maps for PvP or War of Emperium. Give you a chance to inflict Gloom and Curse all the enemies around you.",
-    "automatic": true,
-    "htmlFile": "en/10552-f96df1ea325b39effc06.html"
+    "description": "Plays a requiem that can inflict Depression and Curse on enemy players in PvP. A nearby partner increases the chance.",
+    "htmlFile": "en/10552-1e33647e526e20957c18.html"
   },
   {
     "id": 10552,
     "locale": "es",
     "sourceRevision": 46211,
     "title": "Réquiem de Nifflheim",
-    "description": "Comienza una presentación funeraria. Solo se puede usar en mapas de PvP o Guerra del Emperium.",
-    "automatic": true,
-    "htmlFile": "es/10552-c1145697df7db0f62807.html"
+    "description": "Interpreta un réquiem que puede infligir Melancolía y Maldición a enemigos en PvP. Otro intérprete cercano aumenta la probabilidad.",
+    "htmlFile": "es/10552-d4cd486d7e8c721fe42d.html"
   },
   {
     "id": 10553,
@@ -28887,19 +28865,17 @@
     "id": 11031,
     "locale": "en",
     "sourceRevision": 49118,
-    "title": "The people of Rachel",
-    "description": "The missions below are individual and are not repeatable, but some give access to daily missions.",
-    "automatic": true,
-    "htmlFile": "en/11031-cdaa66c2d578d7f58973.html"
+    "title": "People of Rachel",
+    "description": "You can complete each of these quests once. Some unlock daily quests.",
+    "htmlFile": "en/11031-c1cd8de002ecf521a2a0.html"
   },
   {
     "id": 11031,
     "locale": "es",
     "sourceRevision": 49118,
     "title": "Personas de Rachel",
-    "description": "Las misiones que se encuentran a continuación son individuales y no son repetibles, pero algunas de ellas dan acceso a misiones diarias.",
-    "automatic": true,
-    "htmlFile": "es/11031-4a43b3cb01de051b12c1.html"
+    "description": "Puedes completar cada una de estas misiones una sola vez. Algunas desbloquean misiones diarias.",
+    "htmlFile": "es/11031-fccee9032d48fef48876.html"
   },
   {
     "id": 11032,
