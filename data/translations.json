@@ -22254,18 +22254,16 @@
     "locale": "en",
     "sourceRevision": 50586,
     "title": "Soul Harvest",
-    "description": "Readies the scythe to reap enemies' souls. By performing physical or magical attacks, there will be a chance to get 1 Soul.",
-    "automatic": true,
-    "htmlFile": "en/8565-eb14323e8bd6ea3215be.html"
+    "description": "Spend 2 Soul Energy to ready your scythe. Physical and magical attacks then have a chance to restore 1 Soul Energy.",
+    "htmlFile": "en/8565-14ffdb1475d3dc0fb0f7.html"
   },
   {
     "id": 8565,
     "locale": "es",
     "sourceRevision": 50586,
     "title": "Cosecha de Almas",
-    "description": "Prepara la guadaña para segar las almas de los enemigos. Al realizar ataques físicos o mágicos, habrá una oportunidad de conseguir 1 Alma.",
-    "automatic": true,
-    "htmlFile": "es/8565-d6986638126c7d54bc0c.html"
+    "description": "Consume 2 puntos de Energía del alma para preparar tu guadaña. Tus ataques físicos y mágicos pueden restaurar 1 punto de Energía del alma.",
+    "htmlFile": "es/8565-f9251a5334fbf30ddc9d.html"
   },
   {
     "id": 8566,
@@ -22306,18 +22304,16 @@
     "locale": "en",
     "sourceRevision": 50588,
     "title": "Soul Division",
-    "description": "Consumed 1 The spirit of the opponent is to break down. Increases the time of After-cast delay for 5 seconds. Can only be used in PvP and War of Emperium.",
-    "automatic": true,
-    "htmlFile": "en/8568-8a932bffc94a3cbc9baa.html"
+    "description": "Spend 1 Soul Energy to disrupt another player. Increases the target’s After-cast delay by 10–50%, depending on skill level. The effect lasts 5 seconds.",
+    "htmlFile": "en/8568-1b18d8b301e7ddcaea6a.html"
   },
   {
     "id": 8568,
     "locale": "es",
     "sourceRevision": 50588,
     "title": "División del Alma",
-    "description": "Consume 1 alma para fragmentar el espíritu del oponente. Aumenta el tiempo de Post-conjuración por 5 segundos. Solo se puede usar en PvP y Guerra del Emperium.",
-    "automatic": true,
-    "htmlFile": "es/8568-2e3209e67d40631c97b8.html"
+    "description": "Usa 1 punto de Energía del alma para afectar a otro jugador. Aumenta la Post-conjuración del objetivo entre un 10 y un 50 %, según el nivel, durante 5 segundos.",
+    "htmlFile": "es/8568-1e15d1280d4aef2bed4b.html"
   },
   {
     "id": 8569,
@@ -22660,18 +22656,16 @@
     "locale": "en",
     "sourceRevision": 50589,
     "title": "Esha",
-    "description": "Consumes 1 soul to summon spirit circles. Deals magic damage to the target and surrounding enemies. Goals will have a 50% reduction in the speed of movement for a few seconds.",
-    "automatic": true,
-    "htmlFile": "en/8589-6c4ce4dff87323e3f9eb.html"
+    "description": "Spend 1 Soul Energy to summon spirit circles. Deals magic damage to the target and surrounding enemies. Enemies hit move at half speed for 3–7 seconds, depending on skill level.",
+    "htmlFile": "en/8589-07ed4942f32ffe609bef.html"
   },
   {
     "id": 8589,
     "locale": "es",
     "sourceRevision": 50589,
     "title": "Esha",
-    "description": "Consume 1 alma para invocar círculos espirituales. Inflige daño mágico al objetivo y a los enemigos que lo rodean.",
-    "automatic": true,
-    "htmlFile": "es/8589-76fcc11068152f270424.html"
+    "description": "Usa 1 punto de Energía del alma para invocar círculos espirituales. Inflige daño mágico al objetivo y a los enemigos que lo rodean.",
+    "htmlFile": "es/8589-8ed9a3fe3132ce782c6a.html"
   },
   {
     "id": 8590,
@@ -23280,18 +23274,16 @@
     "locale": "en",
     "sourceRevision": 49974,
     "title": "Falconry Mastery",
-    "description": "The character can control a rape bird.",
-    "automatic": true,
-    "htmlFile": "en/9034-4e749a3a76b5122a9e78.html"
+    "description": "Lets you control a bird of prey. Its appearance depends on your job.",
+    "htmlFile": "en/9034-d9f3a7b4921bf33c6177.html"
   },
   {
     "id": 9034,
     "locale": "es",
     "sourceRevision": 49974,
     "title": "Maestría en Ave de Presa",
-    "description": "Habilita al personaje a controlar un pájaro de rapa.",
-    "automatic": true,
-    "htmlFile": "es/9034-f37fe57aa78fcbc2c830.html"
+    "description": "Te permite controlar un ave de presa. Su apariencia depende de tu clase.",
+    "htmlFile": "es/9034-d96158c3947cfd4ce1c2.html"
   },
   {
     "id": 9038,
@@ -24851,7 +24843,7 @@
     "sourceRevision": 43599,
     "title": "Making Peace in the Family",
     "description": "Begin with the NPC “Cacteron” at rockrdg1 (341, 133). The quest requires base level 100.",
-    "htmlFile": "en/9984-ea411594da648c5ff54d.html"
+    "htmlFile": "en/9984-bb23a727c3ac928ef458.html"
   },
   {
     "id": 9984,
@@ -24859,7 +24851,7 @@
     "sourceRevision": 43599,
     "title": "Hacer las paces en familia",
     "description": "Empieza con el personaje «Cacteron» en rockrdg1 (341, 133). Necesitas nivel base 100.",
-    "htmlFile": "es/9984-1f08ac9d6a6722c714cc.html"
+    "htmlFile": "es/9984-36f6a67b90897fb927f6.html"
   },
   {
     "id": 9985,
@@ -25278,18 +25270,16 @@
     "locale": "en",
     "sourceRevision": 43711,
     "title": "Saving Elyumina",
-    "description": "Speak to Renshiz and rescue Elyumina, a former member of Illusion who is still distrusted by the automatons.",
-    "automatic": true,
-    "htmlFile": "en/10108-c8171d0517e333bd5acc.html"
+    "description": "Speak to Rensiz and rescue Elyumina, a former member of Illusion who is still distrusted by the automatons.",
+    "htmlFile": "en/10108-85442a9dd9db2d0c4873.html"
   },
   {
     "id": 10108,
     "locale": "es",
     "sourceRevision": 43711,
     "title": "Rescatar a Elyumina",
-    "description": "Habla con Renshiz y rescata a Elyumina, una antigua integrante de Ilusión de la que los autómatas aún desconfían.",
-    "automatic": true,
-    "htmlFile": "es/10108-777a4eb226e063b6a140.html"
+    "description": "Habla con Rensiz y rescata a Elyumina, una antigua integrante de Ilusión de la que los autómatas aún desconfían.",
+    "htmlFile": "es/10108-f134b759095c76cfd487.html"
   },
   {
     "id": 10109,
@@ -25845,8 +25835,7 @@
     "sourceRevision": 49146,
     "title": "Imperial Guard Job Change",
     "description": "Advance from Royal Guard to Imperial Guard. You need base level 200 and job level 70 to take the job change quest.",
-    "automatic": true,
-    "htmlFile": "en/10376-9e034c726a5d6d53f379.html"
+    "htmlFile": "en/10376-5e94839ac59e90f22474.html"
   },
   {
     "id": 10376,
@@ -25854,8 +25843,7 @@
     "sourceRevision": 49146,
     "title": "Cambio de clase a Guardia Imperial",
     "description": "Completa el cambio de Guardia Real a Guardia Imperial. Para aceptar la misión necesitas nivel base 200 y nivel de clase 70.",
-    "automatic": true,
-    "htmlFile": "es/10376-e0ac61e9a7d181c0ff20.html"
+    "htmlFile": "es/10376-f0577a77071b6d131e1a.html"
   },
   {
     "id": 10377,
@@ -28844,18 +28832,16 @@
     "locale": "en",
     "sourceRevision": 49559,
     "title": "Absolute Zephyr",
-    "description": "Create a turbine around the selected target. Deals magic damage of the element Neutral that ignores MDEF All in the area.",
-    "automatic": true,
-    "htmlFile": "en/10768-6ba1427fa9fadc7f3dd8.html"
+    "description": "Eira creates a whirlwind around one target. Deals magic damage of the element Neutral that ignores MDEF of all enemies in the area.",
+    "htmlFile": "en/10768-195de11131e782239b4a.html"
   },
   {
     "id": 10768,
     "locale": "es",
     "sourceRevision": 49559,
     "title": "Céfiro Absoluto",
-    "description": "Crea un turbón alrededor del objetivo seleccionado. Inflige daño mágico de elemento Neutral que ignora DEFM de todos en la zona.",
-    "automatic": true,
-    "htmlFile": "es/10768-70ad91894973ed8d705b.html"
+    "description": "Eira crea un torbellino alrededor de un objetivo. Inflige daño mágico de elemento Neutral que ignora DEFM de todos los enemigos en el área.",
+    "htmlFile": "es/10768-d4c4860af4ad2cb9fb54.html"
   },
   {
     "id": 10769,
@@ -28894,36 +28880,32 @@
     "locale": "en",
     "sourceRevision": 49566,
     "title": "Blazing And Furious",
-    "description": "It is a result of the body’s physical damage to the body. The attack ignores DEF The target and the opponents around him.",
-    "automatic": true,
-    "htmlFile": "en/10771-7c881f4b5aef7ce55b36.html"
+    "description": "Eleanor leaps at one enemy and deals neutral melee physical damage. The attack ignores the DEF of the target and nearby enemies.",
+    "htmlFile": "en/10771-b6873bbace75d90783a7.html"
   },
   {
     "id": 10771,
     "locale": "es",
     "sourceRevision": 49566,
     "title": "Veloz y Furiosa",
-    "description": "Pulse en el objetivo y causa daño físico cuerpo a cuerpo. El ataque ignora a DEF de los objetivos y de los oponentes alrededor.",
-    "automatic": true,
-    "htmlFile": "es/10771-58e0bf93b401ca9d1372.html"
+    "description": "Eleanor salta hacia un enemigo e inflige daño físico cuerpo a cuerpo de elemento neutral. El ataque ignora la DEF del objetivo y de los enemigos cercanos.",
+    "htmlFile": "es/10771-741aec10c591ad7a79ac.html"
   },
   {
     "id": 10772,
     "locale": "en",
     "sourceRevision": 49567,
     "title": "The One Fighter Rises",
-    "description": "Explode your aura of battle against everyone around you. Deals melee physical damage of the element Neutral. The damage bypasses DEF The two opponents hit.",
-    "automatic": true,
-    "htmlFile": "en/10772-3ff5b0b30bfd2353ede2.html"
+    "description": "Eleanor releases an aura that hits the enemies around her. Deals melee physical damage of the element Neutral. The damage bypasses DEF of every enemy hit.",
+    "htmlFile": "en/10772-91ac62370fe31095ae50.html"
   },
   {
     "id": 10772,
     "locale": "es",
     "sourceRevision": 49567,
     "title": "Luchadora Ascendente",
-    "description": "Explota su aura de batalla contra todos a su alrededor. Inflige daño físico cuerpo a cuerpo de elemento Neutral. El daño ignora la DEF dos adversarios afectados.",
-    "automatic": true,
-    "htmlFile": "es/10772-36d8f271c1f5d4a0157c.html"
+    "description": "Eleanor libera un aura que golpea a los enemigos a su alrededor. Inflige daño físico cuerpo a cuerpo de elemento Neutral. El daño ignora la DEF de todos los enemigos alcanzados.",
+    "htmlFile": "es/10772-a5d6bd85ec07883872ac.html"
   },
   {
     "id": 10773,
@@ -31233,8 +31215,7 @@
     "sourceRevision": 51950,
     "title": "Simulation Battle",
     "description": "Find Arorong in the Serpent’s Nest, activate the summoning device and battle the simulated Juncea.",
-    "automatic": true,
-    "htmlFile": "en/11853-ca933841b69f7586156d.html"
+    "htmlFile": "en/11853-4383a3420dabc190b84f.html"
   },
   {
     "id": 11853,
@@ -31242,8 +31223,7 @@
     "sourceRevision": 51950,
     "title": "Combate de Simulación",
     "description": "Busca a Arorong en el Nido de la Serpiente, activa el dispositivo de invocación y combate contra la simulación de Juncea.",
-    "automatic": true,
-    "htmlFile": "es/11853-5430d98c71804c2df624.html"
+    "htmlFile": "es/11853-bc4a9b57d4df32262d4d.html"
   },
   {
     "id": 11854,

@@ -2116,6 +2116,17 @@
     }
   },
   {
+    "page": 8589,
+    "revision": 50589,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:2603": "Both EN and ES tooltips warn that trying to use Esha on a player stuns the caster. The PT-BR skill tooltip and bROWiki restrict the intended target to monsters."
+    }
+  },
+  {
     "page": 9028,
     "revision": 49890,
     "locales": [
@@ -2293,6 +2304,28 @@
     ],
     "notes": {
       "quest:receipt-tier": "Revision 40386 leaves exactly 200 receipts outside its listed ranges."
+    }
+  },
+  {
+    "page": 10108,
+    "revision": 43711,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "monster:20667": "The regional hunting journal entries 16429, 16431 and 16432 name the monster Silva Papilia in EN and Papilia Violeta in ES and PT. The Spanish story journal and the article title use Elyumina; Navi_Npc 24372 displays Eliumina."
+    }
+  },
+  {
+    "page": 10376,
+    "revision": 49146,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:27281": "The regional quest journal entries 3430–3439 identify Knight of Devotion and Knight of Armament as both the NPCs and the duel opponents. Navi_Npc 27281 places Knight of Armament at prontera 276/355."
     }
   },
   {
@@ -3103,6 +3136,20 @@
     "notes": {
       "skill:5421": "SOA_SOUL_GATHERING: both the original level table and the client specify cooldowns of 5, 4, 3, 2, 1 seconds. The sidebar formula is 6 minus skill level."
     }
+  },
+  {
+    "page": 11853,
+    "revision": 51950,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "monster:21533": "The original gives Juncea de Simulação for monster 21533. Simulated Juncea and Juncea de simulación are editorial translations of that label pending verification in the regional monster display. Navi_Npc 28318 places Arorong at jor_nest 66/260."
+    },
+    "provisionalTerms": [
+      "monster:21533"
+    ]
   },
   {
     "page": 11900,

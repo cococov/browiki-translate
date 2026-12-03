@@ -263,6 +263,13 @@ REVIEWED_COORDINATES = {
         ("dic_fild01", "246", "182", "Mancho"): ("dic_fild01", "251", "183"),  # 14063
         ("dic_fild01", "246", "182", "Brare"): ("dic_fild01", "259", "172"),  # 14064
     },
+    # Regional navigation markers for the quest actors Arorong, Knight of Armament, Rensiz and Nid.
+    (11853, 51950): {("jor_nest", "65", "259"): ("jor_nest", "66", "260")},
+    (10376, 49146): {("prontera", "277", "354"): ("prontera", "276", "355")},
+    (10108, 43711): {
+        ("ba_pw02", "41", "267"): ("ba_pw02", "42", "267"),
+        ("ba_maison", "170", "270"): ("ba_maison", "169", "270"),
+    },
 }
 
 

@@ -1446,6 +1446,12 @@
 "O status pode ser ativado ou desativado." = ["You can turn collection on or off.", "Puedes activar o desactivar la recolección."]
 "As Almas não podem ser removidas por" = ["You keep your souls even if someone uses", "Conservas las almas aunque alguien use"]
 
+# bROWiki oldid=50586
+[8565]
+"Prepara sua foice para ceifar as almas dos inimigos." = ["Spend 2 Soul Energy to ready your scythe.", "Consume 2 puntos de Energía del alma para preparar tu guadaña."]
+"Ao realizar ataques físicos ou mágicos, haverá uma chance de conseguir 1 Alma." = ["Physical and magical attacks then have a chance to restore 1 Soul Energy.", "Tus ataques físicos y mágicos pueden restaurar 1 punto de Energía del alma."]
+"Também ativa com ataques refletidos." = ["Reflected attacks can also trigger the effect.", "Los ataques reflejados también pueden activar el efecto."]
+
 # bROWiki oldid=50585
 [8567]
 "Usuário e membros do" = ["You and members of your", "Tú y los miembros de tu"]
@@ -1454,6 +1460,16 @@
 "com Espírito ativo." = ["who has an active spirit.", "que tenga un espíritu activo."]
 "Usar a habilidade cancela o Espírito do alvo." = ["The target loses the spirit. The EN and ES client tooltips say the caster recovers SP. The PT-BR tooltip says the target recovers SP.", "El objetivo pierde el espíritu. Las descripciones del cliente en ES y EN indican que el lanzador recupera los SP. La de PT-BR indica que los recupera el objetivo."]
 "Cancela qualquer Espírito, incluindo os de classe." = ["Removes any spirit, including class spirits.", "Elimina cualquier espíritu, incluidos los de clase."]
+
+# bROWiki oldid=50588
+[8568]
+"1 Alma" = ["1 Soul Energy", "1 de Energía del alma"]
+"Consome 1 alma para fragmentar o espírito do oponente." = ["Spend 1 Soul Energy to disrupt another player.", "Usa 1 punto de Energía del alma para afectar a otro jugador."]
+"Aumenta o tempo de" = ["Increases the target’s", "Aumenta la"]
+"por 5 segundos." = ["by 10–50%, depending on skill level. The effect lasts 5 seconds.", "del objetivo entre un 10 y un 50 %, según el nivel, durante 5 segundos."]
+"Se usada no alvo novamente, a duração é reiniciada." = ["Casting the skill on the target again restarts the timer.", "Si vuelves a usar la habilidad en el mismo objetivo, se reinicia la duración."]
+"Se receber o efeito em níveis diferentes, o maior nível será aplicado." = ["If the target receives different skill levels, only the highest applies.", "Si el objetivo recibe el efecto a distintos niveles, se aplica el nivel más alto."]
+"Não é cancelada ao trocar de mapa." = ["Changing maps leaves the effect active.", "El efecto sigue activo al cambiar de mapa."]
 
 # bROWiki oldid=47208
 [8569]
@@ -1589,6 +1605,19 @@
 "(prioridade) ou da arma equipada." = ["if active. Otherwise it comes from your equipped weapon.", "si está activa. De lo contrario, se usa el elemento del arma equipada."]
 "Universo" = ["Universal", "Universal"]
 
+# bROWiki oldid=50589
+[8589]
+"1 Alma" = ["1 Soul Energy", "1 de Energía del alma"]
+"Consome 1 alma para invocar círculos espirituais." = ["Spend 1 Soul Energy to summon spirit circles.", "Usa 1 punto de Energía del alma para invocar círculos espirituales."]
+"Alvos atingidos terão redução de 50% na velocidade de movimento por alguns segundos" = ["Enemies hit move at half speed for 3–7 seconds, depending on skill level.", "Los enemigos alcanzados se mueven a la mitad de velocidad durante 3 a 7 segundos, según el nivel."]
+"Após a conjuração, você tem 5 segundos para usar" = ["After casting Esha, you have 5 seconds to use", "Después de lanzar Esha, tienes 5 segundos para usar"]
+"Habilidade de categoria" = ["This", "Esta habilidad de la categoría"]
+": só pode ser usada contra" = ["skill is meant for", " se usa contra"]
+", não funciona em jogadores." = [". The English and Spanish tooltips warn that trying to use it on another player stuns the caster.", ". El cliente en español e inglés advierte que intentar usarla contra otro jugador aturde a quien la lanza."]
+"Duração" = ["Slow", "Ralentización"]
+"Es-" = ["Es-", "Es-"]
+"do movimento" = [" duration", " (duración)"]
+
 # bROWiki oldid=41631
 [8798]
 "\" para teleportar à Vila das Boas Tartarugas." = ["” to teleport to Good Turtles Village.", "» para teletransportarte a la Aldea de las tortugas buenas."]
@@ -1656,6 +1685,26 @@
 "regenerada ao reviver." = ["when the owner revives.", "recupera el dueño al revivir."]
 "O" = ["The", "El"]
 "terá prioridade sobre a habilidade." = ["takes priority over this skill.", "tiene prioridad sobre esta habilidad."]
+
+# bROWiki oldid=49974
+[9034]
+"Habilita o personagem a controlar uma ave de rapina." = ["Lets you control a bird of prey. Its appearance depends on your job.", "Te permite controlar un ave de presa. Su apariencia depende de tu clase."]
+"Ave" = ["Bird", "Ave"]
+"Gavião" = ["Hawk", "Gavilán"]
+"Coruja" = ["Owl", "Búho"]
+"Águia" = ["Eagle", "Águila"]
+"A ave pode ser adquirida na guilda dos" = ["Buy a bird at the guild of the", "Compra un ave en el gremio de los"]
+"Também pode ser invocada pela" = ["You can also summon your bird with a", "También puedes invocar a tu ave con una"]
+"A Flauta pode ser comprada dentro da guilda dos" = ["The flute is available at the guild of the", "La flauta está disponible en el gremio de los"]
+"Também pode ser adquirida pelo Encantador de Pássaros, nas coordenadas" = ["The Falcon Pipe Merchant also sells it at the location below.", "También la vende el Comerciante de flautas para hálcones en la ubicación indicada."]
+"É possível remover a ave pela janela de equipamentos." = ["Use the equipment window to dismiss the bird.", "Abre la ventana de equipo para retirar al ave."]
+"Não há necessidade de alimentar a ave." = ["The bird does not require food.", "El ave no necesita alimento."]
+"Para invocar uma Águia, é necessário usar a habilidade" = ["To summon a Wind Hawk’s bird of prey, use", "Para invocar al ave de presa de Cazavientos, usa"]
+"por 2.500" = ["for 2,500", "por 2.500"]
+"por 10.000" = ["for 10,000", "por 10.000"]
+"Aparência" = ["Appearance", "Apariencia"]
+"Falcão" = ["Falcon", "Halcón"]
+"Caçadores" = ["Hunters", "Cazadores"]
 
 # bROWiki oldid=49879
 [9038]
@@ -1863,7 +1912,7 @@
 "Para conseguir os" = ["To obtain", "Para obtener"]
 ", fale com os seguintes" = [", interact with the following", ", interactúa con los siguientes"]
 "Volte a falar com Kacteron" = ["Speak to Cacteron again", "Vuelve a hablar con Cacteron"]
-"Você receberá 2" = ["You receive 2", "Recibes 2"]
+"Você receberá 2" = ["You receive 2 ×", "Recibes 2 ×"]
 "e sua recompensa em" = ["and your reward in", "y tu recompensa de"]
 "Agora você pode fazer a missão diária." = ["This unlocks the daily quest.", "Esto desbloquea la misión diaria."]
 "experiência" = ["experience", "experiencia"]
@@ -1893,6 +1942,23 @@
 # bROWiki oldid=52070
 [10049]
 "é contado apenas na compra da loja no jogo. Não contam-se as recargas." = ["counts only when you make purchases in the in-game shop. Top-ups do not count.", "solo cuenta al comprar en la tienda del juego. Las recargas no cuentan."]
+
+# bROWiki oldid=43711
+[10108]
+"Elyumina, antes membra da Ilusión, ainda sofre preconceito das autômatas. Após ser empurrada em uma água de esgoto radioativo, ela precisa de um antídoto coletado das Papilias." = ["The automatons still distrust Elyumina, a former member of Illusion. She was pushed into radioactive sewage and needs an antidote obtained from the Papilias.", "Los autómatas aún desconfían de Elyumina, antigua integrante de Ilusión. La empujaron a aguas residuales radiactivas y necesita un antídoto que se obtiene de las papilias."]
+"Salve a vida de Elyumina enquanto ajuda as jardineiras a reestabelecer a conexão com outras robôs." = [" Save Elyumina and help the gardeners reconnect with the other robots.", " Salva a Elyumina y ayuda a las jardineras a restablecer el contacto con los demás robots."]
+"Libera o acesso à" = ["Unlocks access to", "Desbloquea el acceso al"]
+"Fale com Renshiz" = ["Speak to Rensiz", "Habla con Rensiz"]
+"Encontre Nid" = ["Find Nid", "Busca a Nid"]
+"Você receberá a missão de eliminar uma" = ["Accept the quest to defeat one", "Acepta la misión de derrotar a una"]
+", retorne a Seiyu" = [", return to Seiyu", ", vuelve con Seiyu"]
+"Entregue o antídoto para Elyumina" = ["Give the antidote to Elyumina, who appears as Eliumina in navigation", "Entrégale el antídoto a Elyumina, que figura como «Eliumina» en la navegación"]
+"Você receberá sua recompensa." = ["You receive your reward.", "Recibes tu recompensa."]
+"Após um dia, você poderá iniciar" = ["After one day you can enter the", "Después de un día puedes entrar al"]
+"Papilia Violeta" = ["Silva Papilia", "Papilia Violeta"]
+"ela" = ["she", "ella"]
+"Após completar a" = ["After completing the", "Después de completar la"]
+"instância" = ["instance", "instancia"]
 
 # bROWiki oldid=48763
 [10215]
@@ -1973,6 +2039,25 @@
 # bROWiki oldid=48870
 [10286]
 "Apenas Armaduras nível 2 e Armas de nível 5 são afetadas pelo sistema." = ["The system affects only armor level 2 and weapon level 5.", "El sistema solo afecta a las armaduras de nivel 2 y a las armas de nivel 5."]
+
+# bROWiki oldid=49146
+[10376]
+"Vira" = ["Become an", "Pasa a ser"]
+"e fale com o Guardião Real" = ["and speak with the King’s Knight", "y habla con el Caballero del Rey"]
+"Dirija-se aos dois Guardiões Reais." = ["Speak to the two knights below.", "Habla con estos dos caballeros."]
+"Ao conversar com eles, selecione:" = ["When you speak to them, choose these options in order:", "Cuando hables con ellos, elige estas opciones en orden:"]
+"De volta ao palácio, fale com o Guardião Real" = ["Return to the palace and speak with the King’s Knight", "Vuelve al palacio y habla con el Caballero del Rey"]
+"e aguarde sua vez para entrar. Prepare-se para a batalha!" = ["and wait for your turn to enter. Prepare for the duel.", "y espera tu turno para entrar. Prepárate para el duelo."]
+"Na Arena do Duelo, elimine" = ["In the Duel Arena, defeat", "En la Arena del Duelo, derrota a"]
+"Quando a luta terminar, fale com o Guardião Real na arena." = ["After the fight, speak to the King’s Knight in the arena.", "Después del combate, habla con el Caballero del Rey en la arena."]
+"Você precisa remover sua Montaria e estar abaixo do peso para mudar de classe." = ["To change jobs, dismount and get below the weight limit.", "Para cambiar de clase, bájate de la montura y reduce tu peso hasta quedar por debajo del límite."]
+"Sua classe será alterada para" = ["You advance to", "Pasas a la clase"]
+"Guardiã da Devoção" = ["Knight of Devotion", "Caballera de la Devoción"]
+"Guardião de Armadura" = ["Knight of Armament", "Caballero del Armamento"]
+"Crie um" = ["Create a", "Crea un"]
+"instância" = ["instance", "instancia"]
+"Reserve a" = ["Reserve the", "Reserva la"]
+"Guardiões Imperiais" = ["Imperial Guard", "Guardia Imperial"]
 
 # bROWiki oldid=51639
 [10405]
@@ -2694,6 +2779,15 @@
 "e o nível base do" = ["and the base level of the", "y el nivel base del"]
 "influenciam no dano." = ["casting the skill.", "que usa la habilidad."]
 
+# bROWiki oldid=49559
+[10768]
+"Cria um turbilhão ao redor do alvo selecionado." = ["Eira creates a whirlwind around one target.", "Eira crea un torbellino alrededor de un objetivo."]
+"Causa dano mágico de propriedade" = ["Deals magic damage of the element", "Inflige daño mágico de elemento"]
+"influenciam no dano." = ["determine the damage dealt.", "determinan el daño infligido."]
+"de todos na área." = ["of all enemies in the area.", "de todos los enemigos en el área."]
+"A" = ["The", "La"]
+"e o nível base do" = ["and base level of the", "y el nivel base del"]
+
 # bROWiki oldid=49541
 [10769]
 "Aumenta o" = ["Increases", "Aumenta el"]
@@ -2704,6 +2798,25 @@
 "Afia as garras da" = ["Sharpens the claws of your", "Afila las garras de tu"]
 ", melhorando o" = [", increasing the", ", lo que aumenta el"]
 "dela." = ["of Eleanor.", "de Eleanor."]
+
+# bROWiki oldid=49566
+[10771]
+"Pula no alvo e causa dano físico corpo a corpo." = ["Eleanor leaps at one enemy and deals neutral melee physical damage.", "Eleanor salta hacia un enemigo e inflige daño físico cuerpo a cuerpo de elemento neutral."]
+"do alvo e oponentes ao redor dele." = ["of the target and nearby enemies.", "del objetivo y de los enemigos cercanos."]
+"A quantidade de golpes é igual ao número de Esferas ativas da" = ["The skill requires at least one spirit sphere. Every spirit sphere that", "La habilidad requiere al menos una esfera espiritual. Cada esfera espiritual que"]
+", que serão consumidas." = [" has is consumed for one hit.", " tiene se consume para infligir un golpe."]
+"e o nível base afeta o dano infligido." = ["and base level of the homunculus determine the damage dealt.", "y el nivel base del homúnculo determinan el daño infligido."]
+"A" = ["The", "La"]
+"O ataque ignora a" = ["The attack ignores the", "El ataque ignora la"]
+
+# bROWiki oldid=49567
+[10772]
+"Explode sua aura de batalha contra todos ao seu redor." = ["Eleanor releases an aura that hits the enemies around her.", "Eleanor libera un aura que golpea a los enemigos a su alrededor."]
+"dos oponentes atingidos." = ["of every enemy hit.", "de todos los enemigos alcanzados."]
+"Após o ataque, todas as Esferas serão invocadas." = ["The attack restores Eleanor’s spirit spheres to the maximum she can carry.", "El ataque repone las esferas espirituales de Eleanor hasta el máximo que puede llevar."]
+"influenciam no dano." = ["determine the damage dealt.", "determinan el daño infligido."]
+"A" = ["The", "La"]
+"e o nível base da" = ["and base level of the", "y el nivel base del"]
 
 # bROWiki oldid=49568
 [10773]
@@ -2762,6 +2875,25 @@
 # bROWiki oldid=48880
 [11324]
 "Aumenta o" = ["Increases", "Aumenta el"]
+
+# bROWiki oldid=51950
+[11853]
+"Retorno" = ["Entry reset", "Reinicio de entrada"]
+"Reseta 4 da manhã" = ["4 a.m. each day", "A las 4:00 a. m. cada día"]
+"Castelo de Gelo" = ["Ice Castle", "Castillo de Hielo"]
+"Elimine a" = ["Defeat", "Derrota a"]
+"Não há mecânicas especiais nessa" = ["There are no special mechanics in this", "Las habilidades de Juncea son la única mecánica de esta"]
+"Todas as habilidades usadas pela" = ["The", "La"]
+"são conjuradas por ela própria." = ["casts her skills herself.", "lanza sus propias habilidades."]
+"Cuidado com" = ["Watch out for", "Ten cuidado con"]
+"nível 9," = ["at level 9,", "de nivel 9,"]
+"e demais habilidades que devem ser consultadas em um" = ["and the other skills listed in the", "y las demás habilidades del"]
+"database" = ["monster database", "catálogo de monstruos"]
+"Se caso você perder a batalha, pode refazer a instância novamente sem tempo de espera." = ["If you lose the fight, you can try the instance again immediately.", "Si pierdes el combate, puedes volver a intentar la instancia de inmediato."]
+"Juncea de Simulação" = ["Simulated Juncea", "Juncea de simulación"]
+"." = [".", "."]
+"Issgard" = ["Issgard", "Issgard"]
+"Ninho da Serpente" = ["Serpent’s Nest", "Nido de la Serpiente"]
 
 # bROWiki oldid=51925
 [11900]
