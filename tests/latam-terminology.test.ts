@@ -197,8 +197,10 @@ test("edited skill and instance prose preserves mechanics, commands and boss nam
   assert.match(body(977, "en"), />\/call<\/a>/);
   assert.match(body(977, "es"), />\/call<\/a>/);
   assert.match(body(8372, "es"), /Cuando los 2 dispositivos estén activos/);
-  assert.match(body(8372, "es"), /la primera opción siempre es roja y la segunda, azul/);
-  assert.match(body(8372, "en").replace(/<[^>]+>/g, ""), /Battle Mode \(fight Cutie\)/);
+  assert.match(body(8372, "es"), /La primera opción siempre es roja\. La segunda es azul\./);
+  assert.match(body(8372, "es"), /Amanecer = <span>Azul<\/span>/);
+  assert.match(body(8372, "es"), /Crepúsculo = <span>Rojo<\/span>/);
+  assert.match(body(8372, "en").replace(/<[^>]+>/g, ""), /Choose «Battle» to fight Cutie/);
 });
 
 test("combo, autocast and talent guides retain the terms and punctuation across inline markup", () => {
