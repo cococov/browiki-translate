@@ -101,10 +101,13 @@ def localize_links(document, mark_infoboxes=False, preserve_presentation=False):
 
 NOVICE_REWARD_PAGES = {2324, 2325, *range(4875, 4882)}
 FORGING_REVISIONS = {539: 46755, 541: 46757, 542: 46758, 543: 46756, 544: 46759, 545: 46754, 546: 46760}
-REVIEWED_DESTINATION_PAGES = FORGING_REVISIONS.keys() | {119, 123, 1998, 2127, 2133, 2247, 2293, 2300, 2326, 3021, 4874, 6358, 7549, 9902, 10102, 10506, 10512, 10517} | NOVICE_REWARD_PAGES
+REVIEWED_DESTINATION_PAGES = FORGING_REVISIONS.keys() | {119, 123, 124, 1998, 2127, 2133, 2247, 2293, 2300, 2326, 3021, 4874, 6358, 7549, 9902, 10102, 10506, 10512, 10517} | NOVICE_REWARD_PAGES
 
 
 def reviewed_article_href(page, label, href, revision=None):
+    if (page == 124 and revision == 48039 and label == "Labirinto da Floresta"
+            and href == "http://www.divine-pride.net/database/map/com_d02_i/"):
+        return "http://www.divine-pride.net/database/map/prt_mz03_i/"
     if (page == 119 and revision == 42666 and label == "Geffenia - 4º andar"
             and href == "http://www.divine-pride.net/database/map/gefenia03/"):
         return "http://www.divine-pride.net/database/map/gefenia04/"
@@ -272,6 +275,11 @@ REVIEWED_COORDINATES = {
     # Regional navigation markers for the quest actors Arorong, Knight of Armament, Rensiz and Nid.
     (11853, 51950): {("jor_nest", "65", "259"): ("jor_nest", "66", "260")},
     (10376, 49146): {("prontera", "277", "354"): ("prontera", "276", "355")},
+    (124, 48039): {
+        ("prt_cas", "166", "255"): ("prt_cas", "165", "255"),  # Commissary (23712)
+        ("prt_cas", "180", "276"): ("prt_cas", "180", "275"),  # Logistics Manager (23713)
+    },
+    (127, 52056): {("pub_cat", "85", "105"): ("pub_cat", "86", "105")},  # Court Magician Nillem (24489)
     (116, 49188): {
         ("alberta", "26", "228"): ("alberta", "26", "229"),  # Kafra Employee (18782)
         ("alberta", "244", "118"): ("alberta", "247", "119"),  # Sailor (15731)

@@ -828,18 +828,16 @@
     "locale": "en",
     "sourceRevision": 48039,
     "title": "Prontera",
-    "description": "Prontera is the capital of The Kingdom of Rune-Midgard and home of 7 The Royal Families: The Gaebolg, Nerius, Wigner, Walther, Lugenburg, Richard and the Heine.",
-    "automatic": true,
-    "htmlFile": "en/124-1fd70a113de2d5626398.html"
+    "description": "Prontera is the capital of the Kingdom of Rune-Midgard and home to seven royal families: Gaebolg, Nerius, Wigner, Walther, Lugenburg, Richard and Heine.",
+    "htmlFile": "en/124-2d4585e718b3895cf96a.html"
   },
   {
     "id": 124,
     "locale": "es",
     "sourceRevision": 48039,
     "title": "Prontera",
-    "description": "Prontera es la capital de El Reino de Rune-Midgard y la casa de las 7 Familias reales: los Gaebolg, Nerius, Wigner, Walther, Lugenburg, Richard y Heine.",
-    "automatic": true,
-    "htmlFile": "es/124-1c5b5a000e812df8f13b.html"
+    "description": "Prontera es la capital del Reino de Rune-Midgard y hogar de siete familias reales: Gaebolg, Nerius, Wigner, Walther, Lugenburg, Richard y Heine.",
+    "htmlFile": "es/124-206376c9f1776a96c76f.html"
   },
   {
     "id": 125,
@@ -847,8 +845,7 @@
     "sourceRevision": 44641,
     "title": "Umbala",
     "description": "Drawn by stories that beyond the caves of Comodo stood a giant tree guarding the precious Hvergelmir Fountain, adventurers from across the continent explored the dense Luluka…",
-    "automatic": true,
-    "htmlFile": "en/125-348b5469e017275c2785.html"
+    "htmlFile": "en/125-139e4d9467ba8b6b8992.html"
   },
   {
     "id": 125,
@@ -856,44 +853,39 @@
     "sourceRevision": 44641,
     "title": "Umbala",
     "description": "Atraídos por la historia de que, más allá de las cuevas de Comodo había un árbol gigante que protegía la Fuente de Hvergelmir, aventureros de todo el continente exploraron el…",
-    "automatic": true,
-    "htmlFile": "es/125-5c1d12103cdc96f94889.html"
+    "htmlFile": "es/125-590f2058384d4c8196f9.html"
   },
   {
     "id": 126,
     "locale": "en",
     "sourceRevision": 52055,
     "title": "Einbech",
-    "description": "When the genius Strahlenstein created the first steam engine, the The Republic of Schwartzwald He began to prosper.",
-    "automatic": true,
-    "htmlFile": "en/126-3dd1c0623c93a7a951d4.html"
+    "description": "When Strahlenstein built the first steam engine, the Republic of Schwartzwald began to prosper.",
+    "htmlFile": "en/126-2ea04ef803fac85bb0b4.html"
   },
   {
     "id": 126,
     "locale": "es",
     "sourceRevision": 52055,
     "title": "Einbech",
-    "description": "Cuando el genio Strahlenstein creó el primer motor a vapor, la República de Schwartzwald comenzó a prosperar.",
-    "automatic": true,
-    "htmlFile": "es/126-62eb19bfdfd00369dff3.html"
+    "description": "Cuando Strahlenstein construyó el primer motor a vapor, la República de Schwartzwald empezó a prosperar.",
+    "htmlFile": "es/126-d428bcb930e47e71d3fc.html"
   },
   {
     "id": 127,
     "locale": "en",
     "sourceRevision": 52056,
     "title": "Einbroch",
-    "description": "The infinity of inventors and scientists The Republic of Schwartzwald It was the pride of all its people.",
-    "automatic": true,
-    "htmlFile": "en/127-2d5ea11906885b1711cc.html"
+    "description": "The people of the Republic of Schwartzwald take pride in their inventors and scholars.",
+    "htmlFile": "en/127-a2bff04373e984255d0d.html"
   },
   {
     "id": 127,
     "locale": "es",
     "sourceRevision": 52056,
     "title": "Einbroch",
-    "description": "La infinidad de inventores y científicos de la República de Schwartzwald Siempre ha sido el orgullo de todos los habitantes.",
-    "automatic": true,
-    "htmlFile": "es/127-ecbbbeef7ad728df86e3.html"
+    "description": "Los habitantes de la República de Schwartzwald se enorgullecen de sus inventores y estudiosos.",
+    "htmlFile": "es/127-fd162fdff6abb640627e.html"
   },
   {
     "id": 128,
@@ -901,8 +893,7 @@
     "sourceRevision": 50041,
     "title": "Hugel",
     "description": "Hugel is so remote that travel there only became possible with the invention of the airship.",
-    "automatic": true,
-    "htmlFile": "en/128-8e2e9c3ad4680d18412c.html"
+    "htmlFile": "en/128-aa3ca7f1b8758758b12b.html"
   },
   {
     "id": 128,
@@ -910,44 +901,39 @@
     "sourceRevision": 50041,
     "title": "Hugel",
     "description": "Hugel está tan lejos de las demás ciudades que solo fue posible llegar con la invención de la aeronave.",
-    "automatic": true,
-    "htmlFile": "es/128-0badf482b32d5391b06d.html"
+    "htmlFile": "es/128-859a080569ccf2eeef33.html"
   },
   {
     "id": 129,
     "locale": "en",
     "sourceRevision": 50025,
     "title": "Juno",
-    "description": "Juno is the capital of The Republic of Schwartzwald, the political unit that claims to possess the lost knowledge of the era of the magic of the ancient world.",
-    "automatic": true,
-    "htmlFile": "en/129-e99dee8f6e9035b30b8c.html"
+    "description": "Juno is the capital of the Republic of Schwartzwald, which claims to hold the lost knowledge of the ancient age of magic.",
+    "htmlFile": "en/129-7a15dbb6438030365ed6.html"
   },
   {
     "id": 129,
     "locale": "es",
     "sourceRevision": 50025,
     "title": "Juno",
-    "description": "Juno es la capital de República de Schwartzwald, Unidad política que afirma poseer el conocimiento perdido de la era de la magia del mundo antiguo.",
-    "automatic": true,
-    "htmlFile": "es/129-67d3bee32035ce3f687f.html"
+    "description": "Juno es la capital de la República de Schwartzwald, que afirma conservar el conocimiento perdido de la antigua era de la magia.",
+    "htmlFile": "es/129-36469fa7e1b113648c5e.html"
   },
   {
     "id": 130,
     "locale": "en",
     "sourceRevision": 42662,
     "title": "Lighthalzen",
-    "description": "Lighthalzen was founded by Lightal Zenit Zerter, the same creator of the Rekenber Corporation, a company that releases funding for researchers to advance in the scientific field.",
-    "automatic": true,
-    "htmlFile": "en/130-3f056cd951d1b91e58b2.html"
+    "description": "Lightal Zenit Zerter founded Lighthalzen and Rekenber Corporation, which funds scientific research.",
+    "htmlFile": "en/130-8ad77cbb646abe63d39a.html"
   },
   {
     "id": 130,
     "locale": "es",
     "sourceRevision": 42662,
     "title": "Lighthalzen",
-    "description": "Lighthalzen fue fundada por Lightal Zenit Zerter, el mismo creador de la Corporación Rekenber, empresa que libera fondos para los investigadores avanzar en el campo científico.",
-    "automatic": true,
-    "htmlFile": "es/130-6e3c342070e38b885f65.html"
+    "description": "Lightal Zenit Zerter fundó Lighthalzen y la Corporación Rekenber, que financia investigaciones científicas.",
+    "htmlFile": "es/130-de86d2c601ad330e9ae0.html"
   },
   {
     "id": 131,

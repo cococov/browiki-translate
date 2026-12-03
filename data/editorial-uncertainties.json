@@ -133,14 +133,94 @@
     ]
   },
   {
+    "page": 124,
+    "revision": 48039,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "map:prt_mz03_i": "The Illusion of Labyrinth listing labels Labirinto da Floresta but links to com_d02_i (Illusion of Luanda). The client identifies prt_mz03_i as Twisted Labyrinth Forest / Ilusión del laberinto / Ilusão do Labirinto.",
+      "npc:23712": "The Commissary’s client coordinates are prt_cas (165, 255).",
+      "npc:23713": "The Logistics Manager’s client coordinates are prt_cas (180, 275).",
+      "map:gef_fild06": "The source labels the 170-zeny Orc Village teleport, but the map link points to Geffen Field 6. The route label and fare follow bROWiki. The actual arrival tile is unverified."
+    }
+  },
+  {
+    "page": 125,
+    "revision": 44641,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:15874": "Navi_Npc names the trader Utan Kid in all three regional languages. The source uses Menino Wootan for that same location and uses Wootan for the people in the town’s lore."
+    }
+  },
+  {
+    "page": 126,
+    "revision": 52055,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "map:ein_d02_i": "The client displays Nasarian Empire in EN and Ilusión de osito de peluche / Ilusão do Ursinho in ES/PT. The English label includes the location with the recognizable illusion name.",
+      "item:merchant": "The Butterfly Merchant’s trades use distinct object IDs and two NPCs (28131 in rebel_in and 28132 in sp_cor). The item labels are resolved from those existing link targets."
+    }
+  },
+  {
+    "page": 127,
+    "revision": 52056,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:Ansuriya": "The source gives Ansuriya the same coordinate as Yulma. Client Navi_Npc has only Yulma (27332) at pub_cat (94, 43). The guide flags Ansuriya’s location as unverified.",
+      "npc:24489": "Court Magician Nillem is at pub_cat (86, 105), one tile from the source marker."
+    },
+    "provisionalTerms": [
+      "npc:Ansuriya"
+    ]
+  },
+  {
     "page": 128,
     "revision": 50041,
     "locales": [
       "es"
     ],
     "notes": {
-      "item:4900": "Portuguese labels and the English item description specify Max HP +5%. The Spanish client name and tooltip use HSP +5%. Where the complete source label supplies the stat, retain the Spanish item name and specify HP máx. +5%."
+      "item:4900": "Portuguese labels and the English item description specify Max HP +5%. The Spanish client name and tooltip use HSP +5%. Where the complete source label supplies the stat, retain the Spanish item name and specify HP máx. +5%.",
+      "npc:24831": "The Navi_Npc label at hu_in01 (97, 322) is Susan Gray in all three languages. The source adds a descriptive title.",
+      "item:6909": "The enchantment and reset each list a quantity of 3 when using Nyangvine / Miaufruto / MiauMiau. The source provides the reset success rates of 70% with zeny and 100% with the item."
     }
+  },
+  {
+    "page": 129,
+    "revision": 50025,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "map:ver_eju": "The map list calls ver_eju Eastern Ruins of Juperos in English and Ruina Oeste de Juperos / Ruína Oeste de Juperos in ES/PT. The guide uses the client labels for the same map code."
+    }
+  },
+  {
+    "page": 130,
+    "revision": 42662,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:Feiticeiro": "The source identifies the sewer enchanter as Feiticeiro at lighthalzen (312, 303). The role in this guide is not an ID-resolved navigation label.",
+      "npc:16772": "The Energy Particle trader at lighthalzen (312, 296) is Thug / Felipe Trapo / Felipe Farrapos in the client."
+    },
+    "provisionalTerms": [
+      "npc:Feiticeiro"
+    ]
   },
   {
     "page": 134,

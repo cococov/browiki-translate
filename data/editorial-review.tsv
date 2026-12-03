@@ -94,20 +94,20 @@ id	locale	source_revision	edition_sha256	source_fields	changed_text	changed_tail
 122	es	50027	33377030f5332845b0b51969a9b74f2160bdb4a4776f443de83b97bc72f01f07	196	67	3	0	0	description		corrected=1	map:moc_prydn1,map:moc_prydn2		reviewed
 123	en	42647	5fddd697002524a87ed44522eee26dbbb8189059a128b0beaf9e5586de4f3e0a	205	84	2	0	0	description			map:gld2_pay,npc:Lorde Irine	guide:96,instance:covil_vermes,npc:Lorde Irine	reviewed
 123	es	42647	1a0ebd81a6c1852c50e4066ea5104739f8b2012f13e52f5061bc9f9132850ee9	205	73	1	0	0	description			map:gld2_pay,npc:Lorde Irine	guide:96,instance:covil_vermes,npc:Lorde Irine	reviewed
-124	en	48039	6f7e4bdb9f1349472f39d897dbc042472865e29f2dff77046bbf2ae83b1ec78c	418	54	0	0	0					guide:6752,guide:96,instance:fortaleza_voadora,instance:salao_ymir	screened
-124	es	48039	cd307fc511bb1a8dcf967263aafa9ab8b747330c41a4ebdaaf963c8f171e34d5	418	33	0	0	0					guide:6752,guide:96,instance:fortaleza_voadora,instance:salao_ymir	screened
-125	en	44641	a96a918626d8083688e25f1123a90a8a0ab8c3ee20774229d1bee4c412dd165f	74	11	1	0	0	description					screened
-125	es	44641	89dca20744fcf0cceb6fc7cad1e8ce245a4ef5f28c1163c30bc8e44893226159	74	10	1	0	0	description		corrected=2			screened
-126	en	52055	8d179ed05ab53c11afb13feef3d357310c3a03f6a2d5699bd6c56572390abc52	283	42	0	0	0					instance:base_militar,instance:lab_werner	screened
-126	es	52055	1766cd63fa5c5cdc55ad7440bc362e65decdc80163a39a6c7c42e20b26378aaf	283	32	0	0	0			corrected=2		instance:base_militar,instance:lab_werner	screened
-127	en	52056	a2c83ff37d7f55c5a71cf38a63a962709d19bf1fbceb353abc34b0cc6f750368	195	33	0	0	0					instance:base_militar,instance:lab_werner	screened
-127	es	52056	84b2f9b2055d7a8c9843f44996a0fbec42430962dc8678513f1766d1afa52ef5	195	24	0	0	0			corrected=1		instance:base_militar,instance:lab_werner	screened
-128	en	50041	a63a34361c4173b20ff93b7d1e4c863d3f7ba2bbdfc6b76adc07da3ce95a72c4	353	83	0	0	0						screened
-128	es	50041	4f42f0988324bf26b96a5aae30f214327f5c4d8b64fa76902ca8b7fa9da29b1b	353	23	0	0	0		equivalent=1	already-corrected=1,corrected=1	item:4900		screened
-129	en	50025	9f078b071e41f6fbad84caeaa44e89a9c64461096ff3d9ba12a2c1e7e388b22d	178	42	0	0	0					instance:edda_biolab	screened
-129	es	50025	01bac6bfc076b05393a199d65f360380496876f5e54b9adc2de9b32e7a2a5a8b	178	27	0	0	0			corrected=1		instance:edda_biolab	screened
-130	en	42662	8414fe28637b2f50a8fd99edeb05672d3559a625827b76a21dbff8b20bcecf9f	492	40	0	0	0	title				guide:96,instance:lab_wolfchev	screened
-130	es	42662	3130199e7711112c0d106f1e2fe75110b1e9fb32bd5a8113f5cdde5feeaec1ba	492	32	0	0	0			corrected=1		guide:96,instance:lab_wolfchev	screened
+124	en	48039	90d3ef2f9219bf9b245f7f5ddb6bb9fce9618a6d3bbc7b553f7bc2f8c8aea928	418	129	9	0	0	description			map:gef_fild06,map:prt_mz03_i,npc:23712,npc:23713	guide:6752,guide:96,instance:fortaleza_voadora,instance:salao_ymir	reviewed
+124	es	48039	1788e0b8794ce792df6fe15da6470bd5fcd4999229de7c893f7e2b23029e4362	418	104	9	0	0	description			map:gef_fild06,map:prt_mz03_i,npc:23712,npc:23713	guide:6752,guide:96,instance:fortaleza_voadora,instance:salao_ymir	reviewed
+125	en	44641	d45eb06405ef81723189688ea5b65352b3f24350b720a95140c2354bd2d53d50	74	22	5	0	0	description			npc:15874		reviewed
+125	es	44641	bf00b72bc47a16d90f1d6826647a4756fc587b53d4d531a65c3fe1f830af18c1	74	20	5	0	0	description		corrected=2	npc:15874		reviewed
+126	en	52055	10b796d921c0fc9476a36d324f6e614bce40d6997e8590f6b45f6011026fd0cf	283	96	5	0	0	description			item:merchant,map:ein_d02_i	instance:base_militar,instance:lab_werner	reviewed
+126	es	52055	5fd4a98dfa15ecc867f89da6cfbc96e376db94d48ef88c730e23daef9a582fc9	283	83	5	0	0	description		corrected=2	item:merchant,map:ein_d02_i	instance:base_militar,instance:lab_werner	reviewed
+127	en	52056	6426af8bea893ca6b76f3ad8e7316aac14ebe5bcea5aa686704c87b4140ac865	195	78	3	0	0	description			npc:24489,npc:Ansuriya	instance:base_militar,instance:lab_werner,npc:Ansuriya	reviewed
+127	es	52056	2cc84553e9564194f4451d3cb58f22fbfd775c7f31b8c0546cb158aec62e1e0c	195	65	3	0	0	description		corrected=1	npc:24489,npc:Ansuriya	instance:base_militar,instance:lab_werner,npc:Ansuriya	reviewed
+128	en	50041	37ea429a465a26a8e74128df3b73bdf527b4185a3ff77c6f1cb2c2938dd83d0b	353	138	6	0	0						reviewed
+128	es	50041	2289db1ae605c1bdcb64ac7380e7f10f6c862e71f23dea4050ed56b947586eab	353	79	5	0	0		equivalent=1	already-corrected=1,corrected=1	item:4900,item:6909,npc:24831		reviewed
+129	en	50025	c06f226d59405c7fbb3a203a408c4daced4e53bdc8c592debee58b027321bf71	178	72	1	0	0	description			map:ver_eju	instance:edda_biolab	reviewed
+129	es	50025	3138ffb6e56dbd9eafee1186ed82e427bec70be14d6bb59bc60b5ce048dba5db	178	55	1	0	0	description		corrected=1	map:ver_eju	instance:edda_biolab	reviewed
+130	en	42662	84b593d59cb78802545a905edf33f5c11c8d0bf783bc39b644a4a9a0db2caa2d	492	89	9	0	0	title,description			npc:16772,npc:Feiticeiro	guide:96,instance:lab_wolfchev,npc:Feiticeiro	reviewed
+130	es	42662	9b31e50230e5d4d6504ddac43612e4e9201e9e1bee21543a5d16dc4956b23619	492	76	7	0	0	description		corrected=1	npc:16772,npc:Feiticeiro	guide:96,instance:lab_wolfchev,npc:Feiticeiro	reviewed
 131	en	38608	9bc2f8c348a3e583a09f5851b2177bc43aa59ea10f158bc76ffadee362e53870	22	17	1	0	0	title,description					reviewed
 131	es	38608	ef014619b829c44e7c44b4064ab5aebcf87000daf7d268ff463d85fd2e5750d8	22	13	1	0	0	title,description					reviewed
 132	en	47468	96f3c015710d274d4297102f42e14bb22afc0d742b48a2670f9f56805137cb36	150	67	2	0	0	description				instance:purificacion_santuario,instance:quarto_crescente	reviewed

@@ -8,9 +8,9 @@ Retoma en `/Users/cococov/code/browiki-translate`, rama `fix/revision-trilingue-
 |---|---:|
 | Revisiones portuguesas cotejadas | 1.912 |
 | Ediciones ES/EN cotejadas con el original | 3.824 |
-| Lectura completa y firma válida para el contenido guardado | 3.032 |
-| Lectura pendiente | 792 |
-| Artículos pendientes | 396, en ambos idiomas |
+| Lectura completa y firma válida para el contenido guardado | 3.046 |
+| Lectura pendiente | 778 |
+| Artículos pendientes | 389, en ambos idiomas |
 
 El commit de relevo original, `deb215d7`, tenía 2.816 firmas. El registro durable de cobertura está en `data/editorial-review.tsv` y los hashes de cada lectura en `data/editorial-signoffs.json`. La cola vigente está en `.cache/editorial-audit/relevo/pendientes.tsv`, con ID, títulos, revisión e idioma. `.cache/editorial-audit/relevo/inventario.py` genera una vista ordenada por número de palabras en portugués.
 
@@ -18,17 +18,17 @@ El commit de relevo original, `deb215d7`, tenía 2.816 firmas. El registro durab
 
 Se verificaron en cada idioma los botones `/navi mosk_in 131/92`, del zar en la misión 2202 (bROWiki 43891, Navi_Npc 17898), y `/navi rachel 106/134`, del encargado de mecas en la ficha 132 (bROWiki 47468, Navi_Npc 21585). El script local `.cache/editorial-audit/relevo/check-navi.py` comprueba las páginas compiladas, incluida la ausencia de las coordenadas anteriores.
 
-La captura `.cache/editorial-audit/clean83` corresponde a las 3.032 ediciones firmadas. Su registro `captured83.log` verifica 8.973 IDs de objetos con cero discrepancias. Para compilar y comprobar rutas, secciones, coordenadas y mecánicas:
+La captura `.cache/editorial-audit/clean87` corresponde a las 3.046 ediciones firmadas. Su registro `captured87.log` verifica 8.973 IDs de objetos con cero discrepancias. Para compilar y comprobar rutas, secciones, coordenadas y mecánicas:
 
 ```sh
 audit=.cache/editorial-audit
 py=/tmp/browiki-mt/bin/python
 node scripts/article-paths.mjs update "$audit/relevo/rutas-publicadas.json"
-node scripts/article-paths.mjs snapshot "$audit/routes84.json"
+node scripts/article-paths.mjs snapshot "$audit/routes87.json"
 pnpm build
-"$py" -B scripts/section-aliases.py update .next/server/app "$audit/routes84.json" "$audit/previous-sections.json"
+"$py" -B scripts/section-aliases.py update .next/server/app "$audit/routes87.json" "$audit/previous-sections.json"
 pnpm build
-"$py" -B scripts/section-aliases.py check .next/server/app "$audit/routes84.json" "$audit/previous-sections.json"
+"$py" -B scripts/section-aliases.py check .next/server/app "$audit/routes87.json" "$audit/previous-sections.json"
 node scripts/article-paths.mjs check "$audit/relevo/rutas-publicadas.json"
 "$py" -B scripts/check-rendered-mechanics.py .cache/browiki-source
 "$py" -B "$audit/relevo/check-navi.py"
@@ -41,8 +41,8 @@ pnpm lint
 
 ## Siguiente lote
 
-- `.cache/editorial-audit/relevo/ciudades82` contiene las vistas completas PT/EN/ES de Prontera, Umbala, Einbech, Einbroch, Hugel, Juno y Lighthalzen (124–130). Los fragmentos están en `ciudades84-fields.json` y los candidatos cotejados en `cityc-ref-choices.json` y `cityd-ref-choices.json`. Revisa en especial costes, tasas y efectos de reiniciar encantamientos en Prontera, Hugel y Lighthalzen.
-- En 116–123 están firmadas Alberta, Al De Baran, Comodo, Geffen, Izlude, Morroc y Payon. Se corrigieron los destinos del cuarto piso de Geffenia y de Vientos Ancestrales. Las lecturas pendientes figuran en la cola vigente. Hay evidencias de Manuk, El Dicastes y Splendide en `sapha-rows`.
+- Las guías 124–130 quedaron firmadas. `ciudades87-final` reúne los textos cotejados y las pruebas cubren el equipo conservado al fallar un reinicio de Hugel y el equipo destruido al fallar un encantamiento del biolaboratorio. Se corrigió el destino de la Ilusión del laberinto en Prontera.
+- El siguiente lote cubre las fichas 6839, 9806, 10546, 10558, 8563 y 6834 y las misiones 7647, 10109, 11898, 11039, 10377 y 10380. Las vistas completas están en `.cache/editorial-audit/relevo/cortos86` y los textos segmentados en `cortos87-fields.json`. Consulta `cortos87-skills` y `cortos87-quests-a` para las correcciones en preparación. `diario87.json` conserva los diálogos del cliente correspondientes a este lote.
 - Sigue usando los nombres de navegación para localizar al personaje y los del diario al citar el texto del juego. Si difieren el cliente, la revisión portuguesa o los idiomas, registra el conflicto en `data/editorial-uncertainties.json`. Las correcciones persistentes se aplican durante la regeneración.
 
 ## Rutina para un modelo de menor coste

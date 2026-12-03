@@ -156,6 +156,12 @@
     ],
     "user-content-Encantamento": [
       "the-enchantment"
+    ],
+    "user-content-Itens_Biol.C3.B3gicos": [
+      "biological-items"
+    ],
+    "user-content-Fabrica.C3.A7.C3.A3o": [
+      "manufacture"
     ]
   },
   "131:en": {
@@ -5068,6 +5074,36 @@
     ],
     "user-content-Encantos_Slot_2": [
       "encanto-de-slot-2"
+    ]
+  },
+  "124:en": {
+    "user-content-Encantamentos": [
+      "the-enchantment"
+    ]
+  },
+  "126:en": {
+    "user-content-Equipamentos_de_Seguran.C3.A7a": [
+      "security-equipment"
+    ]
+  },
+  "126:es": {
+    "user-content-Equipamentos_de_Seguran.C3.A7a": [
+      "equipos-de-seguridad"
+    ]
+  },
+  "128:en": {
+    "user-content-Equipamentos_Angelicais": [
+      "the-angelic-equipment"
+    ]
+  },
+  "128:es": {
+    "user-content-Equipamentos_Angelicais": [
+      "equipos-angelicales"
+    ]
+  },
+  "130:es": {
+    "user-content-Itens_Biol.C3.B3gicos": [
+      "items-biologicos"
     ]
   }
 }
