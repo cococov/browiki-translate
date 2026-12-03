@@ -1578,7 +1578,8 @@ description = ["Visit the chef in Lasagna to receive a daily task suited to your
 ["7703"]
 revision = 52109
 source = "Logue e Ganhe"
-title = ["Login Rewards", "Recompensas de inicio de sesión"]
+title = ["Daily Login", "Inicio de sesión diario"]
+description = ["Check in daily to receive a Daily Login Card by RODEX and exchange it for rewards.", "Registra tu asistencia diaria para recibir por RODEX una Tarjeta de Login Diario y canjearla por recompensas."]
 
 ["7716"]
 revision = 47525
@@ -1711,7 +1712,8 @@ description = ["Give Kachua a three-carat diamond in Comodo to receive a random 
 ["8764"]
 revision = 44079
 source = "Festival das Mascotes"
-description = ["Register with Yulata in Juno to take part in the Pet Festival games described in this event guide.", "Inscríbete con Yulata en Juno para participar en los juegos del Festival de Mascotas descritos en esta guía del evento."]
+title = ["Happy Egg Festival", "Festival de las Mascotas"]
+description = ["Register with Yulata in Juno, earn clover tickets through daily quests, and spend them at the Festival Machine.", "Inscríbete con Yulata en Juno, reúne Boletos de Trébol en las misiones diarias y úsalos en la Máquina del Festival."]
 
 ["8798"]
 revision = 41631

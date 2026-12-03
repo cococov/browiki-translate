@@ -140,6 +140,11 @@ CASES = (
     (8372, 40811, "li", r"a primeira opção é sempre de cor vermelha e a segunda é azul",
      r"The first option is always red\. The second is blue",
      r"La primera opción siempre es roja\. La segunda es azul"),
+    (6808, 41020, "li", r"Se eliminar 3 monstros que não sejam Alvo",
+     r"defeat 3 enemies other than the Regular Shooting Target, you must restart",
+     r"derrotas a 3 enemigos distintos del Objetivo Ordinario, tendrás que reiniciar"),
+    (10534, 46103, "td", r"^2 Frasco de Terrário$",
+     r"^2(?: ×)? Terrarium Bottle", r"^2(?: ×)? Frasco de Terrario"),
 )
 
 

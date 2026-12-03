@@ -2475,11 +2475,17 @@
   "7703:en": {
     "wiki-start": [
       "log-and-win"
+    ],
+    "user-content-Visuais_anteriores": [
+      "previous-visual"
     ]
   },
   "7703:es": {
     "wiki-start": [
       "logue-y-ganad"
+    ],
+    "user-content-Visuais_anteriores": [
+      "vistas-anteriores"
     ]
   },
   "7716:en": {
@@ -5359,6 +5365,26 @@
   "10103:es": {
     "wiki-start": [
       "jardin-secreto"
+    ]
+  },
+  "8764:en": {
+    "wiki-start": [
+      "pet-festival"
+    ]
+  },
+  "8764:es": {
+    "wiki-start": [
+      "festival-de-mascotas"
+    ]
+  },
+  "10534:en": {
+    "user-content-O_B.C3.A1rbaro": [
+      "the-barbar"
+    ]
+  },
+  "10534:es": {
+    "user-content-O_B.C3.A1rbaro": [
+      "el-barbaro"
     ]
   }
 }

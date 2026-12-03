@@ -40,8 +40,8 @@ id	locale	source_revision	edition_sha256	source_fields	changed_text	changed_tail
 82	es	52082	c4b8db21c7964165fde1316d8bead979eb611ad57bcbb243fe568cd2ef8f37e3	2200	82	19	0	0			already-corrected=3		item:102723,item:103218,item:103219,monster:2319	screened
 84	en	42661	af89822ab7c3dace61524cb7b4bba5f24c9f3515f7b8488589483e553ec9203c	108	11	0	0	0					instance:ninho_nidhogg	screened
 84	es	42661	375e62db46fda6319a3acb986154ae7448b1146221f2e527d40cdef9b1109c8d	108	11	0	0	0			equivalent=1		instance:ninho_nidhogg	screened
-87	en	52102	27248bafc085d224aba9d60d05654b4ef65b0fa07c51f2f9481458b57f6ad23f	1803	243	0	0	0					guide:6752,instance:altar_selo,instance:aos_pes_rei,instance:base_militar,instance:batalha_orcs,instance:batalha_simulacao,instance:caverna_buwaya,instance:caverna_mors,instance:caverna_polvo,instance:constellation_tower,instance:covil_vermes,instance:edda_biolab,instance:edda_gh,instance:fabrica_infantil,instance:fabrica_terror,instance:fazenda_pitayas,instance:fortaleza_voadora,instance:glastheim_infernal,instance:hospital_abandonado,instance:ilha_bios,instance:lab_werner,instance:lab_wolfchev,instance:lago_bakonawa,instance:maldicao_glastheim,instance:mansion_desilusion,instance:mausoleu_magoas,instance:memorial_cor,instance:memorias_sarah,instance:missao_os,instance:ninho_nidhogg,instance:ogh_sombria,instance:operacao_destruicao,instance:ortus_aqua,instance:palacio_mag,instance:patrulha_aguia,instance:purificacion_santuario,instance:quarto_crescente,instance:queda_glastheim_hard,instance:ruina_glastheim,instance:sala_final,instance:sarah_fenrir,instance:sonho_sombrio,instance:templo_demonio_rei,instance:torre_demonio,instance:vila_porings,item:5095	screened
-87	es	52102	15864ff963b779ce207be72bc201a60237a980a2b05948886363e7bc1eb9c84d	1803	231	0	0	0					guide:6752,instance:altar_selo,instance:aos_pes_rei,instance:base_militar,instance:batalha_orcs,instance:batalha_simulacao,instance:caverna_buwaya,instance:caverna_mors,instance:caverna_polvo,instance:constellation_tower,instance:covil_vermes,instance:edda_biolab,instance:edda_gh,instance:fabrica_infantil,instance:fabrica_terror,instance:fazenda_pitayas,instance:fortaleza_voadora,instance:glastheim_infernal,instance:hospital_abandonado,instance:ilha_bios,instance:lab_werner,instance:lab_wolfchev,instance:lago_bakonawa,instance:maldicao_glastheim,instance:mansion_desilusion,instance:mausoleu_magoas,instance:memorial_cor,instance:memorias_sarah,instance:missao_os,instance:ninho_nidhogg,instance:ogh_sombria,instance:operacao_destruicao,instance:ortus_aqua,instance:palacio_mag,instance:patrulha_aguia,instance:purificacion_santuario,instance:quarto_crescente,instance:queda_glastheim_hard,instance:ruina_glastheim,instance:sala_final,instance:sarah_fenrir,instance:sonho_sombrio,instance:templo_demonio_rei,instance:torre_demonio,instance:vila_porings,item:5095	screened
+87	en	52102	3130cd0e7463c99d85ea0d7d2ae18b163b4484308010f6e4013de8c5dd48493c	1803	244	0	0	0					guide:6752,instance:altar_selo,instance:aos_pes_rei,instance:base_militar,instance:batalha_orcs,instance:batalha_simulacao,instance:caverna_buwaya,instance:caverna_mors,instance:caverna_polvo,instance:constellation_tower,instance:covil_vermes,instance:edda_biolab,instance:edda_gh,instance:fabrica_infantil,instance:fabrica_terror,instance:fazenda_pitayas,instance:fortaleza_voadora,instance:glastheim_infernal,instance:hospital_abandonado,instance:ilha_bios,instance:lab_werner,instance:lab_wolfchev,instance:lago_bakonawa,instance:maldicao_glastheim,instance:mansion_desilusion,instance:mausoleu_magoas,instance:memorial_cor,instance:memorias_sarah,instance:missao_os,instance:ninho_nidhogg,instance:ogh_sombria,instance:operacao_destruicao,instance:ortus_aqua,instance:palacio_mag,instance:patrulha_aguia,instance:purificacion_santuario,instance:quarto_crescente,instance:queda_glastheim_hard,instance:ruina_glastheim,instance:sala_final,instance:sarah_fenrir,instance:sonho_sombrio,instance:templo_demonio_rei,instance:torre_demonio,instance:vila_porings,item:5095	screened
+87	es	52102	0bff65cfc7c90b2fa859dae2f4637e7a5d9cf2e55d916010ed9b8a0acb9d1bdd	1803	232	0	0	0					guide:6752,instance:altar_selo,instance:aos_pes_rei,instance:base_militar,instance:batalha_orcs,instance:batalha_simulacao,instance:caverna_buwaya,instance:caverna_mors,instance:caverna_polvo,instance:constellation_tower,instance:covil_vermes,instance:edda_biolab,instance:edda_gh,instance:fabrica_infantil,instance:fabrica_terror,instance:fazenda_pitayas,instance:fortaleza_voadora,instance:glastheim_infernal,instance:hospital_abandonado,instance:ilha_bios,instance:lab_werner,instance:lab_wolfchev,instance:lago_bakonawa,instance:maldicao_glastheim,instance:mansion_desilusion,instance:mausoleu_magoas,instance:memorial_cor,instance:memorias_sarah,instance:missao_os,instance:ninho_nidhogg,instance:ogh_sombria,instance:operacao_destruicao,instance:ortus_aqua,instance:palacio_mag,instance:patrulha_aguia,instance:purificacion_santuario,instance:quarto_crescente,instance:queda_glastheim_hard,instance:ruina_glastheim,instance:sala_final,instance:sarah_fenrir,instance:sonho_sombrio,instance:templo_demonio_rei,instance:torre_demonio,instance:vila_porings,item:5095	screened
 88	en	50739	075bb20b2b9436de222ab077e00cd7ef9ed9cdcab5d68440edc9206de57bda6c	2441	552	27	0	0	description				monster:2650,monster:2726	screened
 88	es	50739	99bbc4eb3d2dadb995cffa2bf4cb7182c8c921fbaf2dc9e3e758bf21f43385d2	2441	63	26	0	0	description				monster:2650,monster:2726	screened
 89	en	51963	11ae352f748cd9479e2856e2f9e19341459a6973395f13e255a2b8a0354372f2	399	20	0	0	0		equivalent=1			instance:altar_selo,instance:aos_pes_rei,instance:base_militar,instance:batalha_orcs,instance:batalha_simulacao,instance:caverna_buwaya,instance:caverna_mors,instance:caverna_polvo,instance:constellation_tower,instance:covil_vermes,instance:edda_biolab,instance:edda_gh,instance:espaco_infinito,instance:fabrica_infantil,instance:fabrica_terror,instance:fazenda_pitayas,instance:fortaleza_voadora,instance:glastheim_infernal,instance:hospital_abandonado,instance:ilha_bios,instance:lab_werner,instance:lab_wolfchev,instance:lago_bakonawa,instance:maldicao_glastheim,instance:mansion_desilusion,instance:mausoleu_magoas,instance:memorial_cor,instance:memorias_sarah,instance:memorias_thanatos,instance:missao_os,instance:ninho_nidhogg,instance:ogh_sombria,instance:operacao_destruicao,instance:ortus_aqua,instance:palacio_mag,instance:patrulha_aguia,instance:purificacion_santuario,instance:quarto_crescente,instance:queda_glastheim_hard,instance:ruina_glastheim,instance:sala_final,instance:sarah_fenrir,instance:sonho_sombrio,instance:templo_demonio_rei,instance:torre_demonio,instance:tumulo_monarca,instance:vila_porings	screened
@@ -2220,8 +2220,8 @@ id	locale	source_revision	edition_sha256	source_fields	changed_text	changed_tail
 2341	es	47253	e7dfc90024c160d2136fd39d7390419df1a6e89cb1c57d2396673db418990e9f	225	93	6	0	0	description	corrected=1	already-corrected=1			reviewed
 2342	en	41019	72118c2a90123fd248f857ee09c7e6bc62eb26ef08e5b310d6e2541dde653bca	70	21	6	0	0	description					reviewed
 2342	es	41019	5b8163930c46c63fe59cf6aa0699061fdc74473b5090e0e5df1fe68c95ef6448	70	24	5	0	0	description					reviewed
-2343	en	43204	ee205b1f0ddba1f87a6f768e91528ae77fe011ef0f43147b128ce441bddce40b	133	49	19	0	0	description			monster:2035,quest:blue-aura	monster:2035	reviewed
-2343	es	43204	9c53e95ceb498a603b6975d3b366e77275a41c63f8c169c18b892880856b1485	133	49	20	0	0	description		corrected=1	monster:2035,quest:blue-aura	monster:2035	reviewed
+2343	en	43204	65bf051657e906e0cd209eaae58f2b415184c211de69d82662dcedd7198fd287	133	49	19	0	0	description			monster:2035,quest:blue-aura	monster:2035	reviewed
+2343	es	43204	dd93adb6dba45e511a55369caf84d9e243016bbb30cb61fe813eab29fe630455	133	49	20	0	0	description		corrected=1	monster:2035,quest:blue-aura	monster:2035	reviewed
 2344	en	43971	5ec1120be6144d696d1108168539f7dead0177bf455dd0e99ca9027bd6242dbf	122	37	2	0	0	description					reviewed
 2344	es	43971	b49a01e60e2c8d1462a03f0941cfcf9c5137b7c9b2694c2bb2d9ddffeab254d8	122	39	2	0	0	description					reviewed
 2345	en	41012	b312abd2d537c955e37526a980706e04827b5b9286546b0df86f12a3f7766b31	199	17	3	0	0	description	corrected=1			monster:1232,monster:1904	screened
@@ -2442,8 +2442,8 @@ id	locale	source_revision	edition_sha256	source_fields	changed_text	changed_tail
 6752	es	40378	2ea27002da391a7c9d0760951e46f6730bb2f78a0a224c2105a71a7eff7a45ef	147	15	2	0	0			corrected=1		guide:6752,guide:96	screened
 6764	en	37521	a3a22b374b7bdb5e2a55bfb92ed5edf7321a9c4d88c07009b772bf53cae6e1b6	19	5	1	0	0	description				skill:195	reviewed
 6764	es	37521	fb3cd055213311d08a9d1326904dfbe4d48ba9ec7d02d1915c7ed60cc97850ba	19	5	0	0	0	description				skill:195	reviewed
-6772	en	47066	ffbc2ac5bdee9bdc88ab178800f23e280734bc8c6a3c49365cd6340c7a93403f	167	7	0	0	0					guide:6752,guide:96	screened
-6772	es	47066	d098a9b2704af66dcfa9f89225532753a3fce598ccc5c59c3dc09cfc808e2548	167	8	0	0	0			corrected=1		guide:6752,guide:96	screened
+6772	en	47066	de87f72393b3cb2f1cf2b869a682d8dcaf2519ec0ee5704abd7dd57aa9c3a03c	167	7	0	0	0					guide:6752,guide:96	screened
+6772	es	47066	188bb52515f22ade063b8459ae276a5c5a8efce381be59b72f15cfaefde6b6fb	167	8	0	0	0			corrected=1		guide:6752,guide:96	screened
 6784	en	45534	fa3f39ea0fc70eeeff88fd9c5ba24a8561dcf7c93ad88907a9248bb03fd59941	117	38	20	0	0	title,description			skill:unspecified	skill:unspecified	reviewed
 6784	es	45534	b44e10272dd0a0ae9f177b15ecfec43e026e2944606c1d3a52c156c50b0fd31b	117	33	16	0	0	title,description			skill:unspecified	skill:unspecified	reviewed
 6791	en	42344	0827d5ebd7a49d84ea1baf6754758bd4065ae4469c3be8729ba4196472813d50	49	4	2	0	0	description				instance:covil_vermes	reviewed
@@ -2454,8 +2454,8 @@ id	locale	source_revision	edition_sha256	source_fields	changed_text	changed_tail
 6795	es	50293	2a0a072d95526aacb9534519b7fff78db63ff6a513057ca7533ce062bf483136	141	29	4	0	0	description			skill:254	instance:glastheim_infernal	reviewed
 6804	en	50014	8f71a15aaf0f98443410b680644da604fd31200d6a0eb4964249419221a55827	178	26	1	1	0	description					screened
 6804	es	50014	b0c161ea92006760c0a90405503fbd7ae1c8e0bffb99ce7d55d0ac95c7bc63c8	178	17	1	1	0	description					screened
-6808	en	41020	cc4a01dae8c6077862c362ace427af39972ddd5e599ce3fa54fee31343936629	71	6	1	0	0	description				monster:3189	screened
-6808	es	41020	063c999f65f070885f458fa689627d18c15f631972e78a238717eb072078fc8a	71	7	1	0	0	description				monster:3189	screened
+6808	en	41020	7aa4d4949a5d936a3aafed6a8fb02f19795443a95f785fc6cd13129ac2452f3a	71	35	7	0	0	description			npc:20384-20387,quest:trial	monster:3189	reviewed
+6808	es	41020	0d958c376239ecd5352d886b41a136a70f395e1dce5e8c33b25850fdfbeefbca	71	36	7	0	0	description			npc:20384-20387,quest:trial	monster:3189	reviewed
 6832	en	50527	70a75f0ddabe28f06e72c28ed0511e37ac6990b31d1b5cdf67d096d8a1418b1a	90	16	5	0	0	description			skill:2555		reviewed
 6832	es	50527	11a2c099006296c3c39f428c48c86e4d7548c186a134c55f9e3426b975fc629f	90	22	5	0	0	description			skill:2555		reviewed
 6833	en	51313	9b9a9d37be90091f0a237fdb5500c612298c2ce99deae7bb9181151743c276b1	121	24	5	0	0	description			item:7664,skill:2562		reviewed
@@ -2628,8 +2628,8 @@ id	locale	source_revision	edition_sha256	source_fields	changed_text	changed_tail
 7697	es	50481	5240386c00cc6dbac3d4eabc84b36a05ce72acbecacbb96998df67162003bf25	77	12	4	0	0	description			skill:5041	guide:96	reviewed
 7698	en	51781	f594611322c21f72f83d0e4447039623e7b9258affc5987bca84b3d2b24cf1ef	167	18	5	0	0	description				guide:10939	reviewed
 7698	es	51781	036bacc80840cc47a8e690dd949dc6f7de521ba9e1fc9fcf345332c993ec4d0d	167	21	5	0	0	description				guide:10939	reviewed
-7703	en	52109	1e3da5a45fc9aba4c48d18def7231bb4d05cb0f60688267135666334ef9e5758	128	34	0	0	0	title,description					screened
-7703	es	52109	b78ddf607e0ee1e496d065c1d03fbc7fdabfccad6923390cba7b9741c91f10a4	128	34	0	0	0	title,description					screened
+7703	en	52109	18eda9278da1a1ee59e96d8675bf6718b3a7d02dfcfd3115dc6a3d2184241aab	128	51	3	0	0	title,description			interface:attendance,item:1001669,npc:attendance,reward:2026-12	npc:attendance,reward:2026-12	reviewed
+7703	es	52109	4ff3d13028e85c2fa768428f0663ca20e26607ddf8d14ee37fcdbed5385ede34	128	54	3	0	0	title,description			interface:attendance,item:1001669,npc:attendance,reward:2026-12	npc:attendance,reward:2026-12	reviewed
 7716	en	47525	1faab57fa965e935f600c06a9aeb05ef3e8f2718bb6d84fff29f2ee32b6a15d3	338	32	2	0	0	title,description				item:23674,monster:21384,monster:3790	screened
 7716	es	47525	a1046b6c1b5370fc1a6df190a3ae3b83c61776eb933ca6eebbb4b4f33a50201c	338	24	2	0	0	title,description				item:23674,monster:21384,monster:3790	screened
 7774	en	42339	9c3ad8149dc90111ab802c48af1dc9cf4638e66d266df98751ec60c87f44a2b2	33	5	2	0	0	description					reviewed
@@ -2792,14 +2792,14 @@ id	locale	source_revision	edition_sha256	source_fields	changed_text	changed_tail
 8594	es	51424	d2602260c1fc4603d7341a552b1dbfef9df7fd79d52ab26a0fc4ee206e954256	171	12	0	0	0	description				instance:glastheim_infernal	screened
 8595	en	41021	874c79c06c4b0649cb86f146dd4bb153d128e7b5f4f41537a679a409310ba8fa	99	32	6	0	0	description			npc:22271,22276,22280,22330,22332–22334,quest:11573–11585		reviewed
 8595	es	41021	f8538d69c923bcffeadc769c31b3fb8e8e1c856ab09779ab8fc1d9d2b1af0e7b	99	31	6	0	0	description			npc:22271,22276,22280,22330,22332–22334,quest:11573–11585		reviewed
-8596	en	43205	d2be4100f1f25372de79b01ee9b570bd4dccf7224441692de1a3696fdaeb359f	108	8	1	0	0	description				monster:1420,monster:1423,monster:1471,monster:1472,monster:1490,monster:1564,monster:1566	screened
-8596	es	43205	1adbe705f0142875d99914e56bf8748a739350731f6e0f600373a55f827f19ad	108	9	1	0	0	description		corrected=1		monster:1420,monster:1423,monster:1471,monster:1472,monster:1490,monster:1564,monster:1566	screened
+8596	en	43205	5c79480bf9ca329a62b0db727bc5bf9e1170e558ce1982455b7e9d6a985ba2e1	108	8	1	0	0	description				monster:1420,monster:1423,monster:1471,monster:1472,monster:1490,monster:1564,monster:1566	screened
+8596	es	43205	a9b630714f167795d43f64d50c47818f2e29c0966b3d6efaf1c78ee93cba551d	108	9	1	0	0	description		corrected=1		monster:1420,monster:1423,monster:1471,monster:1472,monster:1490,monster:1564,monster:1566	screened
 8694	en	42860	da63ba014774498cd2a9c28033a56ef5c848f9225bba5eb91aa615064dd584ff	803	14	1	0	0	title,description					screened
 8694	es	42860	bd48dfb8baf5d75d633a57e6353a19ba7ec5f571417dbc8d522daedfa907209f	803	16	1	0	0	title,description					screened
 8701	en	51962	29ec5e2f6e71855045d66250db8ef43c33f7a95274929bd707693d87a8601198	743	67	2	0	0						screened
 8701	es	51962	d56504a38189fc9e6fe10a42410a1af1f9f6edf2eb50143e4acd646ea70a4a59	743	24	4	0	0			corrected=4			screened
-8764	en	44079	5991602aa34b3693d35347d5f70684815a6bdfc0321e61c73268b272b0609a82	187	39	0	0	0	description				monster:3805,monster:3807	screened
-8764	es	44079	127e15132692cbafb30f98f66ac0d5373222d7f5871301afbae3b493c5a18612	187	14	0	0	0	description				monster:3805,monster:3807	screened
+8764	en	44079	7fa6ee4ec1a3d3d15b4425befded2a8095150155feeadfb7939df08e1c64118f	187	61	8	0	0	title,description			event:2026,event:rates,npc:Lulufante	event:rates,monster:3805,monster:3807	reviewed
+8764	es	44079	3a4556bdc813b16f50de3af3b57a941d672564c2cfca480743cc86274ff571dc	187	37	9	0	0	title,description			event:2026,event:rates,npc:Lulufante	event:rates,monster:3805,monster:3807	reviewed
 8798	en	41631	2e38dd142c71b2a0c761353832ac423666ef7b352ceb667b9fad7a6a856b184e	240	25	2	0	0	description				monster:3804	screened
 8798	es	41631	81594ed9cad2051a03c1955fb6c29616cb2effd41324328ae2b0060a05516fda	240	23	2	0	0	description		corrected=1		monster:3804	screened
 8799	en	41160	67f3a4426d40248c4f68a60b26dd56e7d14bc42cbbfdeeb6d3ed736f4774972c	300	25	0	0	0	description				monster:3756,monster:3757	screened
@@ -3128,8 +3128,8 @@ id	locale	source_revision	edition_sha256	source_fields	changed_text	changed_tail
 10352	es	47837	d3546aaaca53048a8e0505552a8ebe77ee9b994cc6ddaee1cada6e9f92e1bc82	133	21	2	2	0	description		corrected=1		item:21042	screened
 10353	en	47839	162bb2b3423995f6971d2a681599ff7df60b7ffafc316b85a8a15631c3f92d16	127	41	5	2	0	description					reviewed
 10353	es	47839	6d3a3ad9e9eb551119f8c70550990028c7791996b6e617c4d6cbee46db7eaf8b	127	37	4	1	0	description					reviewed
-10354	en	47850	cfe0332f3a37f4d1bbba500be317a0907cd4ea02c07fe5005c136e1905166d8f	119	22	1	2	0	description					screened
-10354	es	47850	736449cb79a1d03ccdceff6da169466c4be24130efc19077e6eaad51a5e20ea2	119	15	1	0	0	description					screened
+10354	en	47850	e2ac21c992a6d08aeed6cc39b18591a9ea444bfcfb8b66cec8f6c9d56cb19da1	119	40	4	2	0	description					reviewed
+10354	es	47850	8f7f128d3541ea7e0cbe27b01644ee00290e61c1a0545a605e7198e16fcf845e	119	35	3	0	0	description					reviewed
 10355	en	50791	5db874f10949b56d7923dba3a798efa95289983878a25d931bdb814ce6cfe8de	124	38	4	2	0	description					reviewed
 10355	es	50791	7962289ae72aab5d5fa8809cc40cdedaacb5fe890823f3ec0ab2882f5de7a809	124	33	3	1	0	description					reviewed
 10356	en	48498	d67608c87f61c02900cee5f1b5f21763889281a22ae91f65aead5a07674caf07	126	41	4	4	0	description					reviewed
@@ -3414,8 +3414,8 @@ id	locale	source_revision	edition_sha256	source_fields	changed_text	changed_tail
 10532	es	51563	3fec43fe0cf779faa2b7c2dd432eecd2f5034611fb2d52b6326a8afea4d25fa4	197	19	3	0	0	description				guide:10939,instance:mausoleu_magoas	screened
 10533	en	51575	762f724ab0c17d15ae6e144a6f030568e5a076dbb36fd0bc41428f8bd84211a0	195	21	3	0	0	description				guide:10939,instance:mausoleu_magoas	screened
 10533	es	51575	fb11541a74709971433a03ad7f6ac9b9a233f305ed08cdd1247a1917309d520e	195	19	3	0	0	description				guide:10939,instance:mausoleu_magoas	screened
-10534	en	46103	64ad91b4a62fe456a7ede7c0e1860cb011fe0c7d9abced25b142d6086c5a47b9	128	15	0	0	0	description					screened
-10534	es	46103	c91fb76f6cfac7496794a1d53ea518a3d0cdddfb0eba07f0e99c46e03d9701aa	128	14	0	0	0	description					screened
+10534	en	46103	0636d7687914a48885f1ed5088c1c31703f8b4c07df88128c76630c57aea48a6	128	36	10	0	0	description			item:1000281,summon:mechanics	summon:mechanics	reviewed
+10534	es	46103	9534186e62a43609b994aa3256835e52d2e3d3fcb575f3d231adf054164121b1	128	35	14	0	0	description			item:1000281,summon:mechanics	summon:mechanics	reviewed
 10535	en	46102	a7437d541b110d311734d15ba5701499762c408edec0baf2d7acb8fd5bf2dc0e	109	22	3	0	0	description			skill:5345,item:1000281,summoned-skill:Pó de Fada	summoned-skill:Pó de Fada	reviewed
 10535	es	46102	71e2d57fc71e7a7aa5a67b82d9c6ad3fb4887e446afe90a7badb5b8a0e37f0e4	109	22	3	0	0	description			skill:5345,item:1000281,summoned-skill:Pó de Fada	summoned-skill:Pó de Fada	reviewed
 10536	en	46101	f61e54abbdfd1bf8bc1c6f203121d818e0768dc235b44961e37a8b7b629c22fb	82	17	5	0	0	description			item:1000281		reviewed

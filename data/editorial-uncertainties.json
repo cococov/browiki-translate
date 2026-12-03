@@ -2144,6 +2144,19 @@
     }
   },
   {
+    "page": 6808,
+    "revision": 41020,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:20384-20387": "LATAM Navi_Npc confirms both navigation points, Suspicious Man and Tavern Bouncer.",
+      "quest:trial": "Client dialogue JMvUAg, P8vUAg and b8vUAg identifies Kulbertinov, Elwin Konik and Ivan Sidorenko. Dialogue 6crUAg and 8crUAg identifies the two devices and /MrUAg and /crUAg identify the valid and faulty shooting targets."
+    },
+    "provisionalTerms": []
+  },
+  {
     "page": 6832,
     "revision": 50527,
     "locales": [
@@ -2550,6 +2563,24 @@
     }
   },
   {
+    "page": 7703,
+    "revision": 52109,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "interface:attendance": "Client data/msgstringtable_ml.csv, MSI_CHECK_ATTENDANCE, identifies Daily Login / Inicio de sesión diario / Logue e Ganhe. MSI_CHECK_ATTENDANCE_CHECK_BEFORE shows the manual claim action.",
+      "item:1001669": "The item is Daily Login Card / Tarjeta de Login Diario / Vale-Presença in the client. Gravity notice 452 in English calls it Attendance Ticket.",
+      "reward:2026-12": "The source table lists Wandering Wolf Hat under December. Gravity notice 452 announces that costume starting on November 9. The table records the month from bROWiki and leaves the exact reward changeover date unverified.",
+      "npc:attendance": "Gravity notice 420 confirms the Geffen exchange (137, 54). The Portuguese source also gives Morocc (146, 55). Navi_Npc has no match for these temporary NPCs, so the source position is retained."
+    },
+    "provisionalTerms": [
+      "npc:attendance",
+      "reward:2026-12"
+    ]
+  },
+  {
     "page": 7890,
     "revision": 40625,
     "locales": [
@@ -2867,6 +2898,22 @@
       "npc:22271,22276,22280,22330,22332–22334": "Navi_Npc identifies the Man in Star Emperor Uniform, Mountain Keeper, Disciple of Chosi, Ransis, Eunha, Ilgwang and Choseung. ES retains Hombre Bien Vestido, Guardián de la Montaña, Discípula de Choshi, Lansis, Cosmos, Aurora and Lunomoto. Main guide uses matching names for each locale even where the ES journal mixes in the English forms.",
       "quest:11573–11585": "Journal quests 11579 and 11581 identify the second floor of the Einbech Mine for 10 Mineral (ID 1614) and the third floor or deeper of Payon Dungeon for 50 Nine Tail / Nueve Colas (ID 1180). Dialogue dcd7a6470c7a408bb3d566325bc8518eaca4135e867cc564db688a2009811f09 rows kb4UBw and s74UBw give exact opening prompts."
     }
+  },
+  {
+    "page": 8764,
+    "revision": 44079,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "event:2026": "Gravity notice 308 confirms the event ran March 31 to April 28, the locations of seven NPCs, the three walks needed for the costume and the one-ticket prize cost.",
+      "npc:Lulufante": "The client dialogue wG7EDA / 4m7EDA / NW/EDA identifies Yulata, Luluphant / Lulufante and Sarum.",
+      "event:rates": "The prize chances and 04:00 reset are from the Portuguese revision. The release notice confirms the machine and rewards, without listing a rate per prize."
+    },
+    "provisionalTerms": [
+      "event:rates"
+    ]
   },
   {
     "page": 8935,
@@ -4269,6 +4316,21 @@
     "notes": {
       "skill:5339": "The three regional descriptions and the source level table give durations of 90, 120, 150 and 180 seconds. The source sidebar gives 60 plus 10 seconds per level. The regional tooltip explicitly confirms Divest Shadow protection. The Portuguese page also describes breakage protection from skills and the exception when refining."
     }
+  },
+  {
+    "page": 10534,
+    "revision": 46103,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "item:1000281": "The item table gives Terrarium Bottle / Frasco de Terrario / Frasco de Terrário. The English skill tooltip calls it Advanced Plant Bottle. All three skill tooltips show consumption of 2 and recovery of 20 AP.",
+      "summon:mechanics": "The client confirms one Wooden Warrior and the two buffed Cart skills. The attack values, summon attributes and status-chance formulas come from the pinned Portuguese revision. Player skill tooltips do not list those formulas or the names of the summon-only attacks."
+    },
+    "provisionalTerms": [
+      "summon:mechanics"
+    ]
   },
   {
     "page": 10535,

@@ -362,7 +362,7 @@
     "title": "Quests",
     "description": "Find quests and learn how to complete them to earn rewards.",
     "automatic": true,
-    "htmlFile": "en/87-528486c92ec446dd4b4b.html"
+    "htmlFile": "en/87-bfafc91f8ce2629c7702.html"
   },
   {
     "id": 87,
@@ -371,7 +371,7 @@
     "title": "Misiones",
     "description": "Encuentra misiones y consulta cómo completarlas para obtener recompensas.",
     "automatic": true,
-    "htmlFile": "es/87-15230c741575c9fde9b4.html"
+    "htmlFile": "es/87-39f63e36fa278000960a.html"
   },
   {
     "id": 88,
@@ -17947,7 +17947,7 @@
     "sourceRevision": 43204,
     "title": "Warlock Job Change",
     "description": "Advance from High Wizard to Warlock. You need base level 99 and job level 70 to take the job change quest.",
-    "htmlFile": "en/2343-13e4f7b268f6ea67e6e1.html"
+    "htmlFile": "en/2343-6e542265653285d7ef97.html"
   },
   {
     "id": 2343,
@@ -17955,7 +17955,7 @@
     "sourceRevision": 43204,
     "title": "Cambio de clase a Brujo",
     "description": "Completa el cambio de Gran Hechicero a Brujo. Para aceptar la misión necesitas nivel base 99 y nivel de clase 70.",
-    "htmlFile": "es/2343-ad8e4a2b1be1fb0c4bb9.html"
+    "htmlFile": "es/2343-ac5ba7de0f5e10a85804.html"
   },
   {
     "id": 2344,
@@ -19762,7 +19762,7 @@
     "title": "Interface",
     "description": "The mouse will be your main ally, along with the keyboard.",
     "automatic": true,
-    "htmlFile": "en/6772-289ebaa518fdc43eb5c0.html"
+    "htmlFile": "en/6772-6ee6c683e9bcc172b875.html"
   },
   {
     "id": 6772,
@@ -19771,7 +19771,7 @@
     "title": "Interfaz",
     "description": "El ratón será su principal aliado, junto con el teclado.",
     "automatic": true,
-    "htmlFile": "es/6772-5a068eed5021c06d53ed.html"
+    "htmlFile": "es/6772-32ed895ff2c6001a4e38.html"
   },
   {
     "id": 6784,
@@ -19861,8 +19861,7 @@
     "sourceRevision": 41020,
     "title": "Rebellion Job Change",
     "description": "Take the job change quest for Rebellion once you reach base level 99 and job level 70.",
-    "automatic": true,
-    "htmlFile": "en/6808-1106898f1d5621baffce.html"
+    "htmlFile": "en/6808-bff217ab8b16acfd4824.html"
   },
   {
     "id": 6808,
@@ -19870,8 +19869,7 @@
     "sourceRevision": 41020,
     "title": "Cambio de clase a Rebelde",
     "description": "Puedes empezar la misión de cambio a Rebelde al alcanzar nivel base 99 y nivel de clase 70.",
-    "automatic": true,
-    "htmlFile": "es/6808-aa8ab0ff46415afe679b.html"
+    "htmlFile": "es/6808-72789286149510901908.html"
   },
   {
     "id": 6832,
@@ -21289,19 +21287,17 @@
     "id": 7703,
     "locale": "en",
     "sourceRevision": 52109,
-    "title": "Login Rewards",
-    "description": "Login Rewards This is a prize event by login on the account.",
-    "automatic": true,
-    "htmlFile": "en/7703-afa7ec5ccc6b6070deca.html"
+    "title": "Daily Login",
+    "description": "Check in daily to receive a Daily Login Card by RODEX and exchange it for rewards.",
+    "htmlFile": "en/7703-5ce7dd4dfdaa69544b1e.html"
   },
   {
     "id": 7703,
     "locale": "es",
     "sourceRevision": 52109,
-    "title": "Recompensas de inicio de sesión",
-    "description": "Recompensas de inicio de sesión Es un evento de premio por login en la cuenta.",
-    "automatic": true,
-    "htmlFile": "es/7703-73450e35b9472ece19b9.html"
+    "title": "Inicio de sesión diario",
+    "description": "Registra tu asistencia diaria para recibir por RODEX una Tarjeta de Login Diario y canjearla por recompensas.",
+    "htmlFile": "es/7703-c87e5ddbbd6abb6499d0.html"
   },
   {
     "id": 7716,
@@ -22644,7 +22640,7 @@
     "title": "Soul Reaper Job Change",
     "description": "Advance from Soul Linker to Soul Reaper. You need base level 99 and job level 50 to take the job change quest.",
     "automatic": true,
-    "htmlFile": "en/8596-db89382590830abcc4d7.html"
+    "htmlFile": "en/8596-fe06114715290155266d.html"
   },
   {
     "id": 8596,
@@ -22653,7 +22649,7 @@
     "title": "Cambio de clase a Segador de Almas",
     "description": "Completa el cambio de Vinculador de Almas a Segador de Almas. Para aceptar la misión necesitas nivel base 99 y nivel de clase 50.",
     "automatic": true,
-    "htmlFile": "es/8596-655424794f166136cde5.html"
+    "htmlFile": "es/8596-4930a7bea49c15a30620.html"
   },
   {
     "id": 8694,
@@ -22695,19 +22691,17 @@
     "id": 8764,
     "locale": "en",
     "sourceRevision": 44079,
-    "title": "Pet Festival",
-    "description": "Register with Yulata in Juno to take part in the Pet Festival games described in this event guide.",
-    "automatic": true,
-    "htmlFile": "en/8764-592daab8825a78cd0b68.html"
+    "title": "Happy Egg Festival",
+    "description": "Register with Yulata in Juno, earn clover tickets through daily quests, and spend them at the Festival Machine.",
+    "htmlFile": "en/8764-74dde3215306dea92252.html"
   },
   {
     "id": 8764,
     "locale": "es",
     "sourceRevision": 44079,
-    "title": "Festival de Mascotas",
-    "description": "Inscríbete con Yulata en Juno para participar en los juegos del Festival de Mascotas descritos en esta guía del evento.",
-    "automatic": true,
-    "htmlFile": "es/8764-78734baa1e5521de0605.html"
+    "title": "Festival de las Mascotas",
+    "description": "Inscríbete con Yulata en Juno, reúne Boletos de Trébol en las misiones diarias y úsalos en la Máquina del Festival.",
+    "htmlFile": "es/8764-7667f6da42e402089dda.html"
   },
   {
     "id": 8798,
@@ -25503,8 +25497,7 @@
     "sourceRevision": 47850,
     "title": "Abyss Chaser",
     "description": "The Abyss Chaser job follows Shadow Chaser. Its skill tree includes Dagger Bow Mastery and Abyss Slayer.",
-    "automatic": true,
-    "htmlFile": "en/10354-79bb9fba6e74ee721afc.html"
+    "htmlFile": "en/10354-4cd8e6e099e78f1bc2ce.html"
   },
   {
     "id": 10354,
@@ -25512,8 +25505,7 @@
     "sourceRevision": 47850,
     "title": "Perseguidor Abisal",
     "description": "Puedes pasar de Perseguidor de Sombras a Perseguidor Abisal. Entre sus habilidades están Versatilidad y Exterminador del Abismo.",
-    "automatic": true,
-    "htmlFile": "es/10354-80af7693f920f79f02cf.html"
+    "htmlFile": "es/10354-c1bea40288a8a2f5411d.html"
   },
   {
     "id": 10355,
@@ -27806,18 +27798,16 @@
     "locale": "en",
     "sourceRevision": 46103,
     "title": "Create Wooden Warrior",
-    "description": "A barbaric is ready for the battle. As long as it is invoked, it guarantees additional effects.",
-    "automatic": true,
-    "htmlFile": "en/10534-e7bf8cf02b2239f167e2.html"
+    "description": "Summons a Wooden Warrior ready for battle. While summoned, it strengthens Cart Cannon and Cart Tornado.",
+    "htmlFile": "en/10534-617c45c0c30ae8599a34.html"
   },
   {
     "id": 10534,
     "locale": "es",
     "sourceRevision": 46103,
     "title": "Crear Guerrero de Madera",
-    "description": "Despertar un barbaro cultivado listo para la batalla. Mientras se invoca, garantiza efectos adicionales.",
-    "automatic": true,
-    "htmlFile": "es/10534-8d15fcab9081e082ac79.html"
+    "description": "Invoca a un Guerrero de Madera listo para combatir. Mientras está invocado, potencia Cañón de Carreta y Tornado de Carreta.",
+    "htmlFile": "es/10534-f1ce1d6519ca5b36cd49.html"
   },
   {
     "id": 10535,
