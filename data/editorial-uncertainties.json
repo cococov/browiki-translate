@@ -52,6 +52,72 @@
     ]
   },
   {
+    "page": 316,
+    "revision": 46419,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:35": "bROWiki oldid 46419 includes Leptospirose. The LATAM skill 35 tooltip in all three languages lists only Silence, Chaos and Blind. The editions distinguish the wiki claim from the client description."
+    }
+  },
+  {
+    "page": 608,
+    "revision": 46341,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:479": "bROWiki assigns 260 seconds to level 3. The English and Spanish CR_FULLPROTECTION tooltips list 360 seconds and match the original 120 × skill level formula. Both amounts are identified in the localized row."
+    }
+  },
+  {
+    "page": 612,
+    "revision": 41527,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "item:13278": "The local iteminfo identifies the small SP potion in Portuguese and English, while the Spanish client labels this ID as HP. The table retains that client label and explains the difference."
+    }
+  },
+  {
+    "page": 616,
+    "revision": 37677,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:2496": "The Portuguese example calls 80 greater than 120 and awards 10–12 bombs. Its own comparison table requires creation to exceed difficulty by 30 for that yield. The localized example keeps both source values and flags that the claimed yield does not follow."
+    }
+  },
+  {
+    "page": 617,
+    "revision": 46827,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:2495": "The Portuguese example correctly says that 80 is less than 120, but its claimed yield of 10–12 dishes requires creation to exceed difficulty by 30 in the table. Both source values and the inconsistency appear in the localized example."
+    }
+  },
+  {
+    "page": 625,
+    "revision": 46836,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:2480": "The source duration expression is [20 - (skill level × 60), inconsistent with all five durations. English and Spanish GN_BLOOD_SUCKER tooltips give 40, 100, 160, 220 and 280 seconds. The source table also reverses the columns: the client gives 1/3/5/7/9% activation chance and 1/2/3/4/5% maximum HP restored."
+    }
+  },
+  {
     "page": 730,
     "revision": 47204,
     "locales": [
@@ -143,6 +209,28 @@
     }
   },
   {
+    "page": 937,
+    "revision": 49892,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:8032": "The source lists 6% Holy-element chance at level 2. The English and Spanish MH_GOLDENE_FERSE tooltips give 5%. Both values and their sources appear in the table."
+    }
+  },
+  {
+    "page": 939,
+    "revision": 49891,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:8031": "The source links Raiva Iluminada (Angriffs Modus), but MH_GOLDENE_FERSE (8032) in the LATAM client explicitly gives Stahl Horn the Holy element. The localized note names both attributions and preserves the original link."
+    }
+  },
+  {
     "page": 964,
     "revision": 33233,
     "locales": [
@@ -151,6 +239,119 @@
     ],
     "notes": {
       "skill:2534": "Revision 33233, To El Dicastes. The skill table gives 2 seconds of fixed casting; the Portuguese LATAM client description specifies 3 seconds. The server value is unconfirmed. The translated table retains the bROWiki value."
+    }
+  },
+  {
+    "page": 2130,
+    "revision": 39512,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:Kino": "The original uses Kino Kitty in the account of the song, but Kino Gato in the dialogue choice; neither exact spelling is verified in the LATAM quest journal. The edition retains both forms by context."
+    },
+    "provisionalTerms": [
+      "npc:Kino"
+    ]
+  },
+  {
+    "page": 2156,
+    "revision": 39015,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "item:19979": "The original links the generic level 4A weapon reward to item 19979, Costume Golden Question, as a question-mark placeholder. The actual nine weapon IDs are listed in the table. Retain the original destination and descriptive label."
+    },
+    "provisionalTerms": [
+      "item:19979"
+    ]
+  },
+  {
+    "page": 2173,
+    "revision": 27918,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "item:7354": "bROWiki calls 7354 yellow. The Spanish LATAM client calls it orange, and the English client uses Transparent Plate (Green) for each of 7352–7355. The table shows the client labels, IDs and source colors to distinguish them."
+    },
+    "provisionalTerms": [
+      "item:7354"
+    ]
+  },
+  {
+    "page": 2182,
+    "revision": 27927,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:16744": "The source calls the airship contact Hoi. LATAM navigation lists Hallen (EN and PT) and Pabellones (ES) at the same coordinates. Both identifiers are shown.",
+      "npc:16900": "bROWiki calls the character Eukran. The matching LATAM navigation entry reads Arcade Owner / Dueño de sala de juegos. Both identifiers are shown."
+    },
+    "provisionalTerms": [
+      "npc:16744",
+      "npc:16900"
+    ]
+  },
+  {
+    "page": 2231,
+    "revision": 40127,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "monster:2026": "There is no LATAM name for monster 2026 in the local export. Preserve Dandelion Fugitivo from bROWiki and identify the group as Dandelion / Diente de León, attested by client quest 7076."
+    },
+    "provisionalTerms": [
+      "monster:2026"
+    ]
+  },
+  {
+    "page": 2268,
+    "revision": 35762,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "monster:2193": "The three LATAM monster tables have no display name for 2193. Retain the bROWiki name Tentáculo de Polvo with a descriptive gloss.",
+      "monster:2194": "The three LATAM monster tables have no display name for 2194. Retain the bROWiki name Polvo Gigante with a descriptive gloss."
+    },
+    "provisionalTerms": [
+      "monster:2193",
+      "monster:2194"
+    ]
+  },
+  {
+    "page": 2339,
+    "revision": 27632,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:Maia": "The final dialogue calls the character Maia in bROWiki. No matching name for the final NPC appears in the LATAM navigation export on job_soul."
+    },
+    "provisionalTerms": [
+      "npc:Maia"
+    ]
+  },
+  {
+    "page": 3075,
+    "revision": 38552,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:294": "bROWiki links ID 294 but pairs it with ALL_REVERSEORCISH in the header. The LATAM client assigns SA_REVERSEORCISH to 294, the skill obtained with Hocus Pocus, and ALL_REVERSEORCISH to the separate skill 697. The original description reports 30 seconds and its table 60 seconds."
     }
   },
   {
@@ -270,6 +471,20 @@
     ]
   },
   {
+    "page": 9863,
+    "revision": 39830,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:Soluço": "The event NPC is Soluço in bROWiki revision 39830. No LATAM Navi_Npc record was identified for this event NPC; keep the witnessed spelling until the regional name can be confirmed."
+    },
+    "provisionalTerms": [
+      "npc:Soluço"
+    ]
+  },
+  {
     "page": 9901,
     "revision": 40388,
     "locales": [
@@ -317,6 +532,28 @@
     ],
     "notes": {
       "quest:receipt-tier": "Revision 40386 leaves exactly 200 receipts outside its listed ranges."
+    }
+  },
+  {
+    "page": 10407,
+    "revision": 51648,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:5204": "A tabela de bROWiki lista apenas Espada Alada 5. SkillDescript do cliente LATAM também exige Marca Alada 5 nas três línguas."
+    }
+  },
+  {
+    "page": 10408,
+    "revision": 51683,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:5205": "O artigo relaciona a recuperação às espadas consumidas, mas SkillDescript do cliente LATAM, em PT, ES e EN, relaciona-a aos inimigos atingidos. Sem acerto, nenhuma espada volta."
     }
   },
   {

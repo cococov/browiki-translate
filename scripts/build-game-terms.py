@@ -10,9 +10,9 @@ from pathlib import Path
 
 DATA = Path(__file__).resolve().parents[1] / "data"
 LANGUAGES = ("pt", "es", "en")
-DATABASE = re.compile(r'/database/(item|monster)/(\d+)(?:[/#?"<]|$)')
+DATABASE = re.compile(r'/database/(item|monster|skill)/(\d+)(?:[/#?"<]|$)')
 COORD = re.compile(r'<span>([\w@-]+)</span>\s*<span>(\d+)</span>\s*<span>(\d+)</span>')
-ANCHOR = re.compile(r'<a\b[^>]*\bhref="(?:https?:)?//(?:www\.)?divine-pride\.net/database/(item|monster)/(\d+)(?:[^"]*)"[^>]*>(.*?)</a>', re.I | re.S)
+ANCHOR = re.compile(r'<a\b[^>]*\bhref="(?:https?:)?//(?:www\.)?divine-pride\.net/database/(item|monster|skill)/(\d+)(?:[^"]*)"[^>]*>(.*?)</a>', re.I | re.S)
 NAME = re.compile(r"(?:\(Visual\) )?[\wÀ-ÿ][\wÀ-ÿ '\u2019./:+!?()-]{0,68}", re.UNICODE)
 COLOR = re.compile(r"\^[0-9A-Fa-f]{6}")
 
@@ -105,6 +105,8 @@ def build(manifest, navigation, originals, item_dir):
                     elif term and names.get(l, [None])[0] != term:
                         other_version[l] = [term]
             row = {"names": names}
+            if kind == "skill" and record.get("code"):
+                row["code"] = record["code"]
             if other_version:
                 row["clientAliases"] = other_version
             missing = [lang for lang in LANGUAGES if lang not in names]
@@ -210,6 +212,21 @@ def build(manifest, navigation, originals, item_dir):
         point = (row["map"], row["x"], row["y"])
         if point in points or str(id_) in decisions["npcs"]:
             entities[f"npc:{id_}"] = {"at": list(point), "names": named(row["names"])}
+
+    for id_, conflict in decisions["npcNavigationConflicts"].items():
+        row = entities["npc:" + id_]
+        if (row["at"] != conflict["at"] or row["names"]["pt"][0] != conflict["pt"]
+                or row["names"]["es"][0] != conflict["esNavigation"]):
+            raise ValueError(f"NPC navigation evidence changed at {id_}")
+        row["navigationLabels"] = {"es": row["names"].pop("es")}
+        if "quest" in conflict:
+            witness = navigation["npcJournalNames"][id_]
+            if (witness["name"], witness["quest"], witness["field"]) != (conflict["esActor"], conflict["quest"], conflict["field"]):
+                raise ValueError(f"Spanish journal evidence changed at {id_}")
+            row["names"]["es"] = [witness["name"], "client-quest-log"]
+            row["journal"] = {"quest": witness["quest"], "field": witness["field"]}
+        else:
+            row["pending"] = ["es"]
 
     for code, page in decisions["maps"].items():
         row = entities["map:" + code]

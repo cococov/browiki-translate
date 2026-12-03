@@ -16,7 +16,7 @@ from translate_articles import ARTICLES, LANGUAGES, PROJECT, normalize, prepare
 
 LEDGER = PROJECT / "data/editorial-review.tsv"
 FIELDS = ("id", "locale", "source_revision", "edition_sha256", "source_fields",
-          "changed_text", "changed_tails", "changed_alt", "changed_links", "metadata_changes", "decisions", "context_notes", "provisional_terms", "editorial_status")
+          "changed_text", "changed_tails", "changed_alt", "changed_links", "metadata_changes", "decisions", "context_decisions", "context_notes", "provisional_terms", "editorial_status")
 LOOP = re.compile(r"\b([^\W\d_]{2,})\b(?:[\s,;:!?.-]+\1\b){5,}", re.I)
 PHRASE_LOOP = re.compile(r"\b((?:[^\W_]+[ \t,.!?¿¡:;-]+){2,9}?)\1{3,}", re.I)
 DATABASE = re.compile(r"^https?://(?:www\.)?divine-pride\.net/database/(item|monster|skill)/([1-9]\d*)(?:[/?#]|$)")
@@ -80,6 +80,11 @@ class ReviewEvidence:
         self.entities = catalog["entities"]
         self.sources = catalog["provenance"]["sources"]
         self.pages = {r["page"]: key for key, r in self.entities.items() if "page" in r}
+        self.pending_npcs = {}
+        for term, record in self.entities.items():
+            if term.startswith("npc:") and record.get("pending") and "at" in record:
+                point = tuple(map(str, record["at"]))
+                self.pending_npcs.setdefault(point, set()).add(term)
         self.notes = {}
         self.provisional_notes = {}
         for record in read_json(PROJECT / "data/editorial-uncertainties.json"):
@@ -103,6 +108,14 @@ class ReviewEvidence:
                 if any(normalize(previous["source"]) == normalize(decision["source"]) for previous in entries):
                     raise ValueError(f"Duplicate semantic decision for {key}: {decision['source']}")
                 entries.append(decision)
+        self.context_decisions = {}
+        for check in read_json(PROJECT / "data/context-review.json"):
+            key = (check["page"], check["revision"], check["locale"])
+            if (key[2] not in LANGUAGES or check["decision"] not in {"corrected", "already-corrected", "equivalent"}
+                    or check["field"] not in {"text", "tail", "alt"} or not check["source"].strip()
+                    or not check["translation"].strip() or (check["decision"] == "equivalent" and not check.get("reason"))):
+                raise ValueError(f"Incomplete contextual decision on {key}")
+            self.context_decisions.setdefault(key, []).append(check)
         self.pending = {}
         for key, record in self.entities.items():
             for locale in LANGUAGES:
@@ -160,6 +173,17 @@ def audit(edition, source, original, baseline, evidence, differences=None):
                 raise ValueError(f"Semantic decision has no Portuguese witness on {scope}: {entry['source']}")
     row["decisions"] = ",".join(f"{k}={sum(d['decision'] == k for d in decisions)}" for k in
                                 sorted({d["decision"] for d in decisions}))
+    context = evidence.context_decisions.get(scope, [])
+    for entry in context:
+        nodes = original.xpath(entry["node"])
+        if len(nodes) != 1:
+            raise ValueError(f"Missing contextual witness on {scope}: {entry['node']}")
+        node = nodes[0]
+        value = node.get("alt") if entry["field"] == "alt" else getattr(node, entry["field"])
+        if normalize(value or "") != entry["source"]:
+            raise ValueError(f"Contextual witness changed on {scope}: {entry['source']}")
+    row["context_decisions"] = ",".join(f"{k}={sum(d['decision'] == k for d in context)}"
+                                        for k in sorted({d["decision"] for d in context}))
     pending = set()
     evidence.check_term(evidence.pages.get(page), locale, pending)
     row["context_notes"] = ",".join(sorted(evidence.notes.get(scope, ())))
@@ -184,6 +208,10 @@ def audit(edition, source, original, baseline, evidence, differences=None):
             if differences is not None:
                 differences.append({"node": original.getroottree().getpath(a), "field": "href",
                                     "pt_label": a.text_content(), "before": previous.get("href"), "after": b.get("href")})
+        if a.tag == "span" and len(a) == 3 and all(child.tag == "span" for child in a):
+            point = tuple(child.text or "" for child in a)
+            for npc in evidence.pending_npcs.get(point, ()):
+                evidence.check_term(npc, locale, pending)
         if a.tag == "a" and a.text_content().strip():
             evidence.check_term(evidence.linked(a.get("href", "")), locale, pending)
         for index, (pt, translated, prior) in enumerate(zip(field_values(a), field_values(b), field_values(previous))):
@@ -208,7 +236,10 @@ def main():
     output = cli.add_mutually_exclusive_group()
     output.add_argument("--diff", metavar="ID:LOCALE", help="Show the original, before and after for one edition.")
     output.add_argument("--write", action="store_true", help="Update the versioned review ledger after verification.")
+    cli.add_argument("--require-reviewed", action="store_true", help="Require full editorial sign-off for every edition before publication.")
     args = cli.parse_args()
+    if args.require_reviewed and args.diff:
+        cli.error("--require-reviewed checks the complete corpus.")
     old_ledger = LEDGER.read_text() if LEDGER.exists() else ""
     first_line = old_ledger.splitlines()[:1]
     revision = args.baseline or (first_line[0].removeprefix("# baseline ") if first_line else None)
@@ -237,12 +268,14 @@ def main():
         buf.write("# baseline " + baseline.revision + "\n")
         writer = csv.DictWriter(buf, fieldnames=FIELDS, delimiter="\t", lineterminator="\n")
         writer.writeheader()
+        reviewed = 0
         for page in sorted(ARTICLES):
             source = read_json(args.source / f"{page}.json")
             original = html.fromstring(html.tostring(prepare(source), encoding="unicode"))
             for locale in LANGUAGES:
                 row = audit(keyed[page, locale], source, original, baseline, evidence)
                 writer.writerow(row)
+                reviewed += row["editorial_status"] == "reviewed"
         ledger = buf.getvalue()
     finally:
         baseline.close()
@@ -252,7 +285,10 @@ def main():
         tmp.replace(LEDGER)
     elif ledger != old_ledger:
         raise SystemExit("Editorial review ledger is out of date. Inspect the editions and regenerate it.")
-    print(f"{len(editions)} editions verified against {len(ARTICLES)} Portuguese revisions.")
+    print(f"{len(editions)} editions verified against {len(ARTICLES)} Portuguese revisions. "
+          f"{reviewed} have full editorial sign-off.")
+    if args.require_reviewed and reviewed != len(editions):
+        raise SystemExit(f"Publication pending: {len(editions) - reviewed} editions still need a full reading.")
 
 
 if __name__ == "__main__":

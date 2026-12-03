@@ -8,7 +8,7 @@ from pathlib import Path
 from lxml import html
 
 from game_terms import Glossary
-from item_label import NAMES, clan_count_separator, item_id, localized_item_label
+from item_label import NAMES, item_count_separator, item_id, localized_item_label
 from translate_articles import PROJECT, prepare
 
 
@@ -78,7 +78,7 @@ def main():
                 expected = localized_item_label(pt, label, text, lang, glossary=glossary)
                 if expected is not None:
                     report[lang, "recognized"] += 1
-                    expected = clan_count_separator(page, pt) + expected.strip()
+                    expected = item_count_separator(page, pt) + expected.strip()
                     if text != expected:
                         errors.append(f"{page}/{lang} item {item} {label!r}: {text!r}, expected {expected!r}")
     for lang in ("en", "es"):

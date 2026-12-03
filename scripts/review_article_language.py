@@ -10,7 +10,7 @@ from lxml import html
 from prose_grammar import player_instruction, repair_agreement
 from corpus_language import structured_term
 from game_terms import Glossary
-from item_label import clan_count_separator, localized_item_label
+from item_label import item_count_separator, localized_item_label
 from semantic_terms import BONUS, ClientNames, coordinate, experience, localized_fragment, reward_amount
 from audit_translations import protected_attrs
 from review_latam_names import edition_fields, read
@@ -119,7 +119,8 @@ def main():
         phrases = tomllib.load(stream)
     glossary = Glossary()
     for name in ("skill-prose.toml", "equipment-language.toml", "corpus-language.toml", "clan-language.toml",
-                 "priority-quest-language.toml", "instance-priority.toml"):
+                 "priority-quest-language.toml", "instance-priority.toml", "context-missions.toml",
+                 "context-skills.toml", "context-guides.toml", "context-instructions.toml"):
         file = PROJECT / "data" / name
         if file.exists():
             with file.open("rb") as stream:
@@ -166,11 +167,13 @@ def main():
             for attr, src, current in edition_fields(old, new):
                 if not src or not current or not src.strip():
                     continue
-                if attr == "text" and old.tag in SKIP_TEXT and normalize(src) not in labels:
+                has_page_label = normalize(src) in page_labels
+                if has_page_label:
+                    target = correct(src, current, locale, page_labels)
+                elif attr == "text" and old.tag in SKIP_TEXT and normalize(src) not in labels:
                     target = localized_fragment(src, formula_text(src, current, locale), locale) if old.tag == "code" else current
                 else:
                     target = localized_fragment(src, correct(src, current, locale, labels), locale)
-                has_page_label = normalize(src) in page_labels
                 if (not has_page_label and attr in ("text", "tail") and old.tag not in SKIP_TEXT
                         and (name := glossary.at_navigation(old, attr, src, locale))):
                     target = name
@@ -201,8 +204,12 @@ def main():
                     anchor = old.getnext() if attr == "tail" else next(iter(old), None)
                     if anchor is not None and anchor.get("href") in {"/wiki/114", "/wiki/1831", "/wiki/3073", "/wiki/3074"}:
                         target = reward_amount(src, locale) or target
-                if attr == "text" and (separator := clan_count_separator(page, old)):
+                if attr == "text" and (separator := item_count_separator(page, old)):
                     target = preserve_space(src, separator + target.strip().removeprefix(separator))
+                if page == 2341 and attr == "text" and old.tag == "td" and old.getprevious() is None:
+                    clue = old.getnext()
+                    if clue is not None and (answer := phrases["rune_answers"].get(normalize(clue.text_content()))):
+                        target = preserve_space(src, answer)
                 container = old.getparent() if attr == "tail" else old
                 if container is not None and attr != "alt":
                     code = container if container.tag == "code" else next(container.iterancestors("code"), None)

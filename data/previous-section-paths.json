@@ -114,6 +114,9 @@
   "99:en": {
     "wiki-start": [
       "battle-of-campaign"
+    ],
+    "user-content-Carniceiro": [
+      "carnival"
     ]
   },
   "99:es": {
@@ -1860,11 +1863,17 @@
   "7781:en": {
     "wiki-start": [
       "grand-darkness"
+    ],
+    "user-content-Vers.C3.B5es_sombrias": [
+      "the-dark-version"
     ]
   },
   "7781:es": {
     "wiki-start": [
       "gran-oscuridad"
+    ],
+    "user-content-Vers.C3.B5es_sombrias": [
+      "versiones-sombras"
     ]
   },
   "7895:en": {
@@ -2702,6 +2711,196 @@
   "9904:es": {
     "wiki-start": [
       "maza-dorada"
+    ]
+  },
+  "164:en": {
+    "user-content-Voo_Autom.C3.A1tico": [
+      "automatic-flight"
+    ]
+  },
+  "164:es": {
+    "user-content-Voo_Autom.C3.A1tico": [
+      "vuelos-automaticos"
+    ]
+  },
+  "188:es": {
+    "user-content-Efeito_especial": [
+      "efecho-especial"
+    ]
+  },
+  "189:en": {
+    "user-content-Armadilhas": [
+      "the-trap"
+    ]
+  },
+  "189:es": {
+    "user-content-Armadilhas": [
+      "puzzle"
+    ]
+  },
+  "195:en": {
+    "user-content-Fadiga": [
+      "the-fool"
+    ]
+  },
+  "195:es": {
+    "user-content-Fadiga": [
+      "covido"
+    ]
+  },
+  "198:en": {
+    "user-content-Armadilhas_afetadas": [
+      "the-affected-traps"
+    ]
+  },
+  "198:es": {
+    "user-content-Armadilhas_afetadas": [
+      "puzzles-afectados"
+    ]
+  },
+  "774:en": {
+    "user-content-Chances": [
+      "the-chances"
+    ]
+  },
+  "774:es": {
+    "user-content-Chances": [
+      "las-posibilidades"
+    ]
+  },
+  "850:en": {
+    "user-content-Poder_de_Fogo": [
+      "the-power-of-fire"
+    ]
+  },
+  "860:en": {
+    "user-content-Nota": [
+      "note-of"
+    ]
+  },
+  "952:en": {
+    "user-content-Combo_Batalha": [
+      "combo-battle"
+    ]
+  },
+  "952:es": {
+    "user-content-Combo_Batalha": [
+      "combo-batalla"
+    ]
+  },
+  "953:en": {
+    "user-content-Combo_Garra": [
+      "the-garra"
+    ]
+  },
+  "953:es": {
+    "user-content-Combo_Garra": [
+      "combo-garra"
+    ]
+  },
+  "954:en": {
+    "user-content-Combo_Garra": [
+      "the-garra"
+    ]
+  },
+  "954:es": {
+    "user-content-Combo_Garra": [
+      "combo-garra"
+    ]
+  },
+  "955:en": {
+    "user-content-Esfera": [
+      "sphere"
+    ]
+  },
+  "955:es": {
+    "user-content-Esfera": [
+      "esfera"
+    ]
+  },
+  "956:en": {
+    "user-content-Combo_Batalha": [
+      "combo-battle"
+    ]
+  },
+  "956:es": {
+    "user-content-Combo_Batalha": [
+      "combo-batalla"
+    ]
+  },
+  "2290:en": {
+    "wiki-start": [
+      "suspect-cat"
+    ]
+  },
+  "2290:es": {
+    "wiki-start": [
+      "el-gato-sospechoso"
+    ]
+  },
+  "3027:en": {
+    "user-content-Vers.C3.B5es_sombrias": [
+      "the-dark-version"
+    ]
+  },
+  "3027:es": {
+    "user-content-Vers.C3.B5es_sombrias": [
+      "versiones-sombras"
+    ]
+  },
+  "207:en": {
+    "user-content-Lista_de_Esc.C3.A2ndalos": [
+      "list-of-scandals"
+    ]
+  },
+  "207:es": {
+    "user-content-Lista_de_Esc.C3.A2ndalos": [
+      "lista-de-escandalos"
+    ]
+  },
+  "617:en": {
+    "user-content-Pratos": [
+      "the-slat"
+    ]
+  },
+  "617:es": {
+    "user-content-Pratos": [
+      "plato"
+    ]
+  },
+  "620:en": {
+    "user-content-F.C3.A1rmacos": [
+      "drugs"
+    ]
+  },
+  "620:es": {
+    "user-content-F.C3.A1rmacos": [
+      "medicamentos"
+    ]
+  },
+  "2001:en": {
+    "wiki-start": [
+      "healthy-food"
+    ]
+  },
+  "2141:en": {
+    "wiki-start": [
+      "knowing-the-death"
+    ]
+  },
+  "2141:es": {
+    "wiki-start": [
+      "conocer-la-muerte"
+    ]
+  },
+  "2173:es": {
+    "wiki-start": [
+      "explorar-juperos"
+    ]
+  },
+  "2231:en": {
+    "wiki-start": [
+      "the-request-of-lin"
     ]
   }
 }

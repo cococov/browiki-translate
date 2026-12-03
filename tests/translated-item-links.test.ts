@@ -109,3 +109,13 @@ test("the old weapon and the resulting scroll keep their distinct refine levels"
   assert.ok([...labels(dom, 100384)].some(label => /\+12.*Pergamino de Arma \+10/u.test(label)));
   assert.match(renderArticle(2357, "en").replace(/<[^>]+>/gu, ""), /Butcher\s*\[0\] to F\. Harrison/u);
 });
+
+test("Lukie's four freezing traps and the seven Varmeal Tickets have different item IDs", () => {
+  for (const locale of ["en", "es"] as const) {
+    const dom = renderArticle(10102, locale);
+    assert.ok(labels(dom, 1000100).has(locale === "en" ? "Freezing Traps" : "Trampas Congeladoras"));
+    assert.ok(labels(dom, 1000103).size > 0);
+    const text = dom.replace(/<[^>]+>/gu, " ").replace(/\s+/gu, " ");
+    assert.ok(text.includes(locale === "en" ? "4 Freezing Traps" : "4 Trampas Congeladoras"));
+  }
+});

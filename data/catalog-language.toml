@@ -407,6 +407,7 @@ description = ["Begin with the NPC “Publisher” at amatsu (223, 236).", "Empi
 revision = 33177
 source = "Conhecendo a Morte"
 description = ["Help Aleuce in Prontera send a message to his beloved wife.", "Ayuda a Aleuce, en Prontera, a hacerle llegar un mensaje a su esposa."]
+title = ["Meet the Dead", "Reunión con los muertos"]
 
 ["2142"]
 revision = 44635
@@ -543,7 +544,7 @@ description = ["Track down a pickpocket who repeatedly changes position. The the
 ["2173"]
 revision = 27918
 source = "Explorando Juperos"
-title = ["Exploring Juperos", "Explorar Juperos"]
+title = ["Exploring Juperos", "Exploración de Juperos"]
 description = ["Speak to the professor in Juno to begin investigating the ruins of Juperos.", "Habla con la profesora de Juno para empezar a investigar las ruinas de Juperos."]
 
 ["2178"]
@@ -764,7 +765,7 @@ description = ["Speak to the children in Brasilis and investigate the ghost said
 ["2222"]
 revision = 41633
 source = "Doce de Guaraná"
-title = ["Guaraná Candy", "Caramelo de guaraná"]
+title = ["Guarana quest", "Misión de guaraná"]
 description = ["Begin with the NPC “Candy maker” at brasilis (187, 162).", "Empieza con el personaje «Fabricante de Dulces» en brasilis (187, 162)."]
 
 ["2223"]
@@ -856,7 +857,7 @@ description = ["Begin with the NPC “Inspector Doha” at mid_campin (168, 170)
 ["2246"]
 revision = 27999
 source = "Pedido de Frede"
-title = ["Frede’s Request", "La petición de Frede"]
+title = ["Request from Frede", "La solicitud de Frede"]
 description = ["Speak to Frede in El Dicastes and find out what happened to his friends.", "Habla con Frede en El Dicastes y averigua qué les sucedió a sus amigos."]
 
 ["2247"]
@@ -2441,3 +2442,28 @@ description = ["Explore the area where high-ranking Rgans live. The quest requir
 revision = 52101
 source = "Passe de Batalha 2"
 description = ["Claim the invitation from the News tab in RODEX to begin the second Battle Pass season.", "Recoge la invitación en la pestaña de noticias de RODEX para empezar la segunda temporada del Pase de Batalla."]
+
+["10407"]
+revision = 51648
+source = "Impulsão Alada"
+description = ["Rush to the target and spend your servant weapons to strike marked enemies and enemies near them. Each hit can inflict Darkness.", "Te desplazas hasta el objetivo y consumes tus espadas aladas para golpear a los enemigos marcados y a los que estén cerca de ellos. Cada golpe puede causar Oscuridad."]
+
+["10408"]
+revision = 51683
+source = "Demolição Alada"
+description = ["Consumes all servant weapons to strike marked enemies within 13x13 cells around you. The number of enemies hit determines how many weapons you recover.", "Consume todas tus espadas aladas para golpear a los enemigos marcados en las 13x13 celdas a tu alrededor. Recuperas tantas espadas como enemigos hayas alcanzado."]
+
+["10410"]
+revision = 46018
+source = "Defesa de Duas Mãos"
+description = ["Increases resistance to enemies of all sizes while wielding a two-handed sword, spear or axe. The bonus depends on enemy size and skill level.", "Aumenta tu resistencia a los enemigos cuando usas una espada, lanza o hacha de dos manos. La bonificación depende del tamaño del enemigo y del nivel de la habilidad."]
+
+["10411"]
+revision = 50834
+source = "Determinação"
+description = ["Boosts basic attack damage and physical damage against Demi-Human and Angel enemies. Attacking while Vigor is active drains your HP.", "Aumenta el daño de tus ataques básicos y el daño físico contra enemigos de las razas Humano y Ángel. Atacar mientras Determinación está activa consume tu HP."]
+
+["10412"]
+revision = 51459
+source = "Corte e Massacre"
+description = ["Strike twice with a two-handed weapon. A sword deals melee physical damage and a spear deals ranged physical damage to the target and nearby enemies.", "Asesta dos golpes al objetivo y a los enemigos cercanos. Con una espada de dos manos infliges daño físico cuerpo a cuerpo y con una lanza de dos manos, daño físico a distancia."]

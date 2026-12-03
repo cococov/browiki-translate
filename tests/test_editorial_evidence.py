@@ -21,6 +21,7 @@ class EditorialEvidenceTest(unittest.TestCase):
         self.baseline = SimpleNamespace(editions={})
         self.evidence = audit.ReviewEvidence()
         self.evidence.decisions = {}
+        self.evidence.context_decisions = {}
 
     def row(self, markup="<p>Texto portugués</p>", **changes):
         edition = self.edition | changes
@@ -56,6 +57,16 @@ class EditorialEvidenceTest(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, "Portuguese witness"):
                 self.row("<p>Outro texto</p>", automatic=True)
             self.assertEqual(self.row(sourceRevision=50042, automatic=True)["decisions"], "")
+
+    def test_context_decision_matches_the_field_at_its_original_location(self):
+        entry = dict(node="/html/body/p/i", field="tail", source="alvo", decision="corrected")
+        with patch.dict(self.evidence.context_decisions, {(128, 50041, "es"): [entry]}):
+            row = self.row("<p><i>um</i> alvo </p>", automatic=True)
+            self.assertEqual(row["context_decisions"], "corrected=1")
+            self.assertEqual(row["editorial_status"], "screened")
+            with self.assertRaisesRegex(ValueError, "witness"):
+                self.row("<p>alvo<i>um</i> monstro</p>", automatic=True)
+            self.assertEqual(self.row(sourceRevision=50042, automatic=True)["context_decisions"], "")
 
     def test_git_baseline_uses_the_pinned_revision_even_after_the_worktree_changes(self):
         with tempfile.TemporaryDirectory() as tmp:

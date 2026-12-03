@@ -209,7 +209,7 @@ test("combo, autocast and talent guides retain the terms and punctuation across 
   assert.match(es, />Autoconjuración de efecto</);
   assert.equal(getTitle(getEntry(10275)!, "en"), "Talents");
   assert.doesNotMatch(body(10275, "en"), /T\.CR[IÍ]T/);
-  assert.match(body(10275, "es"), /10 de T\.CRIT/);
+  assert.match(body(10275, "es"), /10 de T\.CRÍT/);
   assert.match(body(88, "en"), /Talita<br>/);
 });
 

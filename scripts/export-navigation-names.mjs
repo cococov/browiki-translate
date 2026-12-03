@@ -24,6 +24,8 @@ function remember(path, bytes) {
 
 const maps = {};
 const quests = {};
+const npcJournalNames = {};
+const decisions = JSON.parse(await readFile(new URL("../data/game-term-decisions.json", import.meta.url), "utf8"));
 for (const [locale, suffix] of Object.entries({ en: "enUS", es: "esES", pt: "ptBR" })) {
   const folder = { en: "english/", es: "spanish/", pt: "" }[locale];
   const questPath = "System/" + folder + "OngoingQuestInfoList_True.lub";
@@ -31,6 +33,16 @@ for (const [locale, suffix] of Object.entries({ en: "enUS", es: "esES", pt: "ptB
   for (const [id, row] of questTable) {
     const name = clientText(row.get("Title")).trim();
     if (validClientName(name)) (quests[id] ??= {})[locale] = name;
+  }
+  if (locale === "es") {
+    for (const [id, conflict] of Object.entries(decisions.npcNavigationConflicts)) {
+      if (!conflict.quest) continue;
+      const field = questTable.get(conflict.quest)?.get(conflict.field);
+      const parts = field instanceof Map ? [...field.values()] : [field];
+      const witnessed = parts.some(part => part && clientText(part).normalize("NFC").includes(conflict.esActor));
+      if (!witnessed) throw new Error(`Missing Spanish journal name for NPC ${id} in quest ${conflict.quest}`);
+      npcJournalNames[id] = { name: conflict.esActor, quest: conflict.quest, field: conflict.field };
+    }
   }
   const path = "System/mapInfo_" + suffix + ".lub";
   const bytes = remember(path, await readFile(resolve(values.client, path)));
@@ -43,7 +55,6 @@ for (const [locale, suffix] of Object.entries({ en: "enUS", es: "esES", pt: "ptB
 const npcs = {};
 const dialogue = {};
 const interfaceMessages = {};
-const decisions = JSON.parse(await readFile(new URL("../data/game-term-decisions.json", import.meta.url), "utf8"));
 const clanKeys = new Set(Object.keys(decisions.clanDialogue));
 const dialogueKeys = new Set([...clanKeys, ...Object.values(decisions.monsterDialogue).map(row => row.key)]);
 let jobs;
@@ -129,4 +140,4 @@ try {
   closeGrf(grf);
 }
 if (!Object.keys(npcs).length) throw new Error("No NPC names joined to the translation tables");
-await writeFile(values.output, JSON.stringify({ hashes, unreadableLocaleFiles, maps, npcs, quests, jobs, dialogue, interfaceMessages }) + "\n");
+await writeFile(values.output, JSON.stringify({ hashes, unreadableLocaleFiles, maps, npcs, quests, jobs, dialogue, interfaceMessages, npcJournalNames }) + "\n");

@@ -69,6 +69,12 @@
       "version": "navigation",
       "file": "data/msgstringtable_ml.csv",
       "location": "LATAM data.grf multilingual interface messages, keyed by MSI identifier. Names come from the window title; clientAliases identify variants from the error message and menu icon."
+    },
+    "client-quest-log": {
+      "status": "verified",
+      "version": "navigation",
+      "file": "System/spanish/OngoingQuestInfoList_True.lub",
+      "location": "Spanish quest journal, identified by quest ID and field."
     }
   },
   "maps": {
@@ -1503,6 +1509,608 @@
       "spelling": {
         "pt": "CRÍT"
       }
+    }
+  },
+  "npcNavigationConflicts": {
+    "14128": {
+      "at": [
+        "dic_in01",
+        294,
+        276
+      ],
+      "pt": "Ajudante Secreto",
+      "esNavigation": "Jarute HesLanta",
+      "esActor": "Cheshire",
+      "quest": 17580,
+      "field": "Summary"
+    },
+    "14190": {
+      "at": [
+        "dicastes01",
+        117,
+        262
+      ],
+      "pt": "Frede",
+      "esNavigation": "Brian",
+      "esActor": "Frede",
+      "quest": 11172,
+      "field": "Summary"
+    },
+    "14194": {
+      "at": [
+        "dic_dun01",
+        205,
+        43
+      ],
+      "pt": "Brian",
+      "esNavigation": "John",
+      "esActor": "Brian",
+      "quest": 11172,
+      "field": "Summary"
+    },
+    "14195": {
+      "at": [
+        "dic_dun01",
+        235,
+        243
+      ],
+      "pt": "John",
+      "esNavigation": "Tyler",
+      "esActor": "John",
+      "quest": 11172,
+      "field": "Summary"
+    },
+    "14196": {
+      "at": [
+        "dic_dun01",
+        153,
+        107
+      ],
+      "pt": "Tyler",
+      "esNavigation": "Rosa",
+      "esActor": "Tyler",
+      "quest": 11172,
+      "field": "Summary"
+    },
+    "14197": {
+      "at": [
+        "dic_dun02",
+        111,
+        127
+      ],
+      "pt": "Rose",
+      "esNavigation": "Bain",
+      "esActor": "Rose",
+      "quest": 11172,
+      "field": "Summary"
+    },
+    "14198": {
+      "at": [
+        "dic_dun01",
+        64,
+        107
+      ],
+      "pt": "Bain",
+      "esNavigation": "Lash",
+      "esActor": "Bain",
+      "quest": 11172,
+      "field": "Summary"
+    },
+    "14199": {
+      "at": [
+        "dic_dun01",
+        58,
+        225
+      ],
+      "pt": "Lash",
+      "esNavigation": "Bouy",
+      "esActor": "Lash",
+      "quest": 11172,
+      "field": "Summary"
+    },
+    "14200": {
+      "at": [
+        "dic_in01",
+        349,
+        129
+      ],
+      "pt": "Bouy",
+      "esNavigation": "Agente Pata de Gato",
+      "esActor": "Bouy",
+      "quest": 11173,
+      "field": "Summary"
+    },
+    "14201": {
+      "at": [
+        "moc_para01",
+        44,
+        19
+      ],
+      "pt": "Agente Pata de Gato",
+      "esNavigation": "Gato"
+    },
+    "14204": {
+      "at": [
+        "moc_fild20",
+        368,
+        197
+      ],
+      "pt": "Gato",
+      "esNavigation": "Justiciero Sucio"
+    },
+    "14206": {
+      "at": [
+        "moc_fild22b",
+        182,
+        179
+      ],
+      "pt": "Agente Pata de Gato",
+      "esNavigation": "Gato"
+    },
+    "14210": {
+      "at": [
+        "dic_dun01",
+        266,
+        113
+      ],
+      "pt": "Sapha Curioso",
+      "esNavigation": "Entrada a la Mazmorra Scaraba"
+    },
+    "14212": {
+      "at": [
+        "mid_camp",
+        148,
+        222
+      ],
+      "pt": "Theore",
+      "esNavigation": "Arbusto",
+      "esActor": "Theore",
+      "quest": 11182,
+      "field": "Title"
+    },
+    "14216": {
+      "at": [
+        "spl_fild02",
+        103,
+        344
+      ],
+      "pt": "Fada",
+      "esNavigation": "Temporizador de arbusto 1"
+    },
+    "14217": {
+      "at": [
+        "spl_fild02",
+        103,
+        344
+      ],
+      "pt": "Fada",
+      "esNavigation": "Temporizador de arbusto 1"
+    },
+    "14218": {
+      "at": [
+        "spl_fild02",
+        103,
+        344
+      ],
+      "pt": "Fada",
+      "esNavigation": "Temporizador de arbusto 1"
+    },
+    "14219": {
+      "at": [
+        "spl_fild02",
+        261,
+        323
+      ],
+      "pt": "Fada",
+      "esNavigation": "Temporizador de arbusto 1"
+    },
+    "14220": {
+      "at": [
+        "spl_fild02",
+        261,
+        323
+      ],
+      "pt": "Fada",
+      "esNavigation": "Temporizador de arbusto 1"
+    },
+    "14221": {
+      "at": [
+        "spl_fild02",
+        261,
+        323
+      ],
+      "pt": "Fada",
+      "esNavigation": "Temporizador de arbusto 1"
+    },
+    "14222": {
+      "at": [
+        "spl_fild02",
+        137,
+        305
+      ],
+      "pt": "Fada",
+      "esNavigation": "Temporizador de arbusto 1"
+    },
+    "14223": {
+      "at": [
+        "spl_fild02",
+        137,
+        305
+      ],
+      "pt": "Fada",
+      "esNavigation": "Temporizador de arbusto 1"
+    },
+    "14224": {
+      "at": [
+        "spl_fild02",
+        137,
+        305
+      ],
+      "pt": "Fada",
+      "esNavigation": "Temporizador de arbusto 1"
+    },
+    "14228": {
+      "at": [
+        "spl_fild02",
+        186,
+        260
+      ],
+      "pt": "Fada",
+      "esNavigation": "Temporizador de arbusto 1"
+    },
+    "14229": {
+      "at": [
+        "spl_fild02",
+        186,
+        260
+      ],
+      "pt": "Fada",
+      "esNavigation": "Temporizador de arbusto 1"
+    },
+    "14230": {
+      "at": [
+        "spl_fild02",
+        186,
+        260
+      ],
+      "pt": "Fada",
+      "esNavigation": "Temporizador de arbusto 1"
+    },
+    "14232": {
+      "at": [
+        "splendide",
+        119,
+        138
+      ],
+      "pt": "Kusmi",
+      "esNavigation": "Theodore",
+      "esActor": "Kusmi",
+      "quest": 11188,
+      "field": "Summary"
+    },
+    "14233": {
+      "at": [
+        "splendide",
+        304,
+        295
+      ],
+      "pt": "Theodore",
+      "esNavigation": "Pauchon",
+      "esActor": "Theodore",
+      "quest": 11194,
+      "field": "Summary"
+    },
+    "14234": {
+      "at": [
+        "splendide",
+        168,
+        301
+      ],
+      "pt": "Pauchon",
+      "esNavigation": "Soldado Laphine",
+      "esActor": "Pauchon",
+      "quest": 11200,
+      "field": "Summary"
+    },
+    "14235": {
+      "at": [
+        "splendide",
+        262,
+        376
+      ],
+      "pt": "Soldado Laphine",
+      "esNavigation": "Admin. del depósito"
+    },
+    "14236": {
+      "at": [
+        "mora",
+        185,
+        163
+      ],
+      "pt": "Gerente de Armazém",
+      "esNavigation": "Rondo"
+    },
+    "14237": {
+      "at": [
+        "mora",
+        35,
+        119
+      ],
+      "pt": "Rondo",
+      "esNavigation": "Lilitia",
+      "esActor": "Rondo",
+      "quest": 11192,
+      "field": "Summary"
+    },
+    "14238": {
+      "at": [
+        "mora",
+        98,
+        66
+      ],
+      "pt": "Lilitia",
+      "esNavigation": "Zumbido",
+      "esActor": "Lilitia",
+      "quest": 11198,
+      "field": "Summary"
+    },
+    "14239": {
+      "at": [
+        "mora",
+        139,
+        102
+      ],
+      "pt": "Humming",
+      "esNavigation": "Jones",
+      "esActor": "Humming",
+      "quest": 11204,
+      "field": "Summary"
+    },
+    "14240": {
+      "at": [
+        "mora",
+        55,
+        124
+      ],
+      "pt": "Jones",
+      "esNavigation": "Daphrer",
+      "esActor": "Jones",
+      "quest": 11206,
+      "field": "Summary"
+    },
+    "14241": {
+      "at": [
+        "splendide",
+        121,
+        260
+      ],
+      "pt": "Daphrer",
+      "esNavigation": "Guía teórica",
+      "esActor": "Daphrer",
+      "quest": 11208,
+      "field": "Summary"
+    },
+    "14243": {
+      "at": [
+        "bif_fild01",
+        335,
+        168
+      ],
+      "pt": "Cheshire",
+      "esNavigation": "Cajas de Mercancías Apiladas",
+      "esActor": "Cheshire",
+      "quest": 7207,
+      "field": "Title"
+    },
+    "14244": {
+      "at": [
+        "dicastes02",
+        103,
+        190
+      ],
+      "pt": "Cheshire",
+      "esNavigation": "Cajas de Mercancías Apiladas",
+      "esActor": "Cheshire",
+      "quest": 7200,
+      "field": "Summary"
+    },
+    "14245": {
+      "at": [
+        "mora",
+        133,
+        80
+      ],
+      "pt": "Elephantine",
+      "esNavigation": "Hotcha"
+    },
+    "14246": {
+      "at": [
+        "mora",
+        115,
+        98
+      ],
+      "pt": "Hotcha",
+      "esNavigation": "Bow-wow"
+    },
+    "14247": {
+      "at": [
+        "mora",
+        119,
+        103
+      ],
+      "pt": "Bow-wow",
+      "esNavigation": "Distribuidor General Good"
+    },
+    "14248": {
+      "at": [
+        "mora",
+        119,
+        118
+      ],
+      "pt": "Mercador de Produtos Gerais",
+      "esNavigation": "Woof-grrr"
+    },
+    "14249": {
+      "at": [
+        "mora",
+        124,
+        108
+      ],
+      "pt": "Woof-grrr",
+      "esNavigation": "Comerciante de mercancías"
+    },
+    "14250": {
+      "at": [
+        "mora",
+        127,
+        112
+      ],
+      "pt": "Negociante Mercadora",
+      "esNavigation": "Guía del Alma"
+    },
+    "14251": {
+      "at": [
+        "mora",
+        170,
+        101
+      ],
+      "pt": "Guia da Alma",
+      "esNavigation": "Inicialización Mora Sanjo"
+    },
+    "14256": {
+      "at": [
+        "mora",
+        116,
+        165
+      ],
+      "pt": "Chefão dos Cavaleiros",
+      "esNavigation": "Regente de los Caballeros"
+    },
+    "14257": {
+      "at": [
+        "mora",
+        114,
+        163
+      ],
+      "pt": "Regente dos Cavaleiros",
+      "esNavigation": "Líder de Caballeros"
+    },
+    "14280": {
+      "at": [
+        "mora",
+        31,
+        138
+      ],
+      "pt": "Pesquisador de Mora",
+      "esNavigation": "Sombra negra"
+    },
+    "14290": {
+      "at": [
+        "mora",
+        140,
+        186
+      ],
+      "pt": "Rafflesia Filósofo",
+      "esNavigation": "Viajero Enojado"
+    },
+    "14303": {
+      "at": [
+        "mora",
+        117,
+        66
+      ],
+      "pt": "Euridi",
+      "esNavigation": "Amiga de Euridi",
+      "esActor": "Euridi",
+      "quest": 1110,
+      "field": "Summary"
+    },
+    "14304": {
+      "at": [
+        "mora",
+        115,
+        68
+      ],
+      "pt": "Amiga de Euridi",
+      "esNavigation": "Pitt",
+      "esActor": "amiga de Euridi",
+      "quest": 1117,
+      "field": "Summary"
+    },
+    "14305": {
+      "at": [
+        "mora",
+        65,
+        145
+      ],
+      "pt": "Pitt",
+      "esNavigation": "Lope",
+      "esActor": "Pitt",
+      "quest": 1111,
+      "field": "Description"
+    },
+    "14307": {
+      "at": [
+        "mora",
+        105,
+        176
+      ],
+      "pt": "Mestre Alfaiate",
+      "esNavigation": "Artesano de Colgantes"
+    },
+    "14308": {
+      "at": [
+        "mora",
+        123,
+        177
+      ],
+      "pt": "Joalheiro",
+      "esNavigation": "Bulberry Westhood"
+    },
+    "14309": {
+      "at": [
+        "mora",
+        134,
+        166
+      ],
+      "pt": "Bulberry Westhood",
+      "esNavigation": "Residente de Mora"
+    },
+    "14319": {
+      "at": [
+        "mora",
+        43,
+        127
+      ],
+      "pt": "Gerente da Estalagem",
+      "esNavigation": "Cajón"
+    },
+    "14321": {
+      "at": [
+        "mora",
+        106,
+        117
+      ],
+      "pt": "Fabricante de Aljava",
+      "esNavigation": "Soldado Laphine"
+    },
+    "14322": {
+      "at": [
+        "bif_fild01",
+        158,
+        340
+      ],
+      "pt": "Soldado Laphine",
+      "esNavigation": "Túnel de troncos"
+    },
+    "14324": {
+      "at": [
+        "mora",
+        48,
+        152
+      ],
+      "pt": "Jovem Desconfiado",
+      "esNavigation": "Administrador de la Nube Forestal"
     }
   }
 }

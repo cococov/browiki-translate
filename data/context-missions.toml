@@ -1,0 +1,645 @@
+# Correcciones cotejadas por bloque de texto, con la revisión portuguesa que las documenta.
+
+# bROWiki oldid=44728
+[65]
+"Um personagem possui dois tipos de níveis: nível de base e nível de classe." = ["Your character has a Base Level and a Job Level.", "Tu personaje tiene dos niveles, el nivel base y el nivel de clase."]
+", quem deve usar Equipamentos e Consumíveis de bônus de EXP é você e não o outro personagem que está matando os monstros." = [", equip EXP gear and use EXP consumables on the character receiving the bonus, even if another party member kills the monsters.", ", usa el equipo y los consumibles de bonificación de EXP en el personaje que recibirá el bono, aunque sea otro integrante del grupo quien derrote a los monstruos."]
+": Divisão de EXP por personagem que recebeu dano ou atingiu o monstro." = [" equals the share of EXP for each character who took damage from the monster or hit it.", " equivale a la proporción de EXP por cada personaje que recibió daño del monstruo o lo golpeó."]
+"Em casos onde você está apenas recebendo do" = ["If you belong to a", "Si estás en un"]
+"EXP sem atacar" = ["and receive EXP without attacking", "y recibes EXP sin atacar a los"]
+"grupo" = ["party", "grupo"]
+"monstros" = ["monsters", "monstruos"]
+
+# bROWiki oldid=52055
+[126]
+"Assim nasceu Einbech, a cidade que toma conta de extrair todos os minerais necessários para a fabricação das novas tecnologias, como aeroplanos, elevadores e trens." = ["That was the beginning of Einbech, the mining town that supplies the minerals needed to build airships, elevators and trains.", "Así nació Einbech, la ciudad minera que extrae los minerales necesarios para construir aeronaves, ascensores y trenes."]
+"Dano mágico contra Normais +3 ~ 20%." = ["Magic damage against normal monsters +3% to +20%.", "Daño mágico contra monstruos normales del +3 % al +20 %."]
+
+# bROWiki oldid=50041
+[128]
+"Esse ambiente tornou a cidade propícia a ser um ponto de refúgio, de bandidos à sobreviventes, o fato é que nenhum habitante pergunta sobre a vida de outro morador." = ["Hugel became a refuge for everyone from outlaws to survivors. Its residents know better than to ask about their neighbors’ pasts.", "Hugel se convirtió en refugio de bandidos y sobrevivientes por igual. Sus habitantes evitan hacer preguntas sobre el pasado de sus vecinos."]
+
+# bROWiki oldid=42675
+[139]
+"Construída ao redor do gigantesco Freixo do Mundo - Yggdrasil - Eclage serve como contraponto da capital dos Manuks," = ["Built around Yggdrasil, the great World Tree, Eclage is the counterpart to the Manuk capital,", "Eclage se alza alrededor de Yggdrasil, el gran fresno del mundo, y es la contraparte de la capital de los manuks,"]
+", onde reside o polêmico ministro Ahat." = [", home to the controversial minister Ahat.", ", donde reside el polémico ministro Ahat."]
+
+# bROWiki oldid=51158
+[150]
+"O último funcionário a deixar a fábrica acabou sendo um artesão que havia criado quase mil bonecas." = ["The last worker to leave the factory was a craftsman who had made nearly a thousand dolls.", "El último empleado en salir de la fábrica fue un artesano que había creado casi mil muñecas."]
+
+# bROWiki oldid=50013
+[151]
+": felinos humanoides cheios de ganância e fome de peixe!" = [", catlike humanoids with a greedy streak and an appetite for fish!", ", humanoides felinos con debilidad por las riquezas y el pescado."]
+
+# bROWiki oldid=46419
+[316]
+"Personagens e monstros" = ["Characters and monsters", "Personajes y monstruos"]
+"Noviços e Superaprendizes" = ["Acolytes and Super Novices", "Acólitos y Superprincipiantes"]
+"Cura" = ["Removes", "Elimina"]
+"Silêncio" = ["Silence", "Silencio"]
+"do alvo." = ["from the target according to bROWiki. The LATAM skill description lists only Silence, Chaos and Blind.", "del objetivo según bROWiki. La descripción del cliente LATAM solo menciona Silencio, Caos y Ceguera."]
+"Caos" = ["Chaos", "Caos"]
+"Cegueira" = ["Blind", "Ceguera"]
+
+# bROWiki oldid=46569
+[523]
+"Desperta o espírito da ventania, Vayu." = ["Summons Vayu, the wind spirit.", "Despierta a Vayu, el espíritu del viento."]
+
+# bROWiki oldid=46762
+[548]
+"Item" = ["Item", "Objeto"]
+"Permite forjar 1" = ["Gives you a chance to forge 1", "Te da la posibilidad de forjar 1"]
+"a partir de alguns materiais com chances de sucesso." = ["from the materials listed above.", "con los materiales indicados."]
+
+# bROWiki oldid=46764
+[549]
+"Item" = ["Item", "Objeto"]
+"Permite forjar 1" = ["Lets you forge 1", "Permite forjar 1"]
+"a partir de 1" = ["from 1", "con 1"]
+"com chances de sucesso." = ["at the rates shown below.", "con las probabilidades que indica la tabla."]
+
+# bROWiki oldid=46831
+[620]
+"INT + (DES ÷ 2) + SOR + Nv. de classe + Número aleatório entre 30 e 150 + (Nv. de base − 100) + (Nv. de Pesquisa de Poções × 5) + (Nv. de Proteção Química Total × Número aleatório entre 4 a 10)" = ["INT + (DEX ÷ 2) + LUK + Job Level + random number from 30 to 150 + (Base Level − 100) + (Potion Research level × 5) + (Full Chemical Protection level × random number from 4 to 10)", "INT + (DES ÷ 2) + SUE + nivel de clase + número aleatorio de 30 a 150 + (nivel base − 100) + (nivel de Aprendizaje de Pociones × 5) + (nivel de Protección Química Total × número aleatorio de 4 a 10)"]
+
+# bROWiki oldid=51977
+[652]
+"e evoluções ao seu lado, não consome" = ["or a member of an advanced Acolyte class stands next to you, the skill does not consume a", "o un personaje de una de sus clases avanzadas está a tu lado, la habilidad no consume una"]
+", mas os dois dividirão o consumo de" = [", and the two of you share the cost in", ", y ambos se reparten el costo de"]
+"Se houver um" = ["If an", "Si un"]
+
+# bROWiki oldid=47073
+[673]
+"Encanto de Visual" = ["Costume enchantment", "Encantamiento de disfraces"]
+
+# bROWiki oldid=46573
+[860]
+"Cura um alvo afetado por" = ["Cures the target of", "Elimina del objetivo el estado"]
+"Nota" = ["Note", "Nota"]
+
+# bROWiki oldid=46733
+[887]
+"Lucro" = ["Selling price increase", "Aumento del precio de venta"]
+
+# bROWiki oldid=46460
+[890]
+"Item" = ["Item", "Objeto"]
+"Holy Water" = ["Holy Water", "Agua Bendita"]
+"Cria" = ["Creates", "Crea"]
+"a partir de uma" = ["from an", "con una"]
+"É necessário estar pisando na água do mapa, do" = ["Stand in water on the map or in the area of", "Debes estar sobre el agua del mapa o en el área de"]
+"ou da" = ["or", "o de"]
+
+# bROWiki oldid=49876
+[922]
+"Aumenta a" = ["Increases", "Aumenta la"]
+", o" = [", maximum", ", el máximo de"]
+"máximo e a regeneração natural de" = ["and natural", "y la regeneración natural de"]
+"do" = ["regeneration for your", "de tu"]
+"homunculus" = ["homunculus", "homúnculo"]
+"Regen." = ["Regeneration", "Regeneración"]
+
+# bROWiki oldid=49878
+[925]
+"Bicadas" = ["Pecks", "Picotazos"]
+
+# bROWiki oldid=49884
+[930]
+"homunculus" = ["homunculus", "homúnculo"]
+"Regen." = ["Regeneration", "Regeneración"]
+"Aumenta a efetividade de cura de" = ["Improves the healing from", "Mejora la curación de"]
+", o" = [", maximum", ", el máximo de"]
+"máximo e a regeneração natural de" = ["and natural", "y la regeneración natural de"]
+"do" = ["regeneration for your", "de tu"]
+"Efetividade" = ["Healing effectiveness", "Eficacia de curación"]
+
+# bROWiki oldid=49889
+[936]
+"homunculus" = ["homunculus", "homúnculo"]
+"Melhora as chances de sucesso de" = ["Improves the success rate of", "Mejora la probabilidad de éxito de"]
+"do mestre." = ["for the homunculus’s master.", "para el dueño del homúnculo."]
+"Aumenta a" = ["Increases", "Aumenta la"]
+"e a" = ["and", "y la"]
+"do" = ["of your", "de tu"]
+
+# bROWiki oldid=42187
+[1745]
+"Se ponto forte é poder se mais livre quanto a escolha de atributos, sendo a" = ["This build gives you more freedom to choose your stats.", "Esta variante te da más libertad para elegir tus atributos."]
+"o único incontestável e a" = ["is essential, and", "es imprescindible. También se recomienda"]
+"vitalidade" = ["Vitality", "Vitalidad"]
+"força" = ["Strength", "Fuerza"]
+"que é recomendada por diversos motivos." = ["is recommended for several reasons.", "por varios motivos."]
+
+# bROWiki oldid=42234
+[1751]
+"Elevando a vadiagem para um nível mais alto, os Arruaceiros têm orgulho em serem mestres na arte de pichação de paredes." = ["Rogues take pride in taking mischief to a new level with their mastery of graffiti.", "Los Pícaros llevan sus travesuras aún más lejos con el grafiti, un arte que se enorgullecen de dominar."]
+
+# bROWiki oldid=36366
+[1753]
+"Capazes de sacrificar o corpo em nome de seus aliados, Paladinos possuem uma fé esmagadora, sendo ecoada aos seus companheiros de batalha, funcionando como um cântico." = ["Paladins are willing to sacrifice themselves for their allies. Their faith inspires their comrades in battle like a hymn.", "Los Paladines están dispuestos a sacrificarse por sus aliados. Su fe inspira a sus compañeros de batalla como un cántico."]
+
+# bROWiki oldid=42276
+[1758]
+"com uma evolução rápida, carregue Peixes Frescos e Poções de velocidade de ataque." = ["and levels quickly. Bring Fresh Fish and potions that increase attack speed.", "y sube de nivel rápidamente. Lleva Pescado Fresco y pociones que aumenten la velocidad de ataque."]
+"Essa" = ["This", "Esta"]
+"build" = ["build", "configuración"]
+"se torna uma matadora em" = ["excels in", "destaca en"]
+
+# bROWiki oldid=27759
+[2125]
+"Para iniciar a quest, os seguintes requisitos devem estar corretamente preenchidos:" = ["Meet the following requirements to start the quest.", "Para empezar la misión, reúne los siguientes requisitos."]
+", conseguidos através dos baús de tesouro de todos os castelos." = [", found in treasure chests in all castles.", ", que se obtiene de los cofres del tesoro de todos los castillos."]
+"Os materiais em" = ["The materials in", "Los materiales en"]
+"itálico" = ["italics", "cursiva"]
+"são derrubados pela" = ["come from a", "se encuentran en la"]
+
+# bROWiki oldid=40611
+[2171]
+"Se conseguir sair, estará em um novo cômodo. Caso contrário, refaça a sequência." = ["If you get out, you will find yourself in another room. Otherwise, repeat the sequence.", "Si consigues salir, llegarás a otra sala. Si sigues en la misma, repite la secuencia."]
+
+# bROWiki oldid=47714
+[2227]
+"Volte ao Agente da Pata de Gato. Agora já é possível salvar o Ponto de Retorno, mas é opcional." = ["Return to the Cat Hand agent. You can now set your respawn point here if you wish.", "Vuelve con el agente de la Pata de Gato. Si quieres, ahora puedes fijar aquí tu punto de retorno."]
+
+# bROWiki oldid=41360
+[2253]
+"Aguarde 23 horas e retorne ao Pesquisador, seu objetivo é coletar 10" = ["Wait 23 hours, then return to the researcher. Your next task is to collect 10", "Espera 23 horas y vuelve con el investigador. Tu siguiente tarea es reunir 10"]
+
+# bROWiki oldid=47344
+[2254]
+"dará um nome aleatório para você localizar no" = ["chooses a name at random. Look for that person’s remains in", "elige un nombre al azar. Busca los restos de esa persona en"]
+"A" = ["The", "La"]
+"NPC" = ["NPC", "NPC"]
+
+# bROWiki oldid=39008
+[2257]
+"Repita esse procedimento até conseguir uma boa quantidade de Baldes vazios." = ["Repeat these steps until you have collected plenty of empty buckets.", "Repite estos pasos hasta reunir suficientes baldes vacíos."]
+"Os baldes cheios possuem 300 de peso, mas esse procedimento evita você fazer longas viagens entre vários lugares." = ["Each full bucket weighs 300. This method saves you several long trips between locations.", "Cada balde lleno pesa 300. Con este método te ahorras varios viajes largos de un lugar a otro."]
+
+# bROWiki oldid=40639
+[2306]
+"Esta instância é divida em 4 fases. Confira o Mapa-Chave ao lado para detalhes." = ["The instance has four stages. See the map beside the instructions for details.", "La instancia tiene cuatro etapas. Consulta el mapa junto a las instrucciones para ver los detalles."]
+"A duração do disfarce é de 3 minutos, mas você pode clicar nas Caixas de Uniformes espalhadas na fase para reiniciar a contagem desse tempo." = ["The disguise lasts three minutes. Click any of the uniform boxes in the area to restart the timer.", "El disfraz dura tres minutos. Haz clic en una de las cajas de uniformes repartidas por la zona para reiniciar el contador."]
+
+# bROWiki oldid=49957
+[2323]
+"Agora você poderá salvar 2 pontos de" = ["You can now use", "Ahora puedes usar"]
+"Portal" = ["Warp Portal", "Portal"]
+"a mais." = ["with two more saved destinations.", "con dos destinos guardados adicionales."]
+
+# bROWiki oldid=38865
+[2325]
+"A sala dele está localizada no portal à esquerda da escadaria da guilda." = ["Use the portal to the left of the guild staircase to reach his room.", "Para llegar a su sala, entra al portal que queda a la izquierda de la escalera del gremio."]
+
+# bROWiki oldid=49775
+[2326]
+"Responda corretamente as 8 perguntas do Cavaleiro Honroso." = ["Correctly answer all eight questions from Sir Siracuse.", "Responde correctamente las ocho preguntas del Señor Siracusa."]
+
+# bROWiki oldid=40763
+[2327]
+"1. Qual é o atributo mais eficiente para atacar um Morto-vivo?" = ["1. Which element is most effective against an Undead target?", "1. ¿Qué elemento es más eficaz contra un objetivo de elemento muerto viviente?"]
+"6. Qual escudo reduz o dano causado pelos Demônios?" = ["6. Which shield reduces damage from Demon monsters?", "6. ¿Qué escudo reduce el daño que infligen los monstruos de raza demonio?"]
+
+# bROWiki oldid=34344
+[2332]
+"6. Qual a qualidade que apenas as Odaliscas têm e ninguém mais?" = ["6. What quality is unique to Dancers?", "6. ¿Qué cualidad es exclusiva de las Bailarinas?"]
+"8. Qual destes itens uma Odalisca não pode usar?" = ["8. Which of these items cannot be used by a Dancer?", "8. ¿Cuál de estos objetos no puede usar una Bailarina?"]
+
+# bROWiki oldid=49105
+[2333]
+"6. Responda o questionário da Mestre Ferreira" = ["6. Take the quiz from the Blacksmith Guildsman", "6. Responde el cuestionario de la Herrera gremial"]
+"É necessário acertar 4 perguntas para passar no teste." = ["Answer four questions correctly to pass the test.", "Debes acertar cuatro preguntas para aprobar el examen."]
+"5. Retorne ao Mestre da Guilda." = ["5. Return to the guild master.", "5. Vuelve con el maestro del gremio."]
+
+# bROWiki oldid=34377
+[2335]
+"Com uma Adaga de Fogo, que monstro recebe dano extra?." = ["Which monster takes extra damage from a fire dagger?", "¿Qué monstruo recibe daño adicional de una daga de fuego?"]
+"Todos estes monstros são do mesmo elemento, exceto um. Qual?" = ["Which of these monsters has a different element from the rest?", "¿Cuál de estos monstruos tiene un elemento distinto al de los demás?"]
+
+# bROWiki oldid=49174
+[2350]
+"Sugere-se que você vá com equipamentos para aumentar esses valores." = ["Bring equipment that raises these stats.", "Lleva equipo que aumente estos atributos."]
+
+# bROWiki oldid=50765
+[2352]
+"O local estará marcado em seu mini-mapa. Utilize um santuário ou Magnus Exorcismus um pouco antes de chegar, então com o alt mande o assistente para dentro da sua magia enquanto lura o Pesadelo da Valquíria é uma boa tática." = ["The spot is marked on your minimap. Before you reach it, cast Sanctuary or Magnus Exorcismus. Use Alt to send your mercenary into the spell while you lure Pesadelo da Valquíria toward it.", "El lugar aparece marcado en el minimapa. Antes de llegar, lanza Santuario o Magnus Exorcismus. Usa Alt para enviar a tu mercenario al área del hechizo mientras atraes hacia ella a Pesadelo da Valquíria."]
+
+# bROWiki oldid=44057
+[3017]
+"Itens relacionados:" = ["Related items:", "Objetos relacionados:"]
+"habilidade" = ["skill", "habilidad"]
+"Itens" = ["Items", "Los objetos"]
+"específica são afetados." = ["in particular are affected.", "en particular también se ven afectados."]
+
+# bROWiki oldid=38535
+[3019]
+"Consumíveis relacionados:" = ["Related consumables:", "Consumibles relacionados:"]
+
+# bROWiki oldid=42357
+[3024]
+"A duração do" = ["The", "El estado"]
+"é de 18 segundos." = ["effect lasts 18 seconds.", "dura 18 segundos."]
+
+# bROWiki oldid=42319
+[3027]
+"Versões sombrias" = ["Dark variants", "Versiones oscuras"]
+
+# bROWiki oldid=21172
+[3032]
+"Restaura 100% de" = ["Restores 100% of the target’s", "Restaura por completo los"]
+
+# bROWiki oldid=42371
+[3038]
+"Consumíveis relacionados:" = ["Related consumables:", "Consumibles relacionados:"]
+"Não afeta efeitos recuperam" = ["It does not affect skills or items that restore", "No afecta a las habilidades ni a los objetos que restauran"]
+"em % como" = ["as a percentage, such as", "porcentualmente, como"]
+
+# bROWiki oldid=42358
+[3057]
+"Drenado" = ["HP drained", "HP drenados"]
+"Regenerado" = ["HP recovered", "HP recuperados"]
+"A chance de" = ["The chance of", "La probabilidad de sufrir"]
+
+# bROWiki oldid=47818
+[3058]
+"por Onda" = ["per wave", "por onda"]
+
+# bROWiki oldid=38552
+[3075]
+"Consumíveis relacionados:" = ["Related consumables:", "Consumibles relacionados:"]
+"ALL_REVERSEORCISH (294)" = ["SA_REVERSEORCISH (294)", "SA_REVERSEORCISH (294)"]
+"Altera a cabeça do personagem na de um Orc por 30 segundos." = ["Makes the character’s head look like an Orc’s. The Portuguese revision gives a duration of 30 seconds in the description and 60 seconds in the table.", "Da a la cabeza del personaje la apariencia de un orco. La revisión portuguesa indica 30 segundos en la descripción y 60 en la tabla."]
+"A cor de pele da cabeça de Orc é definida pela cor do cabelo. Penteados Padrão (quando você não altera a cor de cabelo) exibirão a cabeça de orc na cor verde." = ["The character’s hair color determines the color of the Orc head. Characters with their original hair color get a green Orc head.", "El color del cabello determina el color de la cabeza de orco. Si conservas el color de cabello original, la cabeza de orco será verde."]
+"Enquanto estiver ativa, nada acontece no personagem." = ["The change is purely cosmetic.", "El cambio solo afecta la apariencia."]
+"Pode ser removido por" = ["Remove the effect with", "Puedes eliminar el efecto con"]
+", pela" = [", with", ", con"]
+"ou ao desconectar-se do jogo." = ["or by logging out.", "o al cerrar sesión."]
+"Pode ser adquirida pela habilidade" = ["The effect can be obtained through", "Puedes obtener el efecto mediante"]
+
+# bROWiki oldid=38859
+[4879]
+"Para acessar a Fazenda de Cogumelos, fale com Ted Ado" = ["To enter the mushroom farm, speak to Bored Mash", "Para entrar a la granja de hongos, habla con Ted Ado"]
+
+# bROWiki oldid=46592
+[6200]
+"Remove uma" = ["Removes a", "Elimina una"]
+"toxina" = ["toxin", "toxina"]
+"atuante no alvo." = ["affecting the target.", "que afecta al objetivo."]
+"Personagens e monstros" = ["Characters and monsters", "Personajes y monstruos"]
+"Item" = ["Item", "Objeto"]
+
+# bROWiki oldid=40634
+[6361]
+", aceite a missão da Historiadora Shepit" = [", accept the quest from Historian Shep", ", acepta la misión del Historiador Shep"]
+"No" = ["In the", "En la"]
+
+# bROWiki oldid=42637
+[6504]
+"suas Peças e Autopeças com a Ingrata D" = ["your parts and mechanical components by speaking to Ingrata D", "tus piezas y componentes mecánicos si hablas con Ingrata D"]
+"Você" = ["You can", "Puedes"]
+"encantar" = ["enchant", "encantar"]
+
+# bROWiki oldid=44049
+[6702]
+"Itens relacionados:" = ["Related items:", "Objetos relacionados:"]
+
+# bROWiki oldid=21177
+[6709]
+"Drenar Energia" = ["Drenar Energia", "Drenar Energia"]
+
+# bROWiki oldid=42356
+[6713]
+"O dano aumenta de acordo com o" = ["Damage increases with the maximum", "El daño aumenta con los"]
+"máx. do alvo." = ["of the target.", "máximos del objetivo."]
+"Dano (" = ["Damage (", "Daño ("]
+
+# bROWiki oldid=25444
+[6717]
+"Temporariamente concede:" = ["Grants the following temporary bonuses.", "Otorga las siguientes bonificaciones temporales."]
+
+# bROWiki oldid=49616
+[6720]
+"Ignora a" = ["Bypasses", "Ignora la"]
+", a" = [" and", " y la"]
+"e empurra oponentes 4 células para trás." = ["while knocking enemies back 4 cells.", "mientras empuja a los enemigos 4 celdas hacia atrás."]
+"Se usada por" = ["When used by", "Cuando la usan"]
+", atinge outros" = [", the skill hits other", ", también alcanza a otros"]
+"também." = ["as well.", "de la zona."]
+"que afetam a" = ["that grants resistance based on", "que otorga resistencia según la"]
+"esquiva" = ["Flee", "evasión"]
+
+# bROWiki oldid=21183
+[6723]
+"Monstros" = ["Monsters", "Los monstruos"]
+"com essa habilidade exibirão o texto em vermelho ao falar, diferente de monstros de" = ["with this skill speak in red text. In", "con esta habilidad hablan con texto rojo. En las"]
+"instâncias" = ["instances", "instancias"]
+"que terão textos brancos por não se tratar de uma habilidade, mas de um script do memorial." = ["the instance script displays monster dialogue in white.", "el guion de la instancia muestra los diálogos de los monstruos en blanco."]
+"Geralmente é usada em" = ["The skill is common among", "La habilidad es común entre los"]
+"de" = ["that appear in", "que aparecen en"]
+"quests" = ["quests", "misiones"]
+
+# bROWiki oldid=47066
+[6772]
+"Barra de Atalhos reserva. Não pode ser ativada por comandos do teclado." = ["Spare shortcut bar. You cannot activate it with the keyboard.", "Barra de atajos de reserva. No puedes activarla con el teclado."]
+
+# bROWiki oldid=44056
+[6892]
+"Itens relacionados:" = ["Related items:", "Objetos relacionados:"]
+
+# bROWiki oldid=47341
+[7076]
+"Retorne para a Cientista e insista na conversa até receber 5" = ["Return to the scientist and keep talking to her until you receive 5", "Vuelve con la científica y sigue hablando con ella hasta recibir 5"]
+"em 5 dos Soldados Exaustos espalhados na cidade. Existem 7 deles e reaparecem a cada 1 minuto." = ["on five of the exhausted soldiers around town. There are seven in total, and they respawn every minute.", "en cinco de los soldados exhaustos repartidos por la ciudad. Hay siete en total y reaparecen cada minuto."]
+"Reencontre a Cientista para receber sua premiação." = ["Return to the scientist for your reward.", "Vuelve con la científica para recibir tu recompensa."]
+"ao Engenheiro para receber sua recompensa." = ["to the engineer to receive your reward.", "al ingeniero para recibir tu recompensa."]
+
+# bROWiki oldid=41067
+[7231]
+"No quarto dos Gaebolg, fale com o Guarda Costas da Rainha, Jared" = ["In the Gaebolg family’s quarters, speak to Jared, the queen’s bodyguard", "En los aposentos de la familia Gaebolg, habla con Jared, el guardaespaldas de la reina"]
+"Retorne a Scarlet Jaha, que pedirá pistas para encontrar o Príncipe Ernest Gaebolg." = ["Return to Scarlet Jaha. She asks you for clues to help find Prince Ernest Gaebolg.", "Vuelve con Scarlet Jaha. Te pedirá pistas para encontrar al príncipe Ernest Gaebolg."]
+
+# bROWiki oldid=47339
+[7234]
+"Seu objetivo é remover as Pilhas de Lixo espalhadas pelo mapa." = ["Remove the piles of trash scattered around the map.", "Retira los montones de basura repartidos por el mapa."]
+"Haverá uma chance para limpar corretamente, fique limpando as pilhas até o diálogo pedir que você retorne para a Prisoneira." = ["Each attempt has a chance to succeed. Keep clearing trash piles until the dialogue tells you to return to the prisoner.", "Cada intento puede fallar. Sigue limpiando los montones de basura hasta que el diálogo te indique que vuelvas con la prisionera."]
+
+# bROWiki oldid=42627
+[7470]
+", capital de uma raça de gatinhos chamados Doram." = [", the capital of the catlike Doram people.", ", capital de los Doram, un pueblo de aspecto felino."]
+
+# bROWiki oldid=50456
+[7525]
+"Invoca os espíritos da Fauna, Selva e das Marés." = ["Summons the spirits of fauna, the forest and the tides.", "Invoca a los espíritus de la fauna, la selva y las mareas."]
+"Garante" = ["Increases maximum", "Aumenta el máximo de"]
+"máx. +1.000 e" = ["by 1,000 and maximum", "en 1.000 y el máximo de"]
+"máx. +100." = ["by 100.", "en 100."]
+"Os espíritos podem ser desativados com o comando" = ["You can disable the spirits with", "Puedes desactivar los espíritus con el comando"]
+
+# bROWiki oldid=38534
+[7781]
+"Versões sombrias" = ["Dark variants", "Versiones oscuras"]
+"NPC_DARKTHUNDER =" = ["NPC_DARKTHUNDER =", "NPC_DARKTHUNDER ="]
+"NPC_GRANDDARKNESS =" = ["NPC_GRANDDARKNESS =", "NPC_GRANDDARKNESS ="]
+"NPC_DARKSTRIKE =" = ["NPC_DARKSTRIKE =", "NPC_DARKSTRIKE ="]
+"Uma versão sombria da habilidade" = ["A dark version of", "Una versión oscura de"]
+"usada por alguns" = ["used by some", "que usan algunos"]
+"monstros" = ["monsters", "monstruos"]
+
+# bROWiki oldid=21167
+[7782]
+"Instantaneamente reduz o" = ["Immediately reduces the target player’s", "Reduce inmediatamente los"]
+"do jogador para 1." = ["to 1.", "del jugador a 1."]
+"O ataque pode ser" = ["The target can", "El objetivo puede"]
+"esquivado" = ["dodge the attack", "esquivar el ataque"]
+
+# bROWiki oldid=23656
+[8121]
+"Puxão" = ["Global Death Grip", "Puxão"]
+"monstro" = ["monster", "monstruo"]
+
+# bROWiki oldid=24203
+[8213]
+"monstro" = ["monster", "monstruo"]
+"monstros" = ["monsters", "monstruos"]
+
+# bROWiki oldid=42340
+[8217]
+"monstro" = ["monster", "monstruo"]
+"não recebe nenhum dano de uma determinada" = ["takes no damage from attacks of a particular", "no recibe daño de los ataques de un determinado"]
+"propriedade" = ["element", "elemento"]
+
+# bROWiki oldid=41631
+[8798]
+"\" para teleportar à Vila das Boas Tartarugas." = ["” to teleport to Good Turtles Village.", "» para teletransportarte a la Aldea de las tortugas buenas."]
+"e selecione \"" = ["and select “", "y elige «"]
+"Deixe-me ver o pedaço" = ["Let me see the piece", "Déjame ver el fragmento"]
+"Converse com o Soldado Elivar" = ["Talk to Knight Aylvar", "Habla con el Caballero Aylvar"]
+
+# bROWiki oldid=50028
+[9014]
+", você precisa eliminar os 4 Noviços no" = [", defeat the four Acolytes in", ", derrota a los cuatro Acólitos en"]
+"Missões Semanais são aleatórias entre 1 das 4 Purificações e são dadas pela Agnes" = ["Agnes assigns a weekly quest chosen at random from the four purification quests", "Agnes te asigna al azar una de las cuatro misiones semanales de purificación"]
+"Para invocar um" = ["To summon", "Para invocar a"]
+"Labirinto" = ["Twisted Labyrinth Forest", "Ilusión del laberinto"]
+
+# bROWiki oldid=41636
+[9143]
+"de basse e 134.000 de classe quando retornar ao Capitão." = ["toward your Base Level and 134,000 toward your Job Level when you return to the captain.", "de nivel base y 134.000 de EXP de clase al volver con el capitán."]
+"Você receberá 104.000 de" = ["You receive 104,000", "Recibirás 104.000 de"]
+
+# bROWiki oldid=47503
+[9356]
+", há um Aviso para iniciar a missão de caçada dos" = [", read the notice to start the quest to hunt", ", lee el aviso para iniciar la misión de caza de"]
+"Roborings" = ["Roborings", "Roborings"]
+
+# bROWiki oldid=41614
+[9978]
+"Ajude um grupo de Pescadores a descobrir o paradeiro do seu amigo. Tudo começa a ficar mais estranho quando uma Vara de Pesca surge no meio do mar de Izlude." = ["Help a group of fishers find their missing friend. Things take a strange turn when a fishing rod appears in the sea off Izlude.", "Ayuda a un grupo de pescadores a encontrar a un amigo desaparecido. Todo se vuelve más extraño cuando aparece una caña de pescar en el mar de Izlude."]
+
+# bROWiki oldid=49012
+[10011]
+"Durante a troca, há 0,0056% de chance de conseguir 1 dos Visuais:" = ["Each exchange gives you a 0.0056% chance to receive one of the following costumes.", "En cada intercambio tienes un 0,0056 % de probabilidad de recibir uno de los siguientes objetos de disfraz."]
+
+# bROWiki oldid=52070
+[10049]
+"é contado apenas na compra da loja no jogo. Não contam-se as recargas." = ["counts only when you make purchases in the in-game shop. Top-ups do not count.", "solo cuenta al comprar en la tienda del juego. Las recargas no cuentan."]
+
+# bROWiki oldid=48763
+[10215]
+"Fale 3 vezes com o Anjo da Observação." = ["Speak to the observing angel three times.", "Habla tres veces con el ángel de la observación."]
+"Obtenha as 4 Pedras Encantadas (Vermelha, Amarela, Verde e Azul) nos" = ["Collect four enchanted stones, one red, one yellow, one green and one blue, from the", "Reúne las cuatro piedras encantadas, una roja, una amarilla, una verde y una azul, que te dan los"]
+"Nesse andar, haverá uma Memória Vagante. Sempre que ela encostar na estátua, ativa" = ["A wandering memory roams this floor. Each time it touches the statue, it triggers", "En este piso hay un recuerdo errante. Cada vez que toca la estatua, activa"]
+"da parede." = ["by the wall.", "que están junto a la pared."]
+"NPCs" = ["NPCs", "NPC"]
+
+# bROWiki oldid=48870
+[10286]
+"Apenas Armaduras nível 2 e Armas de nível 5 são afetadas pelo sistema." = ["The system affects only armor level 2 and weapon level 5.", "El sistema solo afecta a las armaduras de nivel 2 y a las armas de nivel 5."]
+
+# bROWiki oldid=51639
+[10405]
+"Invoca 5 Espadas Aladas para o combate." = ["Summons 5 servant weapons.", "Invoca 5 espadas aladas."]
+"Ao realizar ataques básicos, tem chance de consumir 1 Espada." = ["Each basic melee attack has a chance to consume 1 weapon.", "Cada ataque básico cuerpo a cuerpo tiene una probabilidad de consumir 1 espada."]
+"Ao consumir a espada, atinge todos na área de 9x9 células ao redor." = ["When this happens, the additional attack hits the target and enemies in a 9x9-cell area around it.", "Cuando esto ocurre, el ataque adicional alcanza al objetivo y a los enemigos en un área de 9x9 celdas a su alrededor."]
+"Causa dano físico corpo a corpo 2 vezes nos oponentes." = ["The attack deals melee physical damage twice.", "El ataque inflige dos golpes de daño físico cuerpo a cuerpo."]
+"Enquanto estiver ativa, uma nova Espada pode nascer em um intervalo de tempo." = ["While the skill is active, the weapons recharge at the interval shown below.", "Mientras la habilidad está activa, las espadas se regeneran con el intervalo indicado en la tabla."]
+"Espadas Aladas" = ["Servant weapons", "Espadas aladas"]
+"Dano = [(Dano base + (5 x POD)] x (Nv. de base ÷ 100)}%" = ["Damage = [(Base damage + 5 × POW) × (Base Level ÷ 100)]%", "Daño = [(Daño base + 5 × POD) × (nivel base ÷ 100)]%"]
+"Não é possível ativar uma Espada Alada com ataques por" = ["Servant weapons cannot trigger from attacks made with", "Las espadas aladas no se activan al atacar con"]
+"habilidades" = ["skills", "habilidades"]
+"A regeneração de" = ["You recover", "Recuperas"]
+"acontece no momento do uso da" = ["when you use the", "al usar la"]
+"habilidade" = ["skill", "habilidad"]
+", não do ataque das Espadas." = [", rather than when the weapons attack.", ". Los ataques de las espadas no recuperan AP."]
+"Encantamento" = ["Enchanting", "Encantamiento"]
+"Regen. de" = ["Recovery of", "Recuperación de"]
+
+# bROWiki oldid=46011
+[10406]
+"Comanda 1 das suas Espadas Aladas para marcar um alvo." = ["Sends 1 of your servant weapons to mark a target.", "Envía una de tus espadas aladas a marcar al objetivo."]
+"Permite o uso de" = ["You can use", "Puedes usar"]
+"em oponentes marcados." = ["against marked enemies.", "contra los enemigos marcados."]
+
+# bROWiki oldid=51648
+[10407]
+"Usa suas asas para avançar até um alvo." = ["Rushes to the target.", "Te desplazas de inmediato hasta el objetivo."]
+"Se algum oponente estiver com a" = ["If an enemy carries the mark from", "Si un enemigo tiene la"]
+"ao redor de 7x7 células do alvo:" = ["within a 7x7-cell area around the target:", "en un área de 7x7 celdas alrededor del objetivo:"]
+"Causa dano físico corpo a corpo nesses alvos e 5x5 células ao redor deles, com chance de infligir" = ["Deals melee physical damage to each marked enemy and to enemies within 5x5 cells around it, with a chance to inflict", "Inflige daño físico cuerpo a cuerpo a cada enemigo marcado y a los enemigos en las 5x5 celdas a su alrededor, con una probabilidad de causar"]
+"Escuridão" = ["Darkness", "Oscuridad"]
+"O número de ataques depende da quantidade de" = ["The number of hits equals the number of", "El número de golpes equivale a la cantidad de"]
+"Espadas Aladas" = ["servant weapons", "espadas aladas"]
+"invocadas." = ["you have summoned.", "que hayas invocado."]
+"por Espada" = ["per weapon", "por espada"]
+"Ao usar a habilidade no alvo, ela verifica que oponentes estão marcados." = ["The skill checks which enemies around the target are marked.", "La habilidad comprueba qué enemigos están marcados alrededor del objetivo."]
+"Há 2 oponentes marcados no campo vermelho (7x7 células), eles recebem dano." = ["The two marked enemies in the red 7x7-cell area take damage.", "Los dos enemigos marcados en el área roja de 7x7 celdas reciben daño."]
+"Ao redor desses oponentes marcados (5x5 células) não há alvos, nem estão marcados, eles não recebem dano." = ["There are no other enemies within 5x5 cells of either marked enemy. No other enemies take damage.", "No hay otros enemigos en las 5x5 celdas alrededor de cada enemigo marcado. Solo esos dos reciben daño."]
+"Todas as" = ["All summoned", "Todas las"]
+"são consumidas." = ["are consumed.", "invocadas se consumen."]
+"Se o alvo não estiver" = ["If no enemy is", "Si ningún enemigo está"]
+"marcado" = ["marked", "marcado"]
+"na área de 7x7 células, não causa dano nem inflige" = ["within the 7x7-cell area, the skill deals no damage and cannot inflict", "en el área de 7x7 celdas, la habilidad no inflige daño ni puede causar"]
+"A chance de" = ["The chance to inflict", "La probabilidad de causar"]
+"é calculada separadamente por" = ["is calculated separately for each", "se calcula por separado por cada"]
+"consumida." = ["consumed.", "consumida."]
+"Nv. 5" = ["Lv. 5. The LATAM client also requires Servant Weapon - Sign Lv. 5.", "Nv. 5. El cliente LATAM también pide Marca Alada Nv. 5."]
+
+# bROWiki oldid=51683
+[10408]
+"invocada" = ["summoned", "invocada"]
+"Comanda suas Espadas a voarem nos inimigos" = ["Sends your servant weapons to strike", "Envía tus espadas aladas contra los objetivos"]
+"marcados" = ["marked enemies", "marcados"]
+"ao seu redor." = ["around you.", "a tu alrededor."]
+"O número de golpes é igual ao número de" = ["The number of hits equals the number of", "El número de golpes equivale a la cantidad de"]
+"Espadas Aladas" = ["servant weapons", "espadas aladas"]
+"consumidas." = ["consumed.", "consumidas."]
+"por Espada" = ["per weapon", "por espada"]
+"Após o uso, regenera imediatamente as" = ["After the attack, you immediately recover", "Tras el ataque, recuperas de inmediato tantas"]
+"de acordo com o número de Espadas consumidas." = ["equal to the number of enemies hit, according to the LATAM skill description.", "como enemigos hayas alcanzado, según la descripción de la habilidad en LATAM."]
+"Consome todas as" = ["The skill consumes all your", "La habilidad consume todas tus"]
+"independente de causar dano ou não, mas você não regenera as espadas." = ["even if the attack hits nothing. In that case, you recover none.", "aunque el ataque no alcance a ningún enemigo. En ese caso, no recuperas ninguna."]
+"Regen. de" = ["Recovery of", "Recuperación de"]
+
+# bROWiki oldid=51461
+[10409]
+"Balança sua arma violentamente contra um alvo." = ["Swings your weapon at the target.", "Golpeas al objetivo con tu arma."]
+"Esta é uma" = ["This is a", "Esta es una"]
+"Habilidade Crítica" = ["critical skill", "habilidad crítica"]
+"Armas do Relógio" = ["Clock Tower weapons", "Armas de la Torre del Reloj"]
+"Armas Paenitentia" = ["Paenitentia weapons", "Armas Paenitentia"]
+"Regen. de" = ["Recovery of", "Recuperación de"]
+"Espada de Duas Mãos" = ["Two-handed sword", "Espada de dos manos"]
+"Arma II" = ["Alternative weapon", "Arma alternativa"]
+"Machado de Duas Mãos" = ["Two-handed axe", "Hacha de dos manos"]
+
+# bROWiki oldid=46018
+[10410]
+"Espada de Duas Mãos, Lança de Duas Mãos ou Machado de Duas Mãos" = ["Two-handed sword, two-handed spear or two-handed axe", "Espada, lanza o hacha de dos manos"]
+"Melhora sua defesa com o manejo duplo." = ["Improves your defense while wielding a two-handed weapon.", "Mejora tu defensa cuando empuñas un arma de dos manos."]
+"Aumenta sua resistência à oponentes de todos os" = ["Increases resistance to enemies of all", "Aumenta tu resistencia a enemigos de todos los"]
+"tamanhos" = ["sizes", "tamaños"]
+"ao usar armas dos seguintes tipos:" = ["while wielding any of the following weapons:", "cuando empuñas cualquiera de estas armas:"]
+"Pequeno" = ["Small", "Pequeño"]
+"Médio" = ["Medium", "Mediano"]
+"Grande" = ["Large", "Grande"]
+"O bônus é cumulativo com" = ["The bonus stacks with", "La bonificación se acumula con la del"]
+"equipamentos" = ["equipment", "equipo"]
+"de efeitos semelhantes." = ["that grants a similar effect.", "que otorga un efecto similar."]
+"Espada de Duas Mãos" = ["Two-handed sword", "Espada de dos manos"]
+"Lança de Duas Mãos" = ["Two-handed spear", "Lanza de dos manos"]
+"Machado de Duas Mãos" = ["Two-handed axe", "Hacha de dos manos"]
+
+# bROWiki oldid=50834
+[10411]
+"Revigora seu corpo até o limite." = ["Pushes your body to its limit.", "Llevas tu cuerpo al límite."]
+"Enquanto o estado estiver ativo:" = ["While Vigor is active:", "Mientras Determinación está activa:"]
+"Aumenta o dano dos ataques básicos." = ["Increases basic attack damage.", "Aumenta el daño de tus ataques básicos."]
+"Aumenta o dano físico contra as raças" = ["Increases physical damage against enemies of the following races:", "Aumenta el daño físico contra enemigos de las razas"]
+"Cada ataque básico drena um pouco do seu" = ["Each basic attack drains some of your", "Cada ataque básico consume parte de tu"]
+"Ataque básico" = ["Basic attack", "Ataque básico"]
+"Bônus racial" = ["Racial bonus", "Bonificación por raza"]
+"Não funciona com" = ["The bonus does not apply to", "La bonificación no se aplica a las"]
+"habilidades" = ["skills", "habilidades"]
+", mas ainda drenará seu" = [", but they still drain your", ", pero estas también consumen tu"]
+"O bônus dos ataques básicos se somam com" = ["The basic attack damage bonus stacks with", "La bonificación al daño de los ataques básicos se acumula con"]
+", garantindo:" = [", as follows:", ", según esta fórmula:"]
+"Dano = [(Dano básico final) × (250%" = ["Damage = [final basic attack damage × (250%", "Daño = [daño final del ataque básico × (250%"]
+"Titânica" = ["Giant Growth", "Crecimiento Agigantado"]
+
+# bROWiki oldid=51459
+[10412]
+"Causa dano físico no alvo e oponentes ao redor dele." = ["Deals physical damage to the target and nearby enemies.", "Inflige daño físico al objetivo y a los enemigos cercanos."]
+"Espada de Duas Mãos:" = ["Two-handed sword:", "Espada de dos manos:"]
+"Dano físico corpo a corpo." = ["Melee physical damage.", "Daño físico cuerpo a cuerpo."]
+"Lança de Duas Mãos:" = ["Two-handed spear:", "Lanza de dos manos:"]
+"Dano físico à distância." = ["Ranged physical damage.", "Daño físico a distancia."]
+"Não funciona com machado de duas mãos." = ["Cannot be used with a two-handed axe.", "No se puede usar con un hacha de dos manos."]
+"Espada de Duas Mãos" = ["Two-handed sword", "Espada de dos manos"]
+"Arma II" = ["Alternative weapon", "Arma alternativa"]
+"Lança de Duas Mãos" = ["Two-handed spear", "Lanza de dos manos"]
+"Armas do Relógio" = ["Clock Tower weapons", "Armas de la Torre del Reloj"]
+
+# bROWiki oldid=46040
+[10416]
+"Espada ou Lança" = ["Sword or spear", "Espada o lanza"]
+"ao equipar as armas:" = ["when you equip one of the following weapons.", "al equipar una de las siguientes armas."]
+"Espada de uma mão" = ["One-handed sword", "Espada de una mano"]
+"Lança de uma mão" = ["One-handed spear", "Lanza de una mano"]
+"Lança de duas mãos" = ["Two-handed spear", "Lanza de dos manos"]
+
+# bROWiki oldid=46041
+[10456]
+"Escudo" = ["Shield", "Escudo"]
+"Ao equipar um Escudo, aumenta a" = ["Equipping a shield increases your", "Al equipar un escudo, aumenta tu"]
+
+# bROWiki oldid=49571
+[10760]
+"Aumenta o" = ["Increases", "Aumenta el"]
+"do" = ["for your", "del"]
+"Potencializa o brilho do chifre do" = ["Makes the horn glow more brightly on", "Intensifica el brillo del cuerno de"]
+
+# bROWiki oldid=49576
+[10764]
+"Aquece o corpo do" = ["Raises the body temperature of", "Eleva la temperatura corporal de"]
+"Aumenta o" = ["Increases", "Aumenta el"]
+"do" = ["for your", "del"]
+
+# bROWiki oldid=49541
+[10769]
+"Aumenta o" = ["Increases", "Aumenta el"]
+"da Eira." = ["for Eira.", "de Eira."]
+
+# bROWiki oldid=49560
+[10770]
+"Afia as garras da" = ["Sharpens the claws of your", "Afila las garras de tu"]
+", melhorando o" = [", increasing the", ", lo que aumenta el"]
+"dela." = ["of Eleanor.", "de Eleanor."]
+
+# bROWiki oldid=49568
+[10773]
+"Aumenta o" = ["Increases", "Aumenta el"]
+"da" = ["for your", "del"]
+"Dá uma polida no ferrão da" = ["Polishes the stinger of", "Pule el aguijón de"]
+
+# bROWiki oldid=48779
+[11213]
+"Melhora seu manuseio com" = ["Improves your handling of the weapons referred to in Portuguese as", "Mejora tu manejo de las"]
+"A" = ["A", "A"]
+"rmas de" = ["rmas de", "rmas de"]
+"D" = ["D", "D"]
+"efesa" = ["efesa", "efensa"]
+"P" = ["P", "P"]
+"essoal." = ["essoal (personal defense weapons).", "ersonal."]
+"Ao equipar armas de fogo, aumenta o" = ["Equipping a firearm increases your", "Al equipar un arma de fuego, aumenta tu"]
+"Pistola ou Lança-Granadas ou Rifle" = ["Pistol, grenade launcher or rifle", "Pistola, lanzagranadas o rifle"]
+"Espingarda ou Metralhadora Gatling" = ["Shotgun or Gatling gun", "Escopeta o ametralladora Gatling"]
+
+# bROWiki oldid=48750
+[11248]
+"Compreende as Almas ao seu redor, aumentando seu" = ["Understanding the souls around you increases your", "Comprender a las almas que te rodean aumenta tu"]
+"FEI" = ["SPL", "HEC"]
+
+# bROWiki oldid=48880
+[11324]
+"Aumenta o" = ["Increases", "Aumenta el"]

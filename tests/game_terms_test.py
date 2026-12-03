@@ -91,6 +91,19 @@ class GameTermsTest(unittest.TestCase):
         self.assertEqual(catalog["9133"]["title"], ["Para Market", "Mercado de Edén"])
         self.assertIn("Peco Peco", catalog["1744"]["description"][1])
 
+    def test_quest_actors_keep_the_mismatched_navigation_label_separate(self):
+        for number, name, label, point in [(14194, "Brian", "John", ["dic_dun01", 205, 43]),
+                                           (14303, "Euridi", "Amiga de Euridi", ["mora", 117, 66])]:
+            row = self.terms.entities[f"npc:{number}"]
+            self.assertEqual(row["at"], point)
+            self.assertEqual(row["names"]["es"], [name, "client-quest-log"])
+            self.assertEqual(row["navigationLabels"]["es"], [label, "client"])
+            element = html.fromstring(f"<li>Fale com {name} <span><span>{point[0]}</span>"
+                                      f"<span>{point[1]}</span><span>{point[2]}</span></span></li>")
+            self.assertEqual(self.terms.at_navigation(element, "text", element.text, "es"), f"Habla con {name} ")
+        self.assertIn("es", self.terms.entities["npc:14321"]["pending"])
+        self.assertNotIn("es", self.terms.entities["npc:14321"]["names"])
+
     def test_source_page_and_navigation_identify_speakers(self):
         element = html.fromstring('<li>Fale com Kyulnari <span><span>moc_ruins</span><span>118</span><span>99</span></span></li>')
         self.assertEqual(self.terms.at_navigation(element, "text", element.text, "es"), "Habla con Gyeolnari ")

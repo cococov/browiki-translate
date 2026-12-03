@@ -100,7 +100,7 @@ def localize_links(document, mark_infoboxes=False, preserve_presentation=False):
 
 
 NOVICE_REWARD_PAGES = {2324, 2325, *range(4875, 4882)}
-REVIEWED_DESTINATION_PAGES = {2133, 2326, 3021, 6358, 9902} | NOVICE_REWARD_PAGES
+REVIEWED_DESTINATION_PAGES = {2133, 2326, 3021, 6358, 9902, 10102} | NOVICE_REWARD_PAGES
 
 
 def reviewed_article_href(page, label, href):
@@ -117,6 +117,11 @@ def reviewed_article_href(page, label, href):
     if page == 2133 and href == "http://www.divine-pride.net/database/item/909/":
         if item := {"Machado Orc": 1304, "Espada Orc": 1124}.get(label):
             return f"http://www.divine-pride.net/database/item/{item}/"
+    # Lukie's four Freezing Traps are item 1000100. The reward later in the
+    # guide genuinely uses Varmeal Tickets, whose URL this label shares.
+    if (page == 10102 and label == "Armadilhas Congeladoras"
+            and href == "http://www.divine-pride.net/database/item/1000103/"):
+        return "http://www.divine-pride.net/database/item/1000100/"
     if page == 9902:
         # Slider's ingredient is Fluorescent Liquid (7326); the weekly target is Teddy Bear (1622).
         if label == "Líquido Fluorescente" and href == "http://www.divine-pride.net/database/item/7317/":
