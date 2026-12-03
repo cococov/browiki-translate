@@ -5,7 +5,7 @@ from pathlib import Path
 from lxml import html
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
-from corpus_language import active_skill_type, structured_term
+from corpus_language import active_skill_type, class_table_label, structured_term
 
 
 class StructuredTermsTest(unittest.TestCase):
@@ -49,6 +49,23 @@ class StructuredTermsTest(unittest.TestCase):
         self.assertEqual(structured_term(873, components[0], "text", components[0].text, "es"), "0,2")
         row[0][0].set("href", "/wiki/1234")
         self.assertIsNone(structured_term(873, components[0], "text", components[0].text, "en"))
+
+    def test_class_attack_speed_table_uses_weapon_categories(self):
+        table = html.fromstring('<table><tr><th>Equipamento</th><th><a href="/wiki/1834">Vel. de Atq.</a></th></tr>'
+                                '<tr><td><a href="/database/item/1503/">Maça</a></td><td>-10</td></tr></table>')
+        item = table.xpath(".//td/a")[0]
+        labels = {"Maça": ("Mace", "Maza"), "Montaria": ("Mount", "Montura")}
+        self.assertEqual(class_table_label(item, "text", "Maça", "es", labels), "Maza")
+        table.xpath(".//th/a")[0].set("href", "/wiki/123")
+        self.assertIsNone(class_table_label(item, "text", "Maça", "es", labels))
+        self.assertIsNone(class_table_label(html.fromstring('<a href="/wiki/923">Montaria</a>'),
+                                           "text", "Montaria", "en", labels))
+
+    def test_gate_of_hell_level_seven_cast_time(self):
+        for level, expected in [(2, "1.2 seconds"), (7, "2.2 seconds")]:
+            row = html.fromstring(f"<tr><th>{level}</th><td></td><td></td><td></td><td>1,2 segundos</td></tr>")
+            self.assertEqual(structured_term(707, row[-1], "text", row[-1].text, "en"), expected)
+            self.assertEqual(structured_term(708, row[-1], "text", row[-1].text, "en"), "1.2 seconds")
 
     def test_dimensions_and_source_arithmetic(self):
         self.assertEqual(self.term("<td>5x5 a 9x9 células</td>", "es"), "5x5 a 9x9 celdas")

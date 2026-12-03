@@ -8,8 +8,9 @@ from pathlib import Path
 from lxml import html
 
 from prose_grammar import player_instruction, repair_agreement
-from corpus_language import active_skill_type, structured_term
+from corpus_language import active_skill_type, class_table_label, structured_term
 from game_terms import Glossary
+from skill_sp_costs import reviewed_cost_cells
 from item_label import item_count_separator, localized_item_label
 from semantic_terms import BONUS, ClientNames, coordinate, experience, localized_fragment, reward_amount
 from audit_translations import protected_attrs
@@ -118,6 +119,8 @@ def main():
     with (PROJECT / "data/article-language.toml").open("rb") as stream:
         phrases = tomllib.load(stream)
     glossary = Glossary()
+    with (PROJECT / "data/skill-sp-costs.toml").open("rb") as stream:
+        reviewed_sp = tomllib.load(stream)
     for name in ("skill-prose.toml", "equipment-language.toml", "corpus-language.toml", "clan-language.toml",
                  "priority-quest-language.toml", "instance-priority.toml", "context-missions.toml",
                  "context-skills.toml", "context-guides.toml", "context-instructions.toml"):
@@ -141,9 +144,14 @@ def main():
         if page in {9901, 9902, 9903, 9904}:
             page_labels = phrases.get("clans", {}) | page_labels
         is_skill = str(page) in TERMINOLOGY["skillTitles"] or glossary.by_page.get(page, "").startswith("skill:")
+        class_labels = phrases.get("class_equipment", {}) if glossary.by_page.get(page, "").startswith("class:") else {}
         skill_labels = phrases.get("skills", {}) if is_skill else {}
         labels = phrases["shared"] | skill_labels | page_labels
         original = html.fromstring(html.tostring(prepare(source), encoding="unicode"))
+        cost_cells = {}
+        if str(page) in reviewed_sp:
+            cost_cells = reviewed_cost_cells(original, reviewed_sp[str(page)], source["sourceRevision"],
+                                             locale, client.skill_sp_costs if client else None)
         body = (PROJECT / "data/article-bodies" / entry["htmlFile"]).read_text()
         translated = html.fromstring(body)
         before_html = html.tostring(translated, encoding="unicode")
@@ -186,6 +194,8 @@ def main():
                 elif is_skill and attr == "text" and target.strip() in {"Activates", "Activa"} and (
                         category := active_skill_type(old, src, locale)):
                     target = category
+                elif class_labels and (label := class_table_label(old, attr, src, locale, class_labels)):
+                    target = label
                 elif attr == "text" and coordinate(old):
                     target = src
                 elif attr == "text" and old.tag in {"td", "th"} and not len(old) and normalize(src) == "Não":
@@ -221,6 +231,8 @@ def main():
                 if (locale == "es" and attr == "text" and old.tag in {"p", "li", "td"}
                         and not any(a.tag in {"blockquote", "q", "code", "pre"} for a in old.iterancestors())):
                     target = player_instruction(src, target)
+                if attr == "text" and old in cost_cells:
+                    target = preserve_space(src, cost_cells[old])
                 if current == target:
                     continue
                 dirty = True

@@ -21,9 +21,13 @@ def key(label):
 class ClientNames:
     def __init__(self, manifest):
         self.by_id = {}
+        self.skill_sp_costs = {}
         candidates = defaultdict(set)
         for row in json.loads(manifest.read_text())["records"]:
             kind = row["kind"]
+            if kind == "skill":
+                self.skill_sp_costs[row["id"]] = {level["level"]: level.get("sp") for level in row.get("levels", [])
+                                                 if level["level"] <= row.get("maxLevel", 0)}
             if kind not in {"monster", "item", "skill"}:
                 continue
             names = {lang: value.strip() for lang, value in row.get("names", {}).items()}

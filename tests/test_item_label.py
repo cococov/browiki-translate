@@ -72,6 +72,16 @@ class ItemLabelTest(unittest.TestCase):
         self.assertEqual(item_count_separator(620, anchor[0], "Molho"), "")
         self.assertEqual(item_count_separator(620, standalone, "Molho Picante"), "")
 
+    def test_uninflected_ingredient_uses_count_in_item_row_only(self):
+        from lxml import html
+
+        row = html.fromstring('<tr><td><b>Item</b></td><td><img> 2 <span>'
+                              '<a href="http://www.divine-pride.net/database/item/523/">Água Benta</a></span></td></tr>')
+        anchor = row.xpath(".//a")[0]
+        self.assertEqual(item_count_separator(329, anchor, "Água Benta"), "× ")
+        row[0][0].text = "Nível"
+        self.assertEqual(item_count_separator(329, anchor, "Água Benta"), "")
+
     def test_chorus_preserves_the_plural_client_label_even_for_one_lozenge(self):
         from lxml import html
         for count in (1, 2, 10):

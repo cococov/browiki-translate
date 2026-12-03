@@ -306,7 +306,7 @@ description = ["Begin with the NPC “Recruiter” at prt_in (88, 105).", "Empie
 revision = 44260
 source = "Segredo das Chaves"
 title = ["The Secret of the Keys", "El secreto de las llaves"]
-description = ["Speak to the old man in Alberta and follow the clues left by an explorer who visited the island of turtles.", "Habla con el anciano de Alberta y sigue las pistas que dejó un explorador en la isla de las tortugas."]
+description = ["Speak to Grandpa Turtle in Alberta and follow an explorer’s clues on Turtle Island.", "Habla con el Abuelo Tortuga en Alberta y sigue las pistas que dejó un explorador en la Isla Tortuga."]
 
 ["2000"]
 revision = 33302
@@ -638,6 +638,7 @@ description = ["Investigate the disappearance of King Tristan Gaebolg III after 
 revision = 40602
 source = "Paz em Arunafeltz"
 description = ["Begin with the NPC “Foreign Merchant” at moc_ruins (77, 167). The quest requires base level 60.", "Empieza con el personaje «Comerciante extranjero» en moc_ruins (77, 167). Necesitas nivel base 60."]
+title = ["For Arunafeltz", "Por Arunafeltz"]
 
 ["2197"]
 revision = 40864
@@ -843,7 +844,7 @@ description = ["Find Memo on Dewata and help with his request. Later stages of t
 ["2242"]
 revision = 41066
 source = "Arma Tradicional"
-title = ["A Traditional Weapon", "Un arma tradicional"]
+title = ["Traditional Weapon", "Arma tradicional"]
 description = ["Begin with the NPC “Gatti” at dew_fild01 (127, 240). The quest requires base level 60.", "Empieza con el personaje «Gatos» en dew_fild01 (127, 240). Necesitas nivel base 60."]
 
 ["2243"]
@@ -992,7 +993,7 @@ description = ["Begin with the NPC “Guard” at malaya (305, 281). The quest r
 ["2284"]
 revision = 41639
 source = "Livre-se de Bakonawa"
-title = ["Drive Out Bakonawa", "Expulsa a Bakonawa"]
+title = ["Get Rid of Bakonawa", "Deshazte de Bakonawa"]
 
 ["2285"]
 revision = 28013
@@ -1030,6 +1031,7 @@ description = ["Begin with the NPC “Suspicious Cat” at moc_prydn1 (94, 98). 
 revision = 27958
 source = "Garoto Sonhador"
 description = ["Register at the entrance to Eclage and help collect the materials for a celebration.", "Regístrate en la entrada de Eclage y ayuda a reunir los materiales para una celebración."]
+title = ["Dreaming Boy", "El niño soñador"]
 
 ["2292"]
 revision = 47338
@@ -2553,3 +2555,68 @@ description = ["Creates a trail of fiery flowers that deals Fire magic damage ev
 revision = 52076
 source = "Colisão Astral"
 description = ["Drops an asteroid followed by 6 seconds of meteorites. The initial impact deals extra damage to Undead and Dragon monsters.", "Deja caer un asteroide y después meteoritos durante 6 segundos. El impacto inicial inflige daño adicional a monstruos de las razas Muerto viviente y Dragón."]
+
+["10421"]
+revision = 50864
+source = "Tufão Destrutivo"
+description = ["Hits nearby enemies with Wind magic. Climax changes its effects according to the level you cast.", "Golpea con magia de Viento a los enemigos cercanos. Los efectos cambian según el nivel de Potenciación que uses."]
+
+["10424"]
+revision = 52107
+source = "Pilares de Pedra"
+description = ["Raises stone pillars at random points in the selected area. Each pillar deals Earth magic damage to nearby enemies.", "Hace surgir pilares de roca en puntos aleatorios del área seleccionada. Cada pilar inflige daño mágico de Tierra a los enemigos cercanos."]
+
+["10427"]
+revision = 50866
+source = "Florescer"
+description = ["Creates a field where explosive buds deal Fire magic damage. The number of buds increases with skill level.", "Crea un campo de capullos explosivos que infligen daño mágico de Fuego. El número de capullos aumenta con el nivel de habilidad."]
+
+["10428"]
+revision = 52077
+source = "Cacos de Gelo"
+description = ["Hits nearby enemies with an ice shockwave, then deals a second Water magic hit to the enemies struck.", "Golpea a los enemigos cercanos con una onda de hielo. Los enemigos alcanzados reciben después un segundo golpe mágico de Agua."]
+
+["10433"]
+revision = 52074
+source = "Potencializar Magia"
+description = ["For 300 seconds, Climax changes the effects of four Arch Mage spells. The stage you cast determines each spell’s effect.", "Durante 300 segundos, Potenciación modifica cuatro hechizos de Archimago. Los efectos de cada hechizo dependen del nivel de Potenciación que uses."]
+
+["10434"]
+revision = 51485
+source = "Deslize de Pedras"
+description = ["Drops a rock on the target, dealing Earth magic damage to nearby enemies. Any level of Climax increases the damage.", "Deja caer una roca sobre el objetivo e inflige daño mágico de Tierra a los enemigos cercanos. Cualquier nivel de Potenciación aumenta el daño."]
+
+["10435"]
+revision = 51482
+source = "Lufada de Vento"
+description = ["Fires Wind magic in a straight line, hitting the target and enemies in its path. Any level of Climax increases the damage.", "Dispara magia de Viento en línea recta y golpea al objetivo y a los enemigos en la trayectoria. Cualquier nivel de Potenciación aumenta el daño."]
+
+["10436"]
+revision = 51479
+source = "Flecha Escarlate"
+description = ["Fires a flaming arrow that hits enemies along its path and explodes around the target. With Climax, the explosion counts as two attacks.", "Lanza una flecha de fuego que golpea a los enemigos en su trayectoria y explota alrededor del objetivo. Con Potenciación, la explosión cuenta como dos ataques."]
+
+["10437"]
+revision = 51755
+source = "Gelo Cortante"
+description = ["Strikes nearby enemies with Water magic. Any level of Climax increases the damage.", "Golpea a los enemigos cercanos con magia de Agua. Cualquier nivel de Potenciación aumenta el daño."]
+
+["10440"]
+revision = 46265
+source = "Caminhos da Fé"
+description = ["Knuckles increase your physical damage against Demon and Undead monsters and reduce the physical and magic damage you take from them.", "Con un arma de tipo Puño de Acero, infliges más daño físico a monstruos de raza Demonio y Muerto viviente, y recibes menos daño físico y mágico de ellos."]
+
+["9808"]
+revision = 39648
+source = "Flecha Ilusória"
+description = ["Deals 500% of ATK as ranged Wind damage and knocks the target back 3 cells. You can use it without equipping or consuming an arrow.", "Inflige daño físico a distancia de Viento equivalente al 500% del ATQ y empuja al objetivo 3 celdas. Puedes usarla sin equipar ni consumir flechas."]
+
+["6849"]
+revision = 50542
+source = "Salto Etéreo"
+description = ["Spend 1 coin to move instantly to a chosen cell. Your first use of Desperado within the next 2 seconds deals double damage.", "Gasta 1 moneda para moverte al instante a la celda elegida. El primer uso de Desperado en los 2 segundos siguientes inflige el doble de daño."]
+
+["9613"]
+revision = 46497
+source = "Lançar Magia"
+description = ["At level 1, casts a memorized spell. At level 2, fires all summoned elemental spheres at one target.", "En el nivel 1, lanza un hechizo memorizado. En el nivel 2, lanza todas las esferas elementales invocadas contra un objetivo."]

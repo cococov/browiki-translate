@@ -1,0 +1,127 @@
+# Table indexes start at zero. Costs are ordered by skill level, starting at level 1.
+
+[291]
+skill = 2003
+revision = 46394
+table = 1
+browiki = [28, 31, 34, 37, 40, 43, 46, 49, 52, 55]
+latam = [50, 60, 65, 70, 75, 80, 85, 90, 95, 100]
+
+[375]
+skill = 2023
+revision = 46605
+table = 1
+browiki = [20, 25, 30, 35, 40]
+latam = [40, 40, 40, 40, 40]
+
+[399]
+skill = 216
+revision = 46626
+table = 1
+browiki = [17, 19, 21, 23, 25]
+latam = [12, 14, 16, 18, 20]
+
+[398]
+skill = 218
+revision = 51973
+table = 1
+browiki = [17, 19, 21, 23, 25]
+latam = [12, 14, 16, 18, 20]
+
+[404]
+skill = 476
+revision = 46631
+table = 1
+browiki = [17, 19, 21, 23, 25]
+latam = [22, 24, 26, 28, 30]
+
+[6795]
+skill = 254
+revision = 50293
+table = 1
+browiki = [37, 44, 51, 58, 65, 72, 79, 86, 93, 100]
+latam = [37, 44, 51, 58, 65, 72, 78, 86, 93, 100]
+
+[8582]
+skill = 2593
+revision = 51417
+table = 1
+browiki = [20, 25, 30, 35, 40, 45, 50]
+latam = [20, 20, 20, 20, 20, 20, 20]
+
+[10427]
+skill = 5222
+revision = 50866
+table = 1
+browiki = [80, 90, 100, 110, 120]
+latam = [94, 102, 110, 118, 126]
+
+[10429]
+skill = 5227
+revision = 51483
+table = 1
+browiki = [45, 55, 65, 75, 85]
+latam = [78, 82, 86, 90, 94]
+
+[10437]
+skill = 5237
+revision = 51755
+table = 1
+browiki = [45, 55, 65, 75, 85]
+latam = [84, 87, 90, 93, 96]
+
+[10444]
+skill = 5244
+revision = 51661
+table = 1
+browiki = [80, 90, 100, 110, 120]
+latam = [70, 75, 80, 85, 90]
+
+[10487]
+skill = 5292
+revision = 51684
+table = 1
+browiki = [43, 46, 49, 52, 55]
+latam = [46, 54, 62, 70, 78]
+
+[10490]
+skill = 5295
+revision = 51751
+table = 1
+browiki = [25, 30, 35, 40, 45]
+latam = [46, 53, 60, 67, 74]
+
+[10768]
+skill = 8048
+revision = 49559
+table = 1
+browiki = [122, 129, 136, 146, 150, 157, 164, 171, 178, 185]
+latam = [122, 129, 136, 143, 150, 157, 164, 171, 178, 185]
+
+[713]
+skill = 2335
+revision = 47112
+table = 1
+browiki = [80, 70, 60, 50, 40]
+latam = [40, 40, 40, 40, 40]
+
+[758]
+skill = 471
+revision = 50561
+table = 1
+browiki = [100, 80, 60]
+latam = [45, 30, 15]
+
+[790]
+skill = 542
+revision = 51437
+table = 1
+browiki = [17, 19, 21, 23, 25]
+latam = [24, 28, 32, 36, 40]
+
+[959]
+skill = 8021
+revision = 49916
+table = 1
+browiki = [48, 52, 56, 60, 64, 48, 52, 56, 60, 64]
+latam = [48, 52, 56, 60, 64, 68, 72, 76, 80, 84]

@@ -100,10 +100,15 @@ def localize_links(document, mark_infoboxes=False, preserve_presentation=False):
 
 
 NOVICE_REWARD_PAGES = {2324, 2325, *range(4875, 4882)}
-REVIEWED_DESTINATION_PAGES = {2133, 2293, 2300, 2326, 3021, 6358, 9902, 10102} | NOVICE_REWARD_PAGES
+REVIEWED_DESTINATION_PAGES = {1998, 2133, 2293, 2300, 2326, 3021, 6358, 9902, 10102} | NOVICE_REWARD_PAGES
 
 
 def reviewed_article_href(page, label, href):
+    if page == 1998 and href == "http://www.divine-pride.net/database/item/7312/":
+        # The reward table identifies both potions. The quest step links both to Jubilee.
+        item = {"Poções Vermelhas": 501, "Poção Laranja": 502}.get(label)
+        if item:
+            return f"http://www.divine-pride.net/database/item/{item}/"
     # The quest lists its Old Purple Box (617) in the reward table but links the same payment to 0000 in the steps.
     if page == 2300 and label == "Velha Caixa Roxa" and href == "http://www.divine-pride.net/database/item/0000/":
         return "http://www.divine-pride.net/database/item/617/"

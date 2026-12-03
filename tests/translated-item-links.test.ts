@@ -130,3 +130,17 @@ test("the two fairy quest rewards link to their item IDs in the walkthrough and 
     assert.equal(labels(dom, 12514).size, 0);
   }
 });
+
+test("quest passwords preserve the strings displayed by the regional client", () => {
+  for (const locale of ["en", "es"] as const) {
+    const zGang = renderArticle(2200, locale);
+    assert.ok(zGang.includes("Weii arr prowd Z G gna"));
+    assert.ok(zGang.includes("Aynoen hwo sspotp uys"));
+    assert.ok(zGang.includes("wlil eb kckide on htier ssa!"));
+    const emerald = renderArticle(2199, locale);
+    assert.ok(emerald.includes(locale === "en" ? "UnlockTreasure" : "DesbloquearTesoro"));
+    assert.ok(emerald.includes(locale === "en" ? "OpenSesame" : "ÁbreteSésamo"));
+    const piano = renderArticle(2142, locale);
+    assert.ok(piano.includes(locale === "en" ? "Where the purple dusk falls" : "Donde cae el crepúsculo púrpura"));
+  }
+});

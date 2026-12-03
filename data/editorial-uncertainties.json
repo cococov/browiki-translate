@@ -129,6 +129,28 @@
     }
   },
   {
+    "page": 633,
+    "revision": 49943,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:12": "The fixed and variable cast formulas in the bROWiki header give negative times. The table and LATAM SkillInfoList levels 1–10 agree on 800–80 ms fixed and 3200–320 ms variable. bROWiki’s HP formula uses base level but its note says job level. The client gives base barrier HP, without resolving the level scaling."
+    }
+  },
+  {
+    "page": 641,
+    "revision": 51257,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:79": "The header says skill level + 4 seconds but the bROWiki table and the PT-BR client description of PR_MAGNUS both give 4–13 seconds at levels 1–10, i.e. skill level + 3."
+    }
+  },
+  {
     "page": 642,
     "revision": 39653,
     "locales": [
@@ -137,6 +159,17 @@
     ],
     "notes": {
       "skill:1014": "bROWiki gives 100% HP as the cost. The PT PR_REDEMPTIO tooltip says all HP, while the English and Spanish LATAM descriptions state the caster is left at 1 HP. All agree on 800 SP and revival with 50% HP."
+    }
+  },
+  {
+    "page": 648,
+    "revision": 46857,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:361": "The bROWiki variable cast table ranges from 0.6 to 1.8 s, versus 0.8 to 2.4 s for LATAM SkillInfoList. Both are identified in the guide. PT and all three client tables give additive DEF and received healing; EN and ES tooltip prose instead says hard DEF/MDEF doubles."
     }
   },
   {
@@ -151,6 +184,17 @@
     }
   },
   {
+    "page": 656,
+    "revision": 46866,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:2051": "The PT source table prefixes 200–320% with a plus sign. Every LATAM localized level table gives 200–320% total healing, not a bonus on top of 100%."
+    }
+  },
+  {
     "page": 659,
     "revision": 51981,
     "locales": [
@@ -159,6 +203,39 @@
     ],
     "notes": {
       "skill:2053": "The original SP header gives 120 + 30 × level, contrary to the per-level rows of the same Portuguese revision. The LATAM SkillInfoList SP field for every level of skill 2053 agrees with the table: 30 + 5 × level (35–55 SP). The localized header uses that progression."
+    }
+  },
+  {
+    "page": 662,
+    "revision": 51978,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:2038": "The bROWiki cost formula 17 + 3 × skill level ceases to match the source table after level 5. The LATAM client and the table both give 20, 23, 26, 29, 32, 34, 36, 38, 40 and 42 SP."
+    }
+  },
+  {
+    "page": 663,
+    "revision": 51979,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:2047": "PT-BR names Burning, Blindness, Petrification, Freezing, Crystallization and Hypothermia as in the source. ES/EN have other status wording and specify the max HP bonus for party members in normal condition. The guide identifies that restriction."
+    }
+  },
+  {
+    "page": 664,
+    "revision": 46874,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:2048": "EN/ES LATAM descriptions specify the critical damage bonus for party members in normal condition; ES additionally lists Curse. PT-BR and the bROWiki effect list omit Curse."
     }
   },
   {
@@ -184,6 +261,17 @@
     }
   },
   {
+    "page": 686,
+    "revision": 47090,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:271": "bROWiki describes all SP recovery as blocked for 3 seconds. The English LATAM tooltip specifies natural SP regeneration; localized prose identifies the difference."
+    }
+  },
+  {
     "page": 691,
     "revision": 47094,
     "locales": [
@@ -206,6 +294,39 @@
     }
   },
   {
+    "page": 707,
+    "revision": 51270,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:2343": "The level 7 variable cast cell repeats the level 2 value of 1.2 seconds. All LATAM localized skill descriptions and SkillInfoList give 2.2 seconds at level 7, matching the source header."
+    }
+  },
+  {
+    "page": 711,
+    "revision": 47109,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:2517": "The source area column groups levels 3 and 4 at 7×7. The English, Spanish and Portuguese client level tables each give 5×5 at level 4."
+    }
+  },
+  {
+    "page": 712,
+    "revision": 51265,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:2329": "The bROWiki paragraph gives a flat cost of 2 spheres, but the source table and the three LATAM level tables give 2 at levels 1–5 and 1 at levels 6–10. The translated paragraph matches the tables."
+    }
+  },
+  {
     "page": 713,
     "revision": 47112,
     "locales": [
@@ -213,7 +334,7 @@
       "es"
     ],
     "notes": {
-      "skill:2335": "LATAM SkillInfoList lists 40 SP at every level. The bROWiki table lists 80, 70, 60, 50 and 40 SP; its header has another inconsistent formula. The localized rows identify the client cost and preserve the varying bROWiki costs. The English and Spanish tooltips also specify single-target magic attacks."
+      "skill:2335": "SkillInfoList specifies 40 SP at every level. The bROWiki header has a different formula and its table lists 80,70,60,50,40 SP. The translated header identifies the two sources and all five table rows give the LATAM cost. The English and Spanish tooltips also specify single-target magic attacks."
     }
   },
   {
@@ -264,6 +385,17 @@
     }
   },
   {
+    "page": 758,
+    "revision": 50561,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:471": "The bROWiki per-level SP cells 100/80/60 contradict its header 60 − 15 × level. LATAM SkillInfoList records 45/30/15 SP at levels 1–3, agreeing with the header."
+    }
+  },
+  {
     "page": 761,
     "revision": 50559,
     "locales": [
@@ -275,6 +407,50 @@
     }
   },
   {
+    "page": 788,
+    "revision": 50504,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:544": "The PT-BR client and original say 1% HP remains after use. English and Spanish LATAM tooltips say 1 HP; the localized guides identify both accounts."
+    }
+  },
+  {
+    "page": 790,
+    "revision": 51437,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:542": "The bROWiki formula 15 + 3 × level and its 17/19/21/23/25 SP table contradict each other. LATAM SkillInfoList records 24/28/32/36/40 SP; both the localized header and table use those client values."
+    }
+  },
+  {
+    "page": 801,
+    "revision": 51439,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:537": "The source formula suggests 980/3920 ms at level 7; the bROWiki table and LATAM SkillInfoList both give 960/3840 ms fixed/variable."
+    }
+  },
+  {
+    "page": 803,
+    "revision": 51438,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:534": "The source’s 0.7 × level cast-time formula fails at level 7, where the bROWiki table and LATAM SkillInfoList agree on 960+3840 ms."
+    }
+  },
+  {
     "page": 811,
     "revision": 41966,
     "locales": [
@@ -283,6 +459,17 @@
     ],
     "notes": {
       "skill:3008": "For 120 DEX and 120 LUK, the Portuguese success formula yields about 79.17% at skill level 10. Its rounded 80% example omits the level. The example now identifies that assumption."
+    }
+  },
+  {
+    "page": 816,
+    "revision": 51434,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:3004": "The link labeled H-Ninpou points to item 310173. LATAM calls 310173 H-Taijutsu and explicitly gives Cross Slash damage bonuses. H-Ninpou is 310172 and enhances three different skills. The existing destination and its corresponding name are preserved."
     }
   },
   {
@@ -331,6 +518,28 @@
     }
   },
   {
+    "page": 868,
+    "revision": 46448,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:18": "The all-level cast formula in the header does not match the bROWiki table or LATAM client. Fixed+variable totals range from 2.00 seconds at level 1 to 0.70 at level 10, with smaller steps after level 5."
+    }
+  },
+  {
+    "page": 871,
+    "revision": 49382,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:13": "The bROWiki header 18–42 SP omits the 14 SP minimum at level 2. The bROWiki table and client SkillInfoList agree on 18,14,24,20,30,26,36,32,42,38."
+    }
+  },
+  {
     "page": 876,
     "revision": 49268,
     "locales": [
@@ -340,6 +549,39 @@
     "notes": {
       "item:12000": "bROWiki labels item 12000 as a level 2 Frost Diver scroll. Its LATAM client names and use descriptions identify it as level 5. The other scroll in the row (700) is level 1.",
       "item:4323": "The link labeled Carta Hatii points to 4323, Hatii Bebe Card. Its client description confirms the Frost Diver autocast; the adult Hatii card increases the chance when equipped alongside it."
+    }
+  },
+  {
+    "page": 881,
+    "revision": 46727,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:41": "The bROWiki price color list jumps from 99,990,000 to 100,000,000 Zeny. The localized guide identifies the gap without assigning an unsupported color."
+    }
+  },
+  {
+    "page": 891,
+    "revision": 46461,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:29": "The PT-BR client and bROWiki say Increase Agility costs 15 HP and bROWiki requires over 16 HP. The EN/ES client descriptions say 10 HP. The guide identifies each source without assuming the server threshold."
+    }
+  },
+  {
+    "page": 893,
+    "revision": 46463,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:30": "The source duration header disagrees with its own levels. Character durations 20–65 s match all three LATAM level tables; bROWiki gives monsters twice those durations, 40–130 s. The localized header identifies the target for each range."
     }
   },
   {
@@ -420,6 +662,28 @@
     }
   },
   {
+    "page": 918,
+    "revision": 51366,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:2321": "The bROWiki cast header contradicts its table: the client data and table both give 2/2/3/3/4/4/5/5/6/6 s variable. The Portuguese damage tooltip gives 350% MATK per level as in bROWiki; ES/EN give 230% per level or 300% with Inspiration."
+    }
+  },
+  {
+    "page": 920,
+    "revision": 46653,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:2303": "The source header says level × 10 seconds. Its level table and all three client tooltip tables give 5/10/15 seconds, i.e. level × 5."
+    }
+  },
+  {
     "page": 937,
     "revision": 49892,
     "locales": [
@@ -450,6 +714,17 @@
     ],
     "notes": {
       "skill:8029": "The level 5 row of bROWiki prints 1.20%. All three MH_SILVERVEIN_RUSH tooltips list 1.250%, between 1,000% and 1,500% in the next rows. The localized table uses 1,250%."
+    }
+  },
+  {
+    "page": 959,
+    "revision": 49916,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:8021": "The bROWiki level table repeats the costs from levels 1–5 at levels 6–10. LATAM SkillInfoList agrees with the original header 44 + 4 × level: 48,52,56,60,64,68,72,76,80,84 SP."
     }
   },
   {
@@ -486,6 +761,31 @@
     }
   },
   {
+    "page": 1998,
+    "revision": 43933,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "item:7312": "The source links both reward potions in the quest text to Jubilee (7312). The reward table and LATAM item descriptions identify Red Potion (501) and Orange Potion (502). The translated links point to the corresponding potions; Milk (519) and all counts are preserved."
+    }
+  },
+  {
+    "page": 1999,
+    "revision": 44260,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "quest:1999-clues": "The turtle, skull, crystal and root landmarks and the three quoted dialogue choices are translated from revision 44260. The LATAM navigation export confirms Grandpa Turtle/Abuelo Tortuga at alberta_in (23,104) and map tur_dun01 as Turtle Island/Isla Tortuga. It does not list the other landmarks at the specified coordinates. Their translated labels are provisional."
+    },
+    "provisionalTerms": [
+      "quest:1999-clues"
+    ]
+  },
+  {
     "page": 2130,
     "revision": 39512,
     "locales": [
@@ -498,6 +798,17 @@
     "provisionalTerms": [
       "npc:Kino"
     ]
+  },
+  {
+    "page": 2142,
+    "revision": 44635,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "dialogue:fourth-verse": "The LaTAM client has two fourth-line entries, OAyCAQ (no period) and OgyCAQ (period). Preserve both as exact alternatives in the guide when requested by the NPC."
+    }
   },
   {
     "page": 2145,
@@ -608,6 +919,17 @@
     ]
   },
   {
+    "page": 2199,
+    "revision": 40896,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "source:party-size": "The infobox says one person but the treasure chest requires a party with another character online. The restriction applies to opening the chest. The second character can be on another map."
+    }
+  },
+  {
     "page": 2231,
     "revision": 40127,
     "locales": [
@@ -630,6 +952,17 @@
     ],
     "notes": {
       "source:instance-duration": "The Portuguese revision gives 2 hours 30 minutes for the instance. LATAM quest 3136 describes a 4-hour dungeon timer. Report the Portuguese duration in the table and record the client discrepancy."
+    }
+  },
+  {
+    "page": 2241,
+    "revision": 27998,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "source:initial-reward": "The bROWiki reward label says Old Blue Box but its linked ID and icon are 617, Old Purple Box. iRO Wiki's walkthrough independently records the purple box from Memo after the five-minute wait: https://irowiki.org/wiki/Help_out_the_Old_Man"
     }
   },
   {
@@ -659,6 +992,17 @@
       "monster:2193",
       "monster:2194"
     ]
+  },
+  {
+    "page": 2284,
+    "revision": 41639,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:18132": "bROWiki calls this NPC the missing person's brother. The PT, ES and EN navigation records all identify a son at malaya 270,278."
+    }
   },
   {
     "page": 2288,
@@ -691,6 +1035,17 @@
     ],
     "notes": {
       "monster:2328": "Revision 39003 uses MA_DRUM (2328) for both the cauldrons and the gongs. Client dialogue rows fX9KCA and fn9KCA display separate labels but do not establish separate monster IDs."
+    }
+  },
+  {
+    "page": 2291,
+    "revision": 27958,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:14437": "The Portuguese route points to eclage 136,169, one cell from Tato at eclage 137,169 in LATAM Navi. The quest journal 11320 identifies Tato. Preserve the source waypoint."
     }
   },
   {
@@ -808,6 +1163,17 @@
     ]
   },
   {
+    "page": 7520,
+    "revision": 50451,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:5019": "The original says the target is at half HP. The PT-BR LATAM tooltip specifies below 50% HP. EN and ES call the target weakened. The localized editions give the explicit threshold."
+    }
+  },
+  {
     "page": 8108,
     "revision": 40631,
     "locales": [
@@ -816,6 +1182,17 @@
     ],
     "notes": {
       "monster:3179": "Revision 40631 calls 3179 and 3186 blue and 3178 and 3185 golden, in both ordinary and Archbishop groups. The client has the same English and Spanish names for both colors; the guide distinguishes them explicitly. The regional community database reverses the Portuguese colors. The entries retain the database spellings separately from the source and client designations."
+    }
+  },
+  {
+    "page": 9029,
+    "revision": 49877,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:8008": "The bROWiki infobox formula would produce negative durations. The level table and all three client tooltips give 1, 3 and 5 minutes. These are the durations in both localized infoboxes."
     }
   },
   {
@@ -966,6 +1343,28 @@
     }
   },
   {
+    "page": 10427,
+    "revision": 50866,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:5222": "The PT level table gives 80 to 120 SP. The LATAM level entries give 94, 102, 110, 118 and 126, matching the formula in the original infobox. bROWiki lists an interval per skill level. The PT client tooltip lists 0.3 seconds without a level breakdown. The per-level measurements are attributed to bROWiki."
+    }
+  },
+  {
+    "page": 10428,
+    "revision": 52077,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:5225": "The source gives 0.7 seconds between hits and a 31×31 first hit at Climax stage 5. The PT client tooltip gives 0.1 seconds and 32×32. The EN and ES tooltips promise a delayed second hit and a screen-wide initial hit without exact dimensions or delay. The localized descriptions give those common effects and attribute the conflicting numbers."
+    }
+  },
+  {
     "page": 10429,
     "revision": 51483,
     "locales": [
@@ -996,6 +1395,53 @@
     ],
     "notes": {
       "skill:5230": "The PT table gives 4,450% for the meteorites at level 7. All three AG_ASTRAL_STRIKE tooltips give 4,550%. This is the meteorite value, distinct from the normal asteroid impact and the enhanced impact against Undead and Dragon monsters."
+    }
+  },
+  {
+    "page": 10433,
+    "revision": 52074,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:5215": "All three regional tooltips for Destructive Hurricane give +50% at Climax stage 5. bROWiki gives +70% in this summary but +50% on the spell page.",
+      "skill:5222": "All three All Bloom tooltips give an 85,000% MATK stage-5 final hit. The summary table gives 7,000%. The dedicated bROWiki spell page also specifies 85,000%.",
+      "skill:5225": "bROWiki gives a 31×31 initial stage-5 hit. The PT tooltip gives 32×32 and EN/ES describe screen-wide damage. The following hit affects 5×5 cells in all three tooltips.",
+      "skill:5218": "At stage 1 the EN and PT tooltips and bROWiki describe reduced damage and two simultaneous rock pillars. The ES tooltip instead says «En lugar de reducir el daño». The PT tooltip and bROWiki quantify the decrease at 50%."
+    }
+  },
+  {
+    "page": 10435,
+    "revision": 51482,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:5234": "The original infobox describes a 3×9 line and a 1×8 diagonal, but copies 5×5 and 7×7 zones into its table. The LATAM tooltip describes damage in a straight line. The localized table labels the square areas as source-only values."
+    }
+  },
+  {
+    "page": 10436,
+    "revision": 51479,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:5235": "The regional EN and ES tooltips specify that the explosion changes from one attack displayed as two hits to two separate attacks. The PT tooltip instead describes two hits becoming three. The localized editions follow their respective clients."
+    }
+  },
+  {
+    "page": 10437,
+    "revision": 51755,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:5237": "The skill level table gives 45, 55, 65, 75 and 85 SP. The regional level entries give 84, 87, 90, 93 and 96, matching the infobox formula (81 + 3 × skill level)."
     }
   },
   {
@@ -1118,6 +1564,17 @@
     ],
     "notes": {
       "class:source-description": "bROWiki oldid=50602 marks this class as future content and reuses the Maestro introduction from page 10358 (oldid=47853). The copied skill list and mechanics are not evidence about Alitea."
+    }
+  },
+  {
+    "page": 11215,
+    "revision": 48780,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:5402": "The Portuguese guide identifies the ammunition merchant only as “Justiceira” without map, coordinates or an NPC ID. The regional skill descriptions identify grenade mastery but do not name the merchant. The guide keeps the Portuguese designation with attribution."
     }
   },
   {

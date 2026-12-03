@@ -303,11 +303,23 @@
   "1744:en": {
     "user-content-Constru.C3.A7.C3.A3o_do_Personagem": [
       "construction-of-the-character"
+    ],
+    "user-content-Esgrimistas": [
+      "the-sgrimists"
+    ],
+    "user-content-Lanceiros": [
+      "the-lancers"
     ]
   },
   "1744:es": {
     "user-content-Constru.C3.A7.C3.A3o_do_Personagem": [
       "construccion-del-personaje"
+    ],
+    "user-content-Esgrimistas": [
+      "esgrimistas"
+    ],
+    "user-content-Lanceiros": [
+      "lanzadores"
     ]
   },
   "1745:en": {
@@ -353,11 +365,23 @@
   "1750:en": {
     "user-content-Constru.C3.A7.C3.A3o_do_Personagem": [
       "construction-of-the-character"
+    ],
+    "user-content-Duelistas": [
+      "duelists"
+    ],
+    "user-content-Cr.C3.ADticos": [
+      "criticists"
     ]
   },
   "1750:es": {
     "user-content-Constru.C3.A7.C3.A3o_do_Personagem": [
       "construccion-del-personaje"
+    ],
+    "user-content-Duelistas": [
+      "duelistas"
+    ],
+    "user-content-Cr.C3.ADticos": [
+      "criticos"
     ]
   },
   "1751:en": {
@@ -593,11 +617,23 @@
   "1778:en": {
     "user-content-Constru.C3.A7.C3.A3o_do_Personagem": [
       "construction-of-the-character"
+    ],
+    "user-content-Lenhadores": [
+      "the-lenters"
+    ],
+    "user-content-Farmac.C3.AAuticos": [
+      "pharmaceuticals"
     ]
   },
   "1778:es": {
     "user-content-Constru.C3.A7.C3.A3o_do_Personagem": [
       "construccion-del-personaje"
+    ],
+    "user-content-Lenhadores": [
+      "lendadores"
+    ],
+    "user-content-Farmac.C3.AAuticos": [
+      "farmacias"
     ]
   },
   "1779:en": {
@@ -693,11 +729,17 @@
   "1789:en": {
     "user-content-Constru.C3.A7.C3.A3o_do_Personagem": [
       "construction-of-the-character"
+    ],
+    "user-content-Rankeiros": [
+      "ranks"
     ]
   },
   "1789:es": {
     "user-content-Constru.C3.A7.C3.A3o_do_Personagem": [
       "construccion-del-personaje"
+    ],
+    "user-content-Rankeiros": [
+      "ranqueiros"
     ]
   },
   "1790:en": {
@@ -1368,11 +1410,17 @@
   "2242:en": {
     "wiki-start": [
       "the-traditional-weapon"
+    ],
+    "user-content-Encantando": [
+      "encouraged"
     ]
   },
   "2242:es": {
     "wiki-start": [
       "armas-tradicionales"
+    ],
+    "user-content-Encantando": [
+      "encantando"
     ]
   },
   "2246:en": {
@@ -3272,6 +3320,150 @@
   "10420:es": {
     "user-content-Nega.C3.A7.C3.A3o_M.C3.A1gica": [
       "la-negacion-magica"
+    ]
+  },
+  "322:en": {
+    "user-content-Efeitos_positivos": [
+      "positive-effects"
+    ],
+    "user-content-Efeitos_negativos": [
+      "the-negative-effects"
+    ]
+  },
+  "328:en": {
+    "user-content-Efeitos_negativos": [
+      "the-negative-effects"
+    ]
+  },
+  "332:en": {
+    "user-content-Lan.C3.A7a_Lunar": [
+      "lunar-launch"
+    ]
+  },
+  "332:es": {
+    "user-content-Lan.C3.A7a_Lunar": [
+      "lanza-lunar"
+    ]
+  },
+  "336:en": {
+    "user-content-Efeitos_removidos": [
+      "effects-removed"
+    ]
+  },
+  "336:es": {
+    "user-content-Efeitos_removidos": [
+      "efectos-eliminados"
+    ]
+  },
+  "360:en": {
+    "user-content-Poder_Venenoso": [
+      "the-venus-power"
+    ]
+  },
+  "360:es": {
+    "user-content-Poder_Venenoso": [
+      "poder-venenoso"
+    ]
+  },
+  "365:en": {
+    "user-content-Efeitos_no_oponente": [
+      "effects-on-the-opponent"
+    ]
+  },
+  "365:es": {
+    "user-content-Efeitos_no_usu.C3.A1rio": [
+      "efechos-en-el-usuario"
+    ],
+    "user-content-Efeitos_no_oponente": [
+      "efectos-en-el-oponente"
+    ]
+  },
+  "369:en": {
+    "user-content-Ferida_de_Corvo": [
+      "the-wound-of-the-corv"
+    ]
+  },
+  "369:es": {
+    "user-content-Ferida_de_Corvo": [
+      "heridas-de-corvo"
+    ]
+  },
+  "705:en": {
+    "user-content-Impactado": [
+      "impacted"
+    ]
+  },
+  "705:es": {
+    "user-content-Impactado": [
+      "impacto"
+    ]
+  },
+  "816:en": {
+    "user-content-Ferida_Cruzada": [
+      "the-crown-wound"
+    ]
+  },
+  "816:es": {
+    "user-content-Ferida_Cruzada": [
+      "heridas-cruzadas"
+    ]
+  },
+  "892:en": {
+    "user-content-B.C3.AAn.C3.A7.C3.A3o_Ofensiva": [
+      "blessing-of-offensive"
+    ],
+    "user-content-Nota": [
+      "note-of"
+    ]
+  },
+  "892:es": {
+    "user-content-B.C3.AAn.C3.A7.C3.A3o_Ofensiva": [
+      "la-bendicion-ofensiva"
+    ]
+  },
+  "2196:en": {
+    "wiki-start": [
+      "the-peace-in-arunafeltz"
+    ]
+  },
+  "2196:es": {
+    "wiki-start": [
+      "la-paz-en-arunafeltz"
+    ]
+  },
+  "2212:en": {
+    "wiki-start": [
+      "new-attitude"
+    ]
+  },
+  "2212:es": {
+    "wiki-start": [
+      "nueva-actitud"
+    ]
+  },
+  "2241:es": {
+    "wiki-start": [
+      "ayuda-al-viejo"
+    ]
+  },
+  "2291:en": {
+    "wiki-start": [
+      "the-dreaming-boy"
+    ]
+  },
+  "2291:es": {
+    "wiki-start": [
+      "nino-sonador"
+    ]
+  },
+  "2316:en": {
+    "user-content-Mudan.C3.A7a_de_Classe:_Superaprendizes_EX": [
+      "change-of-class-superapprentice"
+    ]
+  },
+  "2316:es": {
+    "user-content-Mudan.C3.A7a_de_Classe:_Superaprendizes_EX": [
+      "cambios-de-clase-superaprendizes-ex"
     ]
   }
 }

@@ -281,7 +281,26 @@ def build(manifest, navigation, originals, item_dir):
                                else " ".join(client[kind, number]["descriptions"][locale]))
                 if not re.search(r"(?<!\w)" + re.escape(label) + r"(?!\w)", COLOR.sub("", description), re.I):
                     raise ValueError(f"Missing status effect {label} in {locale}/{kind}:{number}")
-        entities["status:wiki-" + redirect] = record
+        status_id = config["statusId"]
+        icon = navigation["statusIcons"][str(status_id)]
+        if icon["pt"] != names["pt"]:
+            raise ValueError(f"Portuguese status icon {status_id} does not match {redirect}")
+        record["code"] = client["status", status_id]["code"]
+        record["iconNames"] = named(icon, "client-status-icon")
+        for lang, label in icon.items():
+            if label != names[lang]:
+                aliases = record.setdefault("clientAliases", {}).setdefault(lang, [])
+                if label not in aliases:
+                    aliases.append(label)
+        entities[f"status:{status_id}"] = record
+
+    for status_id, code in decisions["climaxStatuses"].items():
+        row = client["status", int(status_id)]
+        names = navigation["statusIcons"][status_id]
+        if row["code"] != code or names != row["names"]:
+            raise ValueError(f"Climax status identity changed at {status_id}")
+        entities["status:" + status_id] = {"code": code, "names": named(names, "client-status-icon")}
+
 
     ui_source = decisions["sources"]["client-interface"]
     ui_source["sha256"] = navigation["hashes"][ui_source["file"]]

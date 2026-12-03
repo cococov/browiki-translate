@@ -85,6 +85,11 @@
       "status": "verified",
       "version": "navigation",
       "location": "System/{english,spanish}/OngoingQuestInfoList_True.lub, quest 3137.Title. Quest 3136.Description independently names the same instance boss."
+    },
+    "client-status-icon": {
+      "status": "verified",
+      "version": "client",
+      "location": "LATAM stateicon/efstids.lub and stateiconinfo_{enus,eses,ptbr}.lub. The first visible description line names the status icon. Hashes are recorded under navigation."
     }
   },
   "maps": {
@@ -1522,6 +1527,12 @@
       "code": "G_WAKWAK",
       "sourcePage": 2289,
       "pt": "Fantoche de Bakonawa"
+    },
+    "2327": {
+      "key": "wDSvCA",
+      "code": "BANGUNGOT_3",
+      "pt": "Pilar dos Espíritos",
+      "sourcePage": 2287
     }
   },
   "statTooltips": {
@@ -2327,6 +2338,186 @@
       "esActor": "Chainheart",
       "quest": 10090,
       "field": "Summary"
+    },
+    "14415": {
+      "at": [
+        "ecl_fild01",
+        100,
+        323
+      ],
+      "pt": "Guarda de segurança",
+      "esNavigation": "Funcionario de inmigración",
+      "esActor": "guardia de seguridad",
+      "quest": 11311,
+      "field": "Summary"
+    },
+    "14417": {
+      "at": [
+        "ecl_fild01",
+        111,
+        320
+      ],
+      "pt": "Oficial de Imigração",
+      "esNavigation": "Turista",
+      "esActor": "oficial de inmigración",
+      "quest": 11310,
+      "field": "Description"
+    },
+    "14429": {
+      "at": [
+        "eclage",
+        102,
+        32
+      ],
+      "pt": "Fada Carpinteira",
+      "esNavigation": "Golie",
+      "esActor": "Fon",
+      "quest": 11314,
+      "field": "Summary"
+    },
+    "14432": {
+      "at": [
+        "ecl_fild01",
+        192,
+        94
+      ],
+      "pt": "Golie",
+      "esNavigation": "Glaces",
+      "esActor": "Golie",
+      "quest": 11313,
+      "field": "Summary"
+    },
+    "14433": {
+      "at": [
+        "eclage",
+        283,
+        275
+      ],
+      "pt": "Glaces",
+      "esNavigation": "Yube",
+      "esActor": "Glaces",
+      "quest": 11315,
+      "field": "Summary"
+    },
+    "14434": {
+      "at": [
+        "eclage",
+        191,
+        200
+      ],
+      "pt": "Yube",
+      "esNavigation": "Barato",
+      "esActor": "Yube",
+      "quest": 11316,
+      "field": "Summary"
+    },
+    "14435": {
+      "at": [
+        "ecl_in01",
+        73,
+        51
+      ],
+      "pt": "Murah",
+      "esNavigation": "Shul",
+      "esActor": "Murah",
+      "quest": 11318,
+      "field": "Summary"
+    },
+    "14436": {
+      "at": [
+        "eclage",
+        265,
+        166
+      ],
+      "pt": "Shul",
+      "esNavigation": "Este",
+      "esActor": "Shul",
+      "quest": 11319,
+      "field": "Summary"
+    },
+    "14437": {
+      "at": [
+        "eclage",
+        137,
+        169
+      ],
+      "pt": "Tato",
+      "esNavigation": "Moreng",
+      "esActor": "Tato",
+      "quest": 11320,
+      "field": "Summary"
+    },
+    "14438": {
+      "at": [
+        "eclage",
+        266,
+        216
+      ],
+      "pt": "Moreng",
+      "esNavigation": "Anciano",
+      "esActor": "Moreng",
+      "quest": 11324,
+      "field": "Summary"
+    },
+    "14439": {
+      "at": [
+        "ecl_in01",
+        60,
+        71
+      ],
+      "pt": "Velho",
+      "esNavigation": "Viajero",
+      "esActor": "anciano",
+      "quest": 11326,
+      "field": "Summary"
+    },
+    "14440": {
+      "at": [
+        "ecl_fild01",
+        97,
+        315
+      ],
+      "pt": "Viajante",
+      "esNavigation": "Comerciante de sacos",
+      "esActor": "viajante",
+      "quest": 11327,
+      "field": "Summary"
+    },
+    "14441": {
+      "at": [
+        "ecl_in01",
+        70,
+        88
+      ],
+      "pt": "Mercador Sack",
+      "esNavigation": "Oliver",
+      "esActor": "Comerciante",
+      "quest": 11328,
+      "field": "Summary"
+    },
+    "14442": {
+      "at": [
+        "ecl_in01",
+        44,
+        53
+      ],
+      "pt": "Entregador",
+      "esNavigation": "Du Lian",
+      "esActor": "repartidor",
+      "quest": 11333,
+      "field": "Description"
+    },
+    "18115": {
+      "at": [
+        "dew_fild01",
+        127,
+        240
+      ],
+      "pt": "Gatti",
+      "esNavigation": "Gatos",
+      "esActor": "Gatti",
+      "quest": 5053,
+      "field": "Summary"
     }
   },
   "statusEffects": {
@@ -2345,7 +2536,8 @@
           "en": "Darkness",
           "es": "Oscuridad"
         }
-      }
+      },
+      "statusId": 1205
     },
     "10798": {
       "kind": "skill",
@@ -2354,7 +2546,8 @@
         "pt": "Esfriamento",
         "en": "Rapid Cooling",
         "es": "Congelación súbita"
-      }
+      },
+      "statusId": 1208
     },
     "10799": {
       "kind": "item",
@@ -2371,7 +2564,8 @@
           "en": "Fire",
           "es": "Incendio"
         }
-      }
+      },
+      "statusId": 1212
     },
     "10800": {
       "kind": "item",
@@ -2388,7 +2582,8 @@
           "en": "Misfortune",
           "es": "Infortunio"
         }
-      }
+      },
+      "statusId": 1213
     },
     "10801": {
       "kind": "skill",
@@ -2397,7 +2592,8 @@
         "pt": "Concretação",
         "en": "Crystallization",
         "es": "Cristalización"
-      }
+      },
+      "statusId": 1211
     },
     "10802": {
       "kind": "skill",
@@ -2406,7 +2602,8 @@
         "pt": "Eletrificação",
         "en": "Torrent",
         "es": "Corriente intensa"
-      }
+      },
+      "statusId": 1210
     },
     "10803": {
       "kind": "item",
@@ -2423,7 +2620,8 @@
           "en": "Severe Poison",
           "es": "Veneno intenso"
         }
-      }
+      },
+      "statusId": 1214
     },
     "10804": {
       "kind": "item",
@@ -2432,7 +2630,8 @@
         "pt": "Letargia",
         "en": "Lethargy",
         "es": "Letargo"
-      }
+      },
+      "statusId": 1207
     },
     "10805": {
       "kind": "item",
@@ -2449,7 +2648,8 @@
           "en": "Silence",
           "es": "Silencio"
         }
-      }
+      },
+      "statusId": 1206
     },
     "10806": {
       "kind": "item",
@@ -2466,7 +2666,15 @@
           "en": "Depression",
           "es": "Melancolía"
         }
-      }
+      },
+      "statusId": 1215
     }
+  },
+  "climaxStatuses": {
+    "1151": "EFST_CLIMAX_DES_HU",
+    "1152": "EFST_CLIMAX",
+    "1182": "EFST_CLIMAX_EARTH",
+    "1183": "EFST_CLIMAX_BLOOM",
+    "1184": "EFST_CLIMAX_CRYIMP"
   }
 }

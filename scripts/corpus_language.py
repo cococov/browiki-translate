@@ -52,6 +52,23 @@ LEVEL_RANGE = re.compile(r"\[Nv\.\s*(\d+)\s*~\s*(\d+)\]")
 BLOCK_TAGS = {"td", "th", "li", "span", "p", "b", "i", "code", "small", "font", "em", "strong"}
 
 
+def class_table_label(node, field, source, locale, labels):
+    """Class equipment icons, equipment rows and sprite tabs have their own vocabulary."""
+    pair = labels.get(normalize(source))
+    if pair is None:
+        return None
+    icon = field == "alt" and node.tag == "img" and "/W_" in node.get("src", "")
+    tab = field == "text" and node.tag == "a" and node.get("href", "").startswith("#tabber-")
+    # Attack-speed tables link to example items but display the weapon category.
+    cell = field == "text" and node.tag in {"td", "a"} and node.xpath(
+        "ancestor-or-self::td[1][not(preceding-sibling::*)]/ancestor::table[1]"
+        "[./tbody/tr[1]/th/a[@href='/wiki/1834'] or ./tr[1]/th/a[@href='/wiki/1834']]"
+    )
+    if icon or tab or cell:
+        return preserve_space(source, pair[LANGUAGES.index(locale)])
+    return None
+
+
 def active_skill_type(node, source, locale):
     if node.tag != "td" or len(node) or source.strip() != "Ativa":
         return None
@@ -110,6 +127,10 @@ def structured_term(page, node, field, source, locale):
         return None
     if page == 77 and value.casefold() in LABELS and (context.tag in {"th", "td"} or next(context.iterancestors("td", "th"), None) is not None):
         return preserve_space(source, LABELS[value.casefold()][order])
+    if (page == 707 and context.tag == "td" and value == "1,2 segundos"
+            and context.xpath("self::td[count(preceding-sibling::td)=3][../th[1][normalize-space(.)='7']]")):
+        # SR_GATEOFHELL has a 2200 ms variable cast at level 7. Level 2 really is 1200 ms.
+        return preserve_space(source, "2.2 seconds" if locale == "en" else "2,2 segundos")
     if label := cast_time_component(context, value, locale):
         return preserve_space(source, label)
     if (locale == "en" and context.tag == "td" and not len(context)

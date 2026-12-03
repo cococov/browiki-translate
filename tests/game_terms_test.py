@@ -31,10 +31,15 @@ class GameTermsTest(unittest.TestCase):
                 self.assertTrue(row.get("witnesses"), key)
 
     def test_status_effects_keep_the_item_and_skill_names_attested_by_the_client(self):
-        record = self.terms.entities["status:wiki-10797"]
+        record = self.terms.entities["status:1205"]
         self.assertEqual(record["section"], [74, "Escuridão"])
         self.assertEqual(record["names"]["es"], ["Oscuridad Profunda", "client-items"])
         self.assertEqual(record["clientAliases"]["es"], ["Oscuridad"])
+        self.assertEqual(record["iconNames"]["en"], ["Pitch Black", "client-status-icon"])
+        poison = self.terms.entities["status:1214"]
+        self.assertEqual(poison["iconNames"]["en"][0], "Reading")
+        self.assertEqual(poison["names"]["en"][0], "Severe Poison")
+        self.assertEqual(self.terms.entities["status:1151"]["names"]["es"][0], "Céfiro")
         node = html.fromstring('<a href="/wiki/10800">Azar</a>')
         self.assertEqual(self.terms.linked(node, "Azar", "en"), "Unlucky")
         self.assertEqual(self.terms.linked(node, "Azar", "es"), "Infortunio")

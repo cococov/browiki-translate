@@ -13,7 +13,7 @@ if (!values.client || !values.tools || !values.output) {
 
 const moduleUrl = path => pathToFileURL(resolve(values.tools, "scripts", path)).href;
 const { openGrf, closeGrf, extractFile, normalize } = await import(moduleUrl("build-reference-db.mjs"));
-const { readLuaTables, clientText } = await import(moduleUrl("client-assets/lua-tables.mjs"));
+const { readLuaTables, clientText, luaArray } = await import(moduleUrl("client-assets/lua-tables.mjs"));
 const { validClientName, resolveJobSymbols } = await import(moduleUrl("build-client-assets.mjs"));
 
 const hashes = {};
@@ -55,6 +55,7 @@ for (const [locale, suffix] of Object.entries({ en: "enUS", es: "esES", pt: "ptB
 const npcs = {};
 const dialogue = {};
 const interfaceMessages = {};
+const statusIcons = {};
 const clanKeys = new Set(Object.keys(decisions.clanDialogue));
 const dialogueKeys = new Set([...clanKeys, ...Object.values(decisions.monsterDialogue).map(row => row.key)]);
 let jobs;
@@ -80,6 +81,19 @@ try {
     if (!interfaceMessages[key]) throw new Error("Missing client interface message " + key);
   }
   const prefix = "data/luafiles514/lua files/";
+  const statePath = prefix + "stateicon/";
+  const globals = readLuaTables(resource(statePath + "efstids.lub"), new Map(), { stopAtGlobal: "EFST_IDs" });
+  const statusIds = new Set([...Object.keys(decisions.climaxStatuses).map(Number),
+    ...Object.values(decisions.statusEffects).map(effect => effect.statusId)]);
+  for (const [locale, suffix] of Object.entries({ en: "enus", es: "eses", pt: "ptbr" })) {
+    const table = readLuaTables(resource(statePath + "stateiconinfo_" + suffix + ".lub"), new Map(globals)).get("StateIconList_string");
+    for (const id of statusIds) {
+      const lines = luaArray(table.get(id)?.get("descript"));
+      const name = lines[0] && clientText(lines[0].get(1)).trim();
+      if (!name || name.includes("%s")) throw new Error(`Missing ${locale} icon name for status ${id}`);
+      (statusIcons[id] ??= {})[locale] = name;
+    }
+  }
   const general = readLuaTables(resource(prefix + "datainfo/jobidentity.lub")).get("JTtbl");
   const player = readLuaTables(resource(prefix + "admin/pcidentity.lub")).get("pcJobTbl");
   const gender = readLuaTables(resource(prefix + "datainfo/pcjobnamegender_f.lub"), new Map(), { stopAtGlobal: "pcJobTbl2" }).get("pcJobTbl2");
@@ -140,4 +154,4 @@ try {
   closeGrf(grf);
 }
 if (!Object.keys(npcs).length) throw new Error("No NPC names joined to the translation tables");
-await writeFile(values.output, JSON.stringify({ hashes, unreadableLocaleFiles, maps, npcs, quests, jobs, dialogue, interfaceMessages, npcJournalNames }) + "\n");
+await writeFile(values.output, JSON.stringify({ hashes, unreadableLocaleFiles, maps, npcs, quests, jobs, dialogue, interfaceMessages, npcJournalNames, statusIcons }) + "\n");
