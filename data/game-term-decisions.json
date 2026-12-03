@@ -650,14 +650,29 @@
     },
     "instance:salao_ymir": {
       "names": {
-        "en": ["Ritual Chamber", "client"],
-        "es": ["Salón de Ymir", "client"],
-        "pt": ["Salão de Ymir", "client"]
+        "en": [
+          "Ritual Chamber",
+          "client"
+        ],
+        "es": [
+          "Salón de Ymir",
+          "client"
+        ],
+        "pt": [
+          "Salão de Ymir",
+          "client"
+        ]
       },
       "regionalAliases": {
         "en": [
-          ["Room of Consciousness", "client-quest-log"],
-          ["Ymir Hall", "editorial"]
+          [
+            "Room of Consciousness",
+            "client-quest-log"
+          ],
+          [
+            "Ymir Hall",
+            "editorial"
+          ]
         ]
       }
     },
@@ -2077,6 +2092,78 @@
       "code": "MD_NINJA_GHOST",
       "sourcePage": 11119,
       "pt": "Alma de Yeongwi"
+    },
+    "1629": {
+      "key": "HYkB",
+      "code": "HILL_WIND",
+      "sourcePage": 7890,
+      "pt": "Vento da Colina"
+    },
+    "3626": {
+      "key": "l44B",
+      "code": "EP16_2_H_HUNTER_V",
+      "sourcePage": 8371,
+      "pt": "Caça-Coração Gigante"
+    },
+    "3627": {
+      "key": "lo4B",
+      "code": "EP16_2_H_HUNTER_MD",
+      "sourcePage": 8371,
+      "pt": "Caça-Coração"
+    },
+    "3628": {
+      "key": "lY4B",
+      "code": "EP16_2_H_HUNTER_EV",
+      "sourcePage": 8371,
+      "pt": "Malícia"
+    },
+    "3810": {
+      "key": "JY4B",
+      "code": "MD_KING_PORING",
+      "sourcePage": 7890,
+      "pt": "Rei Poring"
+    },
+    "3811": {
+      "key": "JI4B",
+      "code": "MD_GOLDRING",
+      "sourcePage": 7890,
+      "pt": "Dourading Gigante"
+    },
+    "3812": {
+      "key": "Io4B",
+      "code": "MD_AMERING",
+      "sourcePage": 7890,
+      "pt": "Amering Gigante"
+    },
+    "3813": {
+      "key": "I44B",
+      "code": "MD_DROPS",
+      "sourcePage": 7890,
+      "pt": "Drops Encorpado"
+    },
+    "3814": {
+      "key": "J44B",
+      "code": "MD_POPORING",
+      "sourcePage": 7890,
+      "pt": "Poporing Encorpado"
+    },
+    "3815": {
+      "key": "KI4B",
+      "code": "MD_PORING",
+      "sourcePage": 7890,
+      "pt": "Poring Encorpado"
+    },
+    "3816": {
+      "key": "Jo4B",
+      "code": "MD_MARIN",
+      "sourcePage": 7890,
+      "pt": "Marin Encorpado"
+    },
+    "21445": {
+      "key": "eAVdDQ",
+      "code": "MD_HAPPY_CLOUD",
+      "sourcePage": 11114,
+      "pt": "Heeun"
     }
   },
   "statTooltips": {

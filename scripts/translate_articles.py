@@ -265,6 +265,23 @@ def update_skill_prerequisite(document, page, revision):
 # Coordinates from client Navi_Npc, keyed by the bROWiki page, revision and source marker.
 # 17898 is the ruler of Moscovia. 21585 is Rachel's Madogear Manager.
 REVIEWED_COORDINATES = {
+    (8371, 43648): {
+        ("pub_cat", "85", "105"): ("pub_cat", "86", "105"),  # Court Magician Nillem (24489)
+        ("ein_fild04", "281", "333"): ("ein_fild04", "281", "337"),  # Julian (23965)
+    },
+    (11114, 49732): {
+        ("payon", "215", "202"): ("payon", "213", "202"),  # Signpost (27837)
+        ("mjolnir_03", "283", "252"): ("mjolnir_03", "280", "252"),  # Eunha (27840)
+        ("veins", "236", "110"): ("veins", "238", "110"),  # Veil (27844)
+        ("einbech", "155", "243"): ("einbech", "156", "243"),  # Person in Need (27846)
+        ("morroc", "235", "73"): ("morocc", "237", "73"),  # M (27849)
+        # Marked sites from the in-game quest journal (17544).
+        ("moc_fild12", "230", "227"): ("moc_fild12", "232", "228"),
+        ("moc_fild12", "233", "61"): ("moc_fild12", "234", "59"),
+        ("moc_fild18", "127", "222"): ("moc_fild18", "125", "222"),
+        ("moc_fild18", "312", "191"): ("moc_fild18", "314", "192"),
+        ("moc_fild17", "218", "258"): ("moc_fild17", "219", "258"),
+    },
     (148, 49187): {("dali02", "46", "96"): ("dali02", "45", "96")},  # Continental Guard (14559)
     (11117, 49750): {("einbech", "236", "78"): ("einbech", "237", "79")},  # Elena, quest journal 16602–16604
     (146, 38924): {

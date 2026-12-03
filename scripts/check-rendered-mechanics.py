@@ -72,6 +72,14 @@ CASES = (
      r"Form a one-person party and accept the challenge", r"Forma un grupo de una sola persona y acepta el reto"),
     (11117, 49750, "li", r"destruir a instância e solicitá-la novamente",
      r"destroy the old instance and reserve a new one", r"destruye la instancia anterior y reserva una nueva"),
+    (8580, 51422, "tr", r"^1\s+700%\s+20$", r"^1\s+800%\s+20$", r"^1\s+800%\s+20$"),
+    (8580, 51422, "block", r"Drena 1 de SP por segundo",
+     r"drains 1 SP per second", r"consume 1 SP por segundo"),
+    (8590, 51425, "tr", r"^7\s+2\.225%\s+76$", r"^7\s+2,250%\s+76$", r"^7\s+2\.250%\s+76$"),
+    (8371, 43648, "link:3628", r"^Malícia$", r"^Heart Hunter Ebel$", r"^Cazacorazones Ebel$"),
+    (8383, 25587, "li", r"Juno com 3 Natureza Grandiosa",
+     r"Juno with 4 Great Nature", r"Juno con 4 Gran Naturaleza"),
+    (11219, 51633, "td", r"^6 Projéteis$", r"^6 equipped bullets$", r"^6 balas equipadas$"),
 )
 
 
@@ -81,6 +89,9 @@ def texts(tree, selector):
         elements = [node for node in tree.iter("a") if node.get("href", "").rstrip("/").endswith(suffix)]
     elif selector == "block":
         elements = tree.xpath(".//p|.//li|.//td")
+    elif selector == "tr":
+        return (" ".join(" ".join(cell.text_content().split()) for cell in row)
+                for row in tree.iter("tr"))
     else:
         elements = tree.iter(selector)
     return (" ".join(e.text_content().split()) for e in elements)

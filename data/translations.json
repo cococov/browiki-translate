@@ -309,7 +309,7 @@
     "sourceRevision": 51945,
     "title": "MVP",
     "description": "How to recognize MVP monsters, who receives the MVP reward, and how its bonus EXP and item drops work.",
-    "htmlFile": "en/81-2355df68d4455115ffc5.html"
+    "htmlFile": "en/81-506af61ce22b866d4904.html"
   },
   {
     "id": 81,
@@ -317,7 +317,7 @@
     "sourceRevision": 51945,
     "title": "MVP",
     "description": "Cómo reconocer a los monstruos MVP, quién recibe la recompensa y cómo se reparten los objetos y la EXP adicional.",
-    "htmlFile": "es/81-e06721a78d68931f0b7d.html"
+    "htmlFile": "es/81-e09c8ee2915c001c4246.html"
   },
   {
     "id": 82,
@@ -18236,18 +18236,16 @@
     "locale": "en",
     "sourceRevision": 46677,
     "title": "Harmonic Lick",
-    "description": "Start a refined duet. The user and members of the party It will have a random effect temporarily. Only 1 effect from the list will be activated randomly:",
-    "automatic": true,
-    "htmlFile": "en/2502-e08078a66433910b62e7.html"
+    "description": "Play an ensemble that gives you and each nearby party member one random bonus for 60 seconds.",
+    "htmlFile": "en/2502-fbe82ffc5126d064faec.html"
   },
   {
     "id": 2502,
     "locale": "es",
     "sourceRevision": 46677,
     "title": "Fraseo Armónico",
-    "description": "Comienza un dueto refinado. El usuario y los miembros del grupo Se producen efectos aleatorios temporalmente. Sólo 1 efecto de la lista se activará aleatoriamente:",
-    "automatic": true,
-    "htmlFile": "es/2502-21d26053b3e8373ecbf3.html"
+    "description": "Interpreta un ensamble que otorga un bono aleatorio durante 60 segundos a ti y a cada miembro de tu grupo que esté cerca.",
+    "htmlFile": "es/2502-b1d11243da7d4e5caa6c.html"
   },
   {
     "id": 2568,
@@ -21515,8 +21513,7 @@
     "sourceRevision": 40625,
     "title": "Poring Village",
     "description": "Visit the island where the Porings live. This instance is open to characters from base level 30 to 60.",
-    "automatic": true,
-    "htmlFile": "en/7890-c4e6429ed915a75accef.html"
+    "htmlFile": "en/7890-f8935b740c42adb7cdf6.html"
   },
   {
     "id": 7890,
@@ -21524,8 +21521,7 @@
     "sourceRevision": 40625,
     "title": "Aldea de los Porings",
     "description": "Visita la isla donde viven los Porings. Pueden entrar personajes de nivel base 30 a 60.",
-    "automatic": true,
-    "htmlFile": "es/7890-23bf862b8180b5d0060f.html"
+    "htmlFile": "es/7890-e9ea97a5cfe65fc43cec.html"
   },
   {
     "id": 7891,
@@ -21869,8 +21865,7 @@
     "sourceRevision": 43648,
     "title": "Military Base",
     "description": "Train with the rebels at the military base and face their newest recruit.",
-    "automatic": true,
-    "htmlFile": "en/8371-86de71bff2ed123299c9.html"
+    "htmlFile": "en/8371-1da16ed84309be720577.html"
   },
   {
     "id": 8371,
@@ -21878,8 +21873,7 @@
     "sourceRevision": 43648,
     "title": "Base Militar",
     "description": "Entrena con los rebeldes en la base militar y enfréntate a su nueva recluta.",
-    "automatic": true,
-    "htmlFile": "es/8371-bd0a89d050b41ae3a507.html"
+    "htmlFile": "es/8371-07e2d7fef94ba072061f.html"
   },
   {
     "id": 8372,
@@ -21906,7 +21900,7 @@
     "title": "Terra Gloria",
     "description": "Track down the stolen royal crown. The investigation begins in Prontera Castle and leads into the Republic of Schwartzwald.",
     "automatic": true,
-    "htmlFile": "en/8380-2212bce30a2a1aff5f54.html"
+    "htmlFile": "en/8380-539386422b85fa08e8dc.html"
   },
   {
     "id": 8380,
@@ -21915,7 +21909,7 @@
     "title": "Terra Gloria",
     "description": "Sigue la pista de la corona real robada. La investigación comienza en el castillo de Prontera y continúa en la República de Schwartzwald.",
     "automatic": true,
-    "htmlFile": "es/8380-5a30d53c087b4645bec5.html"
+    "htmlFile": "es/8380-81e675d62caae6b00eca.html"
   },
   {
     "id": 8382,
@@ -21939,8 +21933,7 @@
     "sourceRevision": 25587,
     "title": "Teleportation Ban",
     "description": "Find out why an agreement with Rekenber prevents teleportation to cities within the Republic of Schwartzwald.",
-    "automatic": true,
-    "htmlFile": "en/8383-93bf158d9e0e793de63f.html"
+    "htmlFile": "en/8383-6753fab51fb47d94f510.html"
   },
   {
     "id": 8383,
@@ -21948,8 +21941,7 @@
     "sourceRevision": 25587,
     "title": "Prohibición de la teletransportación",
     "description": "Descubre por qué un acuerdo con Rekenber impide ofrecer teletransporte a las ciudades de la República de Schwartzwald.",
-    "automatic": true,
-    "htmlFile": "es/8383-856921e81da090b5e733.html"
+    "htmlFile": "es/8383-7ddc974b070052ae39a0.html"
   },
   {
     "id": 8386,
@@ -21958,7 +21950,7 @@
     "title": "Clana Nemieri",
     "description": "Clana Nemieri is a secret weapons store in the Einbech.",
     "automatic": true,
-    "htmlFile": "en/8386-d0212d6304ea68bf451e.html"
+    "htmlFile": "en/8386-037729d1d133cad02ca3.html"
   },
   {
     "id": 8386,
@@ -21967,7 +21959,7 @@
     "title": "Clana Nemieri",
     "description": "Clana Nemieri es una tienda de armas secreta en el Einbech.",
     "automatic": true,
-    "htmlFile": "es/8386-5826c55f37205d3e4dd2.html"
+    "htmlFile": "es/8386-34542364e8df224d553c.html"
   },
   {
     "id": 8388,
@@ -22416,18 +22408,16 @@
     "locale": "en",
     "sourceRevision": 51422,
     "title": "New Moon Kick",
-    "description": "Repeat a moon eclipse. Deals melee physical damage to enemies in a 7x7-cell area around you. After the attack, the user enters the state of by Penumbra for 15 seconds.",
-    "automatic": true,
-    "htmlFile": "en/8580-c9b557a89905301d920d.html"
+    "description": "Deals melee physical damage in a 7×7 area. New Moon lets you move while hidden for 15 seconds and drains 1 SP per second.",
+    "htmlFile": "en/8580-38ea2a7bb860843c6e6c.html"
   },
   {
     "id": 8580,
     "locale": "es",
     "sourceRevision": 51422,
     "title": "Patada de Luna Nueva",
-    "description": "Reproducir un eclipse de la Luna. Inflige daño físico cuerpo a cuerpo a los enemigos en un área de 7x7 celdas a tu alrededor.",
-    "automatic": true,
-    "htmlFile": "es/8580-230301d16c399a07dbb8.html"
+    "description": "Inflige daño físico cuerpo a cuerpo en un área de 7×7 celdas. Luna nueva te oculta durante 15 segundos y consume 1 SP por segundo.",
+    "htmlFile": "es/8580-e8d6d6ee148301a49c40.html"
   },
   {
     "id": 8581,
@@ -22580,18 +22570,16 @@
     "locale": "en",
     "sourceRevision": 51425,
     "title": "Espa",
-    "description": "It invokes mystical circles that cause magical damage to one single target. After the conjuration, you have 5 seconds to use Eswhoo From level 10, don’t consume soul.",
-    "automatic": true,
-    "htmlFile": "en/8590-76a5ae00b6adb8aee785.html"
+    "description": "Deals magic damage to a monster and opens a 5-second window to cast Eswhoo. Levels 1–9 consume 1 Soul Energy.",
+    "htmlFile": "en/8590-be23f77462082c293ae0.html"
   },
   {
     "id": 8590,
     "locale": "es",
     "sourceRevision": 51425,
     "title": "Espa",
-    "description": "Invoca círculos místicos que causan daño mágico en un solo objetivo. Después de la conjuracin, tienes 5 segundos para usar Eswhoo A partir del nivel 10, no consume el Alma.",
-    "automatic": true,
-    "htmlFile": "es/8590-9036d7ee81a827c5e8f1.html"
+    "description": "Inflige daño mágico a un monstruo y permite lanzar Eswhoo durante 5 segundos. Los niveles 1 a 9 consumen 1 unidad de Energía del alma.",
+    "htmlFile": "es/8590-7c2507400d350e294e63.html"
   },
   {
     "id": 8591,
@@ -22616,18 +22604,16 @@
     "locale": "en",
     "sourceRevision": 51427,
     "title": "Curse Explosion",
-    "description": "It produces a necrosant explosion. Deals magic damage of the element Dark in the target and in the opponents around.",
-    "automatic": true,
-    "htmlFile": "en/8592-fac9fad60b95e79cb3ec.html"
+    "description": "Deals Dark magic damage in a 7×7 area around the target. Enemies affected by Evil Curse take extra damage.",
+    "htmlFile": "en/8592-f3605f60069c829f5eae.html"
   },
   {
     "id": 8592,
     "locale": "es",
     "sourceRevision": 51427,
     "title": "Explosión de Maldiciones",
-    "description": "Crea una explosión necrosante. Inflige daño mágico de elemento Oscuro en el objetivo y en los oponentes. Si el adversario sufre de sombra, el daño será aún mayor.",
-    "automatic": true,
-    "htmlFile": "es/8592-33acd263e8e36ad51184.html"
+    "description": "Inflige daño mágico de elemento Oscuro en un área de 7×7 celdas alrededor del objetivo. Maldición de Alma aumenta el daño.",
+    "htmlFile": "es/8592-f592e2ffd1afb4b7f1ff.html"
   },
   {
     "id": 8593,
@@ -24639,8 +24625,7 @@
     "sourceRevision": 41229,
     "title": "Starter Equipment",
     "description": "When choosing your equipment after level 99, the starter equipment can help new players get going.",
-    "automatic": true,
-    "htmlFile": "en/9976-fcefe197d6c7ff77a110.html"
+    "htmlFile": "en/9976-dd24d9773944e44ea70e.html"
   },
   {
     "id": 9976,
@@ -24648,8 +24633,7 @@
     "sourceRevision": 41229,
     "title": "Equipo inicial",
     "description": "Al elegir tu equipo después del nivel 99, el equipo inicial puede ser de gran ayuda si acabas de empezar.",
-    "automatic": true,
-    "htmlFile": "es/9976-b2e623b291b12aa8e153.html"
+    "htmlFile": "es/9976-219856a1047347bbbf22.html"
   },
   {
     "id": 9977,
@@ -24936,7 +24920,7 @@
     "title": "League of Explorers",
     "description": "A group of different dimensions are looking for experienced adventurers.",
     "automatic": true,
-    "htmlFile": "en/10055-5731217eaf64b955fc43.html"
+    "htmlFile": "en/10055-48200c002e60e7862c69.html"
   },
   {
     "id": 10055,
@@ -24945,7 +24929,7 @@
     "title": "Liga de los Exploradores",
     "description": "Un grupo de seres de otra dimensión están buscando aventureros experimentados.",
     "automatic": true,
-    "htmlFile": "es/10055-99b3133c8c316436aee3.html"
+    "htmlFile": "es/10055-7ca3cd8dc25b661fa75d.html"
   },
   {
     "id": 10095,
@@ -28126,18 +28110,16 @@
     "locale": "en",
     "sourceRevision": 46213,
     "title": "Loki Capriccio",
-    "description": "Start a melancholic presentation. Can only be used on maps for PvP or War of Emperium. Give you a chance to inflict Confusion and Unlucky all the enemies around you.",
-    "automatic": true,
-    "htmlFile": "en/10548-3f34e0c048fbe4f4831c.html"
+    "description": "On PvP maps, Loki Capriccio can inflict Confusion and Misfortune on nearby enemy players. A partner improves the chances.",
+    "htmlFile": "en/10548-0056b3e447f2b92ad6db.html"
   },
   {
     "id": 10548,
     "locale": "es",
     "sourceRevision": 46213,
     "title": "Capricho de Loki",
-    "description": "Comienza una presentación melancólica. Solo se puede usar en mapas de PvP o Guerra del Emperium.",
-    "automatic": true,
-    "htmlFile": "es/10548-73e0e250e6d088d513f5.html"
+    "description": "En mapas de PvP, Capricho de Loki puede infligir Confusión e Infortunio a jugadores enemigos cercanos. Otro intérprete mejora la probabilidad.",
+    "htmlFile": "es/10548-76c2ddd4254111e865b4.html"
   },
   {
     "id": 10549,
@@ -28212,18 +28194,16 @@
     "locale": "en",
     "sourceRevision": 46215,
     "title": "Prontera March",
-    "description": "He makes a combat presentation. Increases your P.ATK and all members of the party around you. Everyone also gains +25% movement speed. This music has a Special Participation.",
-    "automatic": true,
-    "htmlFile": "en/10553-8c94b9114ad4ab66c37e.html"
+    "description": "Increases P.ATK and movement speed for you and nearby party members for 180 seconds. A partner increases the effect.",
+    "htmlFile": "en/10553-2681340ebb92d7e3add1.html"
   },
   {
     "id": 10553,
     "locale": "es",
     "sourceRevision": 46215,
     "title": "Marcha de Prontera",
-    "description": "Hacen una presentación combativa. Aumentar su P.ATQ y de todos los miembros del grupo alrededor de ti. Todos ganan un +25% de velocidad de movimiento.",
-    "automatic": true,
-    "htmlFile": "es/10553-1d3ca1ea710ed7d4a101.html"
+    "description": "Aumenta el P.ATQ y la velocidad de movimiento del grupo cercano durante 180 segundos. Otro intérprete cercano aumenta el efecto.",
+    "htmlFile": "es/10553-9036e0f6b5391a249de7.html"
   },
   {
     "id": 10554,
@@ -29177,8 +29157,7 @@
     "sourceRevision": 49732,
     "title": "Sky Emperor Job Change",
     "description": "Advance from Star Emperor to Sky Emperor. You need base level 200 and job level 70 to take the job change quest.",
-    "automatic": true,
-    "htmlFile": "en/11114-53bfec4ec6703e1fa930.html"
+    "htmlFile": "en/11114-e3433535d315136258c3.html"
   },
   {
     "id": 11114,
@@ -29186,8 +29165,7 @@
     "sourceRevision": 49732,
     "title": "Cambio de clase a Emperador Celestial",
     "description": "Completa el cambio de Emperador Estelar a Emperador Celestial. Para aceptar la misión necesitas nivel base 200 y nivel de clase 70.",
-    "automatic": true,
-    "htmlFile": "es/11114-ad0d217acb82e30e442e.html"
+    "htmlFile": "es/11114-ccc3682e6291ae70ad25.html"
   },
   {
     "id": 11115,
@@ -29392,18 +29370,16 @@
     "locale": "en",
     "sourceRevision": 51633,
     "title": "Spiral Shooting",
-    "description": "It shots the projectiles in curve, causing physical damage to the distance. The firearms are equipped to change the behavior of the skill:",
-    "automatic": true,
-    "htmlFile": "en/11219-058c2e8e2dd7617af4e1.html"
+    "description": "Fires 6 equipped bullets. A grenade launcher hits twice over a larger area, while a rifle can land a critical hit.",
+    "htmlFile": "en/11219-0576bb4d047364da2ee8.html"
   },
   {
     "id": 11219,
     "locale": "es",
     "sourceRevision": 51633,
     "title": "Tiro en Espiral",
-    "description": "Fue un proyectil en curva, causando daños físicos a distancia. El arma de fuego equipada altera el comportamiento de la habilidad:",
-    "automatic": true,
-    "htmlFile": "es/11219-778ad48f0840ea1ff384.html"
+    "description": "Consume 6 balas equipadas. Con lanzagranadas golpea dos veces en un área mayor. Con rifle puede asestar un golpe crítico.",
+    "htmlFile": "es/11219-e9bb4edec70e82c57ec3.html"
   },
   {
     "id": 11220,

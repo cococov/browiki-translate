@@ -3131,3 +3131,38 @@ description = ["Fires one shotgun bullet to deal ranged physical damage. The shr
 revision = 46219
 source = "Serenata de Jawaii"
 description = ["Increases S.MATK and movement speed for you and nearby party members for 180 seconds. A nearby partner increases the effect.", "Aumenta tu S.ATQM y tu velocidad de movimiento y las de tu grupo cercano durante 180 segundos. Otro intérprete cercano aumenta el efecto."]
+
+["8592"]
+revision = 51427
+source = "Necroexplosão"
+description = ["Deals Dark magic damage in a 7×7 area around the target. Enemies affected by Evil Curse take extra damage.", "Inflige daño mágico de elemento Oscuro en un área de 7×7 celdas alrededor del objetivo. Maldición de Alma aumenta el daño."]
+
+["8580"]
+revision = 51422
+source = "Eclipse Lunar"
+description = ["Deals melee physical damage in a 7×7 area. New Moon lets you move while hidden for 15 seconds and drains 1 SP per second.", "Inflige daño físico cuerpo a cuerpo en un área de 7×7 celdas. Luna nueva te oculta durante 15 segundos y consume 1 SP por segundo."]
+
+["8590"]
+revision = 51425
+source = "Espa"
+description = ["Deals magic damage to a monster and opens a 5-second window to cast Eswhoo. Levels 1–9 consume 1 Soul Energy.", "Inflige daño mágico a un monstruo y permite lanzar Eswhoo durante 5 segundos. Los niveles 1 a 9 consumen 1 unidad de Energía del alma."]
+
+["11219"]
+revision = 51633
+source = "Atirar em Espiral"
+description = ["Fires 6 equipped bullets. A grenade launcher hits twice over a larger area, while a rifle can land a critical hit.", "Consume 6 balas equipadas. Con lanzagranadas golpea dos veces en un área mayor. Con rifle puede asestar un golpe crítico."]
+
+["10553"]
+revision = 46215
+source = "Marcha de Prontera"
+description = ["Increases P.ATK and movement speed for you and nearby party members for 180 seconds. A partner increases the effect.", "Aumenta el P.ATQ y la velocidad de movimiento del grupo cercano durante 180 segundos. Otro intérprete cercano aumenta el efecto."]
+
+["10548"]
+revision = 46213
+source = "Caprichos de Loki"
+description = ["On PvP maps, Loki Capriccio can inflict Confusion and Misfortune on nearby enemy players. A partner improves the chances.", "En mapas de PvP, Capricho de Loki puede infligir Confusión e Infortunio a jugadores enemigos cercanos. Otro intérprete mejora la probabilidad."]
+
+["2502"]
+revision = 46677
+source = "Anel dos Nibelungos"
+description = ["Play an ensemble that gives you and each nearby party member one random bonus for 60 seconds.", "Interpreta un ensamble que otorga un bono aleatorio durante 60 segundos a ti y a cada miembro de tu grupo que esté cerca."]

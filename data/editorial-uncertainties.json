@@ -1849,6 +1849,17 @@
     }
   },
   {
+    "page": 2502,
+    "revision": 46677,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:310": "PT SkillDescript supplies the authoritative effect list with racial physical damage and magic damage, each +20%, and one random effect per recipient. EN and ES tooltips include misleading generic piercing-damage prose. The three locales give the 9×9 performer range and 10-second Ensemble Aftermath."
+    }
+  },
+  {
     "page": 2570,
     "revision": 39329,
     "locales": [
@@ -2397,6 +2408,18 @@
     }
   },
   {
+    "page": 7890,
+    "revision": 40625,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "monster:1629,3810–3816": "The regional name index gives Hill Wind, King Poring, Goldling, Amering and four Enriched Porings by ID. Instance dialogue 10e5c666962949f139316aab7918a9d17f3e4eb8591e7e043d8e60741b4bdfd9 uses Hugh Goldling / Goldling enorme (nTLMCA) and Huge Amering / Amering enorme (oDLMCA) for the two intermediate bosses. Clothing enchantment material, cost and destruction on failure come from the source revision.",
+      "npc:20941,20942": "Navi_Npc places the Veggie Enchanter and Emily at prt_fild05 (174, 238) and (145, 235). Instance dialogue hjLMCA names the Blue Light Column / Columna de luz azul."
+    }
+  },
+  {
     "page": 8108,
     "revision": 40631,
     "locales": [
@@ -2405,6 +2428,30 @@
     ],
     "notes": {
       "monster:3179": "Revision 40631 calls 3179 and 3186 blue and 3178 and 3185 golden, in both ordinary and Archbishop groups. The client has the same English and Spanish names for both colors; the guide distinguishes them explicitly. The regional community database reverses the Portuguese colors. The entries retain the database spellings separately from the source and client designations."
+    }
+  },
+  {
+    "page": 8371,
+    "revision": 43648,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "monster:3626–3628": "The regional name index identifies Upgraded Heart Hunter / Cazacorazones Gigante, Heart Hunter Guard / Guardia Cazacorazones and Heart Hunter Ebel / Cazacorazones Ebel. Instance dialogue uses Ebel for her speaker name, and quest 1067 uses Evil / Malicia. The kill targets and boss use the in-game monster names.",
+      "npc:23965,24489": "Navi_Npc places Julian at ein_fild04 (281, 337) and Court Magician Nillem at pub_cat (86, 105)."
+    }
+  },
+  {
+    "page": 8383,
+    "revision": 25587,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "dialogue:rebel_in": "Dialogue 2e9aa394fafe89a7d6fcffe2440953bca6c233102f2fe086f310cd844abb19a1 gives surname Yurhik for both siblings, and exact choices in 4jqnBw, 4zqnBw, BDunBw and JzunBw. The Juno instruction LzunBw explicitly asks players to bring four Great Nature; one remains for Einbroch in ZzunBw.",
+      "item:25155": "Current iteminfo uses Schwartz’s Honor Token / Escudo de Honor / Brasão de Honra. Older Spanish translation uses Marcas de Honor de Schwartz."
     }
   },
   {
@@ -2552,6 +2599,17 @@
     }
   },
   {
+    "page": 8580,
+    "revision": 51422,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:2579": "The three SkillDescript tables give 800%, 900% and 1,000% at levels 1–3. bROWiki revision 51422 lists 700%, 800% and 900% there. The client calls the state New Moon / Luna nueva / Penumbra and confirms the 1 SP each second, 15-second window and seven-hit limit."
+    }
+  },
+  {
     "page": 8582,
     "revision": 51417,
     "locales": [
@@ -2604,6 +2662,28 @@
     ],
     "notes": {
       "skill:2603": "Both EN and ES tooltips warn that trying to use Esha on a player stuns the caster. The PT-BR skill tooltip and bROWiki restrict the intended target to monsters."
+    }
+  },
+  {
+    "page": 8590,
+    "revision": 51425,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:2602": "All SkillDescript versions give 2,250% MATK at level 7, versus 2,225% in bROWiki revision 51425. The formula agrees with the client value. The EN/ES tooltips give the exact Soul Energy resource name, one unit at levels 1–9 and none at level 10. The linked combo with Eswhoo lasts five seconds and affects monsters only."
+    }
+  },
+  {
+    "page": 8592,
+    "revision": 51427,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:2600": "SkillDescript identifies a 7×7 area centered on the enemy and an Evil Curse / Maldición de Alma / Assombração status bonus. The ES tooltip body also uses Maldición maligna. The damage table labels the status Maldición de Alma."
     }
   },
   {
@@ -2972,6 +3052,17 @@
     ],
     "notes": {
       "quest:receipt-tier": "Revision 40386 leaves exactly 200 receipts outside its listed ranges."
+    }
+  },
+  {
+    "page": 9976,
+    "revision": 41229,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "dialogue:rebeginner": "The speaker script ac6a67b8c8b8cfe2d8ff784ae653b568d45d3d3de12032a332365b5c6c8c9e44 gives Rebeginner Weapon Manager / Gerente de Armas. Row FSg+DA requires equipping the weapon to refine it to +7, and ECg+DA confirms that using the ticket on a weapon already at +7 or higher does not increase the refine. Item names and regional class identities come from the client by ID."
     }
   },
   {
@@ -3853,6 +3944,17 @@
     }
   },
   {
+    "page": 10548,
+    "revision": 46213,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:5359": "All three regional tooltips specify PvP, whereas bROWiki revision 46213 explicitly includes WoE maps. The article preserves both attestations. EN SkillDescript uses Misfortune; the general status glossary also uses Unlucky. The tooltip confirms the weapon requirement, one lozenge, 20 AP and enemy player target."
+    }
+  },
+  {
     "page": 10550,
     "revision": 46214,
     "locales": [
@@ -3893,7 +3995,7 @@
       "es"
     ],
     "notes": {
-      "skill:5364": "bROWiki oldid=46215 gives TR_JAWAII_SERENADE (5362) in the skill header. LATAM SkillInfoList maps the exact Portuguese page title to TR_PRON_MARCH (5364). The localized header uses that identity."
+      "skill:5364": "The source infobox mistakenly labels the skill TR_JAWAII_SERENADE (5362). SkillInfoList and SkillDescript identify TR_PRON_MARCH (5364), the 180-second bonus to P.ATK and movement, and one lozenge. Source revision 46215 specifies 25% movement and the level-by-level bonus with a partner."
     }
   },
   {
@@ -4108,6 +4210,18 @@
     }
   },
   {
+    "page": 11114,
+    "revision": 49732,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "quest:17538–17548": "Quest 17544 provides all five marked coordinates, while 17538–17543 define the location of Eunha, Veil, the Einbech person and M. Navi_Npc 27837 locates the sign in Payon, 27839 identifies the nearby Tired Person and 27840 confirms Eunha / Cosmos.",
+      "monster:21445": "The dialogue 2578a447333a421ba0cf3617b2c013a1da87dcbe3107a42fc475ef2cd3b87a25, row eAVdDQ, confirms Huiun / Heeun / Heeun. Row VAVdDQ requires spending all skill points before changing class."
+    }
+  },
+  {
     "page": 11117,
     "revision": 49750,
     "locales": [
@@ -4164,7 +4278,7 @@
       "es"
     ],
     "notes": {
-      "skill:5407": "bROWiki oldid=51633 gives NW_SPIRAL_SHOOTING (i5407) in the skill header. LATAM SkillInfoList maps the exact Portuguese page title to NW_SPIRAL_SHOOTING (5407). The localized header uses that identity."
+      "skill:5407": "SkillDescript and https://ro.gnjoyamericas.com/en/news/notice/446 confirm six equipped bullets, grenade-launcher and rifle variants and 8,500% and 9,700% respectively at level 5. The launcher damage is per hit. The rifle uses half the critical damage bonus. SkillDescript is consistent with the Portuguese area table except that the ES tooltip lists an isolated 11×11 at launcher level 2. EN and PT support the 9×9 value retained here."
     }
   },
   {
