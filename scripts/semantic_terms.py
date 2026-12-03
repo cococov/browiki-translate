@@ -106,6 +106,10 @@ def experience(node, locale):
             rest = separator + amount(count[2], locale) + suffix
         elif level := re.fullmatch(r" \((?:Nv\.|Nível) (\d+)\)", rest):
             rest = (" (Lv. " if locale == "en" else " (Nv. ") + level[1] + ")"
+        elif installments := re.fullmatch(r" parcelado em (\d+) vezes\.", rest):
+            count = installments[1]
+            rest = (f" per payout, across {count} payouts." if locale == "en"
+                    else f" en cada una de las {count} entregas.")
         else:
             return None
     return preserve_space(node.text, label), rest + tail[len(tail.rstrip()):]

@@ -245,6 +245,18 @@
     }
   },
   {
+    "page": 140,
+    "revision": 44200,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:20191": "Navi_Npc identifies Sea Captain / Capitán de barco / Capitão at alberta (245, 74). The source charges 10,000 zeny for passage.",
+      "map:ama_dun01–03": "Client mapInfo distinguishes Amatsu Tatami Maze, Amatsu Underground Forest Battleground and Amatsu Underground Shrine, with equivalent localized map identities."
+    }
+  },
+  {
     "page": 142,
     "revision": 42682,
     "locales": [
@@ -2004,6 +2016,17 @@
     ]
   },
   {
+    "page": 6832,
+    "revision": 50527,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:2555": "SkillInfoList names Binding Trap / Trampa Vinculante / Armadilha Aderente. Spanish SkillDescript also uses Trampa Pegajosa in its effect text. All three tooltips confirm the floor of 4 seconds and the one active trap limit. The source formula specifies remaining target HP for Flicker damage."
+    }
+  },
+  {
     "page": 6834,
     "revision": 50529,
     "locales": [
@@ -2034,6 +2057,17 @@
     ],
     "notes": {
       "skill:2568": "The English skill name in the client is Hit Barrel. The status EFST_HEAT_BARREL uses Heat Barrel. In ES the skill is Golpear el Barril and the status is Barril caliente."
+    }
+  },
+  {
+    "page": 6846,
+    "revision": 50539,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:2563": "The source infobox uses 30 + 12 × level for duration. Its table and all three SkillDescript entries agree on 30, 45, 60, 75 and 90 seconds, yielding 15 × (level + 1). EN and ES tooltips explicitly preserve the barrier when changing ammunition or weapon and identify Holy Light / Luz sagrada as an immediate counter."
     }
   },
   {
@@ -2431,6 +2465,17 @@
     }
   },
   {
+    "page": 8582,
+    "revision": 51417,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:2593": "SkillDescript in EN and ES specifies extra damage equal to 100% of physical attack across 3×3 cells around the caster. The SP schedule from the prior LATAM check remains in effect."
+    }
+  },
+  {
     "page": 8584,
     "revision": 51423,
     "locales": [
@@ -2461,6 +2506,18 @@
     ],
     "notes": {
       "skill:2603": "Both EN and ES tooltips warn that trying to use Esha on a player stuns the caster. The PT-BR skill tooltip and bROWiki restrict the intended target to monsters."
+    }
+  },
+  {
+    "page": 8935,
+    "revision": 43644,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:24029": "Navi_Npc places Est at sp_cor (163, 56). The client dialogue 4dfa61053e6621ea8d2bd4fce6d6b6366839c31c64ac8bb3ad0d5745cd6f9146 row qBC7Bw identifies Est in all three languages.",
+      "quest:12452": "The quest journal uses OS Occupation Operation / Ocupación de Os / Ocupação OS. The reward totals in the original table are six payouts of 200,000 Base EXP and 180,000 Job EXP each."
     }
   },
   {
@@ -2539,6 +2596,17 @@
     ],
     "notes": {
       "skill:5073": "AB_CONVENIO requires Oratio level 5 and Ancilla level 1 in all three regional tooltips. bROWiki revision 48544 gives Oratio level 1."
+    }
+  },
+  {
+    "page": 9144,
+    "revision": 38853,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "quest:21401–21408": "The English and Spanish journal title is Korasera. Navi_Npc 21431–21433 supplies Chef BabiQ / Chef Dito Asadito / Churrasqueiro, Cerabi / Cerabi / Seravi, and BaniQ / Dita / Bunny. Spanish journal 21405 points to its house at comodo (189, 311). Journal 21407 and the source instead direct the player to Dita at (249, 300) to deliver the tentacles. Use the confirmed NPC position."
     }
   },
   {
@@ -2880,6 +2948,18 @@
       "dialogue:inquisitor": "Client dialogue c2743ad1e05493235a1cb8445e2eeed48a5befb519d238bfd4e73e4231 rows QEuBDA, nkuBDA, tkuBDA, uUuBDA, vUuBDA, yEuBDA, 0UuBDA, 1EuBDA and 3UuBDA confirm the Inn Employee label, dialogue choices, two repeats after the first fight, closing an open instance before the next attempt, solo party requirement and spending unused skill points.",
       "npc:27284": "Seriang in English dialogue (Navi_Npc leaves the Korean label 세량), Seryang in Spanish navigation, Serang in PT navigation and the source. The guided approach cell is one X and two Y from the NPC position.",
       "monster:primordial-baphomet": "Client dialogue 268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3 row S5EB names the test Baphomet in EN and Bafomé Primordial in ES/PT."
+    }
+  },
+  {
+    "page": 10383,
+    "revision": 49623,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:27217": "Navi_Npc locates Priest Jergus / Sacerdote Yergus at prt_church (184, 101). Book NPCs 27219–27221 verify the three volume names and exact positions.",
+      "dialogue:cardinal": "Client dialogue 27a4ce70684d854b316972ac294becd60b1482945f68665970abf895662309a2 rows YE1kDA, aE1kDA and dE1kDA confirm Book of Trials, Dark Illusion / Ilusión Oscura and the requirement to spend all skill points. Journal 3424 confirms the 30-monster hunt through the monastery."
     }
   },
   {
@@ -3527,6 +3607,17 @@
     }
   },
   {
+    "page": 10542,
+    "revision": 46175,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:5352": "The EN, ES and PT SkillDescript entries all include bows, whips and instruments, a 60-second duration and a party requirement even for a solo performance."
+    }
+  },
+  {
     "page": 10546,
     "revision": 50959,
     "locales": [
@@ -3578,7 +3669,7 @@
       "es"
     ],
     "notes": {
-      "skill:5373": "bROWiki oldid=52036 gives EM_TERRA_DRIVE (5369) in the skill header. LATAM SkillInfoList maps the exact Portuguese page title to EM_TERRA_DRIVE (5373). The localized header uses that identity."
+      "skill:5373": "bROWiki oldid=52036 gives EM_TERRA_DRIVE (5369) in the skill header. LATAM SkillInfoList maps the exact Portuguese page title to EM_TERRA_DRIVE (5373). The localized header uses that identity. SkillInfoList and SkillDescript identify Terra Drive / Impulso de Tierra / Tremor de Terra. The original infobox gives 5369, the ID of Diamond Storm. The client confirms the 9×9 area, Crystallization / Cristalización / Concretação and bonus while Terremotus is summoned."
     }
   },
   {
@@ -3738,6 +3829,18 @@
     }
   },
   {
+    "page": 11118,
+    "revision": 49766,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:27864": "Navi_Npc, journal 11770 and client dialogue 3cb56f75b3e38f1e8da67fcc6d3a49eb725e224333b8bf97097e9873c4521676 row hN1TDQ place the Carpentry Shop Employee / Empleado de carpintería at payon (252, 297). NPC 27884 and journal 11780 place the Pile of Food at payon (233, 159).",
+      "dialogue:spirit-handler": "Client dialogue 3cb56f75b3e38f1e8da67fcc6d3a49eb725e224333b8bf97097e9873c4521676 rows 6N1TDQ, W95TDQ, XN5TDQ, YN5TDQ and Z95TDQ confirm the choices, party of one and skill point requirement before opening the letter. The instance dialogue 08fb825b2fa04b54cf4a0304404e6de8a00296b82d500b8930cc9c321f59e46b rows UZlhDQ and VplhDQ names Guardian of the Deep Forest and Hyunrok. The journal spells the latter Hyeonrok."
+    }
+  },
+  {
     "page": 11119,
     "revision": 49756,
     "locales": [
@@ -3791,6 +3894,21 @@
     "notes": {
       "skill:5448": "The English tooltip and bROWiki list skill 5438 (Commune with Gwisul / Pacto de la Tortuga / Pacto com Tartaruga). The ES and PT-BR tooltips list skill 5443 (Commune with Hyunrok / Pacto del Ciervo / Pacto com Cervo). The English tooltip says AP is set to 200. The ES and PT-BR tooltips and bROWiki say 200 AP is restored. bROWiki excludes Doram, the English tooltip mentions the Doram tribe, and ES and PT-BR describe a party member without a race restriction. The actual server prerequisite, AP behavior and race restriction are unverified."
     }
+  },
+  {
+    "page": 11824,
+    "revision": 49962,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "quest:8986–8994": "LATAM journal and mapInfo identify Baby Shark / Tiburón Bebé, the playground, three encounter titles, finding Baby Shark three times and a separate level-200 request for 300 Fish monsters of at least level 200. Gravity’s September announcement https://ro.gnjoyamericas.com/en/news/notice/420 gives the planned end date of October 12. October patch notes https://ro.gnjoyamericas.com/pt/news/notice/440 confirm the event ended.",
+      "monster:22755–22758": "The archived Portuguese source supplies four distinct event monster IDs and their labels. The accessible regional client name export has empty values for all four. Keep the Portuguese labels as provisional. Gravity patch notice 426 announced a future correction to event monster and map names."
+    },
+    "provisionalTerms": [
+      "monster:22755–22758"
+    ]
   },
   {
     "page": 11853,

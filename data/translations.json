@@ -1072,18 +1072,16 @@
     "locale": "en",
     "sourceRevision": 44200,
     "title": "Amatsu",
-    "description": "Amatsu is a city inspired by Japan in the feudal era. The name \"Amatsu\" comes from The Amatsu-Mikaboshi He is a malevolent God.",
-    "automatic": true,
-    "htmlFile": "en/140-3c21e6531433f916beb3.html"
+    "description": "Amatsu takes its inspiration from feudal Japan. Its name comes from Amatsu-Mikaboshi , a malevolent deity.",
+    "htmlFile": "en/140-e23b182fb358662bea19.html"
   },
   {
     "id": 140,
     "locale": "es",
     "sourceRevision": 44200,
     "title": "Amatsu",
-    "description": "Amatsu es una ciudad inspirada en Japón en la era feudal. El nombre \"Amatsu\" proviene de El Amatsu-Mikaboshi Y se refiere a un Dios malvado.",
-    "automatic": true,
-    "htmlFile": "es/140-60e497750b5f1b9b85b8.html"
+    "description": "Amatsu se inspira en el Japón feudal. Su nombre viene de Amatsu-Mikaboshi , una deidad malévola.",
+    "htmlFile": "es/140-0fc75fda61d71306d026.html"
   },
   {
     "id": 141,
@@ -18966,18 +18964,16 @@
     "locale": "en",
     "sourceRevision": 19400,
     "title": "Roleplay",
-    "description": "Roleplay It is a way to have fun in a game, valuing the creativity and the environment in which players are inserted.",
-    "automatic": true,
-    "htmlFile": "en/6114-120e71cbb388c6224309.html"
+    "description": "Roleplay lets you use your imagination to act as your character in the game world.",
+    "htmlFile": "en/6114-075cca6abbc62bbe3033.html"
   },
   {
     "id": 6114,
     "locale": "es",
     "sourceRevision": 19400,
-    "title": "RolePlay",
-    "description": "RolePlay es una manera de divertirse en un juego, si valen la creatividad y el ambiente en el que los jugadores están inseridos.",
-    "automatic": true,
-    "htmlFile": "es/6114-10f7252b78d6f0ec0218.html"
+    "title": "El juego de rol",
+    "description": "El juego de rol consiste en usar tu imaginación para interpretar a tu personaje en el mundo del juego.",
+    "htmlFile": "es/6114-0960c4dbad8e2ef7b4e2.html"
   },
   {
     "id": 6200,
@@ -19902,18 +19898,16 @@
     "locale": "en",
     "sourceRevision": 50527,
     "title": "Binding Trap",
-    "description": "Create a stick-up trap for 10 seconds. Reduces speed of movement The enemies who are on the ground.",
-    "automatic": true,
-    "htmlFile": "en/6832-120568921e45ea00cb17.html"
+    "description": "Places a Binding Trap at your feet for 10 seconds. Reduces the movement speed of enemies that step into the area.",
+    "htmlFile": "en/6832-7a5d32637676bd716d98.html"
   },
   {
     "id": 6832,
     "locale": "es",
     "sourceRevision": 50527,
     "title": "Trampa Vinculante",
-    "description": "Crea una trampa pegajosa durante 10 segundos. Reduce la Velocidad de movimiento de los enemigos que salen en la zona.",
-    "automatic": true,
-    "htmlFile": "es/6832-68278a639ea3eb63d6d6.html"
+    "description": "Coloca una Trampa Vinculante a tus pies durante 10 segundos. Reduce la velocidad de movimiento de los enemigos que entren en el área.",
+    "htmlFile": "es/6832-60c7596dcde6e08aad63.html"
   },
   {
     "id": 6833,
@@ -20140,18 +20134,16 @@
     "locale": "en",
     "sourceRevision": 50539,
     "title": "Platinum Altar",
-    "description": "Consume all the coins to activate two effects on the user. ATK = 10 × (Nv. da habilidade + Moedas consumidas)",
-    "automatic": true,
-    "htmlFile": "en/6846-12150a7b02694fe11d1b.html"
+    "description": "Consumes all your coins to boost ATK and create a barrier against physical damage. ATK bonus = 10 × (skill level + coins consumed)",
+    "htmlFile": "en/6846-710e1614ac9da1305eb7.html"
   },
   {
     "id": 6846,
     "locale": "es",
     "sourceRevision": 50539,
     "title": "Altar Platino",
-    "description": "Consume todas las monedas para activar dos efectos en el usuario. ATQ = 10 × (Nv. da habilidade + Moedas consumidas)",
-    "automatic": true,
-    "htmlFile": "es/6846-a9a9ad78b8d80d21d33e.html"
+    "description": "Consume todas tus monedas para aumentar el ATQ y crear una barrera contra el daño físico. Bono de ATQ = 10 × (nivel de habilidad + monedas consumidas)",
+    "htmlFile": "es/6846-f8819c48829579bd4d50.html"
   },
   {
     "id": 6847,
@@ -22474,18 +22466,16 @@
     "locale": "en",
     "sourceRevision": 51417,
     "title": "Blaze Kick",
-    "description": "A attack technique that focuses the power of solar prominences. Deals melee physical damage to one target.",
-    "automatic": true,
-    "htmlFile": "en/8582-5784879b102de6e9ce19.html"
+    "description": "Focuses the power of solar prominences into a kick. Deals melee physical damage to one target. Also hits nearby enemies for 100% of ATK in a 3×3-cell area centered on you.",
+    "htmlFile": "en/8582-73642e702bff03d45da8.html"
   },
   {
     "id": 8582,
     "locale": "es",
     "sourceRevision": 51417,
     "title": "Patada Abrasadora",
-    "description": "Técnica de ataque que concentra el poder de las proeminciones solares. Inflige daño físico cuerpo a cuerpo a un solo objetivo.",
-    "automatic": true,
-    "htmlFile": "es/8582-4829faeb5b29d361938b.html"
+    "description": "Concentra el poder de las prominencias solares en una patada. Inflige daño físico cuerpo a cuerpo a un solo objetivo.",
+    "htmlFile": "es/8582-9d6a72cf3e8f3f8ca7ab.html"
   },
   {
     "id": 8583,
@@ -22929,8 +22919,7 @@
     "sourceRevision": 43644,
     "title": "OS Occupation Operation",
     "description": "Find Est in the COR district to begin the operation. She appears as your character approaches her location.",
-    "automatic": true,
-    "htmlFile": "en/8935-e6b064a37fddb647ff04.html"
+    "htmlFile": "en/8935-50fab8e8450ed7759389.html"
   },
   {
     "id": 8935,
@@ -22938,8 +22927,7 @@
     "sourceRevision": 43644,
     "title": "Ocupación de Os",
     "description": "Busca a Est en el distrito COR para comenzar la operación. Aparece cuando tu personaje se acerca a su ubicación.",
-    "automatic": true,
-    "htmlFile": "es/8935-f24085742f383dbe841b.html"
+    "htmlFile": "es/8935-93fdf3b29ef5fbc0457b.html"
   },
   {
     "id": 8936,
@@ -23477,19 +23465,17 @@
     "id": 9144,
     "locale": "en",
     "sourceRevision": 38853,
-    "title": "Comodo regional quest",
+    "title": "Korasera",
     "description": "Begin with the NPC “Chef BabiQ” at comodo (206, 304). The quest requires base level 30.",
-    "automatic": true,
-    "htmlFile": "en/9144-c8695b9b8832e8877de9.html"
+    "htmlFile": "en/9144-98ef1e6fcb7799dd3653.html"
   },
   {
     "id": 9144,
     "locale": "es",
     "sourceRevision": 38853,
-    "title": "Misión regional de Comodo",
+    "title": "Korasera",
     "description": "Empieza con el personaje «Chef Dito Asadito» en comodo (206, 304). Necesitas nivel base 30.",
-    "automatic": true,
-    "htmlFile": "es/9144-ba7e4ec783680700754d.html"
+    "htmlFile": "es/9144-b7e2b464dd23e7162fef.html"
   },
   {
     "id": 9145,
@@ -25847,8 +25833,7 @@
     "sourceRevision": 49623,
     "title": "Cardinal Job Change",
     "description": "Advance from Arch Bishop to Cardinal. You need base level 200 and job level 70 to take the job change quest.",
-    "automatic": true,
-    "htmlFile": "en/10383-1b1dff817fac79c79c8d.html"
+    "htmlFile": "en/10383-2c148c493d4115958d59.html"
   },
   {
     "id": 10383,
@@ -25856,8 +25841,7 @@
     "sourceRevision": 49623,
     "title": "Cambio de clase a Cardenal",
     "description": "Completa el cambio de Arzobispo a Cardenal. Para aceptar la misión necesitas nivel base 200 y nivel de clase 70.",
-    "automatic": true,
-    "htmlFile": "es/10383-4ffc9399303483f5067c.html"
+    "htmlFile": "es/10383-bffc8937118618f289bf.html"
   },
   {
     "id": 10405,
@@ -28074,18 +28058,16 @@
     "locale": "en",
     "sourceRevision": 46175,
     "title": "Kvasir Sonata",
-    "description": "He performs a presentation interpreting two roles. As long as you are active, you can use Dueto or Coral without having to have a partner(s).",
-    "automatic": true,
-    "htmlFile": "en/10542-83035e1b0ddc4be7f52f.html"
+    "description": "Performs both parts of a duet or chorus. For 60 seconds, use duet and chorus skills on your own while in a party.",
+    "htmlFile": "en/10542-010e0a4e81eb44a1707e.html"
   },
   {
     "id": 10542,
     "locale": "es",
     "sourceRevision": 46175,
     "title": "Sonata de Kvasir",
-    "description": "Hacer una presentación interpretando dos papeles. Mientras esté activo, permite usar Dueto o Coral sin necesidad de tener un socio(a).",
-    "automatic": true,
-    "htmlFile": "es/10542-40cba9b1fdae8b939fbe.html"
+    "description": "Interpreta ambos papeles en un dueto o coro. Durante 60 segundos, puedes usar habilidades de dueto y coro sin otro intérprete en tu grupo.",
+    "htmlFile": "es/10542-0547c3f46e09b29cb0eb.html"
   },
   {
     "id": 10543,
@@ -28422,18 +28404,16 @@
     "locale": "en",
     "sourceRevision": 52036,
     "title": "Terra Drive",
-    "description": "Moving the concrete above the earth. Deals magic damage of the element Earth The area is 9x9 cells. Opponents will have the chance to suffer. Crystallization.",
-    "automatic": true,
-    "htmlFile": "en/10562-edf631df00e00388c070.html"
+    "description": "Raises the ground in a 9×9-cell area. Deals Earth magic damage to targets in the area. Can inflict Crystallization. If Terremotus is summoned, Terra Drive deals more damage.",
+    "htmlFile": "en/10562-c5fcf8beff4318e72a5a.html"
   },
   {
     "id": 10562,
     "locale": "es",
     "sourceRevision": 52036,
     "title": "Impulso de Tierra",
-    "description": "Movimiento del concreto por encima de la tierra. Inflige daño mágico de elemento Tierra en la zona de 9x9 células. Los oponentes tendrán la oportunidad de sufrir Cristalización.",
-    "automatic": true,
-    "htmlFile": "es/10562-d1d25fe4c93482bd61ee.html"
+    "description": "Eleva el suelo en un área de 9×9 celdas. Inflige daño mágico de Tierra a los objetivos del área. Puede infligir Cristalización.",
+    "htmlFile": "es/10562-e14d9b7d2c12911b5a32.html"
   },
   {
     "id": 10563,
@@ -29315,8 +29295,7 @@
     "sourceRevision": 49766,
     "title": "Spirit Handler Job Change",
     "description": "Advance from Summoner to Spirit Handler. You need base level 200 and job level 60 to take the job change quest.",
-    "automatic": true,
-    "htmlFile": "en/11118-6515f59c14eb8d29eafb.html"
+    "htmlFile": "en/11118-446232e7319925ea46bb.html"
   },
   {
     "id": 11118,
@@ -29324,8 +29303,7 @@
     "sourceRevision": 49766,
     "title": "Cambio de clase a Animista",
     "description": "Completa el cambio de Invocador a Animista. Para aceptar la misión necesitas nivel base 200 y nivel de clase 60.",
-    "automatic": true,
-    "htmlFile": "es/11118-2a62586cb1a462dbba30.html"
+    "htmlFile": "es/11118-a228438a25ba3b0ea2a5.html"
   },
   {
     "id": 11119,
@@ -30973,8 +30951,7 @@
     "sourceRevision": 49962,
     "title": "Baby Shark",
     "description": "Meet Baby Shark in Prontera, receive the event headgear and travel to Comodo for the next part of the quest.",
-    "automatic": true,
-    "htmlFile": "en/11824-d2c3ae2c3bf3b4b544b4.html"
+    "htmlFile": "en/11824-85e732d0834e02a4e274.html"
   },
   {
     "id": 11824,
@@ -30982,8 +30959,7 @@
     "sourceRevision": 49962,
     "title": "Baby Shark",
     "description": "Busca a Baby Shark en Prontera, recibe el accesorio para la cabeza del evento y viaja a Comodo para continuar la misión.",
-    "automatic": true,
-    "htmlFile": "es/11824-ec24a192d71930d983ee.html"
+    "htmlFile": "es/11824-be04f6b1c3774d9dbaca.html"
   },
   {
     "id": 11838,

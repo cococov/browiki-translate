@@ -45,6 +45,15 @@ CASES = (
     (10380, 49631, "block", r"Bafomé Primordial até três vezes",
      r"Baphomet three times in total", r"Bafomé Primordial tres veces en total"),
     (10546, 50959, "td", r"^1 flecha$", r"^1 arrow$", r"^1 flecha$"),
+    (6846, 50539, "td", r"30 \+ \(Nv\. da habilidade × 12\) segundos",
+     r"15 × \(skill level \+ 1\) seconds", r"15 × \(nivel de habilidad \+ 1\) segundos"),
+    (8935, 43644, "block", r"200\.000 de EXP de base e 180\.000 de EXP de classe parcelado em 6 vezes",
+     r"200,000 Base EXP and 180,000 Job EXP per payout, across 6 payouts",
+     r"200\.000 de EXP base y 180\.000 de EXP de clase en cada una de las 6 entregas"),
+    (10542, 46175, "td", r"^Chicote ou Instrumento musical$",
+     r"^Bow, whip, or musical instrument$", r"^Arco, látigo o instrumento musical$"),
+    (11118, 49766, "block", r"Selecione Abrir Porta para criar a fila",
+     r"one-person party to enter the instance", r"grupo de una persona para entrar en la instancia"),
 )
 
 

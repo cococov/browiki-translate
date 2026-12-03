@@ -80,16 +80,16 @@
 <td colspan="2">
 <ul><li><span><a href="/wiki/6843"><img width="24" height="24" src="https://media.browiki.org/d/d8/Igni%C3%A7%C3%A3o.png"></a></span> <a href="/wiki/6843">Flicker</a> Lv. 1</li></ul>
 </td></tr></tbody></table>
-<p>Create a stick-up trap for 10 seconds.
-</p><p>Reduces <a href="/wiki/1835">speed of movement</a> The enemies who are on the ground.
-</p><p>By using <a href="/wiki/6843">Flicker</a>, the puzzle will cause damage according to your <a href="/wiki/1814">DEX</a> and the <a href="/wiki/1809">HP</a> Two targeted.
+<p>Places a Binding Trap at your feet for 10 seconds.
+</p><p>Reduces the <a href="/wiki/1835">movement speed</a> of enemies that step into the area.
+</p><p>By using <a href="/wiki/6843">Flicker</a>, the trap detonates and deals damage based on your <a href="/wiki/1814">DEX</a> and the remaining <a href="/wiki/1809">HP</a> of each target hit.
 </p>
 <table>
 
 <tbody><tr>
 <th>Lv.</th>
 <th>Area</th>
-<th>Slowly</th>
+<th>Slow duration</th>
 <th><a href="/wiki/2078">Variable cast time</a></th>
 <th>After-cast delay</th>
 <th><a href="/wiki/1810">SP</a>
@@ -138,16 +138,16 @@
 <td>38
 </td></tr></tbody></table>
 <h3><span id="F.C3.B3rmula"></span><span id="Fórmula">Formula</span></h3>
-<ul><li>Duration of the movement:</li></ul>
-<p><code>Duração = [Duração base - (STR do alvo ÷ 10 × 0,5)] segundos</code>
+<ul><li>Slow duration:</li></ul>
+<p><code>Duration = [Base duration − (target STR ÷ 10 × 0.5)] seconds</code>
 </p>
-<ul><li>Donation with <a href="/wiki/6843">Flicker</a>:</li></ul>
-<p><code>ATK = [(Nv. da hab. × 3)% do HP restante do alvo + (DEX do usuário × 10)]</code>
+<ul><li>Damage with <a href="/wiki/6843">Flicker</a>:</li></ul>
+<p><code>ATK = [(skill level × 3)% of the target’s remaining HP + (caster DEX × 10)]</code>
 </p>
 <h2><span id="Notas">Notes</span></h2>
-<ul><li>The minimum duration of the movement reduction is 4 seconds.</li>
+<ul><li>The slow lasts at least 4 seconds.</li>
 <li>Only 1 trap can be active at a time.</li>
-<li>Use of <a href="/wiki/6843">Flicker</a> With an active trap, it will cancel the effect of the trap.</li></ul>
+<li>Use of <a href="/wiki/6843">Flicker</a> ends the active trap when it detonates.</li></ul>
 <center>
 
 </center>

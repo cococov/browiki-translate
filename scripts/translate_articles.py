@@ -265,6 +265,16 @@ def update_skill_prerequisite(document, page, revision):
 # Coordinates from client Navi_Npc, keyed by the bROWiki page, revision and source marker.
 # 17898 is the ruler of Moscovia. 21585 is Rachel's Madogear Manager.
 REVIEWED_COORDINATES = {
+    (8935, 43644): {("sp_cor", "164", "56"): ("sp_cor", "163", "56")},  # Est (24029)
+    (10383, 49623): {
+        ("prt_church", "114", "122"): ("prt_church", "184", "101"),  # Priest Jergus (27217)
+        ("pay_dun00", "16", "30"): ("pay_dun00", "15", "31"),  # Book of Illusion Vol. 1 (27219)
+        ("orcsdun01", "93", "169"): ("orcsdun01", "91", "170"),  # Book of Illusion Vol. 2 (27220)
+    },
+    (11118, 49766): {
+        ("payon", "252", "197"): ("payon", "252", "297"),  # Carpentry Shop Employee (27864)
+        ("payon", "232", "158"): ("payon", "233", "159"),  # Pile of Food (27884)
+    },
     (2202, 43891): {("mosk_in", "131", "192"): ("mosk_in", "131", "92")},
     (132, 47468): {("rachel", "106", "13"): ("rachel", "106", "134")},
     # 14208 is the Sapha who opens the Nightmare route.
