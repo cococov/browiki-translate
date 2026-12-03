@@ -195,7 +195,13 @@ def localized_item_label(node, source, current, locale, client=None, glossary=No
     elif effect:
         label = f"{canonical} ({effect})"
     elif plural:
-        label = plural
+        count = preceding_count(anchor)
+        if count == 1:
+            label = canonical
+        elif count and count > 1 and plural == canonical:
+            label = COUNTED_FORMS.get(item, {}).get(locale, plural)
+        else:
+            label = plural
     elif name_key(bare) in attested or (item, bare.casefold()) in ABBREVIATIONS | NAME_VARIANTS:
         label = canonical
         if (preceding_count(anchor) or 0) > 1:

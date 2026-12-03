@@ -162,7 +162,7 @@ def main():
         dirty = update_skill_prerequisite(translated, page, source["sourceRevision"])
         for old, new in zip(original.iter(), translated.iter(), strict=True):
             if page in REVIEWED_DESTINATION_PAGES and new.tag == "a" and new.get("href"):
-                href = reviewed_article_href(page, old.text, new.get("href"))
+                href = reviewed_article_href(page, old.text, new.get("href"), source["sourceRevision"])
                 if href != new.get("href"):
                     new.set("href", href)
                     dirty = True

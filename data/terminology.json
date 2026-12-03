@@ -4162,7 +4162,7 @@
     },
     "10449": {
       "en": "Second Faith",
-      "es": "Segunda Fe"
+      "es": "Golpe Pantocrátor"
     },
     "10450": {
       "en": "Second Judgment",
@@ -7257,6 +7257,17 @@
     "10019": 8231
   },
   "previousSkillTitles": {
+    "10449": {
+      "revision": 51496,
+      "names": {
+        "es": [
+          [
+            "Segunda Fe",
+            "editorial"
+          ]
+        ]
+      }
+    },
     "11254": {
       "revision": 51024,
       "names": {

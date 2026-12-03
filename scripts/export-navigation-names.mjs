@@ -87,7 +87,7 @@ try {
   const prefix = "data/luafiles514/lua files/";
   const statePath = prefix + "stateicon/";
   const globals = readLuaTables(resource(statePath + "efstids.lub"), new Map(), { stopAtGlobal: "EFST_IDs" });
-  const statusIds = new Set([...Object.keys(decisions.climaxStatuses).map(Number),
+  const statusIds = new Set([...Object.keys(decisions.nativeStatusCodes).map(Number),
     ...Object.values(decisions.statusEffects).map(effect => effect.statusId)]);
   for (const [locale, suffix] of Object.entries({ en: "enus", es: "eses", pt: "ptbr" })) {
     const table = readLuaTables(resource(statePath + "stateiconinfo_" + suffix + ".lub"), new Map(globals)).get("StateIconList_string");

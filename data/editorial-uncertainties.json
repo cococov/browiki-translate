@@ -985,6 +985,17 @@
     ]
   },
   {
+    "page": 2002,
+    "revision": 27798,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "quest:materials": "Revision 27798 lists 15 marine materials, nine of each. The corresponding rAthena NPC counts stacks of at least 9 and accepts more than 14 different types (https://github.com/rathena/rathena/blob/master/npc/quests/seals/sleipnir_seal.txt). The local client dialogue OXkuAg uses an approximate number. The listed 15 types satisfy the published condition; the alternative materials accepted by the regional server have not been verified."
+    }
+  },
+  {
     "page": 2130,
     "revision": 39512,
     "locales": [
@@ -1031,6 +1042,17 @@
     ],
     "notes": {
       "source:rough-stone-yield": "The paragraph gives 6–10 fragments from a rough stone. The table below gives 1–5 and no source explains the difference. Keep both figures where the Portuguese revision places them."
+    }
+  },
+  {
+    "page": 2146,
+    "revision": 39067,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "quest:mount": "Revision 39067 first requires you to leave pets and mounts behind, then incorrectly lists being without a mount as a failure condition. The warning follows the main requirement: carrying a mount prevents rebirth. The class after rebirth is 4001 (JT_NOVICE_H), verified in the regional job table and standalone text /Z6jAQ."
     }
   },
   {
@@ -1084,6 +1106,18 @@
     }
   },
   {
+    "page": 2160,
+    "revision": 27834,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "quest:typed-answer": "The standalone LATAM input token feTH in the Shinokas conversation is Ymir in both English and Spanish. It occurs between fOTH (It was...) and fuTH (the echoed input). Revision 27834 prints the full Portuguese item name. The item name highlighted by the Drunken Man in ouTH is a clue; the accepted token is shorter. The independent reference checks exactly Ymir (https://github.com/rathena/rathena/blob/master/npc/quests/quests_ein.txt).",
+      "quest:security": "The laboratory gives 60 seconds for the two lines, confirmed by RF3G. The first examples are the consecutive native pairs RV3G/R13G, UF3G/Ul3G and WF3G/Wl3G. Revision 27834 combines lines from different draws. The final list contains two alternative second lines; follow the prompt for the actual pair."
+    }
+  },
+  {
     "page": 2166,
     "revision": 40487,
     "locales": [
@@ -1096,6 +1130,17 @@
     "provisionalTerms": [
       "monster:1592"
     ]
+  },
+  {
+    "page": 2168,
+    "revision": 41310,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "quest:experience": "Revision 41310 repeats levels 50–75 for all three payouts. The 76–90 and 91+ boundaries match the conditional checks (>75 and >90) in https://github.com/rathena/rathena/blob/master/npc/quests/quests_lighthalzen.txt. The edition retains the amounts 19,800, 40,000 and 70,000 from bROWiki; the LATAM server payout at each boundary has not been independently measured."
+    }
   },
   {
     "page": 2173,
@@ -1139,6 +1184,17 @@
     ]
   },
   {
+    "page": 2185,
+    "revision": 27928,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "quest:lyrics": "The regional client song in rAcLAQ and the altered example yQcLAQ use Booboo/Rrrrboo in both English and Spanish. The small opening brace on one Spanish line is not part of the requested answer. The Spanish navigation name is La vaca Booboo; the dialogue calls the cow Bubú."
+    }
+  },
+  {
     "page": 2197,
     "revision": 40864,
     "locales": [
@@ -1161,6 +1217,17 @@
     ],
     "notes": {
       "source:party-size": "The infobox says one person but the treasure chest requires a party with another character online. The restriction applies to opening the chest. The second character can be on another map."
+    }
+  },
+  {
+    "page": 2210,
+    "revision": 39872,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "quest:target-count": "Revision 39872 gives a hunt of 50 Alliance Soldiers in the infobox and a range of 30–50 in the walkthrough. The edition preserves the range and its maximum separately. Check the quest log for the currently assigned number."
     }
   },
   {
@@ -1197,6 +1264,17 @@
     ],
     "notes": {
       "source:initial-reward": "The bROWiki reward label says Old Blue Box but its linked ID and icon are 617, Old Purple Box. iRO Wiki's walkthrough independently records the purple box from Memo after the five-minute wait: https://irowiki.org/wiki/Help_out_the_Old_Man"
+    }
+  },
+  {
+    "page": 2244,
+    "revision": 27411,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "quest:expedition-guards": "The coordinates in revision 27411 identify Expedition Guard Maha (14096), then Guard Aello (14097), Soldier (14098), and the Sapha envoy (14101). Spanish navigation is shifted among these actors. Journal 7182 confirms Aello and the delegate, while Maha and the Soldier keep their narrative identifications provisionally. Compare the map plus coordinates in navigation evidence."
     }
   },
   {
@@ -1306,6 +1384,28 @@
     "provisionalTerms": []
   },
   {
+    "page": 2314,
+    "revision": 40642,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "monster:2998": "Revision 40642 depicts Morroc and links to 2998 (EP14_MORS_EVENT); the verified regional event name is still unavailable. The two separate end bosses, 2999 and 3000, have verified native labels /YsB and /osB. Source summon aliases on 3001–3005 are distinct from their regional client strings; the English label for 3002 is literally “Morroc's Orisis”."
+    }
+  },
+  {
+    "page": 2337,
+    "revision": 27630,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "quest:pilgrimage": "Revision 27630 lists Matilda, Bartolomeu and Simão in location order. Native client sUCfBg, skCfBg and s0CfBg prescribe Father Rubalkabara, Sister Mathilda and Father Yosuke, in that order. The NPC label uses the variant Matilda (0VO5Ag). Native quest dialogues identify Bishop Paul and Father Peter. The locations retain the source coordinates and indicate their actual stop numbers."
+    }
+  },
+  {
     "page": 2339,
     "revision": 27632,
     "locales": [
@@ -1361,6 +1461,19 @@
     ],
     "notes": {
       "skill:2535": "The client contains two internal levels for ALL_BUYING_STORE. The PT-BR player tooltip and the source specify maximum level 1 for the quest skill. The ES/EN tooltips omit a maximum. Retain the player-visible level."
+    }
+  },
+  {
+    "page": 4874,
+    "revision": 44262,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "quest-rewards": "Revision 44262 lists 100 EXP at the ferry twice without specifying the base/job split. The tutorial table lists one Novice Combination Book, while the Healer step lists ten. Both source counts are retained pending confirmation of the reward from the server.",
+      "quest-targets": "The client identifies Chanmo at payon_in01 193/23 (NPC 25367), the Thoughtful Archer at izlude 115/103 (25585), and the Friendly Poring (20886). The source calls Chanmo a Kafra employee. Its Poring hunt links to item 1002 instead of monster 1002; the collection rows link Carrot and Fluff to Jellopy. The matching client IDs are 515 and 914.",
+      "quest-dialogue": "The LATAM scripts in data/i18n/sc confirm Instructor Argos’s learning option (bef9fa6), Trainer Mainz’s acceptance (ec928c4) and the Attribute Expert’s practice option (3c87575)."
     }
   },
   {
@@ -1559,6 +1672,17 @@
     }
   },
   {
+    "page": 7534,
+    "revision": 50488,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "status:962": "EFST_PROTECTIONOFSHRIMP gives the displayed buff name in the LATAM StateIconList by language. The EN and ES skill descriptions use different wording for the same buff."
+    }
+  },
+  {
     "page": 7535,
     "revision": 50489,
     "locales": [
@@ -1600,6 +1724,61 @@
     ],
     "notes": {
       "skill:5048": "SU_NYANGGRASS: the sidebar expression Skill Level minus 6 would give negative variable cast times at all five levels. The per-level bROWiki table and the regional client agree on 5, 4, 3, 2, 1 seconds."
+    }
+  },
+  {
+    "page": 7545,
+    "revision": 51782,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:5033": "All three client tooltips specify less than 50% remaining HP. bROWiki’s shorter wording could be read as an exact half-health condition."
+    }
+  },
+  {
+    "page": 7547,
+    "revision": 50459,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "status:917": "EFST_BITESCAR: the status icon identifies Scar of Tarou / Cicatriz de Tarou / Leptospirose and specifies 2 seconds of Stun and a tick each second. The skill confirms the fixed duration and the distinction between boss immunity to the status and double direct damage."
+    }
+  },
+  {
+    "page": 7549,
+    "revision": 50466,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "item:24287": "The Portuguese link label names the Fauna gauntlet but its URL points to 24286, the Jungle gauntlet. The 24287 iteminfo tooltip confirms the attack-speed bonus from learning Power of Life, while 24286 describes the Plant and Seafood passives."
+    }
+  },
+  {
+    "page": 7551,
+    "revision": 50464,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:5045": "SU_POWEROFFLOCK: the variable cast decreases from 4 to 0 seconds over five levels, as both the regional timer and the Portuguese level table show. The infobox operands were reversed."
+    }
+  },
+  {
+    "page": 7552,
+    "revision": 51448,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:5046": "SU_SVG_SPIRIT: fixed cast times at levels 1–5 are 2.5/2/1.5/1/0 s. Variable cast is 1 s at levels 1–4 and 0 s at level 5 in the client. The historical sidebar gives a single variable time and incorrect fixed times."
     }
   },
   {

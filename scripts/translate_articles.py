@@ -100,10 +100,26 @@ def localize_links(document, mark_infoboxes=False, preserve_presentation=False):
 
 
 NOVICE_REWARD_PAGES = {2324, 2325, *range(4875, 4882)}
-REVIEWED_DESTINATION_PAGES = {1998, 2133, 2293, 2300, 2326, 3021, 6358, 9902, 10102} | NOVICE_REWARD_PAGES
+FORGING_REVISIONS = {539: 46755, 541: 46757, 542: 46758, 543: 46756, 544: 46759, 545: 46754, 546: 46760}
+REVIEWED_DESTINATION_PAGES = FORGING_REVISIONS.keys() | {1998, 2133, 2293, 2300, 2326, 3021, 4874, 6358, 7549, 9902, 10102} | NOVICE_REWARD_PAGES
 
 
-def reviewed_article_href(page, label, href):
+def reviewed_article_href(page, label, href, revision=None):
+    if (page in FORGING_REVISIONS and FORGING_REVISIONS[page] == revision
+            and label == "Fragmento Estelar" and href == "http://www.divine-pride.net/database/item/100/"):
+        # The same forging article identifies Star Crumb (1000) in its materials table.
+        return "http://www.divine-pride.net/database/item/1000/"
+    if (page == 7549 and label == "Manopla Sombria da Fauna"
+            and href == "http://www.divine-pride.net/database/item/24286/"):
+        # The Fauna gauntlet grants attack speed with Power of Life. Its Jungle counterpart affects other skills.
+        return "http://www.divine-pride.net/database/item/24287/"
+    if page == 4874 and revision == 44262:
+        # Spino's collection rows reuse the preceding Jellopy link. The archer's Poring uses an item URL.
+        if href == "http://www.divine-pride.net/database/item/909/" and label in ("Cenoura", "Felpa"):
+            item = 515 if label == "Cenoura" else 914
+            return f"http://www.divine-pride.net/database/item/{item}/"
+        if label == "Porings" and href == "http://www.divine-pride.net/database/item/1002/":
+            return "http://www.divine-pride.net/database/monster/1002/"
     if (page == 4875 and label == "Familiar"
             and href == "http://www.divine-pride.net/database/monster/1175/"):
         # Luna's second hunt is for Familiars (1005). The source links to the first hunt, Tarou.
@@ -206,7 +222,7 @@ def prepare(source, *, mark_infoboxes=False, preserve_presentation=False):
         for link in document.iter("a"):
             href = link.get("href")
             if href:
-                link.set("href", reviewed_article_href(source["id"], link.text, href))
+                link.set("href", reviewed_article_href(source["id"], link.text, href, source.get("sourceRevision")))
     if source.get("id") == 9902:
         for image in document.iter("img"):
             if url := clan_ingredient_icon(image):

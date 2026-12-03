@@ -90,6 +90,15 @@ class ItemLabelTest(unittest.TestCase):
         row[0][0].text = "Nível"
         self.assertEqual(item_count_separator(329, anchor, "Água Benta"), "")
 
+    def test_count_before_link_selects_the_singular_or_plural_tendon(self):
+        from lxml import html
+        for count, source, expected in [(1, "Tendões", ("Tendon", "Tendón")),
+                                        (5, "Tendão", ("Tendons", "Tendones")),
+                                        (9, "Tendões", ("Tendons", "Tendones"))]:
+            row = html.fromstring(f'<td>{count} <span><a href="https://www.divine-pride.net/database/item/1050/">{source}</a></span></td>')
+            for locale, name in zip(("en", "es"), expected):
+                self.assertEqual(localized_item_label(row[0][0], source, "", locale), name)
+
     def test_chorus_preserves_the_plural_client_label_even_for_one_lozenge(self):
         from lxml import html
         for count in (1, 2, 10):

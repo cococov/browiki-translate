@@ -274,7 +274,7 @@
     "title": "Cooking",
     "description": "Prepare dishes that grant temporary stat bonuses and recover a little HP.",
     "automatic": true,
-    "htmlFile": "en/76-0393eaba7179d144975c.html"
+    "htmlFile": "en/76-bc8ce811088ed6e44cd5.html"
   },
   {
     "id": 76,
@@ -283,7 +283,7 @@
     "title": "Culinaria",
     "description": "Prepara platos que otorgan bonificaciones temporales a los atributos y recuperan algo de HP.",
     "automatic": true,
-    "htmlFile": "es/76-91c5fc9271e122d5d491.html"
+    "htmlFile": "es/76-0f37e5df04df00bf75ee.html"
   },
   {
     "id": 77,
@@ -362,7 +362,7 @@
     "title": "Quests",
     "description": "Find quests and learn how to complete them to earn rewards.",
     "automatic": true,
-    "htmlFile": "en/87-d402d72fb1825c84e3b8.html"
+    "htmlFile": "en/87-2a3ec905ecd949bca1fb.html"
   },
   {
     "id": 87,
@@ -371,7 +371,7 @@
     "title": "Misiones",
     "description": "Encuentra misiones y consulta cómo completarlas para obtener recompensas.",
     "automatic": true,
-    "htmlFile": "es/87-ea234d516d6771ba4937.html"
+    "htmlFile": "es/87-1d86f1f9815f3bfd66f6.html"
   },
   {
     "id": 88,
@@ -788,18 +788,18 @@
     "locale": "en",
     "sourceRevision": 49013,
     "title": "Izlude",
-    "description": "The first city that players have contacted after giving their The first steps.",
+    "description": "The first city that players have contacted after giving their First Steps.",
     "automatic": true,
-    "htmlFile": "en/121-cab4f195827b58b5c388.html"
+    "htmlFile": "en/121-d06c8a31112b08345864.html"
   },
   {
     "id": 121,
     "locale": "es",
     "sourceRevision": 49013,
     "title": "Izlude",
-    "description": "La primera ciudad que los jugadores tienen contacto después de dar sus Los primeros pasos.",
+    "description": "La primera ciudad que los jugadores tienen contacto después de dar sus Primeros pasos.",
     "automatic": true,
-    "htmlFile": "es/121-e46238d8100df0673bf0.html"
+    "htmlFile": "es/121-a713d9a7dfb3c7d530db.html"
   },
   {
     "id": 122,
@@ -6743,8 +6743,7 @@
     "sourceRevision": 46555,
     "title": "Spell Fist",
     "description": "Interrupts the casting of a bolt spell. Temporarily apply the bolt’s damage to your normal physical attacks.",
-    "automatic": true,
-    "htmlFile": "en/510-860d8c8e4c4a30122866.html"
+    "htmlFile": "en/510-73137877c610141bbcf9.html"
   },
   {
     "id": 510,
@@ -6752,8 +6751,7 @@
     "sourceRevision": 46555,
     "title": "Puños Mágicos",
     "description": "Interrumpe la conjuración de un hechizo de lanzas. Tus ataques físicos normales pasan a infligir el daño del hechizo interrumpido durante un tiempo.",
-    "automatic": true,
-    "htmlFile": "es/510-de9506bf275ad6b555a9.html"
+    "htmlFile": "es/510-59d56711f3c7d04b08f8.html"
   },
   {
     "id": 511,
@@ -6905,8 +6903,7 @@
     "sourceRevision": 46566,
     "title": "Call Agni",
     "description": "Summon Agni, the spirit of fire. The spirit grants bonuses to its summoner. Keeping the spirit active costs SP every 10 seconds. When summoned, the spirit has the following stats:",
-    "automatic": true,
-    "htmlFile": "en/520-13020f8d8d1aee0f78a7.html"
+    "htmlFile": "en/520-3f31d2b4f8f00f1fe92e.html"
   },
   {
     "id": 520,
@@ -6914,8 +6911,7 @@
     "sourceRevision": 46566,
     "title": "Invocar a Agni",
     "description": "Invoca a Agni, el espíritu del fuego. El espíritu otorga bonificaciones a quien lo invoca. Mantener activo al espíritu consume SP cada 10 segundos.",
-    "automatic": true,
-    "htmlFile": "es/520-28dbaa434ab0fb9db31a.html"
+    "htmlFile": "es/520-7d52d70dd4fdec3c313d.html"
   },
   {
     "id": 521,
@@ -6923,8 +6919,7 @@
     "sourceRevision": 46567,
     "title": "Call Tera",
     "description": "Summon Tera, the spirit of earth. The spirit grants bonuses to its summoner. Keeping the spirit active costs SP every 10 seconds. When summoned, the spirit has the following stats:",
-    "automatic": true,
-    "htmlFile": "en/521-d760da8608615a35b573.html"
+    "htmlFile": "en/521-deceeb45d90bbba3084f.html"
   },
   {
     "id": 521,
@@ -6932,8 +6927,7 @@
     "sourceRevision": 46567,
     "title": "Invocar a Tera",
     "description": "Invoca a Tera, el espíritu de la tierra. El espíritu otorga bonificaciones a quien lo invoca. Mantener activo al espíritu consume SP cada 10 segundos.",
-    "automatic": true,
-    "htmlFile": "es/521-88a94af576d4c62faad8.html"
+    "htmlFile": "es/521-dfc9a02f08441623ffd1.html"
   },
   {
     "id": 522,
@@ -6941,8 +6935,7 @@
     "sourceRevision": 46568,
     "title": "Call Aqua",
     "description": "Summon Aqua, the spirit of water. The spirit grants bonuses to its summoner. Keeping the spirit active costs SP every 10 seconds. When summoned, the spirit has the following stats:",
-    "automatic": true,
-    "htmlFile": "en/522-f5d2168db682a7eeab8c.html"
+    "htmlFile": "en/522-2addec9b10c019860848.html"
   },
   {
     "id": 522,
@@ -6950,8 +6943,7 @@
     "sourceRevision": 46568,
     "title": "Invocar a Aqua",
     "description": "Invoca a Aqua, el espíritu del agua. El espíritu otorga bonificaciones a quien lo invoca. Mantener activo al espíritu consume SP cada 10 segundos.",
-    "automatic": true,
-    "htmlFile": "es/522-35d3c6f6626a104b4648.html"
+    "htmlFile": "es/522-dd81410f1a347993de86.html"
   },
   {
     "id": 523,
@@ -6960,7 +6952,7 @@
     "title": "Call Ventus",
     "description": "Summons Vayu, the wind spirit. The spirit grants bonuses to its summoner. Keeping the spirit active costs SP every 10 seconds. When summoned, the spirit has the following stats:",
     "automatic": true,
-    "htmlFile": "en/523-71195959801bcf18534a.html"
+    "htmlFile": "en/523-311bcffe875f44965304.html"
   },
   {
     "id": 523,
@@ -6969,7 +6961,7 @@
     "title": "Invocar a Ventus",
     "description": "Despierta a Vayu, el espíritu del viento. El espíritu otorga bonificaciones a quien lo invoca. Mantener activo al espíritu consume SP cada 10 segundos.",
     "automatic": true,
-    "htmlFile": "es/523-3aca5e09176a8d6a041a.html"
+    "htmlFile": "es/523-93f97107304bc823bff3.html"
   },
   {
     "id": 524,
@@ -6992,18 +6984,16 @@
     "locale": "en",
     "sourceRevision": 46737,
     "title": "Advanced Adrenaline Rush",
-    "description": "With an eligible weapon equipped, increases the attack speed of the caster and members of the following group by up to 30%: party.",
-    "automatic": true,
-    "htmlFile": "en/525-eef49fc2bd4dae6be08e.html"
+    "description": "With an eligible weapon equipped, increases the attack speed by up to 30% for you and members of your party.",
+    "htmlFile": "en/525-4d2ec14a686c89101144.html"
   },
   {
     "id": 525,
     "locale": "es",
     "sourceRevision": 46737,
     "title": "Ráfaga de Adrenalina Avanzada",
-    "description": "Si llevas un arma compatible, aumenta la velocidad de ataque del usuario y de los miembros de su grupo hasta un 30%: grupo.",
-    "automatic": true,
-    "htmlFile": "es/525-d2ca40958fd654a5210b.html"
+    "description": "Si llevas un arma compatible, aumenta la velocidad de ataque hasta un 30% para ti y los miembros de tu grupo.",
+    "htmlFile": "es/525-602ee78a03e51c3d43ea.html"
   },
   {
     "id": 526,
@@ -7011,8 +7001,7 @@
     "sourceRevision": 46738,
     "title": "Adrenaline Rush",
     "description": "Requires a mace or axe. bROWiki gives a base bonus to attack speed of +10%. Also increases the Hit of nearby members of your party who meet the weapon requirement.",
-    "automatic": true,
-    "htmlFile": "en/526-f634ae2346d6d9373ff9.html"
+    "htmlFile": "en/526-d0e918e4395593f727ef.html"
   },
   {
     "id": 526,
@@ -7020,8 +7009,7 @@
     "sourceRevision": 46738,
     "title": "Ráfaga de Adrenalina",
     "description": "Debes llevar una maza o un hacha.",
-    "automatic": true,
-    "htmlFile": "es/526-b6e5616fe33d8567b6c1.html"
+    "htmlFile": "es/526-13ae55fc23fb8432faa3.html"
   },
   {
     "id": 527,
@@ -7077,8 +7065,7 @@
     "sourceRevision": 42110,
     "title": "Greed",
     "description": "Pick up all available items within a 5 × 5 area around you. Requires at least 5 free inventory slots.",
-    "automatic": true,
-    "htmlFile": "en/531-461fc418ca6dbb8a2e4a.html"
+    "htmlFile": "en/531-c634a740b2b17482e11e.html"
   },
   {
     "id": 531,
@@ -7086,8 +7073,7 @@
     "sourceRevision": 42110,
     "title": "Codicia",
     "description": "Recoge de una vez los objetos disponibles en las 5 × 5 casillas que te rodean. Necesitas al menos 5 espacios libres en el inventario.",
-    "automatic": true,
-    "htmlFile": "es/531-039d19a3681c3ec2160e.html"
+    "htmlFile": "es/531-da67495d05ebc2a712c2.html"
   },
   {
     "id": 532,
@@ -7206,144 +7192,128 @@
     "locale": "en",
     "sourceRevision": 46755,
     "title": "Smith Dagger",
-    "description": "Allows you to forge daggers with a forging hammer. Higher skill levels unlock more crafting options.",
-    "automatic": true,
-    "htmlFile": "en/539-6fa0942e527f3f388b53.html"
+    "description": "Allows you to forge daggers with a forging hammer. Higher skill levels unlock more weapons to forge.",
+    "htmlFile": "en/539-7e448a0feb9a3f01add9.html"
   },
   {
     "id": 539,
     "locale": "es",
     "sourceRevision": 46755,
     "title": "Forjar Daga",
-    "description": "Permite forjar dagas con un martillo de forja. Cada nuevo nivel de la habilidad permite fabricar más objetos.",
-    "automatic": true,
-    "htmlFile": "es/539-2d091690eecd577b3adb.html"
+    "description": "Permite forjar dagas con un martillo de forja. Al subir el nivel de habilidad, puedes forjar más tipos de armas.",
+    "htmlFile": "es/539-140859801c90d1a0a334.html"
   },
   {
     "id": 541,
     "locale": "en",
     "sourceRevision": 46757,
     "title": "Smith Sword",
-    "description": "It allows forging Swords with one hand using a Forja Martel. Higher skill levels unlock more crafting options.",
-    "automatic": true,
-    "htmlFile": "en/541-5bf8009808ceb7096d54.html"
+    "description": "Use a forging hammer to make one-handed swords. Higher skill levels unlock more weapons to forge.",
+    "htmlFile": "en/541-e7aa818c957744239099.html"
   },
   {
     "id": 541,
     "locale": "es",
     "sourceRevision": 46757,
     "title": "Forjar Espada",
-    "description": "Permite forjar espadas de una mano usando una Muerte de Forja. Cada nuevo nivel de la habilidad permite fabricar más objetos.",
-    "automatic": true,
-    "htmlFile": "es/541-ba7b96f65db65439c4c7.html"
+    "description": "Usa un martillo de forja para fabricar espadas de una mano. Al subir el nivel de habilidad, puedes forjar más tipos de armas.",
+    "htmlFile": "es/541-1052e47182e7254a93f4.html"
   },
   {
     "id": 542,
     "locale": "en",
     "sourceRevision": 46758,
     "title": "Smith Spear",
-    "description": "It allows forging a one or two hand shell using a shell. Higher skill levels unlock more crafting options.",
-    "automatic": true,
-    "htmlFile": "en/542-2c61ef8c70409bd89fd3.html"
+    "description": "Use a forging hammer to make one-handed and two-handed spears. Higher skill levels unlock more weapons to forge.",
+    "htmlFile": "en/542-41350d78f252155ff6b1.html"
   },
   {
     "id": 542,
     "locale": "es",
     "sourceRevision": 46758,
     "title": "Forjar Lanza",
-    "description": "Permite forjar Lanzas de una o dos manos utilizando un Maldito de Forja. Cada nuevo nivel de la habilidad permite fabricar más objetos.",
-    "automatic": true,
-    "htmlFile": "es/542-fa8eacab0efec6986326.html"
+    "description": "Usa un martillo de forja para fabricar lanzas de una y de dos manos. Al subir el nivel de habilidad, puedes forjar más tipos de armas.",
+    "htmlFile": "es/542-1d59494a8c835a9e3512.html"
   },
   {
     "id": 543,
     "locale": "en",
     "sourceRevision": 46756,
     "title": "Smith Two-handed Sword",
-    "description": "Allows you to forge two-handed swords with a forging hammer. Higher skill levels unlock more crafting options.",
-    "automatic": true,
-    "htmlFile": "en/543-fd4394c202a371fa0385.html"
+    "description": "Allows you to forge two-handed swords with a forging hammer. Higher skill levels unlock more weapons to forge.",
+    "htmlFile": "en/543-eb5b6dab5c22d28512be.html"
   },
   {
     "id": 543,
     "locale": "es",
     "sourceRevision": 46756,
     "title": "Forjar Mandoble",
-    "description": "Permite forjar espadas de dos manos con un martillo de forja. Cada nuevo nivel de la habilidad permite fabricar más objetos.",
-    "automatic": true,
-    "htmlFile": "es/543-4a5be9aebcba392fe146.html"
+    "description": "Permite forjar espadas de dos manos con un martillo de forja. Al subir el nivel de habilidad, puedes forjar más tipos de armas.",
+    "htmlFile": "es/543-5876af93a38fa493152d.html"
   },
   {
     "id": 544,
     "locale": "en",
     "sourceRevision": 46759,
     "title": "Smith Mace",
-    "description": "Allows you to forge maces with a forging hammer. Higher skill levels unlock more crafting options.",
-    "automatic": true,
-    "htmlFile": "en/544-5a4e464eae0edf02606d.html"
+    "description": "Allows you to forge maces with a forging hammer. Higher skill levels unlock more weapons to forge.",
+    "htmlFile": "en/544-5d2968d177631aff8a56.html"
   },
   {
     "id": 544,
     "locale": "es",
     "sourceRevision": 46759,
     "title": "Forjar Maza",
-    "description": "Permite forjar mazas con un martillo de forja. Cada nuevo nivel de la habilidad permite fabricar más objetos.",
-    "automatic": true,
-    "htmlFile": "es/544-f1bd5ad5489ba1a7a32c.html"
+    "description": "Permite forjar mazas con un martillo de forja. Al subir el nivel de habilidad, puedes forjar más tipos de armas.",
+    "htmlFile": "es/544-912e5c515f5a753bc2c9.html"
   },
   {
     "id": 545,
     "locale": "en",
     "sourceRevision": 46754,
     "title": "Smith Axe",
-    "description": "It allows forging Machados with one and two hands using a Forja Martel. Higher skill levels unlock more crafting options.",
-    "automatic": true,
-    "htmlFile": "en/545-ec309562fe20b042fc73.html"
+    "description": "Use a forging hammer to make one-handed and two-handed axes. Higher skill levels unlock more weapons to forge.",
+    "htmlFile": "en/545-5bfa7d7c4d367b2c1b93.html"
   },
   {
     "id": 545,
     "locale": "es",
     "sourceRevision": 46754,
     "title": "Forjar Hacha",
-    "description": "Permite forjar Machados de una y dos manos usando un Mordido de Forja. Cada nuevo nivel de la habilidad permite fabricar más objetos.",
-    "automatic": true,
-    "htmlFile": "es/545-93d5960b06dd50c413c6.html"
+    "description": "Usa un martillo de forja para fabricar hachas de una y de dos manos. Al subir el nivel de habilidad, puedes forjar más tipos de armas.",
+    "htmlFile": "es/545-bf655b96382cbc27b256.html"
   },
   {
     "id": 546,
     "locale": "en",
     "sourceRevision": 46760,
     "title": "Smith Knuckle",
-    "description": "It allows forging Soqueiras using a Forja Martel. Higher skill levels unlock more crafting options.",
-    "automatic": true,
-    "htmlFile": "en/546-fb363ea2d3e4d75505c6.html"
+    "description": "Use a forging hammer to make knuckles. Higher skill levels unlock more weapons to forge.",
+    "htmlFile": "en/546-f704ffcc29e9b509d8a6.html"
   },
   {
     "id": 546,
     "locale": "es",
     "sourceRevision": 46760,
     "title": "Forjar Guante de Acero",
-    "description": "Permite forjar Soqueiras usando un Mordillo de Forja. Cada nuevo nivel de la habilidad permite fabricar más objetos.",
-    "automatic": true,
-    "htmlFile": "es/546-e3cfda8c43b41a4b9219.html"
+    "description": "Usa un martillo de forja para fabricar armas de puño. Al subir el nivel de habilidad, puedes forjar más tipos de armas.",
+    "htmlFile": "es/546-b4098dc755a93792c5b8.html"
   },
   {
     "id": 547,
     "locale": "en",
     "sourceRevision": 46761,
     "title": "Enchanted Stone Craft",
-    "description": "It allows to convert 10 Essential Mines into 1 Stone with a small chance of success.",
-    "automatic": true,
-    "htmlFile": "en/547-2b5f63a4a7798a2f6cb1.html"
+    "description": "Use a Mini Furnace and 10 pieces of elemental ore to try to make 1 elemental stone. Skill level, DEX and LUK affect the success chance.",
+    "htmlFile": "en/547-113758ffffbfd16c479a.html"
   },
   {
     "id": 547,
     "locale": "es",
     "sourceRevision": 46761,
     "title": "Creación de Piedra Encantada",
-    "description": "Permite transformar 10 Minerales Elementales en 1 Piedra Bruta con una pequeña oportunidad de éxito.",
-    "automatic": true,
-    "htmlFile": "es/547-7c8b04adcb64da2605ae.html"
+    "description": "Usa un Minihorno y 10 unidades de mineral elemental para intentar fabricar 1 piedra elemental. El nivel de habilidad, la DES y la SUE influyen en la probabilidad de éxito.",
+    "htmlFile": "es/547-1f6ee538445dcac554aa.html"
   },
   {
     "id": 548,
@@ -7382,306 +7352,272 @@
     "locale": "en",
     "sourceRevision": 46765,
     "title": "Upgrade Weapon",
-    "description": "Permitted Refined Weapons in the inventory using minerals. The chance of success is the same as the two. NPCs It is a high level of water, but increases by 0.5% Job Level above 50.",
-    "automatic": true,
-    "htmlFile": "en/550-bc6c3d269ec774ec1133.html"
+    "description": "Use ore to refine weapons from your inventory. The LATAM tooltip states that a failed attempt destroys the weapon.",
+    "htmlFile": "en/550-a25732b4b6de11d9dc8e.html"
   },
   {
     "id": 550,
     "locale": "es",
     "sourceRevision": 46765,
     "title": "Refinar Arma",
-    "description": "Permite Refinado Armas de inventario utilizando minerales. La oportunidad de éxito es la misma que las dos. NPCs de refino, pero aumenta 0,5% a cada Nivel de clase Más de 50.",
-    "automatic": true,
-    "htmlFile": "es/550-ace85d0e7da64a8a6352.html"
+    "description": "Usa mineral para refinar armas de tu inventario. El cliente LATAM indica que el arma se destruye si el intento falla.",
+    "htmlFile": "es/550-7b09ebcaeae33fe2ecd5.html"
   },
   {
     "id": 551,
     "locale": "en",
     "sourceRevision": 46767,
     "title": "High Speed Cart Ram",
-    "description": "It can only be used in the state of Cart Boost. Spends Zeny to hurl the cart at the target. Deals melee physical damage with a chance to inflict Stun.",
-    "automatic": true,
-    "htmlFile": "en/551-1ee7f8d155fa8154d556.html"
+    "description": "Requires the effect of Cart Boost. Spend Zeny to ram the target with your cart. Deals melee physical damage and can inflict Stun. Damage = (current cart weight ÷ divisor)%",
+    "htmlFile": "en/551-70821f976ecbe7f73a9c.html"
   },
   {
     "id": 551,
     "locale": "es",
     "sourceRevision": 46767,
     "title": "Embestida de Carreta Veloz",
-    "description": "Sólo se puede utilizar en el estado de Potenciador de Carreta. Gasta Zeny para lanzar el carro contra el objetivo. Inflige daño físico cuerpo a cuerpo y puede causar Aturdimiento.",
-    "automatic": true,
-    "htmlFile": "es/551-7150febf0d0d5070f6a4.html"
+    "description": "Debes tener activo el efecto de Potenciador de Carreta. Consume Zeny para embestir al objetivo con tu carreta. Inflige daño físico cuerpo a cuerpo y puede causar Aturdimiento.",
+    "htmlFile": "es/551-11735219b936c6740d56.html"
   },
   {
     "id": 552,
     "locale": "en",
     "sourceRevision": 46768,
     "title": "Maximum Power-Thrust",
-    "description": "Consume a amount in Zeny to increase the Physical attack of the user.",
-    "automatic": true,
-    "htmlFile": "en/552-9bebe7600be5e64cbd7f.html"
+    "description": "Spend Zeny to increase the physical attack of the caster.",
+    "htmlFile": "en/552-f69cac54590b6a09cdac.html"
   },
   {
     "id": 552,
     "locale": "es",
     "sourceRevision": 46768,
     "title": "Propulsión de Poder Máximo",
-    "description": "Consume una cantidad en Zeny Para aumentar el Atentado físico del usuario.",
-    "automatic": true,
-    "htmlFile": "es/552-8ad67609959eece3acf6.html"
+    "description": "Gasta Zeny para aumentar el ataque físico del usuario.",
+    "htmlFile": "es/552-2766e2805c5577039dcc.html"
   },
   {
     "id": 553,
     "locale": "en",
     "sourceRevision": 46769,
     "title": "Shattering Strike",
-    "description": "It triggers the weapon, making physical attacks have a chance to activate different effects depending on the target. In characters, you can break weapons and arms.",
-    "automatic": true,
-    "htmlFile": "en/553-0fbb27269874f8c057dd.html"
+    "description": "Heat your weapon to give physical attacks a chance to apply effects based on the type of target. Against players, can break their equipped weapon or armor.",
+    "htmlFile": "en/553-a4bbb079a74ba75edb71.html"
   },
   {
     "id": 553,
     "locale": "es",
     "sourceRevision": 46769,
     "title": "Impacto Demoledor",
-    "description": "Incinera el arma, haciendo que los ataques físicos tengan la oportunidad de activar efectos diferentes dependiendo del objetivo. En los personajes, puede romper armas y armaduras.",
-    "automatic": true,
-    "htmlFile": "es/553-85fe3e8a06dcd7c8be13.html"
+    "description": "Calienta el arma para que tus ataques físicos puedan aplicar distintos efectos según el objetivo. Contra jugadores, puede romper el arma o la armadura que lleven equipadas.",
+    "htmlFile": "es/553-6206063094d95bc556b1.html"
   },
   {
     "id": 554,
     "locale": "en",
     "sourceRevision": 46771,
     "title": "Cart Boost",
-    "description": "Use the car to increase the amount of 20% speed of movement temporarily. In this case, you can use High Speed Cart Ram.",
-    "automatic": true,
-    "htmlFile": "en/554-ec01fb7b002b10448a90.html"
+    "description": "Use your cart to increase your movement speed by 20% for a limited time. While active, it allows you to use High Speed Cart Ram.",
+    "htmlFile": "en/554-e3ba33d7a7c9a7232dd4.html"
   },
   {
     "id": 554,
     "locale": "es",
     "sourceRevision": 46771,
     "title": "Potenciador de Carreta",
-    "description": "El coche se usa para aumentar el 20% de la Velocidad de movimiento temporalmente. En este estado, puede utilizar Embestida de Carreta Veloz.",
-    "automatic": true,
-    "htmlFile": "es/554-93b8a4ffd55d3156dbaa.html"
+    "description": "Usa tu carreta para aumentar tu velocidad de movimiento un 20% durante un tiempo. Mientras dure el efecto, puedes usar Embestida de Carreta Veloz.",
+    "htmlFile": "es/554-bcbe4a6282117ac62489.html"
   },
   {
     "id": 555,
     "locale": "en",
     "sourceRevision": 46772,
     "title": "Acceleration",
-    "description": "Increases speed of movement The pilot is a M.E.C.H.A.",
-    "automatic": true,
-    "htmlFile": "en/555-c6458fcdedc4d64f7e70.html"
+    "description": "Increases your movement speed while riding Madogear.",
+    "htmlFile": "en/555-69af523b4ae5923e7cc8.html"
   },
   {
     "id": 555,
     "locale": "es",
     "sourceRevision": 46772,
     "title": "Aceleración",
-    "description": "Aumenta la Velocidad de movimiento En el piloto de un M.E.C.H.A.",
-    "automatic": true,
-    "htmlFile": "es/555-86ff0b748cfce7b2d7c2.html"
+    "description": "Aumenta tu velocidad de movimiento mientras pilotas el Meca mágico.",
+    "htmlFile": "es/555-fd770354b45f3b83df3c.html"
   },
   {
     "id": 556,
     "locale": "en",
     "sourceRevision": 46773,
     "title": "Analyze",
-    "description": "Scanning the conditions of the enemy. It gives you the opportunity to reduce the DEF and MDEF The goal is to pilot a M.E.C.H.A.",
-    "automatic": true,
-    "htmlFile": "en/556-9f31367a64d4338b6ee3.html"
+    "description": "Analyze the enemy’s defenses. Has a chance to reduce the DEF and MDEF of the target while riding Madogear.",
+    "htmlFile": "en/556-6207465b6622d7cd9582.html"
   },
   {
     "id": 556,
     "locale": "es",
     "sourceRevision": 46773,
     "title": "Analizar",
-    "description": "Escanear las condiciones del enemigo. Se ofrece la oportunidad de reducir la DEF y DEFM El objetivo es pilotar un M.E.C.H.A.",
-    "automatic": true,
-    "htmlFile": "es/556-627778fd5cb08200dbc1.html"
+    "description": "Analiza las defensas del enemigo. Puede reducir la DEF y DEFM del objetivo mientras pilotas el Meca mágico.",
+    "htmlFile": "es/556-2f338ad038b9013aad01.html"
   },
   {
     "id": 557,
     "locale": "en",
     "sourceRevision": 51566,
     "title": "Axe Boomerang",
-    "description": "He plays the shell like a bumerang. Deals ranged physical damage and knocks the target back. Damage = {[Base damage] + axe weight} × (Base Level ÷ 100)",
-    "automatic": true,
-    "htmlFile": "en/557-a54eee74696fe3353b38.html"
+    "description": "Throw your axe like a boomerang. Deals ranged physical damage and knocks the target back. Damage = {[Base damage] + axe weight} × (Base Level ÷ 100)",
+    "htmlFile": "en/557-53a0e56607354a9187a5.html"
   },
   {
     "id": 557,
     "locale": "es",
     "sourceRevision": 51566,
     "title": "Hacha Bumerán",
-    "description": "Tire el machado como un bumerangue. Inflige daño físico a distancia y hace retroceder al objetivo. Daño = {[Daño base] + peso del hacha} × (nivel base ÷ 100)",
-    "automatic": true,
-    "htmlFile": "es/557-8bc6fdc71ba867b59eda.html"
+    "description": "Lanza tu hacha como un bumerán. Inflige daño físico a distancia y hace retroceder al objetivo. Daño = {[Daño base] + peso del hacha} × (nivel base ÷ 100)",
+    "htmlFile": "es/557-51009fa01fcd48df84d9.html"
   },
   {
     "id": 558,
     "locale": "en",
     "sourceRevision": 46775,
     "title": "FAW Magic Decoy",
-    "description": "It builds a robotic artillery that attacks with magic every 5 seconds.",
-    "automatic": true,
-    "htmlFile": "en/558-b9ba5e342107597fe14b.html"
+    "description": "Deploy an automatic weapon that casts a spell every 5 seconds.",
+    "htmlFile": "en/558-3c22fc41c5639a6ddea8.html"
   },
   {
     "id": 558,
     "locale": "es",
     "sourceRevision": 46775,
     "title": "Francotirador Mágico",
-    "description": "Construcción de una artillería robótica que ataca con magia cada 5 segundos.",
-    "automatic": true,
-    "htmlFile": "es/558-0dbfd27d38e3bd4f8485.html"
+    "description": "Instala un arma automática que lanza un hechizo cada 5 segundos.",
+    "htmlFile": "es/558-e24d5398d340d6934259.html"
   },
   {
     "id": 559,
     "locale": "en",
     "sourceRevision": 46776,
     "title": "FAW Silver Sniper",
-    "description": "It builds a robotic artillery that attacks the distance.",
-    "automatic": true,
-    "htmlFile": "en/559-b116a5c16e5f1366a63d.html"
+    "description": "Deploy an automatic weapon that makes ranged physical attacks.",
+    "htmlFile": "en/559-3edfcecdffeeb76a3698.html"
   },
   {
     "id": 559,
     "locale": "es",
     "sourceRevision": 46776,
     "title": "Francotirador Plateado",
-    "description": "Construye una artillería robótica que ataca la distancia.",
-    "automatic": true,
-    "htmlFile": "es/559-74012d47a9405d4c88e1.html"
+    "description": "Instala un arma automática que ataca físicamente a distancia.",
+    "htmlFile": "es/559-e25c1c7cb6b844da6a2a.html"
   },
   {
     "id": 561,
     "locale": "en",
     "sourceRevision": 46778,
     "title": "Pile Bunker",
-    "description": "Control the M.E.C.H.A. to carry out an attack. Deals melee physical damage with a chance to remove the enemy’s beneficial effects.",
-    "automatic": true,
-    "htmlFile": "en/561-00044fd9b216bd2b8dcc.html"
+    "description": "Attack with Madogear’s pile bunker. Deals melee physical damage and may remove defensive buffs from the target. Damage = (base damage + STR) × (Base Level ÷ 100)",
+    "htmlFile": "en/561-abe80daa214197ae2ee6.html"
   },
   {
     "id": 561,
     "locale": "es",
     "sourceRevision": 46778,
     "title": "Perforación de Acero",
-    "description": "M.E.C.H.A. para realizar un ataque. Inflige daño físico cuerpo a cuerpo con probabilidad de eliminar los efectos beneficiosos del enemigo.",
-    "automatic": true,
-    "htmlFile": "es/561-b37455ef2bef39db0143.html"
+    "description": "Ataca con el perforador del Meca mágico. Inflige daño físico cuerpo a cuerpo y puede eliminar efectos defensivos del objetivo. Daño = (daño base + FUE) × (nivel base ÷ 100)",
+    "htmlFile": "es/561-383cef3633eb58540c8f.html"
   },
   {
     "id": 562,
     "locale": "en",
     "sourceRevision": 51569,
     "title": "Power Swing",
-    "description": "It creates a huge impact with the weapon, reaching the target 1 once . Cause physical damage body to body in one opponent.",
-    "automatic": true,
-    "htmlFile": "en/562-f553786aace253b250dc.html"
+    "description": "Strike the target once with your weapon. Deals melee physical damage to a single target. Has a 10% chance to inflict Stun on the target for 2 seconds.",
+    "htmlFile": "en/562-043e409348fa8d05d323.html"
   },
   {
     "id": 562,
     "locale": "es",
     "sourceRevision": 51569,
     "title": "Balanceo de Poder",
-    "description": "Crea un enorme impacto con el arma, alcanzando el objetivo 1 vez. Causar daño físico cuerpo a cuerpo en un único oponente.",
-    "automatic": true,
-    "htmlFile": "es/562-66a8ee6b80d2ff70afa0.html"
+    "description": "Golpea al objetivo una vez con tu arma. Inflige daño físico cuerpo a cuerpo a un solo objetivo. Tiene un 10% de probabilidad de causar Aturdimiento al objetivo durante 2 segundos.",
+    "htmlFile": "es/562-576b535bbd35846012c1.html"
   },
   {
     "id": 563,
     "locale": "en",
     "sourceRevision": 46780,
     "title": "Stealth Field",
-    "description": "Emit a field around M.E.C.H.A. Make the characters immune ally to physical and magical damage of unique target.",
-    "automatic": true,
-    "htmlFile": "en/563-85a20c624d660821deb4.html"
+    "description": "Create a field around your Madogear. Allies in the field cannot be targeted by single-target physical or magic attacks.",
+    "htmlFile": "en/563-3977261ebad375de3538.html"
   },
   {
     "id": 563,
     "locale": "es",
     "sourceRevision": 46780,
     "title": "Campo de Sigilo",
-    "description": "Emite un campo alrededor de M.E.C.H.A. Convertir personajes aliados inmunos a daños físicos y mágicos de objetivo único.",
-    "automatic": true,
-    "htmlFile": "es/563-05e588083c50ad57e5b6.html"
+    "description": "Crea un campo alrededor de tu Meca mágico. Los aliados dentro del campo no pueden ser seleccionados como objetivo de ataques físicos o mágicos de objetivo único.",
+    "htmlFile": "es/563-ce6d9b31fc53640de8e5.html"
   },
   {
     "id": 564,
     "locale": "en",
     "sourceRevision": 46781,
     "title": "Magnetic Field",
-    "description": "It produces a field around M.E.C.H.A. It immobilizes opponents and the user itself. The 50th SP by user and the target.",
-    "automatic": true,
-    "htmlFile": "en/564-0bedd7dcc5f2fc6b3fc5.html"
+    "description": "Create a magnetic field around your Madogear. Immobilizes the caster and nearby enemies.",
+    "htmlFile": "en/564-9e976cfccbc05ad94543.html"
   },
   {
     "id": 564,
     "locale": "es",
     "sourceRevision": 46781,
     "title": "Campo Magnético",
-    "description": "Producir un campo alrededor de M.E.C.H.A. Imobiliza a los oponentes y al propio usuario. Drena 50 de SP por segundo del usuario y de los objetivos afectados.",
-    "automatic": true,
-    "htmlFile": "es/564-dafe6798c019ad88b55b.html"
+    "description": "Crea un campo magnético alrededor de tu Meca mágico. Inmoviliza al usuario y a los enemigos cercanos.",
+    "htmlFile": "es/564-0dcac99bddf86917dd41.html"
   },
   {
     "id": 565,
     "locale": "en",
     "sourceRevision": 46782,
     "title": "Neutral Barrier",
-    "description": "It produces a field around M.E.C.H.A. Increases DEF and a MDEF It is a physical damage and blocking physical damage.",
-    "automatic": true,
-    "htmlFile": "en/565-f64bef24c559dca2e344.html"
+    "description": "Create a protective field around your Madogear. Increases the DEF and MDEF of targets in the field and blocks ranged physical damage.",
+    "htmlFile": "en/565-2d0fdf8aba88307214ae.html"
   },
   {
     "id": 565,
     "locale": "es",
     "sourceRevision": 46782,
     "title": "Barrera Neutral",
-    "description": "Producir un campo alrededor de M.E.C.H.A. Aumenta la DEF y a DEFM bloquear los daños físicos a distancia.",
-    "automatic": true,
-    "htmlFile": "es/565-a8c4af98ae99fbae3e6b.html"
+    "description": "Crea un campo protector alrededor de tu Meca mágico. Aumenta la DEF y la DEFM de los objetivos en el campo y bloquea el daño físico a distancia.",
+    "htmlFile": "es/565-ded786977b6fac363954.html"
   },
   {
     "id": 566,
     "locale": "en",
     "sourceRevision": 51560,
     "title": "Arm Cannon",
-    "description": "Shoot a cannon ball against a target, touching it 1 time. Deals ranged physical damage that ignores DEF and a Flee of nearby enemies. ATK = [Base damage × (Base Level ÷ 100)]%",
-    "automatic": true,
-    "htmlFile": "en/566-99f564af9d76c37a7676.html"
+    "description": "Fire one cannonball at the target. Deals ranged physical damage and ignores the DEF and Flee of nearby enemies. ATK = [base damage × (Base Level ÷ 100)]%",
+    "htmlFile": "en/566-07953a00ad83cdcce588.html"
   },
   {
     "id": 566,
     "locale": "es",
     "sourceRevision": 51560,
     "title": "Cañón de Brazo",
-    "description": "Disparar una bala de canón contra un objetivo, alcanzando el 1 Una vez . Inflige daño físico a distancia que ignora DEF y a Evasión de los enemigos cercanos.",
-    "automatic": true,
-    "htmlFile": "es/566-b6c45945aee6878fe938.html"
+    "description": "Dispara una bala de cañón al objetivo. Inflige daño físico a distancia e ignora la DEF y la evasión de los enemigos cercanos. ATQ = [daño base × (nivel base ÷ 100)]%",
+    "htmlFile": "es/566-c42c3c47eb5bfb6dab56.html"
   },
   {
     "id": 567,
     "locale": "en",
     "sourceRevision": 46784,
     "title": "Lava Flow",
-    "description": "It has a strong impact on the ground. The impact has 90% chance of inflicting. Stun. With the impact, a volcano erupted for 5 seconds.",
-    "automatic": true,
-    "htmlFile": "en/567-cf5fc3eab7691c2c0710.html"
+    "description": "Strike the ground to create an impact. The impact has a 90% chance to inflict Stun. A volcanic eruption then lasts 5 seconds.",
+    "htmlFile": "en/567-551bd4e0750c6872ee9e.html"
   },
   {
     "id": 567,
     "locale": "es",
     "sourceRevision": 46784,
     "title": "Flujo de Lava",
-    "description": "Crea un fuerte impacto en el suelo. El impacto tiene un 90% de probabilidad de infligir Aturdimiento. Con el impacto, surge un volcán en erupción durante 5 segundos.",
-    "automatic": true,
-    "htmlFile": "es/567-3fe84c5a2a31844c469b.html"
+    "description": "Golpea el suelo para producir un impacto. El impacto tiene un 90% de probabilidad de causar Aturdimiento. Tras el impacto, la erupción dura 5 segundos.",
+    "htmlFile": "es/567-c83d692f7b2008820650.html"
   },
   {
     "id": 568,
@@ -8673,7 +8609,7 @@
     "sourceRevision": 46838,
     "title": "Change Material",
     "description": "Converts materials into new items. You have a chance to receive extra items. Use the exact quantities. If a recipe calls for 45 units, do not use 46.",
-    "htmlFile": "en/627-2dc4e9eaf235f4e3b8dd.html"
+    "htmlFile": "en/627-69b81d8a66c2e6b26cad.html"
   },
   {
     "id": 627,
@@ -8681,7 +8617,7 @@
     "sourceRevision": 46838,
     "title": "Cambiar Material",
     "description": "Transforma materiales en objetos nuevos. Hay una probabilidad de recibir objetos adicionales. Usa las cantidades exactas. Si una receta pide 45 unidades, no uses 46.",
-    "htmlFile": "es/627-9af22d6f1c037c8d9a29.html"
+    "htmlFile": "es/627-a749512716c64fca292c.html"
   },
   {
     "id": 628,
@@ -14931,8 +14867,7 @@
     "sourceRevision": 27798,
     "title": "Seal of Sleipnir",
     "description": "Help the researchers in Juno investigate Sleipnir as part of the divine seals quest line.",
-    "automatic": true,
-    "htmlFile": "en/2002-6d0c8e4139b21e7ffc47.html"
+    "htmlFile": "en/2002-95b1bb02b5d8c9475575.html"
   },
   {
     "id": 2002,
@@ -14940,8 +14875,7 @@
     "sourceRevision": 27798,
     "title": "Sello de Sleipnir",
     "description": "Ayuda a los investigadores de Juno a estudiar a Sleipnir en la serie de misiones de los sellos divinos.",
-    "automatic": true,
-    "htmlFile": "es/2002-9c709fa3e8fdec8eb286.html"
+    "htmlFile": "es/2002-eddcd286e62f780f26c4.html"
   },
   {
     "id": 2003,
@@ -15019,10 +14953,10 @@
     "id": 2127,
     "locale": "en",
     "sourceRevision": 21469,
-    "title": "The Magic Warriors",
+    "title": "Magic Warriors",
     "description": "The guild leader starts the quest with a blacksmith once the castle reaches 30 economy points.",
     "automatic": true,
-    "htmlFile": "en/2127-89df971f4f5c69729360.html"
+    "htmlFile": "en/2127-8baa4b660a673e69c081.html"
   },
   {
     "id": 2127,
@@ -15031,7 +14965,7 @@
     "title": "Guerreras mágicas",
     "description": "El líder del gremio puede iniciar la misión con un herrero cuando el castillo alcanza 30 puntos de economía.",
     "automatic": true,
-    "htmlFile": "es/2127-fb4466b4e6d916ab67e0.html"
+    "htmlFile": "es/2127-a685909a490a5f4eec67.html"
   },
   {
     "id": 2128,
@@ -15417,7 +15351,7 @@
     "sourceRevision": 43987,
     "title": "Medicinal Herb",
     "description": "Begin with the NPC “Doctor” at lou_in02 (265, 69). The quest requires base level 40.",
-    "htmlFile": "en/2151-563aa7c2a3b7453524aa.html"
+    "htmlFile": "en/2151-79aa1c96a321396606c4.html"
   },
   {
     "id": 2151,
@@ -15425,7 +15359,7 @@
     "sourceRevision": 43987,
     "title": "Hierba medicinal",
     "description": "Empieza con el personaje «Doctor» en lou_in02 (265, 69). Necesitas nivel base 40.",
-    "htmlFile": "es/2151-8a60393cac9a5dcd563f.html"
+    "htmlFile": "es/2151-e3539cafea035c978bec.html"
   },
   {
     "id": 2152,
@@ -15565,8 +15499,7 @@
     "sourceRevision": 27834,
     "title": "Cursed Property",
     "description": "Investigate the discovery of a rare mineral after a mining accident in Einbech.",
-    "automatic": true,
-    "htmlFile": "en/2160-6e89e35fcdadea785e3d.html"
+    "htmlFile": "en/2160-f6f78a885ed87746ee4f.html"
   },
   {
     "id": 2160,
@@ -15574,8 +15507,7 @@
     "sourceRevision": 27834,
     "title": "La propiedad maldita",
     "description": "Investiga el hallazgo de un mineral raro después de un accidente en las minas de Einbech.",
-    "automatic": true,
-    "htmlFile": "es/2160-ce69d9f344a4c3104f0b.html"
+    "htmlFile": "es/2160-ad660eaf75b288dec3ad.html"
   },
   {
     "id": 2161,
@@ -15602,7 +15534,7 @@
     "title": "Chef Orleans",
     "description": "Meet Madeleine Chu in Prontera Castle and learn to cook with the chef of the Rune-Midgard royal family.",
     "automatic": true,
-    "htmlFile": "en/2162-4cd12028c2f56c6ea28f.html"
+    "htmlFile": "en/2162-ce0428f4509440118daf.html"
   },
   {
     "id": 2162,
@@ -15611,25 +15543,25 @@
     "title": "El chef Orleans",
     "description": "Busca a Madeleine Chu en el castillo de Prontera y aprende a cocinar con el chef de la familia real de Rune-Midgard.",
     "automatic": true,
-    "htmlFile": "es/2162-65b77557b64d92b854de.html"
+    "htmlFile": "es/2162-91409b594c318fd30d7e.html"
   },
   {
     "id": 2163,
     "locale": "en",
     "sourceRevision": 27913,
-    "title": "The Eye of Hellion",
+    "title": "Eye of Hellion",
     "description": "Help Professor Tyus in Morroc solve the riddles his grandfather left scattered across several cities.",
     "automatic": true,
-    "htmlFile": "en/2163-a8ee39cebdb72b8028dc.html"
+    "htmlFile": "en/2163-478949f14ec43805f62c.html"
   },
   {
     "id": 2163,
     "locale": "es",
     "sourceRevision": 27913,
-    "title": "El ojo de Hellion",
+    "title": "Ojo de Hellion",
     "description": "Ayuda al profesor Tyus, en Morroc, a resolver los acertijos que su abuelo dejó en varias ciudades.",
     "automatic": true,
-    "htmlFile": "es/2163-e599bd31c13b5b121f65.html"
+    "htmlFile": "es/2163-cc133c483115cecbb077.html"
   },
   {
     "id": 2165,
@@ -15724,7 +15656,7 @@
     "title": "Secrets of the Airship",
     "description": "Talk to Hoi aboard the domestic airship and investigate what keeps the vessel in the air.",
     "automatic": true,
-    "htmlFile": "en/2170-6c50ad6c5f9752b8a22a.html"
+    "htmlFile": "en/2170-0fab6eb69c522c6272b8.html"
   },
   {
     "id": 2170,
@@ -15733,7 +15665,7 @@
     "title": "Los secretos de la aeronave",
     "description": "Habla con Hoi a bordo de la aeronave de la ruta nacional e investiga qué la mantiene en el aire.",
     "automatic": true,
-    "htmlFile": "es/2170-1e576d3e83b1ca4d6fa9.html"
+    "htmlFile": "es/2170-15521236db04cd44bbe0.html"
   },
   {
     "id": 2171,
@@ -16022,7 +15954,7 @@
     "title": "Rachel Sanctuary",
     "description": "Find Nemma and investigate why the doors of Rachel Sanctuary will not open.",
     "automatic": true,
-    "htmlFile": "en/2188-83365fa862ab599f98b5.html"
+    "htmlFile": "en/2188-daf23d7dfff3f9bc0500.html"
   },
   {
     "id": 2188,
@@ -16031,7 +15963,7 @@
     "title": "Santuario de Rachel",
     "description": "Busca a Nemma e investiga por qué no se abren las puertas del Santuario de Rachel.",
     "automatic": true,
-    "htmlFile": "es/2188-b20a40ae18140cd8d9da.html"
+    "htmlFile": "es/2188-731aac737a0ef28f3659.html"
   },
   {
     "id": 2189,
@@ -16117,37 +16049,37 @@
     "id": 2194,
     "locale": "en",
     "sourceRevision": 40740,
-    "title": "The base of the volcano",
+    "title": "Thor Volcano Base",
     "description": "1 Bloody Branch or 1 Soft Apron or Steel quiver or Random Quiver",
     "automatic": true,
-    "htmlFile": "en/2194-5c20bd13e106acc574e5.html"
+    "htmlFile": "en/2194-b93d1dcd8cfe681611bd.html"
   },
   {
     "id": 2194,
     "locale": "es",
     "sourceRevision": 40740,
-    "title": "Base en el volcán",
+    "title": "Base del volcán de Thor",
     "description": "1 Rama Sangrienta o 1 Delantal Suave o Carcaj de Acero o Carcaj aleatorio",
     "automatic": true,
-    "htmlFile": "es/2194-6fcbeaf49dd05c24f6fb.html"
+    "htmlFile": "es/2194-142d7b40c0678247121f.html"
   },
   {
     "id": 2195,
     "locale": "en",
     "sourceRevision": 40124,
-    "title": "Cursed Monastery",
+    "title": "Nameless Island",
     "description": "Investigate the disappearance of King Tristan Gaebolg III after a voyage to Nameless Island.",
     "automatic": true,
-    "htmlFile": "en/2195-b5580bfb145d9ac16df8.html"
+    "htmlFile": "en/2195-3a99691711c2b21804ae.html"
   },
   {
     "id": 2195,
     "locale": "es",
     "sourceRevision": 40124,
-    "title": "Monasterio maldito",
+    "title": "Isla Sin Nombre",
     "description": "Investiga la desaparición del rey Tristan Gaebolg III tras su viaje a la isla sin nombre.",
     "automatic": true,
-    "htmlFile": "es/2195-d22858e2f0bc0b6fd56a.html"
+    "htmlFile": "es/2195-8580614fcce809c6ee88.html"
   },
   {
     "id": 2196,
@@ -16252,7 +16184,7 @@
     "title": "Finding Whale Island",
     "description": "Begin with the NPC “Berbayeff” at moscovia (171, 71).",
     "automatic": true,
-    "htmlFile": "en/2202-d1118a0faf9993a66148.html"
+    "htmlFile": "en/2202-ed0582930b29a8372cc1.html"
   },
   {
     "id": 2202,
@@ -16261,7 +16193,7 @@
     "title": "En busca de la Isla Ballena",
     "description": "Empieza con el personaje «Berbayeff» en moscovia (171, 71).",
     "automatic": true,
-    "htmlFile": "es/2202-2f5da895a37219e542b7.html"
+    "htmlFile": "es/2202-bb6f82753001445cd785.html"
   },
   {
     "id": 2203,
@@ -16463,8 +16395,7 @@
     "sourceRevision": 39986,
     "title": "Report to the Old World",
     "description": "Deliver the expedition’s report from the New World to the authorities in the Old World.",
-    "automatic": true,
-    "htmlFile": "en/2215-5dcb958841d57ccd116b.html"
+    "htmlFile": "en/2215-f6ac8076c45da1070707.html"
   },
   {
     "id": 2215,
@@ -16472,8 +16403,7 @@
     "sourceRevision": 39986,
     "title": "Informe al Viejo Mundo",
     "description": "Lleva el informe de la expedición desde el Nuevo Mundo hasta las autoridades del Viejo Mundo.",
-    "automatic": true,
-    "htmlFile": "es/2215-13d9fcbb5d247db00e1b.html"
+    "htmlFile": "es/2215-47229ec55e5c613ef8cf.html"
   },
   {
     "id": 2216,
@@ -16482,7 +16412,7 @@
     "title": "Hunting the Cult of Morroc",
     "description": "Begin with the NPC “Pursuit Party Leader” at mid_campin (68, 185). The quest requires base level 70.",
     "automatic": true,
-    "htmlFile": "en/2216-46a21402bd4b8908d1e4.html"
+    "htmlFile": "en/2216-d6d7b7f3710e0a93dc13.html"
   },
   {
     "id": 2216,
@@ -16491,7 +16421,7 @@
     "title": "Tras el culto de Morroc",
     "description": "Empieza con el personaje «Líder del Grupo de Búsqueda» en mid_campin (68, 185). Necesitas nivel base 70.",
     "automatic": true,
-    "htmlFile": "es/2216-4b3ceeaafd4db71c340c.html"
+    "htmlFile": "es/2216-5eb269b51fd0720fd89a.html"
   },
   {
     "id": 2217,
@@ -16678,7 +16608,7 @@
     "title": "The Messenger",
     "description": "Explore the roots of Yggdrasil to help two rival tribes search for their missing companions.",
     "automatic": true,
-    "htmlFile": "en/2229-e35ce8d8837de4f6c1f8.html"
+    "htmlFile": "en/2229-f531d2a9041442a7c8da.html"
   },
   {
     "id": 2229,
@@ -16687,7 +16617,7 @@
     "title": "El mensajero",
     "description": "Explora las raíces de Yggdrasil para ayudar a dos tribus rivales a encontrar a sus compañeros desaparecidos.",
     "automatic": true,
-    "htmlFile": "es/2229-ba342c026c2f0690ebf7.html"
+    "htmlFile": "es/2229-99b461f28d88108a5422.html"
   },
   {
     "id": 2230,
@@ -16696,7 +16626,7 @@
     "title": "Guardian of Yggdrasil",
     "description": "Investigate the gate in the great rift and its connection to a conflict between two peoples.",
     "automatic": true,
-    "htmlFile": "en/2230-976f945f7e860b4a8ee0.html"
+    "htmlFile": "en/2230-1088372c323897540a87.html"
   },
   {
     "id": 2230,
@@ -16705,7 +16635,7 @@
     "title": "La guardiana de Yggdrasil",
     "description": "Investiga la puerta de la gran grieta y su relación con el conflicto entre dos pueblos.",
     "automatic": true,
-    "htmlFile": "es/2230-2e537eda4cd4dcdb0310.html"
+    "htmlFile": "es/2230-54a035391660ee96c443.html"
   },
   {
     "id": 2231,
@@ -16876,7 +16806,7 @@
     "title": "Unknown Relics",
     "description": "Visit the archive in El Dicastes to investigate strange relics scattered across Midgard.",
     "automatic": true,
-    "htmlFile": "en/2247-56baf071e4076b5d3316.html"
+    "htmlFile": "en/2247-afd89e21ee834e2d3f18.html"
   },
   {
     "id": 2247,
@@ -16885,7 +16815,7 @@
     "title": "Reliquias desconocidas",
     "description": "Visita el archivo de El Dicastes para investigar unas reliquias extrañas repartidas por Midgard.",
     "automatic": true,
-    "htmlFile": "es/2247-79fe6cdc0da93ddcf019.html"
+    "htmlFile": "es/2247-19656c312ef8b7dc12cf.html"
   },
   {
     "id": 2248,
@@ -17061,19 +16991,19 @@
     "id": 2261,
     "locale": "en",
     "sourceRevision": 39020,
-    "title": "Playing with cats",
+    "title": "Play with the baby cat",
     "description": "Join Harry and the other kittens on Malangdo for games to cheer them up while they are far from home.",
     "automatic": true,
-    "htmlFile": "en/2261-51ac37e8a84586a931fc.html"
+    "htmlFile": "en/2261-abafbc615af2016181d3.html"
   },
   {
     "id": 2261,
     "locale": "es",
     "sourceRevision": 39020,
-    "title": "Jugar con los gatos",
+    "title": "Juegos con el gatito",
     "description": "Participa en los juegos de Harry y los demás gatitos de Malangdo para animarlos mientras están lejos de casa.",
     "automatic": true,
-    "htmlFile": "es/2261-35f82796c0db04fe9d3b.html"
+    "htmlFile": "es/2261-78486b252a39c8cc7aae.html"
   },
   {
     "id": 2262,
@@ -17404,7 +17334,7 @@
     "title": "Adventures in Eclage",
     "description": "Begin with the NPC “Fili” at ecl_fild01 (190, 93). The quest requires base level 120.",
     "automatic": true,
-    "htmlFile": "en/2292-07fe20d452e1f9781d86.html"
+    "htmlFile": "en/2292-99f5e8cf52f4a0b9082c.html"
   },
   {
     "id": 2292,
@@ -17413,7 +17343,7 @@
     "title": "Aventuras en Eclage",
     "description": "Empieza con el personaje «Laphine cantante» en ecl_fild01 (190, 93). Necesitas nivel base 120.",
     "automatic": true,
-    "htmlFile": "es/2292-abf8271c85ea046c37b6.html"
+    "htmlFile": "es/2292-0e8d0ad5af36e16f68f8.html"
   },
   {
     "id": 2293,
@@ -17438,7 +17368,7 @@
     "title": "Rumors About the King",
     "description": "3 Pinguicula's Fruit Jam 5 Horns of Hillslion 5 Mystic Horns 5 Horseshoes",
     "automatic": true,
-    "htmlFile": "en/2294-c798914ebf370d1bdc7e.html"
+    "htmlFile": "en/2294-556c5cad864e39b437c5.html"
   },
   {
     "id": 2294,
@@ -17447,7 +17377,7 @@
     "title": "Rumores sobre el rey",
     "description": "3 Mermelada frutal de Pinguicula 5 Cuernos de León de montaña 5 Cuernos Místicos 5 Herraduras",
     "automatic": true,
-    "htmlFile": "es/2294-07113a27cf759da13e96.html"
+    "htmlFile": "es/2294-eeb1c0b453854ba963b0.html"
   },
   {
     "id": 2295,
@@ -17705,8 +17635,7 @@
     "sourceRevision": 40642,
     "title": "Mors Cave",
     "description": "Face one of Morroc’s followers in a cave used to summon demons.",
-    "automatic": true,
-    "htmlFile": "en/2314-f49be43cbd850b255ae2.html"
+    "htmlFile": "en/2314-c19aba54f1724f66c3e0.html"
   },
   {
     "id": 2314,
@@ -17755,18 +17684,18 @@
     "locale": "en",
     "sourceRevision": 42521,
     "title": "Swordman Branch Quest Skills",
-    "description": "These skills will be available after completion. Quests, this means you don’t need to spend skill points with them.",
+    "description": "You learn these skills by completing quests. They do not cost skill points.",
     "automatic": true,
-    "htmlFile": "en/2318-07a6d5663601ee561fab.html"
+    "htmlFile": "en/2318-619953871657cbb7a1f1.html"
   },
   {
     "id": 2318,
     "locale": "es",
     "sourceRevision": 42521,
     "title": "Habilidades de misión de la rama de Espadachín",
-    "description": "Estas habilidades estarán disponibles después de completar Misiones, Esto significa que no necesitas gastar puntos de habilidad con ellos.",
+    "description": "Estas habilidades se aprenden al completar misiones. No requieren puntos de habilidad.",
     "automatic": true,
-    "htmlFile": "es/2318-ffb47b2d4b18d8eb52cf.html"
+    "htmlFile": "es/2318-0b5c0215f56bd20fbd94.html"
   },
   {
     "id": 2320,
@@ -17899,7 +17828,7 @@
     "title": "Crusader Job Change",
     "description": "Advance from Swordman to Crusader. You need job level 40 to take the job change quest.",
     "automatic": true,
-    "htmlFile": "en/2327-ce1c21b210c7b7c46ea9.html"
+    "htmlFile": "en/2327-aef57d2c6970edd3bf65.html"
   },
   {
     "id": 2327,
@@ -17908,7 +17837,7 @@
     "title": "Cambio de clase a Cruzado",
     "description": "Completa el cambio de Espadachín a Cruzado. Para aceptar la misión necesitas nivel de clase 40.",
     "automatic": true,
-    "htmlFile": "es/2327-4c9aab00a57c837f01af.html"
+    "htmlFile": "es/2327-969eb8903328b6fcdc84.html"
   },
   {
     "id": 2328,
@@ -17935,7 +17864,7 @@
     "title": "Sage Job Change",
     "description": "Advance from Mage to Sage. You need job level 40 to take the job change quest.",
     "automatic": true,
-    "htmlFile": "en/2329-3ffb5d8239720e3adb3b.html"
+    "htmlFile": "en/2329-005cf7c658a9b14414d3.html"
   },
   {
     "id": 2329,
@@ -17944,7 +17873,7 @@
     "title": "Cambio de clase a Sabio",
     "description": "Completa el cambio de Mago a Sabio. Para aceptar la misión necesitas nivel de clase 40.",
     "automatic": true,
-    "htmlFile": "es/2329-84ca7e294a28a60bfff1.html"
+    "htmlFile": "es/2329-3e9c92fa449057aa3cc5.html"
   },
   {
     "id": 2330,
@@ -17953,7 +17882,7 @@
     "title": "Hunter Job Change",
     "description": "Advance from Archer to Hunter. You need job level 40 to take the job change quest.",
     "automatic": true,
-    "htmlFile": "en/2330-40ed61dcb99080c00c98.html"
+    "htmlFile": "en/2330-4fec4ab7cab465230587.html"
   },
   {
     "id": 2330,
@@ -17962,7 +17891,7 @@
     "title": "Cambio de clase a Cazador",
     "description": "Completa el cambio de Arquero a Cazador. Para aceptar la misión necesitas nivel de clase 40.",
     "automatic": true,
-    "htmlFile": "es/2330-1788119ab3d6df2c386a.html"
+    "htmlFile": "es/2330-8884046c76459aece6d1.html"
   },
   {
     "id": 2331,
@@ -18177,7 +18106,7 @@
     "title": "Warlock Job Change",
     "description": "Advance from High Wizard to Warlock. You need base level 99 and job level 70 to take the job change quest.",
     "automatic": true,
-    "htmlFile": "en/2343-bf88051b6def2ebc3a42.html"
+    "htmlFile": "en/2343-699cea100b06613b2041.html"
   },
   {
     "id": 2343,
@@ -18186,7 +18115,7 @@
     "title": "Cambio de clase a Brujo",
     "description": "Completa el cambio de Gran Hechicero a Brujo. Para aceptar la misión necesitas nivel base 99 y nivel de clase 70.",
     "automatic": true,
-    "htmlFile": "es/2343-a148c00a5bcfce8bb61d.html"
+    "htmlFile": "es/2343-0a095efd74d3a431832e.html"
   },
   {
     "id": 2344,
@@ -18228,8 +18157,7 @@
     "sourceRevision": 41014,
     "title": "Troubadour Job Change",
     "description": "Advance from Minstrel to Troubadour. You need base level 99 and job level 70 to take the job change quest.",
-    "automatic": true,
-    "htmlFile": "en/2346-176c133d9633254a5fa7.html"
+    "htmlFile": "en/2346-532a52ae32005dc15d6d.html"
   },
   {
     "id": 2346,
@@ -18237,8 +18165,7 @@
     "sourceRevision": 41014,
     "title": "Cambio de clase a Trovador",
     "description": "Completa el cambio de Ministril a Trovador. Para aceptar la misión necesitas nivel base 99 y nivel de clase 70.",
-    "automatic": true,
-    "htmlFile": "es/2346-56e367c772fe000130d7.html"
+    "htmlFile": "es/2346-9cf85df044716a89e9db.html"
   },
   {
     "id": 2347,
@@ -19004,19 +18931,17 @@
     "id": 4874,
     "locale": "en",
     "sourceRevision": 44262,
-    "title": "The first steps",
-    "description": "1 Tattered Novice Ninja Suit 1 Somber Novice Hood 1 Novice Slippers 1 Novice False Eggshell 1 Novice Main Gauche 1 Novice Guard 90 Novice Potions 15 Novice Fly Wings 15 Novice…",
-    "automatic": true,
-    "htmlFile": "en/4874-cc741673f6b618b65a93.html"
+    "title": "First Steps",
+    "description": "Start aboard the Stranded Ferry and follow the Izlude tutorial through Criatura Academy, with quests, rewards and the first job choices.",
+    "htmlFile": "en/4874-250c79793310ffa619ae.html"
   },
   {
     "id": 4874,
     "locale": "es",
     "sourceRevision": 44262,
-    "title": "Los primeros pasos",
-    "description": "1 Traje de ninja andrajoso para Principiantes 1 Capucha sombría para Principiantes 1 Zapatillas para Principiantes 1 Cáscara de huevo falsa para principiantes 1 Daga para…",
-    "automatic": true,
-    "htmlFile": "es/4874-4e7101eb6e592425a537.html"
+    "title": "Primeros pasos",
+    "description": "Empieza a bordo del Ferry varado y sigue el tutorial de Izlude en la Academia Criatura, con las misiones, recompensas y primeras opciones de clase.",
+    "htmlFile": "es/4874-539d68a3abdc0be300a0.html"
   },
   {
     "id": 4875,
@@ -19024,8 +18949,7 @@
     "sourceRevision": 38857,
     "title": "Swordman Job Change",
     "description": "Take the job change quest for Swordman once you reach job level 10.",
-    "automatic": true,
-    "htmlFile": "en/4875-2c5717226f660d188441.html"
+    "htmlFile": "en/4875-8f391b12d42810ef47b8.html"
   },
   {
     "id": 4875,
@@ -19033,8 +18957,7 @@
     "sourceRevision": 38857,
     "title": "Cambio de clase a Espadachín",
     "description": "Puedes empezar la misión de cambio a Espadachín al alcanzar nivel de clase 10.",
-    "automatic": true,
-    "htmlFile": "es/4875-7181704d153deae78be8.html"
+    "htmlFile": "es/4875-06b73517e6403cf9bfcc.html"
   },
   {
     "id": 4876,
@@ -19042,8 +18965,7 @@
     "sourceRevision": 38862,
     "title": "Mage Job Change",
     "description": "Take the job change quest for Mage once you reach job level 10.",
-    "automatic": true,
-    "htmlFile": "en/4876-e6fc94585bc14b10c539.html"
+    "htmlFile": "en/4876-1182ec69e11fd762fe71.html"
   },
   {
     "id": 4876,
@@ -19051,8 +18973,7 @@
     "sourceRevision": 38862,
     "title": "Cambio de clase a Mago",
     "description": "Puedes empezar la misión de cambio a Mago al alcanzar nivel de clase 10.",
-    "automatic": true,
-    "htmlFile": "es/4876-f28e20c09c3193b131d3.html"
+    "htmlFile": "es/4876-52b840190ace07ee27c9.html"
   },
   {
     "id": 4877,
@@ -19060,8 +18981,7 @@
     "sourceRevision": 38858,
     "title": "Archer Job Change",
     "description": "Take the job change quest for Archer once you reach job level 10.",
-    "automatic": true,
-    "htmlFile": "en/4877-da7392c88b0a2102120f.html"
+    "htmlFile": "en/4877-d15edcb6c1595631e3cd.html"
   },
   {
     "id": 4877,
@@ -19069,8 +18989,7 @@
     "sourceRevision": 38858,
     "title": "Cambio de clase a Arquero",
     "description": "Puedes empezar la misión de cambio a Arquero al alcanzar nivel de clase 10.",
-    "automatic": true,
-    "htmlFile": "es/4877-763038ec8ecf79345136.html"
+    "htmlFile": "es/4877-784d20ec8ad29aa399d7.html"
   },
   {
     "id": 4878,
@@ -19078,8 +18997,7 @@
     "sourceRevision": 38955,
     "title": "Merchant Job Change",
     "description": "Take the job change quest for Merchant once you reach job level 1.",
-    "automatic": true,
-    "htmlFile": "en/4878-049e1c044d746cf68633.html"
+    "htmlFile": "en/4878-dbc7bafd2ee06122a0ac.html"
   },
   {
     "id": 4878,
@@ -19087,8 +19005,7 @@
     "sourceRevision": 38955,
     "title": "Cambio de clase a Comerciante",
     "description": "Puedes empezar la misión de cambio a Comerciante al alcanzar nivel de clase 1.",
-    "automatic": true,
-    "htmlFile": "es/4878-b6bb9873bffd7df29e32.html"
+    "htmlFile": "es/4878-58955104403049aa9943.html"
   },
   {
     "id": 4879,
@@ -19096,8 +19013,7 @@
     "sourceRevision": 38859,
     "title": "Thief Job Change",
     "description": "Begin Thief training at job level 1 and change jobs at job level 10.",
-    "automatic": true,
-    "htmlFile": "en/4879-c9d01eb6d085d3565448.html"
+    "htmlFile": "en/4879-719ce7b7f9b41f3e2c6b.html"
   },
   {
     "id": 4879,
@@ -19105,8 +19021,7 @@
     "sourceRevision": 38859,
     "title": "Cambio de clase a Ladrón",
     "description": "Puedes empezar el entrenamiento de Ladrón en el nivel de clase 1 y cambiar de clase en el nivel 10.",
-    "automatic": true,
-    "htmlFile": "es/4879-b64f11702dfc58befd31.html"
+    "htmlFile": "es/4879-cb109a32576e8f7d9abb.html"
   },
   {
     "id": 4880,
@@ -19114,8 +19029,7 @@
     "sourceRevision": 38863,
     "title": "Acolyte Job Change",
     "description": "Take the job change quest for Acolyte once you reach job level 10.",
-    "automatic": true,
-    "htmlFile": "en/4880-6334637970206450ffc3.html"
+    "htmlFile": "en/4880-f148c7b2a6e8d6b7d389.html"
   },
   {
     "id": 4880,
@@ -19123,8 +19037,7 @@
     "sourceRevision": 38863,
     "title": "Cambio de clase a Acólito",
     "description": "Puedes empezar la misión de cambio a Acólito al alcanzar nivel de clase 10.",
-    "automatic": true,
-    "htmlFile": "es/4880-db890fc1c97009268dd0.html"
+    "htmlFile": "es/4880-68f2b4bacfce3da72773.html"
   },
   {
     "id": 4881,
@@ -19132,8 +19045,7 @@
     "sourceRevision": 38860,
     "title": "TaeKwon Boy Job Change",
     "description": "Take the job change quest for TaeKwon Boy once you reach job level 10.",
-    "automatic": true,
-    "htmlFile": "en/4881-cae1fab63f2e993742e7.html"
+    "htmlFile": "en/4881-57583d43f2597bd4982f.html"
   },
   {
     "id": 4881,
@@ -19141,62 +19053,55 @@
     "sourceRevision": 38860,
     "title": "Cambio de clase a Taekwon",
     "description": "Puedes empezar la misión de cambio a Taekwon al alcanzar nivel de clase 10.",
-    "automatic": true,
-    "htmlFile": "es/4881-f039431c0040962747d5.html"
+    "htmlFile": "es/4881-f38286485761ec8bb629.html"
   },
   {
     "id": 4883,
     "locale": "en",
     "sourceRevision": 45482,
     "title": "Navigation",
-    "description": "The navigation system provides instructions on your screen to guide you on the best way to find Map of, NPCs, Monsters and specific coordinates.",
-    "automatic": true,
-    "htmlFile": "en/4883-9e4bfff650756557ce7c.html"
+    "description": "Find routes to maps, monsters, NPCs and coordinates with the navigation window, world map and /navi command.",
+    "htmlFile": "en/4883-1b2407ecb0325f3c0988.html"
   },
   {
     "id": 4883,
     "locale": "es",
     "sourceRevision": 45482,
     "title": "Navegación",
-    "description": "El sistema de navegación proporciona indicaciones en su pantalla para guiarte por el mejor camino para encontrar Mapa, NPCs, Monstruos y las coordenadas específicas.",
-    "automatic": true,
-    "htmlFile": "es/4883-1b4834888f0ac119c32c.html"
+    "description": "Encuentra rutas a mapas, monstruos, NPC y coordenadas con la ventana de navegación, el mapa del mundo y el comando /navi.",
+    "htmlFile": "es/4883-9ffdcf04a6c67266521a.html"
   },
   {
     "id": 4982,
     "locale": "en",
     "sourceRevision": 51161,
     "title": "Links",
-    "description": "This page focuses useful links to the community of Ragnarök Online.",
-    "automatic": true,
-    "htmlFile": "en/4982-2929fad3c23109f6b3c3.html"
+    "description": "Downloads, official regional sites, community databases and calculators for Ragnarök Online.",
+    "htmlFile": "en/4982-9aab55a7aef08b0b3d59.html"
   },
   {
     "id": 4982,
     "locale": "es",
     "sourceRevision": 51161,
     "title": "Enlaces",
-    "description": "Esta página concentra enlaces útiles para la comunidad de Ragnarök Online.",
-    "automatic": true,
-    "htmlFile": "es/4982-a4b4dbb1cdb5d44a7346.html"
+    "description": "Descargas, sitios oficiales por región, bases de datos y calculadoras de la comunidad de Ragnarök Online.",
+    "htmlFile": "es/4982-2cee46a949686d2a6fa3.html"
   },
   {
     "id": 5006,
     "locale": "en",
     "sourceRevision": 37478,
     "title": "Game Master",
-    "description": "Game Masters are employees employed by GnJoy LATAM to work in Ragnarök Online, the following functions are held in the game:",
-    "automatic": true,
-    "htmlFile": "en/5006-6ead0021cb23c8e9e7b1.html"
+    "description": "Learn how to recognize a Game Master and identify official in-game messages.",
+    "htmlFile": "en/5006-6f517d4401fcb7d0e0cb.html"
   },
   {
     "id": 5006,
     "locale": "es",
     "sourceRevision": 37478,
     "title": "Game Master",
-    "description": "Los juegos de maestros son empleados contratados por GnJoy LATAM Para trabajar en Ragnarök Online, siendo responsables de las siguientes funciones en el juego:",
-    "automatic": true,
-    "htmlFile": "es/5006-a538ebfa07bf2588cbf1.html"
+    "description": "Aprende a reconocer a los Game Masters y sus mensajes oficiales dentro del juego.",
+    "htmlFile": "es/5006-2cb4b727382566c2333c.html"
   },
   {
     "id": 5709,
@@ -21054,7 +20959,6 @@
     "sourceRevision": 50483,
     "title": "Tuna Belly",
     "description": "Heal one player for 10–90% of the target’s maximum HP, depending on skill level. Healing effectiveness bonuses do not change this amount.",
-    "automatic": true,
     "htmlFile": "en/7529-ea3f5682c2a3bd9e5f15.html"
   },
   {
@@ -21063,8 +20967,7 @@
     "sourceRevision": 50483,
     "title": "Vientre de Atún",
     "description": "Cura a un jugador entre el 10% y el 90% de sus HP máximos, según el nivel de habilidad. Las bonificaciones a la curación no cambian esa cantidad.",
-    "automatic": true,
-    "htmlFile": "es/7529-cc560dc95d2f2f7f8d9c.html"
+    "htmlFile": "es/7529-75059f230a854b52e11a.html"
   },
   {
     "id": 7530,
@@ -21136,7 +21039,7 @@
     "sourceRevision": 50488,
     "title": "Tasty Shrimp Party",
     "description": "Cast Fresh Shrimp on nearby party members. You also gain 150% extra natural SP recovery for 12–20 seconds, depending on skill level.",
-    "htmlFile": "en/7534-3004179a14084e870a1a.html"
+    "htmlFile": "en/7534-fdc068e182a91cd062b1.html"
   },
   {
     "id": 7534,
@@ -21144,7 +21047,7 @@
     "sourceRevision": 50488,
     "title": "Fiesta de Camarones",
     "description": "Lanza Camarones Frescos sobre tu grupo cercano. También aumenta un 150% tu regeneración natural de SP durante 12 a 20 segundos, según el nivel.",
-    "htmlFile": "es/7534-a77755938b099c0a5242.html"
+    "htmlFile": "es/7534-1370b254ba12377d6598.html"
   },
   {
     "id": 7535,
@@ -21311,144 +21214,128 @@
     "locale": "en",
     "sourceRevision": 51782,
     "title": "Picky Peck",
-    "description": "He is calling the anger of a Picky. Deals ranged physical damage to one target. If the goal is half HP, the damage is increased by 100%.",
-    "automatic": true,
-    "htmlFile": "en/7545-e1257d4c13a1bec04ded.html"
+    "description": "Deal ranged physical damage to one enemy. Picky Peck deals double damage when the target has less than 50% HP. From base level 30, it can activate twice.",
+    "htmlFile": "en/7545-175c530a5cb29c62cca4.html"
   },
   {
     "id": 7545,
     "locale": "es",
     "sourceRevision": 51782,
     "title": "Picoteo de Pollito",
-    "description": "La ira de un picky. Inflige daño físico a distancia a un solo objetivo. Si el objetivo es la mitad del HP, el daño se incrementa en 100%.",
-    "automatic": true,
-    "htmlFile": "es/7545-0b7cf117b213b67a0f0d.html"
+    "description": "Ataca a un enemigo a distancia. Picoteo de Pollito inflige el doble de daño cuando al objetivo le queda menos del 50% de sus HP. Desde el nivel base 30 puede repetirse.",
+    "htmlFile": "es/7545-4e751add762736446fbc.html"
   },
   {
     "id": 7546,
     "locale": "en",
     "sourceRevision": 50458,
     "title": "Arclouse Dash",
-    "description": "Calls on the power of the speed of the arclouses to ensure benefits in the target:",
-    "automatic": true,
-    "htmlFile": "en/7546-c8f7255787bfbbacbd2b.html"
+    "description": "Boost a player’s AGI and movement speed. A Doram target, including the caster, also gains 10% ranged physical damage.",
+    "htmlFile": "en/7546-9d057fb755f83b2d0f56.html"
   },
   {
     "id": 7546,
     "locale": "es",
     "sourceRevision": 50458,
     "title": "Impulso de Arclouse",
-    "description": "Invoca el poder de la velocidad de los arclouses para garantizar beneficios en el objetivo:",
-    "automatic": true,
-    "htmlFile": "es/7546-ee8ca08eab1c8cab3fa3.html"
+    "description": "Aumenta la AGI y la velocidad de movimiento de un jugador. Si el objetivo es Doram, también gana un 10% de daño físico a distancia. Puedes usarla en tu personaje.",
+    "htmlFile": "es/7546-fba8350b4b2a7f0b0c8a.html"
   },
   {
     "id": 7547,
     "locale": "en",
     "sourceRevision": 50459,
     "title": "Scar of Tarou",
-    "description": "He calls the spirit of the Tarou mouse. Deals ranged physical damage to one target. You have a 10% chance of inflicting. Leptospirosis.",
-    "automatic": true,
-    "htmlFile": "en/7547-3bc7d4241093b04fb134.html"
+    "description": "Deal ranged damage and potentially inflict Scar of Tarou. The status drains HP each second for 9 seconds. Boss monsters resist the status but take double damage from the attack.",
+    "htmlFile": "en/7547-3e0dfae55fe861d29d39.html"
   },
   {
     "id": 7547,
     "locale": "es",
     "sourceRevision": 50459,
     "title": "Cicatriz de Tarou",
-    "description": "Invoca el espíritu del ratón Tarou. Inflige daño físico a distancia a un solo objetivo. Tiene un 10% de probabilidad de infligir Leptospirosis.",
-    "automatic": true,
-    "htmlFile": "es/7547-9792dfa866d89cf77f25.html"
+    "description": "Inflige daño a distancia y puede causar Cicatriz de Tarou. El estado drena HP cada segundo durante 9 segundos. Los jefes son inmunes al estado y reciben daño doble del ataque.",
+    "htmlFile": "es/7547-347e6f1c581ada396def.html"
   },
   {
     "id": 7549,
     "locale": "en",
     "sourceRevision": 50466,
     "title": "Power of Life",
-    "description": "It allows you to understand the power of the fauna, guaranteeing the following effects: If the user has invested at least 20 points in Fauna-related skills, add to the effect:",
-    "automatic": true,
-    "htmlFile": "en/7549-14166f0e788ec044f5df.html"
+    "description": "Gain 20 Critical, Flee and Hit. Invest 20 points in other Animal skills to gain 20% ranged physical damage.",
+    "htmlFile": "en/7549-c947a000b110c480446c.html"
   },
   {
     "id": 7549,
     "locale": "es",
     "sourceRevision": 50466,
     "title": "Poder de Vida",
-    "description": "Permite comprender el poder de la fauna, garantizando los siguientes efectos:",
-    "automatic": true,
-    "htmlFile": "es/7549-3412793e0b465f3304be.html"
+    "description": "Gana 20 de crítico, evasión y precisión. Invierte 20 puntos en otras habilidades de animal para ganar un 20% de daño físico a distancia.",
+    "htmlFile": "es/7549-99a3d2462677f11ba1a0.html"
   },
   {
     "id": 7550,
     "locale": "en",
     "sourceRevision": 50463,
     "title": "Hiss",
-    "description": "Stay in alert state, offering to the user and group members on the screen:",
-    "automatic": true,
-    "htmlFile": "en/7550-b41bab8ab6a9ecf30957.html"
+    "description": "You and party members on your screen gain 50 Perfect Dodge for 3 seconds. The movement speed bonus lasts 3–5 seconds, depending on skill level.",
+    "htmlFile": "en/7550-a658337ee727d2c186bc.html"
   },
   {
     "id": 7550,
     "locale": "es",
     "sourceRevision": 50463,
     "title": "Siseo",
-    "description": "Queda en estado de alerta, ofreciendo al usuario y miembros del grupo en la pantalla:",
-    "automatic": true,
-    "htmlFile": "es/7550-b655063bb8d242892408.html"
+    "description": "Tú y los miembros del grupo en tu pantalla ganan 50 de evasión perfecta durante 3 segundos. La velocidad de movimiento aumenta de 3 a 5 segundos, según el nivel.",
+    "htmlFile": "es/7550-c1c8c8a37f7e4743eb07.html"
   },
   {
     "id": 7551,
     "locale": "en",
     "sourceRevision": 50464,
     "title": "Power Of Lock",
-    "description": "It intimidates the opponents by calling their gang. Has a chance to inflict Fear and Freezing around you. Chance = [20 + (DEX do usuário ÷ 8) + (LUK do usuário ÷ 5)]%",
-    "automatic": true,
-    "htmlFile": "en/7551-2c5704d030f71f3eead1.html"
+    "description": "Call other cats to frighten nearby enemies. One enemy can suffer both Fear and Frozen. The area grows from 7×7 cells at level 1 to 29×29 at level 5.",
+    "htmlFile": "en/7551-e4f402c9f2b0de6e7f12.html"
   },
   {
     "id": 7551,
     "locale": "es",
     "sourceRevision": 50464,
     "title": "Gato Imitador",
-    "description": "Intimita a los oponentes al convocar su gangue. Tiene una probabilidad de causar miedo y Congelación alrededor de ti. Chance = [20 + (DES do usuário ÷ 8) + (SOR do usuário ÷ 5)]%",
-    "automatic": true,
-    "htmlFile": "es/7551-742fd6407eaecaac5c0d.html"
+    "description": "Llama a otros gatos para asustar a los enemigos cercanos. Un enemigo puede sufrir Miedo y Congelado a la vez. El área pasa de 7×7 celdas en el nivel 1 a 29×29 en el nivel 5.",
+    "htmlFile": "es/7551-d7e3e02a7d1fa7eee2e4.html"
   },
   {
     "id": 7552,
     "locale": "en",
     "sourceRevision": 51448,
     "title": "Sprit Of Savage",
-    "description": "He calls the spirit of the wild. Deals ranged physical damage in a straight line to the selected target.",
-    "automatic": true,
-    "htmlFile": "en/7552-a893e0b874cc49d60896.html"
+    "description": "Summon a Savage to charge in a straight line, dealing ranged physical damage to all enemies in its path. At level 5, both fixed and variable cast times are zero.",
+    "htmlFile": "en/7552-7cae73384d6963957a26.html"
   },
   {
     "id": 7552,
     "locale": "es",
     "sourceRevision": 51448,
     "title": "Espíritu de Salvaje",
-    "description": "Invoca el espíritu del salvaje. Inflige daño físico a distancia en línea recta hasta el objetivo seleccionado.",
-    "automatic": true,
-    "htmlFile": "es/7552-519eb075c2e0f51788c0.html"
+    "description": "Invoca un Salvaje que carga en línea recta e inflige daño físico a distancia a los enemigos a su paso. En el nivel 5, la conjuración fija y la variable duran cero segundos.",
+    "htmlFile": "es/7552-06b34966bda64c6c5afb.html"
   },
   {
     "id": 7553,
     "locale": "en",
     "sourceRevision": 50465,
     "title": "Spirit Of Life",
-    "description": "Increases the damage to Fauna skills according to the percentage of HP current user.",
-    "automatic": true,
-    "htmlFile": "en/7553-51d1c2840da8c016e3f6.html"
+    "description": "Deal more damage with four Animal skills according to the percentage of HP you have remaining. bROWiki lists a 120% bonus at full HP.",
+    "htmlFile": "en/7553-1a048b5763d776b45f5b.html"
   },
   {
     "id": 7553,
     "locale": "es",
     "sourceRevision": 50465,
     "title": "Espíritu de Vida",
-    "description": "Aumenta el daño de las habilidades de Fauna según el porcentaje de HP actual del usuario.",
-    "automatic": true,
-    "htmlFile": "es/7553-d7ab61cb66e5ed12c5dc.html"
+    "description": "El daño de cuatro habilidades de animal aumenta con el porcentaje de HP que te queda. bROWiki indica una bonificación del 120% con los HP completos.",
+    "htmlFile": "es/7553-f4c0134ac52408961126.html"
   },
   {
     "id": 7631,
@@ -21475,7 +21362,7 @@
     "title": "Buongiorno",
     "description": "1 White Shirt 1 White Eco Shirt 1 Hardwood Slipper 1 The Farfelle Hat 1 Foxtail Ring 140 Novice Potions 50 The Mosque of Beginner 30 Novice Butterfly Wing 20 Novice Magnifiers…",
     "automatic": true,
-    "htmlFile": "en/7640-e864a6d9c2999d92b660.html"
+    "htmlFile": "en/7640-c58f0b88f5c4f6aedd0c.html"
   },
   {
     "id": 7640,
@@ -21484,7 +21371,7 @@
     "title": "Buongiorno",
     "description": "1 Camiseta Branca 1 Camiseta Ecológica 1 Sandalias Ecológicas 1 Capillo de Farfelle 1 Anillo Cola de Gato 140 Pociones para Principiantes 50 Asas de Moscú de Inicio 30 Ala de…",
     "automatic": true,
-    "htmlFile": "es/7640-d5ab7c1a4e0dd809a875.html"
+    "htmlFile": "es/7640-8e4f9dc5cbfeb0bb7d68.html"
   },
   {
     "id": 7641,
@@ -21633,18 +21520,16 @@
     "locale": "en",
     "sourceRevision": 51781,
     "title": "Lunatic Carrot Beat",
-    "description": "He calls the cranes of a lunar. Deals ranged physical damage to the target and nearby enemies.",
-    "automatic": true,
-    "htmlFile": "en/7698-c7fb83d4772397d8edf2.html"
+    "description": "Deal ranged physical damage in an area. Carrying a Carrot lets the skill consume one for a 20% chance to inflict Stun. From base level 100, your STR and base level affect damage.",
+    "htmlFile": "en/7698-fda9c6c6a7e480985cf7.html"
   },
   {
     "id": 7698,
     "locale": "es",
     "sourceRevision": 51781,
     "title": "Zanahoria Lunática",
-    "description": "Invoca las cenizas de un lunar. Inflige daño físico a distancia al objetivo y a los enemigos cercanos.",
-    "automatic": true,
-    "htmlFile": "es/7698-e5a38c3741bae6c23f85.html"
+    "description": "Ataca a distancia en área. Si llevas una Zanahoria, consume una y tiene un 20% de probabilidad de causar Aturdimiento. Desde el nivel base 100, influyen tu FUE y nivel.",
+    "htmlFile": "es/7698-d307e0705b3a5283aa8d.html"
   },
   {
     "id": 7703,
@@ -23167,7 +23052,7 @@
     "title": "Melon Festival",
     "description": "Collect ten yellow melons from the Melorings that appear in fields and dungeons during the Melon Festival.",
     "automatic": true,
-    "htmlFile": "en/8818-ce360b740a783dbcbbb9.html"
+    "htmlFile": "en/8818-442549edd2c28f0ad5c9.html"
   },
   {
     "id": 8818,
@@ -23176,7 +23061,7 @@
     "title": "Festival del melón",
     "description": "Recoge diez melones amarillos de los Melorings que aparecen en campos y mazmorras durante el Festival del Melón.",
     "automatic": true,
-    "htmlFile": "es/8818-13fbbfc12b4e1084fdd9.html"
+    "htmlFile": "es/8818-d1e97e1f304c46e33a69.html"
   },
   {
     "id": 8911,
@@ -26094,7 +25979,7 @@
     "title": "Inquisidor",
     "description": "Puedes pasar de Sura a Inquisidor. Entre sus habilidades están Voluntad de Fe y Estigma.",
     "automatic": true,
-    "htmlFile": "es/10357-db6aa17b2dff24cddbfb.html"
+    "htmlFile": "es/10357-fbddbdec0988d4b6b7d3.html"
   },
   {
     "id": 10358,
@@ -27007,16 +26892,16 @@
     "title": "Second Faith",
     "description": "Simulate with your hand the same divine gesture of the Lord. Attack a target marked by [First Brand] and nearby enemies twice.",
     "automatic": true,
-    "htmlFile": "en/10449-4c45bfbd18b84b210b8d.html"
+    "htmlFile": "en/10449-921b2bc242c7579b409f.html"
   },
   {
     "id": 10449,
     "locale": "es",
     "sourceRevision": 51496,
-    "title": "Segunda Fe",
+    "title": "Golpe Pantocrátor",
     "description": "Simula con la mano el mismo gesto divino del Señor. Atopa un objetivo marcado por [Estigma] y a los enemigos cercanos dos veces.",
     "automatic": true,
-    "htmlFile": "es/10449-be4f3cbf706047582039.html"
+    "htmlFile": "es/10449-52c99b2d7291e4acb6f8.html"
   },
   {
     "id": 10450,
@@ -27052,7 +26937,7 @@
     "title": "Puño Guillotina",
     "description": "Moverse los puños para terminar al adversario. Golpea a un objetivo afectado por [Condena] y a los enemigos cercanos dos veces.",
     "automatic": true,
-    "htmlFile": "es/10451-5cdcf3d454eb0d0c2c3e.html"
+    "htmlFile": "es/10451-e9dbccb82322e9d17972.html"
   },
   {
     "id": 10452,
@@ -32044,7 +31929,7 @@
     "title": "Equipo de invierno",
     "description": "Lleva materiales de Issgard al laboratorio de Vellgunde, dentro del castillo de hielo, para conseguir equipo de invierno.",
     "automatic": true,
-    "htmlFile": "es/11875-8b8b23fb8a171a5fbd92.html"
+    "htmlFile": "es/11875-1ec51a15942cd0bbc257.html"
   },
   {
     "id": 11881,

@@ -3168,11 +3168,24 @@
       "statusId": 1215
     }
   },
-  "climaxStatuses": {
+  "nativeStatusCodes": {
+    "917": "EFST_BITESCAR",
+    "962": "EFST_PROTECTIONOFSHRIMP",
     "1151": "EFST_CLIMAX_DES_HU",
     "1152": "EFST_CLIMAX",
     "1182": "EFST_CLIMAX_EARTH",
     "1183": "EFST_CLIMAX_BLOOM",
     "1184": "EFST_CLIMAX_CRYIMP"
+  },
+  "skillTooltipHeadings": {
+    "5045": {
+      "en": "Power of Flock"
+    },
+    "5046": {
+      "en": "Spirit of Savage"
+    },
+    "5249": {
+      "es": "Golpe Pantrocrátor"
+    }
   }
 }

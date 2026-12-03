@@ -1332,6 +1332,7 @@ description = ["Take the job change quest for TaeKwon Boy once you reach job lev
 revision = 51161
 source = "Links"
 title = ["Links", "Enlaces"]
+description = ["Downloads, official regional sites, community databases and calculators for Ragnarök Online.", "Descargas, sitios oficiales por región, bases de datos y calculadoras de la comunidad de Ragnarök Online."]
 
 ["6358"]
 revision = 47509
@@ -2877,3 +2878,64 @@ description = ["Halve monsters’ DEF and MDEF or reduce players’ equipment DE
 revision = 50477
 source = "Invocação da Selva"
 description = ["Using certain Plant skills activates a 3-second effect. Effects include increased movement speed, MATK, Perfect Dodge and a chance to autocast Silvervine Stem Spear.", "Durante 3 segundos, algunas habilidades de planta aumentan tu velocidad, ATQM o evasión perfecta, o dan la posibilidad de lanzar Lanza de Tallo automáticamente."]
+
+["4883"]
+revision = 45482
+source = "Navegação"
+description = ["Find routes to maps, monsters, NPCs and coordinates with the navigation window, world map and /navi command.", "Encuentra rutas a mapas, monstruos, NPC y coordenadas con la ventana de navegación, el mapa del mundo y el comando /navi."]
+
+["5006"]
+revision = 37478
+source = "Game Master"
+description = ["Learn how to recognize a Game Master and identify official in-game messages.", "Aprende a reconocer a los Game Masters y sus mensajes oficiales dentro del juego."]
+
+["4874"]
+revision = 44262
+source = "Primeiros Passos"
+title = ["First Steps", "Primeros pasos"]
+description = ["Start aboard the Stranded Ferry and follow the Izlude tutorial through Criatura Academy, with quests, rewards and the first job choices.", "Empieza a bordo del Ferry varado y sigue el tutorial de Izlude en la Academia Criatura, con las misiones, recompensas y primeras opciones de clase."]
+
+["7545"]
+revision = 51782
+source = "Chilique de Picky"
+description = ["Deal ranged physical damage to one enemy. Picky Peck deals double damage when the target has less than 50% HP. From base level 30, it can activate twice.", "Ataca a un enemigo a distancia. Picoteo de Pollito inflige el doble de daño cuando al objetivo le queda menos del 50% de sus HP. Desde el nivel base 30 puede repetirse."]
+
+["7546"]
+revision = 50458
+source = "Impulso de Arclouse"
+description = ["Boost a player’s AGI and movement speed. A Doram target, including the caster, also gains 10% ranged physical damage.", "Aumenta la AGI y la velocidad de movimiento de un jugador. Si el objetivo es Doram, también gana un 10% de daño físico a distancia. Puedes usarla en tu personaje."]
+
+["7547"]
+revision = 50459
+source = "Ferida de Tarou"
+description = ["Deal ranged damage and potentially inflict Scar of Tarou. The status drains HP each second for 9 seconds. Boss monsters resist the status but take double damage from the attack.", "Inflige daño a distancia y puede causar Cicatriz de Tarou. El estado drena HP cada segundo durante 9 segundos. Los jefes son inmunes al estado y reciben daño doble del ataque."]
+
+["7549"]
+revision = 50466
+source = "Poder da Fauna"
+description = ["Gain 20 Critical, Flee and Hit. Invest 20 points in other Animal skills to gain 20% ranged physical damage.", "Gana 20 de crítico, evasión y precisión. Invierte 20 puntos en otras habilidades de animal para ganar un 20% de daño físico a distancia."]
+
+["7550"]
+revision = 50463
+source = "Riscar Fósforo"
+description = ["You and party members on your screen gain 50 Perfect Dodge for 3 seconds. The movement speed bonus lasts 3–5 seconds, depending on skill level.", "Tú y los miembros del grupo en tu pantalla ganan 50 de evasión perfecta durante 3 segundos. La velocidad de movimiento aumenta de 3 a 5 segundos, según el nivel."]
+
+["7551"]
+revision = 50464
+source = "Intimidar"
+description = ["Call other cats to frighten nearby enemies. One enemy can suffer both Fear and Frozen. The area grows from 7×7 cells at level 1 to 29×29 at level 5.", "Llama a otros gatos para asustar a los enemigos cercanos. Un enemigo puede sufrir Miedo y Congelado a la vez. El área pasa de 7×7 celdas en el nivel 1 a 29×29 en el nivel 5."]
+
+["7552"]
+revision = 51448
+source = "Ataque Selvagem"
+description = ["Summon a Savage to charge in a straight line, dealing ranged physical damage to all enemies in its path. At level 5, both fixed and variable cast times are zero.", "Invoca un Salvaje que carga en línea recta e inflige daño físico a distancia a los enemigos a su paso. En el nivel 5, la conjuración fija y la variable duran cero segundos."]
+
+["7553"]
+revision = 50465
+source = "Invocação da Fauna"
+description = ["Deal more damage with four Animal skills according to the percentage of HP you have remaining. bROWiki lists a 120% bonus at full HP.", "El daño de cuatro habilidades de animal aumenta con el porcentaje de HP que te queda. bROWiki indica una bonificación del 120% con los HP completos."]
+
+["7698"]
+revision = 51781
+source = "Cometas Lunáticos"
+description = ["Deal ranged physical damage in an area. Carrying a Carrot lets the skill consume one for a 20% chance to inflict Stun. From base level 100, your STR and base level affect damage.", "Ataca a distancia en área. Si llevas una Zanahoria, consume una y tiene un 20% de probabilidad de causar Aturdimiento. Desde el nivel base 100, influyen tu FUE y nivel."]

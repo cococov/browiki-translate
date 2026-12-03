@@ -19,6 +19,9 @@ CASES = (
     (180, 47137, "td", r"5\s*% por segundo", r"5\s*% per second", r"5\s*% por segundo"),
     (2341, 47253, "li", r"arma.{0,60}não poderá ultrapassar 400", r"weapon must weigh 400 or less", r"arma debe pesar 400 o menos"),
     (98, 37447, "block", r"Não funciona dentro de instâncias", r"cannot transfer leadership inside instances", r"no puedes transferir el liderazgo dentro de las instancias"),
+    (7545, 51782, "block", r"metade do HP, o dano é aumentado em 100%", r"below 50% HP, Picky Peck deals double damage", r"menos del 50% de sus HP, Picoteo de Pollito inflige el doble"),
+    (7529, 50483, "block", r"HP máximo do personagem", r"maximum HP of the target", r"HP máximos del objetivo"),
+    (7530, 50484, "block", r"HP máximo do usuário que conjurou", r"maximum HP of the caster", r"HP máximos de quien lanza"),
     (6358, 47509, "link:2564", r"Fenr", r"^Fenrir$", r"^Fenrir$"),
 )
 

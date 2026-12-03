@@ -139,6 +139,11 @@ def build(manifest, navigation, originals, item_dir):
             alternate = re.fullmatch(re.escape(canonical) + r" \(([^()]+)\)", tooltip) if canonical else None
             if alternate and alternate[1].casefold() != canonical.casefold():
                 tooltip_aliases[locale] = [[alternate[1], "tooltip"]]
+            recorded_heading = decisions.get("skillTooltipHeadings", {}).get(skill_id, {}).get(locale)
+            if recorded_heading:
+                if recorded_heading != tooltip:
+                    raise ValueError(f"Skill tooltip changed for {skill_id}/{locale}: {tooltip!r}")
+                tooltip_aliases[locale] = [[tooltip, "tooltip"]]
             term = (canonical or catalog[page]["title"]) if locale == "pt" else labels[locale]
             status = "browiki" if locale == "pt" else "editorial"
             if canonical and term.casefold() == canonical.casefold():
@@ -303,11 +308,11 @@ def build(manifest, navigation, originals, item_dir):
                     aliases.append(label)
         entities[f"status:{status_id}"] = record
 
-    for status_id, code in decisions["climaxStatuses"].items():
+    for status_id, code in decisions["nativeStatusCodes"].items():
         row = client["status", int(status_id)]
         names = navigation["statusIcons"][status_id]
         if row["code"] != code or names != row["names"]:
-            raise ValueError(f"Climax status identity changed at {status_id}")
+            raise ValueError(f"Status icon identity changed at {status_id}")
         entities["status:" + status_id] = {"code": code, "names": named(names, "client-status-icon")}
 
 
