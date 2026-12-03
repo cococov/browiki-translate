@@ -30,6 +30,8 @@ def labels(row):
         names.update(aliases)
     for aliases in row.get("regionalAliases", {}).values():
         names.update(label for label, _ in aliases)
+    for aliases in row.get("previousTitles", {}).get("names", {}).values():
+        names.update(label for label, _ in aliases)
     if row.get("code"):
         names.add(row["code"])
     if row.get("wikiTitle"):

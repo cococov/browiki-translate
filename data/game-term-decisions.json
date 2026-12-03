@@ -729,6 +729,25 @@
       },
       "dialogueKey": "HQMYDA",
       "dialogueFile": "data/i18n/sc/c4bd7c0425fcc73dfa225636b4f6cbfecbad7eb80350f70fe7efb97520b6912c.csv"
+    },
+    "class:JT_NOVICE_H": {
+      "gameId": 4001,
+      "sourcePage": 2146,
+      "dialogueKey": "/Z6jAQ",
+      "names": {
+        "pt": [
+          "Aprendiz T.",
+          "client"
+        ],
+        "en": [
+          "High Novice",
+          "client"
+        ],
+        "es": [
+          "Principiante T.",
+          "client"
+        ]
+      }
     }
   },
   "linkedForms": {
@@ -1014,11 +1033,21 @@
     "291494": [
       10052,
       "Gerente de Eventos"
+    ],
+    "7182": [
+      2244,
+      "mid_campin"
+    ],
+    "10057": [
+      2210,
+      "aldebaran"
     ]
   },
   "questWikiAliases": {
     "11077": "Rei dos Venenos",
-    "7581": "Eliminando Riscos"
+    "7581": "Eliminando Riscos",
+    "7182": "Visita do Manuk",
+    "10057": "Outra Dimensão"
   },
   "additionalSkills": {
     "203": {
@@ -1786,6 +1815,90 @@
       "ptAliases": [
         "Megalodons Caídos"
       ]
+    },
+    "1592": {
+      "key": "BYkB",
+      "code": "A_MOBSTER",
+      "sourcePage": 2168,
+      "pt": "Yakuza",
+      "ptAliases": [
+        "Gangsters"
+      ]
+    },
+    "2242": {
+      "key": "M4sB",
+      "code": "MD_DESERT_WOLF",
+      "sourcePage": 2271,
+      "pt": "Cobaia Faminta",
+      "ptAliases": [
+        "Animais Famintos"
+      ]
+    },
+    "2243": {
+      "key": "NIsB",
+      "code": "MD_DESERT_WOLF_B",
+      "sourcePage": 2271,
+      "pt": "Cobaia Faminta",
+      "ptAliases": [
+        "Cobaias Famintas"
+      ]
+    },
+    "2317": {
+      "key": "a4sB",
+      "code": "BANGUNGOT_1",
+      "sourcePage": 2282,
+      "pt": "Bangungot"
+    },
+    "2999": {
+      "key": "/YsB",
+      "code": "EP14_MORS_BOSSA",
+      "sourcePage": 2314,
+      "pt": "Necromante de Morroc",
+      "ptAliases": [
+        "Necromante"
+      ]
+    },
+    "3000": {
+      "key": "/osB",
+      "code": "EP14_MORS_BOSSB",
+      "sourcePage": 2314,
+      "pt": "Necromante de Morroc"
+    },
+    "3001": {
+      "key": "A4wB",
+      "code": "EP14_MORS_MOB1",
+      "sourcePage": 2314,
+      "pt": "Carniçal Profano",
+      "ptAliases": [
+        "Carniçais Profanos"
+      ]
+    },
+    "3002": {
+      "key": "BIwB",
+      "code": "EP14_MORS_MOB2",
+      "sourcePage": 2314,
+      "pt": "Múmia Profana"
+    },
+    "3003": {
+      "key": "BYwB",
+      "code": "EP14_MORS_MOB3",
+      "sourcePage": 2314,
+      "pt": "Esqueleto Profano",
+      "ptAliases": [
+        "Arqueiro Profano"
+      ]
+    },
+    "3004": {
+      "key": "BowB",
+      "code": "EP14_MORS_MOB4",
+      "sourcePage": 2314,
+      "pt": "Aparição Profana"
+    },
+    "3005": {
+      "key": "B4wB",
+      "code": "EP14_MORS_MOB5",
+      "sourcePage": 2314,
+      "pt": "Verit Profano"
     }
   },
   "statTooltips": {
@@ -2161,7 +2274,10 @@
         376
       ],
       "pt": "Soldado Laphine",
-      "esNavigation": "Admin. del depósito"
+      "esNavigation": "Admin. del depósito",
+      "esActor": "recluta laphine",
+      "quest": 11190,
+      "field": "Description"
     },
     "14236": {
       "at": [
@@ -2170,7 +2286,10 @@
         163
       ],
       "pt": "Gerente de Armazém",
-      "esNavigation": "Rondo"
+      "esNavigation": "Rondo",
+      "esActor": "administrador del Depósito",
+      "quest": 11198,
+      "field": "Description"
     },
     "14237": {
       "at": [
@@ -2831,6 +2950,72 @@
       "esActor": "Ivory",
       "quest": 3077,
       "field": "Title"
+    },
+    "14231": {
+      "at": [
+        "splendide",
+        183,
+        117
+      ],
+      "pt": "Fada Exausta",
+      "esNavigation": "Kusmi",
+      "esActor": "hada de aspecto cansado",
+      "quest": 11187,
+      "field": "Description"
+    },
+    "16432": {
+      "at": [
+        "lighthalzen",
+        337,
+        232
+      ],
+      "pt": "Maku",
+      "esNavigation": "Pruebe",
+      "esActor": "Maku",
+      "quest": 12001,
+      "field": "Summary"
+    },
+    "14097": {
+      "at": [
+        "mid_campin",
+        93,
+        114
+      ],
+      "pt": "Guarda Aello",
+      "esNavigation": "Soldado",
+      "esActor": "Aello",
+      "quest": 7182,
+      "field": "Description"
+    },
+    "14101": {
+      "at": [
+        "mid_campin",
+        168,
+        128
+      ],
+      "pt": "Embaixador de Manuk",
+      "esNavigation": "Hound",
+      "esActor": "delegado de los saphas",
+      "quest": 7182,
+      "field": "Summary"
+    },
+    "14096": {
+      "at": [
+        "mid_camp",
+        223,
+        246
+      ],
+      "pt": "Viajante Maha",
+      "esNavigation": "Guardia Aello"
+    },
+    "14098": {
+      "at": [
+        "mid_campin",
+        111,
+        120
+      ],
+      "pt": "Soldado",
+      "esNavigation": "Sapha de Manuk"
     }
   },
   "statusEffects": {

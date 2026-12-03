@@ -95,6 +95,9 @@ test("resolved equipment aliases lead to the relevant localized article section"
 
 test("exact names in any catalog language rank ahead of partial results", () => {
   for (const locale of readingLocales) {
+    for (const query of ["Catnip Meteor", "CN Meteor", "Meteoro de Gatera", "Meteoros de Nepeta"]) {
+      assert.equal(searchCatalog(locale, query, 1).results[0]?.entry.id, 7538);
+    }
     for (const query of ["Novice", "Principiante", "Aprendizes"]) {
       assert.equal(searchCatalog(locale, query, 1).results[0]?.entry.id, 1794);
     }

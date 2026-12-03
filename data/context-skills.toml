@@ -95,7 +95,7 @@
 ["478"]
 "Permite o uso de" = ["Allows the use of", "Permite usar"]
 "Esfera d'Água" = ["Water Ball", "Bola de Agua"]
-", mas as Esferas reduzirão a duração do dilúvio." = [", but the water spheres shorten the duration of the deluge.", ", pero las esferas de agua acortan la duración del diluvio."]
+", mas as Esferas reduzirão a duração do dilúvio." = [". In the English and Spanish LATAM client, Water Ball reduces the area covered by Deluge by the size of its own area. bROWiki describes a reduction in duration.", ". Según las descripciones inglesa y española del cliente LATAM, Bola de Agua reduce el área de Diluvio en una superficie igual a la suya. bROWiki describe una reducción de la duración."]
 
 # bROWiki revision 46522
 ["479"]
@@ -117,12 +117,12 @@
 ["487"]
 "Altera a" = ["Changes the", "Cambia el"]
 "propriedade" = ["element", "elemento"]
-"do alvo de acordo com a habilidade aprendida e com o conversor consumido." = ["of the target according to the skill learned and the converter consumed.", "del objetivo según la habilidad aprendida y el convertidor que consumas."]
+"do alvo de acordo com a habilidade aprendida e com o conversor consumido." = ["of the target monster to match the converter used and the skill you learned. The LATAM client has separate skills for Water, Earth, Fire and Wind.", "del monstruo objetivo según el convertidor usado y la habilidad que hayas aprendido. El cliente LATAM distingue cuatro habilidades para Agua, Tierra, Fuego y Viento."]
 "do alvo, não dos ataques dele." = ["of the target. The target’s attacks keep their original element.", "del objetivo. Sus ataques conservan su elemento original."]
 
 # bROWiki revision 46539
 ["496"]
-"Imobiliza o alvo com uma teia de aranha, fornecendo" = ["Immobilizes the target in a spider web and applies", "Inmoviliza al objetivo con una telaraña y le aplica"]
+"Imobiliza o alvo com uma teia de aranha, fornecendo" = ["Immobilize the target with a web. The English and Spanish LATAM tooltips halve Flee for 8 seconds. bROWiki gives a flat penalty instead:", "Inmoviliza al objetivo con una telaraña. Las descripciones española e inglesa del cliente LATAM reducen la evasión a la mitad durante 8 segundos. bROWiki indica una penalización fija:"]
 "esquiva" = ["Flee", "evasión"]
 
 # bROWiki revision 46741

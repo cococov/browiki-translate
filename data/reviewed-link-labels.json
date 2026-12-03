@@ -535,6 +535,10 @@
     "Brutamontes": [
       "Brutamontes",
       "Brutamontes"
+    ],
+    "Gangsters": [
+      "Mobsters",
+      "Mobsters"
     ]
   },
   "http://www.divine-pride.net/database/monster/1612/": {
@@ -839,6 +843,30 @@
     "Porings Suspeitos": [
       "Thief Porings",
       "Porings Ladrones"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/964/": {
+    "Cascos de Carangueijo": [
+      "Crab Shells",
+      "Caparazones de cangrejo"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/1050/": {
+    "Tendões": [
+      "Tendons",
+      "Tendones"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/4760/": {
+    "Pedra da Conjuração 1": [
+      "MATK +1",
+      "ATQM 1"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/6020/": {
+    "Pêlo": [
+      "Fur",
+      "Pieles"
     ]
   }
 }

@@ -57,7 +57,11 @@ const dialogue = {};
 const interfaceMessages = {};
 const statusIcons = {};
 const clanKeys = new Set(Object.keys(decisions.clanDialogue));
-const dialogueKeys = new Set([...clanKeys, ...Object.values(decisions.monsterDialogue).map(row => row.key)]);
+const dialogueKeys = new Set([
+  ...clanKeys,
+  ...Object.values(decisions.monsterDialogue).map(row => row.key),
+  ...Object.values(decisions.entities).map(row => row.dialogueKey).filter(Boolean),
+]);
 let jobs;
 const unreadableLocaleFiles = [];
 const grf = openGrf(resolve(values.client, "data.grf"));

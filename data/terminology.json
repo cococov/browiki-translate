@@ -3533,7 +3533,7 @@
       "es": "Entrelazamiento"
     },
     "7538": {
-      "en": "CN Meteor",
+      "en": "Catnip Meteor",
       "es": "Meteoro de Gatera"
     },
     "7539": {
@@ -4778,7 +4778,7 @@
     },
     "11254": {
       "en": "Talisman of Five Elements",
-      "es": "Talismán de los Cinco Elementos"
+      "es": "Talismán de los Elementos"
     },
     "11255": {
       "en": "Talisman of Soul Stealing",
@@ -4786,11 +4786,11 @@
     },
     "11256": {
       "en": "Exorcism of Malicious Soul",
-      "es": "Exorcismo del Alma Maliciosa"
+      "es": "Exorcismo de Almas"
     },
     "11257": {
       "en": "Talisman of Blue Dragon",
-      "es": "Talismán del Dragón Azul"
+      "es": "Talismán del Dragón"
     },
     "11258": {
       "en": "Talisman of White Tiger",
@@ -4798,15 +4798,15 @@
     },
     "11259": {
       "en": "Talisman of Red Phoenix",
-      "es": "Talismán del Fénix Rojo"
+      "es": "Talismán del Fénix"
     },
     "11260": {
       "en": "Talisman of Black Tortoise",
-      "es": "Talismán de la Tortuga Negra"
+      "es": "Talismán de la Tortuga"
     },
     "11261": {
       "en": "Talisman of Four Bearing God",
-      "es": "Talismán de los Cuatro Dioses Portadores"
+      "es": "Talismán de las Divinidades"
     },
     "11262": {
       "en": "Circle of Directions and Elementals",
@@ -4901,12 +4901,12 @@
       "es": "Rocío de Agua"
     },
     "11330": {
-      "en": "Marine Festival of Kisul",
-      "es": "Festival Marino de Kisul"
+      "en": "Marine Festival of Gwisul",
+      "es": "Festival Marino"
     },
     "11331": {
-      "en": "Sandy Festival of Kisul",
-      "es": "Festival Arenoso de Kisul"
+      "en": "Sandy Festival of Gwisul",
+      "es": "Festival Arenoso"
     },
     "11332": {
       "en": "Gwisul Rampage",
@@ -5102,45 +5102,162 @@
     }
   },
   "phrases": {
-    "O 3º e 4º slot serão encantados independente do": ["The 3rd and 4th slots can be enchanted regardless of the", "El 3.º y el 4.º slot se pueden encantar independientemente del"],
-    "para encantar o 1º slot.": ["to enchant the 1st slot.", "para encantar el 1.º slot."],
-    "para encantar o 2º slot.": ["to enchant the 2nd slot.", "para encantar el 2.º slot."],
-    "Encantar o 1º slot, custará 1": ["Enchanting the 1st slot costs 1", "Encantar el 1.º slot cuesta 1"],
-    "Esses diagramas devem ocupar sempre o 1º slot, ou seja, devem ser os primeiros a ser encantados na armadura.": ["These diagrams must always go in the 1st slot, so apply them to the armor first.", "Estos diagramas siempre deben ocupar el 1.º slot, así que aplícalos primero a la armadura."],
-    "3º slot (Especial)": ["3rd slot (special)", "3.º slot (especial)"],
-    "Você pode encantar o 2º slot sem ter encantado o 1º.": ["You can enchant the 2nd slot before the 1st.", "Puedes encantar el 2.º slot antes del 1.º."],
-    "Slot": ["Slot", "Slot"],
-    "Slots": ["Slots", "Slots"],
-    "Gravity": ["Gravity", "Gravity"],
-    "Gravity Co., Ltd.": ["Gravity Co., Ltd.", "Gravity Co., Ltd."],
-    "Gravity Communications": ["Gravity Communications", "Gravity Communications"],
-    "Gravity Game Tech": ["Gravity Game Tech", "Gravity Game Tech"],
-    "Gravity(tm) Error Handler": ["Gravity(tm) Error Handler", "Gravity(tm) Error Handler"],
-    "Exibe o logotipo da Gravity sobre a cabeça.": ["Displays the Gravity logo above your head.", "Muestra el logotipo de Gravity sobre la cabeza."],
-    "Sloteamento": ["Slot addition", "Apertura de slots"],
-    "Informações sobre Sloteamento:": ["Information on adding slots:", "Información sobre cómo agregar slots:"],
-    "Item com slot": ["Item with a slot", "Objeto con slot"],
-    "Itens": ["Items", "Items"],
-    "Bazar": ["Bazaar", "Bazar"],
-    "Bazar de Prontera": ["Prontera Bazaar", "Bazar de Prontera"],
-    "Guerra do Emperium": ["War of Emperium", "Guerra del Emperium"],
-    "Guerra do Emperium: Clássica": ["War of Emperium: Classic", "Guerra del Emperium: Clásica"],
-    "Guerra do Emperium: Segunda Edição": ["War of Emperium: Second Edition", "Guerra del Emperium: Segunda Edición"],
-    "Guerra do Emperium: Terceira Edição": ["War of Emperium: Third Edition", "Guerra del Emperium: Tercera Edición"],
-    "2. Guerra do Emperium & Ilha das Tartarugas": ["2. War of Emperium and Turtle Island", "2. Guerra del Emperium e Isla de las Tortugas"],
-    "Guerra do Emperium: SE": ["WoE SE", "Guerra SE"],
-    "Guerra do Emperium: TE": ["WoE TE", "Guerra TE"],
-    "Guerra do Emperium Clássica": ["Classic WoE", "Guerra Clásica"],
-    "Guerra do Emperium SE": ["WoE SE", "Guerra SE"],
-    "Guerra do Emperium TE": ["WoE TE", "Guerra TE"],
-    "GdE": ["WoE", "GdE"],
-    "GdE:": ["WoE:", "GdE:"],
-    "GdE: Clássica": ["Classic WoE", "Guerra Clásica"],
-    "GdE: SE": ["WoE SE", "Guerra SE"],
-    "GdE: TE": ["WoE TE", "Guerra TE"],
-    "Guerra Clássica": ["Classic WoE", "Guerra Clásica"],
-    "Guerra 2.0": ["WoE 2.0", "Guerra 2.0"],
-    "Guerra TE": ["WoE TE", "Guerra TE"],
+    "O 3º e 4º slot serão encantados independente do": [
+      "The 3rd and 4th slots can be enchanted regardless of the",
+      "El 3.º y el 4.º slot se pueden encantar independientemente del"
+    ],
+    "para encantar o 1º slot.": [
+      "to enchant the 1st slot.",
+      "para encantar el 1.º slot."
+    ],
+    "para encantar o 2º slot.": [
+      "to enchant the 2nd slot.",
+      "para encantar el 2.º slot."
+    ],
+    "Encantar o 1º slot, custará 1": [
+      "Enchanting the 1st slot costs 1",
+      "Encantar el 1.º slot cuesta 1"
+    ],
+    "Esses diagramas devem ocupar sempre o 1º slot, ou seja, devem ser os primeiros a ser encantados na armadura.": [
+      "These diagrams must always go in the 1st slot, so apply them to the armor first.",
+      "Estos diagramas siempre deben ocupar el 1.º slot, así que aplícalos primero a la armadura."
+    ],
+    "3º slot (Especial)": [
+      "3rd slot (special)",
+      "3.º slot (especial)"
+    ],
+    "Você pode encantar o 2º slot sem ter encantado o 1º.": [
+      "You can enchant the 2nd slot before the 1st.",
+      "Puedes encantar el 2.º slot antes del 1.º."
+    ],
+    "Slot": [
+      "Slot",
+      "Slot"
+    ],
+    "Slots": [
+      "Slots",
+      "Slots"
+    ],
+    "Gravity": [
+      "Gravity",
+      "Gravity"
+    ],
+    "Gravity Co., Ltd.": [
+      "Gravity Co., Ltd.",
+      "Gravity Co., Ltd."
+    ],
+    "Gravity Communications": [
+      "Gravity Communications",
+      "Gravity Communications"
+    ],
+    "Gravity Game Tech": [
+      "Gravity Game Tech",
+      "Gravity Game Tech"
+    ],
+    "Gravity(tm) Error Handler": [
+      "Gravity(tm) Error Handler",
+      "Gravity(tm) Error Handler"
+    ],
+    "Exibe o logotipo da Gravity sobre a cabeça.": [
+      "Displays the Gravity logo above your head.",
+      "Muestra el logotipo de Gravity sobre la cabeza."
+    ],
+    "Sloteamento": [
+      "Slot addition",
+      "Apertura de slots"
+    ],
+    "Informações sobre Sloteamento:": [
+      "Information on adding slots:",
+      "Información sobre cómo agregar slots:"
+    ],
+    "Item com slot": [
+      "Item with a slot",
+      "Objeto con slot"
+    ],
+    "Itens": [
+      "Items",
+      "Items"
+    ],
+    "Bazar": [
+      "Bazaar",
+      "Bazar"
+    ],
+    "Bazar de Prontera": [
+      "Prontera Bazaar",
+      "Bazar de Prontera"
+    ],
+    "Guerra do Emperium": [
+      "War of Emperium",
+      "Guerra del Emperium"
+    ],
+    "Guerra do Emperium: Clássica": [
+      "War of Emperium: Classic",
+      "Guerra del Emperium: Clásica"
+    ],
+    "Guerra do Emperium: Segunda Edição": [
+      "War of Emperium: Second Edition",
+      "Guerra del Emperium: Segunda Edición"
+    ],
+    "Guerra do Emperium: Terceira Edição": [
+      "War of Emperium: Third Edition",
+      "Guerra del Emperium: Tercera Edición"
+    ],
+    "2. Guerra do Emperium & Ilha das Tartarugas": [
+      "2. War of Emperium and Turtle Island",
+      "2. Guerra del Emperium e Isla de las Tortugas"
+    ],
+    "Guerra do Emperium: SE": [
+      "WoE SE",
+      "Guerra SE"
+    ],
+    "Guerra do Emperium: TE": [
+      "WoE TE",
+      "Guerra TE"
+    ],
+    "Guerra do Emperium Clássica": [
+      "Classic WoE",
+      "Guerra Clásica"
+    ],
+    "Guerra do Emperium SE": [
+      "WoE SE",
+      "Guerra SE"
+    ],
+    "Guerra do Emperium TE": [
+      "WoE TE",
+      "Guerra TE"
+    ],
+    "GdE": [
+      "WoE",
+      "GdE"
+    ],
+    "GdE:": [
+      "WoE:",
+      "GdE:"
+    ],
+    "GdE: Clássica": [
+      "Classic WoE",
+      "Guerra Clásica"
+    ],
+    "GdE: SE": [
+      "WoE SE",
+      "Guerra SE"
+    ],
+    "GdE: TE": [
+      "WoE TE",
+      "Guerra TE"
+    ],
+    "Guerra Clássica": [
+      "Classic WoE",
+      "Guerra Clásica"
+    ],
+    "Guerra 2.0": [
+      "WoE 2.0",
+      "Guerra 2.0"
+    ],
+    "Guerra TE": [
+      "WoE TE",
+      "Guerra TE"
+    ],
     "Clãs Reais": [
       "Royal Clans",
       "Clanes Reales"
@@ -7138,5 +7255,107 @@
     "10017": 8229,
     "10018": 8230,
     "10019": 8231
+  },
+  "previousSkillTitles": {
+    "11254": {
+      "revision": 51024,
+      "names": {
+        "es": [
+          [
+            "Talismán de los Cinco Elementos",
+            "editorial"
+          ]
+        ]
+      }
+    },
+    "11256": {
+      "revision": 51714,
+      "names": {
+        "es": [
+          [
+            "Exorcismo del Alma Maliciosa",
+            "editorial"
+          ]
+        ]
+      }
+    },
+    "11257": {
+      "revision": 51518,
+      "names": {
+        "es": [
+          [
+            "Talismán del Dragón Azul",
+            "editorial"
+          ]
+        ]
+      }
+    },
+    "11259": {
+      "revision": 51520,
+      "names": {
+        "es": [
+          [
+            "Talismán del Fénix Rojo",
+            "editorial"
+          ]
+        ]
+      }
+    },
+    "11260": {
+      "revision": 51521,
+      "names": {
+        "es": [
+          [
+            "Talismán de la Tortuga Negra",
+            "editorial"
+          ]
+        ]
+      }
+    },
+    "11261": {
+      "revision": 51032,
+      "names": {
+        "es": [
+          [
+            "Talismán de los Cuatro Dioses Portadores",
+            "editorial"
+          ]
+        ]
+      }
+    },
+    "11330": {
+      "revision": 51079,
+      "names": {
+        "en": [
+          [
+            "Marine Festival of Kisul",
+            "tooltip"
+          ]
+        ],
+        "es": [
+          [
+            "Festival Marino de Kisul",
+            "editorial"
+          ]
+        ]
+      }
+    },
+    "11331": {
+      "revision": 51080,
+      "names": {
+        "en": [
+          [
+            "Sandy Festival of Kisul",
+            "tooltip"
+          ]
+        ],
+        "es": [
+          [
+            "Festival Arenoso de Kisul",
+            "editorial"
+          ]
+        ]
+      }
+    }
   }
 }

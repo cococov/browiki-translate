@@ -1364,6 +1364,80 @@
     }
   },
   {
+    "page": 4875,
+    "revision": 38857,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "menu:486": "LATAM client script data/i18n/sc/bef6208405a9cb11b92a22f04d5bf25c3f6fdd26133772f30e5d4492f6edf32c.csv supplies the displayed EN/ES option for the Portuguese line 'Mais informações'.",
+      "menu:491": "LATAM client script data/i18n/sc/bef6208405a9cb11b92a22f04d5bf25c3f6fdd26133772f30e5d4492f6edf32c.csv supplies the displayed EN/ES option for the Portuguese line 'Tô pronto!'.",
+      "monster:1005": "Luna asks for ten Tarou, then ten Familiars. The source points both labels to Tarou (1175), but the second hunt names Familiar (1005). The two links and labels are kept distinct."
+    }
+  },
+  {
+    "page": 4876,
+    "revision": 38862,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "menu:534": "LATAM client script data/i18n/sc/6e538f4b6b2867b23c8ba235e6fda6ed7ee339dd9663d1953f6724da703d3bed.csv supplies the displayed EN/ES option for the Portuguese line '^8B4513Comportamento de um Mago^000000'."
+    }
+  },
+  {
+    "page": 4877,
+    "revision": 38858,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "menu:575": "LATAM client script data/i18n/sc/50caf721cb4ffbad8eb19080274fbc83719e17789608628e9beb199bce54a96b.csv supplies the displayed EN/ES option for the Portuguese line 'Habilidades de Arqueiro'.",
+      "menu:581": "LATAM client script data/i18n/sc/50caf721cb4ffbad8eb19080274fbc83719e17789608628e9beb199bce54a96b.csv supplies the displayed EN/ES option for the Portuguese line 'Irei trocar de Classe'."
+    }
+  },
+  {
+    "page": 4879,
+    "revision": 38859,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "menu:673": "LATAM client script data/i18n/sc/5de5ea2a562c2d16254d11e1b5c53363404a4be89c3378ab36453c5a21f9f3ef.csv supplies the displayed EN/ES option for the Portuguese line 'Tô suave na nave.'.",
+      "job:thief": "The source lists job level 1 for starting the academy training. The Mayssel dialogue in data/i18n/sc/b5cee05f2ca578de4876c23728f71acef7bfa9673f35cda32ff03a8594a8aa50.csv explicitly requires job level 10 for the actual first job change in EN and ES."
+    }
+  },
+  {
+    "page": 4880,
+    "revision": 38863,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "menu:749": "LATAM client script data/i18n/sc/0e25c54591d3af391daff1a0bc60338ada07dd5c650ab2dafdd449ec5d095d88.csv supplies the displayed EN/ES option for the Portuguese line 'Missões'."
+    }
+  },
+  {
+    "page": 4881,
+    "revision": 38860,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "menu:775": "LATAM client script data/i18n/sc/fc38fc80d5a233687c143b5c3f8ad94ddb18d3431ac8ae13bfadadba5eeeacc6.csv supplies the displayed EN/ES option for the Portuguese line 'Eu quero!'.",
+      "menu:782": "LATAM client script data/i18n/sc/fc296f7352bcfb2e78600005a55feb9c7f7c17e2d62cb5527f85a39fe2b4aece.csv supplies the displayed EN/ES option for the Portuguese line 'Eu encaro de frente.'.",
+      "menu:783": "LATAM client script data/i18n/sc/fc296f7352bcfb2e78600005a55feb9c7f7c17e2d62cb5527f85a39fe2b4aece.csv supplies the displayed EN/ES option for the Portuguese line 'Aceitar as diferenças e aprender com elas.'.",
+      "menu:789": "LATAM client script data/i18n/sc/0a40155b97e33cdb27d50f2ec6bb014c689b85bd62b800f7abf660cc4dd9c318.csv supplies the displayed EN/ES option for the Portuguese line 'Treino Prático'.",
+      "npc:20867": "Arang at iz_ac02 (70,85) appears as Arang in EN/PT and Carbón vegetal in the ES navigation record. The Spanish edition supplies both so players can find the NPC."
+    }
+  },
+  {
     "page": 6358,
     "revision": 47509,
     "locales": [
@@ -1449,6 +1523,94 @@
     ],
     "notes": {
       "skill:5020": "The EN description says detection skills can reveal the user, while the source lists Ruwach, Improve Concentration and Sight as unable to cancel the skill. ES/PT also specify Provoke and received magic damage as cancel conditions. The guide identifies the two sources explicitly."
+    }
+  },
+  {
+    "page": 7523,
+    "revision": 50452,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:5023": "SU_LOPE: EN/ES give double cooldown in WoE and the regional help generally disallows teleport-restricted maps. bROWiki identifies classic castles as an exception, and reports failure in WoE second-edition castles and PvP. The page identifies the source of the castle distinction."
+    }
+  },
+  {
+    "page": 7532,
+    "revision": 50486,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:5049": "SU_GROOMING: the PT-BR client explicitly permits learning the skill starting at base level 100 and lists five statuses. The EN/ES client lists twelve. The page gives both lists and the source of the minimum."
+    }
+  },
+  {
+    "page": 7533,
+    "revision": 50487,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:5050": "SU_PURRING: PT-BR lists twelve status effects. The EN/ES help refers back to Grooming, whose status list already includes all twelve in those languages. The comparative wording on additional statuses is qualified."
+    }
+  },
+  {
+    "page": 7535,
+    "revision": 50489,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:5056": "SU_SPIRITOFSEA: bROWiki gives 50% to 80% of level 5 Heal for Fresh Shrimp, the EN and ES tooltips say the normal heal doubles, and PT-BR only says healing increases. bROWiki says shield durability doubles; all client tooltips only indicate a stronger shield."
+    }
+  },
+  {
+    "page": 7540,
+    "revision": 50478,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:5025": "SU_POWEROFLAND: EN/ES specify MATK +20%; PT-BR and bROWiki describe magic damage +20%. The base bonus of INT +20 and twenty other points in Plant skills agree."
+    }
+  },
+  {
+    "page": 7541,
+    "revision": 50473,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:5055": "SU_CHATTERING: SkillInfoList identifies the original Chattering (5055) header by its exact skill code and number. The PT-BR tooltip gives base level 100 inclusive."
+    }
+  },
+  {
+    "page": 7543,
+    "revision": 50479,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:5048": "SU_NYANGGRASS: the sidebar expression Skill Level minus 6 would give negative variable cast times at all five levels. The per-level bROWiki table and the regional client agree on 5, 4, 3, 2, 1 seconds."
+    }
+  },
+  {
+    "page": 7697,
+    "revision": 50481,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:5041": "SU_FRESHSHRIMP heals for 50% of level 5 Heal before bonuses. See SU_SPIRITOFSEA (5056): bROWiki gives 80% with the passive, EN/ES say doubled, and PT-BR omits the exact increase."
     }
   },
   {
@@ -2018,6 +2180,17 @@
     ],
     "notes": {
       "skill:5407": "bROWiki oldid=51633 gives NW_SPIRAL_SHOOTING (i5407) in the skill header. LATAM SkillInfoList maps the exact Portuguese page title to NW_SPIRAL_SHOOTING (5407). The localized header uses that identity."
+    }
+  },
+  {
+    "page": 11252,
+    "revision": 51017,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:5421": "SOA_SOUL_GATHERING: both the original level table and the client specify cooldowns of 5, 4, 3, 2, 1 seconds. The sidebar formula is 6 minus skill level."
     }
   }
 ]

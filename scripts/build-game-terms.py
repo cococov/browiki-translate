@@ -132,9 +132,13 @@ def build(manifest, navigation, originals, item_dir):
         labels = wiki["skillTitles"][str(page)]
         names = {}
         aliases = {}
+        tooltip_aliases = {}
         for locale in LANGUAGES:
             canonical = client_names.get(locale, "").strip()
             tooltip = COLOR.sub("", (tooltips.get(locale) or [""])[0]).strip()
+            alternate = re.fullmatch(re.escape(canonical) + r" \(([^()]+)\)", tooltip) if canonical else None
+            if alternate and alternate[1].casefold() != canonical.casefold():
+                tooltip_aliases[locale] = [[alternate[1], "tooltip"]]
             term = (canonical or catalog[page]["title"]) if locale == "pt" else labels[locale]
             status = "browiki" if locale == "pt" else "editorial"
             if canonical and term.casefold() == canonical.casefold():
@@ -145,6 +149,11 @@ def build(manifest, navigation, originals, item_dir):
             if canonical and canonical != term:
                 aliases[locale] = [canonical]
         result = entities[f"skill:{skill_id}"] = {**from_wiki(page), "names": names}
+        previous = wiki.get("previousSkillTitles", {}).get(str(page))
+        if previous:
+            result["previousTitles"] = previous
+        if tooltip_aliases:
+            result["regionalAliases"] = tooltip_aliases
         if page in header_names:
             result["browikiHeader"] = header_names[page]
         if record.get("code"):
@@ -320,6 +329,17 @@ def build(manifest, navigation, originals, item_dir):
         row = entities.setdefault(key, {})
         if "page" in decision:
             row.update(from_wiki(decision["page"]))
+        if key.startswith("class:") and decision.get("dialogueKey"):
+            job_id = decision["gameId"]
+            if navigation["jobs"].get(key.removeprefix("class:")) != job_id:
+                raise ValueError(f"Unexpected client class ID for {key}")
+            job = client["job", job_id]
+            witness = navigation["dialogue"][decision["dialogueKey"]]
+            for lang in LANGUAGES:
+                term = decision["names"][lang][0]
+                if term != job["names"][lang] or term != witness["names"][lang].strip("!¡ "):
+                    raise ValueError(f"Client job name and class dialogue disagree for {key}/{lang}")
+            row.update(dialogueFile=witness["path"], sourceFile=job["source"])
         row.update({k: v for k, v in decision.items() if k != "page"})
         if row.get("pending"):
             row["pending"] = [l for l in row["pending"] if l not in row["names"]]

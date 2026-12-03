@@ -104,6 +104,10 @@ REVIEWED_DESTINATION_PAGES = {1998, 2133, 2293, 2300, 2326, 3021, 6358, 9902, 10
 
 
 def reviewed_article_href(page, label, href):
+    if (page == 4875 and label == "Familiar"
+            and href == "http://www.divine-pride.net/database/monster/1175/"):
+        # Luna's second hunt is for Familiars (1005). The source links to the first hunt, Tarou.
+        return "http://www.divine-pride.net/database/monster/1005/"
     if page == 1998 and href == "http://www.divine-pride.net/database/item/7312/":
         # The reward table identifies both potions. The quest step links both to Jubilee.
         item = {"Poções Vermelhas": 501, "Poção Laranja": 502}.get(label)

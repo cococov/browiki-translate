@@ -589,7 +589,7 @@ description = ["Begin with the NPC “Shede” at hugel (70, 137). The quest req
 ["2185"]
 revision = 27928
 source = "Vaquinha Bubu"
-title = ["Bubu the Cow", "Bubu, la vaca"]
+title = ["Booboo the Cow", "La vaca Bubú"]
 
 ["2187"]
 revision = 41635
@@ -714,6 +714,7 @@ description = ["Enter the catacombs beneath St. Capitolina Abbey, where the monk
 revision = 39872
 source = "Outra Dimensão"
 description = ["Begin with the NPC “Recruiter for the brave” at prt_cas (207, 166). The quest requires base level 70.", "Empieza con el personaje «Reclutador» en prt_cas (207, 166). Necesitas nivel base 70."]
+title = ["Onward to the Other World", "¡Hacia el otro mundo!"]
 
 ["2211"]
 revision = 28127
@@ -1315,7 +1316,7 @@ description = ["Take the job change quest for Merchant once you reach job level 
 ["4879"]
 revision = 38859
 source = "Mudança de Classe: Gatunos"
-description = ["Take the job change quest for Thief once you reach job level 1.", "Puedes empezar la misión de cambio a Ladrón al alcanzar nivel de clase 1."]
+description = ["Begin Thief training at job level 1 and change jobs at job level 10.", "Puedes empezar el entrenamiento de Ladrón en el nivel de clase 1 y cambiar de clase en el nivel 10."]
 
 ["4880"]
 revision = 38863
@@ -2751,3 +2752,128 @@ revision = 37520
 source = "BROWiki"
 description = ["Learn how to contribute to bRO Wiki, edit guides and use its formatting and color references.", "Conoce las reglas de bRO Wiki, cómo colaborar en sus guías y cómo usar sus ejemplos de formato y color."]
 
+["3011"]
+revision = 39796
+source = "Abadia de Santa Capitolina"
+title = ["St. Capitolina Abbey", "Abadía de Santa Capitolina"]
+description = ["Explore the Monk training grounds east of Prontera and the materials Rust Blackhand uses to make Large Baphomet Horns.", "Visita el centro de entrenamiento de los Monjes al este de Prontera y consulta los materiales que pide Mano negra de óxido para fabricar los Cuernos Grandes de Baphomet."]
+
+["3331"]
+revision = 46777
+source = "Autodestruição"
+description = ["The Mechanic ejects from the Madogear, draining all remaining SP and dealing physical damage to nearby enemies.", "El Mecánico sale del Meca Mágico, consume todos los SP restantes e inflige daño físico a los enemigos cercanos."]
+
+["4421"]
+revision = 46735
+source = "Loja de Compras"
+description = ["Set up a buying store, choose the items and quantities you want, and set a spending limit in Zeny.", "Abre una tienda de compras, elige los objetos y las cantidades que quieres adquirir y fija un presupuesto en Zeny."]
+
+["5709"]
+revision = 52079
+source = "Consertar Armas"
+description = ["Repair damaged equipment in a character’s inventory with materials that depend on the equipment type and level.", "Repara el equipo dañado del inventario de un personaje con los materiales que correspondan a su tipo y nivel."]
+
+["7522"]
+revision = 50454
+source = "Arranhar"
+description = ["Scratch nearby enemies in a 3×3 area and potentially cause Bleeding. From base level 30, the skill can activate twice.", "Golpea a los enemigos en un área de 3×3 celdas y puede causar Sangrado. A partir del nivel base 30, la habilidad puede activarse dos veces."]
+
+["7523"]
+revision = 50452
+source = "Pulo do Gato"
+description = ["Jump up to 14 cells over obstacles. Check the destination, teleport restrictions and the effect on the guild leader’s Urgent Call.", "Salta hasta 14 celdas por encima de obstáculos. Consulta las restricciones del destino y del teletransporte, y cómo afecta a Llamada Urgente del líder de gremio."]
+
+["7528"]
+revision = 50482
+source = "Chuva de Mariscos"
+description = ["Spend 1 Shrimp to heal yourself and nearby party members and grant +10% ATK and MATK. Spirit Of Sea extends the bonuses by 120 seconds.", "Consume 1 Camarón para curarte a ti y a tu grupo cercano y otorgar +10% de ATQ y ATQM. Espíritu de Mar prolonga las bonificaciones 120 segundos."]
+
+["7529"]
+revision = 50483
+source = "Dádiva do Atum"
+description = ["Heal one player for 10–90% of the target’s maximum HP, depending on skill level. Healing effectiveness bonuses do not change this amount.", "Cura a un jugador entre el 10% y el 90% de sus HP máximos, según el nivel de habilidad. Las bonificaciones a la curación no cambian esa cantidad."]
+
+["7530"]
+revision = 50484
+source = "Proteção da Orla"
+description = ["Shield a target for up to 30 seconds. Your maximum HP determines how much physical and magic damage the shield can absorb.", "Protege a un objetivo hasta 30 segundos. Tus HP máximos determinan cuánto daño físico y mágico puede absorber el escudo."]
+
+["7531"]
+revision = 50490
+source = "Poder das Marés"
+description = ["Gain maximum HP, maximum SP and healing effectiveness. Invest 20 points in other Seafood skills to unlock the additional bonuses.", "Aumenta tus HP máximos, tus SP máximos y tu eficacia de curación. Invierte 20 puntos en otras habilidades de mariscos para obtener las bonificaciones adicionales."]
+
+["7532"]
+revision = 50486
+source = "Lambida"
+description = ["Gain 100 Flee for 3–7 seconds and remove status effects from yourself. The regional tooltips differ on which effects Grooming removes.", "Gana 100 de evasión durante 3 a 7 segundos y elimina estados alterados de tu personaje. Las descripciones regionales difieren en los estados que elimina Lamber."]
+
+["7533"]
+revision = 50487
+source = "Banho de Lambidas"
+description = ["Apply Grooming to yourself and nearby party members. Purring removes status effects and grants a Flee bonus for 7–15 seconds.", "Aplica Lamber a tu personaje y a los miembros del grupo que estén en tu pantalla. Ronroneo elimina estados alterados y otorga evasión durante 7 a 15 segundos."]
+
+["7534"]
+revision = 50488
+source = "Festa do Camarão"
+description = ["Cast Fresh Shrimp on nearby party members. You also gain 150% extra natural SP recovery for 12–20 seconds, depending on skill level.", "Lanza Camarones Frescos sobre tu grupo cercano. También aumenta un 150% tu regeneración natural de SP durante 12 a 20 segundos, según el nivel."]
+
+["7535"]
+revision = 50489
+source = "Invocação das Marés"
+description = ["Improve your Seafood skills, including the duration of Bunch of Shrimp, the cooldown of Tuna Belly and the durability of Tuna Party’s shield.", "Mejora tus habilidades de mariscos. Prolonga Manojo de Camarones, acorta la recarga de Vientre de Atún y refuerza el escudo de Banquete de Atún."]
+
+["7697"]
+revision = 50481
+source = "Camarão Fresquinho"
+description = ["Restore HP periodically for two minutes. The interval ranges from 10 to 6 seconds and the amount depends on the caster’s level 5 Heal and healing bonuses.", "Restaura HP cada 6 a 10 segundos durante dos minutos. La cantidad depende de lo que sanaría Curar de nivel 5 y de tus bonificaciones al lanzar la habilidad."]
+
+["2244"]
+revision = 27411
+source = "Visita do Manuk"
+title = ["Sapha's Visit", "Visita de un sapha"]
+
+["7536"]
+revision = 51444
+source = "Lança Gateira"
+description = ["Strike one enemy for 700% MATK with a 10% chance to cause Bleeding. Skill level sets the element. From base level 30, the spell can activate twice.", "Ataca a un enemigo con el 700% del ATQM y un 10% de probabilidad de causar Sangrado. El nivel de habilidad determina el elemento. Desde el nivel base 30 puede activarse dos veces."]
+
+["7537"]
+revision = 50471
+source = "Hera Venenosa"
+description = ["Immobilize one enemy for 7–15 seconds and deal 100 Neutral damage per second. Up to three sets of roots can remain active.", "Inmoviliza a un enemigo entre 7 y 15 segundos e inflige 100 de daño neutral por segundo. Puedes mantener hasta tres enredaderas activas."]
+
+["7538"]
+revision = 51445
+source = "Meteoros de Nepeta"
+description = ["Drop three to seven meteors in a 7×7 area. Each hits a 5×5 area. Carrying Nepeta Cataria lets the skill consume one fruit for a chance to cause Curse.", "Haz caer de tres a siete meteoros en una zona de 7×7 celdas. Cada uno golpea un área de 5×5. Si llevas Fruto de Nepeta, consume uno para tener la posibilidad de causar Maldición."]
+
+["7539"]
+revision = 50472
+source = "Pulverizar"
+description = ["Spend 1 Nepeta Cataria to weaken nearby enemies. The cloud lowers their movement speed, ATK and MATK while increasing their natural HP and SP recovery.", "Consume 1 Fruto de Nepeta para debilitar a los enemigos cercanos. La nube reduce su velocidad de movimiento, ATQ y ATQM, y aumenta su regeneración natural de HP y SP."]
+
+["7540"]
+revision = 50478
+source = "Poder da Selva"
+description = ["Gain 20 INT. Investing 20 points in other Plant skills unlocks a magic bonus that the EN and ES client tooltips identify as +20% MATK.", "Gana 20 de INT. Al invertir 20 puntos en otras habilidades de planta, obtienes una bonificación que las descripciones en español e inglés identifican como ATQM +20%."]
+
+["7541"]
+revision = 50473
+source = "Despertar"
+description = ["Gain 100 ATK and MATK for 5 seconds and move faster for 10 seconds. The PT-BR client lists base level 100 as the minimum.", "Gana 100 de ATQ y ATQM durante 5 segundos y muévete más rápido durante 10 segundos. El cliente en PT-BR indica que se aprende desde el nivel base 100."]
+
+["7542"]
+revision = 50475
+source = "Balaio de Gato"
+description = ["Grant Chattering to yourself and your nearby party. The ATK and MATK bonuses last 8–12 seconds. The movement speed bonus lasts 10 seconds at all levels.", "Aplica Maullido sin Fin a tu personaje y al grupo cercano. Las bonificaciones a ATQ y ATQM duran de 8 a 12 segundos. La de velocidad de movimiento dura 10 segundos."]
+
+["7543"]
+revision = 50479
+source = "Mato de Gato"
+description = ["Halve monsters’ DEF and MDEF or reduce players’ equipment DEF and MDEF to zero while they remain in the grass.", "Mientras permanezcan en la hierba, los monstruos pierden la mitad de su DEF y DEFM, y los jugadores pierden toda la DEF y DEFM de su equipo."]
+
+["7544"]
+revision = 50477
+source = "Invocação da Selva"
+description = ["Using certain Plant skills activates a 3-second effect. Effects include increased movement speed, MATK, Perfect Dodge and a chance to autocast Silvervine Stem Spear.", "Durante 3 segundos, algunas habilidades de planta aumentan tu velocidad, ATQM o evasión perfecta, o dan la posibilidad de lanzar Lanza de Tallo automáticamente."]

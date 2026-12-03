@@ -98,6 +98,7 @@ test("LATAM names are keyed to the same class, skill and instance across both re
     [1794, "Principiante", "Novice"],
     [10300, "Ejecutor", "Shadow Cross"],
     [849, "Golpe Fulminante", "Bash"],
+    [7538, "Meteoro de Gatera", "Catnip Meteor"],
     [11589, "Arena Nocturna de Geffen", "Geffen Night Arena"],
     [10116, "Lluvia de meteoros", "Rain of Meteor"],
     [10117, "Ruptura terrestre", "Ground Drive"],
