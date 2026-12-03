@@ -15,6 +15,11 @@ source = "Replay"
 title = ["Replay", "Repetición"]
 description = ["Record and play back interactive Ragnarök Online sessions saved as .rrf files.", "Graba y reproduce sesiones interactivas de Ragnarök Online guardadas como archivos .rrf."]
 
+["84"]
+revision = 42661
+source = "Ash Vacuum"
+description = ["Explore the New World beyond Satan Morroc’s rift, from the Midgard Allied Forces Post to Manuk and Splendide.", "Explora el Nuevo Mundo al otro lado de la grieta de Satán Morroc, desde el Puesto de las Fuerzas Aliadas de Midgard hasta Manuk y Splendide."]
+
 ["91"]
 revision = 27755
 source = "Arena de Batalha"
@@ -1677,6 +1682,7 @@ title = ["Clana Nemieri", "Clana Nemieri"]
 ["8388"]
 revision = 40822
 source = "Gêmeos Levedev"
+title = ["Levedev Twins", "Gemelos Levedev"]
 description = ["Visit Clana Nemieri and help the Levedev twins, two children in the rebel group.", "Visita Clana Nemieri y ayuda a los gemelos Levedev, dos niños del grupo rebelde."]
 
 ["8503"]
@@ -1913,6 +1919,12 @@ description = ["Detect hidden opponents. They remain untargetable until revealed
 revision = 47501
 source = "Sonho Sombrio"
 description = ["Join Mingmin and friends in the Dream World and investigate the queen revered by its residents.", "Acompaña a Mingmin y sus amigos al Mundo de los Sueños e investiga la historia de la reina que veneran sus habitantes."]
+
+["9415"]
+revision = 39832
+source = "Base Secreta do Eggman"
+title = ["Dr. Eggman's Secret Base", "La base secreta del Dr. Eggman"]
+description = ["Archived guide to the one-character instance from the Sonic collaboration.", "Guía histórica de la instancia para un solo personaje de la colaboración con Sonic."]
 
 ["9590"]
 revision = 41493

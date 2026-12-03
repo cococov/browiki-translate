@@ -101,12 +101,16 @@ def localize_links(document, mark_infoboxes=False, preserve_presentation=False):
 
 NOVICE_REWARD_PAGES = {2324, 2325, *range(4875, 4882)}
 FORGING_REVISIONS = {539: 46755, 541: 46757, 542: 46758, 543: 46756, 544: 46759, 545: 46754, 546: 46760}
-REVIEWED_DESTINATION_PAGES = FORGING_REVISIONS.keys() | {93, 119, 123, 124, 1998, 2127, 2133, 2247, 2293, 2300, 2326, 3021, 4874, 6358, 7549, 9902, 10102, 10506, 10512, 10517, 11068, 11072, 11073, 11898} | NOVICE_REWARD_PAGES
+REVIEWED_DESTINATION_PAGES = FORGING_REVISIONS.keys() | {93, 119, 123, 124, 1998, 2127, 2133, 2247, 2293, 2300, 2326, 3021, 4874, 6358, 7549, 9902, 10102, 10506, 10512, 10517, 11068, 11069, 11071, 11072, 11073, 11898} | NOVICE_REWARD_PAGES
 
 
 def reviewed_article_href(page, label, href, revision=None):
     if (page, revision, label, href) == (11068, 48923, "Mestres Taekwons", "/wiki/1792"):
         return "/wiki/8556"
+    if (page, revision, label, href) == (11069, 48925, "Espiritualistas", "/wiki/1793"):
+        return "/wiki/8557"
+    if (page, revision, label, href) == (11071, 48928, "Justiceiros", "/wiki/1790"):
+        return "/wiki/6804"
     if label == "Ninjas" and href == "/wiki/1791":
         if (page, revision) == (11072, 52016):
             return "/wiki/1796"
@@ -275,6 +279,12 @@ def update_skill_prerequisite(document, page, revision):
 # Coordinates from client Navi_Npc, keyed by the bROWiki page, revision and source marker.
 # 17898 is the ruler of Moscovia. 21585 is Rachel's Madogear Manager.
 REVIEWED_COORDINATES = {
+    # QuestInfo 16029–16031 and Navi_Npc 23774, 23762 and 23743.
+    (8388, 40822): {
+        ("rebel_in", "70", "77"): ("rebel_in", "70", "78"),
+        ("rebel_in", "91", "66"): ("rebel_in", "91", "67"),
+        ("rebel_in", "88", "51"): ("rebel_in", "90", "51"),
+    },
     # The quest log distinguishes the main quest (11796, 11810) from the daily (11812–11813).
     (11897, 51923): {
         ("icas_in", "162", "224", "Após o diálogo, volte a falar com Voglinde"): ("icas_in", "164", "228"),

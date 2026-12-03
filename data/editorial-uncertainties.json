@@ -18,6 +18,22 @@
     ]
   },
   {
+    "page": 84,
+    "revision": 42661,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "lore:peoples": "Client mapInfo for manuk and splendide identifies Manuk and the Laphine base. The Portuguese revision establishes the equivalence between Laphine and Esplêndidos and between Sapha and Manuk. The spellings Venknick, Piom, Garton, Dona and Papang follow the pinned source pending matching client dialogue.",
+      "npc:14396": "LATAM Navi_Npc uses Teleport Cat No.4 in English, Gato teletransportador 5 in Spanish, and Gato do Teleporte Nº 4 in Portuguese at mid_camp (207, 234). The price for each destination is from the pinned revision.",
+      "navigation:mid_camp": "mapInfo identifies the expedition camp. Navi_Npc 13568, 22392, 19028, 21589 and 19367 attest the storage, teleporter and three service NPC names. Source coordinates kept."
+    },
+    "provisionalTerms": [
+      "lore:peoples"
+    ]
+  },
+  {
     "page": 93,
     "revision": 27814,
     "locales": [
@@ -2708,6 +2724,20 @@
     }
   },
   {
+    "page": 8388,
+    "revision": 40822,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "quest:16012": "LATAM QuestInfo IDs 16012–16019 attest Levedev Twins / Gemelos Levedev / Gêmeos Levedev. Jana Levedev is the NPC name in dialogue key K4ycBw. The Spanish menus at i4ycBw and jIycBw use Lebedev. English jIycBw reads “I have brought Levedev sisters.” Quoted answers preserve the client text.",
+      "quest:16021": "NPC dialogue keys kI2cBw, k42cBw and lY2cBw attest the titles of the three books. The native options tY+cBw, vY+cBw and wI+cBw repeat those titles.",
+      "quest:16027": "QuestInfo 16029–16031 and Navi_Npc 23774, 23762 and 23743 give Rachel (90, 51), Ericsson (91, 67) and Elena (70, 78) on rebel_in. QuestInfo 16020 confirms the 04:00 reset. The original gives the EXP and item rewards."
+    },
+    "provisionalTerms": []
+  },
+  {
     "page": 8559,
     "revision": 47494,
     "locales": [
@@ -3315,6 +3345,24 @@
     "notes": {
       "skill:522": "The client describes shuriken and kunai damage. The source lists Throw Huuma Shuriken as a third affected skill. The wiki attributes the broader list to bROWiki."
     }
+  },
+  {
+    "page": 9415,
+    "revision": 39832,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "event:availability": "The Portuguese revision describes the closed bRO event. The 2024 iRO collaboration is attested by https://renewal.playragnarok.com/news/eventdetail.aspx?id=1660. LATAM client data is evidence for wording and names. A matching LATAM run has not been verified.",
+      "quest:8860": "QuestInfo 8860 names the instance, and 8861 confirms the 04:00 reset. IDs 8873 and 8875 distinguish Metal Sonic and Knuckles. Monster dialogue keys vo8B and v48B show both encounters as Dr. Eggman, and QuestInfo 8878–8880 separates the initial fight, retreat and final fight. Robotnik is a variant in the Portuguese guide.",
+      "rewards:quantities": "Pinned Portuguese guide gives the two alternate payouts: 6 bookmarks, 6 cards and either 2 or 6 rings. The daily exchange uses one emblem to reset the wait. The package prices are historical bRO ROPs.",
+      "items:historical": "The bRO package and costume labels remain provisional where the LATAM item data has no names: 200377–200379, 410262–410265 and 420303."
+    },
+    "provisionalTerms": [
+      "event:availability",
+      "items:historical"
+    ]
   },
   {
     "page": 9430,
@@ -4901,6 +4949,32 @@
     ],
     "notes": {
       "class:previous": "Gravity’s expanded-class release note 368 and the regional client job names identify Star Emperor / Emperador Estelar / Mestre Estelar, ID 4239, as the preceding job."
+    },
+    "provisionalTerms": []
+  },
+  {
+    "page": 11069,
+    "revision": 48925,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "class:previous": "Gravity LATAM notice 368 identifies Soul Reaper as the previous class and corrects the pinned guide’s Soul Linker link. https://ro.gnjoyamericas.com/en/news/notice/368",
+      "skill:5422": "The LATAM tooltip confirms that Totem of Tutelary restores HP and SP at intervals to the caster and nearby party members. Tooltip 5430 ties the attacks per cast to directional blessings."
+    },
+    "provisionalTerms": []
+  },
+  {
+    "page": 11071,
+    "revision": 48928,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "class:previous": "Gravity LATAM notice 368 identifies Rebellion as the previous class and corrects the pinned guide’s Gunslinger link. https://ro.gnjoyamericas.com/en/news/notice/368",
+      "skills:weapon": "The LATAM tooltip for Intensive Aim (5403) identifies the stationary state. Only One Bullet (5406) and Spiral Shooting (5407) each support two weapon types and specify effects by weapon. Reviewed speed values follow the Portuguese source."
     },
     "provisionalTerms": []
   },

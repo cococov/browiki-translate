@@ -156,7 +156,16 @@
     "17898",
     "20209",
     "21585",
-    "25371"
+    "25371",
+    13568,
+    14396,
+    19028,
+    21589,
+    19367,
+    22392,
+    23743,
+    23762,
+    23774
   ],
   "entities": {
     "skill:751": {
@@ -2436,6 +2445,189 @@
       },
       "dialogueKey": "XYoB",
       "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv"
+    },
+    "monster:22243": {
+      "code": "VR_MD_METALSONIC",
+      "sourcePage": 9415,
+      "names": {
+        "pt": [
+          "Metal Sonic",
+          "client-dialogue"
+        ],
+        "en": [
+          "Metal Sonic",
+          "client-dialogue"
+        ],
+        "es": [
+          "Sonic de metal",
+          "client-dialogue"
+        ]
+      },
+      "dialogueKey": "w48B",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv"
+    },
+    "monster:22244": {
+      "code": "VR_MD_KNUCKLES",
+      "sourcePage": 9415,
+      "names": {
+        "pt": [
+          "Knuckles",
+          "client-dialogue"
+        ],
+        "en": [
+          "Knuckles",
+          "client-dialogue"
+        ],
+        "es": [
+          "Puños de acero",
+          "client-dialogue"
+        ]
+      },
+      "dialogueKey": "wY8B",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv"
+    },
+    "monster:22245": {
+      "code": "VR_MD_DREGG1",
+      "sourcePage": 9415,
+      "names": {
+        "pt": [
+          "Dr. Eggman",
+          "client-dialogue"
+        ],
+        "en": [
+          "Dr. Eggman",
+          "client-dialogue"
+        ],
+        "es": [
+          "Dr. Eggman",
+          "client-dialogue"
+        ]
+      },
+      "dialogueKey": "vo8B",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv",
+      "ptAliases": [
+        "Robotnik"
+      ]
+    },
+    "monster:22246": {
+      "code": "VR_MD_DREGG2",
+      "sourcePage": 9415,
+      "names": {
+        "pt": [
+          "Dr. Eggman",
+          "client-dialogue"
+        ],
+        "en": [
+          "Dr. Eggman",
+          "client-dialogue"
+        ],
+        "es": [
+          "Dr. Eggman",
+          "client-dialogue"
+        ]
+      },
+      "dialogueKey": "v48B",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv"
+    },
+    "monster:22247": {
+      "code": "VR_MD_MEGALITH_SONIC",
+      "sourcePage": 9415,
+      "names": {
+        "pt": [
+          "Megalith Manipulado",
+          "client-dialogue"
+        ],
+        "en": [
+          "Brainwashed Megalith",
+          "client-dialogue"
+        ],
+        "es": [
+          "Megalith adoctrinado",
+          "client-dialogue"
+        ]
+      },
+      "dialogueKey": "wo8B",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv"
+    },
+    "monster:22248": {
+      "code": "VR_MD_SPORE_SONIC",
+      "sourcePage": 9415,
+      "names": {
+        "pt": [
+          "Esporo Manipulado",
+          "client-dialogue"
+        ],
+        "en": [
+          "Brainwashed Spore",
+          "client-dialogue"
+        ],
+        "es": [
+          "Espora adoctrinada",
+          "client-dialogue"
+        ]
+      },
+      "dialogueKey": "xY8B",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv"
+    },
+    "monster:22249": {
+      "code": "VR_MD_SAVAGE_SONIC",
+      "sourcePage": 9415,
+      "names": {
+        "pt": [
+          "Selvagem Manipulado",
+          "client-dialogue"
+        ],
+        "en": [
+          "Brainwashed Savage",
+          "client-dialogue"
+        ],
+        "es": [
+          "Salvaje adoctrinado",
+          "client-dialogue"
+        ]
+      },
+      "dialogueKey": "xI8B",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv"
+    },
+    "monster:22250": {
+      "code": "VR_MD_ANGELING_SONIC",
+      "sourcePage": 9415,
+      "names": {
+        "pt": [
+          "Angeling Manipulado",
+          "client-dialogue"
+        ],
+        "en": [
+          "Brainwashed Angeling",
+          "client-dialogue"
+        ],
+        "es": [
+          "Angeling adoctrinado",
+          "client-dialogue"
+        ]
+      },
+      "dialogueKey": "vY8B",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv"
+    },
+    "monster:22251": {
+      "code": "VR_MD_HEATER_SONIC",
+      "sourcePage": 9415,
+      "names": {
+        "pt": [
+          "Aquecedor Manipulado",
+          "client-dialogue"
+        ],
+        "en": [
+          "Brainwashed Heater",
+          "client-dialogue"
+        ],
+        "es": [
+          "Calentador adoctrinado",
+          "client-dialogue"
+        ]
+      },
+      "dialogueKey": "wI8B",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv"
     }
   },
   "linkedForms": {
@@ -2499,6 +2691,12 @@
       "Wyvern Azul": [
         "Acidus (blue wyvern)",
         "Ácido (wyvern azul)"
+      ]
+    },
+    "monster:22245": {
+      "Robotnik": [
+        "Dr. Eggman",
+        "Dr. Eggman"
       ]
     }
   },
@@ -2745,6 +2943,14 @@
     "5415": [
       7233,
       "Ellond Lawrence"
+    ],
+    "16012": [
+      8388,
+      "Jana Levedev"
+    ],
+    "8860": [
+      9415,
+      "Metal Sonic"
     ]
   },
   "questWikiAliases": {
@@ -2753,7 +2959,8 @@
     "7182": "Visita do Manuk",
     "10057": "Outra Dimensão",
     "8040": "Segredos do Aeroplano",
-    "7242": "Brincando com Gatinhos"
+    "7242": "Brincando com Gatinhos",
+    "8860": "Base Secreta do Eggman"
   },
   "additionalSkills": {
     "203": {

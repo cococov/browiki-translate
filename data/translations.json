@@ -340,18 +340,16 @@
     "locale": "en",
     "sourceRevision": 42661,
     "title": "Ash Vacuum",
-    "description": "The battle against Satan Morroc would have ended, but even weakened, the Devil-King managed to escape through a breakdown he himself opened, leading him to another dimension.",
-    "automatic": true,
-    "htmlFile": "en/84-fd5a0d89e3b62cb89aef.html"
+    "description": "Explore the New World beyond Satan Morroc’s rift, from the Midgard Allied Forces Post to Manuk and Splendide.",
+    "htmlFile": "en/84-2b296f383e960592d2d6.html"
   },
   {
     "id": 84,
     "locale": "es",
     "sourceRevision": 42661,
     "title": "Ash Vacuum",
-    "description": "La batalla contra Satán Morroc habría llegado al final, pero incluso debilitado, el Demón-Rey logró escapar por una ruptura que él mismo abrió, llevándolo a otra dimensión.",
-    "automatic": true,
-    "htmlFile": "es/84-0287d6291495a162d6b2.html"
+    "description": "Explora el Nuevo Mundo al otro lado de la grieta de Satán Morroc, desde el Puesto de las Fuerzas Aliadas de Midgard hasta Manuk y Splendide.",
+    "htmlFile": "es/84-b5d079afd93911076614.html"
   },
   {
     "id": 87,
@@ -360,7 +358,7 @@
     "title": "Quests",
     "description": "Find quests and learn how to complete them to earn rewards.",
     "automatic": true,
-    "htmlFile": "en/87-332a1e5910f6b2f39273.html"
+    "htmlFile": "en/87-ea561bbc61ff5764451d.html"
   },
   {
     "id": 87,
@@ -857,7 +855,7 @@
     "sourceRevision": 52055,
     "title": "Einbech",
     "description": "When Strahlenstein built the first steam engine, the Republic of Schwartzwald began to prosper.",
-    "htmlFile": "en/126-2ea04ef803fac85bb0b4.html"
+    "htmlFile": "en/126-ef70d4d4260ab592764c.html"
   },
   {
     "id": 126,
@@ -21862,7 +21860,7 @@
     "title": "Terra Gloria",
     "description": "Track down the stolen royal crown. The investigation begins in Prontera Castle and leads into the Republic of Schwartzwald.",
     "automatic": true,
-    "htmlFile": "en/8380-539386422b85fa08e8dc.html"
+    "htmlFile": "en/8380-f2260df344250638cbf6.html"
   },
   {
     "id": 8380,
@@ -21927,10 +21925,9 @@
     "id": 8388,
     "locale": "en",
     "sourceRevision": 40822,
-    "title": "The Twins of Levedev",
+    "title": "Levedev Twins",
     "description": "Visit Clana Nemieri and help the Levedev twins, two children in the rebel group.",
-    "automatic": true,
-    "htmlFile": "en/8388-85247c1fa3f72ade5500.html"
+    "htmlFile": "en/8388-2f01d10d5bedba0711e5.html"
   },
   {
     "id": 8388,
@@ -21938,8 +21935,7 @@
     "sourceRevision": 40822,
     "title": "Gemelos Levedev",
     "description": "Visita Clana Nemieri y ayuda a los gemelos Levedev, dos niños del grupo rebelde.",
-    "automatic": true,
-    "htmlFile": "es/8388-c41a34897e049a331f4e.html"
+    "htmlFile": "es/8388-2ece1c5f16e1cdc4a374.html"
   },
   {
     "id": 8503,
@@ -23867,19 +23863,17 @@
     "id": 9415,
     "locale": "en",
     "sourceRevision": 39832,
-    "title": "The Secret Base of Eggman",
-    "description": "The following packages will be sold in the shop. ROPs During the collaboration:",
-    "automatic": true,
-    "htmlFile": "en/9415-41200e319918e02116db.html"
+    "title": "Dr. Eggman's Secret Base",
+    "description": "Archived guide to the one-character instance from the Sonic collaboration.",
+    "htmlFile": "en/9415-cce7090f1002494d60a6.html"
   },
   {
     "id": 9415,
     "locale": "es",
     "sourceRevision": 39832,
-    "title": "La base secreta de Eggman",
-    "description": "Los siguientes paquetes se vendrán en la tienda de ROPs Durante la colaboración:",
-    "automatic": true,
-    "htmlFile": "es/9415-1a8f847a7110e250beff.html"
+    "title": "La base secreta del Dr. Eggman",
+    "description": "Guía histórica de la instancia para un solo personaje de la colaboración con Sonic.",
+    "htmlFile": "es/9415-678d554968b013cd3f87.html"
   },
   {
     "id": 9426,
@@ -28869,8 +28863,7 @@
     "sourceRevision": 48925,
     "title": "Soul Ascetic",
     "description": "Soul Ascetics use talismans to support their allies and attack enemies.",
-    "automatic": true,
-    "htmlFile": "en/11069-b147aadcd50df5e91164.html"
+    "htmlFile": "en/11069-481602e7a6d9e4419532.html"
   },
   {
     "id": 11069,
@@ -28878,8 +28871,7 @@
     "sourceRevision": 48925,
     "title": "Asceta de Almas",
     "description": "Los Ascetas de Almas usan talismanes para apoyar a sus aliados y atacar a sus enemigos.",
-    "automatic": true,
-    "htmlFile": "es/11069-966076a29a4a7de23577.html"
+    "htmlFile": "es/11069-76604839e81924b7d108.html"
   },
   {
     "id": 11070,
@@ -28905,8 +28897,7 @@
     "sourceRevision": 48928,
     "title": "Night Watch",
     "description": "Night Watch specializes in precision shooting and attacks with firearms.",
-    "automatic": true,
-    "htmlFile": "en/11071-c5c7be64cad888efc98e.html"
+    "htmlFile": "en/11071-210afaaf45501b366c7f.html"
   },
   {
     "id": 11071,
@@ -28914,8 +28905,7 @@
     "sourceRevision": 48928,
     "title": "Guerrillero",
     "description": "La clase Guerrillero se especializa en el tiro de precisión y los ataques con armas de fuego.",
-    "automatic": true,
-    "htmlFile": "es/11071-8f64c26b6ecee0a5c621.html"
+    "htmlFile": "es/11071-a6382c4dfb7ffc099fb2.html"
   },
   {
     "id": 11072,
