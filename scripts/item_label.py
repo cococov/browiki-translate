@@ -50,6 +50,17 @@ NAME_VARIANTS = {
 }
 
 
+# The display names collide in iteminfo. Keep the client name and append the
+# variant identified by the item ID, its tooltip and the Portuguese label.
+VARIANT_SUFFIXES = {
+    ("13412", "lâmina gêmea azul"): (" (blue blade)", " (hoja azul)"),
+    ("13413", "lâmina gêmea vermelha"): (" (red blade)", " (hoja roja)"),
+    ("7357", "pedaço de crista"): (" [green variant]", ""),
+    ("7358", "pedaço de crista"): (" [orange variant]", ""),
+    ("7359", "pedaço de crista"): (" [purple variant]", ""),
+}
+
+
 # The LATAM iteminfo descriptions confirm these effects. The localized
 # display names omit the unit or use an ambiguous abbreviation. Only expand
 # complete source labels: a separate '+3%' cell must remain just a percentage.
@@ -178,7 +189,10 @@ def localized_item_label(node, source, current, locale, client=None, glossary=No
         attested.update(name_key(alias) for alias in row.get("ptAliases", []))
     effects = VERIFIED_EFFECTS.get((item, name_key(bare)))
     effect = effects[locale == "es"] if effects else None
-    if effect:
+    variant = VARIANT_SUFFIXES.get((item, name_key(bare)))
+    if variant:
+        label = canonical + variant[locale == "es"]
+    elif effect:
         label = f"{canonical} ({effect})"
     elif plural:
         label = plural

@@ -32,6 +32,14 @@ class ItemLabelTest(unittest.TestCase):
         self.assertEqual(self.label(501, "3 Poção Vermelha", "Pociones", "es", {"pt": "Poção Vermelha"}),
                          "3 × Poción Roja")
 
+    def test_duplicate_client_names_keep_the_variant_identified_by_id(self):
+        self.assertEqual(self.label(13412, "Lâmina Gêmea Azul", "Blue", "en"),
+                         "Twin Edge of Naght Sieger (blue blade)")
+        self.assertEqual(self.label(13413, "Lâmina Gêmea Vermelha", "Red", "es"),
+                         "Filo gemelo de Naght Sieger (hoja roja)")
+        self.assertEqual(self.label(7357, "Pedaço de Crista", "Green", "en"),
+                         "Crest Piece (Blue) [green variant]")
+
     def test_source_client_aliases_and_plurals(self):
         anchor = fromstring('<a href="https://www.divine-pride.net/database/item/400232/">(Visual) Homem de Neve</a>')
         glossary = SimpleNamespace(entities={"item:400232": {"names": {"pt": ["[Visual] Homem de Neve", "client-items"]}}})
