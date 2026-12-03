@@ -43,7 +43,7 @@ test("Episodes uses Gravity and links the localized socket update to Slot", () =
   const spanish = body(61, "es");
   assert.match(english, /<i>Gravity<\/i>, episodes released/u);
   assert.match(spanish, /<i>Gravity<\/i>, los episodios/u);
-  assert.match(spanish, /<a href="\/wiki\/72">items<\/a>/u);
+  assert.match(spanish, /<a href="\/wiki\/72">objetos<\/a>/u);
   assert.match(spanish, />Bazar<\/a> de Payon/u);
   assert.ok(english.includes('Renovation of <a href="/wiki/2619">Socket</a> Enchant'));
   assert.ok(spanish.includes('Renovación del sistema para agregar <a href="/wiki/2619">slots</a>'));
@@ -65,7 +65,7 @@ test("localized wiki blocks start with capitals and keep inline skill links inta
     assert.match(article, new RegExp(`<th colspan="6">${difficulty}\\s*</th>`, "u"));
     assert.ok(article.includes(` ${locale === "en" ? "the" : "el"} ${label.toLowerCase()} ${skillLink}`));
   }
-  assert.ok(body(2147, "es").includes('de la misión. Su objetivo'));
+  assert.ok(body(2147, "es").includes('son mortales. Si caes en uno, morirás.'));
   assert.ok(body(2147, "es").includes('>ayo_fild02</span>'));
   assert.match(body(87, "es"), /<th[^>]*>Recompensa/u);
 });
@@ -98,6 +98,7 @@ test("LATAM names are keyed to the same class, skill and instance across both re
     [1794, "Principiante", "Novice"],
     [10300, "Ejecutor", "Shadow Cross"],
     [849, "Golpe Fulminante", "Bash"],
+    [7538, "Meteoro de Gatera", "Catnip Meteor"],
     [11589, "Arena Nocturna de Geffen", "Geffen Night Arena"],
     [10116, "Lluvia de meteoros", "Rain of Meteor"],
     [10117, "Ruptura terrestre", "Ground Drive"],
@@ -130,7 +131,10 @@ test("meteor skill pages keep local names, the original IDs and the correct mete
     assert.ok(article.includes(`rowspan="5">${one}`));
     assert.ok(article.includes(`rowspan="5">${eight}`));
     assert.doesNotMatch(article, /RAIN OF METEOR|Meteorists|Meteorology|Meteoristas|Meteorología/);
-    for (const id of [428, 7538, 10432, 11311]) {
+    const storm = body(428, locale);
+    assert.match(storm, locale === "en" ? /<th>Meteors<\/th>/u : /<th>Meteoros<\/th>/u);
+    assert.match(storm, locale === "en" ? /Hits per meteor/u : /Golpes por meteoro/u);
+    for (const id of [7538, 10432, 11311]) {
       assert.ok(body(id, locale).includes(column));
       assert.doesNotMatch(body(id, locale), /Meteorists|Meteoristas/);
     }
@@ -140,13 +144,14 @@ test("meteor skill pages keep local names, the original IDs and the correct mete
 test("random options use distinct local defense labels and exact source values", () => {
   for (const [locale, equipment, magic] of [
     ["en", "Shadow equipment", "MDEF"],
-    ["es", "Equipo shadow", "DEFM"],
+    ["es", "Equipo sombrío", "DEFM"],
   ] as const) {
     const article = body(6987, locale);
     assert.ok(article.includes(equipment));
     assert.ok(article.includes("DEF +10~25."));
     assert.ok(article.includes(`>${magic} +1~3.</td>`));
-    assert.ok(article.includes("<code>Clava Rubi [2] [1 BA]</code>"));
+    const mace = locale === "en" ? "Crimson Mace [2] [1 RO]" : "Maza Rubí [2] [1 BA]";
+    assert.ok(article.includes(`<code>${mace}</code>`));
     assert.doesNotMatch(article, /The DeF|The Dark Equipment/);
   }
   assert.match(body(66, "es"), /DEFM de atributos/);
@@ -187,13 +192,15 @@ test("edited class prose is also used in the localized article description", () 
 });
 
 test("edited skill and instance prose preserves mechanics, commands and boss names", () => {
-  assert.match(body(394, "en"), /Fires 2 arrows in 1 attack\./);
+  assert.match(body(394, "en"), /Strike twice with a single bow attack\./);
   assert.match(body(394, "es"), /consume una sola flecha/);
   assert.match(body(977, "en"), />\/call<\/a>/);
   assert.match(body(977, "es"), />\/call<\/a>/);
   assert.match(body(8372, "es"), /Cuando los 2 dispositivos estén activos/);
-  assert.match(body(8372, "es"), /la primera opción siempre es roja y la segunda, azul/);
-  assert.match(body(8372, "en").replace(/<[^>]+>/g, ""), /Battle Mode \(fight Cutie\)/);
+  assert.match(body(8372, "es"), /La primera opción siempre es roja\. La segunda es azul\./);
+  assert.match(body(8372, "es"), /Amanecer = <span>Azul<\/span>/);
+  assert.match(body(8372, "es"), /Crepúsculo = <span>Rojo<\/span>/);
+  assert.match(body(8372, "en").replace(/<[^>]+>/g, ""), /Choose «Battle» to fight Cutie/);
 });
 
 test("combo, autocast and talent guides retain the terms and punctuation across inline markup", () => {
@@ -208,7 +215,7 @@ test("combo, autocast and talent guides retain the terms and punctuation across 
   assert.match(es, />Autoconjuración de efecto</);
   assert.equal(getTitle(getEntry(10275)!, "en"), "Talents");
   assert.doesNotMatch(body(10275, "en"), /T\.CR[IÍ]T/);
-  assert.match(body(10275, "es"), /10 de T\.CRIT/);
+  assert.match(body(10275, "es"), /10 de T\.CRÍT/);
   assert.match(body(88, "en"), /Talita<br>/);
 });
 

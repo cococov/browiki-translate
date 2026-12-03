@@ -99,13 +99,334 @@ def localize_links(document, mark_infoboxes=False, preserve_presentation=False):
                 element.drop_tree()
 
 
-def knight_monster_href(page, label, href):
+NOVICE_REWARD_PAGES = {2324, 2325, *range(4875, 4882)}
+FORGING_REVISIONS = {539: 46755, 541: 46757, 542: 46758, 543: 46756, 544: 46759, 545: 46754, 546: 46760}
+REVIEWED_DESTINATION_PAGES = FORGING_REVISIONS.keys() | {93, 119, 123, 124, 1998, 2127, 2133, 2247, 2293, 2300, 2326, 3021, 4874, 6358, 7549, 9902, 10102, 10506, 10512, 10517, 11068, 11069, 11070, 11071, 11072, 11073, 11898} | NOVICE_REWARD_PAGES
+
+
+def reviewed_article_href(page, label, href, revision=None):
+    if (page, revision, label, href) == (11068, 48923, "Mestres Taekwons", "/wiki/1792"):
+        return "/wiki/8556"
+    if (page, revision, label, href) == (11069, 48925, "Espiritualistas", "/wiki/1793"):
+        return "/wiki/8557"
+    if (page, revision, label, href) == (11070, 48929, "Aprendizes", "/wiki/1794"):
+        return "/wiki/1795"
+    if (page, revision, label, href) == (11071, 48928, "Justiceiros", "/wiki/1790"):
+        return "/wiki/6804"
+    if label == "Ninjas" and href == "/wiki/1791":
+        if (page, revision) == (11072, 52016):
+            return "/wiki/1796"
+        if (page, revision) == (11073, 49751):
+            return "/wiki/1797"
+    if (page == 93 and revision == 27814 and label == "Raydric Arqueiro"
+            and href == "http://www.divine-pride.net/database/monster/1176/"):
+        return "http://www.divine-pride.net/database/monster/1276/"
+    if (page == 11898 and revision == 51921 and label == "Geleira Congelada"
+            and href == "http://www.divine-pride.net/database/map/jor_back2/"):
+        return "http://www.divine-pride.net/database/map/jor_back3/"
+    if (page == 124 and revision == 48039 and label == "Labirinto da Floresta"
+            and href == "http://www.divine-pride.net/database/map/com_d02_i/"):
+        return "http://www.divine-pride.net/database/map/prt_mz03_i/"
+    if (page == 119 and revision == 42666 and label == "Geffenia - 4º andar"
+            and href == "http://www.divine-pride.net/database/map/gefenia03/"):
+        return "http://www.divine-pride.net/database/map/gefenia04/"
+    if (page == 123 and revision == 42647 and label == "Ventos Ancestrais"
+            and href == "http://www.divine-pride.net/database/map/gld2_gef/"):
+        return "http://www.divine-pride.net/database/map/gld2_pay/"
+    if (page == 10517 and revision == 46158 and label == "Flauta de Águia"
+            and href == "http://www.divine-pride.net/database/item/6124/"):
+        # Hawk Mastery requires the hawk whistle. The source links to the wolf flute.
+        return "http://www.divine-pride.net/database/item/1000311/"
+    if ((page, revision) in {(10506, 52025), (10512, 52026)} and label == "Dom Infernal"
+            and href == "http://www.divine-pride.net/database/item/312014/"):
+        # The bow skills name Evil Spell, but the link points to Good Spell.
+        return "http://www.divine-pride.net/database/item/312021/"
+    if page == 2247 and revision == 47706 and label in {"Relíquia Desconhecida", "Relíquias Desconhecidas"}:
+        if href == "http://www.divine-pride.net/database/item/6304/":
+            # Unknown Relics (6308) are turned in for Sapha Certifications (6304).
+            return "http://www.divine-pride.net/database/item/6308/"
+    if page == 2127 and revision == 21469:
+        # The warrior's two escort labels are correct; their monster links are swapped.
+        for name, wrong, right in (("Leão de Vinhas", 1989, 1991), ("Leão da Montanha", 1991, 1989)):
+            if label == name and href == f"http://www.divine-pride.net/database/monster/{wrong}/":
+                return f"http://www.divine-pride.net/database/monster/{right}/"
+    if (page == 2127 and revision == 21469 and label == "Cavaleiro da Tempestade"
+            and href == "http://www.divine-pride.net/database/monster/1252/"):
+        # The next row is Hatii (1252). This row names Stormy Knight (1251).
+        return "http://www.divine-pride.net/database/monster/1251/"
+    if (page in FORGING_REVISIONS and FORGING_REVISIONS[page] == revision
+            and label == "Fragmento Estelar" and href == "http://www.divine-pride.net/database/item/100/"):
+        # The same forging article identifies Star Crumb (1000) in its materials table.
+        return "http://www.divine-pride.net/database/item/1000/"
+    if (page == 7549 and label == "Manopla Sombria da Fauna"
+            and href == "http://www.divine-pride.net/database/item/24286/"):
+        # The Fauna gauntlet grants attack speed with Power of Life. Its Jungle counterpart affects other skills.
+        return "http://www.divine-pride.net/database/item/24287/"
+    if page == 4874 and revision == 44262:
+        # Spino's collection rows reuse the preceding Jellopy link. The archer's Poring uses an item URL.
+        if href == "http://www.divine-pride.net/database/item/909/" and label in ("Cenoura", "Felpa"):
+            item = 515 if label == "Cenoura" else 914
+            return f"http://www.divine-pride.net/database/item/{item}/"
+        if label == "Porings" and href == "http://www.divine-pride.net/database/item/1002/":
+            return "http://www.divine-pride.net/database/monster/1002/"
+    if (page == 4875 and label == "Familiar"
+            and href == "http://www.divine-pride.net/database/monster/1175/"):
+        # Luna's second hunt is for Familiars (1005). The source links to the first hunt, Tarou.
+        return "http://www.divine-pride.net/database/monster/1005/"
+    if page == 1998 and href == "http://www.divine-pride.net/database/item/7312/":
+        # The reward table identifies both potions. The quest step links both to Jubilee.
+        item = {"Poções Vermelhas": 501, "Poção Laranja": 502}.get(label)
+        if item:
+            return f"http://www.divine-pride.net/database/item/{item}/"
+    # The quest lists its Old Purple Box (617) in the reward table but links the same payment to 0000 in the steps.
+    if page == 2300 and label == "Velha Caixa Roxa" and href == "http://www.divine-pride.net/database/item/0000/":
+        return "http://www.divine-pride.net/database/item/617/"
+    # The fairy quest repeats the same reward names in its infobox. The steps
+    # link Splendide Coins to Witch Starsand and Slapping Herb to Weapon Polish.
+    if page == 2293:
+        if label == "Moedas Esplendor" and href == "http://www.divine-pride.net/database/item/1061/":
+            return "http://www.divine-pride.net/database/item/6081/"
+        if label == "Erva-Mate" and href == "http://www.divine-pride.net/database/item/12514/":
+            return "http://www.divine-pride.net/database/item/12814/"
+    # The third-round thug is GEFFEN_MAGE_3_2 (2552). The source reuses the
+    # pre-tournament thief link (2914, E_GEFFEN_MAGE_3_1) in this one round.
+    if page == 6358 and label == "Valentão de Geffen" and href == "http://www.divine-pride.net/database/monster/2914/":
+        return "http://www.divine-pride.net/database/monster/2552/"
     # The source links six different species to Dustiness in the Knight exam.
     species = {"Andres": 1095, "Pieres": 1160, "Deniros": 1105, "Argos": 1100,
                "Frilldoras": 1119, "Drainliares": 1111}
     if page == 2326 and href == "http://www.divine-pride.net/database/monster/1114/" and label in species:
         return f"http://www.divine-pride.net/database/monster/{species[label]}/"
+    # This headgear recipe also links the two weapons to Jellopy.
+    if page == 2133 and href == "http://www.divine-pride.net/database/item/909/":
+        if item := {"Machado Orc": 1304, "Espada Orc": 1124}.get(label):
+            return f"http://www.divine-pride.net/database/item/{item}/"
+    # Lukie's four Freezing Traps are item 1000100. The reward later in the
+    # guide genuinely uses Varmeal Tickets, whose URL this label shares.
+    if (page == 10102 and label == "Armadilhas Congeladoras"
+            and href == "http://www.divine-pride.net/database/item/1000103/"):
+        return "http://www.divine-pride.net/database/item/1000100/"
+    if page == 9902:
+        # Slider's ingredient is Fluorescent Liquid (7326); the weekly target is Teddy Bear (1622).
+        if label == "Líquido Fluorescente" and href == "http://www.divine-pride.net/database/item/7317/":
+            return "http://www.divine-pride.net/database/item/7326/"
+        if label == "Ursinhos" and href == "http://www.divine-pride.net/database/monster/1002/":
+            return "http://www.divine-pride.net/database/monster/1622/"
+    if page in NOVICE_REWARD_PAGES and href == "http://www.divine-pride.net/database/item/7059/":
+        # Four reward labels share the storage ticket's link in the source.
+        rewards = {"Poção de Aprendiz": 569, "Asa de Borboleta de Iniciante": 12324, "Vale-Teleporte": 7060}
+        if item := rewards.get(label):
+            return f"http://www.divine-pride.net/database/item/{item}/"
+    if (page == 3021 and label == "Beijo do Inverno"
+            and href == "http://www.divine-pride.net/database/skill/664"):
+        # NPC_WIDEFREEZE2 (763), as identified in the skill's own infobox.
+        return "http://www.divine-pride.net/database/skill/763"
     return href
+
+
+def clan_ingredient_icon(node):
+    # The wiki also reuses the Rusty Screw icon beside one different ingredient.
+    if node.tag != "img" or node.get("src") != "https://static.divine-pride.net/images/items/item/7317.png":
+        return None
+    following = node.getnext()
+    if following is not None and following.xpath('descendant-or-self::a[normalize-space()="Líquido Fluorescente"]'):
+        return "https://static.divine-pride.net/images/items/item/7326.png"
+    return None
+
+
+# Registered by page and exact Portuguese revision. Both links in the same
+# prerequisite row (icon and label) should lead to the skill the client lists.
+REVIEWED_PREREQUISITES = {
+    (8574, 50595): (8567, 8573, "6/62/Absorver_Esp%C3%ADrito.png", "e/e7/Uni%C3%A3o_Espiritual.png"),
+    (8575, 50592): (8567, 8573, "6/62/Absorver_Esp%C3%ADrito.png", "e/e7/Uni%C3%A3o_Espiritual.png"),
+    (9812, 46342): (601, 604, "1/18/Bio%C3%A9tica.png", "a/a6/Vaporizar.png"),
+}
+
+
+# The source and localized lists share the icon and URL. Check the skill label
+# too before replacing a prerequisite level in either document.
+REVIEWED_PREREQUISITE_LEVELS = {
+    (9115, 48544): (666, "Oratio.png", {"Oratio"}, 1, 5),
+    (11380, 51517): (11382, "Maestria_Celestial.png",
+                     {"Maestria Celestial", "Maestría Celestial", "Sky Mastery"}, 3, 5),
+}
+
+
+def update_skill_prerequisite(document, page, revision):
+    level_rule = REVIEWED_PREREQUISITE_LEVELS.get((page, revision))
+    if level_rule:
+        skill_page, icon, labels, old_level, new_level = level_rule
+        changed = False
+        links = document.xpath(".//li[.//a/img[contains(@src,$icon)]]/a[@href=$href]",
+                               icon="/" + icon, href=f"/wiki/{skill_page}")
+        for link in links:
+            if link.text in labels and (link.tail or "").strip() in {f"Nv. {old_level}", f"Lv. {old_level}"}:
+                link.tail = link.tail.replace(f". {old_level}", f". {new_level}")
+                changed = True
+        return changed
+    rule = REVIEWED_PREREQUISITES.get((page, revision))
+    if not rule:
+        return False
+    previous, corrected, old_icon, new_icon = rule
+    old_href = f"/wiki/{previous}"
+    selector = ".//li[a[@href=$url]][.//a/img[@src=$icon]]//a[@href=$url]"
+    anchors = document.xpath(selector, url=old_href, icon="https://media.browiki.org/" + old_icon)
+    for anchor in anchors:
+        anchor.set("href", f"/wiki/{corrected}")
+        for icon in anchor.xpath("./img[@src=$url]", url="https://media.browiki.org/" + old_icon):
+            icon.set("src", "https://media.browiki.org/" + new_icon)
+    return bool(anchors)
+
+
+# Coordinates from client Navi_Npc, keyed by the bROWiki page, revision and source marker.
+# 17898 is the ruler of Moscovia. 21585 is Rachel's Madogear Manager.
+REVIEWED_COORDINATES = {
+    # Server and Landscape Painting, LATAM Navi_Npc 27807 and 27812.
+    (11115, 49743): {
+        ("payon", "195", "119"): ("payon", "197", "119"),
+        ("payon_in01", "188", "93"): ("payon_in01", "189", "93"),
+    },
+    # QuestInfo 16029–16031 and Navi_Npc 23774, 23762 and 23743.
+    (8388, 40822): {
+        ("rebel_in", "70", "77"): ("rebel_in", "70", "78"),
+        ("rebel_in", "91", "66"): ("rebel_in", "91", "67"),
+        ("rebel_in", "88", "51"): ("rebel_in", "90", "51"),
+    },
+    # The quest log distinguishes the main quest (11796, 11810) from the daily (11812–11813).
+    (11897, 51923): {
+        ("icas_in", "162", "224", "Após o diálogo, volte a falar com Voglinde"): ("icas_in", "164", "228"),
+        ("icecastle", "59", "212", "Vá ao quarto de Friederike"): ("icecastle", "59", "213"),
+        ("icecastle", "59", "212", "Aceite ajudar Friederike"): ("icas_in", "32", "120"),
+        ("icecastle", "59", "212", "Retorne a Friederike"): ("icas_in", "32", "120"),
+    },
+    # Friedrich S. Heine and Spica Nerius, Navi_Npc 23617 and 23626.
+    (7230, 28609): {
+        ("prt_cas_q", "19", "84"): ("prt_cas_q", "21", "83"),
+        ("prt_cas_q", "18", "135"): ("prt_cas_q", "18", "136"),
+    },
+    # Kiddo, Uptight Librarian, and Maximilian Lugenburg, Navi_Npc 23343, 23344, 23335.
+    (7236, 27867): {
+        ("prontera", "270", "69"): ("prontera", "269", "69"),
+        ("prt_cas", "343", "68"): ("prt_cas", "343", "67"),
+        ("prt_cas_q", "90", "187"): ("prt_cas_q", "90", "186"),
+        ("prontera", "267", "69"): ("prontera", "269", "69"),
+    },
+    # Client mapInfo names floor three of the Abyss Lake dungeon abyss_03.
+    (10381, 49672): {("abyss03", "107", "114"): ("abyss_03", "107", "114")},
+    # Rune Devices, Ornate Statues and Ornate Decorative Sword, Navi_Npc 16869–16873.
+    (10217, 44236): {
+        ("tha_t03", "66", "74"): ("tha_t03", "67", "70"),
+        ("tha_t04", "199", "195"): ("tha_t04", "195", "195"),
+        ("tha_t05", "61", "182"): ("tha_t05", "62", "179"),
+        ("tha_t06", "225", "227"): ("tha_t06", "226", "230"),
+        ("tha_t06", "202", "182"): ("tha_t06", "204", "181"),
+    },
+    # The Port Malaya ammunition dealer is Navi_Npc 19263.
+    (147, 42655): {("ma_in01", "67", "13"): ("ma_in01", "67", "21")},
+    # Reckless Explorer / Exploradora Temeraria, client Navi_Npc 24858.
+    (9285, 38629): {("cmd_fild07", "54", "277"): ("cmd_fild07", "58", "278")},
+    # Royal Chef, Head Chef, Grilled Griffon, Dyu Rianne, Mark Ishar and Dishwasher.
+    (7232, 37393): {
+        ("prt_cas", "213", "176"): ("prt_cas", "213", "177"),
+        ("prt_cas", "308", "200"): ("prt_cas", "309", "200"),
+        ("prt_cas", "361", "124"): ("prt_cas", "358", "124"),
+        ("prt_cas", "110", "235"): ("prt_cas", "111", "235"),
+        ("prt_cas", "82", "267"): ("prt_cas", "82", "268"),
+        ("prt_cas", "302", "204"): ("prt_cas", "302", "205"),
+    },
+    (8371, 43648): {
+        ("pub_cat", "85", "105"): ("pub_cat", "86", "105"),  # Court Magician Nillem (24489)
+        ("ein_fild04", "281", "333"): ("ein_fild04", "281", "337"),  # Julian (23965)
+    },
+    (11114, 49732): {
+        ("payon", "215", "202"): ("payon", "213", "202"),  # Signpost (27837)
+        ("mjolnir_03", "283", "252"): ("mjolnir_03", "280", "252"),  # Eunha (27840)
+        ("veins", "236", "110"): ("veins", "238", "110"),  # Veil (27844)
+        ("einbech", "155", "243"): ("einbech", "156", "243"),  # Person in Need (27846)
+        ("morroc", "235", "73"): ("morocc", "237", "73"),  # M (27849)
+        # Marked sites from the in-game quest journal (17544).
+        ("moc_fild12", "230", "227"): ("moc_fild12", "232", "228"),
+        ("moc_fild12", "233", "61"): ("moc_fild12", "234", "59"),
+        ("moc_fild18", "127", "222"): ("moc_fild18", "125", "222"),
+        ("moc_fild18", "312", "191"): ("moc_fild18", "314", "192"),
+        ("moc_fild17", "218", "258"): ("moc_fild17", "219", "258"),
+    },
+    (148, 49187): {("dali02", "46", "96"): ("dali02", "45", "96")},  # Continental Guard (14559)
+    (11117, 49750): {("einbech", "236", "78"): ("einbech", "237", "79")},  # Elena, quest journal 16602–16604
+    (146, 38924): {
+        ("alberta", "246", "50"): ("alberta", "246", "51"),  # Moscovia Ambassador (17957)
+        ("moscovia", "209", "182"): ("moscovia", "208", "182"),  # Acorn Dealer (17861)
+    },
+    (7227, 49047): {("prt_cas_q", "12", "83"): ("prt_cas_q", "21", "83")},  # Friedrich S. Heine (23617)
+    (10101, 43690): {("ba_2whs02", "222", "257"): ("ba_2whs02", "239", "124")},  # Legs (24505)
+    (8935, 43644): {("sp_cor", "164", "56"): ("sp_cor", "163", "56")},  # Est (24029)
+    (10383, 49623): {
+        ("prt_church", "114", "122"): ("prt_church", "184", "101"),  # Priest Jergus (27217)
+        ("pay_dun00", "16", "30"): ("pay_dun00", "15", "31"),  # Book of Illusion Vol. 1 (27219)
+        ("orcsdun01", "93", "169"): ("orcsdun01", "91", "170"),  # Book of Illusion Vol. 2 (27220)
+    },
+    (11118, 49766): {
+        ("payon", "252", "197"): ("payon", "252", "297"),  # Carpentry Shop Employee (27864)
+        ("payon", "232", "158"): ("payon", "233", "159"),  # Pile of Food (27884)
+    },
+    (2202, 43891): {("mosk_in", "131", "192"): ("mosk_in", "131", "92")},
+    (132, 47468): {("rachel", "106", "13"): ("rachel", "106", "134")},
+    # 14208 is the Sapha who opens the Nightmare route.
+    (134, 42653): {("dic_dun01", "266", "113"): ("dic_dun01", "284", "102")},
+    (135, 32794): {
+        ("dic_fild01", "239", "198"): ("dic_fild01", "240", "198"),  # Jalapeno (14062)
+        ("dic_fild01", "232", "159"): ("dic_fild01", "228", "159"),  # Jahbong (14059)
+        ("dic_fild01", "246", "182", "Mancho"): ("dic_fild01", "251", "183"),  # 14063
+        ("dic_fild01", "246", "182", "Brare"): ("dic_fild01", "259", "172"),  # 14064
+    },
+    # Regional navigation markers for the quest actors Arorong, Knight of Armament, Rensiz and Nid.
+    (11853, 51950): {("jor_nest", "65", "259"): ("jor_nest", "66", "260")},
+    (10376, 49146): {("prontera", "277", "354"): ("prontera", "276", "355")},
+    (124, 48039): {
+        ("prt_cas", "166", "255"): ("prt_cas", "165", "255"),  # Commissary (23712)
+        ("prt_cas", "180", "276"): ("prt_cas", "180", "275"),  # Logistics Manager (23713)
+    },
+    (127, 52056): {("pub_cat", "85", "105"): ("pub_cat", "86", "105")},  # Court Magician Nillem (24489)
+    (116, 49188): {
+        ("alberta", "26", "228"): ("alberta", "26", "229"),  # Kafra Employee (18782)
+        ("alberta", "244", "118"): ("alberta", "247", "119"),  # Sailor (15731)
+    },
+    (118, 42688): {("comodo", "1206", "213"): ("comodo", "106", "213")},  # Tropical Fruit Merchant (18988)
+    (7233, 41637): {("prt_pri00", "51", "117"): ("prt_pri00", "51", "116")},  # Ellond Lawrence (23358)
+    (7304, 47337): {
+        ("prt_cas", "308", "200"): ("prt_cas", "309", "200"),  # Royal Head Chef (23683)
+        ("prt_cas", "302", "204"): ("prt_cas", "302", "205"),  # Dishwasher (23700)
+        ("prt_cas", "361", "124"): ("prt_cas", "358", "124"),  # Grilled Griffon (23701)
+    },
+    (8940, 49584): {("sp_rudus", "228", "350"): ("sp_rudus", "227", "351")},  # Suspicious Trace (24200)
+    (6531, 27840): {("verus03", "129", "22"): ("verus03", "129", "21")},  # Bard (22813)
+    (10378, 49593): {("s_atelier", "123", "59"): ("s_atelier", "122", "59")},  # Vicente (27250)
+    (10099, 43684): {
+        ("ba_maison", "71", "145"): ("ba_maison", "70", "145"),  # Tamarin (24523)
+        ("ba_lib", "157", "18"): ("ba_lib", "157", "19"),  # Library Manager Beta (24552)
+    },
+    (10108, 43711): {
+        ("ba_pw02", "41", "267"): ("ba_pw02", "42", "267"),
+        ("ba_maison", "170", "270"): ("ba_maison", "169", "270"),
+    },
+}
+
+
+def reviewed_coordinate(page, revision, marker, point):
+    corrections = REVIEWED_COORDINATES.get((page, revision), {})
+    if not corrections:
+        return point
+    row = next(marker.iterancestors("tr"), None)
+    if row is not None and len(row):
+        label = normalize(row[0].text_content())
+        if location := corrections.get((*point, label)):
+            return location
+    step = next(marker.iterancestors("li"), None)
+    if step is not None:
+        lead = normalize(step.text or "")
+        if location := corrections.get((*point, lead)):
+            return location
+    return corrections.get(point, point)
 
 
 def prepare(source, *, mark_infoboxes=False, preserve_presentation=False):
@@ -115,12 +436,24 @@ def prepare(source, *, mark_infoboxes=False, preserve_presentation=False):
     excluded = " or ".join(chrome.format(name) for name in ("mw-editsection", "navbox", "toc"))
     for element in document.xpath(f".//*[{excluded}]"):
         element.drop_tree()
+    if (source.get("id"), source.get("sourceRevision")) in REVIEWED_COORDINATES:
+        for marker in document.xpath('.//span[contains(concat(" ", normalize-space(@class), " "), " navi-copy ")]'):
+            point = tuple((child.text or "").strip() for child in marker)
+            location = reviewed_coordinate(source["id"], source["sourceRevision"], marker, point)
+            if location != point:
+                for part, value in zip(marker, location, strict=True):
+                    part.text = value
     localize_links(document, mark_infoboxes, preserve_presentation)
-    if source.get("id") == 2326:
+    update_skill_prerequisite(document, source.get("id"), source.get("sourceRevision"))
+    if source.get("id") in REVIEWED_DESTINATION_PAGES:
         for link in document.iter("a"):
             href = link.get("href")
             if href:
-                link.set("href", knight_monster_href(2326, link.text, href))
+                link.set("href", reviewed_article_href(source["id"], link.text, href, source.get("sourceRevision")))
+    if source.get("id") == 9902:
+        for image in document.iter("img"):
+            if url := clan_ingredient_icon(image):
+                image.set("src", url)
     return document
 
 

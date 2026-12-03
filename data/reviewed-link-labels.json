@@ -33,12 +33,6 @@
       "Polvo de hada"
     ]
   },
-  "/wiki/10800": {
-    "Azar": [
-      "Bad Luck",
-      "Mala suerte"
-    ]
-  },
   "/wiki/135": {
     "Diel": [
       "Diel",
@@ -77,8 +71,8 @@
   },
   "/wiki/8580": {
     "Penumbra": [
-      "New Moon Kick",
-      "Patada de Luna Nueva"
+      "New Moon mode",
+      "Luna nueva"
     ]
   },
   "/wiki/88": {
@@ -127,12 +121,6 @@
     "Pipocas": [
       "Popcorn",
       "Palomita de Maíz"
-    ]
-  },
-  "http://www.divine-pride.net/database/item/12387/": {
-    "Rubis Arco-Íris": [
-      "Rainbow Ruby",
-      "Rubí arcoíris"
     ]
   },
   "http://www.divine-pride.net/database/item/12718/": {
@@ -235,12 +223,6 @@
     "Pique": [
       "Solid Spear",
       "Lanza Solidificada"
-    ]
-  },
-  "http://www.divine-pride.net/database/item/535/": {
-    "Zé-Lanterna": [
-      "Pumpkin",
-      "Calabaza"
     ]
   },
   "http://www.divine-pride.net/database/item/550027/": {
@@ -541,6 +523,10 @@
     "Brutamontes": [
       "Brutamontes",
       "Brutamontes"
+    ],
+    "Gangsters": [
+      "Mobsters",
+      "Mobsters"
     ]
   },
   "http://www.divine-pride.net/database/monster/1612/": {
@@ -687,20 +673,20 @@
   },
   "http://www.divine-pride.net/database/monster/2562/": {
     "Atria": [
-      "Atria",
-      "Atria"
+      "Dy",
+      "Dy"
     ]
   },
   "http://www.divine-pride.net/database/monster/2565/": {
     "Alfonso": [
-      "Alfonso",
-      "Alfonso"
+      "Alphonse",
+      "Alphonse"
     ]
   },
   "http://www.divine-pride.net/database/monster/2566/": {
     "Alfonsos Jr.": [
-      "Alfonso Jr.",
-      "Alfonso Jr."
+      "Alphonse Junior",
+      "Alphonse Junior"
     ]
   },
   "http://www.divine-pride.net/database/monster/3028/": {
@@ -722,7 +708,7 @@
   "http://www.divine-pride.net/database/monster/3621/": {
     "Fofinho": [
       "Cutie",
-      "Fofinho"
+      "Bonitito"
     ]
   },
   "http://www.divine-pride.net/database/monster/3817/": {
@@ -769,8 +755,494 @@
   },
   "https://www.divine-pride.net/database/search?q=Sino+Prateado": {
     "Sino de Mordomo": [
-      "Butler's Bell",
-      "Campana de mayordomo"
+      "Edward's Silver Bell or Elise's Silver Bell",
+      "Campanita de Edward o Campanita de Elise"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/1093/": {
+    "Muco Pegajoso": [
+      "Empty Potion Bottle",
+      "Botella para pociones vacía"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/6857/": {
+    "Pedra Rídiga": [
+      "Hard Stone",
+      "Piedra Dura"
+    ]
+  },
+  "/wiki/2044": {
+    "Precisão": [
+      "Hit",
+      "Precisión"
+    ]
+  },
+  "/wiki/9030": {
+    "Precisão": [
+      "Precisão",
+      "Precisão"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/7135/": {
+    "Fogo Grego": [
+      "Bottle Grenade",
+      "Botella de granada"
+    ]
+  },
+  "http://www.divine-pride.net/database/monster/1674/": {
+    "Interruptores": [
+      "Monemus switches",
+      "interruptores Monemus"
+    ],
+    "interruptores": [
+      "Monemus switches",
+      "interruptores Monemus"
+    ]
+  },
+  "http://www.divine-pride.net/database/monster/1675/": {
+    "Guardas": [
+      "Red Venatu",
+      "Venatu Rojos"
+    ]
+  },
+  "http://www.divine-pride.net/database/monster/1669/": {
+    "Guardas": [
+      "Purple Dimik",
+      "Dimik Morados"
+    ],
+    "Seguranças": [
+      "Purple Dimik",
+      "Dimik Morados"
+    ]
+  },
+  "http://www.divine-pride.net/database/monster/1664/": {
+    "Canhões de Fótons": [
+      "Photon Cannons",
+      "Cañones de Fotones"
+    ]
+  },
+  "http://www.divine-pride.net/database/monster/2451/": {
+    "Bebê Suspeitos": [
+      "Strange babies",
+      "Bebés Extraños"
+    ]
+  },
+  "http://www.divine-pride.net/database/monster/2450/": {
+    "Porings Suspeitos": [
+      "Thief Porings",
+      "Porings Ladrones"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/964/": {
+    "Cascos de Carangueijo": [
+      "Crab Shells",
+      "Caparazones de cangrejo"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/4760/": {
+    "Pedra da Conjuração 1": [
+      "MATK +1",
+      "ATQM 1"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/6020/": {
+    "Pêlo": [
+      "Fur",
+      "Pieles"
+    ]
+  },
+  "http://www.divine-pride.net/database/monster/1251/": {
+    "Cavaleiro da Tempestade": [
+      "Stormy Knight",
+      "Caballero Tormentoso"
+    ]
+  },
+  "http://www.divine-pride.net/database/monster/1991/": {
+    "Leão de Vinhas": [
+      "Tendrilion",
+      "León Enredadera"
+    ]
+  },
+  "http://www.divine-pride.net/database/monster/1989/": {
+    "Leão da Montanha": [
+      "Hillslion",
+      "León de Montaña"
+    ]
+  },
+  "http://www.divine-pride.net/database/monster/1693/": {
+    "Plasma Amarelo": [
+      "Yellow Plasma",
+      "Plasma amarillo"
+    ]
+  },
+  "http://www.divine-pride.net/database/monster/1695/": {
+    "Plasma Verde": [
+      "Green Plasma",
+      "Plasma verde"
+    ]
+  },
+  "http://www.divine-pride.net/database/monster/1717/": {
+    "Ferus Verde": [
+      "Green Ferus",
+      "Ferus verde"
+    ]
+  },
+  "http://www.divine-pride.net/database/monster/1670/": {
+    "Dimik Verde": [
+      "Green Dimik",
+      "Dimik Verde"
+    ]
+  },
+  "http://www.divine-pride.net/database/monster/2047/": {
+    "Nagas": [
+      "Magic Monsters (Nagas)",
+      "Monstruos mágicos (Nagas)"
+    ]
+  },
+  "http://www.divine-pride.net/database/monster/2049/": {
+    "Golens de Bradium": [
+      "Magic Monsters (Bradium Golems)",
+      "Monstruos mágicos (Gólems de Bradium)"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/6308/": {
+    "Relíquia Desconhecida": [
+      "Unknown Relic",
+      "Reliquia desconocida"
+    ],
+    "Relíquias Desconhecidas": [
+      "Unknown Relics",
+      "Reliquias desconocidas"
+    ]
+  },
+  "http://www.divine-pride.net/database/map/treasure01/": {
+    "Navio Fantasma - 1º andar": [
+      "Alberta Sunken Ship Floor 1",
+      "Barco hundido de Alberta, piso 1"
+    ]
+  },
+  "http://www.divine-pride.net/database/map/treasure02/": {
+    "Navio Fantasma - 1º andar": [
+      "Alberta Sunken Ship Floor 2",
+      "Barco hundido de Alberta, piso 2"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/600013/": {
+    "Florete": [
+      "Fortified Claymore",
+      "Florete Fortificada"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/21063/": {
+    "Florete": [
+      "Solid Claymore",
+      "Florete Solidificado"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/640013/": {
+    "Báculo": [
+      "Fortified Staff",
+      "Báculo Fortificado"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/640031/": {
+    "Báculo": [
+      "Solid Staff",
+      "Báculo Solidificado"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/540013/": {
+    "Grimório": [
+      "Fortified Manual",
+      "Grimorio Fortificado"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/540041/": {
+    "Grimório": [
+      "Solid Manual",
+      "Grimorio Solidificado"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/550059/": {
+    "Cajado": [
+      "Fortified Wand",
+      "Cayado Fortificado"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/550054/": {
+    "Cajado": [
+      "Solid Wand",
+      "Cayado Solidificado"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/510053/": {
+    "Punhal": [
+      "Fortified Dagger",
+      "Puñal Fortificado"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/510050/": {
+    "Punhal": [
+      "Solid Dagger",
+      "Puñal Solidificado"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/510054/": {
+    "Gume": [
+      "Fortified Edge",
+      "Filo Fortificado"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/500044/": {
+    "Gume": [
+      "Solid Edge",
+      "Filo Solidificado"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/550057/": {
+    "Bastão": [
+      "Fortified Rod",
+      "Bastón Fortificado"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/550055/": {
+    "Bastão": [
+      "Solid Rod",
+      "Bastón Solidificado"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/610015/": {
+    "Katar": [
+      "Relapse Katar",
+      "Katar Decadente"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/610035/": {
+    "Katar": [
+      "Wicked Katar",
+      "Katar Malevolente"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/590015/": {
+    "Cruz": [
+      "Relapse Cross",
+      "Cruz Decadente"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/590036/": {
+    "Cruz": [
+      "Wicked Cross",
+      "Cruz Malevolente"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/510026/": {
+    "Adaga": [
+      "Relapse Dagger",
+      "Daga Decadente"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/510051/": {
+    "Adaga": [
+      "Wicked Dagger",
+      "Daga Malevolente"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/500018/": {
+    "Espada": [
+      "Relapse Blade",
+      "Espada Decadente"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/500045/": {
+    "Espada": [
+      "Wicked Blade",
+      "Espada Malevolente"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/620005/": {
+    "Machado": [
+      "Relapse Axe",
+      "Hacha Decadente"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/620016/": {
+    "Machado": [
+      "Wicked Axe",
+      "Hacha Malevolente"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/540043/": {
+    "Livro": [
+      "Relapse Book",
+      "Libro Decadente"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/540042/": {
+    "Livro": [
+      "Wicked Book",
+      "Libro Malevolente"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/550058/": {
+    "Planta": [
+      "Relapse Plant",
+      "Planta Decadente"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/550056/": {
+    "Planta": [
+      "Wicked Plant",
+      "Planta Malevolente"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/570012/": {
+    "Violino": [
+      "Scrap Lute",
+      "Laúd Descartado"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/570028/": {
+    "Violino": [
+      "Precision Lute",
+      "Laúd Reajustado"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/580012/": {
+    "Chicote": [
+      "Scrap Whip",
+      "Látigo Descartado"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/580028/": {
+    "Chicote": [
+      "Precision Whip",
+      "Látigo Reajustado"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/560011/": {
+    "Punho": [
+      "Scrap Fist",
+      "Puño Descartado"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/560030/": {
+    "Punho": [
+      "Precision Fist",
+      "Puño Reajustado"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/700021/": {
+    "Arco": [
+      "Scrap Bow",
+      "Arco Descartado"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/700050/": {
+    "Arco": [
+      "Precision Bow",
+      "Arco Reajustado"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/800010/": {
+    "Revólver": [
+      "Scrap Pistol",
+      "Revólver Descartado"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/800009/": {
+    "Revólver": [
+      "Precision Pistol",
+      "Revólver Reajustado"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/810006/": {
+    "Atirador": [
+      "Scrap Piercer",
+      "Perforador Descartado"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/810005/": {
+    "Atirador": [
+      "Precision Piercer",
+      "Perforador Reajustado"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/820005/": {
+    "Retalhador": [
+      "Scrap Shatter",
+      "Fragmentador Descartado"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/820004/": {
+    "Retalhador": [
+      "Precision Shatter",
+      "Fragmentador Reajustado"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/830009/": {
+    "Aspersor": [
+      "Scrap Splatter",
+      "Salpicador Descartado"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/830008/": {
+    "Aspersor": [
+      "Precision Splatter",
+      "Salpicador Reajustado"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/840005/": {
+    "Bombardeador": [
+      "Scrap Bomber",
+      "Bombardero Descartado"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/840004/": {
+    "Bombardeador": [
+      "Precision Bomber",
+      "Bombardero Reajustado"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/650020/": {
+    "Triturador": [
+      "Scrap Slasher",
+      "Triturador Descartado"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/650019/": {
+    "Triturador": [
+      "Precision Slasher",
+      "Triturador Reajustado"
+    ]
+  },
+  "http://www.divine-pride.net/database/map/moc_pryd05/": {
+    "Subsolo da Pirâmide - 1º andar": [
+      "Morroc Pyramid Underground Floor 1",
+      "Pirámide subterránea de Morroc, piso 1"
+    ]
+  },
+  "http://www.divine-pride.net/database/map/moc_pryd06/": {
+    "Subsolo da Pirâmide - 2º andar": [
+      "Morroc Pyramid Underground Floor 2",
+      "Pirámide subterránea de Morroc, piso 2"
+    ]
+  },
+  "http://www.divine-pride.net/database/map/moc_prydn1/": {
+    "Subsolo da Pirâmide - 1º andar": [
+      "Morroc Pyramid Underground Floor 1 - Nightmare",
+      "Pirámide subterránea de Morroc, piso 1: Pesadilla"
+    ]
+  },
+  "http://www.divine-pride.net/database/map/moc_prydn2/": {
+    "Subsolo da Pirâmide - 2º andar": [
+      "Morroc Pyramid Underground Floor 2 - Nightmare",
+      "Pirámide subterránea de Morroc, piso 2: Pesadilla"
+    ]
+  },
+  "http://www.divine-pride.net/database/map/gef_d01_i/": {
+    "Torre de Geffen": [
+      "Vampire Illusion (Page 250)",
+      "Ilusión vampírica"
     ]
   }
 }

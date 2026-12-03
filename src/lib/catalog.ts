@@ -2,8 +2,9 @@ import previousPaths from "../../data/previous-article-paths.json" with { type: 
 import snapshot from "../../data/catalog.json" with { type: "json" };
 import terminology from "../../data/terminology.json" with { type: "json" };
 import imported from "../../data/translations.json" with { type: "json" };
+import gameNames from "../../data/search-game-names.json" with { type: "json" };
 import { headingSlug } from "./heading-slug.ts";
-import { readingLocales, type Locale, type ReadingLocale } from "./locales.ts";
+import { readingLocales, type EditionKind, type Locale, type ReadingLocale } from "./locales.ts";
 import { references } from "./references.ts";
 
 export type Entry = { id: number; title: string; redirect?: boolean; target?: number; fragment?: string };
@@ -24,6 +25,8 @@ export const entries: readonly Entry[] = snapshot.pages;
 const byId = new Map(entries.map(entry => [entry.id, entry]));
 const skillTitles: Record<string, Record<ReadingLocale, string>> = terminology.skillTitles;
 const editions = imported as Translation[];
+const pageNames: Record<string, string[]> = gameNames.pages;
+const selectedTitles: Record<string, number[]> = gameNames.titles;
 const translations = new Map(editions.map(article => [`${article.id}:${article.locale}`, article]));
 // The original bROWiki editions were published in commit 9ac5cb45.
 const initialSourceImport = "2026-12-01T04:49:03.000Z";
@@ -70,6 +73,11 @@ export function entryPath(locale: Locale, entry: Entry, fragment = "") {
 export const getTranslation = (id: number, locale: ReadingLocale) => translations.get(`${id}:${locale}`);
 export const getReference = (id: number, locale: ReadingLocale) => references[id]?.[locale];
 
+export function editionKind(translation: Pick<Translation, "automatic"> | undefined, hasReference: boolean): EditionKind {
+  if (translation) return translation.automatic ? "automaticTranslation" : "reviewedTranslation";
+  return hasReference ? "summary" : "sourceOnly";
+}
+
 export function getPublishedArticles(locale: ReadingLocale) {
   return entries.filter(({ id }) => id !== home.id && (getTranslation(id, locale) || getReference(id, locale)));
 }
@@ -86,6 +94,10 @@ export function getTitle(entry: Entry, locale: Locale) {
   if (entry.target) entry = getDestination(entry).entry;
   const edition = getTranslation(entry.id, locale);
   if (edition && !edition.automatic) return edition.title;
+  const selected = selectedTitles[entry.id];
+  if (edition && selected?.[0] === edition.sourceRevision) {
+    return pageNames[entry.id][selected[locale === "en" ? 1 : 2]];
+  }
   return getReference(entry.id, locale)?.title ?? skillTitles[entry.id]?.[locale] ?? edition?.title ?? entry.title;
 }
 
@@ -104,7 +116,8 @@ for (const entry of [...entries].sort((a, b) => Number(Boolean(a.redirect)) - Nu
   const title = headingSlug(entry.redirect ? entry.title : getTitle(entry, "en"));
   const base = title || "wiki";
   // Reserve numeric paths for previously shared links.
-  const segment = !title || /^\d+$/.test(base) || bySegment.has(base) ? `${base}~${entry.id}` : base;
+  let segment = !title || /^\d+$/.test(base) || bySegment.has(base) ? `${base}~${entry.id}` : base;
+  while (bySegment.has(segment) && bySegment.get(segment) !== entry) segment += `~${entry.id}`;
   segments.set(entry.id, segment);
   bySegment.set(segment, entry);
 }
@@ -117,51 +130,71 @@ function normalize(value: string) {
   return value.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ").trim();
 }
 
+type SearchSection = { fragment: string; title: string; aliases: string[] };
+type SearchArticle = { entry: Entry; title: string; key: string; exact: string[]; terms: string; sections: SearchSection[] };
+type SearchResult = { entry: Entry; title: string; linkEntry: Entry; fragment?: string; section?: string };
+
+const sectionNames = gameNames.sections as unknown as Record<string, [string, string, string, string[]][]>;
+const aliasTargets = new Map<string, Map<number, Entry>>();
 const aliasTitles = new Map<number, string[]>();
-const aliasesByTitle = new Map<string, Entry>();
 for (const entry of entries) {
   if (!entry.target || entry.target === entry.id) continue;
   const { entry: destination } = getDestination(entry);
   if (destination.redirect) continue;
   const aliases = aliasTitles.get(destination.id) ?? [];
-  aliases.push(entry.title);
+  aliases.push(normalize(entry.title));
   aliasTitles.set(destination.id, aliases);
-  aliasesByTitle.set(normalize(entry.title), entry);
+  const key = normalize(entry.title);
+  const targets = aliasTargets.get(key) ?? new Map<number, Entry>();
+  targets.set(destination.id, entry);
+  aliasTargets.set(key, targets);
 }
 
 export const pageSize = 24;
 const indexedEntries = entries.filter(entry => entry.id !== home.id && !entry.target);
-const indexes = Object.fromEntries(readingLocales.map(locale => {
+function buildIndex(locale: ReadingLocale): SearchArticle[] {
   const collator = new Intl.Collator(locale, { numeric: true, sensitivity: "base" });
   const articles = indexedEntries.map(entry => {
     const title = getTitle(entry, locale);
     const key = normalize(title);
-    const terms = normalize([entry.title, getTitle(entry, "es"), getTitle(entry, "en"), ...(aliasTitles.get(entry.id) ?? [])].join(" "));
-    return { entry, title, key, terms };
+    const exact = [...new Set([entry.title, getTitle(entry, "es"), getTitle(entry, "en"),
+      ...(pageNames[entry.id] ?? [])].map(normalize))];
+    const sections = (sectionNames[entry.id] ?? []).map(([fragment, en, es, names]) => ({
+      fragment, title: locale === "es" ? es : en, aliases: [...new Set(names.map(normalize))],
+    }));
+    const terms = [...exact, ...(aliasTitles.get(entry.id) ?? []), ...sections.flatMap(section => section.aliases)].join(" ");
+    return { entry, title, key, exact, terms, sections };
   });
-  articles.sort((left, right) => collator.compare(left.title, right.title) || left.entry.id - right.entry.id);
-  return [locale, articles] as const;
-})) as Record<ReadingLocale, { entry: Entry; title: string; key: string; terms: string }[]>;
+  return articles.sort((left, right) => collator.compare(left.title, right.title) || left.entry.id - right.entry.id);
+}
+const indexes = { en: buildIndex("en"), es: buildIndex("es") };
 
 export function searchCatalog(locale: ReadingLocale, query: string, requestedPage: number) {
   const normalized = normalize(query);
   const tokens = normalized.split(" ").filter(Boolean);
-  const matches = tokens.length
-    ? indexes[locale].filter(item => tokens.every(token => item.terms.includes(token)))
-    : indexes[locale];
-
-  const alias = aliasesByTitle.get(normalized);
-  const aliasTarget = alias && getDestination(alias).entry.id;
-  const prioritize = (item: (typeof matches)[number]) => item.key === normalized || item.entry.id === aliasTarget
-    ? 0 : item.key.startsWith(normalized) ? 1 : 2;
-  if (tokens.length) matches.sort((left, right) => prioritize(left) - prioritize(right));
-
+  const matches: (SearchResult & { rank: number })[] = [];
+  const targets = aliasTargets.get(normalized);
+  for (const { entry, title, key, exact, terms, sections } of indexes[locale]) {
+    if (tokens.some(token => !terms.includes(token))) continue;
+    const alias = targets?.get(entry.id);
+    const byTitle = exact.includes(normalized);
+    const matchedSections = tokens.length ? sections.filter(section => section.aliases.includes(normalized)) : [];
+    if (!matchedSections.length || byTitle) {
+      const rank = key === normalized ? 0 : byTitle || alias ? 1 : key.startsWith(normalized) ? 2 : 3;
+      matches.push({ entry, title, rank, linkEntry: byTitle ? entry : alias ?? entry });
+    }
+    for (const section of matchedSections) {
+      const exactAlias = alias && getDestination(alias).fragment.replaceAll(" ", "_") === section.fragment;
+      const ambiguous = matchedSections.some(other => other !== section && normalize(other.title) === normalize(section.title));
+      const context = ambiguous ? `${section.title} (${section.fragment.replaceAll("_", " ")})` : section.title;
+      matches.push({ entry, title, rank: 1, linkEntry: exactAlias ? alias : entry,
+        fragment: section.fragment, section: context });
+    }
+  }
+  if (tokens.length) matches.sort((left, right) => left.rank - right.rank);
   const total = matches.length;
   const pageCount = Math.max(1, Math.ceil(total / pageSize));
   const page = Math.min(pageCount, Math.max(1, Number.isSafeInteger(requestedPage) ? requestedPage : 1));
   const start = (page - 1) * pageSize;
-  const results = matches.slice(start, start + pageSize).map(item => ({
-    ...item, linkEntry: alias && item.entry.id === aliasTarget ? alias : item.entry,
-  }));
-  return { results, total, pageCount, page, start };
+  return { results: matches.slice(start, start + pageSize), total, pageCount, page, start };
 }

@@ -1,7 +1,8 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { articleLanguages, articlePath, articleSegment, entries, entryPath, getEntry, getEntryBySegment, getPublishedArticles, getReference, getTitle, getTranslation, home, pageSize, searchCatalog, sourceUrl } from "../src/lib/catalog.ts";
-import { readingLocales } from "../src/lib/locales.ts";
+import names from "../data/search-game-names.json" with { type: "json" };
+import { articleLanguages, articlePath, articleSegment, editionKind, entries, entryPath, getEntry, getEntryBySegment, getPublishedArticles, getReference, getTitle, getTranslation, home, pageSize, searchCatalog, sourceUrl } from "../src/lib/catalog.ts";
+import { copy, readingLocales } from "../src/lib/locales.ts";
 
 test("page IDs are unique and the source is the LATAM wiki", () => {
   assert.equal(new Set(entries.map(entry => entry.id)).size, entries.length);
@@ -90,4 +91,115 @@ test("resolved equipment aliases lead to the relevant localized article section"
   assert.equal(entryPath("en", getEntry(7748)!), "/en/wiki/mortal-wound#Ferimento_Cr%C3%ADtico");
   assert.equal(entryPath("es", getEntry(10745)!), "/es/wiki/talents#Est%C3%A2mina");
   assert.equal(entryPath("en", getEntry(96)!, "Terceira_Edição"), "/en/wiki/war-of-emperium#Guerra_do_Emperium%3A_Terceira_Edi%C3%A7%C3%A3o");
+});
+
+test("exact names in any catalog language rank ahead of partial results", () => {
+  for (const locale of readingLocales) {
+    for (const query of ["Catnip Meteor", "CN Meteor", "Meteoro de Gatera", "Meteoros de Nepeta"]) {
+      assert.equal(searchCatalog(locale, query, 1).results[0]?.entry.id, 7538);
+    }
+    for (const query of ["Novice", "Principiante", "Aprendizes"]) {
+      assert.equal(searchCatalog(locale, query, 1).results[0]?.entry.id, 1794);
+    }
+    for (const query of ["Archer", "Arquero", "Arqueiros"]) {
+      assert.equal(searchCatalog(locale, query, 1).results[0]?.entry.id, 1757);
+    }
+  }
+});
+
+test("result counts and article labels describe the actual editions", () => {
+  assert.equal(copy.es.count("1–1", "1"), "1 entrada");
+  assert.equal(copy.en.count("1–1", "1"), "1 entry");
+  assert.equal(copy.es.count("0", "0"), "0 entradas");
+  assert.equal(copy.en.count("1–24", "25"), "1–24 of 25 entries");
+  assert.equal(editionKind({ automatic: true }, true), "automaticTranslation");
+  assert.equal(editionKind({}, true), "reviewedTranslation");
+  assert.equal(editionKind(undefined, true), "summary");
+  assert.equal(editionKind(undefined, false), "sourceOnly");
+});
+
+test("full trilingual client names, tooltip variants and skill codes find the same page", () => {
+  for (const locale of readingLocales) {
+    for (const query of ["Esplendor", "Base avanzada de los laphines, Splendide", "Laphine Advanced Base Splendide"]) {
+      assert.equal(searchCatalog(locale, query, 1).results[0]?.entry.id, 136);
+    }
+    for (const query of ["Rajada Congelante", "Congelación", "Frost Driver", "Frost Diver", "MG_FROSTDIVER"]) {
+      assert.equal(searchCatalog(locale, query, 1).results[0]?.entry.id, 876);
+    }
+    for (const query of ["Tamanho", "Tamaño", "Size"]) {
+      const match = searchCatalog(locale, query, 1).results.find(result => result.entry.id === 77);
+      assert.ok(match);
+      assert.ok(entryPath(locale, match.linkEntry, match.fragment).endsWith("#Tamanho"));
+    }
+  }
+});
+
+test("homonymous localized sections keep their separate destinations and distinguish the labels", () => {
+  const matches = searchCatalog("es", "Silencio", 1).results.filter(result => result.entry.id === 74);
+  assert.deepEqual(new Set(matches.map(result => result.fragment)), new Set(["Quietude", "Silêncio"]));
+  assert.equal(new Set(matches.map(result => result.section)).size, 2);
+});
+
+test("regional clan names and the party agency menu point to their pages and section", () => {
+  const clans = [
+    [9901, ["Sword Clan", "Clan de la Espada", "Clã Espada Escarlate"]],
+    [9902, ["Crossbow Clan", "Clan de la Ballesta", "Clã Balestra Esmeralda"]],
+    [9903, ["Arc Wand Clan", "Clan del Báculo", "Clã Cajado Celeste"]],
+    [9904, ["Golden Mace Clan", "Clan de la Maza Dorada", "Clã Maça Dourada"]],
+  ] as const;
+  for (const locale of readingLocales) {
+    for (const [id, names] of clans) {
+      for (const name of names) assert.equal(searchCatalog(locale, name, 1).results[0]?.entry.id, id);
+    }
+    for (const name of ["Adventurer Agency", "Agencia de trotamundos", "Agência de Aventura", "Billetera del aventurero"]) {
+      const match = searchCatalog(locale, name, 1).results[0];
+      assert.equal(match?.entry.id, 98);
+      assert.equal(match?.fragment, "Agência_de_Aventuras");
+    }
+  }
+});
+
+test("every indexed trilingual name returns its exact page or section among the leading matches", () => {
+  const expected = new Map<string, Set<string>>();
+  const pages: Record<string, string[]> = names.pages;
+  function add(name: string, destination: string) {
+    const key = name.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ").trim();
+    if (!key) return;
+    const matches = expected.get(key) ?? new Set<string>();
+    matches.add(destination);
+    expected.set(key, matches);
+  }
+  for (const entry of entries) {
+    if (entry.id === home.id || entry.redirect) continue;
+    for (const name of [entry.title, getTitle(entry, "en"), getTitle(entry, "es"), ...(pages[entry.id] ?? [])]) {
+      add(name, String(entry.id));
+    }
+  }
+  const sections = names.sections as unknown as Record<string, [string, string, string, string[]][]>;
+  for (const [id, rows] of Object.entries(sections)) {
+    for (const [fragment, , , aliases] of rows) {
+      for (const name of aliases) add(name, id + "#" + fragment);
+    }
+  }
+  for (const locale of readingLocales) {
+    for (const [query, destinations] of expected) {
+      const firstPage = searchCatalog(locale, query, 1).results.map(
+        result => String(result.entry.id) + (result.fragment ? "#" + result.fragment : ""),
+      );
+      assert.ok(destinations.has(firstPage[0]), `${locale} / ${query}: first match ${firstPage[0]}`);
+      for (const target of destinations) {
+        assert.ok(firstPage.includes(target), `${locale} / ${query}: missing exact match ${target}`);
+      }
+    }
+  }
+});
+
+test("player-facing names and regional variants find the tournament opponents table", () => {
+  for (const locale of readingLocales) {
+    for (const term of ["Kuro Akuma", "Wei", "Fei Kanabian", "Fei Canabian", "Fay Kanavion"]) {
+      const result = searchCatalog(locale, term, 1).results[0];
+      assert.equal(result?.entry.id, 6358);
+      assert.equal(result?.fragment, "Oponentes");
+    }
+  }
 });

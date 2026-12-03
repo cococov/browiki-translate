@@ -16,7 +16,14 @@ async function readEditions() {
   const files = [];
   for (const locale of locales) {
     const directory = join(input, locale);
-    for (const file of await readdir(directory)) {
+    let contents;
+    try {
+      contents = await readdir(directory);
+    } catch (error) {
+      if (error.code === "ENOENT") continue;
+      throw error;
+    }
+    for (const file of contents) {
       const page = /^([1-9]\d*)\.json$/.exec(file);
       if (page && (!selected.size || selected.has(Number(page[1])))) files.push(join(directory, file));
     }

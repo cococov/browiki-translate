@@ -7,10 +7,17 @@ from pathlib import Path
 
 from lxml import html
 
+from prose_grammar import player_instruction, repair_agreement
+from corpus_language import active_skill_type, class_table_label, structured_term
+from game_terms import Glossary
+from skill_columns import reviewed_skill_columns
+from skill_sp_costs import reviewed_cost_cells
+from item_label import item_count_separator, localized_item_label
 from semantic_terms import BONUS, ClientNames, coordinate, experience, localized_fragment, reward_amount
 from audit_translations import protected_attrs
 from review_latam_names import edition_fields, read
-from translate_articles import LANGUAGES, PROJECT, SKIP_TEXT, knight_monster_href, normalize, prepare, preserve_space
+from translate_articles import update_skill_prerequisite
+from translate_articles import LANGUAGES, PROJECT, REVIEWED_DESTINATION_PAGES, SKIP_TEXT, TERMINOLOGY, reviewed_article_href, normalize, prepare, preserve_space
 
 INLINE = {"a", "b", "strong", "em", "i", "span", "u", "small", "code", "font", "big"}
 PETS = re.compile(r"\bmascot(?:tes?|es?|ts?|s)?\b", re.I)
@@ -83,6 +90,27 @@ def repair_tail(source, target, node):
     return target
 
 
+def skill_description(body):
+    # The infobox has paragraphs for requirements. Only the article lead describes what the skill does.
+    lead = []
+    for el in body.iter("p", "h2"):
+        if el.tag == "h2":
+            break
+        if any(parent.tag in {"table", "li"} for parent in el.iterancestors()):
+            continue
+        paragraph = normalize(el.text_content())
+        if paragraph and any(char.isalpha() for char in paragraph):
+            lead.append(paragraph)
+    if not lead:
+        return None
+    result = lead[0]
+    for paragraph in lead[1:]:
+        if len(result) + len(paragraph) + 1 > 180:
+            break
+        result += " " + paragraph
+    return result if len(result) <= 180 else result[:177].rsplit(" ", 1)[0] + "…"
+
+
 def main():
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument("source", type=Path)
@@ -92,6 +120,21 @@ def main():
     client = ClientNames(args.client_manifest) if args.client_manifest else None
     with (PROJECT / "data/article-language.toml").open("rb") as stream:
         phrases = tomllib.load(stream)
+    glossary = Glossary()
+    with (PROJECT / "data/skill-sp-costs.toml").open("rb") as stream:
+        reviewed_sp = tomllib.load(stream)
+    with (PROJECT / "data/skill-regional-columns.toml").open("rb") as stream:
+        regional_columns = tomllib.load(stream)
+    for name in ("skill-prose.toml", "equipment-language.toml", "corpus-language.toml", "clan-language.toml",
+                 "priority-quest-language.toml", "instance-priority.toml", "city-language.toml", "context-missions.toml",
+                 "context-skills.toml", "context-guides.toml", "context-instructions.toml"):
+        file = PROJECT / "data" / name
+        if file.exists():
+            with file.open("rb") as stream:
+                for section, rules in tomllib.load(stream).items():
+                    phrases.setdefault(section, {}).update(rules)
+    catalog_path = PROJECT / "data/catalog-language.toml"
+    catalog = tomllib.loads(catalog_path.read_text()) if catalog_path.exists() else {}
     reviewed_links = read(PROJECT / "data/reviewed-link-labels.json")
     changed = 0
     for entry in read(PROJECT / "data/translations.json"):
@@ -101,18 +144,37 @@ def main():
         source = read(args.source / f"{page}.json")
         if source["sourceRevision"] != entry["sourceRevision"]:
             raise ValueError(f"Revision mismatch for {page}")
-        labels = phrases["shared"] | phrases.get(str(page), {})
+        page_labels = phrases.get(str(page), {})
+        if page in {9901, 9902, 9903, 9904}:
+            page_labels = phrases.get("clans", {}) | page_labels
+        is_skill = str(page) in TERMINOLOGY["skillTitles"] or glossary.by_page.get(page, "").startswith("skill:")
+        class_labels = phrases.get("class_equipment", {}) if glossary.by_page.get(page, "").startswith("class:") else {}
+        skill_labels = phrases.get("skills", {}) if is_skill else {}
+        map_labels = phrases["map_services"] if glossary.by_page.get(page, "").startswith("map:") else {}
+        labels = phrases["shared"] | map_labels | skill_labels | page_labels
         original = html.fromstring(html.tostring(prepare(source), encoding="unicode"))
+        column_cells = reviewed_skill_columns(original, regional_columns.get(str(page), []), source["sourceRevision"], locale)
+        cost_cells = {}
+        if str(page) in reviewed_sp:
+            rule = reviewed_sp[str(page)]
+            skill = glossary.entities[f"skill:{rule['skill']}"]
+            cost_cells = reviewed_cost_cells(original, rule, source["sourceRevision"], locale,
+                                             client.skill_sp_costs if client else None, skill.get("sourceCode"))
         body = (PROJECT / "data/article-bodies" / entry["htmlFile"]).read_text()
         translated = html.fromstring(body)
+        before_html = html.tostring(translated, encoding="unicode")
         before = [normalize(n.text_content()) for n in translated.iter("p")]
-        dirty = False
+        dirty = update_skill_prerequisite(translated, page, source["sourceRevision"])
         for old, new in zip(original.iter(), translated.iter(), strict=True):
-            if page == 2326 and new.tag == "a" and new.get("href"):
-                href = knight_monster_href(page, old.text, new.get("href"))
+            if page in REVIEWED_DESTINATION_PAGES and new.tag == "a" and new.get("href"):
+                href = reviewed_article_href(page, old.text, new.get("href"), source["sourceRevision"])
                 if href != new.get("href"):
                     new.set("href", href)
                     dirty = True
+            if (page == 9902 and old.tag == new.tag == "img"
+                    and old.get("src", "").endswith("/7326.png") and new.get("src", "").endswith("/7317.png")):
+                new.set("src", old.get("src"))
+                dirty = True
             if old.tag != new.tag or protected_attrs(old) != protected_attrs(new):
                 raise ValueError(f"Structure mismatch in {locale}/{page}")
             exp = experience(old, locale)
@@ -121,26 +183,68 @@ def main():
             for attr, src, current in edition_fields(old, new):
                 if not src or not current or not src.strip():
                     continue
-                if attr == "text" and old.tag in SKIP_TEXT and normalize(src) not in labels:
+                has_page_label = normalize(src) in page_labels
+                if has_page_label:
+                    target = correct(src, current, locale, page_labels)
+                elif attr == "text" and old.tag in SKIP_TEXT and normalize(src) not in labels:
                     target = localized_fragment(src, formula_text(src, current, locale), locale) if old.tag == "code" else current
                 else:
                     target = localized_fragment(src, correct(src, current, locale, labels), locale)
+                if (not has_page_label and attr in ("text", "tail") and old.tag not in SKIP_TEXT
+                        and (name := glossary.at_navigation(old, attr, src, locale))):
+                    target = name
+                elif not has_page_label:
+                    target = structured_term(page, old, attr, src, locale) or target
                 if attr == "tail" and old.tag in INLINE and normalize(src) not in labels:
                     target = repair_tail(src, target, new)
                 if exp and attr in ("text", "tail"):
                     target = exp[0 if attr == "text" else 1]
+                elif is_skill and attr == "text" and target.strip() in {"Activates", "Activa"} and (
+                        category := active_skill_type(old, src, locale)):
+                    target = category
+                elif class_labels and (label := class_table_label(old, attr, src, locale, class_labels)):
+                    target = label
                 elif attr == "text" and coordinate(old):
                     target = src
                 elif attr == "text" and old.tag in {"td", "th"} and not len(old) and normalize(src) == "Não":
                     target = preserve_space(src, "No")
                 elif attr == "text" and not len(old) and (pair := linked_labels.get(normalize(src))):
                     target = preserve_space(src, pair[LANGUAGES.index(locale)])
-                elif attr == "text" and client and (name := client.linked(old, src, locale)):
+                elif attr == "text" and not has_page_label and (name := glossary.infobox(page, old, src, locale)):
+                    target = name
+                elif attr == "text" and (name := localized_item_label(old, src, current, locale, client, glossary)):
+                    target = name
+                elif attr == "text" and not has_page_label and (name := glossary.linked(old, src, locale)):
+                    target = name
+                elif (attr in ("text", "tail") and old.tag not in SKIP_TEXT and normalize(src) not in labels
+                      and (name := glossary.on_page(page, src, locale))):
+                    target = name
+                elif attr == "text" and not has_page_label and client and (name := client.linked(old, src, locale)):
                     target = name
                 elif attr in ("text", "tail"):
                     anchor = old.getnext() if attr == "tail" else next(iter(old), None)
                     if anchor is not None and anchor.get("href") in {"/wiki/114", "/wiki/1831", "/wiki/3073", "/wiki/3074"}:
                         target = reward_amount(src, locale) or target
+                if page == 73 and source["sourceRevision"] == 19413 and old.tag == "code" and src == "Replay":
+                    target = src
+                if attr == "text" and (separator := item_count_separator(page, old, src)):
+                    target = preserve_space(src, separator + target.strip().removeprefix(separator))
+                if page == 2341 and attr == "text" and old.tag == "td" and old.getprevious() is None:
+                    clue = old.getnext()
+                    if clue is not None and (answer := phrases["rune_answers"].get(normalize(clue.text_content()))):
+                        target = preserve_space(src, answer)
+                container = old.getparent() if attr == "tail" else old
+                if container is not None and attr != "alt":
+                    code = container if container.tag == "code" else next(container.iterancestors("code"), None)
+                    if code is not None and re.fullmatch(r"[a-zA-Z0-9]+_[a-zA-Z0-9_@-]+", code.text_content().strip()):
+                        target = src
+                if (locale == "es" and attr == "text" and old.tag in {"p", "li", "td"}
+                        and not any(a.tag in {"blockquote", "q", "code", "pre"} for a in old.iterancestors())):
+                    target = player_instruction(src, target)
+                if attr == "text" and old in column_cells:
+                    target = preserve_space(src, column_cells[old])
+                if attr == "text" and old in cost_cells:
+                    target = preserve_space(src, cost_cells[old])
                 if current == target:
                     continue
                 dirty = True
@@ -148,7 +252,9 @@ def main():
                     new.set(attr, target)
                 else:
                     setattr(new, attr, target)
-        title = correct(source["title"], entry["title"], locale, labels)
+        if locale == "es":
+            dirty |= repair_agreement(translated)
+        title = glossary.title(page, locale) or correct(source["title"], entry["title"], locale, labels)
         description = correct("", entry["description"], locale, {})
         for previous, node in zip(before, translated.iter("p"), strict=True):
             if previous and (previous == entry["description"] or
@@ -156,9 +262,39 @@ def main():
                 paragraph = normalize(node.text_content())
                 description = paragraph if len(paragraph) <= 180 else paragraph[:177].rsplit(" ", 1)[0] + "…"
                 break
-        if dirty or title != entry["title"] or description != entry["description"]:
+        if is_skill and (lead := skill_description(translated)):
+            description = lead
+        metadata = catalog.get(str(page), {})
+        if metadata.get("revision") == source["sourceRevision"] and metadata.get("source") == source["title"]:
+            if "title" in metadata:
+                title = metadata["title"][LANGUAGES.index(locale)]
+            if "description" in metadata:
+                description = metadata["description"][LANGUAGES.index(locale)]
+            if metadata.get("regionalOverview"):
+                index = LANGUAGES.index(locale)
+                wrapper, = translated
+                overview = html.Element("p")
+                overview.text = metadata["regionalOverview"][index]
+                reference = html.Element("p")
+                guide = html.Element("a", href=metadata["regionalGuide"])
+                guide.text = metadata["regionalGuideLabel"][index]
+                reference.append(guide)
+                archive = html.Element("details")
+                summary_node = html.Element("summary")
+                summary_node.text = metadata["archiveLabel"][index]
+                archive.append(summary_node)
+                wrapper.insert(0, overview)
+                wrapper.insert(1, reference)
+                for node in list(wrapper)[2:]:
+                    archive.append(node)
+                wrapper.append(archive)
+                dirty = True
+        if summary := phrases.get("descriptions", {}).get(str(page)):
+            description = summary[LANGUAGES.index(locale)]
+        after_html = html.tostring(translated, encoding="unicode") if dirty else before_html
+        if after_html != before_html or title != entry["title"] or description != entry["description"]:
             edition = {k: v for k, v in entry.items() if k != "htmlFile"}
-            edition.update(title=title, description=description, html=html.tostring(translated, encoding="unicode"))
+            edition.update(title=title, description=description, html=after_html)
             directory = args.output / locale
             directory.mkdir(parents=True, exist_ok=True)
             (directory / f"{page}.json").write_text(json.dumps(edition, ensure_ascii=False) + "\n")

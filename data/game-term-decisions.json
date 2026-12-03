@@ -1,0 +1,5667 @@
+{
+  "sources": {
+    "client": {
+      "status": "verified",
+      "version": "client",
+      "location": "LATAM iteminfo_new, Navi_Mob, Navi_Npc, mapInfo, OngoingQuestInfoList_True, pcjobnamegender or SkillInfoList by ID and language. Navigation, map and quest input hashes are recorded under navigation."
+    },
+    "tooltip": {
+      "status": "verified",
+      "version": "client",
+      "location": "LATAM SkillDescript, first heading by skill ID and language"
+    },
+    "client-items": {
+      "status": "verified",
+      "version": "clientItems",
+      "location": "LATAM iteminfo_new by ID and language (ragassets /raw/items[_{lang}].json)"
+    },
+    "gravity-stats": {
+      "status": "verified",
+      "url": "https://ro.gnjoyamericas.com/{lang}/intro/class/novice/novice"
+    },
+    "browiki": {
+      "status": "source",
+      "url": "https://browiki.org/index.php?oldid={revision}"
+    },
+    "editorial": {
+      "status": "provisional",
+      "location": "Wiki editorial name. Client confirmation pending."
+    },
+    "gravity-fenrir": {
+      "status": "verified",
+      "url": "https://ro.gnjoyamericas.com/{lang}/news/notice/98"
+    },
+    "gravity-393": {
+      "status": "verified",
+      "url": "https://ro.gnjoyamericas.com/{lang}/news/notice/393"
+    },
+    "database-monster": {
+      "status": "community",
+      "url": "https://ragnaplace.com/{lang}/laro-{lang}/mob/{id}"
+    },
+    "provisional": {
+      "status": "provisional",
+      "location": "Untranslated Portuguese source label. See witnesses for the cited bROWiki pages and revisions."
+    },
+    "gravity-cookie-kafra": {
+      "status": "verified",
+      "url": "https://ro.gnjoyamericas.com/{lang}/news/notice/374"
+    },
+    "gravity-expanded-classes": {
+      "status": "verified",
+      "url": "https://ro.gnjoyamericas.com/{lang}/news/notice/368"
+    },
+    "gravity-explorers": {
+      "status": "verified",
+      "url": "https://ro.gnjoyamericas.com/{lang}/news/notice/435"
+    },
+    "gravity-instances-16": {
+      "status": "verified",
+      "url": "https://ro.gnjoyamericas.com/{lang}/news/update/16"
+    },
+    "client-dialogue": {
+      "status": "verified",
+      "version": "navigation",
+      "location": "LATAM indexed dialogue in data/i18n/sc. dialogueFile names the archive member. dialogueKey (or the clan entity key) identifies the translated row; monster entries pair this row with the game code for the linked ID."
+    },
+    "client-interface": {
+      "status": "verified",
+      "version": "navigation",
+      "file": "data/msgstringtable_ml.csv",
+      "location": "LATAM data.grf multilingual interface messages, keyed by MSI identifier. Names come from the window title; clientAliases identify variants from the error message and menu icon."
+    },
+    "client-quest-log": {
+      "status": "verified",
+      "version": "navigation",
+      "file": "System/spanish/OngoingQuestInfoList_True.lub",
+      "location": "Spanish quest journal, identified by quest ID and field."
+    },
+    "client-skill-description": {
+      "status": "verified",
+      "version": "client",
+      "location": "LATAM SkillDescript, status effect named in the description of the specified skill ID."
+    },
+    "client-quest-3137": {
+      "status": "verified",
+      "version": "navigation",
+      "location": "System/{english,spanish}/OngoingQuestInfoList_True.lub, quest 3137.Title. Quest 3136.Description independently names the same instance boss."
+    },
+    "client-status-icon": {
+      "status": "verified",
+      "version": "client",
+      "location": "LATAM stateicon/efstids.lub and stateiconinfo_{enus,eses,ptbr}.lub. The first visible description line names the status icon. Hashes are recorded under navigation."
+    },
+    "gravity-308": {
+      "status": "verified",
+      "url": "https://ro.gnjoyamericas.com/{lang}/news/notice/308"
+    },
+    "client-quest-12499": {
+      "status": "verified",
+      "version": "navigation",
+      "location": "LATAM OngoingQuestInfoList_True, Title by language, quest 12499."
+    },
+    "client-quest-12500": {
+      "status": "verified",
+      "version": "navigation",
+      "location": "LATAM OngoingQuestInfoList_True, Title by language, quest 12500."
+    }
+  },
+  "maps": {
+    "amatsu": 140,
+    "brasilis": 142,
+    "xmas": 150,
+    "malaya": 147,
+    "louyang": 145,
+    "alberta": 116,
+    "aldebaran": 117,
+    "comodo": 118,
+    "geffen": 119,
+    "izlude": 121,
+    "morocc": 122,
+    "payon": 123,
+    "prontera": 124,
+    "umbala": 125,
+    "einbech": 126,
+    "einbroch": 127,
+    "hugel": 128,
+    "yuno": 129,
+    "lighthalzen": 130,
+    "nameless_i": 131,
+    "rachel": 132,
+    "veins": 133,
+    "manuk": 134,
+    "dicastes01": 135,
+    "splendide": 136,
+    "mora": 138,
+    "eclage": 139,
+    "ayothaya": 141,
+    "dewata": 143,
+    "gonryun": 144,
+    "moscovia": 146,
+    "dali": 148,
+    "jawaii": 149,
+    "malangdo": 151,
+    "harboro1": 9134,
+    "glast_01": 9684,
+    "niflheim": 10340,
+    "wolfvill": 10963,
+    "lasagna": 7470,
+    "jupe_core": 2174,
+    "hu_fild05": 2176,
+    "kh_school": 2177,
+    "cmd_fild07": 153,
+    "paramk": 9133
+  },
+  "npcs": [
+    "17898",
+    "20209",
+    "21585",
+    "25371",
+    13568,
+    14396,
+    19028,
+    21589,
+    19367,
+    22392,
+    23743,
+    23762,
+    23774,
+    27807,
+    27809,
+    27810,
+    27811,
+    27812
+  ],
+  "entities": {
+    "skill:751": {
+      "page": 8214,
+      "code": "NPC_ALL_STAT_DOWN",
+      "names": {
+        "pt": [
+          "Perda Total",
+          "browiki"
+        ],
+        "es": [
+          "Reducción de atributos",
+          "editorial"
+        ],
+        "en": [
+          "All Stats Down",
+          "editorial"
+        ]
+      }
+    },
+    "skill:338": {
+      "page": 7781,
+      "code": "NPC_DARKCROSS",
+      "names": {
+        "pt": [
+          "Crux Malignum",
+          "browiki"
+        ],
+        "es": [
+          "Cruz sombría",
+          "editorial"
+        ],
+        "en": [
+          "Dark Cross",
+          "editorial"
+        ]
+      }
+    },
+    "skill:175": {
+      "page": 6749,
+      "code": "NPC_SUICIDE",
+      "names": {
+        "pt": [
+          "Suicídio",
+          "browiki"
+        ],
+        "es": [
+          "Suicidio",
+          "editorial"
+        ],
+        "en": [
+          "Suicide",
+          "editorial"
+        ]
+      }
+    },
+    "monster:2564": {
+      "names": {
+        "pt": [
+          "Fenris Fenrir",
+          "gravity-fenrir"
+        ],
+        "es": [
+          "Fenrir",
+          "gravity-fenrir"
+        ],
+        "en": [
+          "Fenrir",
+          "gravity-fenrir"
+        ]
+      },
+      "section": [
+        6358,
+        "Oponentes"
+      ]
+    },
+    "guide:58": {
+      "page": 58,
+      "names": {
+        "pt": [
+          "Ragnarök Online",
+          "browiki"
+        ],
+        "en": [
+          "Ragnarök Online",
+          "https://ro.gnjoyamericas.com/en"
+        ],
+        "es": [
+          "Ragnarök Online",
+          "https://ro.gnjoyamericas.com/es"
+        ]
+      }
+    },
+    "monster:3039": {
+      "names": {
+        "en": [
+          "Morroc Fire Vassal",
+          "database-monster"
+        ],
+        "es": [
+          "Vasallo de Fuego de Morocc",
+          "database-monster"
+        ],
+        "pt": [
+          "Lamento da Inveja",
+          "database-monster"
+        ]
+      }
+    },
+    "monster:3040": {
+      "names": {
+        "en": [
+          "Morroc Twisted Vassal",
+          "database-monster"
+        ],
+        "es": [
+          "Vasallo Retorcido de Morocc",
+          "database-monster"
+        ],
+        "pt": [
+          "Lamento da Gula",
+          "database-monster"
+        ]
+      }
+    },
+    "monster:3041": {
+      "names": {
+        "en": [
+          "Morroc Cold Vassal",
+          "database-monster"
+        ],
+        "es": [
+          "Vasallo Frío de Morocc",
+          "database-monster"
+        ],
+        "pt": [
+          "Lamento da Ira",
+          "database-monster"
+        ]
+      }
+    },
+    "monster:7581": {
+      "names": {
+        "en": [
+          "Eliminating Risks",
+          "database-monster"
+        ],
+        "es": [
+          "Eliminación de riesgos",
+          "database-monster"
+        ],
+        "pt": [
+          "Eliminando os Riscos",
+          "database-monster"
+        ]
+      }
+    },
+    "guide:2318": {
+      "page": 2318,
+      "names": {
+        "pt": [
+          "Novas habilidades: Espadachins e evoluções",
+          "browiki"
+        ],
+        "es": [
+          "Habilidades de misión de la rama de Espadachín",
+          "editorial"
+        ],
+        "en": [
+          "Swordman Branch Quest Skills",
+          "editorial"
+        ]
+      }
+    },
+    "guide:2320": {
+      "page": 2320,
+      "names": {
+        "pt": [
+          "Novas habilidades: Arqueiros e evoluções",
+          "browiki"
+        ],
+        "es": [
+          "Habilidades de misión de la rama de Arquero",
+          "editorial"
+        ],
+        "en": [
+          "Archer Branch Quest Skills",
+          "editorial"
+        ]
+      }
+    },
+    "guide:2321": {
+      "page": 2321,
+      "names": {
+        "pt": [
+          "Novas habilidades: Mercadores e evoluções",
+          "browiki"
+        ],
+        "es": [
+          "Habilidades de misión de la rama de Comerciante",
+          "editorial"
+        ],
+        "en": [
+          "Merchant Branch Quest Skills",
+          "editorial"
+        ]
+      }
+    },
+    "guide:2322": {
+      "page": 2322,
+      "names": {
+        "pt": [
+          "Novas habilidades: Gatunos e evoluções",
+          "browiki"
+        ],
+        "es": [
+          "Habilidades de misión de la rama de Ladrón",
+          "editorial"
+        ],
+        "en": [
+          "Thief Branch Quest Skills",
+          "editorial"
+        ]
+      }
+    },
+    "guide:2323": {
+      "page": 2323,
+      "names": {
+        "pt": [
+          "Novas habilidades: Noviços e evoluções",
+          "browiki"
+        ],
+        "es": [
+          "Habilidades de misión de la rama de Acólito",
+          "editorial"
+        ],
+        "en": [
+          "Acolyte Branch Quest Skills",
+          "editorial"
+        ]
+      }
+    },
+    "guide:2356": {
+      "page": 2356,
+      "names": {
+        "pt": [
+          "Novas habilidades: Magos e evoluções",
+          "browiki"
+        ],
+        "es": [
+          "Habilidades de misión de la rama de Mago",
+          "editorial"
+        ],
+        "en": [
+          "Mage Branch Quest Skills",
+          "editorial"
+        ]
+      }
+    },
+    "npc:geffen_in/82/62": {
+      "names": {
+        "pt": [
+          "Homem de Aparência Ameaçadora",
+          "gravity-393"
+        ],
+        "es": [
+          "Hombre de Aspecto Amenazante",
+          "gravity-393"
+        ],
+        "en": [
+          "Menacing-Looking Man",
+          "gravity-393"
+        ]
+      },
+      "at": [
+        "geffen_in",
+        82,
+        62
+      ],
+      "ptAliases": [
+        "Homem Carrancudo"
+      ]
+    },
+    "class:4190": {
+      "names": {
+        "pt": [
+          "Superaprendiz Ex.",
+          "client"
+        ],
+        "en": [
+          "Super Novice EX",
+          "client"
+        ],
+        "es": [
+          "Superprincipiante Ex.",
+          "client"
+        ]
+      },
+      "sourcePage": 1795,
+      "gameId": 4190
+    },
+    "npc:20173": {
+      "ptAliases": [
+        "Kyulnari"
+      ],
+      "names": {
+        "pt": [
+          "[Gyeolnari]",
+          "client"
+        ],
+        "en": [
+          "Gyeolnari",
+          "client"
+        ],
+        "es": [
+          "Gyeolnari",
+          "client"
+        ]
+      },
+      "at": [
+        "moc_ruins",
+        118,
+        99
+      ]
+    },
+    "instance:arena_noturna": {
+      "names": {
+        "pt": [
+          "Arena Noturna de Geffen",
+          "gravity-393"
+        ],
+        "en": [
+          "Geffen Night Arena",
+          "gravity-393"
+        ],
+        "es": [
+          "Arena Nocturna de Geffen",
+          "gravity-393"
+        ]
+      }
+    },
+    "npc:moc_para01-41-21": {
+      "at": [
+        "moc_para01",
+        41,
+        21
+      ],
+      "sourcePage": 58,
+      "names": {
+        "pt": [
+          "Kafra dos Biscoitos",
+          "gravity-cookie-kafra"
+        ],
+        "en": [
+          "Cookie Kafra",
+          "gravity-cookie-kafra"
+        ],
+        "es": [
+          "Kafra de Galleta",
+          "gravity-cookie-kafra"
+        ]
+      }
+    },
+    "class:JT_SHIRANUI": {
+      "page": 11073,
+      "gameId": 4305,
+      "names": {
+        "pt": [
+          "Shiranui",
+          "gravity-expanded-classes"
+        ],
+        "en": [
+          "Shiranui",
+          "gravity-expanded-classes"
+        ],
+        "es": [
+          "Shiranui",
+          "gravity-expanded-classes"
+        ]
+      }
+    },
+    "guide:10055": {
+      "page": 10055,
+      "names": {
+        "pt": [
+          "Liga dos Desbravadores",
+          "browiki"
+        ],
+        "en": [
+          "League of Explorers",
+          "gravity-explorers"
+        ],
+        "es": [
+          "Liga de los Exploradores",
+          "gravity-explorers"
+        ]
+      }
+    },
+    "class:wiki-11075": {
+      "page": 11075,
+      "names": {
+        "pt": [
+          "Druidas",
+          "browiki"
+        ],
+        "en": [
+          "Druids",
+          "editorial"
+        ],
+        "es": [
+          "Druidas",
+          "provisional"
+        ]
+      },
+      "witnesses": {
+        "Druidas": [
+          [
+            11075,
+            48611
+          ]
+        ]
+      }
+    },
+    "class:wiki-11076": {
+      "page": 11076,
+      "names": {
+        "pt": [
+          "Karnos",
+          "browiki"
+        ],
+        "en": [
+          "Karnos",
+          "provisional"
+        ],
+        "es": [
+          "Karnos",
+          "provisional"
+        ]
+      },
+      "witnesses": {
+        "Karnos": [
+          [
+            11076,
+            48621
+          ]
+        ]
+      }
+    },
+    "class:wiki-11077": {
+      "page": 11077,
+      "names": {
+        "pt": [
+          "Alitea",
+          "browiki"
+        ],
+        "en": [
+          "Alitea",
+          "provisional"
+        ],
+        "es": [
+          "Alitea",
+          "provisional"
+        ]
+      },
+      "witnesses": {
+        "Alitea": [
+          [
+            11077,
+            50602
+          ]
+        ]
+      }
+    },
+    "instance:8108": {
+      "names": {
+        "en": [
+          "Airplane Invasion",
+          "gravity-instances-16"
+        ],
+        "es": [
+          "Invasión al Aeroplano",
+          "gravity-instances-16"
+        ],
+        "pt": [
+          "Invasão ao Aeroplano",
+          "gravity-instances-16"
+        ]
+      }
+    },
+    "instance:queda_aeroplano": {
+      "names": {
+        "en": [
+          "Airplane Crash",
+          "gravity-instances-16"
+        ],
+        "es": [
+          "Caída del Aeronave",
+          "gravity-instances-16"
+        ],
+        "pt": [
+          "Queda do Aeroplano",
+          "gravity-instances-16"
+        ]
+      }
+    },
+    "instance:salao_ymir": {
+      "names": {
+        "en": [
+          "Ritual Chamber",
+          "client"
+        ],
+        "es": [
+          "Salón de Ymir",
+          "client"
+        ],
+        "pt": [
+          "Salão de Ymir",
+          "client"
+        ]
+      },
+      "regionalAliases": {
+        "en": [
+          [
+            "Room of Consciousness",
+            "client-quest-log"
+          ],
+          [
+            "Ymir Hall",
+            "editorial"
+          ]
+        ]
+      }
+    },
+    "instance:torneio_magia": {
+      "names": {
+        "en": [
+          "Geffen Magic Tournament",
+          "gravity-instances-16"
+        ],
+        "es": [
+          "Torneo de Magia de Geffen",
+          "gravity-instances-16"
+        ],
+        "pt": [
+          "Torneio de Magia de Geffen",
+          "gravity-instances-16"
+        ]
+      }
+    },
+    "guide:9153": {
+      "page": 9153,
+      "names": {
+        "pt": [
+          "Festival do Macarrão",
+          "gravity-expanded-classes"
+        ],
+        "en": [
+          "Noodle Festival",
+          "gravity-expanded-classes"
+        ],
+        "es": [
+          "Festival de Fideos",
+          "gravity-expanded-classes"
+        ]
+      }
+    },
+    "monster:2165": {
+      "ptAliases": [
+        "Rainha Scaraba Dourada"
+      ]
+    },
+    "monster:20648": {
+      "ptAliases": [
+        "Árvore de Pitaya"
+      ]
+    },
+    "monster:20601": {
+      "ptAliases": [
+        "Joialiant"
+      ]
+    },
+    "monster:20618": {
+      "ptAliases": [
+        "Detale Esqueleto"
+      ]
+    },
+    "monster:2022": {
+      "code": "S_NYDHOG",
+      "sourcePage": 2239,
+      "names": {
+        "pt": [
+          "Sombra de Nidhogg",
+          "browiki"
+        ],
+        "es": [
+          "Sombra de Nidhogg",
+          "client-quest-3137"
+        ],
+        "en": [
+          "Nidhoggur's Shadow",
+          "client-quest-3137"
+        ]
+      },
+      "journal": {
+        "quest": 3137,
+        "field": "Title"
+      },
+      "clientAliases": {
+        "en": [
+          [
+            "Shadow of Nidhogg",
+            "client-dialogue"
+          ]
+        ]
+      },
+      "dialogueKey": "HQMYDA",
+      "dialogueFile": "data/i18n/sc/c4bd7c0425fcc73dfa225636b4f6cbfecbad7eb80350f70fe7efb97520b6912c.csv"
+    },
+    "class:JT_NOVICE_H": {
+      "gameId": 4001,
+      "sourcePage": 2146,
+      "dialogueKey": "/Z6jAQ",
+      "names": {
+        "pt": [
+          "Aprendiz T.",
+          "client"
+        ],
+        "en": [
+          "High Novice",
+          "client"
+        ],
+        "es": [
+          "Principiante T.",
+          "client"
+        ]
+      }
+    },
+    "monster:3384": {
+      "names": {
+        "pt": [
+          "Poring Espacial",
+          "client-dialogue"
+        ],
+        "es": [
+          "Poring Infinito",
+          "client-dialogue"
+        ],
+        "en": [
+          "Infinite Poring",
+          "client-dialogue"
+        ]
+      },
+      "code": "MIN_PORING",
+      "sourcePage": 9285,
+      "dialogueKey": "eo8B",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv",
+      "ptAliases": [
+        "Poring"
+      ]
+    },
+    "monster:3385": {
+      "names": {
+        "pt": [
+          "Lunatico Espacial",
+          "client-dialogue"
+        ],
+        "es": [
+          "Lunático Infinito",
+          "client-dialogue"
+        ],
+        "en": [
+          "Infinite Lunatic",
+          "client-dialogue"
+        ]
+      },
+      "code": "MIN_LUNATIC",
+      "sourcePage": 9285,
+      "dialogueKey": "e48B",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv",
+      "ptAliases": [
+        "Lunático"
+      ]
+    },
+    "monster:3386": {
+      "names": {
+        "pt": [
+          "Fabre Espacial",
+          "client-dialogue"
+        ],
+        "es": [
+          "Fabre Infinito",
+          "client-dialogue"
+        ],
+        "en": [
+          "Infinite Fabre",
+          "client-dialogue"
+        ]
+      },
+      "code": "MIN_FABRE",
+      "sourcePage": 9285,
+      "dialogueKey": "fI8B",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv",
+      "ptAliases": [
+        "Fabre"
+      ]
+    },
+    "monster:3387": {
+      "names": {
+        "pt": [
+          "Picky Espacial",
+          "client-dialogue"
+        ],
+        "es": [
+          "Picky Infinito",
+          "client-dialogue"
+        ],
+        "en": [
+          "Infinite Picky",
+          "client-dialogue"
+        ]
+      },
+      "code": "MIN_PICKY",
+      "sourcePage": 9285,
+      "dialogueKey": "fY8B",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv",
+      "ptAliases": [
+        "Picky"
+      ]
+    },
+    "monster:3388": {
+      "names": {
+        "pt": [
+          "Condor Espacial",
+          "client-dialogue"
+        ],
+        "es": [
+          "Cóndor Infinito",
+          "client-dialogue"
+        ],
+        "en": [
+          "Infinite Condor",
+          "client-dialogue"
+        ]
+      },
+      "code": "MIN_CONDOR",
+      "sourcePage": 9285,
+      "dialogueKey": "fo8B",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv",
+      "ptAliases": [
+        "Condor"
+      ]
+    },
+    "monster:3389": {
+      "names": {
+        "pt": [
+          "Salgueiro Espacial",
+          "client-dialogue"
+        ],
+        "es": [
+          "Sauce Infinito",
+          "client-dialogue"
+        ],
+        "en": [
+          "Infinite Willow",
+          "client-dialogue"
+        ]
+      },
+      "code": "MIN_WILOW",
+      "sourcePage": 9285,
+      "dialogueKey": "f48B",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv",
+      "ptAliases": [
+        "Salgueiro"
+      ]
+    },
+    "monster:3390": {
+      "names": {
+        "pt": [
+          "Esporo Espacial",
+          "client-dialogue"
+        ],
+        "es": [
+          "Espora infinita",
+          "client-dialogue"
+        ],
+        "en": [
+          "Infinite Spore",
+          "client-dialogue"
+        ]
+      },
+      "code": "MIN_SPORE",
+      "sourcePage": 9285,
+      "dialogueKey": "gI8B",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv",
+      "ptAliases": [
+        "Esporo"
+      ]
+    },
+    "monster:3391": {
+      "names": {
+        "pt": [
+          "Poporing Espacial",
+          "client-dialogue"
+        ],
+        "es": [
+          "Poporing Infinito",
+          "client-dialogue"
+        ],
+        "en": [
+          "Infinite Poporing",
+          "client-dialogue"
+        ]
+      },
+      "code": "MIN_POPORING",
+      "sourcePage": 9285,
+      "dialogueKey": "gY8B",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv",
+      "ptAliases": [
+        "Poporing"
+      ]
+    },
+    "monster:3392": {
+      "names": {
+        "pt": [
+          "Fumacento Espacial",
+          "client-dialogue"
+        ],
+        "es": [
+          "Smokie Infinito",
+          "client-dialogue"
+        ],
+        "en": [
+          "Infinite Smokie",
+          "client-dialogue"
+        ]
+      },
+      "code": "MIN_SMOKIE",
+      "sourcePage": 9285,
+      "dialogueKey": "go8B",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv",
+      "ptAliases": [
+        "Fumacento"
+      ]
+    },
+    "monster:3393": {
+      "names": {
+        "pt": [
+          "Dokebi Espacial",
+          "client-dialogue"
+        ],
+        "es": [
+          "Dokebi Infinito",
+          "client-dialogue"
+        ],
+        "en": [
+          "Infinite Dokebi",
+          "client-dialogue"
+        ]
+      },
+      "code": "MIN_DOKEBI",
+      "sourcePage": 9285,
+      "dialogueKey": "g48B",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv",
+      "ptAliases": [
+        "Dokebi"
+      ]
+    },
+    "monster:3394": {
+      "names": {
+        "pt": [
+          "Pé-Grande Espacial",
+          "client-dialogue"
+        ],
+        "es": [
+          "Pie Grande Infinito",
+          "client-dialogue"
+        ],
+        "en": [
+          "Infinite Bigfoot",
+          "client-dialogue"
+        ]
+      },
+      "code": "MIN_BIGFOOT",
+      "sourcePage": 9285,
+      "dialogueKey": "hI8B",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv",
+      "ptAliases": [
+        "Pé-Grande"
+      ]
+    },
+    "monster:3395": {
+      "names": {
+        "pt": [
+          "Rabo de Verme Espacial",
+          "client-dialogue"
+        ],
+        "es": [
+          "Colagusano Infinito",
+          "client-dialogue"
+        ],
+        "en": [
+          "Infinite Wormtail",
+          "client-dialogue"
+        ]
+      },
+      "code": "MIN_WORM_TAIL",
+      "sourcePage": 9285,
+      "dialogueKey": "hY8B",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv",
+      "ptAliases": [
+        "Verme"
+      ]
+    },
+    "monster:3396": {
+      "names": {
+        "pt": [
+          "Lobo Espacial",
+          "client-dialogue"
+        ],
+        "es": [
+          "Lobo Infinito",
+          "client-dialogue"
+        ],
+        "en": [
+          "Infinite Wolf",
+          "client-dialogue"
+        ]
+      },
+      "code": "MIN_WOLF",
+      "sourcePage": 9285,
+      "dialogueKey": "ho8B",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv"
+    },
+    "monster:3397": {
+      "names": {
+        "pt": [
+          "Jiboia Espacial",
+          "client-dialogue"
+        ],
+        "es": [
+          "Serpiente infinita",
+          "client-dialogue"
+        ],
+        "en": [
+          "Infinite Snake",
+          "client-dialogue"
+        ]
+      },
+      "code": "MIN_SNAKE",
+      "sourcePage": 9285,
+      "dialogueKey": "h48B",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv",
+      "ptAliases": [
+        "Jiboia"
+      ]
+    },
+    "monster:3398": {
+      "names": {
+        "pt": [
+          "Anaconda Espacial",
+          "client-dialogue"
+        ],
+        "es": [
+          "Anacondaq Infinito",
+          "client-dialogue"
+        ],
+        "en": [
+          "Infinite Anacondaq",
+          "client-dialogue"
+        ]
+      },
+      "code": "MIN_ANACONDAQ",
+      "sourcePage": 9285,
+      "dialogueKey": "iI8B",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv",
+      "ptAliases": [
+        "Anaconda"
+      ]
+    },
+    "monster:3399": {
+      "names": {
+        "pt": [
+          "Marin Espacial",
+          "client-dialogue"
+        ],
+        "es": [
+          "Marin Infinito",
+          "client-dialogue"
+        ],
+        "en": [
+          "Infinite Marin",
+          "client-dialogue"
+        ]
+      },
+      "code": "MIN_MARIN",
+      "sourcePage": 9285,
+      "dialogueKey": "iY8B",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv",
+      "ptAliases": [
+        "Marin"
+      ]
+    },
+    "monster:3400": {
+      "names": {
+        "pt": [
+          "Muka Espacial",
+          "client-dialogue"
+        ],
+        "es": [
+          "Muka Infinito",
+          "client-dialogue"
+        ],
+        "en": [
+          "Infinite Muka",
+          "client-dialogue"
+        ]
+      },
+      "code": "MIN_MUKA",
+      "sourcePage": 9285,
+      "dialogueKey": "io8B",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv",
+      "ptAliases": [
+        "Muka"
+      ]
+    },
+    "monster:3401": {
+      "names": {
+        "pt": [
+          "PecoPeco Espacial",
+          "client-dialogue"
+        ],
+        "es": [
+          "Peco Peco Infinito",
+          "client-dialogue"
+        ],
+        "en": [
+          "Infinite Peco Peco",
+          "client-dialogue"
+        ]
+      },
+      "code": "MIN_PECOPECO",
+      "sourcePage": 9285,
+      "dialogueKey": "i48B",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv",
+      "ptAliases": [
+        "PecoPeco"
+      ]
+    },
+    "monster:3402": {
+      "names": {
+        "pt": [
+          "Deniro Espacial",
+          "client-dialogue"
+        ],
+        "es": [
+          "Deniro Infinito",
+          "client-dialogue"
+        ],
+        "en": [
+          "Infinite Deniro",
+          "client-dialogue"
+        ]
+      },
+      "code": "MIN_DENIRO",
+      "sourcePage": 9285,
+      "dialogueKey": "jI8B",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv",
+      "ptAliases": [
+        "Deniro"
+      ]
+    },
+    "monster:3403": {
+      "names": {
+        "pt": [
+          "Pierre Espacial",
+          "client-dialogue"
+        ],
+        "es": [
+          "Piere Infinito",
+          "client-dialogue"
+        ],
+        "en": [
+          "Infinite Piere",
+          "client-dialogue"
+        ]
+      },
+      "code": "MIN_PIERE",
+      "sourcePage": 9285,
+      "dialogueKey": "jY8B",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv",
+      "ptAliases": [
+        "Piere"
+      ]
+    },
+    "monster:3404": {
+      "names": {
+        "pt": [
+          "Andre Espacial",
+          "client-dialogue"
+        ],
+        "es": [
+          "André Infinito",
+          "client-dialogue"
+        ],
+        "en": [
+          "Infinite Andre",
+          "client-dialogue"
+        ]
+      },
+      "code": "MIN_ANDRE",
+      "sourcePage": 9285,
+      "dialogueKey": "jo8B",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv",
+      "ptAliases": [
+        "Andre"
+      ]
+    },
+    "monster:3405": {
+      "names": {
+        "pt": [
+          "Golem Espacial",
+          "client-dialogue"
+        ],
+        "es": [
+          "Gólem Infinito",
+          "client-dialogue"
+        ],
+        "en": [
+          "Infinite Golem",
+          "client-dialogue"
+        ]
+      },
+      "code": "MIN_GOLEM",
+      "sourcePage": 9285,
+      "dialogueKey": "j48B",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv",
+      "ptAliases": [
+        "Golem"
+      ]
+    },
+    "monster:3406": {
+      "names": {
+        "pt": [
+          "Escorpiao Espacial",
+          "client-dialogue"
+        ],
+        "es": [
+          "Escorpión Infinito",
+          "client-dialogue"
+        ],
+        "en": [
+          "Infinite Scorpion",
+          "client-dialogue"
+        ]
+      },
+      "code": "MIN_SCORPION",
+      "sourcePage": 9285,
+      "dialogueKey": "kI8B",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv",
+      "ptAliases": [
+        "Escorpião"
+      ]
+    },
+    "monster:3407": {
+      "names": {
+        "pt": [
+          "Chon Chon Espacial",
+          "client-dialogue"
+        ],
+        "es": [
+          "Chonchon Infinito",
+          "client-dialogue"
+        ],
+        "en": [
+          "Infinite Chonchon",
+          "client-dialogue"
+        ]
+      },
+      "code": "MIN_CHONCHON",
+      "sourcePage": 9285,
+      "dialogueKey": "kY8B",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv",
+      "ptAliases": [
+        "ChonChon"
+      ]
+    },
+    "monster:3408": {
+      "names": {
+        "pt": [
+          "Metaller Espacial",
+          "client-dialogue"
+        ],
+        "es": [
+          "Metalero Infinito",
+          "client-dialogue"
+        ],
+        "en": [
+          "Infinite Metaller",
+          "client-dialogue"
+        ]
+      },
+      "code": "MIN_METALLER",
+      "sourcePage": 9285,
+      "dialogueKey": "ko8B",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv",
+      "ptAliases": [
+        "Metaller"
+      ]
+    },
+    "monster:3409": {
+      "names": {
+        "pt": [
+          "Arenoso Espacial",
+          "client-dialogue"
+        ],
+        "es": [
+          "Hombre de Arena Infinito",
+          "client-dialogue"
+        ],
+        "en": [
+          "Infinite Sandman",
+          "client-dialogue"
+        ]
+      },
+      "code": "MIN_SAND_MAN",
+      "sourcePage": 9285,
+      "dialogueKey": "k48B",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv",
+      "ptAliases": [
+        "Arenoso"
+      ]
+    },
+    "monster:3410": {
+      "names": {
+        "pt": [
+          "Raggler Espacial",
+          "client-dialogue"
+        ],
+        "es": [
+          "Raggler Infinito",
+          "client-dialogue"
+        ],
+        "en": [
+          "Infinite Raggler",
+          "client-dialogue"
+        ]
+      },
+      "code": "MIN_RAGGLER",
+      "sourcePage": 9285,
+      "dialogueKey": "lI8B",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv",
+      "ptAliases": [
+        "Raggler"
+      ]
+    },
+    "monster:3411": {
+      "names": {
+        "pt": [
+          "Lavadeira Espacial",
+          "client-dialogue"
+        ],
+        "es": [
+          "Cola de dragón infinita",
+          "client-dialogue"
+        ],
+        "en": [
+          "Infinite Dragon Tail",
+          "client-dialogue"
+        ]
+      },
+      "code": "MIN_DRAGON_TAIL",
+      "sourcePage": 9285,
+      "dialogueKey": "lY8B",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv",
+      "ptAliases": [
+        "Lavadeira"
+      ]
+    },
+    "monster:3412": {
+      "names": {
+        "pt": [
+          "Grove Espacial",
+          "client-dialogue"
+        ],
+        "es": [
+          "Arboleda infinita",
+          "client-dialogue"
+        ],
+        "en": [
+          "Infinite Grove",
+          "client-dialogue"
+        ]
+      },
+      "code": "MIN_GREEN_IGUANA",
+      "sourcePage": 9285,
+      "dialogueKey": "lo8B",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv",
+      "ptAliases": [
+        "Grove"
+      ]
+    },
+    "monster:3413": {
+      "names": {
+        "pt": [
+          "Lontra Espacial",
+          "client-dialogue"
+        ],
+        "es": [
+          "Nutria Marina infinita",
+          "client-dialogue"
+        ],
+        "en": [
+          "Infinite Sea Otter",
+          "client-dialogue"
+        ]
+      },
+      "code": "MIN_SEE_OTTER",
+      "sourcePage": 9285,
+      "dialogueKey": "l48B",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv",
+      "ptAliases": [
+        "Lontra"
+      ]
+    },
+    "monster:3414": {
+      "names": {
+        "pt": [
+          "Pingu Espacial",
+          "client-dialogue"
+        ],
+        "es": [
+          "Galápago Infinito",
+          "client-dialogue"
+        ],
+        "en": [
+          "Infinite Galapago",
+          "client-dialogue"
+        ]
+      },
+      "code": "MIN_GALAPAGO",
+      "sourcePage": 9285,
+      "dialogueKey": "mI8B",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv",
+      "ptAliases": [
+        "Pingu"
+      ]
+    },
+    "monster:3415": {
+      "names": {
+        "pt": [
+          "Foca Espacial",
+          "client-dialogue"
+        ],
+        "es": [
+          "Foca infinita",
+          "client-dialogue"
+        ],
+        "en": [
+          "Infinite Seal",
+          "client-dialogue"
+        ]
+      },
+      "code": "MIN_FUR_SEAL",
+      "sourcePage": 9285,
+      "dialogueKey": "mY8B",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv",
+      "ptAliases": [
+        "Foca"
+      ]
+    },
+    "monster:3416": {
+      "names": {
+        "pt": [
+          "Crocodilo Espacial",
+          "client-dialogue"
+        ],
+        "es": [
+          "Caimán Infinito",
+          "client-dialogue"
+        ],
+        "en": [
+          "Infinite Alligator",
+          "client-dialogue"
+        ]
+      },
+      "code": "MIN_ALLIGATOR",
+      "sourcePage": 9285,
+      "dialogueKey": "mo8B",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv",
+      "ptAliases": [
+        "Crocodilo"
+      ]
+    },
+    "monster:3417": {
+      "names": {
+        "pt": [
+          "Megalodon Espacial",
+          "client-dialogue"
+        ],
+        "es": [
+          "Megalodón Infinito",
+          "client-dialogue"
+        ],
+        "en": [
+          "Infinite Megalodon",
+          "client-dialogue"
+        ]
+      },
+      "code": "MIN_MEGALODON",
+      "sourcePage": 9285,
+      "dialogueKey": "m48B",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv",
+      "ptAliases": [
+        "Megalodon"
+      ]
+    },
+    "monster:3418": {
+      "names": {
+        "pt": [
+          "Trilobita Espacial",
+          "client-dialogue"
+        ],
+        "es": [
+          "Trilobita infinita",
+          "client-dialogue"
+        ],
+        "en": [
+          "Infinite Tri Joint",
+          "client-dialogue"
+        ]
+      },
+      "code": "MIN_TRI_JOINT",
+      "sourcePage": 9285,
+      "dialogueKey": "nI8B",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv",
+      "ptAliases": [
+        "Trilobita"
+      ]
+    },
+    "monster:3419": {
+      "names": {
+        "pt": [
+          "Megalith Espacial",
+          "client-dialogue"
+        ],
+        "es": [
+          "Megalito Infinito",
+          "client-dialogue"
+        ],
+        "en": [
+          "Infinite Megalith",
+          "client-dialogue"
+        ]
+      },
+      "code": "MIN_MEGALITH",
+      "sourcePage": 9285,
+      "dialogueKey": "nY8B",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv",
+      "ptAliases": [
+        "Megalith"
+      ]
+    },
+    "monster:3420": {
+      "names": {
+        "pt": [
+          "Driade Espacial",
+          "client-dialogue"
+        ],
+        "es": [
+          "Dríada infinita",
+          "client-dialogue"
+        ],
+        "en": [
+          "Infinite Dryad",
+          "client-dialogue"
+        ]
+      },
+      "code": "MIN_DRYAD",
+      "sourcePage": 9285,
+      "dialogueKey": "no8B",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv",
+      "ptAliases": [
+        "Dríade"
+      ]
+    },
+    "monster:3421": {
+      "names": {
+        "pt": [
+          "Sapo Espacial",
+          "client-dialogue"
+        ],
+        "es": [
+          "Sapo Infinito",
+          "client-dialogue"
+        ],
+        "en": [
+          "Infinite Toad",
+          "client-dialogue"
+        ]
+      },
+      "code": "MIN_TOAD",
+      "sourcePage": 9285,
+      "dialogueKey": "n48B",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv"
+    },
+    "monster:3422": {
+      "names": {
+        "pt": [
+          "Errante Espacial",
+          "client-dialogue"
+        ],
+        "es": [
+          "Lobo Vagabundo Infinito",
+          "client-dialogue"
+        ],
+        "en": [
+          "Infinite Vagabond Wolf",
+          "client-dialogue"
+        ]
+      },
+      "code": "MIN_VAGABOND_WOLF",
+      "sourcePage": 9285,
+      "dialogueKey": "oI8B",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv",
+      "ptAliases": [
+        "Lobo Espacial"
+      ]
+    },
+    "monster:3423": {
+      "names": {
+        "pt": [
+          "Vocal Espacial",
+          "client-dialogue"
+        ],
+        "es": [
+          "Vocal Infinito",
+          "client-dialogue"
+        ],
+        "en": [
+          "Infinite Vocal",
+          "client-dialogue"
+        ]
+      },
+      "code": "MIN_VOCAL",
+      "sourcePage": 9285,
+      "dialogueKey": "oY8B",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv"
+    },
+    "monster:3424": {
+      "names": {
+        "pt": [
+          "Eclipse Espacial",
+          "client-dialogue"
+        ],
+        "es": [
+          "Eclipse Infinito",
+          "client-dialogue"
+        ],
+        "en": [
+          "Infinite Eclipse",
+          "client-dialogue"
+        ]
+      },
+      "code": "MIN_ECLIPSE",
+      "sourcePage": 9285,
+      "dialogueKey": "oo8B",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv"
+    },
+    "monster:3425": {
+      "names": {
+        "pt": [
+          "Quimera Espacial",
+          "client-dialogue"
+        ],
+        "es": [
+          "Quimera Infinita",
+          "client-dialogue"
+        ],
+        "en": [
+          "Infinite Chimera",
+          "client-dialogue"
+        ]
+      },
+      "code": "MIN_CHIMERA",
+      "sourcePage": 9285,
+      "dialogueKey": "o48B",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv",
+      "ptAliases": [
+        "Quimera Infinita"
+      ]
+    },
+    "monster:3426": {
+      "names": {
+        "pt": [
+          "Eddga Espacial",
+          "client-dialogue"
+        ],
+        "es": [
+          "Eddga Infinito",
+          "client-dialogue"
+        ],
+        "en": [
+          "Infinite Eddga",
+          "client-dialogue"
+        ]
+      },
+      "code": "MIN_EDDGA",
+      "sourcePage": 9285,
+      "dialogueKey": "pI8B",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv"
+    },
+    "monster:3427": {
+      "names": {
+        "pt": [
+          "Osiris Espacial",
+          "client-dialogue"
+        ],
+        "es": [
+          "Osiris Infinito",
+          "client-dialogue"
+        ],
+        "en": [
+          "Infinite Osiris",
+          "client-dialogue"
+        ]
+      },
+      "code": "MIN_OSIRIS",
+      "sourcePage": 9285,
+      "dialogueKey": "pY8B",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv",
+      "ptAliases": [
+        "Osíris Espacial"
+      ]
+    },
+    "monster:3428": {
+      "names": {
+        "pt": [
+          "Freeoni Espacial",
+          "client-dialogue"
+        ],
+        "es": [
+          "Phreeoni Infinito",
+          "client-dialogue"
+        ],
+        "en": [
+          "Infinite Phreeoni",
+          "client-dialogue"
+        ]
+      },
+      "code": "MIN_PHREEONI",
+      "sourcePage": 9285,
+      "dialogueKey": "po8B",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv"
+    },
+    "monster:3429": {
+      "names": {
+        "pt": [
+          "Orc Heroi Espacial",
+          "client-dialogue"
+        ],
+        "es": [
+          "Héroe Orco Infinito",
+          "client-dialogue"
+        ],
+        "en": [
+          "Infinite Orc Hero",
+          "client-dialogue"
+        ]
+      },
+      "code": "MIN_ORK_HERO",
+      "sourcePage": 9285,
+      "dialogueKey": "p48B",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv",
+      "ptAliases": [
+        "Orc Herói Espacial"
+      ]
+    },
+    "monster:3430": {
+      "names": {
+        "pt": [
+          "Tao Gunka Espacial",
+          "client-dialogue"
+        ],
+        "es": [
+          "Tao Gunka Infinito",
+          "client-dialogue"
+        ],
+        "en": [
+          "Infinite Tao Gunka",
+          "client-dialogue"
+        ]
+      },
+      "code": "MIN_TAO_GUNKA",
+      "sourcePage": 9285,
+      "dialogueKey": "qI8B",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv"
+    },
+    "monster:3494": {
+      "names": {
+        "pt": [
+          "Poring de Ouro",
+          "client-dialogue"
+        ],
+        "es": [
+          "Poring Dorado",
+          "client-dialogue"
+        ],
+        "en": [
+          "Golden Poring",
+          "client-dialogue"
+        ]
+      },
+      "code": "IFN_POIRING",
+      "sourcePage": 9285,
+      "dialogueKey": "S4akCA",
+      "dialogueFile": "data/i18n/sc/136ffb04607d29650ddf8e4075111ba52f9698decef48ce0bd7c907f2b4b80f0.csv",
+      "clientAliases": {
+        "en": [
+          "Infinity Poring"
+        ]
+      }
+    },
+    "monster:22672": {
+      "names": {
+        "pt": [
+          "Galaring",
+          "client-dialogue"
+        ],
+        "es": [
+          "Galaring",
+          "client-dialogue"
+        ],
+        "en": [
+          "Galaring",
+          "client-dialogue"
+        ]
+      },
+      "code": "CLB_GAT_GALARING",
+      "sourcePage": 10202,
+      "dialogueKey": "CpEB",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv"
+    },
+    "monster:22673": {
+      "names": {
+        "pt": [
+          "Lula-explosiva",
+          "client-dialogue"
+        ],
+        "es": [
+          "Calamar Explosivo",
+          "client-dialogue"
+        ],
+        "en": [
+          "Squid Bomb",
+          "client-dialogue"
+        ]
+      },
+      "code": "CLB_GAT_SQUIDBOMB",
+      "sourcePage": 10202,
+      "dialogueKey": "BpEB",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv"
+    },
+    "monster:22677": {
+      "names": {
+        "pt": [
+          "Galaring Bestial",
+          "client-dialogue"
+        ],
+        "es": [
+          "Galaring Bestial",
+          "client-dialogue"
+        ],
+        "en": [
+          "Beast Galaring",
+          "client-dialogue"
+        ]
+      },
+      "code": "CLB_GAT_GALARING_EX",
+      "sourcePage": 10202,
+      "dialogueKey": "DJEB",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv"
+    },
+    "item:2491": {
+      "ptAliases": [
+        "Botas de Bangungot"
+      ]
+    },
+    "item:2492": {
+      "ptAliases": [
+        "Botas de Bayani"
+      ]
+    },
+    "item:2590": {
+      "ptAliases": [
+        "Roupa de Buwaya"
+      ]
+    },
+    "item:2591": {
+      "ptAliases": [
+        "Roupa de Bayani"
+      ]
+    },
+    "item:15051": {
+      "ptAliases": [
+        "Armadura de Bakonawa"
+      ]
+    },
+    "item:15052": {
+      "ptAliases": [
+        "Armadura de Bayani"
+      ]
+    },
+    "monster:20622": {
+      "code": "MD_ASSISTANT",
+      "sourcePage": 10103,
+      "names": {
+        "pt": [
+          "Assistente",
+          "client-dialogue"
+        ],
+        "en": [
+          "Bot Assistant",
+          "client-dialogue"
+        ],
+        "es": [
+          "Asistente bot",
+          "client-dialogue"
+        ]
+      },
+      "dialogueKey": "k5AB",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv"
+    },
+    "monster:20623": {
+      "code": "MD_ASSISTANT_H",
+      "sourcePage": 10103,
+      "names": {
+        "pt": [
+          "Assistente Superior",
+          "client-dialogue"
+        ],
+        "en": [
+          "Bot Assistant",
+          "client-dialogue"
+        ],
+        "es": [
+          "Asistente Superior",
+          "client-dialogue"
+        ]
+      },
+      "dialogueKey": "lJAB",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv",
+      "ptAliases": [
+        "Assistente"
+      ]
+    },
+    "monster:20624": {
+      "code": "MD_DRY_RAFFLESIA",
+      "sourcePage": 10103,
+      "names": {
+        "pt": [
+          "Raflésia Seca",
+          "client-dialogue"
+        ],
+        "en": [
+          "Dry Rafflesia",
+          "client-dialogue"
+        ],
+        "es": [
+          "Rafflesia seca",
+          "client-dialogue"
+        ]
+      },
+      "dialogueKey": "l5AB",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv"
+    },
+    "monster:20625": {
+      "code": "MD_DRY_RAFFLESIA_H",
+      "sourcePage": 10103,
+      "names": {
+        "pt": [
+          "Raflésia Superior",
+          "client-dialogue"
+        ],
+        "en": [
+          "Dry Rafflesia",
+          "client-dialogue"
+        ],
+        "es": [
+          "Rafflesia Seca Superior",
+          "client-dialogue"
+        ]
+      },
+      "dialogueKey": "mJAB",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv"
+    },
+    "monster:20626": {
+      "code": "MD_ALNOLDI_EX",
+      "sourcePage": 10103,
+      "names": {
+        "pt": [
+          "Alnoldi Comum",
+          "client-dialogue"
+        ],
+        "en": [
+          "Alnoldi",
+          "client-dialogue"
+        ],
+        "es": [
+          "Alnoldi",
+          "client-dialogue"
+        ]
+      },
+      "dialogueKey": "j5AB",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv"
+    },
+    "monster:20627": {
+      "code": "MD_ALNOLDI_EX_H",
+      "sourcePage": 10103,
+      "names": {
+        "pt": [
+          "Alnoldi Superior",
+          "client-dialogue"
+        ],
+        "en": [
+          "Alnoldi",
+          "client-dialogue"
+        ],
+        "es": [
+          "Alnoldi Superior",
+          "client-dialogue"
+        ]
+      },
+      "dialogueKey": "kJAB",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv"
+    },
+    "monster:3622": {
+      "code": "EP16_2_MM_S_GUARDS",
+      "sourcePage": 8372,
+      "names": {
+        "pt": [
+          "Caça-Coração Guarda",
+          "client-dialogue"
+        ],
+        "en": [
+          "Special Guard",
+          "client-dialogue"
+        ],
+        "es": [
+          "Guardia Cazacorazones",
+          "client-dialogue"
+        ]
+      },
+      "dialogueKey": "sUiqBw",
+      "dialogueFile": "data/i18n/sc/b6ab14955ad510496651bc7de88b3fb51f6b0d86b70da622874d9c2987dff330.csv",
+      "ptAliases": [
+        "Caça-Corações"
+      ]
+    },
+    "monster:3621": {
+      "code": "EP16_2_MM_CUTIE",
+      "sourcePage": 8372,
+      "names": {
+        "pt": [
+          "Fofinho",
+          "client-dialogue"
+        ],
+        "en": [
+          "Cutie",
+          "client-dialogue"
+        ],
+        "es": [
+          "Bonitito",
+          "client-dialogue"
+        ]
+      },
+      "dialogueKey": "uEiqBw",
+      "dialogueFile": "data/i18n/sc/b6ab14955ad510496651bc7de88b3fb51f6b0d86b70da622874d9c2987dff330.csv"
+    },
+    "monster:20620": {
+      "code": "MD_REDPEPPER",
+      "sourcePage": 10103,
+      "names": {
+        "pt": [
+          "Pimentinha Kappa",
+          "browiki"
+        ],
+        "en": [
+          "Red Pepper-Kappa",
+          "client-quest-12499"
+        ],
+        "es": [
+          "Pimiento rojo-Kappa",
+          "client-quest-12499"
+        ]
+      },
+      "regionalAliases": {
+        "pt": [
+          [
+            "Pimentinha",
+            "client-dialogue"
+          ]
+        ],
+        "en": [
+          [
+            "Red Pepper",
+            "client-dialogue"
+          ]
+        ],
+        "es": [
+          [
+            "Pimiento rojo",
+            "client-dialogue"
+          ]
+        ]
+      },
+      "ptAliases": [
+        "Kappa"
+      ],
+      "journal": {
+        "quest": 12499,
+        "field": "Title"
+      }
+    },
+    "monster:20621": {
+      "code": "MD_REDPEPPER_H",
+      "sourcePage": 10103,
+      "names": {
+        "pt": [
+          "Pimentão Lambda",
+          "browiki"
+        ],
+        "en": [
+          "Red Pepper-Lambda",
+          "client-quest-12500"
+        ],
+        "es": [
+          "Pimiento rojo-Lambda",
+          "client-quest-12500"
+        ]
+      },
+      "regionalAliases": {
+        "pt": [
+          [
+            "Pimentão",
+            "client-dialogue"
+          ]
+        ],
+        "en": [
+          [
+            "Senior Red Pepper",
+            "client-dialogue"
+          ]
+        ],
+        "es": [
+          [
+            "Gran Pimiento Rojo",
+            "client-dialogue"
+          ]
+        ]
+      },
+      "ptAliases": [
+        "Lambda"
+      ],
+      "journal": {
+        "quest": 12500,
+        "field": "Title"
+      }
+    },
+    "instance:jardim_secreto": {
+      "names": {
+        "pt": [
+          "Jardim Secreto",
+          "browiki"
+        ],
+        "en": [
+          "Secret Garden",
+          "client-dialogue"
+        ],
+        "es": [
+          "Jardín Oculto",
+          "gravity-308"
+        ]
+      },
+      "dialogueKey": "6LziBw",
+      "dialogueFile": "data/i18n/sc/970f19275025b965261e8f910b23c9ffa5f18e3039deeb809a072c9b4653cfe0.csv",
+      "regionalAliases": {
+        "en": [
+          [
+            "Hidden Flower Garden",
+            "editorial"
+          ]
+        ],
+        "es": [
+          [
+            "Jardín Secreto",
+            "editorial"
+          ]
+        ]
+      }
+    },
+    "monster:20346": {
+      "code": "MD_MIGUEL",
+      "sourcePage": 8936,
+      "names": {
+        "pt": [
+          "Miguel",
+          "client-dialogue"
+        ],
+        "en": [
+          "Miguel",
+          "client-dialogue"
+        ],
+        "es": [
+          "Miguel",
+          "client-dialogue"
+        ]
+      },
+      "dialogueKey": "9o4B",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv"
+    },
+    "monster:20348": {
+      "code": "MD_A013_CAPUT",
+      "sourcePage": 8936,
+      "names": {
+        "pt": [
+          "A013-Caput",
+          "client-dialogue"
+        ],
+        "en": [
+          "A013-Capute",
+          "client-dialogue"
+        ],
+        "es": [
+          "A013-Caput",
+          "client-dialogue"
+        ]
+      },
+      "dialogueKey": "7Y4B",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv"
+    },
+    "monster:20349": {
+      "code": "MD_A013_DOLOR",
+      "sourcePage": 8936,
+      "names": {
+        "pt": [
+          "A013-Dolor",
+          "client-dialogue"
+        ],
+        "en": [
+          "A013-Dolor",
+          "client-dialogue"
+        ],
+        "es": [
+          "A013-Dolor",
+          "client-dialogue"
+        ]
+      },
+      "dialogueKey": "7o4B",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv"
+    },
+    "monster:20350": {
+      "code": "MD_A013_BELLARE",
+      "sourcePage": 8936,
+      "names": {
+        "pt": [
+          "A013-Bellare",
+          "client-dialogue"
+        ],
+        "en": [
+          "A013-Bellare",
+          "client-dialogue"
+        ],
+        "es": [
+          "A013-Bellare",
+          "client-dialogue"
+        ]
+      },
+      "dialogueKey": "7I4B",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv"
+    },
+    "monster:1373": {
+      "code": "LORD_OF_DEATH",
+      "sourcePage": 6502,
+      "names": {
+        "pt": [
+          "Senhor dos Mortos",
+          "client-dialogue"
+        ],
+        "en": [
+          "Lord of the Dead",
+          "client-dialogue"
+        ],
+        "es": [
+          "Señor de los Muertos",
+          "client-dialogue"
+        ]
+      },
+      "dialogueKey": "C4gB",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv"
+    },
+    "monster:1708": {
+      "code": "THANATOS",
+      "sourcePage": 6502,
+      "names": {
+        "pt": [
+          "Memória de Thanatos",
+          "client-dialogue"
+        ],
+        "en": [
+          "Memory of Thanatos",
+          "client-dialogue"
+        ],
+        "es": [
+          "Memoria de Thanatos",
+          "client-dialogue"
+        ]
+      },
+      "dialogueKey": "bYkB",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv"
+    },
+    "monster:1779": {
+      "code": "KTULLANUX",
+      "sourcePage": 6502,
+      "names": {
+        "pt": [
+          "Ktullanux",
+          "client-dialogue"
+        ],
+        "en": [
+          "Ktullanux",
+          "client-dialogue"
+        ],
+        "es": [
+          "Ktullanux",
+          "client-dialogue"
+        ]
+      },
+      "dialogueKey": "tIkB",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv"
+    },
+    "monster:1874": {
+      "code": "BEELZEBUB_",
+      "sourcePage": 6502,
+      "names": {
+        "pt": [
+          "Belzebu",
+          "client-dialogue"
+        ],
+        "en": [
+          "Beelzebub",
+          "client-dialogue"
+        ],
+        "es": [
+          "Belcebú",
+          "client-dialogue"
+        ]
+      },
+      "dialogueKey": "E4oB",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv"
+    },
+    "monster:1980": {
+      "code": "KUBLIN",
+      "sourcePage": 6502,
+      "names": {
+        "pt": [
+          "Kublin",
+          "client-dialogue"
+        ],
+        "en": [
+          "Kublin",
+          "client-dialogue"
+        ],
+        "es": [
+          "Kublin",
+          "client-dialogue"
+        ]
+      },
+      "dialogueKey": "XYoB",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv"
+    },
+    "monster:22243": {
+      "code": "VR_MD_METALSONIC",
+      "sourcePage": 9415,
+      "names": {
+        "pt": [
+          "Metal Sonic",
+          "client-dialogue"
+        ],
+        "en": [
+          "Metal Sonic",
+          "client-dialogue"
+        ],
+        "es": [
+          "Sonic de metal",
+          "client-dialogue"
+        ]
+      },
+      "dialogueKey": "w48B",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv"
+    },
+    "monster:22244": {
+      "code": "VR_MD_KNUCKLES",
+      "sourcePage": 9415,
+      "names": {
+        "pt": [
+          "Knuckles",
+          "client-dialogue"
+        ],
+        "en": [
+          "Knuckles",
+          "client-dialogue"
+        ],
+        "es": [
+          "Puños de acero",
+          "client-dialogue"
+        ]
+      },
+      "dialogueKey": "wY8B",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv"
+    },
+    "monster:22245": {
+      "code": "VR_MD_DREGG1",
+      "sourcePage": 9415,
+      "names": {
+        "pt": [
+          "Dr. Eggman",
+          "client-dialogue"
+        ],
+        "en": [
+          "Dr. Eggman",
+          "client-dialogue"
+        ],
+        "es": [
+          "Dr. Eggman",
+          "client-dialogue"
+        ]
+      },
+      "dialogueKey": "vo8B",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv",
+      "ptAliases": [
+        "Robotnik"
+      ]
+    },
+    "monster:22246": {
+      "code": "VR_MD_DREGG2",
+      "sourcePage": 9415,
+      "names": {
+        "pt": [
+          "Dr. Eggman",
+          "client-dialogue"
+        ],
+        "en": [
+          "Dr. Eggman",
+          "client-dialogue"
+        ],
+        "es": [
+          "Dr. Eggman",
+          "client-dialogue"
+        ]
+      },
+      "dialogueKey": "v48B",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv"
+    },
+    "monster:22247": {
+      "code": "VR_MD_MEGALITH_SONIC",
+      "sourcePage": 9415,
+      "names": {
+        "pt": [
+          "Megalith Manipulado",
+          "client-dialogue"
+        ],
+        "en": [
+          "Brainwashed Megalith",
+          "client-dialogue"
+        ],
+        "es": [
+          "Megalith adoctrinado",
+          "client-dialogue"
+        ]
+      },
+      "dialogueKey": "wo8B",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv"
+    },
+    "monster:22248": {
+      "code": "VR_MD_SPORE_SONIC",
+      "sourcePage": 9415,
+      "names": {
+        "pt": [
+          "Esporo Manipulado",
+          "client-dialogue"
+        ],
+        "en": [
+          "Brainwashed Spore",
+          "client-dialogue"
+        ],
+        "es": [
+          "Espora adoctrinada",
+          "client-dialogue"
+        ]
+      },
+      "dialogueKey": "xY8B",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv"
+    },
+    "monster:22249": {
+      "code": "VR_MD_SAVAGE_SONIC",
+      "sourcePage": 9415,
+      "names": {
+        "pt": [
+          "Selvagem Manipulado",
+          "client-dialogue"
+        ],
+        "en": [
+          "Brainwashed Savage",
+          "client-dialogue"
+        ],
+        "es": [
+          "Salvaje adoctrinado",
+          "client-dialogue"
+        ]
+      },
+      "dialogueKey": "xI8B",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv"
+    },
+    "monster:22250": {
+      "code": "VR_MD_ANGELING_SONIC",
+      "sourcePage": 9415,
+      "names": {
+        "pt": [
+          "Angeling Manipulado",
+          "client-dialogue"
+        ],
+        "en": [
+          "Brainwashed Angeling",
+          "client-dialogue"
+        ],
+        "es": [
+          "Angeling adoctrinado",
+          "client-dialogue"
+        ]
+      },
+      "dialogueKey": "vY8B",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv"
+    },
+    "monster:22251": {
+      "code": "VR_MD_HEATER_SONIC",
+      "sourcePage": 9415,
+      "names": {
+        "pt": [
+          "Aquecedor Manipulado",
+          "client-dialogue"
+        ],
+        "en": [
+          "Brainwashed Heater",
+          "client-dialogue"
+        ],
+        "es": [
+          "Calentador adoctrinado",
+          "client-dialogue"
+        ]
+      },
+      "dialogueKey": "wI8B",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv"
+    },
+    "monster:21446": {
+      "code": "MD_MR_SEO",
+      "sourcePage": 11115,
+      "names": {
+        "pt": [
+          "Senhor Seo",
+          "client-dialogue"
+        ],
+        "en": [
+          "Teacher Seo",
+          "client-dialogue"
+        ],
+        "es": [
+          "Señor Seo",
+          "client-dialogue"
+        ]
+      },
+      "dialogueKey": "z/hZDQ",
+      "dialogueFile": "data/i18n/sc/af341e3753d095731ed9dddbc7a7040a1329759f760e985f568a38cca46be60f.csv",
+      "ptAliases": [
+        "Seo"
+      ]
+    },
+    "monster:21447": {
+      "code": "MD_SOL",
+      "sourcePage": 11115,
+      "names": {
+        "pt": [
+          "Suol",
+          "client-dialogue"
+        ],
+        "en": [
+          "Sol",
+          "client-dialogue"
+        ],
+        "es": [
+          "Sol",
+          "client-dialogue"
+        ]
+      },
+      "dialogueKey": "mPhZDQ",
+      "dialogueFile": "data/i18n/sc/af341e3753d095731ed9dddbc7a7040a1329759f760e985f568a38cca46be60f.csv"
+    },
+    "monster:21448": {
+      "code": "MD_HO",
+      "sourcePage": 11115,
+      "names": {
+        "pt": [
+          "Ho",
+          "client-dialogue"
+        ],
+        "en": [
+          "Ho",
+          "client-dialogue"
+        ],
+        "es": [
+          "Ho",
+          "client-dialogue"
+        ]
+      },
+      "dialogueKey": "zfhZDQ",
+      "dialogueFile": "data/i18n/sc/af341e3753d095731ed9dddbc7a7040a1329759f760e985f568a38cca46be60f.csv"
+    },
+    "monster:21449": {
+      "code": "MD_SANGOON",
+      "sourcePage": 11115,
+      "names": {
+        "pt": [
+          "Senhor da Montanha",
+          "client-dialogue"
+        ],
+        "en": [
+          "Mountain Lord",
+          "client-dialogue"
+        ],
+        "es": [
+          "Señor de la montaña",
+          "client-dialogue"
+        ]
+      },
+      "dialogueKey": "yvhZDQ",
+      "dialogueFile": "data/i18n/sc/af341e3753d095731ed9dddbc7a7040a1329759f760e985f568a38cca46be60f.csv"
+    }
+  },
+  "linkedForms": {
+    "class:JT_LINKER": {
+      "Espiritualistas": [
+        "Soul Linkers",
+        "Vinculadores de Almas"
+      ]
+    },
+    "class:JT_SUPERNOVICE": {
+      "Superaprendizes": [
+        "Super Novices",
+        "Superprincipiantes"
+      ],
+      "Superaprendizes EX": [
+        "Super Novice EX",
+        "Superprincipiante Ex."
+      ],
+      "Superaprendiz EX": [
+        "Super Novice EX",
+        "Superprincipiante Ex."
+      ]
+    },
+    "monster:1041": {
+      "Múmias": [
+        "Mummies",
+        "Momias"
+      ]
+    },
+    "monster:1036": {
+      "Carniçais": [
+        "Ghouls",
+        "Necrófagos"
+      ]
+    },
+    "monster:1005": {
+      "Familiares": [
+        "Familiars",
+        "Familiares"
+      ]
+    },
+    "monster:3178": {
+      "Wyvern Dourado": [
+        "Acidus (golden wyvern)",
+        "Ácido (wyvern dorado)"
+      ]
+    },
+    "monster:3179": {
+      "Wyvern Azul": [
+        "Acidus (blue wyvern)",
+        "Ácido (wyvern azul)"
+      ]
+    },
+    "monster:3185": {
+      "Wyvern Dourado": [
+        "Acidus (golden wyvern)",
+        "Ácido (wyvern dorado)"
+      ]
+    },
+    "monster:3186": {
+      "Wyvern Azul": [
+        "Acidus (blue wyvern)",
+        "Ácido (wyvern azul)"
+      ]
+    },
+    "monster:22245": {
+      "Robotnik": [
+        "Dr. Eggman",
+        "Dr. Eggman"
+      ]
+    }
+  },
+  "inPage": {
+    "88": {
+      "Inscreva-se com a Secretária Lenore e receba 1": [
+        "Register with Secretary Lime Evenor to receive 1",
+        "Regístrate con el Secretario Lime Evenor para recibir 1"
+      ]
+    },
+    "11589": {
+      "Homem Carrancudo": [
+        "Menacing-Looking Man",
+        "Hombre de Aspecto Amenazante"
+      ],
+      "Em Geffen, fale com Homem Carrancudo": [
+        "In Geffen, speak to the Menacing-Looking Man",
+        "En Geffen, habla con el Hombre de Aspecto Amenazante"
+      ]
+    },
+    "6752": {
+      "Clã Espada Escarlate": [
+        "Sword Clan",
+        "Clan de la Espada"
+      ],
+      "Clã do Espada Escarlate": [
+        "Sword Clan",
+        "Clan de la Espada"
+      ],
+      "Clã da Espada Escarlate": [
+        "Sword Clan",
+        "Clan de la Espada"
+      ],
+      "Espada Escarlate": [
+        "Sword Clan",
+        "Clan de la Espada"
+      ],
+      "Clã Balestra Esmeralda": [
+        "Crossbow Clan",
+        "Clan de la Ballesta"
+      ],
+      "Clã do Balestra Esmeralda": [
+        "Crossbow Clan",
+        "Clan de la Ballesta"
+      ],
+      "Clã da Balestra Esmeralda": [
+        "Crossbow Clan",
+        "Clan de la Ballesta"
+      ],
+      "Balestra Esmeralda": [
+        "Crossbow Clan",
+        "Clan de la Ballesta"
+      ],
+      "Clã Cajado Celeste": [
+        "Arc Wand Clan",
+        "Clan del Báculo"
+      ],
+      "Clã do Cajado Celeste": [
+        "Arc Wand Clan",
+        "Clan del Báculo"
+      ],
+      "Clã da Cajado Celeste": [
+        "Arc Wand Clan",
+        "Clan del Báculo"
+      ],
+      "Cajado Celeste": [
+        "Arc Wand Clan",
+        "Clan del Báculo"
+      ],
+      "Clã Maça Dourada": [
+        "Golden Mace Clan",
+        "Clan de la Maza Dorada"
+      ],
+      "Clã do Maça Dourada": [
+        "Golden Mace Clan",
+        "Clan de la Maza Dorada"
+      ],
+      "Clã da Maça Dourada": [
+        "Golden Mace Clan",
+        "Clan de la Maza Dorada"
+      ],
+      "Maça Dourada": [
+        "Golden Mace Clan",
+        "Clan de la Maza Dorada"
+      ]
+    },
+    "9901": {
+      "Clã Espada Escarlate": [
+        "Sword Clan",
+        "Clan de la Espada"
+      ],
+      "Clã do Espada Escarlate": [
+        "Sword Clan",
+        "Clan de la Espada"
+      ],
+      "Clã da Espada Escarlate": [
+        "Sword Clan",
+        "Clan de la Espada"
+      ]
+    },
+    "9902": {
+      "Clã Balestra Esmeralda": [
+        "Crossbow Clan",
+        "Clan de la Ballesta"
+      ],
+      "Clã do Balestra Esmeralda": [
+        "Crossbow Clan",
+        "Clan de la Ballesta"
+      ],
+      "Clã da Balestra Esmeralda": [
+        "Crossbow Clan",
+        "Clan de la Ballesta"
+      ]
+    },
+    "9903": {
+      "Clã Cajado Celeste": [
+        "Arc Wand Clan",
+        "Clan del Báculo"
+      ],
+      "Clã do Cajado Celeste": [
+        "Arc Wand Clan",
+        "Clan del Báculo"
+      ],
+      "Clã da Cajado Celeste": [
+        "Arc Wand Clan",
+        "Clan del Báculo"
+      ]
+    },
+    "9904": {
+      "Clã Maça Dourada": [
+        "Golden Mace Clan",
+        "Clan de la Maza Dorada"
+      ],
+      "Clã do Maça Dourada": [
+        "Golden Mace Clan",
+        "Clan de la Maza Dorada"
+      ],
+      "Clã da Maça Dourada": [
+        "Golden Mace Clan",
+        "Clan de la Maza Dorada"
+      ]
+    }
+  },
+  "mapShortNames": {
+    "splendide": {
+      "es": "Splendide",
+      "en": "Splendide"
+    },
+    "manuk": {
+      "es": "Manuk",
+      "en": "Manuk"
+    },
+    "malangdo": {
+      "es": "Malangdo",
+      "en": "Malangdo"
+    },
+    "umbala": {
+      "en": "Umbala",
+      "es": "Umbala"
+    },
+    "lasagna": {
+      "en": "Lasagna",
+      "es": "Lasagna"
+    },
+    "cmd_fild07": {
+      "pt": "Pharos",
+      "es": "Pharos",
+      "en": "Pharos"
+    }
+  },
+  "quests": {
+    "11077": [
+      2152,
+      "lou_in02"
+    ],
+    "7581": [
+      2310,
+      "Lamento da Inveja"
+    ],
+    "8044": [
+      2182,
+      "Euslan"
+    ],
+    "2208": [
+      2221,
+      "banheiro"
+    ],
+    "9028": [
+      2225,
+      "Esfera de Captura"
+    ],
+    "11182": [
+      2250,
+      "Theore"
+    ],
+    "7247": [
+      2262,
+      "Coisa Barulhenta"
+    ],
+    "7350": [
+      2272,
+      "Phong"
+    ],
+    "7565": [
+      6497,
+      "Rayan Moore"
+    ],
+    "4295": [
+      6531,
+      "Bardo Errante"
+    ],
+    "12452": [
+      8935,
+      "Esquadrão Anti-Bomba"
+    ],
+    "12370": [
+      9137,
+      "Moedas Sindicais"
+    ],
+    "291494": [
+      10052,
+      "Gerente de Eventos"
+    ],
+    "7182": [
+      2244,
+      "mid_campin"
+    ],
+    "10057": [
+      2210,
+      "aldebaran"
+    ],
+    "8040": [
+      2170,
+      "airplane"
+    ],
+    "7242": [
+      2261,
+      "malangdo"
+    ],
+    "18022": [
+      10105,
+      "Sweety"
+    ],
+    "5415": [
+      7233,
+      "Ellond Lawrence"
+    ],
+    "16012": [
+      8388,
+      "Jana Levedev"
+    ],
+    "8860": [
+      9415,
+      "Metal Sonic"
+    ]
+  },
+  "questWikiAliases": {
+    "11077": "Rei dos Venenos",
+    "7581": "Eliminando Riscos",
+    "7182": "Visita do Manuk",
+    "10057": "Outra Dimensão",
+    "8040": "Segredos do Aeroplano",
+    "7242": "Brincando com Gatinhos",
+    "8860": "Base Secreta do Eggman"
+  },
+  "additionalSkills": {
+    "203": {
+      "id": 305,
+      "sourceCode": "BD_ENCORE (305)",
+      "sourceHeader": "Encore / Una Más",
+      "revision": 46663
+    },
+    "885": {
+      "id": 42,
+      "sourceCode": "MC_MAMMONITE (42)",
+      "sourceHeader": "Mammonite",
+      "revision": 46731
+    },
+    "4420": {
+      "id": 2544,
+      "sourceCode": "MC_CARTDECORATE (2455)",
+      "sourceHeader": "Cart Decoration",
+      "revision": 40858
+    },
+    "9109": {
+      "id": 3044,
+      "sourceCode": "ALL_THANATOS_RECALL (3044)",
+      "sourceHeader": "Thanatos Recall",
+      "revision": 33236
+    },
+    "9374": {
+      "id": 3045,
+      "sourceCode": "ALL_LIGHTHALZEN_RECALL (3044)",
+      "sourceHeader": "Lighthalzen Recall",
+      "revision": 34179
+    },
+    "9805": {
+      "id": 2455,
+      "sourceCode": "SO_ARRULLO (2455)",
+      "sourceHeader": "Arrullo",
+      "revision": 46543
+    },
+    "10548": {
+      "id": 5359,
+      "sourceCode": "TR_ROKI_CAPRICCIO (5359)",
+      "sourceHeader": "Loki Capriccio / Capricho de Loki",
+      "revision": 46213
+    },
+    "10551": {
+      "id": 5362,
+      "sourceCode": "TR_JAWAII_SERENADE (5362)",
+      "sourceHeader": "Jawaii Serenade / Serenata de Jawaii",
+      "revision": 46219
+    },
+    "10552": {
+      "id": 5363,
+      "sourceCode": "TR_NIPELHEIM_REQUIEM (5359)",
+      "sourceHeader": "Niflheim Requiem / Réquiem de Niflheim",
+      "revision": 46211
+    },
+    "10553": {
+      "id": 5364,
+      "sourceCode": "TR_JAWAII_SERENADE (5362)",
+      "sourceHeader": "Jawaii Serenade / Serenata de Jawaii",
+      "revision": 46215
+    },
+    "10558": {
+      "id": 5369,
+      "sourceCode": "EM_DIAMOND_STORM (5369)",
+      "sourceHeader": "Diamond Storm / Tormenta de Diamantes",
+      "revision": 52035
+    },
+    "10562": {
+      "id": 5373,
+      "sourceCode": "EM_TERRA_DRIVE (5369)",
+      "sourceHeader": "Terra Drive / Impulso de Tierra",
+      "revision": 52036
+    },
+    "11219": {
+      "id": 5407,
+      "sourceCode": "NW_SPIRAL_SHOOTING (i5407)",
+      "sourceHeader": "Spiral Shooting / Tiro en Espiral",
+      "revision": 51633
+    },
+    "11338": {
+      "id": 5448,
+      "sourceCode": "SH_BLESSING_OF_MYSTICAL_CREATURES (5448)",
+      "sourceHeader": "Blessing of Mystical Creatures / Bendición de la Naturaleza",
+      "revision": 51091
+    }
+  },
+  "clanDialogue": {
+    "9iXkCw": 9901,
+    "FibkCw": 9902,
+    "hHKFAg": 9903,
+    "EibkCw": 9904
+  },
+  "interface": {
+    "MSI_ADVENTURER_AGENCY": {
+      "section": [
+        98,
+        "Agência_de_Aventuras"
+      ],
+      "variants": {
+        "en": {
+          "Adventurer's Brokerage": "MSI_MENU_ICON_ADVENTURER_AGENCY"
+        },
+        "es": {
+          "Agencia de Aventureros": "MSI_CANNOT_REGISTER_PARTY",
+          "Billetera del aventurero": "MSI_MENU_ICON_ADVENTURER_AGENCY"
+        },
+        "pt": {
+          "Adventurer's Brokerage": "MSI_MENU_ICON_ADVENTURER_AGENCY"
+        }
+      }
+    }
+  },
+  "monsterDialogue": {
+    "2549": {
+      "key": "98uWCA",
+      "code": "GEFFEN_MAGE_1",
+      "sourcePage": 6358,
+      "pt": "Alphard",
+      "section": [
+        6358,
+        "Oponentes"
+      ]
+    },
+    "2550": {
+      "key": "+8uWCA",
+      "code": "GEFFEN_MAGE_2",
+      "sourcePage": 6358,
+      "pt": "Sirius",
+      "section": [
+        6358,
+        "Oponentes"
+      ]
+    },
+    "2551": {
+      "key": "V9iZCA",
+      "code": "GEFFEN_MAGE_3_1",
+      "sourcePage": 6358,
+      "pt": "Lechenie",
+      "ptAliases": [
+        "Gatuna de Geffen",
+        "Lechenie, a Gatuna"
+      ],
+      "section": [
+        6358,
+        "Oponentes"
+      ]
+    },
+    "2552": {
+      "key": "RdiZCA",
+      "code": "GEFFEN_MAGE_3_2",
+      "sourcePage": 6358,
+      "pt": "Ordre",
+      "ptAliases": [
+        "Ordre, o Valentão"
+      ],
+      "section": [
+        6358,
+        "Oponentes"
+      ]
+    },
+    "2553": {
+      "key": "MNiZCA",
+      "code": "GEFFEN_MAGE_3_3",
+      "sourcePage": 6358,
+      "pt": "Pemont",
+      "ptAliases": [
+        "Bandido de Geffen",
+        "Pemont, o Bandido"
+      ],
+      "section": [
+        6358,
+        "Oponentes"
+      ]
+    },
+    "2554": {
+      "key": "AMyWCA",
+      "code": "GEFFEN_MAGE_4",
+      "sourcePage": 6358,
+      "pt": "Mirzam",
+      "section": [
+        6358,
+        "Oponentes"
+      ]
+    },
+    "2555": {
+      "key": "BMyWCA",
+      "code": "GEFFEN_MAGE_5",
+      "sourcePage": 6358,
+      "pt": "Muliephen",
+      "ptAliases": [
+        "Muliphen"
+      ],
+      "section": [
+        6358,
+        "Oponentes"
+      ]
+    },
+    "2556": {
+      "key": "CMyWCA",
+      "code": "GEFFEN_MAGE_6",
+      "sourcePage": 6358,
+      "pt": "Wezen",
+      "section": [
+        6358,
+        "Oponentes"
+      ]
+    },
+    "2557": {
+      "key": "DMyWCA",
+      "code": "GEFFEN_MAGE_7",
+      "sourcePage": 6358,
+      "pt": "Wei",
+      "regionalNotice98": {
+        "es": "Wei",
+        "en": "Kuro Akuma",
+        "pt": "Wei"
+      },
+      "section": [
+        6358,
+        "Oponentes"
+      ]
+    },
+    "2558": {
+      "key": "EcyWCA",
+      "code": "GEFFEN_MAGE_8",
+      "sourcePage": 6358,
+      "pt": "Sargas",
+      "section": [
+        6358,
+        "Oponentes"
+      ]
+    },
+    "2559": {
+      "key": "FcyWCA",
+      "code": "GEFFEN_MAGE_9",
+      "sourcePage": 6358,
+      "pt": "Shaula",
+      "section": [
+        6358,
+        "Oponentes"
+      ]
+    },
+    "2560": {
+      "key": "GcyWCA",
+      "code": "GEFFEN_MAGE_10",
+      "sourcePage": 6358,
+      "pt": "Ahdara",
+      "section": [
+        6358,
+        "Oponentes"
+      ]
+    },
+    "2561": {
+      "key": "HcyWCA",
+      "code": "GEFFEN_MAGE_11",
+      "sourcePage": 6358,
+      "pt": "Procyon",
+      "regionalNotice98": {
+        "en": "Juu",
+        "es": "Procyon",
+        "pt": "Procyon"
+      },
+      "section": [
+        6358,
+        "Oponentes"
+      ]
+    },
+    "2562": {
+      "key": "IcyWCA",
+      "code": "GEFFEN_MAGE_12",
+      "sourcePage": 6358,
+      "pt": "Atria",
+      "section": [
+        6358,
+        "Oponentes"
+      ]
+    },
+    "2563": {
+      "key": "JcyWCA",
+      "code": "FEI_KANABIAN",
+      "sourcePage": 6358,
+      "pt": "Fay Kanavion",
+      "regionalNotice98": {
+        "en": "Fay Kanabion",
+        "es": "Fei Canabian",
+        "pt": "Fay Kanavion"
+      },
+      "section": [
+        6358,
+        "Oponentes"
+      ]
+    },
+    "2565": {
+      "key": "G9mZCA",
+      "code": "ALPHONSE",
+      "sourcePage": 6358,
+      "pt": "Alphonse",
+      "ptAliases": [
+        "Alfonso"
+      ],
+      "section": [
+        6358,
+        "Oponentes"
+      ]
+    },
+    "2566": {
+      "key": "HNmZCA",
+      "code": "ALPHONSE_JR",
+      "sourcePage": 6358,
+      "pt": "Alphonse Jr.",
+      "ptAliases": [
+        "Alfonsos Jr."
+      ],
+      "section": [
+        6358,
+        "Oponentes"
+      ]
+    },
+    "2567": {
+      "key": "6sqWCA",
+      "code": "E_GEFFEN_MAGE_3_2",
+      "sourcePage": 6358,
+      "pt": "Valentão de Geffen",
+      "ptAliases": [
+        "Valentões de Geffen"
+      ]
+    },
+    "2568": {
+      "key": "58qWCA",
+      "code": "E_GEFFEN_MAGE_3_3",
+      "sourcePage": 6358,
+      "pt": "Bandido de Geffen",
+      "ptAliases": [
+        "Bandidos de Geffen"
+      ]
+    },
+    "2914": {
+      "key": "VMuWCA",
+      "code": "E_GEFFEN_MAGE_3_1",
+      "sourcePage": 6358,
+      "pt": "Gatuna de Geffen"
+    },
+    "3175": {
+      "key": "aY4B",
+      "code": "E1_ROTAR_ZAIRO",
+      "sourcePage": 8108,
+      "pt": "Giro-Goblin Invasor",
+      "databaseLabels": {
+        "es": "Invasores"
+      }
+    },
+    "3176": {
+      "key": "aI4B",
+      "code": "E1_GREMLIN",
+      "sourcePage": 8108,
+      "pt": "Gremlin Invasor",
+      "databaseLabels": {
+        "es": "Invasores"
+      }
+    },
+    "3177": {
+      "key": "ZY4B",
+      "code": "E1_BEHOLDER",
+      "sourcePage": 8108,
+      "pt": "Beholder Invasor",
+      "databaseLabels": {
+        "es": "Invasores"
+      }
+    },
+    "3178": {
+      "key": "ZI4B",
+      "code": "E1_ACIDUS",
+      "sourcePage": 8108,
+      "pt": "Wyvern Dourado",
+      "databaseLabels": {
+        "es": "Invasores",
+        "pt": "Wyvern Azul"
+      }
+    },
+    "3179": {
+      "key": "Y44B",
+      "code": "E1_ACIDUS_",
+      "sourcePage": 8108,
+      "pt": "Wyvern Azul",
+      "databaseLabels": {
+        "es": "Invasores",
+        "pt": "Wyvern Dourado"
+      }
+    },
+    "3180": {
+      "key": "Z44B",
+      "code": "E1_G_S_NYDHOG",
+      "sourcePage": 8108,
+      "pt": "Wyvern Gigante",
+      "databaseLabels": {
+        "es": "Invasores"
+      }
+    },
+    "3181": {
+      "key": "Zo4B",
+      "code": "E1_FELOCK",
+      "sourcePage": 8108,
+      "pt": "Capitão Ferlock",
+      "databaseLabels": {
+        "es": "Ferlock"
+      }
+    },
+    "3182": {
+      "key": "cI4B",
+      "code": "E2_ROTAR_ZAIRO",
+      "sourcePage": 8108,
+      "pt": "Giro-Goblin Invasor",
+      "databaseLabels": {
+        "es": "Invasores"
+      }
+    },
+    "3183": {
+      "key": "b44B",
+      "code": "E2_GREMLIN",
+      "sourcePage": 8108,
+      "pt": "Gremlin Invasor",
+      "databaseLabels": {
+        "es": "Invasores"
+      }
+    },
+    "3184": {
+      "key": "bI4B",
+      "code": "E2_BEHOLDER",
+      "sourcePage": 8108,
+      "pt": "Beholder Invasor",
+      "databaseLabels": {
+        "es": "Invasores"
+      }
+    },
+    "3185": {
+      "key": "a44B",
+      "code": "E2_ACIDUS",
+      "sourcePage": 8108,
+      "pt": "Wyvern Dourado",
+      "databaseLabels": {
+        "es": "Invasores",
+        "pt": "Wyvern Azul"
+      }
+    },
+    "3186": {
+      "key": "ao4B",
+      "code": "E2_ACIDUS_",
+      "sourcePage": 8108,
+      "pt": "Wyvern Azul",
+      "databaseLabels": {
+        "es": "Invasores",
+        "pt": "Wyvern Dourado"
+      }
+    },
+    "3187": {
+      "key": "bo4B",
+      "code": "E2_G_S_NYDHOG",
+      "sourcePage": 8108,
+      "pt": "Wyvern Gigante",
+      "databaseLabels": {
+        "es": "Invasores"
+      }
+    },
+    "3188": {
+      "key": "bY4B",
+      "code": "E2_FELOCK",
+      "sourcePage": 8108,
+      "pt": "Capitão Ferlock",
+      "databaseLabels": {
+        "es": "Ferlock"
+      }
+    },
+    "2020": {
+      "key": "hYoB",
+      "code": "RHYNCHO",
+      "sourcePage": 2127,
+      "pt": "Rhyncho"
+    },
+    "2021": {
+      "key": "hooB",
+      "code": "PHYLLA",
+      "sourcePage": 2127,
+      "pt": "Phylla"
+    },
+    "2320": {
+      "key": "a39KCA",
+      "code": "BAKONAWA_1",
+      "sourcePage": 2289,
+      "pt": "Bakonawa"
+    },
+    "2321": {
+      "key": "h39KCA",
+      "code": "BAKONAWA_2",
+      "sourcePage": 2289,
+      "pt": "Bakonawa Depois da Lua"
+    },
+    "2322": {
+      "key": "i39KCA",
+      "code": "BAKONAWA_3",
+      "sourcePage": 2289,
+      "pt": "Bakonawa Enfurecido"
+    },
+    "2334": {
+      "key": "jX9KCA",
+      "code": "G_WAKWAK",
+      "sourcePage": 2289,
+      "pt": "Fantoche de Bakonawa"
+    },
+    "2327": {
+      "key": "wDSvCA",
+      "code": "BANGUNGOT_3",
+      "pt": "Pilar dos Espíritos",
+      "sourcePage": 2287
+    },
+    "1646": {
+      "key": "L4kB",
+      "code": "B_SEYREN",
+      "sourcePage": 2270,
+      "pt": "Lorde Seyren"
+    },
+    "1647": {
+      "key": "MIkB",
+      "code": "B_EREMES",
+      "sourcePage": 2270,
+      "pt": "Algoz Eremes"
+    },
+    "1648": {
+      "key": "MYkB",
+      "code": "B_HARWORD",
+      "sourcePage": 2270,
+      "pt": "Mestre-ferreiro Harword",
+      "ptAliases": [
+        "Mestre-Ferreiro Howard"
+      ]
+    },
+    "1649": {
+      "key": "MokB",
+      "code": "B_MAGALETA",
+      "sourcePage": 2270,
+      "pt": "Sumo Margaretha",
+      "ptAliases": [
+        "Sumo Sacerdotisa Margaretha"
+      ]
+    },
+    "1650": {
+      "key": "M4kB",
+      "code": "B_SHECIL",
+      "sourcePage": 2270,
+      "pt": "Atiradora Cecil",
+      "ptAliases": [
+        "Atiradora de Elite Cecil"
+      ]
+    },
+    "1651": {
+      "key": "NIkB",
+      "code": "B_KATRINN",
+      "sourcePage": 2270,
+      "pt": "Arquimaga Kathryne"
+    },
+    "2235": {
+      "key": "LIsB",
+      "code": "B_RANDEL",
+      "sourcePage": 2270,
+      "pt": "Paladino Randel"
+    },
+    "2236": {
+      "key": "LYsB",
+      "code": "B_FLAMEL",
+      "sourcePage": 2270,
+      "pt": "Criador Flamer",
+      "ptAliases": [
+        "Criador Flamel"
+      ]
+    },
+    "2237": {
+      "key": "LosB",
+      "code": "B_CELIA",
+      "sourcePage": 2270,
+      "pt": "Professora Celia"
+    },
+    "2238": {
+      "key": "L4sB",
+      "code": "B_CHEN",
+      "sourcePage": 2270,
+      "pt": "Mestre Chen"
+    },
+    "2239": {
+      "key": "MIsB",
+      "code": "B_GERTIE",
+      "sourcePage": 2270,
+      "pt": "Desordeira Gertie"
+    },
+    "2240": {
+      "key": "MYsB",
+      "code": "B_ALPHOCCIO",
+      "sourcePage": 2270,
+      "pt": "Menestrel Alphoccio"
+    },
+    "2241": {
+      "key": "MosB",
+      "code": "B_TRENTINI",
+      "sourcePage": 2270,
+      "pt": "Cigana Trentini"
+    },
+    "1664": {
+      "key": "QYkB",
+      "code": "POTON_CANON",
+      "sourcePage": 2174,
+      "pt": "Canhão de Fóton",
+      "ptAliases": [
+        "Canhões de Fótons"
+      ]
+    },
+    "1669": {
+      "key": "RokB",
+      "code": "DIMIK",
+      "sourcePage": 2174,
+      "pt": "Dimik Roxo",
+      "ptAliases": [
+        "Seguranças",
+        "Guardas"
+      ]
+    },
+    "1674": {
+      "key": "S4kB",
+      "code": "MONEMUS",
+      "sourcePage": 2174,
+      "pt": "Monemus",
+      "ptAliases": [
+        "Interruptores"
+      ]
+    },
+    "1675": {
+      "key": "TIkB",
+      "code": "VENATU",
+      "sourcePage": 2174,
+      "pt": "Venatu Vermelho",
+      "ptAliases": [
+        "Guardas"
+      ]
+    },
+    "1956": {
+      "key": "R4oB",
+      "code": "NAGHT_SIEGER",
+      "sourcePage": 2208,
+      "pt": "Naght Sieger"
+    },
+    "1957": {
+      "key": "SIoB",
+      "code": "ENTWEIHEN",
+      "sourcePage": 2208,
+      "pt": "Entweihen Crothen"
+    },
+    "2450": {
+      "key": "wosB",
+      "code": "THIEF_PORING",
+      "sourcePage": 2303,
+      "pt": "Poring Suspeito",
+      "ptAliases": [
+        "Porings Suspeitos"
+      ]
+    },
+    "2451": {
+      "key": "w4sB",
+      "code": "BABY_STRANGE",
+      "sourcePage": 2303,
+      "pt": "Bebê Suspeito",
+      "ptAliases": [
+        "Bebê Suspeitos"
+      ]
+    },
+    "2244": {
+      "key": "NYsB",
+      "code": "QUEST_CHEN",
+      "sourcePage": 2270,
+      "pt": "Mestre",
+      "ptAliases": [
+        "Cobaias Humanas"
+      ]
+    },
+    "3029": {
+      "key": "E4wB",
+      "code": "GRIM_REAPER_ANKOU",
+      "sourcePage": 2313,
+      "pt": "Ceifador Ankou"
+    },
+    "3010": {
+      "key": "FYwB",
+      "code": "EP14_3_DEATH_A_MOB1",
+      "sourcePage": 2313,
+      "pt": "Bebê Orc Caído",
+      "ptAliases": [
+        "Filhotes de Orc Caído"
+      ]
+    },
+    "3011": {
+      "key": "FowB",
+      "code": "EP14_3_DEATH_A_MOB2",
+      "sourcePage": 2313,
+      "pt": "Filhote de Lobo Caído",
+      "ptAliases": [
+        "Filhotes de Lobo Caído"
+      ]
+    },
+    "3012": {
+      "key": "F4wB",
+      "code": "EP14_3_DEATH_A_MOB3",
+      "sourcePage": 2313,
+      "pt": "Farmiliar Caído",
+      "ptAliases": [
+        "Familiar Caídos"
+      ]
+    },
+    "3013": {
+      "key": "GIwB",
+      "code": "EP14_3_DEATH_B_MOB1",
+      "sourcePage": 2313,
+      "pt": "Orc Caído",
+      "ptAliases": [
+        "Orcs Caídos"
+      ]
+    },
+    "3014": {
+      "key": "GYwB",
+      "code": "EP14_3_DEATH_B_MOB2",
+      "sourcePage": 2313,
+      "pt": "Lobo Caído",
+      "ptAliases": [
+        "Lobos Caídos"
+      ]
+    },
+    "3015": {
+      "key": "GowB",
+      "code": "EP14_3_DEATH_B_MOB3",
+      "sourcePage": 2313,
+      "pt": "Fen Caído",
+      "ptAliases": [
+        "Fens Caídos"
+      ]
+    },
+    "3016": {
+      "key": "HYwB",
+      "code": "EP14_3_DEATH_C_MOB1",
+      "sourcePage": 2313,
+      "pt": "Orc Zumbi Caído",
+      "ptAliases": [
+        "Zumbis Caídos"
+      ]
+    },
+    "3017": {
+      "key": "G4wB",
+      "code": "EP14_3_DEATH_C_MOB2",
+      "sourcePage": 2313,
+      "pt": "Verit Caído",
+      "ptAliases": [
+        "Verits Caídos"
+      ]
+    },
+    "3018": {
+      "key": "HIwB",
+      "code": "EP14_3_DEATH_C_MOB3",
+      "sourcePage": 2313,
+      "pt": "Megalodon Caído",
+      "ptAliases": [
+        "Megalodons Caídos"
+      ]
+    },
+    "1592": {
+      "key": "BYkB",
+      "code": "A_MOBSTER",
+      "sourcePage": 2168,
+      "pt": "Yakuza",
+      "ptAliases": [
+        "Gangsters"
+      ]
+    },
+    "2242": {
+      "key": "M4sB",
+      "code": "MD_DESERT_WOLF",
+      "sourcePage": 2271,
+      "pt": "Cobaia Faminta",
+      "ptAliases": [
+        "Animais Famintos"
+      ]
+    },
+    "2243": {
+      "key": "NIsB",
+      "code": "MD_DESERT_WOLF_B",
+      "sourcePage": 2271,
+      "pt": "Cobaia Faminta",
+      "ptAliases": [
+        "Cobaias Famintas"
+      ]
+    },
+    "2317": {
+      "key": "a4sB",
+      "code": "BANGUNGOT_1",
+      "sourcePage": 2282,
+      "pt": "Bangungot"
+    },
+    "2999": {
+      "key": "/YsB",
+      "code": "EP14_MORS_BOSSA",
+      "sourcePage": 2314,
+      "pt": "Necromante de Morroc",
+      "ptAliases": [
+        "Necromante"
+      ]
+    },
+    "3000": {
+      "key": "/osB",
+      "code": "EP14_MORS_BOSSB",
+      "sourcePage": 2314,
+      "pt": "Necromante de Morroc"
+    },
+    "3001": {
+      "key": "A4wB",
+      "code": "EP14_MORS_MOB1",
+      "sourcePage": 2314,
+      "pt": "Carniçal Profano",
+      "ptAliases": [
+        "Carniçais Profanos"
+      ]
+    },
+    "3002": {
+      "key": "BIwB",
+      "code": "EP14_MORS_MOB2",
+      "sourcePage": 2314,
+      "pt": "Múmia Profana"
+    },
+    "3003": {
+      "key": "BYwB",
+      "code": "EP14_MORS_MOB3",
+      "sourcePage": 2314,
+      "pt": "Esqueleto Profano",
+      "ptAliases": [
+        "Arqueiro Profano"
+      ]
+    },
+    "3004": {
+      "key": "BowB",
+      "code": "EP14_MORS_MOB4",
+      "sourcePage": 2314,
+      "pt": "Aparição Profana"
+    },
+    "3005": {
+      "key": "B4wB",
+      "code": "EP14_MORS_MOB5",
+      "sourcePage": 2314,
+      "pt": "Verit Profano"
+    },
+    "2443": {
+      "key": "u4sB",
+      "code": "AIRA",
+      "sourcePage": 2127,
+      "pt": "Aira"
+    },
+    "2444": {
+      "key": "vIsB",
+      "code": "KULUNA",
+      "sourcePage": 2127,
+      "pt": "Kuluna"
+    },
+    "2445": {
+      "key": "vYsB",
+      "code": "MALLINA",
+      "sourcePage": 2127,
+      "pt": "Mallina"
+    },
+    "2446": {
+      "key": "vosB",
+      "code": "EZELLA",
+      "sourcePage": 2127,
+      "pt": "Ezella"
+    },
+    "2447": {
+      "key": "v4sB",
+      "code": "LUNE",
+      "sourcePage": 2127,
+      "pt": "Lune"
+    },
+    "2448": {
+      "key": "wIsB",
+      "code": "MORIN",
+      "sourcePage": 2127,
+      "pt": "Morin"
+    },
+    "2449": {
+      "key": "wYsB",
+      "code": "NASARIN",
+      "sourcePage": 2127,
+      "pt": "Nasarin"
+    },
+    "1733": {
+      "key": "h4kB",
+      "code": "KIEL",
+      "sourcePage": 2127,
+      "pt": "Kiel",
+      "ptAliases": [
+        "Kiehl"
+      ]
+    },
+    "1875": {
+      "key": "FIoB",
+      "code": "TRISTAN_3RD",
+      "sourcePage": 2195,
+      "pt": "Tristan III",
+      "ptAliases": [
+        "Tristam III"
+      ]
+    },
+    "1985": {
+      "key": "YooB",
+      "code": "DANDELION",
+      "sourcePage": 2216,
+      "pt": "Dandelion",
+      "ptAliases": [
+        "Membros da Dandelion"
+      ]
+    },
+    "21533": {
+      "key": "d5IB",
+      "code": "EP19_MD_JUNCEA_S",
+      "sourcePage": 11853,
+      "pt": "Juncea de Simulação"
+    },
+    "20827": {
+      "key": "NAlyDA",
+      "code": "4JOB_DOOMK",
+      "sourcePage": 10314,
+      "pt": "Dumk Possuído"
+    },
+    "20667": {
+      "key": "U17qBw",
+      "code": "MD_SILVA_PAPILIA",
+      "sourcePage": 10108,
+      "pt": "Papilia Violeta"
+    },
+    "20659": {
+      "key": "e5AB",
+      "code": "MD_PITAYA_BOSS",
+      "sourcePage": 10106,
+      "pt": "Chefe Pitaya",
+      "ptAliases": [
+        "Árvore de Pitaya"
+      ]
+    },
+    "20660": {
+      "key": "fZAB",
+      "code": "MD_PITAYA_R",
+      "sourcePage": 10106,
+      "pt": "Pitaya Vermelha"
+    },
+    "20661": {
+      "key": "f5AB",
+      "code": "MD_PITAYA_Y",
+      "sourcePage": 10106,
+      "pt": "Pitaya Amarela"
+    },
+    "20662": {
+      "key": "epAB",
+      "code": "MD_PITAYA_B",
+      "sourcePage": 10106,
+      "pt": "Pitaya Azul"
+    },
+    "20663": {
+      "key": "fpAB",
+      "code": "MD_PITAYA_V",
+      "sourcePage": 10106,
+      "pt": "Pitaya Violeta",
+      "ptAliases": [
+        "Pitaya Roxa"
+      ]
+    },
+    "20664": {
+      "key": "fJAB",
+      "code": "MD_PITAYA_G",
+      "sourcePage": 10106,
+      "pt": "Pitaya Verde"
+    },
+    "20699": {
+      "key": "4uTrBw",
+      "code": "G_BELLARE3",
+      "sourcePage": 10105,
+      "pt": "Caça-Coração Emboscador",
+      "ptAliases": [
+        "Emboscadores"
+      ]
+    },
+    "21444": {
+      "key": "IZIB",
+      "code": "MD_NINJA_GHOST",
+      "sourcePage": 11119,
+      "pt": "Alma de Yeongwi"
+    },
+    "1629": {
+      "key": "HYkB",
+      "code": "HILL_WIND",
+      "sourcePage": 7890,
+      "pt": "Vento da Colina"
+    },
+    "3626": {
+      "key": "l44B",
+      "code": "EP16_2_H_HUNTER_V",
+      "sourcePage": 8371,
+      "pt": "Caça-Coração Gigante"
+    },
+    "3627": {
+      "key": "lo4B",
+      "code": "EP16_2_H_HUNTER_MD",
+      "sourcePage": 8371,
+      "pt": "Caça-Coração"
+    },
+    "3628": {
+      "key": "lY4B",
+      "code": "EP16_2_H_HUNTER_EV",
+      "sourcePage": 8371,
+      "pt": "Malícia"
+    },
+    "3810": {
+      "key": "JY4B",
+      "code": "MD_KING_PORING",
+      "sourcePage": 7890,
+      "pt": "Rei Poring"
+    },
+    "3811": {
+      "key": "JI4B",
+      "code": "MD_GOLDRING",
+      "sourcePage": 7890,
+      "pt": "Dourading Gigante"
+    },
+    "3812": {
+      "key": "Io4B",
+      "code": "MD_AMERING",
+      "sourcePage": 7890,
+      "pt": "Amering Gigante"
+    },
+    "3813": {
+      "key": "I44B",
+      "code": "MD_DROPS",
+      "sourcePage": 7890,
+      "pt": "Drops Encorpado"
+    },
+    "3814": {
+      "key": "J44B",
+      "code": "MD_POPORING",
+      "sourcePage": 7890,
+      "pt": "Poporing Encorpado"
+    },
+    "3815": {
+      "key": "KI4B",
+      "code": "MD_PORING",
+      "sourcePage": 7890,
+      "pt": "Poring Encorpado"
+    },
+    "3816": {
+      "key": "Jo4B",
+      "code": "MD_MARIN",
+      "sourcePage": 7890,
+      "pt": "Marin Encorpado"
+    },
+    "21445": {
+      "key": "eAVdDQ",
+      "code": "MD_HAPPY_CLOUD",
+      "sourcePage": 11114,
+      "pt": "Heeun"
+    }
+  },
+  "statTooltips": {
+    "POD": {
+      "items": [
+        311076,
+        311077
+      ]
+    },
+    "SAB": {
+      "items": [
+        311078,
+        311079
+      ]
+    },
+    "FEI": {
+      "items": [
+        311080,
+        311081
+      ]
+    },
+    "STA": {
+      "items": [
+        311082,
+        311083
+      ]
+    },
+    "CRV": {
+      "items": [
+        311084,
+        311085
+      ]
+    },
+    "CON": {
+      "items": [
+        311086,
+        311087
+      ]
+    },
+    "C.Mais": {
+      "items": [
+        24761
+      ],
+      "spelling": {
+        "en": "H.Plus"
+      }
+    },
+    "T.CRIT": {
+      "items": [
+        300366,
+        300368
+      ],
+      "spelling": {
+        "en": "C.Rate",
+        "pt": "T.CRÍT"
+      }
+    },
+    "CRIT": {
+      "items": [
+        300366,
+        300368
+      ],
+      "spelling": {
+        "pt": "CRÍT"
+      }
+    }
+  },
+  "npcNavigationConflicts": {
+    "14128": {
+      "at": [
+        "dic_in01",
+        294,
+        276
+      ],
+      "pt": "Ajudante Secreto",
+      "esNavigation": "Jarute HesLanta",
+      "esActor": "Cheshire",
+      "quest": 17580,
+      "field": "Summary"
+    },
+    "14190": {
+      "at": [
+        "dicastes01",
+        117,
+        262
+      ],
+      "pt": "Frede",
+      "esNavigation": "Brian",
+      "esActor": "Frede",
+      "quest": 11172,
+      "field": "Summary"
+    },
+    "14194": {
+      "at": [
+        "dic_dun01",
+        205,
+        43
+      ],
+      "pt": "Brian",
+      "esNavigation": "John",
+      "esActor": "Brian",
+      "quest": 11172,
+      "field": "Summary"
+    },
+    "14195": {
+      "at": [
+        "dic_dun01",
+        235,
+        243
+      ],
+      "pt": "John",
+      "esNavigation": "Tyler",
+      "esActor": "John",
+      "quest": 11172,
+      "field": "Summary"
+    },
+    "14196": {
+      "at": [
+        "dic_dun01",
+        153,
+        107
+      ],
+      "pt": "Tyler",
+      "esNavigation": "Rosa",
+      "esActor": "Tyler",
+      "quest": 11172,
+      "field": "Summary"
+    },
+    "14197": {
+      "at": [
+        "dic_dun02",
+        111,
+        127
+      ],
+      "pt": "Rose",
+      "esNavigation": "Bain",
+      "esActor": "Rose",
+      "quest": 11172,
+      "field": "Summary"
+    },
+    "14198": {
+      "at": [
+        "dic_dun01",
+        64,
+        107
+      ],
+      "pt": "Bain",
+      "esNavigation": "Lash",
+      "esActor": "Bain",
+      "quest": 11172,
+      "field": "Summary"
+    },
+    "14199": {
+      "at": [
+        "dic_dun01",
+        58,
+        225
+      ],
+      "pt": "Lash",
+      "esNavigation": "Bouy",
+      "esActor": "Lash",
+      "quest": 11172,
+      "field": "Summary"
+    },
+    "14200": {
+      "at": [
+        "dic_in01",
+        349,
+        129
+      ],
+      "pt": "Bouy",
+      "esNavigation": "Agente Pata de Gato",
+      "esActor": "Bouy",
+      "quest": 11173,
+      "field": "Summary"
+    },
+    "14201": {
+      "at": [
+        "moc_para01",
+        44,
+        19
+      ],
+      "pt": "Agente Pata de Gato",
+      "esNavigation": "Gato"
+    },
+    "14204": {
+      "at": [
+        "moc_fild20",
+        368,
+        197
+      ],
+      "pt": "Gato",
+      "esNavigation": "Justiciero Sucio"
+    },
+    "14206": {
+      "at": [
+        "moc_fild22b",
+        182,
+        179
+      ],
+      "pt": "Agente Pata de Gato",
+      "esNavigation": "Gato"
+    },
+    "14210": {
+      "at": [
+        "dic_dun01",
+        266,
+        113
+      ],
+      "pt": "Sapha Curioso",
+      "esNavigation": "Entrada a la Mazmorra Scaraba"
+    },
+    "14212": {
+      "at": [
+        "mid_camp",
+        148,
+        222
+      ],
+      "pt": "Theore",
+      "esNavigation": "Arbusto",
+      "esActor": "Theore",
+      "quest": 11182,
+      "field": "Title"
+    },
+    "14216": {
+      "at": [
+        "spl_fild02",
+        103,
+        344
+      ],
+      "pt": "Fada",
+      "esNavigation": "Temporizador de arbusto 1"
+    },
+    "14217": {
+      "at": [
+        "spl_fild02",
+        103,
+        344
+      ],
+      "pt": "Fada",
+      "esNavigation": "Temporizador de arbusto 1"
+    },
+    "14218": {
+      "at": [
+        "spl_fild02",
+        103,
+        344
+      ],
+      "pt": "Fada",
+      "esNavigation": "Temporizador de arbusto 1"
+    },
+    "14219": {
+      "at": [
+        "spl_fild02",
+        261,
+        323
+      ],
+      "pt": "Fada",
+      "esNavigation": "Temporizador de arbusto 1"
+    },
+    "14220": {
+      "at": [
+        "spl_fild02",
+        261,
+        323
+      ],
+      "pt": "Fada",
+      "esNavigation": "Temporizador de arbusto 1"
+    },
+    "14221": {
+      "at": [
+        "spl_fild02",
+        261,
+        323
+      ],
+      "pt": "Fada",
+      "esNavigation": "Temporizador de arbusto 1"
+    },
+    "14222": {
+      "at": [
+        "spl_fild02",
+        137,
+        305
+      ],
+      "pt": "Fada",
+      "esNavigation": "Temporizador de arbusto 1"
+    },
+    "14223": {
+      "at": [
+        "spl_fild02",
+        137,
+        305
+      ],
+      "pt": "Fada",
+      "esNavigation": "Temporizador de arbusto 1"
+    },
+    "14224": {
+      "at": [
+        "spl_fild02",
+        137,
+        305
+      ],
+      "pt": "Fada",
+      "esNavigation": "Temporizador de arbusto 1"
+    },
+    "14228": {
+      "at": [
+        "spl_fild02",
+        186,
+        260
+      ],
+      "pt": "Fada",
+      "esNavigation": "Temporizador de arbusto 1"
+    },
+    "14229": {
+      "at": [
+        "spl_fild02",
+        186,
+        260
+      ],
+      "pt": "Fada",
+      "esNavigation": "Temporizador de arbusto 1"
+    },
+    "14230": {
+      "at": [
+        "spl_fild02",
+        186,
+        260
+      ],
+      "pt": "Fada",
+      "esNavigation": "Temporizador de arbusto 1"
+    },
+    "14232": {
+      "at": [
+        "splendide",
+        119,
+        138
+      ],
+      "pt": "Kusmi",
+      "esNavigation": "Theodore",
+      "esActor": "Kusmi",
+      "quest": 11188,
+      "field": "Summary"
+    },
+    "14233": {
+      "at": [
+        "splendide",
+        304,
+        295
+      ],
+      "pt": "Theodore",
+      "esNavigation": "Pauchon",
+      "esActor": "Theodore",
+      "quest": 11194,
+      "field": "Summary"
+    },
+    "14234": {
+      "at": [
+        "splendide",
+        168,
+        301
+      ],
+      "pt": "Pauchon",
+      "esNavigation": "Soldado Laphine",
+      "esActor": "Pauchon",
+      "quest": 11200,
+      "field": "Summary"
+    },
+    "14235": {
+      "at": [
+        "splendide",
+        262,
+        376
+      ],
+      "pt": "Soldado Laphine",
+      "esNavigation": "Admin. del depósito",
+      "esActor": "recluta laphine",
+      "quest": 11190,
+      "field": "Description"
+    },
+    "14236": {
+      "at": [
+        "mora",
+        185,
+        163
+      ],
+      "pt": "Gerente de Armazém",
+      "esNavigation": "Rondo",
+      "esActor": "administrador del Depósito",
+      "quest": 11198,
+      "field": "Description"
+    },
+    "14237": {
+      "at": [
+        "mora",
+        35,
+        119
+      ],
+      "pt": "Rondo",
+      "esNavigation": "Lilitia",
+      "esActor": "Rondo",
+      "quest": 11192,
+      "field": "Summary"
+    },
+    "14238": {
+      "at": [
+        "mora",
+        98,
+        66
+      ],
+      "pt": "Lilitia",
+      "esNavigation": "Zumbido",
+      "esActor": "Lilitia",
+      "quest": 11198,
+      "field": "Summary"
+    },
+    "14239": {
+      "at": [
+        "mora",
+        139,
+        102
+      ],
+      "pt": "Humming",
+      "esNavigation": "Jones",
+      "esActor": "Humming",
+      "quest": 11204,
+      "field": "Summary"
+    },
+    "14240": {
+      "at": [
+        "mora",
+        55,
+        124
+      ],
+      "pt": "Jones",
+      "esNavigation": "Daphrer",
+      "esActor": "Jones",
+      "quest": 11206,
+      "field": "Summary"
+    },
+    "14241": {
+      "at": [
+        "splendide",
+        121,
+        260
+      ],
+      "pt": "Daphrer",
+      "esNavigation": "Guía teórica",
+      "esActor": "Daphrer",
+      "quest": 11208,
+      "field": "Summary"
+    },
+    "14243": {
+      "at": [
+        "bif_fild01",
+        335,
+        168
+      ],
+      "pt": "Cheshire",
+      "esNavigation": "Cajas de Mercancías Apiladas",
+      "esActor": "Cheshire",
+      "quest": 7207,
+      "field": "Title"
+    },
+    "14244": {
+      "at": [
+        "dicastes02",
+        103,
+        190
+      ],
+      "pt": "Cheshire",
+      "esNavigation": "Cajas de Mercancías Apiladas",
+      "esActor": "Cheshire",
+      "quest": 7200,
+      "field": "Summary"
+    },
+    "14245": {
+      "at": [
+        "mora",
+        133,
+        80
+      ],
+      "pt": "Elephantine",
+      "esNavigation": "Hotcha"
+    },
+    "14246": {
+      "at": [
+        "mora",
+        115,
+        98
+      ],
+      "pt": "Hotcha",
+      "esNavigation": "Bow-wow"
+    },
+    "14247": {
+      "at": [
+        "mora",
+        119,
+        103
+      ],
+      "pt": "Bow-wow",
+      "esNavigation": "Distribuidor General Good"
+    },
+    "14248": {
+      "at": [
+        "mora",
+        119,
+        118
+      ],
+      "pt": "Mercador de Produtos Gerais",
+      "esNavigation": "Woof-grrr"
+    },
+    "14249": {
+      "at": [
+        "mora",
+        124,
+        108
+      ],
+      "pt": "Woof-grrr",
+      "esNavigation": "Comerciante de mercancías"
+    },
+    "14250": {
+      "at": [
+        "mora",
+        127,
+        112
+      ],
+      "pt": "Negociante Mercadora",
+      "esNavigation": "Guía del Alma"
+    },
+    "14251": {
+      "at": [
+        "mora",
+        170,
+        101
+      ],
+      "pt": "Guia da Alma",
+      "esNavigation": "Inicialización Mora Sanjo"
+    },
+    "14256": {
+      "at": [
+        "mora",
+        116,
+        165
+      ],
+      "pt": "Chefão dos Cavaleiros",
+      "esNavigation": "Regente de los Caballeros"
+    },
+    "14257": {
+      "at": [
+        "mora",
+        114,
+        163
+      ],
+      "pt": "Regente dos Cavaleiros",
+      "esNavigation": "Líder de Caballeros"
+    },
+    "14280": {
+      "at": [
+        "mora",
+        31,
+        138
+      ],
+      "pt": "Pesquisador de Mora",
+      "esNavigation": "Sombra negra"
+    },
+    "14290": {
+      "at": [
+        "mora",
+        140,
+        186
+      ],
+      "pt": "Rafflesia Filósofo",
+      "esNavigation": "Viajero Enojado"
+    },
+    "14303": {
+      "at": [
+        "mora",
+        117,
+        66
+      ],
+      "pt": "Euridi",
+      "esNavigation": "Amiga de Euridi",
+      "esActor": "Euridi",
+      "quest": 1110,
+      "field": "Summary"
+    },
+    "14304": {
+      "at": [
+        "mora",
+        115,
+        68
+      ],
+      "pt": "Amiga de Euridi",
+      "esNavigation": "Pitt",
+      "esActor": "amiga de Euridi",
+      "quest": 1117,
+      "field": "Summary"
+    },
+    "14305": {
+      "at": [
+        "mora",
+        65,
+        145
+      ],
+      "pt": "Pitt",
+      "esNavigation": "Lope",
+      "esActor": "Pitt",
+      "quest": 1111,
+      "field": "Description"
+    },
+    "14307": {
+      "at": [
+        "mora",
+        105,
+        176
+      ],
+      "pt": "Mestre Alfaiate",
+      "esNavigation": "Artesano de Colgantes"
+    },
+    "14308": {
+      "at": [
+        "mora",
+        123,
+        177
+      ],
+      "pt": "Joalheiro",
+      "esNavigation": "Bulberry Westhood"
+    },
+    "14309": {
+      "at": [
+        "mora",
+        134,
+        166
+      ],
+      "pt": "Bulberry Westhood",
+      "esNavigation": "Residente de Mora"
+    },
+    "14319": {
+      "at": [
+        "mora",
+        43,
+        127
+      ],
+      "pt": "Gerente da Estalagem",
+      "esNavigation": "Cajón"
+    },
+    "14321": {
+      "at": [
+        "mora",
+        106,
+        117
+      ],
+      "pt": "Fabricante de Aljava",
+      "esNavigation": "Soldado Laphine"
+    },
+    "14322": {
+      "at": [
+        "bif_fild01",
+        158,
+        340
+      ],
+      "pt": "Soldado Laphine",
+      "esNavigation": "Túnel de troncos"
+    },
+    "14324": {
+      "at": [
+        "mora",
+        48,
+        152
+      ],
+      "pt": "Jovem Desconfiado",
+      "esNavigation": "Administrador de la Nube Forestal"
+    },
+    "14357": {
+      "at": [
+        "ecl_in02",
+        98,
+        32
+      ],
+      "pt": "Guarda de Eclage",
+      "esNavigation": "Wuhari"
+    },
+    "14359": {
+      "at": [
+        "eclage",
+        282,
+        255
+      ],
+      "pt": "Wuhari",
+      "esNavigation": "Wuhuru",
+      "esActor": "Wuhari",
+      "quest": 14118,
+      "field": "Title"
+    },
+    "14360": {
+      "at": [
+        "ecl_in02",
+        149,
+        117
+      ],
+      "pt": "Wuhuru",
+      "esNavigation": "Masione",
+      "esActor": "Wuhuru",
+      "quest": 14123,
+      "field": "Title"
+    },
+    "14361": {
+      "at": [
+        "eclage",
+        200,
+        272
+      ],
+      "pt": "Masione",
+      "esNavigation": "Goatie",
+      "esActor": "Masione",
+      "quest": 14126,
+      "field": "Description"
+    },
+    "14362": {
+      "at": [
+        "eclage",
+        163,
+        228
+      ],
+      "pt": "Goatie",
+      "esNavigation": "Svery",
+      "esActor": "Goatie",
+      "quest": 14126,
+      "field": "Summary"
+    },
+    "14363": {
+      "at": [
+        "eclage",
+        170,
+        195
+      ],
+      "pt": "Svery",
+      "esNavigation": "Pompe",
+      "esActor": "Svery",
+      "quest": 14128,
+      "field": "Description"
+    },
+    "14364": {
+      "at": [
+        "eclage",
+        126,
+        151
+      ],
+      "pt": "Pompe",
+      "esNavigation": "Giranni",
+      "esActor": "Pompe",
+      "quest": 14135,
+      "field": "Title"
+    },
+    "14365": {
+      "at": [
+        "ecl_fild01",
+        70,
+        285
+      ],
+      "pt": "Giranni",
+      "esNavigation": "Un cadáver de Laphine",
+      "esActor": "Giranni",
+      "quest": 14138,
+      "field": "Summary"
+    },
+    "14366": {
+      "at": [
+        "ecl_fild01",
+        269,
+        165
+      ],
+      "pt": "Um cadáver de Laphine",
+      "esNavigation": "Dandy"
+    },
+    "17194": {
+      "at": [
+        "ra_in01",
+        235,
+        194
+      ],
+      "pt": "Katinshuell",
+      "esNavigation": "Catinshuell",
+      "esActor": "Katinshuell",
+      "quest": 8108,
+      "field": "Title"
+    },
+    "17196": {
+      "at": [
+        "rachel",
+        73,
+        244
+      ],
+      "pt": "Lachellen",
+      "esNavigation": "Lachelles",
+      "esActor": "Lachellen",
+      "quest": 8107,
+      "field": "Title"
+    },
+    "20421": {
+      "at": [
+        "yuno",
+        129,
+        156
+      ],
+      "pt": "Luc Tomwa",
+      "esNavigation": "Corazón de cadena",
+      "esActor": "Chainheart",
+      "quest": 10090,
+      "field": "Summary"
+    },
+    "14415": {
+      "at": [
+        "ecl_fild01",
+        100,
+        323
+      ],
+      "pt": "Guarda de segurança",
+      "esNavigation": "Funcionario de inmigración",
+      "esActor": "guardia de seguridad",
+      "quest": 11311,
+      "field": "Summary"
+    },
+    "14417": {
+      "at": [
+        "ecl_fild01",
+        111,
+        320
+      ],
+      "pt": "Oficial de Imigração",
+      "esNavigation": "Turista",
+      "esActor": "oficial de inmigración",
+      "quest": 11310,
+      "field": "Description"
+    },
+    "14429": {
+      "at": [
+        "eclage",
+        102,
+        32
+      ],
+      "pt": "Fada Carpinteira",
+      "esNavigation": "Golie",
+      "esActor": "Fon",
+      "quest": 11314,
+      "field": "Summary"
+    },
+    "14432": {
+      "at": [
+        "ecl_fild01",
+        192,
+        94
+      ],
+      "pt": "Golie",
+      "esNavigation": "Glaces",
+      "esActor": "Golie",
+      "quest": 11313,
+      "field": "Summary"
+    },
+    "14433": {
+      "at": [
+        "eclage",
+        283,
+        275
+      ],
+      "pt": "Glaces",
+      "esNavigation": "Yube",
+      "esActor": "Glaces",
+      "quest": 11315,
+      "field": "Summary"
+    },
+    "14434": {
+      "at": [
+        "eclage",
+        191,
+        200
+      ],
+      "pt": "Yube",
+      "esNavigation": "Barato",
+      "esActor": "Yube",
+      "quest": 11316,
+      "field": "Summary"
+    },
+    "14435": {
+      "at": [
+        "ecl_in01",
+        73,
+        51
+      ],
+      "pt": "Murah",
+      "esNavigation": "Shul",
+      "esActor": "Murah",
+      "quest": 11318,
+      "field": "Summary"
+    },
+    "14436": {
+      "at": [
+        "eclage",
+        265,
+        166
+      ],
+      "pt": "Shul",
+      "esNavigation": "Este",
+      "esActor": "Shul",
+      "quest": 11319,
+      "field": "Summary"
+    },
+    "14437": {
+      "at": [
+        "eclage",
+        137,
+        169
+      ],
+      "pt": "Tato",
+      "esNavigation": "Moreng",
+      "esActor": "Tato",
+      "quest": 11320,
+      "field": "Summary"
+    },
+    "14438": {
+      "at": [
+        "eclage",
+        266,
+        216
+      ],
+      "pt": "Moreng",
+      "esNavigation": "Anciano",
+      "esActor": "Moreng",
+      "quest": 11324,
+      "field": "Summary"
+    },
+    "14439": {
+      "at": [
+        "ecl_in01",
+        60,
+        71
+      ],
+      "pt": "Velho",
+      "esNavigation": "Viajero",
+      "esActor": "anciano",
+      "quest": 11326,
+      "field": "Summary"
+    },
+    "14440": {
+      "at": [
+        "ecl_fild01",
+        97,
+        315
+      ],
+      "pt": "Viajante",
+      "esNavigation": "Comerciante de sacos",
+      "esActor": "viajante",
+      "quest": 11327,
+      "field": "Summary"
+    },
+    "14441": {
+      "at": [
+        "ecl_in01",
+        70,
+        88
+      ],
+      "pt": "Mercador Sack",
+      "esNavigation": "Oliver",
+      "esActor": "Comerciante",
+      "quest": 11328,
+      "field": "Summary"
+    },
+    "14442": {
+      "at": [
+        "ecl_in01",
+        44,
+        53
+      ],
+      "pt": "Entregador",
+      "esNavigation": "Du Lian",
+      "esActor": "repartidor",
+      "quest": 11333,
+      "field": "Description"
+    },
+    "18115": {
+      "at": [
+        "dew_fild01",
+        127,
+        240
+      ],
+      "pt": "Gatti",
+      "esNavigation": "Gatos",
+      "esActor": "Gatti",
+      "quest": 5053,
+      "field": "Summary"
+    },
+    "14409": {
+      "at": [
+        "eclage",
+        164,
+        102
+      ],
+      "pt": "Cruyan",
+      "esNavigation": "Balumin",
+      "esActor": "Cruyan",
+      "quest": 9231,
+      "field": "Description"
+    },
+    "14410": {
+      "at": [
+        "ecl_fild01",
+        98,
+        299
+      ],
+      "pt": "Balumin",
+      "esNavigation": "Comerciante errante",
+      "esActor": "Balumin",
+      "quest": 9232,
+      "field": "Description"
+    },
+    "14411": {
+      "at": [
+        "eclage",
+        222,
+        131
+      ],
+      "pt": "Mercador Errante",
+      "esNavigation": "Poppy",
+      "esActor": "Comerciante errante",
+      "quest": 9233,
+      "field": "Description"
+    },
+    "17247": {
+      "at": [
+        "veins",
+        181,
+        166
+      ],
+      "pt": "Lockenlock",
+      "esNavigation": "Rizar",
+      "esActor": "Lockenlock",
+      "quest": 3063,
+      "field": "Title"
+    },
+    "17248": {
+      "at": [
+        "veins",
+        227,
+        127
+      ],
+      "pt": "Ivory",
+      "esNavigation": "Marfil",
+      "esActor": "Ivory",
+      "quest": 3077,
+      "field": "Title"
+    },
+    "14231": {
+      "at": [
+        "splendide",
+        183,
+        117
+      ],
+      "pt": "Fada Exausta",
+      "esNavigation": "Kusmi",
+      "esActor": "hada de aspecto cansado",
+      "quest": 11187,
+      "field": "Description"
+    },
+    "16432": {
+      "at": [
+        "lighthalzen",
+        337,
+        232
+      ],
+      "pt": "Maku",
+      "esNavigation": "Pruebe",
+      "esActor": "Maku",
+      "quest": 12001,
+      "field": "Summary"
+    },
+    "14097": {
+      "at": [
+        "mid_campin",
+        93,
+        114
+      ],
+      "pt": "Guarda Aello",
+      "esNavigation": "Soldado",
+      "esActor": "Aello",
+      "quest": 7182,
+      "field": "Description"
+    },
+    "14101": {
+      "at": [
+        "mid_campin",
+        168,
+        128
+      ],
+      "pt": "Embaixador de Manuk",
+      "esNavigation": "Hound",
+      "esActor": "delegado de los saphas",
+      "quest": 7182,
+      "field": "Summary"
+    },
+    "14096": {
+      "at": [
+        "mid_camp",
+        223,
+        246
+      ],
+      "pt": "Viajante Maha",
+      "esNavigation": "Guardia Aello"
+    },
+    "14098": {
+      "at": [
+        "mid_campin",
+        111,
+        120
+      ],
+      "pt": "Soldado",
+      "esNavigation": "Sapha de Manuk"
+    },
+    "16744": {
+      "at": [
+        "airplane",
+        236,
+        63
+      ],
+      "pt": "Hallen",
+      "esNavigation": "Pabellones",
+      "esActor": "Hallen",
+      "quest": 8040,
+      "field": "Summary"
+    },
+    "14444": {
+      "at": [
+        "ecl_fild01",
+        222,
+        290
+      ],
+      "pt": "Laphine Cantando",
+      "esNavigation": "Laphine regador",
+      "esActor": "laphine cantante",
+      "quest": 13051,
+      "field": "Description"
+    },
+    "14445": {
+      "at": [
+        "ecl_fild01",
+        83,
+        263
+      ],
+      "pt": "Laphine Regando",
+      "esNavigation": "Laphine bailarina",
+      "esActor": "laphine regador",
+      "quest": 13052,
+      "field": "Description"
+    },
+    "14446": {
+      "at": [
+        "ecl_fild01",
+        163,
+        196
+      ],
+      "pt": "Laphine Dançando",
+      "esNavigation": "Laphine adorable",
+      "esActor": "laphine bailarín",
+      "quest": 13053,
+      "field": "Description"
+    },
+    "14447": {
+      "at": [
+        "ecl_fild01",
+        237,
+        181
+      ],
+      "pt": "Laphine Bonita",
+      "esNavigation": "Rosi",
+      "esActor": "laphine sonriente",
+      "quest": 13054,
+      "field": "Description"
+    },
+    "14448": {
+      "at": [
+        "ecl_tdun02",
+        99,
+        63
+      ],
+      "pt": "Rosi",
+      "esNavigation": "Euncheong",
+      "esActor": "Rossi",
+      "quest": 13056,
+      "field": "Summary"
+    },
+    "14449": {
+      "at": [
+        "ecl_tdun02",
+        84,
+        21
+      ],
+      "pt": "Rosi",
+      "esNavigation": "Euncheong",
+      "esActor": "Rossi",
+      "quest": 13056,
+      "field": "Summary"
+    },
+    "14450": {
+      "at": [
+        "ecl_tdun02",
+        22,
+        36
+      ],
+      "pt": "Rosi",
+      "esNavigation": "Euncheong",
+      "esActor": "Rossi",
+      "quest": 13056,
+      "field": "Summary"
+    },
+    "14451": {
+      "at": [
+        "ecl_tdun01",
+        11,
+        62
+      ],
+      "pt": "Euncheong",
+      "esNavigation": "Nuevo Oz",
+      "esActor": "Euncheong",
+      "quest": 13057,
+      "field": "Summary"
+    },
+    "14452": {
+      "at": [
+        "ecl_tdun01",
+        51,
+        103
+      ],
+      "pt": "Euncheong",
+      "esNavigation": "Nuevo Oz",
+      "esActor": "Euncheong",
+      "quest": 13057,
+      "field": "Summary"
+    },
+    "14453": {
+      "at": [
+        "ecl_tdun01",
+        98,
+        47
+      ],
+      "pt": "Euncheong",
+      "esNavigation": "Nuevo Oz",
+      "esActor": "Euncheong",
+      "quest": 13057,
+      "field": "Summary"
+    },
+    "14443": {
+      "at": [
+        "ecl_fild01",
+        190,
+        93
+      ],
+      "pt": "Fili",
+      "esNavigation": "Laphine cantante",
+      "esActor": "Fili",
+      "dialogueKey": "wZpe"
+    }
+  },
+  "statusEffects": {
+    "10797": {
+      "kind": "item",
+      "id": 100516,
+      "names": {
+        "pt": "Escuridão",
+        "en": "Deep Darkness",
+        "es": "Oscuridad Profunda"
+      },
+      "skillVariant": {
+        "id": 5204,
+        "names": {
+          "pt": "Escuridão",
+          "en": "Darkness",
+          "es": "Oscuridad"
+        }
+      },
+      "statusId": 1205
+    },
+    "10798": {
+      "kind": "skill",
+      "id": 5369,
+      "names": {
+        "pt": "Esfriamento",
+        "en": "Rapid Cooling",
+        "es": "Congelación súbita"
+      },
+      "statusId": 1208
+    },
+    "10799": {
+      "kind": "item",
+      "id": 100519,
+      "names": {
+        "pt": "Ardência",
+        "en": "Blaze",
+        "es": "Incendio"
+      },
+      "skillVariant": {
+        "id": 5372,
+        "names": {
+          "pt": "Ardência",
+          "en": "Fire",
+          "es": "Incendio"
+        }
+      },
+      "statusId": 1212
+    },
+    "10800": {
+      "kind": "item",
+      "id": 100520,
+      "names": {
+        "pt": "Azar",
+        "en": "Unlucky",
+        "es": "Infortunio"
+      },
+      "skillVariant": {
+        "id": 5315,
+        "names": {
+          "pt": "Azar",
+          "en": "Misfortune",
+          "es": "Infortunio"
+        }
+      },
+      "statusId": 1213
+    },
+    "10801": {
+      "kind": "skill",
+      "id": 5373,
+      "names": {
+        "pt": "Concretação",
+        "en": "Crystallization",
+        "es": "Cristalización"
+      },
+      "statusId": 1211
+    },
+    "10802": {
+      "kind": "skill",
+      "id": 5370,
+      "names": {
+        "pt": "Eletrificação",
+        "en": "Torrent",
+        "es": "Corriente intensa"
+      },
+      "statusId": 1210
+    },
+    "10803": {
+      "kind": "item",
+      "id": 100521,
+      "names": {
+        "pt": "Intoxicação",
+        "en": "Severe Poison",
+        "es": "Intoxicación"
+      },
+      "skillVariant": {
+        "id": 5371,
+        "names": {
+          "pt": "Intoxicação",
+          "en": "Severe Poison",
+          "es": "Veneno intenso"
+        }
+      },
+      "statusId": 1214
+    },
+    "10804": {
+      "kind": "item",
+      "id": 100518,
+      "names": {
+        "pt": "Letargia",
+        "en": "Lethargy",
+        "es": "Letargo"
+      },
+      "statusId": 1207
+    },
+    "10805": {
+      "kind": "item",
+      "id": 100517,
+      "names": {
+        "pt": "Quietude",
+        "en": "Quiet",
+        "es": "Quietud"
+      },
+      "skillVariant": {
+        "id": 5273,
+        "names": {
+          "pt": "Quietude",
+          "en": "Silence",
+          "es": "Silencio"
+        }
+      },
+      "statusId": 1206
+    },
+    "10806": {
+      "kind": "item",
+      "id": 100522,
+      "names": {
+        "pt": "Tristeza",
+        "en": "Gloom",
+        "es": "Melancolía"
+      },
+      "skillVariant": {
+        "id": 5363,
+        "names": {
+          "pt": "Tristeza",
+          "en": "Depression",
+          "es": "Melancolía"
+        }
+      },
+      "statusId": 1215
+    }
+  },
+  "nativeStatusCodes": {
+    "917": "EFST_BITESCAR",
+    "962": "EFST_PROTECTIONOFSHRIMP",
+    "1151": "EFST_CLIMAX_DES_HU",
+    "1152": "EFST_CLIMAX",
+    "1182": "EFST_CLIMAX_EARTH",
+    "1183": "EFST_CLIMAX_BLOOM",
+    "1184": "EFST_CLIMAX_CRYIMP"
+  },
+  "skillTooltipHeadings": {
+    "5045": {
+      "en": "Power of Flock"
+    },
+    "5046": {
+      "en": "Spirit of Savage"
+    },
+    "5249": {
+      "es": "Golpe Pantrocrátor"
+    }
+  },
+  "equipmentEffects": {
+    "6677": {
+      "revision": 44059,
+      "items": [
+        1230,
+        4399
+      ],
+      "names": {
+        "pt": "Investigar",
+        "en": "Investigate",
+        "es": "Investigar"
+      }
+    }
+  },
+  "linkedMapAliases": {
+    "ayo_dun01": {
+      "page": 141,
+      "revision": 38931,
+      "pt": "Labirinto do Santuário Ancestral"
+    },
+    "ayo_dun02": {
+      "page": 141,
+      "revision": 38931,
+      "pt": "Interior do Santuário Ancestral"
+    },
+    "lou_dun01": {
+      "page": 145,
+      "revision": 38923,
+      "pt": "A Tumba Real"
+    },
+    "lou_dun02": {
+      "page": 145,
+      "revision": 38923,
+      "pt": "Interior da Tumba Real"
+    },
+    "ra_san01": {
+      "page": 132,
+      "revision": 47468,
+      "pt": "Santuário de Freya - 1º andar"
+    },
+    "ra_san02": {
+      "page": 132,
+      "revision": 47468,
+      "pt": "Santuário de Freya - 2º andar"
+    },
+    "ra_san03": {
+      "page": 132,
+      "revision": 47468,
+      "pt": "Santuário de Freya - 3º andar"
+    },
+    "ra_san04": {
+      "page": 132,
+      "revision": 47468,
+      "pt": "Santuário de Freya - 4º andar"
+    },
+    "ra_san05": {
+      "page": 132,
+      "revision": 47468,
+      "pt": "Santuário de Freya - 5º andar"
+    },
+    "ice_dun01": {
+      "page": 132,
+      "revision": 47468,
+      "pt": "Caverna de Gelo - 1º andar"
+    },
+    "ice_dun02": {
+      "page": 132,
+      "revision": 47468,
+      "pt": "Caverna de Gelo - 2º andar"
+    },
+    "ice_dun03": {
+      "page": 132,
+      "revision": 47468,
+      "pt": "Caverna de Gelo - 3º andar"
+    },
+    "arug_dun01": {
+      "page": 133,
+      "revision": 42641,
+      "pt": "Calabouço do Feudo de Valfreyja"
+    },
+    "thor_v01": {
+      "page": 133,
+      "revision": 42641,
+      "pt": "Vulcão de Thor - 1º andar"
+    },
+    "thor_v02": {
+      "page": 133,
+      "revision": 42641,
+      "pt": "Vulcão de Thor - 2º andar"
+    },
+    "thor_v03": {
+      "page": 133,
+      "revision": 42641,
+      "pt": "Vulcão de Thor - 3º andar"
+    },
+    "dic_dun01": {
+      "page": 134,
+      "revision": 42653,
+      "pt": "Túnel Kamidal"
+    },
+    "dic_dun02": {
+      "page": 134,
+      "revision": 42653,
+      "pt": "Hall dos Scarabas"
+    },
+    "dic_dun03": {
+      "page": 134,
+      "revision": 42653,
+      "pt": "Hall dos Scarabas"
+    },
+    "nyd_dun01": {
+      "page": 136,
+      "revision": 32774,
+      "pt": "A Grande Ferida"
+    }
+  }
+}

@@ -1,0 +1,597 @@
+# Corrections aligned to bROWiki by article and Portuguese source text.
+# Keep adjacent inline links and variables in their original positions.
+
+# bROWiki revision 46685
+["222"]
+"Ao pressionar a tecla SHIFT, transfere metade dos seus" = ["Press Shift to transfer half your", "Pulsa Mayús (Shift) para transferir la mitad de tus"]
+"atributos" = ["stats", "atributos"]
+"para um membro do" = ["to a member of your", "a un miembro de tu"]
+"transferidos não podem passar de 99." = ["transferred cannot exceed 99.", "transferidos no pueden superar 99."]
+"Não é possível transferir os" = ["You cannot transfer these", "No puedes transferir estos"]
+"a outro artista do mesmo gênero." = ["to another performer of the same gender.", "a otro artista del mismo género."]
+
+# bROWiki revision 50146
+["241"]
+"https://browiki.org/wiki/Arquivo:Sibilo_de_Eir.mp3" = ["https://browiki.org/wiki/Arquivo:Sibilo_de_Eir.mp3", "https://browiki.org/wiki/Arquivo:Sibilo_de_Eir.mp3"]
+
+# bROWiki revision 50290
+["265"]
+"Em cima de uma" = ["While riding a", "Mientras vas en una"]
+"montaria" = ["mount", "montura"]
+", apoia a lança na cabeça do PecoPeco." = [", rest the spear on the Peco Peco's head.", ", apoya la lanza en la cabeza del Peco Peco."]
+"Causa dano físico a distância em um alvo e oponentes próximos, além de empurrá-los para trás." = ["Deals ranged physical damage to the target and nearby enemies and knocks them back.", "Inflige daño físico a distancia al objetivo y a los enemigos cercanos y los empuja hacia atrás."]
+
+# bROWiki revision 46381
+["266"]
+"Durante esse período, se o usuário for atacado com danos físicos corpo a corpo, o dano será revidado." = ["If a melee physical attack comes from an enemy you are facing, you block it and counterattack.", "Si un enemigo al que estás mirando te ataca con daño físico cuerpo a cuerpo, bloqueas el golpe y contraatacas."]
+
+# bROWiki revision 46386
+["270"]
+"Ao usar Lanças, anula a penalidade de dano em oponentes de" = ["When using a spear, you ignore the damage penalty that normally applies to enemies whose", "Cuando usas una lanza, ignoras la penalización de daño contra enemigos de"]
+"Médio." = ["is Medium.", "mediano."]
+
+# bROWiki revision 50188
+["284"]
+"Permite usar um Ferus como montaria." = ["Allows you to ride a Ferus.", "Permite montar un Ferus."]
+
+# bROWiki revision 49486
+["286"]
+"Por 5 minutos, encanta a arma com magia para acrescentar" = ["Enchants your weapon for 5 minutes, adding", "Imbuye tu arma con magia durante 5 minutos para sumar el"]
+"no dano dos ataques básicos." = ["to the damage of basic attacks.", "al daño de tus ataques básicos."]
+
+# bROWiki revision 46400
+["298"]
+"Produz entre 2 a 4 Escudos que flutuarão ao seu redor por 15 minutos." = ["Creates 2 to 4 shields that float around you for 15 minutes.", "Crea entre 2 y 4 escudos que flotan a tu alrededor durante 15 minutos."]
+
+# bROWiki revision 46402
+["300"]
+"Em mapas de" = ["In", "En"]
+", ataques básicos causarão apenas 125% vezes mais dano." = [", basic attacks deal 125% damage according to the LATAM runestone tooltip.", ", los ataques básicos infligen un 125% de daño según la descripción de la piedra rúnica en el cliente LATAM."]
+
+# bROWiki revision 46409
+["306"]
+"É cancelada se o escudo for desequipado ou" = ["The effect ends if your shield is unequipped or", "El efecto termina si te desequipas el escudo o te lo"]
+"removido" = ["stripped", "quitan"]
+", mas permanece caso o escudo seja trocado." = [", but remains active if you swap shields.", ", pero continúa si lo cambias por otro."]
+
+# bROWiki revision 51671
+["332"]
+"Gira a lança em um quarto minguante." = ["Sweeps the spear in a crescent-shaped arc.", "Describe un arco de luna menguante con la lanza."]
+
+# bROWiki revision 51641
+["333"]
+"Pula instantaneamente no alvo, causando dano físico a distância." = ["Leaps straight to the target and deals ranged physical damage.", "Salta al instante hasta el objetivo y le inflige daño físico a distancia."]
+
+# bROWiki revision 46582
+["350"]
+"Melhora a técnica de aceleração do Katar, garantindo:" = ["Improves katar acceleration and grants the following effects.", "Mejora la técnica de aceleración con katar y otorga los siguientes efectos."]
+
+# bROWiki revision 46590
+["356"]
+"Em ataques físicos de outras propriedades, o usuário vai autoconjurar" = ["Physical attacks of other elements cause the user to autocast", "Los ataques físicos de otros elementos hacen que el usuario lance"]
+"em nível 5." = ["at level 5.", "de nivel 5 automáticamente."]
+"A habilidade termina quando a duração acabar ou atingir o limite máximo de autoconjurações." = ["The skill ends when its duration expires or it reaches the maximum number of autocasts.", "La habilidad termina al agotarse su duración o al alcanzar el límite de lanzamientos automáticos."]
+
+# bROWiki revision 46357
+["358"]
+"Chance = [20 + (DES × 0,4) + (SOR × 0,2)]%" = ["Chance = [20 + (DEX × 0.4) + (LUK × 0.2)]%", "Probabilidad = [20 + (DES × 0,4) + (SUE × 0,2)]%"]
+
+# bROWiki revision 46629
+["402"]
+"Concede uma chance de reduzir em 50% o dano de oponentes que atacarem com adagas ou espadas." = ["Grants a chance to reduce damage from an enemy attacking with a dagger or sword by 50%.", "Otorga una probabilidad de reducir en un 50% el daño de los enemigos que te ataquen con dagas o espadas."]
+"Pode ser usada para refletir o dano de" = ["Can reflect damage from", "Permite reflejar el daño de"]
+"dos" = ["when a", "cuando un"]
+"que usam adaga." = ["uses a dagger.", "usa una daga."]
+
+# bROWiki revision 46639
+["412"]
+"Picha uma máscara enfraquecedora no alvo." = ["Paints a weakening mask on the target.", "Pinta sobre el objetivo una máscara que lo debilita."]
+
+# bROWiki revision 46507
+["467"]
+"Redução de Esquiva/DEF/DEFM = {10 + [(Nv. de classe ÷ 2) + (INT do usuário ÷ 10)]}%" = ["Flee, DEF and MDEF reduction = {10 + [(Job Level ÷ 2) + (caster INT ÷ 10)]}%.", "Reducción de evasión, DEF y DEFM = {10 + [(nivel de clase ÷ 2) + (INT del usuario ÷ 10)]}%."]
+
+# bROWiki revision 46521
+["478"]
+"Permite o uso de" = ["Allows the use of", "Permite usar"]
+"Esfera d'Água" = ["Water Ball", "Bola de Agua"]
+", mas as Esferas reduzirão a duração do dilúvio." = [". In the English and Spanish LATAM client, Water Ball reduces the area covered by Deluge by the size of its own area. bROWiki describes a reduction in duration.", ". Según las descripciones inglesa y española del cliente LATAM, Bola de Agua reduce el área de Diluvio en una superficie igual a la suya. bROWiki describe una reducción de la duración."]
+
+# bROWiki revision 46522
+["479"]
+"Estuda e compreende os dragões, melhora a" = ["Studying dragons increases your", "Estudiar a los dragones aumenta tu"]
+
+# bROWiki revision 46523
+["480"]
+"Encanta a arma do alvo com propriedade" = ["Endows the target's weapon with the element", "Imbuye el arma del objetivo con el elemento"]
+
+# bROWiki revision 46524
+["481"]
+"Encanta a arma do alvo com propriedade" = ["Endows the target's weapon with the element", "Imbuye el arma del objetivo con el elemento"]
+
+# bROWiki revision 46525
+["482"]
+"Encanta a arma do alvo com propriedade" = ["Endows the target's weapon with the element", "Imbuye el arma del objetivo con el elemento"]
+
+# bROWiki revision 46530
+["487"]
+"Altera a" = ["Changes the", "Cambia el"]
+"propriedade" = ["element", "elemento"]
+"do alvo de acordo com a habilidade aprendida e com o conversor consumido." = ["of the target monster to match the converter used and the skill you learned. The LATAM client has separate skills for Water, Earth, Fire and Wind.", "del monstruo objetivo según el convertidor usado y la habilidad que hayas aprendido. El cliente LATAM distingue cuatro habilidades para Agua, Tierra, Fuego y Viento."]
+"do alvo, não dos ataques dele." = ["of the target. The target’s attacks keep their original element.", "del objetivo. Sus ataques conservan su elemento original."]
+
+# bROWiki revision 46539
+["496"]
+"Imobiliza o alvo com uma teia de aranha, fornecendo" = ["Immobilize the target with a web. The English and Spanish LATAM tooltips halve Flee for 8 seconds. bROWiki gives a flat penalty instead:", "Inmoviliza al objetivo con una telaraña. Las descripciones española e inglesa del cliente LATAM reducen la evasión a la mitad durante 8 segundos. bROWiki indica una penalización fija:"]
+"esquiva" = ["Flee", "evasión"]
+
+# bROWiki revision 46741
+["529"]
+"Ao derrotar" = ["When you defeat", "Al derrotar"]
+", adiciona 0,1% de chance de derrubar minérios aleatórios." = [", they have an additional 0.1% chance to drop a random ore.", ", tienes un 0,1% adicional de probabilidad de obtener un mineral aleatorio."]
+
+# bROWiki revision 50495
+["535"]
+"Melhora as chances de forjar uma arma e aumenta o" = ["Increases the chance to forge a weapon,", "Aumenta la probabilidad de forjar un arma, el"]
+"e a" = ["and", "y la"]
+"Precisão" = ["Hit", "precisión"]
+
+# bROWiki revision 46800
+["582"]
+"Resfria o M.E.C.H.A., reduzindo os pontos de superaquecimento." = ["Cool the Madogear. The English and Spanish LATAM tooltips say this resets its heat counter. The Portuguese tooltip and bROWiki describe reducing heat points.", "Enfría el Meca mágico. Las descripciones española e inglesa del cliente LATAM indican que se reinicia el contador de calor. La descripción portuguesa y bROWiki indican que se reducen los puntos de calor."]
+
+# bROWiki revision 46807
+["588"]
+"Cada poção criada com sucesso é pontuada no" = ["Each successfully brewed potion scores points in the", "Cada poción creada con éxito suma puntos a la"]
+"ranking de alquimistas" = ["alchemist rankings", "clasificación de alquimistas"]
+", acessado pelo comando" = [", which you can view by entering", ", que puedes consultar con"]
+
+# bROWiki revision 46809
+["590"]
+"invocadas andam pelo mapa após atingidas, num máximo de até 7 células antes de explodir." = ["move up to 7 cells after being hit before they explode.", "invocadas se desplazan hasta 7 celdas después de recibir un golpe antes de explotar."]
+"Esferas Marinhas" = ["Marine Spheres", "Las esferas marinas"]
+"Cria até 3" = ["Summons up to 3", "Puedes invocar hasta 3."]
+"que vão usar" = ["that use", "usan"]
+"após serem atacadas." = ["after they are attacked.", "después de recibir un ataque."]
+
+# bROWiki revision 46812
+["592"]
+"Atira líquido inflamável no chão para criar uma torre de fogo na área de 3x3 células." = ["Throws flammable liquid onto the ground to create a tower of fire in a 3×3 area.", "Arroja líquido inflamable al suelo para crear una torre de fuego en un área de 3×3 celdas."]
+
+# bROWiki revision 46816
+["597"]
+"Reveste a armadura do alvo com uma cera especial, impedindo que seja" = ["Coats the target's armor in special wax to prevent it from being", "Recubre la armadura del objetivo con una cera especial para impedir que se la"]
+"removida" = ["stripped", "quiten"]
+"ou quebrada em combate." = ["or broken in combat.", "o se rompa en combate."]
+
+# bROWiki revision 46817
+["598"]
+"Reveste o equipamento para cabeça do alvo com uma cera especial, impedindo que seja" = ["Coats the target's headgear in special wax to prevent it from being", "Recubre el equipo de cabeza del objetivo con una cera especial para impedir que se lo"]
+"removido" = ["stripped", "quiten"]
+"ou quebrado em combate." = ["or broken in combat.", "o se rompa en combate."]
+
+# bROWiki revision 50345
+["600"]
+"Atira ácido no oponente, causando dano físico a distâcia." = ["Throws acid at the enemy, dealing ranged physical damage.", "Arroja ácido al enemigo y le inflige daño físico a distancia."]
+
+# bROWiki revision 41033
+["607"]
+"Tem 50% de chance de cultivar um Cogumelo ou uma Planta aleatória a partir de itens." = ["There is a 50% chance to grow a random mushroom or plant from the items.", "Hay un 50% de probabilidad de cultivar un hongo o una planta aleatoria a partir de los objetos."]
+
+# bROWiki revision 50152
+["610"]
+"Com conhecimento avançado, melhora seu carrinho." = ["Uses advanced knowledge to improve the pushcart.", "Sus conocimientos avanzados le permiten mejorar su carreta."]
+
+# bROWiki revision 46850
+["640"]
+"Duplica a velocidade de regeneração natural de" = ["Doubles the natural recovery rate of", "Duplica la velocidad de recuperación natural de"]
+"para todos do" = ["for everyone in the", "de todos los miembros del"]
+
+# bROWiki revision 46855
+["646"]
+"Monstros" = ["Monsters with the element", "Los monstruos de elemento"]
+"Malditos" = ["Undead", "Muerto viviente"]
+"e" = ["and", "y los"]
+"Demônios" = ["Demons", "demonios"]
+"receberão dano mágico de propriedade" = ["take magic damage of the element", "reciben daño mágico de elemento"]
+"e serão empurrados." = ["and are knocked back.", "y retroceden."]
+
+# bROWiki revision 46866
+["656"]
+"Renegados" = ["Shadow Chasers", "Los Perseguidores de Sombras"]
+"que desejam copiar a habilidade pelo" = ["who want to copy this skill with", "que quieran copiar esta habilidad con"]
+", precisam ter" = [" must first have", " primero deben haber"]
+"plagiado" = ["copied", "copiado"]
+
+# bROWiki revision 46874
+["664"]
+"Concede a chance de aumentar o dano crítico e remover" = ["Has a chance to increase critical damage and remove", "Puede aumentar el daño crítico y eliminar"]
+"do" = ["from members of your", "de los miembros de tu"]
+"na tela do usuário." = ["who are on your screen.", "que estén en tu pantalla."]
+
+# bROWiki revision 47080
+["677"]
+"Enrijece os músculos do corpo, reduzindo o" = ["Tenses the caster's muscles and reduces", "Tensa los músculos del usuario y reduce su"]
+"movimento" = ["movement", "movilidad"]
+
+# bROWiki revision 50499
+["682"]
+"Invoca uma esfera que flutua ao redor do personagem, concedendo" = ["Summons a sphere that floats around you, granting", "Invoca una esfera que flota a tu alrededor y otorga"]
+"+3 por esfera." = ["+3 per sphere.", "+3 por esfera."]
+
+# bROWiki revision 47089
+["685"]
+"Se" = ["If", "Si"]
+"estiver ativa, a habilidade não consumirá 1 esfera espiritual." = ["is active, this skill does not consume a Spirit Sphere.", "está activa, la habilidad no consume la esfera espiritual."]
+
+# bROWiki revision 47105
+["702"]
+"Invoca um número de esferas espirituais maior que o limite e aumenta o" = ["Summons Spirit Spheres beyond the usual limit and increases your maximum", "Invoca más esferas espirituales de las que permite el límite habitual y aumenta los"]
+"máximos." = ["pools.", "máximos."]
+
+# bROWiki revision 47187
+["716"]
+"Dias lunares são dias com números ímpares:" = ["Lunar days are odd-numbered days of the month.", "Los días lunares son los días impares del mes."]
+
+# bROWiki revision 47193
+["723"]
+"Dias solares são dias com números pares:" = ["Solar days are even-numbered days of the month.", "Los días solares son los días pares del mes."]
+
+# bROWiki revision 47200
+["732"]
+"É possível ativar o Anjo do Sol, Lua e Estrela se o personagem estiver acima do peso." = ["The effect known on bROWiki as Anjo do Sol, Lua e Estrela can activate even when your character is overweight.", "El efecto que bROWiki llama Anjo do Sol, Lua e Estrela puede activarse aunque tu personaje supere el límite de peso."]
+
+# bROWiki revision 47202
+["734"]
+"Ao entrar nos mapas" = ["On entering a map you have", "Al entrar en uno de tus mapas"]
+"alinhados" = ["aligned", "alineados"]
+", será necessário reconectar-se ao jogo para ativar o bônus." = [", reconnect to activate the bonus.", ", vuelve a conectarte al juego para activar la bonificación."]
+"Esse efeito funciona somente dentro de mapas" = ["This effect works only on maps you have", "Este efecto solo funciona en mapas"]
+
+# bROWiki revision 50570
+["737"]
+"Invoca o espírito do maior Arruaceiro de todos os tempos." = ["Summons the spirit of the greatest Rogue of all time.", "Invoca el espíritu del mayor Pícaro de todos los tiempos."]
+
+# bROWiki revision 50576
+["743"]
+"Invoca o espírito do maior Ferreiro de todos os tempos." = ["Summons the spirit of the greatest Blacksmith of all time.", "Invoca el espíritu del mayor Herrero de todos los tiempos."]
+
+# bROWiki revision 50580
+["747"]
+"Invoca o espírito do maior Sábio de todos os tempos." = ["Summons the spirit of the greatest Sage of all time.", "Invoca el espíritu del mayor Sabio de todos los tiempos."]
+
+# bROWiki revision 50583
+["750"]
+"Invoca o espírito do maior Templário de todos os tempos." = ["Summons the spirit of the greatest Crusader of all time.", "Invoca el espíritu del mayor Cruzado de todos los tiempos."]
+
+# bROWiki revision 50510
+["794"]
+"Descarrega três trovões na área selecionada." = ["Calls down three bolts of lightning in the selected area.", "Invoca tres rayos en el área seleccionada."]
+"Fere alvos próximos com dano mágico de propriedade" = ["Deals magic damage to nearby enemies with the element", "Inflige daño mágico a los enemigos cercanos con el elemento"]
+
+# bROWiki revision 50515
+["796"]
+"Invoca chamas ao redor para proteger-se." = ["Summons flames around the caster for protection.", "Invoca llamas a su alrededor para protegerse."]
+
+# bROWiki revision 41972
+["815"]
+"Tem chance de trocar de lugar com o alvo, infligindo" = ["May swap your position with the target's, inflicting", "Puede intercambiar tu posición con la del objetivo y causar"]
+"com 25% de chance no personagem e 75% no oponente." = ["with a 25% chance on you and a 75% chance on your opponent.", "con un 25% de probabilidad para ti y un 75% para el enemigo."]
+
+# bROWiki revision 50442
+["850"]
+"Causa dano físico corpo a corpo e empurra oponentes 2 células ao redor." = ["Deals melee physical damage and knocks nearby enemies back 2 cells.", "Inflige daño físico cuerpo a cuerpo y empuja 2 celdas a los enemigos cercanos."]
+
+# bROWiki revision 49975
+["896"]
+"Abre um portal que teleporta até 8 personagens para outro lugar." = ["Opens a portal that teleports up to 8 characters to another location.", "Abre un portal que teletransporta hasta a 8 personajes a otro lugar."]
+"Ponto de Retorno + 2 Pontos Memorizados" = ["Return point + 2 memorized destinations.", "Punto de regreso + 2 destinos memorizados."]
+"Ponto de Retorno + 3 Pontos Memorizados" = ["Return point + 3 memorized destinations.", "Punto de regreso + 3 destinos memorizados."]
+"Apenas 3 portais podem estar abertos simultaneamente." = ["You can have only 3 portals open at a time.", "Solo puedes mantener 3 portales abiertos a la vez."]
+
+# bROWiki revision 49885
+["932"]
+"e a" = ["and", "y la"]
+"e permite que ataques físicos básicos da" = ["and lets the basic physical attacks of the", "y permite que los ataques físicos básicos del"]
+"homunculus" = ["homunculus", "homúnculo"]
+"sejam influenciados pelo" = ["benefit from its", "se beneficien de su"]
+"Ao término da habilidade, o" = ["When the skill ends, the", "Cuando termina el efecto, los"]
+"do" = ["of the", "del"]
+"cai para 10." = ["both drop to 10.", "bajan a 10."]
+"O bônus de" = ["The bonus to", "La bonificación de"]
+"aumenta a" = ["increases the", "aumenta la"]
+"de" = ["from the", "derivada de los"]
+"atributos" = ["stats", "atributos"]
+"É cancelada se o" = ["The effect ends if the", "El efecto termina si el"]
+"trocar de mapa, morrer ou sumir pelo" = ["changes maps, dies or is dismissed with", "cambia de mapa, muere o lo retiras con"]
+
+# bROWiki revision 49891
+["939"]
+"Usa o chifre para causar dano físico a distância de propriedade" = ["Uses its horn to deal ranged physical damage of the element", "Usa el cuerno para infligir daño físico a distancia de elemento"]
+"neutro" = ["Neutral", "Neutral"]
+"em um alvo único." = ["to a single target.", "a un solo objetivo."]
+
+# bROWiki revision 33177
+["2141"]
+"Fayelyn tentará realizar uma magia, a premiação varia se essa magia der certo ou errado." = ["Feylin will try to cast a spell. Your reward depends on whether it succeeds or fails.", "Feylin intentará lanzar un hechizo. Tu recompensa dependerá de si funciona o falla."]
+
+# bROWiki revision 33291
+["2157"]
+"Um pai saudoso ainda almeja por um encontro com sua filha perdida." = ["A father longs to be reunited with his missing daughter.", "Un padre añora a su hija desaparecida y desea volver a verla."]
+
+# bROWiki revision 27917
+["2172"]
+"fugir, continue caminhando em torno do Cara Suspeito" = ["runs away, keep walking around the suspicious man at", "huye, sigue caminando alrededor del hombre sospechoso en"]
+
+# bROWiki revision 27926
+["2181"]
+"Tente acalmar uma criança que está desesperada por ter se perdido do pai." = ["Try to calm the child, who is distressed after getting separated from their father.", "Intenta calmar al niño, que está desesperado porque se separó de su padre."]
+
+# bROWiki revision 40909
+["2201"]
+"A Gangue Z está espalhando vários boatos nas cidades para assustar a população! Ajude os Agentes da Guilda dos Arruaceiros a investigar essas histórias!" = ["The Z Gang is spreading rumors around town to scare people. Help the Rogue Guild agents investigate.", "La banda Z difunde rumores por las ciudades para asustar a la gente. Ayuda a los agentes del gremio de Pícaros a investigarlos."]
+
+# bROWiki revision 41633
+["2222"]
+"Uma estranha fruta com formato de olho pode ser o ingrediente necessário para uma Doceira fazer uma das melhores guloseimas da cidade!" = ["A strange eye-shaped fruit could be just what a confectioner needs to make one of the city's best sweets.", "Una extraña fruta con forma de ojo podría ser el ingrediente que busca una pastelera para preparar una de las mejores golosinas de la ciudad."]
+
+# bROWiki revision 39017
+["2251"]
+"O descontrole da guardiã da Yggdrasil parece ter causado uma distorção no ambiente e criado um labirinto com uma neblina estranha." = ["The guardian of Yggdrasil appears to have lost control, distorting the surroundings and creating a maze shrouded in strange mist.", "La guardiana de Yggdrasil perdió el control. Al parecer, esto distorsionó el entorno y creó un laberinto cubierto por una extraña niebla."]
+
+# bROWiki revision 42406
+["2252"]
+"Insista a conversa com Pitt até conseguir um" = ["Keep talking to Pitt until he gives you", "Sigue hablando con Pitt hasta que te entregue el"]
+
+# bROWiki revision 42404
+["6497"]
+"O responsável por despertar Surtr parece ter recobrado as faculdades mentais. Agora é a hora de conhecer sua verdadeira identidade." = ["Whoever awakened Surtr seems to have regained their senses. It is time to discover their true identity.", "Quien despertó a Surtr parece haber recobrado el juicio. Es hora de descubrir su verdadera identidad."]
+
+# bROWiki revision 50543
+["6850"]
+"Se o ataque no alvo for um" = ["If the initial attack on the target is a", "Si el ataque inicial contra el objetivo es un"]
+"crítico" = ["critical", "crítico"]
+"duplo, o dano extra não será crítico também." = ["double attack, the extra damage is not critical.", "doble, el daño adicional no será crítico."]
+
+# bROWiki revision 50472
+["7539"]
+"Ao aprender" = ["After learning", "Después de aprender"]
+"Invocação da Selva" = ["Spirit of Land", "Espíritu de Tierra"]
+", usar a habilidade garante aumento na" = [", using the skill increases your", ", usar la habilidad aumenta tu"]
+"esquiva perfeita" = ["Perfect Dodge", "evasión perfecta"]
+"por 3 segundos." = ["for 3 seconds.", "durante 3 segundos."]
+
+# bROWiki revision 50463
+["7550"]
+"Riscar fósforo" = ["Riscar fósforo", "Riscar fósforo"]
+"\" é uma gíria usada por donos de gatos para indicar o barulho ou estranhamento do animal com pessoas ou outros objetos," = ["\" is a Portuguese expression for a cat hissing or reacting warily to unfamiliar people or objects. Watch the", "\" es una expresión portuguesa para describir el bufido o el recelo de un gato ante personas u objetos desconocidos. Mira el"]
+"veja vídeo de exemplo" = ["example video", "video de ejemplo"]
+
+# bROWiki revision 22647
+["7644"]
+"Dentro do Conchiolina, fale com o Sous-Chef." = ["Talk to Sous Chef aboard the Conchiolina.", "Habla con el Sous Chef a bordo del Conchiolina."]
+
+# bROWiki revision 50586
+["8565"]
+"Prepara sua foice para ceifar as almas dos inimigos." = ["Spend 2 Soul Energy to ready your scythe.", "Consume 2 puntos de Energía del alma para preparar tu guadaña."]
+
+# bROWiki revision 50594
+["8576"]
+"Consome 1 alma para escravizar o espírito de um Falcão no alvo." = ["Consumes 1 soul to bind a falcon's spirit to the target.", "Consume 1 alma para vincular el espíritu de un halcón al objetivo."]
+
+# bROWiki revision 50596
+["8577"]
+"Consome 1 alma para escravizar o espírito de um Golem no alvo." = ["Consumes 1 soul to bind a golem's spirit to the target.", "Consume 1 alma para vincular el espíritu de un gólem al objetivo."]
+
+# bROWiki revision 47220
+["8578"]
+"Reduz a penalidade da visão causada pela" = ["Reduces the vision penalty from", "Reduce la penalización de visión que causa"]
+
+# bROWiki revision 47221
+["8585"]
+"Os 2 segundos imóvel só podem ser removidos através do" = ["The only skill that can remove the 2 seconds of immobility is", "Los 2 segundos de inmovilidad solo se pueden eliminar con"]
+
+# bROWiki revision 47222
+["8586"]
+"ATQ = (Dano físico final do usuário + Peso atual do alvo)" = ["ATK = the user's final physical damage + the target's current weight.", "ATQ = daño físico final del usuario + peso actual del objetivo."]
+
+# bROWiki revision 47224
+["8588"]
+"Reduz o" = ["Reduces their", "Reduce su"]
+"movimento" = ["movement speed", "velocidad de movimiento"]
+"deles em 90% e causando 100% de dano físico a cada 0,5 segundos." = ["by 90% and deals 100% physical damage every 0.5 seconds.", "en un 90% e inflige un 100% de daño físico cada 0,5 segundos."]
+
+# bROWiki revision 50589
+["8589"]
+"Consome 1 alma para invocar círculos espirituais." = ["Spend 1 Soul Energy to summon spirit circles.", "Usa 1 punto de Energía del alma para invocar círculos espirituales."]
+
+# bROWiki revision 49877
+["9029"]
+"A cada dano físico do Amistr, haverá uma chance de converter 20% do dano causado em" = ["Whenever Amistr deals physical damage, there is a chance to restore 20% of the damage dealt as", "Cuando Amistr inflige daño físico, hay una probabilidad de recuperar el 20% del daño infligido como"]
+"para o" = ["to the", "para el"]
+"homunculus" = ["homunculus", "homúnculo"]
+
+# bROWiki revision 49905
+["9033"]
+"Aumentar o nível da habilidade aumenta a quantia de" = ["Increasing the skill level restores more", "A mayor nivel de habilidad, más"]
+"regenerada ao reviver." = ["to the owner on revival.", "recupera el dueño al revivir."]
+
+# bROWiki revision 46661
+["9352"]
+"Por 3 minutos, reduz em 20% o consumo de" = ["For 3 minutes, reduces the amount of", "Durante 3 minutos, reduce un 20% el consumo de"]
+"das apresentações." = ["spent on performances by 20%.", "de las actuaciones."]
+
+# bROWiki revision 38840
+["9409"]
+"Os Livros Fantásticos ficam na Biblioteca oeste de" = ["Find the Fantastic Books in the library on the west side of", "Encuentra los Libros Fantásticos en la biblioteca del oeste de"]
+
+# bROWiki revision 43721
+["10106"]
+"Se for sua primeira vez, você receberá 20" = ["The first time, you receive 20 ×", "La primera vez recibes 20 ×"]
+"e 3.094.009 de" = ["and 3,094,009", "y 3.094.009 de"]
+
+# bROWiki revision 49603
+["10313"]
+"Investigue os Vestígios de Chama Fantasma." = ["Investigate the traces of the ghostly flame.", "Investiga los vestigios de la llama fantasma."]
+
+# bROWiki revision 51461
+["10409"]
+"Se" = ["While", "Si"]
+"estiver ativa, tem 30% de chance de desferir o dobro de dano." = ["is active, there is a 30% chance to deal double damage.", "está activo, hay un 30% de probabilidad de infligir el doble de daño."]
+
+# bROWiki revision 51459
+["10412"]
+"Maneja sua arma para desferir 2 golpes: Um para cortar cortar e outro para massacrar." = ["Strikes twice with the weapon, first slashing and then crushing.", "Asesta dos golpes con el arma: el primero corta y el segundo aplasta."]
+
+# bROWiki revision 50868
+["10420"]
+"Projeta uma magia infectante em um alvo único." = ["Casts an infectious spell on a single target.", "Lanza un hechizo infeccioso contra un solo objetivo."]
+
+# bROWiki revision 51483
+["10429"]
+"A cada 0,3 segundos, causa dano mágico propriedade" = ["Deals magic damage every 0.3 seconds with the element", "Inflige daño mágico cada 0,3 segundos con el elemento"]
+
+# bROWiki revision 51482
+["10435"]
+"Dispara uma rajada de ar no alvo que percorre 3 células em linha reta." = ["Fires a blast of air at the target. The blast travels 3 cells in a straight line.", "Dispara una ráfaga de aire hacia el objetivo. La ráfaga recorre 3 celdas en línea recta."]
+
+# bROWiki revision 46264
+["10442"]
+"Reza um mantra para mostrar toda a sinceridade da sua fé." = ["Recites a mantra to express the sincerity of the caster's faith.", "Recita un mantra para expresar la sinceridad de su fe."]
+
+# bROWiki revision 50944
+["10459"]
+"Derruba a lança do grande julgamento." = ["Brings down the spear of judgment.", "Abate la lanza del gran juicio."]
+
+# bROWiki revision 46044
+["10463"]
+"Se" = ["If", "Si"]
+"for removida durante o efeito, o estado de Remissão é cancelado." = ["is removed while the effect is active, Rebound Shield ends.", "se elimina mientras dura el efecto, termina Escudo de Rebote."]
+
+# bROWiki revision 46124
+["10466"]
+"Ao equipar armas do tipo Maça ou Livro, aumenta o dano físico contra oponentes de acordo com o" = ["Equipping a mace or book increases physical damage according to the", "Al equipar una maza o un libro, tu daño físico aumenta según el"]
+"deles." = ["of the enemy.", "del enemigo."]
+"É cumulativo com efeitos semelhantes vindos de" = ["This bonus stacks with similar effects from", "Esta bonificación se acumula con los efectos similares del"]
+
+# bROWiki revision 46115
+["10468"]
+"O limite máximo para ignorar" = ["You can bypass up to 50% of", "Puedes ignorar hasta un 50% de la"]
+"é de 50%, valores maiores que esse não funcionarão." = ["with this effect. Higher values have no additional effect.", "con este efecto. Superar ese límite no aporta ningún beneficio adicional."]
+
+# bROWiki revision 50853
+["10480"]
+"Invoca um Carrasco das Sombras, criando uma cópia fiel à sua imagem." = ["bROWiki describes a shadow executioner that takes your appearance. The LATAM client says Shadow Exceed temporarily boosts Savage Impact and Eternal Slash.", "bROWiki describe a un verdugo de las sombras que adopta tu apariencia. Según el cliente LATAM, Verdugo Sombrío aumenta temporalmente el daño de Impacto Salvaje y Tajo Eterno."]
+
+# bROWiki revision 46070
+["10483"]
+"Ao usar armas do tipo Adaga ou Katar, aumenta o" = ["Equipping a dagger or katar increases your", "Si equipas una daga o un katar, aumenta tu"]
+
+# bROWiki revision 46068
+["10488"]
+"Profana a arma equipada, garantindo poder das trevas." = ["Imbues your equipped weapon with dark power.", "Imbuye el arma equipada con el poder de las sombras."]
+
+# bROWiki revision 50644
+["10493"]
+"Acopla um Robô de Ataque no usuário ou em um membro do" = ["Attaches an attack robot to you or a member of your", "Acopla un robot de ataque a tu personaje o a un miembro de tu"]
+
+# bROWiki revision 46086
+["10494"]
+"Acopla um Robô de Defesa no usuário ou em um membro do" = ["Attaches a defense robot to you or a member of your", "Acopla un robot de defensa a tu personaje o a un miembro de tu"]
+
+# bROWiki revision 52027
+["10510"]
+"Atinge o inimigo 5 vezes e de maneira habilidosa." = ["Strikes the enemy 5 times.", "Golpea al enemigo 5 veces."]
+
+# bROWiki revision 52026
+["10512"]
+"Tem chance de atingir o oponente mais 3 vezes." = ["bROWiki says the attack can hit 3 additional times. The LATAM tooltip describes 1 hit with a chance to deal 3 hits in total.", "bROWiki indica que el ataque puede golpear 3 veces más. El cliente LATAM describe 1 golpe con probabilidad de infligir 3 golpes en total."]
+"ATQ = [Dano base + (CON x 5)] x (Nv. de base ÷ 100]%" = ["ATK = [Base damage + (CON × 5)] × (Base Level ÷ 100)%. The Portuguese revision has an unmatched parenthesis.", "ATQ = [Daño base + (CON × 5)] × (nivel base ÷ 100)%. La revisión portuguesa deja un paréntesis sin cerrar."]
+
+# bROWiki revision 52002
+["10521"]
+"Instala uma armadilha avançada no chão e regenera" = ["Sets an advanced trap on the ground and recovers", "Instala una trampa avanzada en el suelo y recupera"]
+
+# bROWiki revision 52001
+["10525"]
+"Instala uma armadilha avançada no chão e regenera" = ["Sets an advanced trap on the ground and recovers", "Instala una trampa avanzada en el suelo y recupera"]
+
+# bROWiki revision 46112
+["10528"]
+"Reveste a arma, o escudo, o capacete e a armadura dos membros do" = ["Coats your weapon, shield, headgear and armor, as well as the gear of members of your", "Recubre tu arma, tu escudo, tu casco y tu armadura, y los de los miembros de tu"]
+"ao seu redor." = ["within range.", "que estén dentro del área."]
+
+# bROWiki revision 50838
+["10529"]
+"Reveste todos os Equipamentos Sombrios do alvo selecionado." = ["Coat one target’s shadow equipment.", "Recubre el equipo sombrío de un objetivo."]
+
+# bROWiki revision 46218
+["10540"]
+"Repete a última apresentação, mas com 30% menos de" = ["Repeats your last performance for 30% less", "Repite tu última actuación y consume un 30% menos de"]
+"necessário para ativar." = ["than its usual cost.", "que de costumbre."]
+
+# bROWiki revision 46184
+["10541"]
+"O bônus de dano físico e mágico racial é cumulativo com" = ["The racial physical and magic damage bonuses stack with", "La bonificación de daño físico y mágico contra estas razas se acumula con el"]
+"de efeitos semelhantes." = ["that grants similar effects.", "que otorga efectos similares."]
+
+# bROWiki revision 50891
+["10569"]
+"Desenha um círculo dos 5 elementos ao seu redor." = ["Draws a circle of the five elements around you.", "Traza a tu alrededor un círculo de los cinco elementos."]
+
+# bROWiki revision 49561
+["10765"]
+"Durante 5 segundos, causa dano físico corpo a corpo a cada 1 segundo." = ["Deals melee physical damage once per second for 5 seconds.", "Durante 5 segundos, inflige daño físico cuerpo a cuerpo una vez por segundo."]
+
+# bROWiki revision 48781
+["11214"]
+"Permanece imóvel para melhorar sua mira." = ["Remain still to improve your aim.", "Permanece inmóvil para mejorar la puntería."]
+"É possível movimentar-se sem perder nada se usar" = ["You can move without losing the effect by using", "Puedes moverte sin perder el efecto si usas"]
+
+# bROWiki revision 48780
+["11215"]
+"e influencia no dano de habilidades relacionadas a Explosivos." = ["and affects the damage dealt by skills that use explosives.", "e influye en el daño que infligen las habilidades relacionadas con explosivos."]
+
+# bROWiki revision 48782
+["11216"]
+"Usar a habilidade em nível 7 remove a" = ["Using the skill at level 7 removes the", "Usar la habilidad de nivel 7 elimina el"]
+"propriedade" = ["element", "elemento"]
+"aplicada." = ["previously applied.", "aplicado."]
+"Altera a" = ["Changes the", "Cambia el"]
+"das habilidades que usam Explosivos." = ["of skills that use explosives.", "de las habilidades que usan explosivos."]
+
+# bROWiki revision 48880
+["11324"]
+"Desenvolve a habilidade de se comunicar com as Criaturas Místicas." = ["Develops the ability to communicate with mystical creatures.", "Desarrolla la capacidad de comunicarse con las criaturas místicas."]
+
+# bROWiki revision 51084
+["11332"]
+"Fica imóvel para regenerar 3 de" = ["Remain still to restore 3", "Permanece inmóvil para restaurar 3"]
+"dos membros do grupo a cada 1 segundo." = ["per second to party members.", "por segundo a los miembros del grupo."]
+
+# bROWiki revision 51050
+["11379"]
+"Cada estrela inflige dano físico corpo a corpo na área de 5x5 células ao redor do alvo." = ["Each star deals melee physical damage in a 5×5 area around the target.", "Cada estrella inflige daño físico cuerpo a cuerpo en un área de 5×5 celdas alrededor del objetivo."]
+
+# bROWiki revision 48681
+["11381"]
+"Ao equipar armas do tipo Livro, aumenta seu" = ["Equipping a book increases your", "Al equipar un libro, aumentan tu"]
+"e a" = ["and", "y tu"]
+"Precisão" = ["Hit", "precisión"]
+
+# bROWiki revision 50970
+["11394"]
+"Dano = {[Dano base + (Nv. de Centelha das Trevas × Fator) + (POD × 3)]" = ["Damage = {[Base damage + (Shadow Flash level × Factor) + (POW × 3)]", "Daño = {[Daño base + (Nv. de Destello de Sombras × Factor) + (POD × 3)]"]
+
+# bROWiki revision 51523
+["11395"]
+"Move as sombras das árvores e das pessoas próximas, criando uma dança sombria." = ["Makes the shadows of nearby trees and people dance.", "Mueve las sombras de los árboles y de las personas cercanas para formar una danza de sombras."]
+
+# bROWiki revision 51627
+["11864"]
+"Concentra faíscas no canhão do robô, explodindo-as duas vezes nos oponentes." = ["Concentrates sparks in the robot's cannon and blasts enemies twice.", "Concentra chispas en el cañón del robot y las hace estallar dos veces sobre los enemigos."]
+
+# bROWiki revision 51925
+["11900"]
+"Ajude pessoas que furaram a barreira de" = ["Help travelers who crossed the barrier of", "Ayuda a los viajeros que atravesaron la barrera de"]
+"e acabaram se perdendo nas escamas congeladas." = ["and got lost in the Frozen Scales.", "y se perdieron en las Escamas Congeladas."]

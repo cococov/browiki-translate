@@ -9,9 +9,9 @@ from translate_articles import normalize, preserve_space, TERMINOLOGY
 DATABASE_LINK = re.compile(r"/database/(item|monster|skill)/([1-9]\d*)(?:/|$)")
 SLOT = re.compile(r"\s*(\[[0-4]\])$")
 EXP_LINKS = {"/wiki/114", "/wiki/1831"}
-EXP_KIND = re.compile(r"^de (base(?: e (?:de )?classe)?|classe)(.*)$", re.I)
+EXP_KIND = re.compile(r"^(?:de )?(base(?: e (?:de )?classe)?|classe)\b(.*)$", re.I)
 NUMBER = r"\d+(?:\.\d{3})*"
-BONUS = re.compile(r"(FOR|AGI|VIT|INT|DES|SOR|POD|SAB|FEI|CRV|CON|STA)\s*([+−-]\d+%?\.?)")
+BONUS = re.compile(r"(FOR|AGI|VIT|INT|DES|SOR|POD|SAB|FEI|CRV|CON|STA|CRI|CRIT|C\.Mais|T\.CRIT)\s*([+−-]\d+(?:~\d+)?%?\.?)")
 
 
 def key(label):
@@ -21,9 +21,13 @@ def key(label):
 class ClientNames:
     def __init__(self, manifest):
         self.by_id = {}
+        self.skill_sp_costs = {}
         candidates = defaultdict(set)
         for row in json.loads(manifest.read_text())["records"]:
             kind = row["kind"]
+            if kind == "skill":
+                self.skill_sp_costs[row["id"]] = {level["level"]: level.get("sp") for level in row.get("levels", [])
+                                                 if level["level"] <= row.get("maxLevel", 0)}
             if kind not in {"monster", "item", "skill"}:
                 continue
             names = {lang: value.strip() for lang, value in row.get("names", {}).items()}
@@ -65,11 +69,11 @@ class ClientNames:
 
 def coordinate(node):
     parent = node.getparent()
-    if node.tag != "span" or parent is None or len(parent) != 3 or parent[0] is not node:
+    if node.tag != "span" or parent is None or len(parent) != 3:
         return False
     return (all(child.tag == "span" and not len(child) for child in parent)
-            and re.fullmatch(r"[a-zA-Z0-9_@-]{1,32}", node.text or "")
-            and all(re.fullmatch(r"\d{1,4}", child.text or "") for child in list(parent)[1:]))
+            and re.fullmatch(r"[a-zA-Z0-9_@-]{1,32}", (parent[0].text or "").strip())
+            and all(re.fullmatch(r"\d{1,4}", (child.text or "").strip()) for child in list(parent)[1:]))
 
 
 def amount(value, locale):
@@ -102,6 +106,10 @@ def experience(node, locale):
             rest = separator + amount(count[2], locale) + suffix
         elif level := re.fullmatch(r" \((?:Nv\.|Nível) (\d+)\)", rest):
             rest = (" (Lv. " if locale == "en" else " (Nv. ") + level[1] + ")"
+        elif installments := re.fullmatch(r" parcelado em (\d+) vezes\.", rest):
+            count = installments[1]
+            rest = (f" per payout, across {count} payouts." if locale == "en"
+                    else f" en cada una de las {count} entregas.")
         else:
             return None
     return preserve_space(node.text, label), rest + tail[len(tail.rstrip()):]

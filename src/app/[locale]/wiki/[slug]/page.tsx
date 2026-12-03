@@ -8,10 +8,13 @@ import { ArticleNavigation } from "@/components/article-navigation";
 import { WikiHeading } from "@/components/wiki-heading";
 import { getPresentation } from "@/lib/article-presentation";
 import { SourceLink, WikiShell } from "@/components/wiki-shell";
-import { articleLanguages, articlePath, articleSegment, entries, entryPath, getEntry, getEntryBySegment, getPublishedArticles, getReference, getTitle, getTranslation, historyUrl, home, license, previousArticleSegments, revisionUrl } from "@/lib/catalog";
+import { articleLanguages, articlePath, articleSegment, editionKind, entries, entryPath, getEntry, getEntryBySegment, getPublishedArticles, getReference, getTitle, getTranslation, historyUrl, home, license, previousArticleSegments, revisionUrl } from "@/lib/catalog";
 import { copy, isLocale, readingLocales } from "@/lib/locales";
 import { getInfoboxes, getNewerRevision, getRevisionDate, revisionsCheckedAt } from "@/lib/article-revisions";
+import historicalSections from "../../../../../data/previous-section-paths.json";
 import { headingSlug } from "@/lib/heading-slug";
+
+const sectionAliases: Record<string, Record<string, string[]>> = historicalSections;
 
 type Props = { params: Promise<{ locale: string; slug: string }> };
 
@@ -21,7 +24,7 @@ export function generateStaticParams() {
   const aliases = entries.filter(entry => entry.redirect && entry.target);
   return readingLocales.flatMap(locale => {
     const published = [...getPublishedArticles(locale), ...aliases].map(({ id }) => articleSegment(id));
-    return [...published, ...previousArticleSegments].map(slug => ({ locale, slug }));
+    return [...new Set([...published, ...previousArticleSegments])].map(slug => ({ locale, slug }));
   });
 }
 
@@ -73,6 +76,7 @@ export default async function WikiArticle(props: Props) {
     </div>
   </WikiShell>;
 
+  const previousHeadings = sectionAliases[`${entry.id}:${locale}`];
   const reading = copy[locale];
   const translation = getTranslation(entry.id, locale);
   const guide = translation ?? getReference(entry.id, locale);
@@ -94,7 +98,8 @@ export default async function WikiArticle(props: Props) {
         <span aria-current="page" lang={!guide && title === entry.title ? "pt-BR" : undefined}>{title}</span>
       </nav>
       <div className="article-heading" id="wiki-start">
-        {guide && !translation?.automatic && <p className="article-kind">{translation ? reading.translation : reading.summary}</p>}
+        {guide && <p className="article-kind">{reading[editionKind(translation, true)]}</p>}
+        {previousHeadings?.["wiki-start"]?.filter(id => id !== titleId).map(id => <span key={id} id={id} />)}
         <WikiHeading as="h1" id={titleId} title={title} locale={locale} lang={!guide && title === entry.title ? "pt-BR" : undefined} />
         {guide ? (!htmlFile && <p className="article-description">{guide.description}</p>) : <p className="article-description">{reading.unavailable}</p>}
         <SourceLink entry={entry} locale={locale} />
@@ -110,7 +115,7 @@ export default async function WikiArticle(props: Props) {
         {!guide && related && <Link className="button button-outline related" href={articlePath(locale, related.id)}>{getTitle(related, locale)}</Link>}
       </div>
       {content && <ArticleBody content={content} locale={locale} html={Boolean(htmlFile)} alphabetical={entry.id === 63}
-        infoboxes={translation && getInfoboxes(translation.sourceRevision)} presentation={presentation} titleId={titleId} />}
+        previousHeadings={previousHeadings} infoboxes={translation && getInfoboxes(translation.sourceRevision)} presentation={presentation} titleId={titleId} />}
       <ArticleNavigation pageId={entry.id} presentation={presentation} locale={locale} />
       <aside className="source-note">
         <span>{text.credit} <a href={historyUrl(entry)} hrefLang="pt-BR">bROWiki · {reading.contributors}</a>. {text.role}</span>

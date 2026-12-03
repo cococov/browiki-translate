@@ -32,9 +32,15 @@ function NavigationGroups({ groups, pageId, locale, nested = false }: {
 export function ArticleNavigation({ pageId, presentation, locale }: { pageId: number; presentation?: Presentation; locale: ReadingLocale }) {
   const boxes = getNavigation(presentation);
   if (!boxes.length) return null;
-  return <nav className="article-navigation" aria-label={copy[locale].relatedNavigation}>
-    {boxes.map(({ title, groups }, index) => <details key={`${title}-${index}`} open>
-      <summary><Network size={16} aria-hidden="true" />{getNavigationLabel(title, locale)}<ChevronDown size={16} aria-hidden="true" /></summary>
+  const archived = presentation?.archivedNavigation;
+  const label = archived ? copy[locale].archivedNavigation : copy[locale].relatedNavigation;
+  return <nav className="article-navigation" aria-label={label}>
+    {boxes.map(({ title, groups }, index) => <details key={`${title}-${index}`} open={!archived}>
+      <summary>
+        <Network size={16} aria-hidden="true" />
+        {archived ? `${label} · ` : ""}{getNavigationLabel(title, locale)}
+        <ChevronDown size={16} aria-hidden="true" />
+      </summary>
       <NavigationGroups groups={groups} pageId={pageId} locale={locale} />
     </details>)}
   </nav>;

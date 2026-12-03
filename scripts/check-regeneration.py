@@ -1,0 +1,70 @@
+"""Rebuild both translations from the pre-review Git snapshot and compare the published editions."""
+import argparse
+import json
+import shutil
+import subprocess
+import sys
+import tempfile
+from pathlib import Path
+
+from audit_editions import Baseline, LEDGER
+from translate_articles import PROJECT
+
+
+def rebuild(scratch, revision, source, client_manifest):
+    snapshot = Baseline(revision)
+    data = scratch / "data"
+    data.mkdir(parents=True)
+    try:
+        for file in (PROJECT / "data").iterdir():
+            if file.is_file() and file.name != "translations.json":
+                shutil.copyfile(file, data / file.name)
+        saved = snapshot.blob("data/translations.json")
+        (data / "translations.json").write_bytes(saved)
+        for edition in json.loads(saved):
+            if name := edition.get("htmlFile"):
+                rel = "data/article-bodies/" + name
+                target = scratch / rel
+                target.parent.mkdir(parents=True, exist_ok=True)
+                target.write_bytes(snapshot.blob(rel))
+    finally:
+        snapshot.close()
+    shutil.copytree(PROJECT / "scripts", scratch / "scripts", ignore=shutil.ignore_patterns("__pycache__"))
+    output = scratch / "regenerated"
+    command = [sys.executable, "-B", "scripts/review_article_language.py", str(source), str(output)]
+    if client_manifest:
+        command += ["--client-manifest", str(client_manifest)]
+    subprocess.run(command, cwd=scratch, check=True)
+    if output.exists():
+        subprocess.run(["node", "scripts/import-translations.mjs", str(output)], cwd=scratch, check=True)
+    subprocess.run([sys.executable, "-B", "scripts/sign_editions.py"], cwd=scratch, check=True)
+    return json.loads((data / "translations.json").read_text())
+
+
+def main():
+    cli = argparse.ArgumentParser(description=__doc__)
+    cli.add_argument("source", type=Path)
+    cli.add_argument("--client-manifest", type=Path)
+    cli.add_argument("--baseline")
+    cli.add_argument("--keep", type=Path, help="Build in a new directory and keep the result to inspect differences.")
+    args = cli.parse_args()
+    baseline = args.baseline or LEDGER.read_text().splitlines()[0].removeprefix("# baseline ")
+    target = args.keep.resolve() if args.keep else None
+    if target:
+        target.mkdir(parents=True, exist_ok=False)
+    with tempfile.TemporaryDirectory() as tmp:
+        generated = rebuild(target or Path(tmp), baseline, args.source.resolve(),
+                            args.client_manifest.resolve() if args.client_manifest else None)
+        actual = json.loads((PROJECT / "data/translations.json").read_text())
+        def index(editions):
+            return {(e["id"], e["locale"]): e for e in editions}
+        wanted, got = index(actual), index(generated)
+        differences = [key for key in wanted.keys() | got.keys() if wanted.get(key) != got.get(key)]
+        if differences:
+            sample = ", ".join(f"{p}:{l}" for p, l in sorted(differences)[:15])
+            raise SystemExit(f"{len(differences)} editions differ from a clean regeneration. First differences: {sample}")
+        print(f"{len(actual)} published editions reproduced from {baseline}.")
+
+
+if __name__ == "__main__":
+    main()

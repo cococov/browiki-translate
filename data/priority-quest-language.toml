@@ -1,0 +1,136 @@
+# LATAM rune quest dialogue: data/i18n/sc/366d1dd86fa1a767e762769f1d3677dded28d9845c20a4b23cde85e3205e2b97.csv.
+# Use the furnace prompts for clues and the in-game book for the gray diamond and Jera.
+
+["180"]
+"Item" = ["Item", "Objeto"]
+"Não ativa se o usuário for afetado por" = ["Does not trigger if the user is affected by any of the following effects:", "No se activa si quien colocó la trampa sufre alguno de estos efectos:"]
+
+["2310"]
+"Pesquisador Avant" = ["Researcher Avant", "El investigador Avant"]
+"Os lamentos de Satã Morroc ainda rondam a área do Círculo de Fogo! Derrote-os e colete os restos de energia roubados da Esfera de Eclage!" = ["Satan Morroc’s vassals still roam the Flame Basin. Defeat them to recover the energy stolen from the Eclage Sphere.", "Los vasallos de Satan Morocc todavía rondan el Círculo de Fuego. Derrótalos para recuperar la energía robada de la Esfera de Eclage."]
+"Retorne ao Instrutor Ingrid." = ["Return to Instructor Igrid.", "Vuelve a hablar con el instructor Igrid."]
+"Os" = ["These", "Estos"]
+"monstros" = ["monsters", "monstruos"]
+
+["2341"]
+"Para o Novo Mundo" = ["For the New World", "Para el Nuevo Mundo"]
+"Tome uma bebida com o Cavaleiro Esplêndido" = ["Have a drink with the Shining Knight. LATAM navigation places him at prt_in 162 24. The bROWiki coordinates are", "Toma una bebida con el Caballero radiante. El navegador LATAM lo sitúa en prt_in 162 24. Las coordenadas de bROWiki son"]
+"Encontre o Guia Jungberg" = ["Find Rune Guide Ljungberg at", "Busca al Guía rúnico Ljungberg en"]
+"Dirija-se ao 2º andar da Cavalaria de Glastheim e localize o Cavaleiro Rúnico" = ["In Glastheim Chivalry Floor 2, find the Cohort Member at", "En Caballería de Glastheim, piso 2, busca al Caballero rúnico en"]
+". Ele enviará você para a Guilda dos Cavaleiros Rúnicos." = [". He will send you to the Rune Knight guild.", ". Te enviará al gremio de los Caballeros Rúnicos."]
+"Inicie o teste de batalha com o Cavaleiro Rúnico Chefe" = ["Start the combat test with Cohort Captain Tigris at", "Habla con el Capitán Tigris para iniciar la prueba de combate en"]
+"Entre na arena pela Cavaleira Rúnica Lunarea" = ["Talk to Rune Knight Lunaria to enter the arena at", "Habla con la Caballera rúnica Lunarea para entrar en la arena en"]
+"Se houver outros personagens fazendo o teste, você deve aguardar pelo menos 10 minutos." = ["If someone else is taking the test, wait at least 10 minutes.", "Si hay otro personaje haciendo la prueba, espera al menos 10 minutos."]
+"Atualmente, basta falar com o" = ["According to bROWiki, talking to this", "Según bROWiki, hablar con este"]
+"uma vez para completar esta etapa." = ["once is enough to complete this step.", "una vez basta para completar este paso."]
+"A batalha consiste em derrotar" = ["In the combat test, defeat the following monsters as they appear:", "Durante la prueba, derrota a los siguientes monstruos a medida que aparezcan:"]
+"que aparecerem." = ["in the arena.", "en la arena."]
+"Durante a luta, alguns Cavaleiros Rúnicos poderão aparecer para te ajudar ou atrapalhar." = ["During the fight, Rune Knights may appear to help or hinder you.", "Durante el combate pueden aparecer Caballeros Rúnicos para ayudarte o entorpecerte."]
+"Em caso de falha, basta falar com Lunare novamente." = ["If you fail, speak to Lunaria to retry.", "Si fallas, vuelve a hablar con Lunarea para repetir la prueba."]
+"Em caso de sucesso, retorne a Lunare." = ["If you succeed, return to Lunaria.", "Si tienes éxito, vuelve con Lunarea."]
+"Volte a falar com o Cavaleiro Rúnico Chefe." = ["Speak to Cohort Captain Tigris again.", "Vuelve a hablar con el Capitán Tigris."]
+"Converse com a Cavaleira Rúnica Renoa" = ["Talk to Red Lotus Rune Knight Lenore. LATAM navigation places her at job3_rune01 55 50. The bROWiki coordinates are", "Habla con la Caballera rúnica Renoa. El navegador LATAM la sitúa en job3_rune01 55 50. Las coordenadas de bROWiki son"]
+"Retorne a Cavaleira Rúnica Renoa." = ["Return to Lenore.", "Vuelve con Renoa."]
+"Fale com ela mais de uma vez para que ela te teleporte ao" = ["Talk to her more than once so she will teleport you to the", "Habla con ella más de una vez para que te teletransporte al"]
+"Novo Mundo" = ["New World", "Nuevo Mundo"]
+"Encontre o Sábio Serpeone" = ["Find Sage Serfeone. LATAM navigation places her at mid_camp 235 250. The bROWiki coordinates are", "Busca a Serpeone, la gran sabia. El navegador LATAM la sitúa en mid_camp 235 250. Las coordenadas de bROWiki son"]
+"Retorne ao Sábio usando o" = ["To return to the sage, speak to the", "Para volver con la sabia, habla con el"]
+"da missão" = ["from the quest", "de la misión"]
+"Ao terminar, reporte a missão de volta ao Sábio Serpeone, que envia você de volta para a Guilda dos Cavaleiros Rúnicos." = ["Report back to Sage Serfeone after the hunt. She will send you back to the Rune Knight guild.", "Al terminar la cacería, informa a Serpeone. Te enviará de vuelta al gremio de los Caballeros Rúnicos."]
+"Inicie um novo teste com a Cavaleira Rúnica Renoa." = ["Speak to Lenore to start the runestone test.", "Habla con Renoa para iniciar la prueba de piedras rúnicas."]
+"Clique na Fornalha de Runas" = ["Click on Suspicious Hole in Statue at", "Interactúa con la Estatua con agujero sospechoso en"]
+"Usar a fornalha de aquecimento de runa." = ["Choose “Make runestones with the rune furnace.”", "Elige «Crear piedras rúnicas con el horno de runas»."]
+"Observe a descrição da runa no diálogo." = ["Read the description of the rune in the dialogue.", "Lee la descripción de la runa en el diálogo."]
+"Digite a runa correta na caixa de texto." = ["Enter the rune name exactly as shown in the answer column.", "Escribe el nombre de la runa tal como aparece en la columna de respuestas."]
+"Para descobrir qual runa se trata, use a tabela abaixo, comparando a descrição da runa no" = ["Match the clue given by the", "Busca la pista que te da el"]
+"com a runa da tabela." = ["to a row in the tables below.", "en las tablas que aparecen a continuación."]
+"Você precisa criar 20 runas ao todo, fale com Renoa para checar o número de runas criadas." = ["Create 20 runestones in total. Lenore can tell you how many you have made.", "Crea 20 piedras rúnicas en total. Renoa puede decirte cuántas llevas."]
+"Você deve digitar somente um nome por tentativa que achar correta na caixa de diálogo." = ["Enter only one rune name per attempt.", "Escribe un solo nombre por intento."]
+"Verifique o número de runas feitas falando com a Renoa." = ["Talk to Lenore to check your progress.", "Habla con Renoa para consultar tu progreso."]
+"Digite" = ["Answer to enter", "Respuesta que debes escribir"]
+"Texto" = ["Clue", "Pista"]
+"16. Após criar 20 runas com sucesso, fale com Renoa." = ["16. After making 20 runestones, talk to Lenore.", "16. Cuando hayas creado 20 piedras rúnicas, habla con Renoa."]
+"17. Volte a falar com o Cavaleiro Rúnico Chefe." = ["17. Speak to Cohort Captain Tigris again.", "17. Vuelve a hablar con el Capitán Tigris."]
+"18. Inicie o teste com o Cavaleiro Rúnico Velpino" = ["18. Start the test with Raven Rune Knight Belfino at", "18. Inicia la prueba con el Caballero rúnico Velpino en"]
+"Seu objetivo é usar runas para eliminar 1" = ["Use your runes to defeat 1", "Usa las runas para derrotar a 1"]
+"Velpino dará 60 runas: 30 runas para ataque e 30 runas para defesa." = ["Belfino gives you 60 runes, 30 for attack and 30 for defense.", "Velpino te entrega 60 runas, 30 de ataque y 30 de defensa."]
+"Outro detalhe importante é que Velpino solicita que você desequipe todos os itens de seu personagem, deixando somente a sua arma para o teste. A arma em questão não poderá ultrapassar 400 de peso." = ["Belfino asks you to unequip everything except your weapon. The weapon must weigh 400 or less.", "Velpino te pide que te quites todo el equipo salvo el arma. El arma debe pesar 400 o menos."]
+"Atualmente, basta falar com Velpino uma única vez sem necessidade de completar esta etapa." = ["According to bROWiki, talking to Belfino once is enough to complete this step.", "Según bROWiki, basta con hablar una vez con Velpino para completar este paso."]
+"19. Relate o sucesso da missão com Velpino." = ["19. Report your success to Belfino.", "19. Informa a Velpino de que superaste la prueba."]
+"20. Desmonte seu Peco Peco e mantenha o peso zero para falar com o Cavaleiro Rúnico Chefe." = ["20. Dismount your Peco Peco and reduce your carried weight to zero before speaking to Cohort Captain Tigris.", "20. Desmonta de tu Peco Peco y deja en cero el peso que llevas antes de hablar con el Capitán Tigris."]
+"Ele mudará sua classe e, caso você fale novamente com ele, você receberá 1" = ["He will change your job. Speak to him again to receive 1", "Te cambiará de clase. Vuelve a hablar con él para recibir 1"]
+", a depender de seu desempenho nas tarefas." = [", depending on your performance in the tests.", ", según tu desempeño en las pruebas."]
+"Você também ganha 1" = ["You also receive 1", "También recibes 1"]
+"Ao chegar no nível 100, pegue sua" = ["When you reach level 100, collect your", "Cuando llegues al nivel 100, recoge tu"]
+"Caixa Inicial" = ["Starter Box", "caja inicial"]
+"para ajudar na sua nova jornada." = ["to get started in your new job.", "para empezar con tu nueva clase."]
+"Dullahan" = ["Dullahan", "Dullahan"]
+"Mascarado" = ["Disguise", "Disfraz"]
+"Quves" = ["Quve", "Quve"]
+"Poltergeist" = ["Heirozoist", "Hylozoist"]
+"Tirfing" = ["Ogretooth", "Tirfing"]
+"Executora" = ["Executioner", "Verdugo"]
+"Mysteltainn" = ["Mysteltainn", "Mysteltainn"]
+"Raydrics" = ["Raydric", "Raydric"]
+"Raydrics Arqueiros" = ["Raydric Archer", "Arquero Raydric"]
+"Fendarks" = ["Phen Dark", "Phendark"]
+"Ridewords" = ["Rideword", "Rideword"]
+"Rybios" = ["Rybio", "Rybio"]
+"Leia o livro Runas e Cavaleiros (finalize com \"Parar de Ler o Livro\")" = ["Read “Runes and the Rune Knight” and select “Quit reading.”", "Lee «Las runas y el caballero de las runas» y elige «Dejar de leer»."]
+"Leia o livro Princípio das Runas (finalize com \"Parar de Ler o Livro\")" = ["Read “Principles of Runes and Their Kinds” and select “Quit reading.”", "Lee «Principios de las runas y sus tipos» y elige «Dejar de leer»."]
+"Leia o livro Runas (finalize com \"Parar de Ler o Livro\")" = ["Read “How to Make and Use Runes” and select “Quit reading.”", "Lee «Cómo fabricar y utilizar las runas» y elige «Dejar de leer»."]
+"Círculo Amarelo" = ["Yellow circle", "Círculo amarillo"]
+"Círculo de Ouro" = ["Gold circle", "Círculo dorado"]
+"Círculo Prateado" = ["Silver circle", "Círculo plateado"]
+"Círculo Vermelho" = ["Red circle (bROWiki gives no answer. The corresponding Portuguese client prompt is a yellow circle in English.)", "Círculo rojo (bROWiki no da una respuesta. La pista correspondiente del cliente portugués aparece como círculo amarillo en español.)"]
+"Cone Amarelo" = ["Yellow cone", "Cono amarillo"]
+"Diamante Amarelo" = ["Yellow diamond", "Diamante amarillo"]
+"Diamante Cinza" = ["Gray diamond", "Diamante gris"]
+"Diamante Vermelho" = ["Red diamond", "Diamante rojo"]
+"Diamante Violeta" = ["Burgundy-red diamond", "Diamante rojo burdeos"]
+"Esmeralda" = ["Green circle", "Círculo verde"]
+"Esmeralda de Diamante" = ["Green diamond", "Diamante verde"]
+"Espiral Esmeralda" = ["Green oblique line", "Línea oblicua verde"]
+"Espiral Prateada" = ["Silver spiral", "Espiral plateada"]
+"Espiral Vermelha" = ["Red spiral", "Espiral roja"]
+"Espiral Violeta" = ["Purple oblique line", "Línea oblicua morada"]
+"Estrela de Céu Azul" = ["Light blue star", "Estrella azul claro"]
+"Estrela Esmeralda" = ["Green star", "Estrella verde"]
+"Estrela Ouro" = ["Gold star", "Estrella dorada"]
+"Linha de Esmeralda" = ["Green spiral", "Espiral verde"]
+"Linha Diagonal Azulada" = ["Light blue oblique line", "Línea oblicua azul claro"]
+"Linha Violeta" = ["Burgundy-red spiral", "Espiral rojo burdeos"]
+"Linha Violeta Oblíqua" = ["Burgundy-red oblique line", "Línea oblicua rojo burdeos"]
+"Redonda Amarela" = ["Yellow circle in the in-game book, also listed for Turisus. The Spanish book describes a yellow spiral for Jera.", "Espiral amarilla según el libro del cliente en español. La edición inglesa describe un círculo amarillo, igual que el de Turisus."]
+"Ventilador com a cor Amarela" = ["Yellow fan", "Abanico amarillo"]
+"Ventilador com a cor Azul" = ["Light blue fan", "Abanico azul claro"]
+
+["descriptions"]
+"180" = ["Sets an electric trap that immobilizes nearby enemies and drains their SP.", "Coloca una trampa eléctrica que inmoviliza a los enemigos cercanos y les drena SP."]
+
+[rune_answers]
+"Círculo Amarelo" = "Turisus"
+"Círculo de Ouro" = "Teiwaz"
+"Círculo Prateado" = "Fehu"
+"Círculo Vermelho" = "—"
+"Cone Amarelo" = "Gebo"
+"Diamante Amarelo" = "Laguz"
+"Diamante Cinza" = "Arwez"
+"Diamante Vermelho" = "Kano"
+"Diamante Violeta" = "Ingz"
+"Esmeralda" = "Ansuz"
+"Esmeralda de Diamante" = "Mannaz"
+"Espiral Esmeralda" = "Algiz"
+"Espiral Prateada" = "Pertz"
+"Espiral Vermelha" = "Ehwaz"
+"Espiral Violeta" = "Urj"
+"Estrela de Céu Azul" = "Hagalas"
+"Estrela Esmeralda" = "Wunjo"
+"Estrela Ouro" = "Verkana"
+"Linha de Esmeralda" = "Dagaz"
+"Linha Diagonal Azulada" = "Rhydo"
+"Linha Violeta" = "Isia"
+"Linha Violeta Oblíqua" = "Osilia"
+"Redonda Amarela" = "Jera"
+"Ventilador com a cor Amarela" = "Nosiege"
+"Ventilador com a cor Azul" = "Sowilo"
