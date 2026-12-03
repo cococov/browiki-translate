@@ -1,5 +1,24 @@
 [
   {
+    "page": 93,
+    "revision": 27814,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:17685": "LATAM Navi_Npc identifies Strongman / Hombre Fuerte / Homem Forte at gonryun (180, 118). The Portuguese article calls him Homem de Ferro.",
+      "npc:Guia de Batalha": "The arena guide has no unique name match in Navi_Npc. The guide retains a descriptive localization of the original label.",
+      "npc:Conjurador": "The arena summoner has no unique name match in Navi_Npc. The guide retains a descriptive localization of the original label.",
+      "arena:groups": "The source says groups have six entries. It lists six in groups 1–10 and five in group 11, so the guide says up to six.",
+      "monster:1276": "The article shows Raydric Arqueiro but links to 1176 (Vitata). The client resolves Raydric Archer / Arquero Raydric / Raydric Arqueiro as ID 1276."
+    },
+    "provisionalTerms": [
+      "npc:Conjurador",
+      "npc:Guia de Batalha"
+    ]
+  },
+  {
     "page": 108,
     "revision": 51759,
     "locales": [
@@ -2063,6 +2082,18 @@
     }
   },
   {
+    "page": 6532,
+    "revision": 27100,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "quest:5314": "QuestInfo 5314–5317 call the group Doom Prayers / Misioneros de la Perdición / Adoradores do Infortúnio. The Doom Token item description uses Worshippers of Misfortune in English.",
+      "item:22611": "The EN, ES and PT client tooltips agree that the envelope grants a random effect and lasts 30 seconds. The outcome table reproduces the effect entries in revision 27100."
+    }
+  },
+  {
     "page": 6677,
     "revision": 44059,
     "locales": [
@@ -2100,6 +2131,17 @@
     "provisionalTerms": [
       "skill:unspecified"
     ]
+  },
+  {
+    "page": 6795,
+    "revision": 50293,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:254": "Revision 50293 says the skill consumes 20% of current HP and mentions three attacks. EN and ES SkillDescript specify 20% of maximum HP, self-damage equal to one third of the damage, one to three hits and blindness immunity for Boss targets. The PT tooltip states 20% HP without saying maximum or current."
+    }
   },
   {
     "page": 6832,
@@ -3338,6 +3380,19 @@
     }
   },
   {
+    "page": 10217,
+    "revision": 44236,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "quest:17414": "QuestInfo 17414 supplies the titles. The Spanish quest log calls the guide Cuchilla Conceed, the dialogue calls him Burled and Navi_Npc 16867 shows Guía de la Entrada. Gravity notice 321 confirms the mercenary-contract prerequisite and level 90 (https://ro.gnjoyamericas.com/es/news/notice/321).",
+      "map:thana_step": "Gravity’s April 28, 2026 update introduced a separate instance where players of base level 180 can summon Memory of Thanatos at the top. This replaces the old statement about the top being inaccessible (https://ro.gnjoyamericas.com/en/news/notice/321).",
+      "npc:16869": "Navi_Npc 16869–16873 provide the current markers for both Rune Devices, both Ornate Statues, and the Ornate Decorative Sword. Client script lines 4VkAAQ, NVoAAQ, OFoAAQ, R1oAAQ, SFoAAQ, SloAAQ, c1oAAQ and eVoAAQ supply the localized menus."
+    }
+  },
+  {
     "page": 10281,
     "revision": 49167,
     "locales": [
@@ -3423,6 +3478,18 @@
     "provisionalTerms": [
       "monster:20828"
     ]
+  },
+  {
+    "page": 10379,
+    "revision": 49614,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "quest:8604": "QuestInfo 8604–8609 confirms Aldina and the line from the dump to the fine and the laboratory. The visible object in the dialogue is Piled Garbage / Montón de basura / Pilha de Lixo (line /zB7DA), while the quest log calls it a dump site.",
+      "quest:8613": "QuestInfo 8613–8615 confirms all three possible material lists, each with 10 Tangled Chains and 10 Coral Reefs. Dialogues djF7DA and xjF7DA show the exact incubator and book menu labels."
+    }
   },
   {
     "page": 10380,

@@ -362,7 +362,7 @@
     "title": "Quests",
     "description": "Find quests and learn how to complete them to earn rewards.",
     "automatic": true,
-    "htmlFile": "en/87-cdeeba656450df2caaab.html"
+    "htmlFile": "en/87-89f2a4f6f676b1abff28.html"
   },
   {
     "id": 87,
@@ -371,7 +371,7 @@
     "title": "Misiones",
     "description": "Encuentra misiones y consulta cómo completarlas para obtener recompensas.",
     "automatic": true,
-    "htmlFile": "es/87-5ad528f65d2b3392b599.html"
+    "htmlFile": "es/87-30c53a80ca84ed08da7b.html"
   },
   {
     "id": 88,
@@ -469,8 +469,7 @@
     "sourceRevision": 27814,
     "title": "Monster Coliseum",
     "description": "Enter the arena in Kunlun to fight a monster of your choice or watch another player take on the challenge.",
-    "automatic": true,
-    "htmlFile": "en/93-3c72f98726f20b690181.html"
+    "htmlFile": "en/93-ad467f7bf3eb8ebe88bb.html"
   },
   {
     "id": 93,
@@ -478,8 +477,7 @@
     "sourceRevision": 27814,
     "title": "Coliseo de monstruos",
     "description": "Entra en la arena de Kunlun para combatir contra un monstruo de tu elección o ver cómo lo desafía otro jugador.",
-    "automatic": true,
-    "htmlFile": "es/93-e53ad4b71c0c75f8d32d.html"
+    "htmlFile": "es/93-5e96e19181d5052d29d6.html"
   },
   {
     "id": 94,
@@ -15610,7 +15608,7 @@
     "title": "Thanatos Tower",
     "description": "And when the world saw itself at the edge of destruction in front of the power of the Devil King, the legendary Knight Thanatos rose up against all the army invoked through the…",
     "automatic": true,
-    "htmlFile": "en/2175-02f243222bb8b31ea46b.html"
+    "htmlFile": "en/2175-d5a9ff0448bf1f7b86f4.html"
   },
   {
     "id": 2175,
@@ -15619,7 +15617,7 @@
     "title": "Torre de Thanatos",
     "description": "Y cuando el mundo se vio a la margen de la destrucción ante el poder del Rey Demón, el legendario Caballero Thanatos se levantó contra todo el ejército invocado a través de la…",
     "automatic": true,
-    "htmlFile": "es/2175-fc95be43422c58bc3fd9.html"
+    "htmlFile": "es/2175-84267db0177996e10917.html"
   },
   {
     "id": 2176,
@@ -19245,8 +19243,7 @@
     "sourceRevision": 27100,
     "title": "Police Station",
     "description": "Assist the police in Verus in a quest you can repeat after 23 hours.",
-    "automatic": true,
-    "htmlFile": "en/6532-0c474708ed5ae065bb48.html"
+    "htmlFile": "en/6532-000593bb02f6be74ae32.html"
   },
   {
     "id": 6532,
@@ -19254,8 +19251,7 @@
     "sourceRevision": 27100,
     "title": "Comisaría",
     "description": "Ayuda a la policía de Verus en una misión que puedes repetir cada 23 horas.",
-    "automatic": true,
-    "htmlFile": "es/6532-1e6abeb85ad1eeccf6d8.html"
+    "htmlFile": "es/6532-d690516d254c35aec4c6.html"
   },
   {
     "id": 6533,
@@ -19830,18 +19826,16 @@
     "locale": "en",
     "sourceRevision": 50293,
     "title": "Grand Cross",
-    "description": "He focuses the divine cross in himself. It remains immobile for 0.9 seconds and sacrifices 20% of your HP The current.",
-    "automatic": true,
-    "htmlFile": "en/6795-bb8348924dc4edc49878.html"
+    "description": "Deal one to three hits of Holy damage in a cross. Each cast costs 20% of your maximum HP.",
+    "htmlFile": "en/6795-a01a1ae1c42d1d6105f2.html"
   },
   {
     "id": 6795,
     "locale": "es",
     "sourceRevision": 50293,
     "title": "Gran Cruz",
-    "description": "Centralizan la cruz divina en sí. Se mantiene inmóvil durante 0,9 segundos y sacrifica el 20% de su HP actualidad .",
-    "automatic": true,
-    "htmlFile": "es/6795-d7d54a8a25a63bb06efb.html"
+    "description": "Inflige de uno a tres golpes de daño sagrado en forma de cruz. Cada lanzamiento consume el 20% de tus HP máximos.",
+    "htmlFile": "es/6795-fb659a642ffa44aec9b1.html"
   },
   {
     "id": 6804,
@@ -25231,19 +25225,17 @@
     "id": 10217,
     "locale": "en",
     "sourceRevision": 44236,
-    "title": "The Secret of the Tower",
-    "description": "Begin with the NPC “Blade Conceed” at tha_t02 (231, 161). The quest requires base level 90.",
-    "automatic": true,
-    "htmlFile": "en/10217-55d049bfa13c19c3437a.html"
+    "title": "The Secret of Thanatos Tower",
+    "description": "Complete the mercenary contract, then speak to Blade Conceed on floor 2. The quest requires base level 90.",
+    "htmlFile": "en/10217-73a05942ca3ee6e487f5.html"
   },
   {
     "id": 10217,
     "locale": "es",
     "sourceRevision": 44236,
-    "title": "El secreto de la torre",
-    "description": "Empieza con el personaje «Guía de la Entrada» en tha_t02 (231, 161). Necesitas nivel base 90.",
-    "automatic": true,
-    "htmlFile": "es/10217-87d794cd6c98b500a729.html"
+    "title": "El secreto de Torre de Thanatos",
+    "description": "Completa el contrato de mercenario y habla con el Guía de la Entrada en el piso 2. Necesitas nivel base 90.",
+    "htmlFile": "es/10217-c7d2d60e3266da3a5cc2.html"
   },
   {
     "id": 10243,
@@ -25675,8 +25667,7 @@
     "sourceRevision": 49614,
     "title": "Biolo Job Change",
     "description": "Advance from Geneticist to Biolo. You need base level 200 and job level 70 to take the job change quest.",
-    "automatic": true,
-    "htmlFile": "en/10379-649a430556344cc1903d.html"
+    "htmlFile": "en/10379-2870c1e7b9c2049f71ee.html"
   },
   {
     "id": 10379,
@@ -25684,8 +25675,7 @@
     "sourceRevision": 49614,
     "title": "Cambio de clase a Biólogo",
     "description": "Completa el cambio de Genetista a Biólogo. Para aceptar la misión necesitas nivel base 200 y nivel de clase 70.",
-    "automatic": true,
-    "htmlFile": "es/10379-de8cf378b04c18c9219c.html"
+    "htmlFile": "es/10379-58df2ddacdb77347e7aa.html"
   },
   {
     "id": 10380,

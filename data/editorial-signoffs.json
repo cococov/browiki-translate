@@ -12894,5 +12894,45 @@
   "10549:es": {
     "revision": 46306,
     "sha256": "2661577a0454fce7453f9fa9b936beb9e7a780d3a67919d9f00527ae2902d163"
+  },
+  "93:en": {
+    "revision": 27814,
+    "sha256": "15df38c2cfdf96671db72f64bc5cb994936ae8dba885fab1e922e45edf0084b9"
+  },
+  "93:es": {
+    "revision": 27814,
+    "sha256": "43fa840767c95dc63ffca5c7c9ab2a080043da793ba75be5bcaf8b928332aa47"
+  },
+  "6532:en": {
+    "revision": 27100,
+    "sha256": "63407f29a8ae0b54893a32cd81f6c8597685696cf670e0f86cbce3a4f8bf1130"
+  },
+  "6532:es": {
+    "revision": 27100,
+    "sha256": "5f578add03aabc82279c4368d3360028f382cf7926ff6977a6a6a834dc651372"
+  },
+  "6795:en": {
+    "revision": 50293,
+    "sha256": "ae045b638503a12d96b6133c2f4a2b4fc96c33b03be01871a935961843e3d77b"
+  },
+  "6795:es": {
+    "revision": 50293,
+    "sha256": "2a0a072d95526aacb9534519b7fff78db63ff6a513057ca7533ce062bf483136"
+  },
+  "10217:en": {
+    "revision": 44236,
+    "sha256": "9dac7a73924cc4706ac2e49b5294f67e3c4503b8b499983ffa31c2e6b6f70c15"
+  },
+  "10217:es": {
+    "revision": 44236,
+    "sha256": "ab01a6ab7b343951d0b6d9b80f416eb5286b423bc3786fe4e3a24a78faaa2a7a"
+  },
+  "10379:en": {
+    "revision": 49614,
+    "sha256": "ea58e79de99326eb6813bad0744321cdef56b241c4adc3d56fb7ff1c04acf9bd"
+  },
+  "10379:es": {
+    "revision": 49614,
+    "sha256": "c5f814396809cdcb718a375505b61f4bc92132bb0220f6d406961817763e552e"
   }
 }

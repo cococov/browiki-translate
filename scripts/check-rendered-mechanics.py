@@ -114,6 +114,13 @@ CASES = (
     (10281, 49167, "li", r"Na instância, converse com Yoop para iniciar",
      r"If the attackers put out the fire or dry the spring, leave and restart",
      r"Si los monstruos apagan el fuego o secan el manantial, sal y reinicia"),
+    (6795, 50293, "td", r"^20%$", r"^20% of max HP$", r"^20% de los HP máximos$"),
+    (6532, 27100, "li", r"Desarme 10 Armadilhas",
+     r"Disarm 10 traps", r"Desactiva 10 trampas"),
+    (10217, 44236, "li", r"Virar na vertical", r"Rotate it vertically", r"Girar verticalmente"),
+    (10379, 49614, "li", r"Selecione qualquer opção até uma mandrágora",
+     r"I place it in the box", r"La meto en la caja"),
+    (93, 27814, "tr", r"Raydric, Raydric Arqueiro,", r"Raydric, Raydric Archer,", r"Raydric, Arquero Raydric,"),
 )
 
 

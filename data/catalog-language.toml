@@ -2157,7 +2157,8 @@ description = ["Investigate a rift in time with Oscar and enter a world where Va
 ["10217"]
 revision = 44236
 source = "Segredo da Torre"
-description = ["Begin with the NPC “Blade Conceed” at tha_t02 (231, 161). The quest requires base level 90.", "Empieza con el personaje «Guía de la Entrada» en tha_t02 (231, 161). Necesitas nivel base 90."]
+title = ["The Secret of Thanatos Tower", "El secreto de Torre de Thanatos"]
+description = ["Complete the mercenary contract, then speak to Blade Conceed on floor 2. The quest requires base level 90.", "Completa el contrato de mercenario y habla con el Guía de la Entrada en el piso 2. Necesitas nivel base 90."]
 
 ["10243"]
 revision = 44338
@@ -3226,3 +3227,8 @@ description = ["Has a chance to lower nearby enemies’ Physical Resistance for 
 revision = 42655
 source = "Porto Malaya"
 description = ["Travel to Port Malaya from Alberta and find local quests, shops, and the Bayani equipment exchange.", "Viaja a Puerto Malaya desde Alberta y encuentra las misiones, las tiendas y el intercambio de equipo Bayani."]
+
+["6795"]
+revision = 50293
+source = "Crux Magnum"
+description = ["Deal one to three hits of Holy damage in a cross. Each cast costs 20% of your maximum HP.", "Inflige de uno a tres golpes de daño sagrado en forma de cruz. Cada lanzamiento consume el 20% de tus HP máximos."]
