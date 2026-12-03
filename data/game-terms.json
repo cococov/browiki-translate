@@ -201,7 +201,7 @@
 "instance:queda_glastheim_hard":{"page":10013,"revision":42698,"wikiTitle":"Queda de Glastheim","names":{"pt":["Queda de Glastheim","browiki"],"es":["Caída de Glast Heim","editorial"],"en":["Fall of Glast Heim","editorial"]}},
 "instance:ruina_glastheim":{"page":10012,"revision":42696,"wikiTitle":"Ruína de Glastheim","names":{"pt":["Ruína de Glastheim","browiki"],"es":["Ruina de Glast Heim","editorial"],"en":["Ruin of Glast Heim","editorial"]}},
 "instance:sala_final":{"page":6503,"revision":40640,"wikiTitle":"Sala Final","names":{"pt":["Sala Final","browiki"],"es":["Sala Final","editorial"],"en":["Last Room","editorial"]}},
-"instance:salao_ymir":{"page":7227,"revision":49047,"wikiTitle":"Salão de Ymir","names":{"pt":["Salão de Ymir","browiki"],"es":["Salón de Ymir","editorial"],"en":["Ymir Hall","editorial"]}},
+"instance:salao_ymir":{"page":7227,"revision":49047,"wikiTitle":"Salão de Ymir","names":{"en":["Ritual Chamber","client"],"es":["Salón de Ymir","client"],"pt":["Salão de Ymir","client"]},"regionalAliases":{"en":[["Room of Consciousness","client-quest-log"],["Ymir Hall","editorial"]]}},
 "instance:sarah_fenrir":{"page":8109,"revision":51874,"wikiTitle":"Sarah vs Fenrir","names":{"pt":["Sarah vs Fenrir","browiki"],"es":["Sarah vs. Fenrir","editorial"],"en":["Sarah vs Fenrir","editorial"]}},
 "instance:sonho_sombrio":{"page":9355,"revision":47501,"wikiTitle":"Sonho Sombrio","names":{"pt":["Sonho Sombrio","browiki"],"es":["Pesadilla de Jitterbug","editorial"],"en":["Nightmarish Jitterbug","editorial"]}},
 "instance:templo_demonio_rei":{"page":2315,"revision":42673,"wikiTitle":"Templo do Demônio Rei","names":{"pt":["Templo do Demônio Rei","browiki"],"es":["Templo del Dios Demonio","editorial"],"en":["Temple of Demon God","editorial"]}},

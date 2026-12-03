@@ -8,9 +8,9 @@ Retoma en `/Users/cococov/code/browiki-translate`, rama `fix/revision-trilingue-
 |---|---:|
 | Revisiones portuguesas cotejadas | 1.912 |
 | Ediciones ES/EN cotejadas con el original | 3.824 |
-| Lectura completa y firma válida para el contenido guardado | 3.094 |
-| Lectura pendiente | 730 |
-| Artículos pendientes | 365, en ambos idiomas |
+| Lectura completa y firma válida para el contenido guardado | 3.118 |
+| Lectura pendiente | 706 |
+| Artículos pendientes | 353, en ambos idiomas |
 
 El commit de relevo original, `deb215d7`, tenía 2.816 firmas. El registro durable de cobertura está en `data/editorial-review.tsv` y los hashes de cada lectura en `data/editorial-signoffs.json`. La cola vigente está en `.cache/editorial-audit/relevo/pendientes.tsv`, con ID, títulos, revisión e idioma. `.cache/editorial-audit/relevo/inventario.py` genera una vista ordenada por número de palabras en portugués.
 
@@ -18,17 +18,17 @@ El commit de relevo original, `deb215d7`, tenía 2.816 firmas. El registro durab
 
 Se verificaron en cada idioma los botones `/navi mosk_in 131/92`, del zar en la misión 2202 (bROWiki 43891, Navi_Npc 17898), y `/navi rachel 106/134`, del encargado de mecas en la ficha 132 (bROWiki 47468, Navi_Npc 21585). El script local `.cache/editorial-audit/relevo/check-navi.py` comprueba las páginas compiladas, incluida la ausencia de las coordenadas anteriores.
 
-La captura `.cache/editorial-audit/clean93` corresponde a las 3.094 ediciones firmadas. Su registro `captured93.log` verifica 8.973 IDs de objetos con cero discrepancias. Para compilar y comprobar rutas, secciones, coordenadas y mecánicas:
+La captura `.cache/editorial-audit/clean96` corresponde a las 3.118 ediciones firmadas. Su registro `captured96.log` verifica 8.973 IDs de objetos con cero discrepancias. Para compilar y comprobar rutas, secciones, coordenadas y mecánicas:
 
 ```sh
 audit=.cache/editorial-audit
 py=/tmp/browiki-mt/bin/python
 node scripts/article-paths.mjs update "$audit/relevo/rutas-publicadas.json"
-node scripts/article-paths.mjs snapshot "$audit/routes93.json"
+node scripts/article-paths.mjs snapshot "$audit/routes96.json"
 pnpm build
-"$py" -B scripts/section-aliases.py update .next/server/app "$audit/routes93.json" "$audit/previous-sections.json"
+"$py" -B scripts/section-aliases.py update .next/server/app "$audit/routes96.json" "$audit/previous-sections.json"
 pnpm build
-"$py" -B scripts/section-aliases.py check .next/server/app "$audit/routes93.json" "$audit/previous-sections.json"
+"$py" -B scripts/section-aliases.py check .next/server/app "$audit/routes96.json" "$audit/previous-sections.json"
 node scripts/article-paths.mjs check "$audit/relevo/rutas-publicadas.json"
 "$py" -B scripts/check-rendered-mechanics.py .cache/browiki-source
 "$py" -B "$audit/relevo/check-navi.py"
@@ -44,7 +44,8 @@ pnpm lint
 - Las guías 124–130 quedaron firmadas. `ciudades87-final` reúne los textos cotejados y las pruebas cubren el equipo conservado al fallar un reinicio de Hugel y el equipo destruido al fallar un encantamiento del biolaboratorio. Se corrigió el destino de la Ilusión del laberinto en Prontera.
 - Se firmaron las fichas 6839, 9806, 10546, 10558, 8563 y 6834 y las misiones 7647, 10109, 11898, 11039, 10377 y 10380. Se corrigió el enlace al Glaciar de Escamas Congeladas, la munición requerida por Mezcla de Sonidos y los pasos de la prueba de Inquisidor. Las referencias de cliente se guardaron por artículo y revisión.
 - Se firmaron las ediciones de los artículos 11824, 10562, 6114, 6832, 8582, 8935, 11118, 9144, 10542, 10383, 6846 y 140. El cotejo corrigió las ubicaciones de la carpintería de Payon, del Sacerdote Yergus y de Est. También recuperó el arco como arma de Sonata de Kvasir y las duraciones del Altar Platino.
-- El siguiente lote está en `.cache/editorial-audit/relevo/cortos93`, con los textos segmentados en `cortos93-fields.json`. Incluye Sala Final (6503), Pantano Venenoso (10560), Salón de Ymir (7227), Moscovia (146), El secreto del almacén (10101), Leer Libro de Hechizos (9603), Interludio Musical (10550), Lanzar Granada (6833), Lazo de Almas (8573), Disparo Rítmico (10544), Ruina de Glast Heim (10012) y Conflagración (10561).
+- Se firmaron Sala Final (6503), Pantano Venenoso (10560), Salón de Ymir (7227), Moscovia (146), El secreto del almacén (10101), Leer Libro de Hechizos (9603), Interludio Musical (10550), Lanzar Granada (6833), Lazo de Almas (8573), Disparo Rítmico (10544), Ruina de Glast Heim (10012) y Conflagración (10561). El alias `ymir-hall` se mantiene.
+- El siguiente lote está en `.cache/editorial-audit/relevo/cortos96` y `.cache/editorial-audit/cortos96-fields.json`. Incluye 148, 8595, 10535, 11117, 9136, 9805, 9897, 10013, 10559, 8583, 6847 y 10551.
 - Sigue usando los nombres de navegación para localizar al personaje y los del diario al citar el texto del juego. Si difieren el cliente, la revisión portuguesa o los idiomas, registra el conflicto en `data/editorial-uncertainties.json`. Las correcciones persistentes se aplican durante la regeneración.
 
 ## Rutina para un modelo de menor coste

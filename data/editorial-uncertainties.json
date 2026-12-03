@@ -271,6 +271,20 @@
     ]
   },
   {
+    "page": 146,
+    "revision": 38924,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:17957": "Navi_Npc identifies the passage provider as Moscovia Ambassador / Embajador de Moscovia / Embaixador de Moscóvia in Alberta (246, 51), one cell from the old map marker. The 10,000 zeny fare comes from the Portuguese revision.",
+      "npc:17861": "Navi_Npc identifies the Acorn Dealer / Distribuidor de bellota at moscovia (208, 182). Client item data calls the traded item Acorn / Bellota.",
+      "npc:17898": "The in-game speaker header /r9SAQ uses Czar / Zar Alexsay III, while Navi_Npc uses Char Alexsay III in EN and ES and the original romanizes the name Alexei. The city guide uses the speaker name.",
+      "map:mosk_dun01–03": "LATAM mapInfo names the three levels Moscovia Forest, Moscovia Deep Forest and Moscovia Very Deep Forest with corresponding ES and PT identities."
+    }
+  },
+  {
     "page": 153,
     "revision": 42587,
     "locales": [
@@ -1965,6 +1979,19 @@
     }
   },
   {
+    "page": 6503,
+    "revision": 40640,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:23186": "Navi_Npc displays Fruit / Fruta / Fruit at verus01 (151, 173). The Spanish quest journal 11380 keeps Fruit. The guide gives both attestations in Spanish.",
+      "monster:3253": "The LATAM client identity JT_SYS_MSG and i18n entry k4wB show System Message / Mensaje del Sistema / Glitch do Sistema. The instance dialogue file 7652d098cab0551ac517ba175b3b9d1eb8cb99a202168f561500e4619aff3d79 row hvp6Bw matches the source label Mensagem do Sistema.",
+      "quest:1038,11379": "The author of revision 40640 gives a reset at 4 a.m. LATAM journal entry 1038 simply says to return tomorrow. Entry 11379 specifies 23 hours in EN and ES. Both timings appear in the guide and a live cooldown check remains open."
+    }
+  },
+  {
     "page": 6531,
     "revision": 27840,
     "locales": [
@@ -2024,6 +2051,18 @@
     ],
     "notes": {
       "skill:2555": "SkillInfoList names Binding Trap / Trampa Vinculante / Armadilha Aderente. Spanish SkillDescript also uses Trampa Pegajosa in its effect text. All three tooltips confirm the floor of 4 seconds and the one active trap limit. The source formula specifies remaining target HP for Flicker damage."
+    }
+  },
+  {
+    "page": 6833,
+    "revision": 51313,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "item:7664": "Client iteminfo names the consumed ammunition Grenade Launcher / Granada adherente / Granada Aderente. EN SkillDescript calls it Projectile Mine. The guide marks Grenade Launcher as a consumable in the attack description and uses grenade launcher as the weapon type.",
+      "skill:2562": "SkillDescript confirms that Flicker / Parpadeo detonates the grenade before 50 seconds have passed, uses Fire element for the explosion and supports up to five active grenades."
     }
   },
   {
@@ -2095,6 +2134,19 @@
     "provisionalTerms": [
       "npc:combiner-merchant"
     ]
+  },
+  {
+    "page": 7227,
+    "revision": 49047,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "map:1@mir": "LATAM mapInfo labels the map Ritual Chamber / Salón de Ymir / Salão de Ymir. EN quest journal 7705 uses Room of Consciousness for the same instance. The article uses the map title. Preserve the former ymir-hall route.",
+      "npc:23617": "Navi_Npc locates Friedrich S. Heine at prt_cas_q (21, 83). NPCs 23574 and 23577 identify Servant Bell and Court Mage Nillem in the indicated room.",
+      "dialogue:ymir": "The instance dialogue eed44e8add6aa909b069b9311054ae8e67ca82ad4c11ce9198c4601c05da574e rows lQWbBw, lgWbBw, lwWbBw and mQWbBw identify the skeleton wave and Renovated Amdarais. The general monster name table uses Enhanced variants for these same targets."
+    }
   },
   {
     "page": 7233,
@@ -2421,6 +2473,17 @@
     }
   },
   {
+    "page": 8573,
+    "revision": 50600,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:2605": "SkillDescript names Soul Energy / Energía del alma / Almas, confirms the ten-unit cost, three-second healing tick, Kaute access and cancellation by Curse or Silence. The PT tooltip also explicitly ends the link when group members leave its area."
+    }
+  },
+  {
     "page": 8574,
     "revision": 50595,
     "locales": [
@@ -2703,6 +2766,17 @@
     }
   },
   {
+    "page": 9603,
+    "revision": 46505,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:2231": "SkillInfoList calls the ability Reading Spell Book / Leer Libro de Hechizos / Memorizar. SkillDescript uses Reading Spellbook in its heading and identifies the book and Release level 1. SkillDescript 2232 identifies Freezing Spell / Hechizo Congelante as the source of Mind Slots / Ranuras mentales and the PT tooltip retains the cap of seven spells. The book labels come directly from item IDs 100065–100074."
+    }
+  },
+  {
     "page": 9610,
     "revision": 37327,
     "locales": [
@@ -2834,6 +2908,21 @@
     ]
   },
   {
+    "page": 10012,
+    "revision": 42696,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "monster:20386": "Client i18n entries /JAB and /ZAB use Cursed King Schmidt / Rey Corrompido / Schmidt Corrompido. The related reference calculator uses Curse-swallowed King for MD_GH_KING_SCHMIDT_N.",
+      "monster:20388–20394,1960": "The accessible regional name export has no names for these instance mobs. Keep the Portuguese names from the supplied revision for the four room objectives and cursed thorns pending exact localized labels."
+    },
+    "provisionalTerms": [
+      "monster:20388–20394,1960"
+    ]
+  },
+  {
     "page": 10099,
     "revision": 43684,
     "locales": [
@@ -2843,6 +2932,18 @@
     "notes": {
       "npc:24523": "The client labels Tamarin at ba_maison (70, 145), as does the source daily-quest table. The introduction points one tile away at (71, 145).",
       "npc:24552": "The client labels Library Manager Beta / Bibliotecaria Beta at ba_lib (157, 19), as does the source daily-quest table. Both main quest steps use the adjacent (157, 18)."
+    }
+  },
+  {
+    "page": 10101,
+    "revision": 43690,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:24505": "LATAM quest journal 17352 and Navi_Npc locate the object that yields the legs at ba_2whs02 (239, 124). The prior guide repeated the upper-floor ventilation duct cell, (222, 257), on the lower floor.",
+      "monster:20637": "The Portuguese revision links Almoxarife, which the client calls Beta Itemkeeper / Almacenista. The journal uses Broken Beta / Guardia Beta Roto / Guarda Quebrada. Keep the source target ID. The regional quest target table at https://ragnaplace.com/en/laro-en/quest/17361/organize-the-underground-storage also associates the objective with 20637."
     }
   },
   {
@@ -3618,6 +3719,17 @@
     }
   },
   {
+    "page": 10544,
+    "revision": 51510,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:5355": "The three SkillDescript entries require an equipped arrow and specify three ranged hits. The English and Spanish descriptions say the attack leaves the Sound Stigma / Marca Sonora active. Stage Etiquette / Presencia Escénica and CON affect damage."
+    }
+  },
+  {
     "page": 10546,
     "revision": 50959,
     "locales": [
@@ -3626,6 +3738,17 @@
     ],
     "notes": {
       "skill:5357": "SkillDescript names Sound Stigma / Marca Sonora / Desarranjo Musical. It identifies the projectile as an arrow and confirms the equipped arrow at the time damage is dealt. The PT tooltip explicitly consumes one equipped arrow. The guide preserves the timing and dispel rules from the source and uses the client SPL/HEC/FEI abbreviation."
+    }
+  },
+  {
+    "page": 10550,
+    "revision": 46214,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:5361": "SkillDescript specifies the 180-second effect, one Throat Lozenge and a stronger effect with a nearby partner. The original gives the 31×31 area, distinct Maestro and Diva requirements, Ghost Partner fallback and lack of SP and cooldown costs for the partner."
     }
   },
   {
@@ -3659,6 +3782,28 @@
     ],
     "notes": {
       "skill:5369": "SkillDescript confirms 9×9 cells, Water, Rapid Cooling / Congelación súbita / Esfriamento, and the increased damage while the water elemental Diluvio / Diluvium is summoned."
+    }
+  },
+  {
+    "page": 10560,
+    "revision": 51492,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:5371": "The ES SkillDescript text for Venom Swamp displays Veneno intenso. The general status entry also renders Intoxicación. Use the skill tooltip name in this ability. The 3-second duration, 0.3-second damage interval and Serpens bonus agree across client locales."
+    }
+  },
+  {
+    "page": 10561,
+    "revision": 51489,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:5372": "SkillDescript confirms the 9×9 ground area, three-second duration, damage every 0.3 seconds, Fire and Ardor. EN calls the status Fire in this tooltip, while the wiki’s linked status entry uses Blaze. ES uses Incendio and PT Ardência."
     }
   },
   {

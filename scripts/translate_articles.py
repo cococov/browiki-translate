@@ -265,6 +265,12 @@ def update_skill_prerequisite(document, page, revision):
 # Coordinates from client Navi_Npc, keyed by the bROWiki page, revision and source marker.
 # 17898 is the ruler of Moscovia. 21585 is Rachel's Madogear Manager.
 REVIEWED_COORDINATES = {
+    (146, 38924): {
+        ("alberta", "246", "50"): ("alberta", "246", "51"),  # Moscovia Ambassador (17957)
+        ("moscovia", "209", "182"): ("moscovia", "208", "182"),  # Acorn Dealer (17861)
+    },
+    (7227, 49047): {("prt_cas_q", "12", "83"): ("prt_cas_q", "21", "83")},  # Friedrich S. Heine (23617)
+    (10101, 43690): {("ba_2whs02", "222", "257"): ("ba_2whs02", "239", "124")},  # Legs (24505)
     (8935, 43644): {("sp_cor", "164", "56"): ("sp_cor", "163", "56")},  # Est (24029)
     (10383, 49623): {
         ("prt_church", "114", "122"): ("prt_church", "184", "101"),  # Priest Jergus (27217)

@@ -309,7 +309,7 @@
     "sourceRevision": 51945,
     "title": "MVP",
     "description": "How to recognize MVP monsters, who receives the MVP reward, and how its bonus EXP and item drops work.",
-    "htmlFile": "en/81-ac69baee09efbc9380fa.html"
+    "htmlFile": "en/81-2355df68d4455115ffc5.html"
   },
   {
     "id": 81,
@@ -362,7 +362,7 @@
     "title": "Quests",
     "description": "Find quests and learn how to complete them to earn rewards.",
     "automatic": true,
-    "htmlFile": "en/87-6f59bcbbd034aef6a7e9.html"
+    "htmlFile": "en/87-9b38558a49b87e7ab236.html"
   },
   {
     "id": 87,
@@ -398,7 +398,7 @@
     "title": "Instances",
     "description": "Instance entry, level requirements, rewards, and cooldowns.",
     "automatic": true,
-    "htmlFile": "en/89-5194225efd29d7d7fb5b.html"
+    "htmlFile": "en/89-1d85b458446124c544f3.html"
   },
   {
     "id": 89,
@@ -829,7 +829,7 @@
     "sourceRevision": 48039,
     "title": "Prontera",
     "description": "Prontera is the capital of the Kingdom of Rune-Midgard and home to seven royal families: Gaebolg, Nerius, Wigner, Walther, Lugenburg, Richard and Heine.",
-    "htmlFile": "en/124-39b77667bf5e8ecbaa18.html"
+    "htmlFile": "en/124-91080eb4d32e11a90cb6.html"
   },
   {
     "id": 124,
@@ -1169,8 +1169,7 @@
     "sourceRevision": 38924,
     "title": "Moscovia",
     "description": "Moscovia is inspired by Russia and takes its name from Moscow, the Russian capital.",
-    "automatic": true,
-    "htmlFile": "en/146-ba5c4cb205ae44b6b6dd.html"
+    "htmlFile": "en/146-6277d7d4f520b0b9b762.html"
   },
   {
     "id": 146,
@@ -1178,8 +1177,7 @@
     "sourceRevision": 38924,
     "title": "Moscovia",
     "description": "Moscovia está inspirada en Rusia y debe su nombre a Moscú, la capital rusa.",
-    "automatic": true,
-    "htmlFile": "es/146-51ddd20230ef2d4a82a8.html"
+    "htmlFile": "es/146-f63619f6a4772324c0d0.html"
   },
   {
     "id": 147,
@@ -19151,8 +19149,7 @@
     "sourceRevision": 40640,
     "title": "Last Room",
     "description": "Follow the last survivors of an underground shelter as they flee a virus that turns people into zombies.",
-    "automatic": true,
-    "htmlFile": "en/6503-2e0ba044794f0f162613.html"
+    "htmlFile": "en/6503-b0508d0a7cb474465a31.html"
   },
   {
     "id": 6503,
@@ -19160,8 +19157,7 @@
     "sourceRevision": 40640,
     "title": "Sala Final",
     "description": "Sigue a los últimos supervivientes de un refugio subterráneo mientras huyen de un virus que convierte a las personas en zombis.",
-    "automatic": true,
-    "htmlFile": "es/6503-6f00ecd28b6f059b79f8.html"
+    "htmlFile": "es/6503-e222fa2203af5aac3d50.html"
   },
   {
     "id": 6504,
@@ -19914,18 +19910,16 @@
     "locale": "en",
     "sourceRevision": 51313,
     "title": "Howling Mine",
-    "description": "The Act 1 Grenade Launcher on the target. Deals ranged physical damage based on Property of the ammunition. The granate will be stuck on the target for 50 seconds.",
-    "automatic": true,
-    "htmlFile": "en/6833-6072cfab9a4f55639491.html"
+    "description": "Fires 1 Grenade Launcher consumable at the target. Deals ranged physical damage that follows the element of your ammunition. The grenade sticks to the target for 50 seconds.",
+    "htmlFile": "en/6833-17f00dcc76a4e84e8d5c.html"
   },
   {
     "id": 6833,
     "locale": "es",
     "sourceRevision": 51313,
     "title": "Lanzar Granada",
-    "description": "Actos 1 Granada adherente al objetivo. Inflige daño físico a distancia en función de Propiedad de las municiones. La granada se quedará atrapada en el objetivo durante 50 segundos.",
-    "automatic": true,
-    "htmlFile": "es/6833-0c5bc3c510aa9e9e26c6.html"
+    "description": "Dispara 1 Granada adherente al objetivo. Inflige daño físico a distancia del mismo elemento que la munición. La granada se queda adherida al objetivo durante 50 segundos.",
+    "htmlFile": "es/6833-3933d393dddd52f8bf80.html"
   },
   {
     "id": 6834,
@@ -20356,7 +20350,7 @@
     "title": "Dark Whisper",
     "description": "Speak to Doyeon in Prontera and investigate the flying fortress Bijou used during the invasion.",
     "automatic": true,
-    "htmlFile": "en/7226-3ed79d4e4f07afcbbeea.html"
+    "htmlFile": "en/7226-c2d9f1d6ebcb9be8315a.html"
   },
   {
     "id": 7226,
@@ -20371,10 +20365,9 @@
     "id": 7227,
     "locale": "en",
     "sourceRevision": 49047,
-    "title": "Ymir Hall",
+    "title": "Ritual Chamber",
     "description": "Return to the past and join Fenrir and Iris in their fight against Bijou over the Heart of Ymir.",
-    "automatic": true,
-    "htmlFile": "en/7227-828f3a14144f19c9c74a.html"
+    "htmlFile": "en/7227-4db4cd9c499a980f0467.html"
   },
   {
     "id": 7227,
@@ -20382,8 +20375,7 @@
     "sourceRevision": 49047,
     "title": "Salón de Ymir",
     "description": "Regresa al pasado y únete a Fenrir e Iris en su lucha contra Bijou por el Corazón de Ymir.",
-    "automatic": true,
-    "htmlFile": "es/7227-b2cf74bf98365b607def.html"
+    "htmlFile": "es/7227-90e1f546189b739a13eb.html"
   },
   {
     "id": 7229,
@@ -20410,7 +20402,7 @@
     "title": "Ritual of Coronation",
     "description": "Attend the coronation of Rune-Midgard’s new king and investigate what happened in the royal chamber in the past.",
     "automatic": true,
-    "htmlFile": "en/7230-89db4bfae5665d1c2a83.html"
+    "htmlFile": "en/7230-c3012b2da0c26b710b00.html"
   },
   {
     "id": 7230,
@@ -22316,18 +22308,16 @@
     "locale": "en",
     "sourceRevision": 50600,
     "title": "Soul Bind",
-    "description": "Consume 10 Souls to Connect with the Mind of Members of the World party around you. Members connected will have the HP Regenerated every 3 seconds.",
-    "automatic": true,
-    "htmlFile": "en/8573-b3fef524cc4a0279a72d.html"
+    "description": "Consumes 10 Soul Energy to bind your soul to nearby members of your party within range. Bound party members recover HP every 3 seconds. You can also use Kaute on them.",
+    "htmlFile": "en/8573-3d38fceea7e95f7f8f07.html"
   },
   {
     "id": 8573,
     "locale": "es",
     "sourceRevision": 50600,
     "title": "Lazo de Almas",
-    "description": "Consume 10 Almas para conectarse con la mente de los miembros del grupo alrededor de ti. Los miembros conectados tendrán el HP Regenerarse cada 3 segundos.",
-    "automatic": true,
-    "htmlFile": "es/8573-51bd2cd4ede3505bddd1.html"
+    "description": "Consume 10 unidades de Energía del alma para unir tu alma a la de los miembros cercanos de tu grupo que estén dentro del área. Los miembros enlazados recuperan HP cada 3 segundos.",
+    "htmlFile": "es/8573-4092f71995cec106801a.html"
   },
   {
     "id": 8574,
@@ -23396,7 +23386,7 @@
     "title": "Union of Cities",
     "description": "Join the delivery service linking nine cities. Sign up at Eden Group headquarters and speak to the government officer to begin.",
     "automatic": true,
-    "htmlFile": "en/9137-0dd86718f87ad755bc37.html"
+    "htmlFile": "en/9137-8688a571e036a0f4fe71.html"
   },
   {
     "id": 9137,
@@ -24164,18 +24154,16 @@
     "locale": "en",
     "sourceRevision": 46505,
     "title": "Reading Spell Book",
-    "description": "It allows you to read Grimori to memorize magic. The magical memories can be conjured through Release at Level 1.",
-    "automatic": true,
-    "htmlFile": "en/9603-a9f59126118dfc15b6b5.html"
+    "description": "Read spell books to memorize spells. Cast the memorized spells with Release at level 1. All Warlocks start with zero Mind Slots until they learn Freezing Spell.",
+    "htmlFile": "en/9603-29673b08661c8b69e2ab.html"
   },
   {
     "id": 9603,
     "locale": "es",
     "sourceRevision": 46505,
     "title": "Leer Libro de Hechizos",
-    "description": "Permite leer Grimorios para memorizar mágicas. Las magías memorizadas pueden ser conjuradas a través de Liberación En el nivel 1.",
-    "automatic": true,
-    "htmlFile": "es/9603-436f71281a10612b81c0.html"
+    "description": "Lee libros de hechizos para memorizar hechizos. Lanza los hechizos memorizados con Liberación de nivel 1.",
+    "htmlFile": "es/9603-592b0f030a3b63f92cad.html"
   },
   {
     "id": 9610,
@@ -24576,7 +24564,7 @@
     "title": "Sky Fortress",
     "description": "Board the fortress Bijou used to invade Prontera and confront the creature inside.",
     "automatic": true,
-    "htmlFile": "en/9908-ee08fe9d5956e9c09210.html"
+    "htmlFile": "en/9908-0799b288b1b5fada69c3.html"
   },
   {
     "id": 9908,
@@ -24839,8 +24827,7 @@
     "sourceRevision": 42696,
     "title": "Ruin of Glast Heim",
     "description": "Return to Glast Heim with Oscar to investigate the legend surrounding its last king.",
-    "automatic": true,
-    "htmlFile": "en/10012-15615d67afc0fdfe39e4.html"
+    "htmlFile": "en/10012-d5bbf5e12514881c7134.html"
   },
   {
     "id": 10012,
@@ -24848,8 +24835,7 @@
     "sourceRevision": 42696,
     "title": "Ruina de Glast Heim",
     "description": "Regresa a Glast Heim con Oscar para investigar la leyenda de su último rey.",
-    "automatic": true,
-    "htmlFile": "es/10012-7afe732daea22f703d72.html"
+    "htmlFile": "es/10012-96ecdf8a778332d2a02c.html"
   },
   {
     "id": 10013,
@@ -24966,7 +24952,7 @@
     "title": "League of Explorers",
     "description": "A group of different dimensions are looking for experienced adventurers.",
     "automatic": true,
-    "htmlFile": "en/10055-eb59713be3f96b47fe4b.html"
+    "htmlFile": "en/10055-5731217eaf64b955fc43.html"
   },
   {
     "id": 10055,
@@ -25053,8 +25039,7 @@
     "sourceRevision": 43690,
     "title": "The Secret in the Warehouse",
     "description": "Begin with the NPC “Twity” at ba_2whs01 (150, 51). The quest requires base level 160.",
-    "automatic": true,
-    "htmlFile": "en/10101-b4399bea32845684dc44.html"
+    "htmlFile": "en/10101-5c20683d35e947b069b2.html"
   },
   {
     "id": 10101,
@@ -25062,8 +25047,7 @@
     "sourceRevision": 43690,
     "title": "El secreto del almacén",
     "description": "Empieza con el personaje «Silbida» en ba_2whs01 (150, 51). Necesitas nivel base 160.",
-    "automatic": true,
-    "htmlFile": "es/10101-1bc6a4bc04f359f87d37.html"
+    "htmlFile": "es/10101-b074bf2240b913664da6.html"
   },
   {
     "id": 10102,
@@ -28092,18 +28076,16 @@
     "locale": "en",
     "sourceRevision": 51510,
     "title": "Rhythm Shooting",
-    "description": "Shoot a flame at a party rhythm. The flame hit the opponent 3 times, causing physical damage to the distance.",
-    "automatic": true,
-    "htmlFile": "en/10544-ccc13039c2ee24d4e3da.html"
+    "description": "Fires an arrow in rhythm. The arrow hits the target 3 times, dealing ranged physical damage.",
+    "htmlFile": "en/10544-40d6db88d93c96cb15dd.html"
   },
   {
     "id": 10544,
     "locale": "es",
     "sourceRevision": 51510,
     "title": "Disparo Rítmico",
-    "description": "Fue una bala en ritmo de fiesta. La flecha atinge 3 veces al oponente, causando daño físico a distancia.",
-    "automatic": true,
-    "htmlFile": "es/10544-ad7e33f06a7b91e30037.html"
+    "description": "Dispara una flecha al ritmo de la música. La flecha golpea 3 veces al objetivo e inflige daño físico a distancia.",
+    "htmlFile": "es/10544-826e48339427134664f5.html"
   },
   {
     "id": 10545,
@@ -28198,18 +28180,16 @@
     "locale": "en",
     "sourceRevision": 46214,
     "title": "Musical Interlude",
-    "description": "He makes a mysterious presentation. Increases your RES and all members of the party around you. This music has a Special Participation",
-    "automatic": true,
-    "htmlFile": "en/10550-56d7b325dcfb1aa96e65.html"
+    "description": "Performs a melody that increases physical resistance. For 180 seconds, increases your RES and that of nearby members of your party that are in range.",
+    "htmlFile": "en/10550-e1243b44e09c12ea6933.html"
   },
   {
     "id": 10550,
     "locale": "es",
     "sourceRevision": 46214,
     "title": "Interludio Musical",
-    "description": "Hacen una presentación misteriosa. Aumentar su TEN y de todos los miembros del grupo alrededor de ti. Esta música tiene una Participación Especial",
-    "automatic": true,
-    "htmlFile": "es/10550-d9694e9fc59c6d730e7a.html"
+    "description": "Interpreta una melodía que aumenta la resistencia física. Durante 180 segundos, aumenta tu TEN y la de los miembros de tu grupo que estén cerca.",
+    "htmlFile": "es/10550-dc907946e530c2fb83c1.html"
   },
   {
     "id": 10551,
@@ -28368,36 +28348,32 @@
     "locale": "en",
     "sourceRevision": 51492,
     "title": "Venom Swamp",
-    "description": "Creates a toxic swamp on the ground for 3 seconds. Every 0.3 seconds, a burst of poisonous gas deals magic damage of the element Poison.",
-    "automatic": true,
-    "htmlFile": "en/10560-45594c65bc9033f32149.html"
+    "description": "Creates a toxic swamp in a 9×9-cell area for 3 seconds. Every 0.3 seconds, a gas burst deals magic damage with the following element: Poison.",
+    "htmlFile": "en/10560-93724066cda328ef9145.html"
   },
   {
     "id": 10560,
     "locale": "es",
     "sourceRevision": 51492,
     "title": "Pantano Venenoso",
-    "description": "Crea en el suelo un pantano tóxico que dura 3 segundos. Cada 0,3 segundos estalla una nube de gas que inflige daño mágico de elemento Veneno.",
-    "automatic": true,
-    "htmlFile": "es/10560-0ac4b1ba84137dc22852.html"
+    "description": "Crea un pantano tóxico en un área de 9×9 celdas durante 3 segundos. Cada 0,3 segundos, una nube de gas inflige daño mágico de Veneno.",
+    "htmlFile": "es/10560-36a14157d54749e91828.html"
   },
   {
     "id": 10561,
     "locale": "en",
     "sourceRevision": 51489,
     "title": "Conflagration",
-    "description": "Create a conflaged zone of 3 seconds on the ground. Every 0.3 seconds, a flame explodes and causes magical property damage. Fire.",
-    "automatic": true,
-    "htmlFile": "en/10561-dd18117bfa125ae3a0bf.html"
+    "description": "Sets the ground ablaze in a 9×9-cell area for 3 seconds. Every 0.3 seconds, the flames deal magic damage with the following element: Fire.",
+    "htmlFile": "en/10561-50745a1cf190a8a40655.html"
   },
   {
     "id": 10561,
     "locale": "es",
     "sourceRevision": 51489,
     "title": "Conflagración",
-    "description": "Crea una zona conflagrada de 3 segundos en el suelo. Cada 0,3 segundos, una llama explota y causa daño mágico a la propiedad Fuego.",
-    "automatic": true,
-    "htmlFile": "es/10561-9c71569353a5f4672424.html"
+    "description": "Incendia un área de 9×9 celdas del suelo durante 3 segundos. Cada 0,3 segundos, las llamas infligen daño mágico de Fuego. Cada estallido puede infligir Incendio en los oponentes.",
+    "htmlFile": "es/10561-dade79cd8a18e4c9c9e5.html"
   },
   {
     "id": 10562,

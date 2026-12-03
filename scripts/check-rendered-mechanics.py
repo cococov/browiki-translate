@@ -54,6 +54,11 @@ CASES = (
      r"^Bow, whip, or musical instrument$", r"^Arco, látigo o instrumento musical$"),
     (11118, 49766, "block", r"Selecione Abrir Porta para criar a fila",
      r"one-person party to enter the instance", r"grupo de una persona para entrar en la instancia"),
+    (10101, 43690, "link:20637", r"^Almoxarife$", r"^Beta Itemkeeper$", r"^Almacenista$"),
+    (10544, 51510, "td", r"^1 flecha$", r"^1 arrow$", r"^1 flecha$"),
+    (10012, 42696, "block", r"A cada 3 segundos, o MVP regenera 0,5% de HP",
+     r"Every 3 seconds, the MVP recovers 0\.5% of its HP",
+     r"Cada 3 segundos, el MVP recupera el 0,5\s*% de sus HP"),
 )
 
 

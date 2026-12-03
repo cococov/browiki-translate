@@ -648,6 +648,19 @@
         ]
       }
     },
+    "instance:salao_ymir": {
+      "names": {
+        "en": ["Ritual Chamber", "client"],
+        "es": ["Salón de Ymir", "client"],
+        "pt": ["Salão de Ymir", "client"]
+      },
+      "regionalAliases": {
+        "en": [
+          ["Room of Consciousness", "client-quest-log"],
+          ["Ymir Hall", "editorial"]
+        ]
+      }
+    },
     "instance:torneio_magia": {
       "names": {
         "en": [
