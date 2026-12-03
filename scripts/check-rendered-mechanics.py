@@ -154,6 +154,12 @@ CASES = (
      r"Acércate a los 12 altares y coloca los Fragmentos de Emoción o de Inspiración"),
     (11077, 50602, "block", r"evoluindo para Maestro",
      r"Alitea advances from Karnos", r"Alitea evoluciona de Karnos"),
+    (73, 19413, "li", r"Inicia uma gravação sem necessidade de nomear o vídeo",
+     r"Enable this option to choose a file name", r"Activa esta opción para elegir un nombre"),
+    (73, 19413, "code", r"^Replay$", r"^Replay$", r"^Replay$"),
+    (11068, 48923, "tr", r"Anterior\s+Mestres Taekwons", r"Previous\s+Star Emperor", r"Anterior\s+Emperador Estelar"),
+    (11072, 52016, "tr", r"Anterior\s+Ninjas", r"Previous\s+Kagerou", r"Anterior\s+Kagerou"),
+    (11073, 49751, "tr", r"Anterior\s+Ninjas", r"Previous\s+Oboro", r"Anterior\s+Oboro"),
 )
 
 

@@ -1,5 +1,23 @@
 [
   {
+    "page": 73,
+    "revision": 19413,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "ui:replay": "MSI_MENU_REPLAYWND names the game feature Replay / Repetición / Replay. The Replay folder on disk retains its spelling in all languages. MSI_REPLAY_* provides the exact control and checkbox names.",
+      "recording:name": "The official Japanese recording manual confirms that User Defined File Name enables the manual prompt, reversing the Portuguese guide’s claim. It also confirms the .rrf file extension and Replay folder (https://ragnarokonline.gungho.jp/playmanual/operation/replaysystem.html).",
+      "recording:duplicates": "MSI_REPLAY_CHECKINGFILE confirms the duplicate-name check. The automatic numbered suffix is documented in the pinned Portuguese source.",
+      "playback:speeds": "Source records 1×, 2× and 4×. Client also defines localized text for ¼×, ½×, 8× and 16×. Their availability as controls remains unverified, so the guide lists the three supported by the source."
+    },
+    "provisionalTerms": [
+      "playback:speeds",
+      "recording:duplicates"
+    ]
+  },
+  {
     "page": 93,
     "revision": 27814,
     "locales": [
@@ -4737,6 +4755,18 @@
     ]
   },
   {
+    "page": 11068,
+    "revision": 48923,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "class:previous": "Gravity’s expanded-class release note 368 and the regional client job names identify Star Emperor / Emperador Estelar / Mestre Estelar, ID 4239, as the preceding job."
+    },
+    "provisionalTerms": []
+  },
+  {
     "page": 11072,
     "revision": 52016,
     "locales": [
@@ -4744,8 +4774,10 @@
       "es"
     ],
     "notes": {
-      "class:predecessor": "bROWiki oldid=52016 assigns the opposite predecessor to the table in Gravity’s expanded class announcement (https://ro.gnjoyamericas.com/en/news/notice/368). The catalog description omits this disputed relationship."
-    }
+      "class:predecessor": "bROWiki oldid=52016 assigns the opposite predecessor to the table in Gravity’s expanded class announcement (https://ro.gnjoyamericas.com/en/news/notice/368). The catalog description omits this disputed relationship.",
+      "class:previous": "The pinned original describes Kagerou as Shinkiro’s preceding job, consistent with Gravity’s Korean class guide for 4304 and GungHo’s Japanese guide under the prerequisites. The LATAM release notice 368 reverses the two Ninja lines. The guide uses Kagerou and links its article (1796)."
+    },
+    "provisionalTerms": []
   },
   {
     "page": 11073,
@@ -4755,8 +4787,10 @@
       "es"
     ],
     "notes": {
-      "class:predecessor": "bROWiki oldid=49751 assigns the opposite predecessor to the table in Gravity’s expanded class announcement (https://ro.gnjoyamericas.com/en/news/notice/368). The catalog description omits this disputed relationship."
-    }
+      "class:predecessor": "bROWiki oldid=49751 assigns the opposite predecessor to the table in Gravity’s expanded class announcement (https://ro.gnjoyamericas.com/en/news/notice/368). The catalog description omits this disputed relationship.",
+      "class:previous": "The pinned original describes Oboro as Shiranui’s preceding job, consistent with Gravity’s Korean class guide for 4305 and GungHo’s Japanese guide under the prerequisites. The LATAM release notice 368 reverses the two Ninja lines. The guide uses Oboro and links its article (1797)."
+    },
+    "provisionalTerms": []
   },
   {
     "page": 11075,

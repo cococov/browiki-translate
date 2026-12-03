@@ -236,18 +236,16 @@
     "locale": "en",
     "sourceRevision": 19413,
     "title": "Replay",
-    "description": "To record video in the game, select Record in the character information window.",
-    "automatic": true,
-    "htmlFile": "en/73-6cedf45b95c3f34a26c4.html"
+    "description": "Record and play back interactive Ragnarök Online sessions saved as .rrf files.",
+    "htmlFile": "en/73-a3870679980f463974fd.html"
   },
   {
     "id": 73,
     "locale": "es",
     "sourceRevision": 19413,
-    "title": "Replay",
-    "description": "Para grabar videos dentro del juego, selecciona la opción «Grabar» en la ventana de información del personaje.",
-    "automatic": true,
-    "htmlFile": "es/73-dfd41f6e0ea3449af3a6.html"
+    "title": "Repetición",
+    "description": "Graba y reproduce sesiones interactivas de Ragnarök Online guardadas como archivos .rrf.",
+    "htmlFile": "es/73-8f63afe40a538ff2348a.html"
   },
   {
     "id": 74,
@@ -19771,7 +19769,7 @@
     "title": "Interfaz",
     "description": "El ratón será su principal aliado, junto con el teclado.",
     "automatic": true,
-    "htmlFile": "es/6772-32ed895ff2c6001a4e38.html"
+    "htmlFile": "es/6772-daa763836c0adc3056fc.html"
   },
   {
     "id": 6784,
@@ -25459,8 +25457,7 @@
     "sourceRevision": 47837,
     "title": "Imperial Guard",
     "description": "The Imperial Guard job follows Royal Guard. Its skill tree includes Attack Stance and Judgement Cross.",
-    "automatic": true,
-    "htmlFile": "en/10352-441ff2106dc7bf5b16e9.html"
+    "htmlFile": "en/10352-2352d114ab314aa66d61.html"
   },
   {
     "id": 10352,
@@ -25468,8 +25465,7 @@
     "sourceRevision": 47837,
     "title": "Guardia Imperial",
     "description": "Puedes pasar de Guardia Real a Guardia Imperial. Entre sus habilidades están Posición de Ataque y Crux Judicium.",
-    "automatic": true,
-    "htmlFile": "es/10352-9429f8d9ef02508fab2d.html"
+    "htmlFile": "es/10352-bd1e776c25b7b7a60131.html"
   },
   {
     "id": 10353,
@@ -28875,8 +28871,7 @@
     "sourceRevision": 48923,
     "title": "Sky Emperor",
     "description": "Sky Emperors use the cycles of the sun, moon and stars in combat.",
-    "automatic": true,
-    "htmlFile": "en/11068-59c3ef706a1270949147.html"
+    "htmlFile": "en/11068-f279452511dbc7ca604b.html"
   },
   {
     "id": 11068,
@@ -28884,8 +28879,7 @@
     "sourceRevision": 48923,
     "title": "Emperador Celestial",
     "description": "Los Emperadores Celestiales aprovechan en combate los ciclos del sol, la luna y las estrellas.",
-    "automatic": true,
-    "htmlFile": "es/11068-ff197d5d2bb17079927d.html"
+    "htmlFile": "es/11068-1eb0bbf55a9a16158ef7.html"
   },
   {
     "id": 11069,
@@ -28946,36 +28940,32 @@
     "locale": "en",
     "sourceRevision": 52016,
     "title": "Shinkiro",
-    "description": "Shinkiro combines ninja techniques, illusions and ranged attacks with kunai and shuriken.",
-    "automatic": true,
-    "htmlFile": "en/11072-162bb90345dd78eadaf8.html"
+    "description": "Shinkiro advances from Kagerou and combines blade techniques, mirages and thrown weapons.",
+    "htmlFile": "en/11072-5ab035c3b43069d18f95.html"
   },
   {
     "id": 11072,
     "locale": "es",
     "sourceRevision": 52016,
     "title": "Shinkiro",
-    "description": "Shinkiro combina técnicas ninja, ilusiones y ataques a distancia con kunai y shuriken.",
-    "automatic": true,
-    "htmlFile": "es/11072-1da592b6ad7294acc060.html"
+    "description": "Shinkiro evoluciona de Kagerou y combina técnicas de espada, espejismos y armas arrojadizas.",
+    "htmlFile": "es/11072-531c8a895ecdefbe2e5a.html"
   },
   {
     "id": 11073,
     "locale": "en",
     "sourceRevision": 49751,
     "title": "Shiranui",
-    "description": "Shiranui combines ninja techniques, illusions and ranged attacks with kunai and shuriken.",
-    "automatic": true,
-    "htmlFile": "en/11073-16e875458ab9436e33c1.html"
+    "description": "Shiranui advances from Oboro and combines elemental ninjutsu, mirages and thrown weapons.",
+    "htmlFile": "en/11073-bf3f03e387a4b2ecfc18.html"
   },
   {
     "id": 11073,
     "locale": "es",
     "sourceRevision": 49751,
     "title": "Shiranui",
-    "description": "Shiranui combina técnicas ninja, ilusiones y ataques a distancia con kunai y shuriken.",
-    "automatic": true,
-    "htmlFile": "es/11073-70d90f258052c663e282.html"
+    "description": "Shiranui evoluciona de Oboro y combina ninjutsu elemental, espejismos y armas arrojadizas.",
+    "htmlFile": "es/11073-57728f5783242a071ee7.html"
   },
   {
     "id": 11074,

@@ -8,9 +8,9 @@ Retoma en `/Users/cococov/code/browiki-translate`, rama `fix/revision-trilingue-
 |---|---:|
 | Revisiones portuguesas cotejadas | 1.912 |
 | Ediciones ES/EN cotejadas con el original | 3.824 |
-| Lectura completa y firma válida para el contenido guardado | 3.274 |
-| Lectura pendiente | 550 |
-| Artículos pendientes | 275, en ambos idiomas |
+| Lectura completa y firma válida para el contenido guardado | 3.284 |
+| Lectura pendiente | 540 |
+| Artículos pendientes | 270, en ambos idiomas |
 
 El commit de relevo original, `deb215d7`, tenía 2.816 firmas. El registro durable de cobertura está en `data/editorial-review.tsv` y los hashes de cada lectura en `data/editorial-signoffs.json`. La cola vigente está en `.cache/editorial-audit/relevo/pendientes.tsv`, con ID, títulos, revisión e idioma. `.cache/editorial-audit/relevo/inventario.py` genera una vista ordenada por número de palabras en portugués.
 
@@ -18,17 +18,17 @@ El commit de relevo original, `deb215d7`, tenía 2.816 firmas. El registro durab
 
 Se verificaron en cada idioma los botones `/navi mosk_in 131/92`, del zar en la misión 2202 (bROWiki 43891, Navi_Npc 17898), y `/navi rachel 106/134`, del encargado de mecas en la ficha 132 (bROWiki 47468, Navi_Npc 21585). El script local `.cache/editorial-audit/relevo/check-navi.py` comprueba las páginas compiladas, incluida la ausencia de las coordenadas anteriores.
 
-La captura `.cache/editorial-audit/clean113b` corresponde a las 3.274 ediciones firmadas. Su registro `captured113.log` verifica 8.973 IDs de objetos con cero discrepancias. Para compilar y comprobar rutas, secciones, coordenadas y mecánicas:
+La captura `.cache/editorial-audit/clean114b` corresponde a las 3.284 ediciones firmadas. Su registro `captured114.log` verifica 8.973 IDs de objetos con cero discrepancias. Para compilar y comprobar rutas, secciones, coordenadas y mecánicas:
 
 ```sh
 audit=.cache/editorial-audit
 py=/tmp/browiki-mt/bin/python
 node scripts/article-paths.mjs update "$audit/relevo/rutas-publicadas.json"
-node scripts/article-paths.mjs snapshot "$audit/routes113.json"
+node scripts/article-paths.mjs snapshot "$audit/routes114.json"
 pnpm build
-"$py" -B scripts/section-aliases.py update .next/server/app "$audit/routes113.json" "$audit/previous-sections.json"
+"$py" -B scripts/section-aliases.py update .next/server/app "$audit/routes114.json" "$audit/previous-sections.json"
 pnpm build
-"$py" -B scripts/section-aliases.py check .next/server/app "$audit/routes113.json" "$audit/previous-sections.json"
+"$py" -B scripts/section-aliases.py check .next/server/app "$audit/routes114.json" "$audit/previous-sections.json"
 node scripts/article-paths.mjs check "$audit/relevo/rutas-publicadas.json"
 "$py" -B scripts/check-rendered-mechanics.py .cache/browiki-source
 "$py" -B "$audit/relevo/check-navi.py"
@@ -57,7 +57,8 @@ pnpm lint
 - Se firmaron Jardín Oculto (10103), RODEX (6970), Inquisidor (10357), Cola de Dragón (6844) y Laboratorio Werner (8372). Se comprobaron los nombres de los especímenes, el orden rojo y azul, el límite del buzón y el consumo de un misil. La URL anterior `hidden-flower-garden` redirige en los tres idiomas.
 - Se firmaron Inicio de sesión diario (7703), Festival de las Mascotas (8764), cambio a Rebelde (6808), Crear Guerrero de Madera (10534) y Perseguidor Abisal (10354). Se cotejaron los nombres de la prueba de tiro, las tres caminatas del festival y el coste de dos Frascos de Terrario. Se conservaron los alias `login-rewards`, `log-and-win` y `pet-festival`.
 - Se firmaron Conflicto familiar (7236), los cambios a Diva (10382) y Maestro (10381), Alitea (11077) y Archimago (10277). Se cotejaron las respuestas de la bibliotecaria, los 12 altares y la obligación de asignar los puntos de habilidad. La ficha de Alitea presenta la información confirmada para Japón y conserva el material copiado de Maestro en un archivo plegado. Las pruebas confirmaron que sus tablas no salen del archivo en las dos páginas compiladas.
-- El siguiente lote comprende 73, 10352, 11068, 11072 y 11073 en `.cache/editorial-audit/relevo/cortos113`. El texto de interfaz de Repetición está en `.cache/editorial-audit/relevo/replay114.json`. La noticia LATAM 368 cruza las evoluciones de las clases ninja. La guía oficial coreana identifica a Shinkiro como evolución de Kagerou y a Shiranui como evolución de Oboro.
+- Se firmaron Repetición (73), Guardia Imperial (10352), Emperador Celestial (11068), Shinkiro (11072) y Shiranui (11073). Se corrigieron la opción para elegir el nombre de un archivo de repetición y las tres clases previas con sus enlaces. La guía oficial coreana confirma Kagerou y Oboro, que aparecen intercambiados en la noticia LATAM 368.
+- El siguiente lote comprende 7230, 8936, 10565, 9147 y 6502. Las vistas paralelas están en `.cache/editorial-audit/relevo/cortos114`, las reglas iniciales en `.cache/editorial-audit/cortos115-draft` y los diálogos en `.cache/editorial-audit/relevo/diario115.json`. El tooltip de Diluvio confirma el coste de una piedra, Aqua de nivel 3 y +30 % de daño de Tormenta de Diamantes.
 - Sigue usando los nombres de navegación para localizar al personaje y los del diario al citar el texto del juego. Si difieren el cliente, la revisión portuguesa o los idiomas, registra el conflicto en `data/editorial-uncertainties.json`. Las correcciones persistentes se aplican durante la regeneración.
 
 ## Rutina para un modelo de menor coste

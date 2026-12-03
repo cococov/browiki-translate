@@ -26,8 +26,8 @@ id	locale	source_revision	edition_sha256	source_fields	changed_text	changed_tail
 71	es	44729	bbfaea1d7a44e8fc3dac51cf7d39a2e8fc1a7a23da6c512e22a5f815bdfe0fbc	299	16	2	0	0			already-corrected=1,corrected=3			screened
 72	en	49018	a96588dfd6e8602d60f30d1cc967d98961c1459f7f4f86f94a4a7d31bb87df79	738	10	2	0	0		corrected=1,equivalent=4	already-corrected=1,corrected=1		item:22625,skill:170	screened
 72	es	49018	4c5c01ed7b0862a7fe696f947bc948b2f765826ec4bce275671ab3fb74d2ae6e	738	13	3	0	0		corrected=1,equivalent=4	already-corrected=2,corrected=4		item:22625,skill:170	screened
-73	en	19413	12e0631d0ffb5fba8e12e4456ed8aadcca2a16cc684bd50f60fe3a8b89a7c9e8	56	1	0	0	0	description					screened
-73	es	19413	219f4b34820fdedd7abfba4308b6dbc4619a33f91776ea3a487f2b2f6967899c	56	1	0	0	0	description		corrected=1			screened
+73	en	19413	8cfbb28ee308de24fcc2c6664e76b1ca0df55b89039d9c5751f2fb2ca15722ec	56	29	18	0	0	description			playback:speeds,recording:duplicates,recording:name,ui:replay	playback:speeds,recording:duplicates	reviewed
+73	es	19413	86dcdaa087af9089aaf1bdc4425ac0b5282c1aa9a8851144464b8454f5139c92	56	34	18	0	0	title,description		corrected=1	playback:speeds,recording:duplicates,recording:name,ui:replay	playback:speeds,recording:duplicates	reviewed
 74	en	49991	8a8dac8eb000b4c46627731a9263fdfd582938ed32f3088cd2d4795b2321c606	1365	39	21	0	0					skill:178,skill:179,skill:181,skill:182,skill:2543,skill:338,skill:348,skill:749	screened
 74	es	49991	9e3a3a74bcb9b0f7f54325f8c65ca28607c212b96ac10d5bb896958a7aa1a6b3	1365	36	20	0	0			corrected=2		skill:178,skill:179,skill:181,skill:182,skill:2543,skill:338,skill:348,skill:749	screened
 76	en	44318	d84fec2f76e7030429888d0ca47028bcb891ffd3f9b4935da227d6d0d538cb06	943	131	5	0	0						screened
@@ -2443,7 +2443,7 @@ id	locale	source_revision	edition_sha256	source_fields	changed_text	changed_tail
 6764	en	37521	a3a22b374b7bdb5e2a55bfb92ed5edf7321a9c4d88c07009b772bf53cae6e1b6	19	5	1	0	0	description				skill:195	reviewed
 6764	es	37521	fb3cd055213311d08a9d1326904dfbe4d48ba9ec7d02d1915c7ed60cc97850ba	19	5	0	0	0	description				skill:195	reviewed
 6772	en	47066	de87f72393b3cb2f1cf2b869a682d8dcaf2519ec0ee5704abd7dd57aa9c3a03c	167	7	0	0	0					guide:6752,guide:96	screened
-6772	es	47066	188bb52515f22ade063b8459ae276a5c5a8efce381be59b72f15cfaefde6b6fb	167	8	0	0	0			corrected=1		guide:6752,guide:96	screened
+6772	es	47066	be6dbe431b85abfcc20828da3b33be66d2ce640bf3372aae25f2a175c7da6866	167	9	0	0	0			corrected=1		guide:6752,guide:96	screened
 6784	en	45534	fa3f39ea0fc70eeeff88fd9c5ba24a8561dcf7c93ad88907a9248bb03fd59941	117	38	20	0	0	title,description			skill:unspecified	skill:unspecified	reviewed
 6784	es	45534	b44e10272dd0a0ae9f177b15ecfec43e026e2944606c1d3a52c156c50b0fd31b	117	33	16	0	0	title,description			skill:unspecified	skill:unspecified	reviewed
 6791	en	42344	0827d5ebd7a49d84ea1baf6754758bd4065ae4469c3be8729ba4196472813d50	49	4	2	0	0	description				instance:covil_vermes	reviewed
@@ -3124,8 +3124,8 @@ id	locale	source_revision	edition_sha256	source_fields	changed_text	changed_tail
 10321	es	49147	f62d29199d86b1314d1f59b046af636dc5eec4eb646ba3c1f1fcffe37be68c76	117	11	0	0	0	description		already-corrected=1,corrected=1		monster:20875,monster:20876,skill:771	screened
 10340	en	51160	44718f393a72e565d05bdbd55580ff3140226eff12c2445dd73311759c2a4f55	91	37	7	0	0	description			map:niflheim,nif_fild01,nif_fild02,yggdrasil01,npc:18415,18902,27321,27322,npc:18902	npc:18902	reviewed
 10340	es	51160	946b506780e353fa515921ced45d32b706b0430a1db90fcb65e7d7060d846d25	91	31	7	0	0	description		corrected=1	map:niflheim,nif_fild01,nif_fild02,yggdrasil01,npc:18415,18902,27321,27322,npc:18902	npc:18902	reviewed
-10352	en	47837	9fc8a2584deadd8e23d0702e740990ef3be5c50335ca0e70af766e740263542a	133	29	2	4	0	description				item:21042	screened
-10352	es	47837	d3546aaaca53048a8e0505552a8ebe77ee9b994cc6ddaee1cada6e9f92e1bc82	133	21	2	2	0	description		corrected=1		item:21042	screened
+10352	en	47837	8803e044d3aa885b0925dfa7053d6a00ae6956db2d16cddb3b7ca062be4dc7fa	133	44	5	4	0	description				item:21042	reviewed
+10352	es	47837	b44557fd39e4fbd7238fb7a15a76354441c769c3eddf47fd6a3a315c6cf6cf15	133	38	4	2	0	description		corrected=1		item:21042	reviewed
 10353	en	47839	162bb2b3423995f6971d2a681599ff7df60b7ffafc316b85a8a15631c3f92d16	127	41	5	2	0	description					reviewed
 10353	es	47839	6d3a3ad9e9eb551119f8c70550990028c7791996b6e617c4d6cbee46db7eaf8b	127	37	4	1	0	description					reviewed
 10354	en	47850	e2ac21c992a6d08aeed6cc39b18591a9ea444bfcfb8b66cec8f6c9d56cb19da1	119	40	4	2	0	description					reviewed
@@ -3546,18 +3546,18 @@ id	locale	source_revision	edition_sha256	source_fields	changed_text	changed_tail
 11047	es	51672	80de896d73a40705a382f99f19907347e28c88ef10786c3decc08c6b869e1253	838	59	6	0	0	description		corrected=1		instance:constellation_tower,monster:20994,monster:20995,monster:20996,monster:20998,monster:20999,monster:21000,monster:21001,monster:21002,monster:21003,monster:21004,monster:21005,monster:21006,monster:21007,monster:21008,monster:21009,monster:21010,monster:21011,monster:21012,monster:21013,monster:21014,monster:21015,monster:21016,monster:21017,monster:21018,monster:21019,monster:21020,monster:21021,monster:21022,monster:21023,monster:21024,monster:21025,monster:21026,monster:21027,monster:21028,monster:21029,monster:21030,monster:21031,monster:21032,monster:21033,monster:21034,monster:21035,monster:21036,monster:21037,monster:21038,monster:21039,monster:21040,monster:21041,monster:21042,monster:21043,monster:21044,monster:21045,monster:21046,monster:21047,monster:21325,monster:21326,monster:21327,monster:21328,monster:21329,monster:21330,monster:21331,monster:21332,monster:21333,monster:21334,monster:21335,monster:21336,monster:21337,monster:21338,monster:21339,monster:21340,monster:21341,monster:21342,monster:21343,monster:21344,monster:21345,monster:21346,monster:21347,monster:21348,monster:21349,monster:21350,monster:21351,monster:21352,monster:21353,monster:21354,monster:21355,monster:21356,monster:21357,monster:21358,monster:21359,skill:685,skill:771	screened
 11048	en	49980	97fe2167049ad20bc83bf906cd2818c01a228813a8fc0d046c669dd226ec1673	248	41	2	0	0				monster:Atirador Wootan,monster:Bebê Ísis,monster:Canhão de Fótons,monster:Estrela-do-Mar,monster:Giearth,monster:Goblin,monster:Golem,monster:Jakk Jakk Natalino,monster:Mão de Ferro,monster:Nove-Caudas,monster:Ísis	monster:21546,monster:Atirador Wootan,monster:Bebê Ísis,monster:Canhão de Fótons,monster:Estrela-do-Mar,monster:Giearth,monster:Goblin,monster:Golem,monster:Jakk Jakk Natalino,monster:Mão de Ferro,monster:Nove-Caudas,monster:Ísis,skill:771	screened
 11048	es	49980	1eb932efd44c36f242f5f6daccc4a9354f1a904fda8f682225dd4abdd4f97e5e	248	6	2	0	0				monster:Atirador Wootan,monster:Bebê Ísis,monster:Canhão de Fótons,monster:Estrela-do-Mar,monster:Giearth,monster:Goblin,monster:Golem,monster:Jakk Jakk Natalino,monster:Mão de Ferro,monster:Nove-Caudas,monster:Ísis	monster:21546,monster:Atirador Wootan,monster:Bebê Ísis,monster:Canhão de Fótons,monster:Estrela-do-Mar,monster:Giearth,monster:Goblin,monster:Golem,monster:Jakk Jakk Natalino,monster:Mão de Ferro,monster:Nove-Caudas,monster:Ísis,skill:771	screened
-11068	en	48923	d2f90daf7c7fa340382429046f4a501773e8eaea4529e265ab9cd46dec44779e	114	21	1	1	0	description					screened
-11068	es	48923	3c3dafe5f13841a12d0dea8f84acb060f70abe0052ae25c4f2abc457e17d6f55	114	14	1	0	0	description					screened
+11068	en	48923	7363c2ac062085f8ac6405c3b3c8424e62049f9ce5902180066b78349321f89f	114	40	4	1	1	description			class:previous		reviewed
+11068	es	48923	774a37593733ea27a9911e2a1d57ab4bc7640bb818ec1015c14cf561b8c6c4f4	114	35	3	0	1	description			class:previous		reviewed
 11069	en	48925	99a42b3678f6e5131b511a0120fd0d573e16b7d150c7aacb6e80b261fe8c2b28	123	25	1	1	0	description					screened
 11069	es	48925	2effc5353573e85e5e114cd7d924e8c5c9d570534e35b3dc5089d707e9b9b6c9	123	24	1	1	0	description					screened
 11070	en	48929	9f51416ccfdc486393f4c08f8d4513d632791b6684c09b9b80fa15cbe2472310	128	24	1	3	0	description					screened
 11070	es	48929	55831da001a2e75837afa57753b228f0f7f09d0d25b793bae8dfd9063144e053	128	17	1	2	0	description					screened
 11071	en	48928	fe403a0cce78a40b0452383d580978dad20176f671c1836baf23dced12fdaac0	125	27	1	1	0	description					screened
 11071	es	48928	27476eb40a52adb5fe213c54efafa670bd7af4f0fe46b28021ad7daf46e6a50e	125	19	1	1	0	description					screened
-11072	en	52016	b5e589cb4de1421f59160e2c91e47c335e9b440c019a543546e6908520050269	127	25	2	1	0	description			class:predecessor		screened
-11072	es	52016	24d8114f30821689741f141d95e6288d5777b071b9956ffa14bade9b1f6ece0a	127	18	2	1	0	description		corrected=1	class:predecessor		screened
-11073	en	49751	8b72b4d677a1b81b672300ac5e339a29cdd1cc3233025706869452167df5012a	127	25	1	1	0	description			class:predecessor		screened
-11073	es	49751	9837f73b97c4bb19d82255243e370971db3cf58c56379a6a4b4390eb36863f92	127	18	1	1	0	description			class:predecessor		screened
+11072	en	52016	6cbbceffffba6b92651807fd78681007bc2d679ce89f4b5a1911960ff7bf8082	127	42	5	1	1	description			class:predecessor,class:previous		reviewed
+11072	es	52016	64348f4310db75303680046eefdb681351119c2f8fdb87fb3c70215017f82e7b	127	37	4	1	1	description		corrected=1	class:predecessor,class:previous		reviewed
+11073	en	49751	b1527291d44523c927eecf468d15f9fb344a9995fa4dc80a6bb44b7c3cf0c2bd	127	44	5	1	1	description			class:predecessor,class:previous		reviewed
+11073	es	49751	908600306385b3b44d658069a178d693b44e2ba4e62dd8fbc4c1938a0417b2ca	127	37	4	1	1	description			class:predecessor,class:previous		reviewed
 11074	en	48931	9d28bfa176179406e0b5f7f8d156ac6cc1cb4e8dbbc62277e60542a4c6674c5c	124	26	1	1	0	description					screened
 11074	es	48931	54db4a61cdfd2fe098f0e12d578fbde61ab9d83f71823fd2ac8107f5b34409d1	124	19	1	1	0	description					screened
 11075	en	48611	8e317099fcb53a955b9ce8b234a70bf4a9e55ca6080e86889c982e648864c1bf	178	24	1	1	0	description	equivalent=2		class:source-description	class:wiki-11075	screened

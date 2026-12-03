@@ -9,6 +9,12 @@ source = "Assistentes"
 title = ["Mercenaries", "Mercenarios"]
 description = ["Hire a companion to fight alongside you. Mercenaries follow an AI similar to the one used by homunculi.", "Contrata a un compañero para que luche a tu lado. Los mercenarios siguen una inteligencia artificial parecida a la de los homúnculos."]
 
+["73"]
+revision = 19413
+source = "Replay"
+title = ["Replay", "Repetición"]
+description = ["Record and play back interactive Ragnarök Online sessions saved as .rrf files.", "Graba y reproduce sesiones interactivas de Ragnarök Online guardadas como archivos .rrf."]
+
 ["91"]
 revision = 27755
 source = "Arena de Batalha"
@@ -2330,12 +2336,12 @@ description = ["Night Watch specializes in precision shooting and attacks with f
 ["11072"]
 revision = 52016
 source = "Shinkiro"
-description = ["Shinkiro combines ninja techniques, illusions and ranged attacks with kunai and shuriken.", "Shinkiro combina técnicas ninja, ilusiones y ataques a distancia con kunai y shuriken."]
+description = ["Shinkiro advances from Kagerou and combines blade techniques, mirages and thrown weapons.", "Shinkiro evoluciona de Kagerou y combina técnicas de espada, espejismos y armas arrojadizas."]
 
 ["11073"]
 revision = 49751
 source = "Shiranui"
-description = ["Shiranui combines ninja techniques, illusions and ranged attacks with kunai and shuriken.", "Shiranui combina técnicas ninja, ilusiones y ataques a distancia con kunai y shuriken."]
+description = ["Shiranui advances from Oboro and combines elemental ninjutsu, mirages and thrown weapons.", "Shiranui evoluciona de Oboro y combina ninjutsu elemental, espejismos y armas arrojadizas."]
 
 ["11074"]
 revision = 48931
