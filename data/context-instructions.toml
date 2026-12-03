@@ -598,7 +598,7 @@
 "aumenta apenas o 2º dano da habilidade. Apesar disso, ele também entra na fórmula do 2º dano." = ["increases only the damage of the second hit and is also used in that hit's damage formula.", "solo aumenta el daño del segundo golpe y también interviene en su fórmula de daño."]
 
 [11315]
-"aumenta apenas o 1º dano da habilidade. Apesar disso, ele também entra na fórmula do 2º dano." = ["increases only the damage of the first hit. It is also used in the damage formula for the second hit.", "solo aumenta el daño del primer golpe. También interviene en la fórmula de daño del segundo."]
+"aumenta apenas o 1º dano da habilidade. Apesar disso, ele também entra na fórmula do 2º dano." = ["applies to the recurring gravity field damage according to the LATAM tooltip for skill 5450. bROWiki revision 51556 assigns the percentage bonus to the initial impact. The skill level also enters the damage formulas.", "se aplica al daño repetido del campo gravitacional según la descripción LATAM de la habilidad 5450. La revisión 51556 de bROWiki asigna la bonificación porcentual al impacto inicial. El nivel de la pasiva también interviene en las fórmulas de daño."]
 "O bônus de" = ["The bonus from", "La bonificación de"]
 
 [11326]

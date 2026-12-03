@@ -57,7 +57,9 @@ const dialogue = {};
 const interfaceMessages = {};
 const statusIcons = {};
 const clanKeys = new Set(Object.keys(decisions.clanDialogue));
+const speakerKeys = new Set(Object.values(decisions.npcNavigationConflicts).map(row => row.dialogueKey).filter(Boolean));
 const dialogueKeys = new Set([
+  ...speakerKeys,
   ...clanKeys,
   ...Object.values(decisions.monsterDialogue).map(row => row.key),
   ...Object.values(decisions.entities).map(row => row.dialogueKey).filter(Boolean),
@@ -136,7 +138,9 @@ try {
         if (!fields[pos]) continue;
         const text = Buffer.from(fields[pos], "base64").toString("utf8").trim();
         if (dialogueKey) {
-          const label = (text.match(/\^3131FF([^\^]+)\^000000/i)?.[1] ?? text).trim();
+          const label = speakerKeys.has(fields[0])
+            ? text.match(/^\[([^\]\n]+)\]/u)?.[1]
+            : (text.match(/\^3131FF([^\^]+)\^000000/i)?.[1] ?? text).trim();
           if (validClientName(label)) names[locale] = label;
         } else if (validClientName(text)) {
           names[locale] = text;

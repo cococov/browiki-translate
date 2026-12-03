@@ -101,10 +101,31 @@ def localize_links(document, mark_infoboxes=False, preserve_presentation=False):
 
 NOVICE_REWARD_PAGES = {2324, 2325, *range(4875, 4882)}
 FORGING_REVISIONS = {539: 46755, 541: 46757, 542: 46758, 543: 46756, 544: 46759, 545: 46754, 546: 46760}
-REVIEWED_DESTINATION_PAGES = FORGING_REVISIONS.keys() | {1998, 2133, 2293, 2300, 2326, 3021, 4874, 6358, 7549, 9902, 10102} | NOVICE_REWARD_PAGES
+REVIEWED_DESTINATION_PAGES = FORGING_REVISIONS.keys() | {1998, 2127, 2133, 2247, 2293, 2300, 2326, 3021, 4874, 6358, 7549, 9902, 10102, 10506, 10512, 10517} | NOVICE_REWARD_PAGES
 
 
 def reviewed_article_href(page, label, href, revision=None):
+    if (page == 10517 and revision == 46158 and label == "Flauta de Águia"
+            and href == "http://www.divine-pride.net/database/item/6124/"):
+        # Hawk Mastery requires the hawk whistle. The source links to the wolf flute.
+        return "http://www.divine-pride.net/database/item/1000311/"
+    if ((page, revision) in {(10506, 52025), (10512, 52026)} and label == "Dom Infernal"
+            and href == "http://www.divine-pride.net/database/item/312014/"):
+        # The bow skills name Evil Spell, but the link points to Good Spell.
+        return "http://www.divine-pride.net/database/item/312021/"
+    if page == 2247 and revision == 47706 and label in {"Relíquia Desconhecida", "Relíquias Desconhecidas"}:
+        if href == "http://www.divine-pride.net/database/item/6304/":
+            # Unknown Relics (6308) are turned in for Sapha Certifications (6304).
+            return "http://www.divine-pride.net/database/item/6308/"
+    if page == 2127 and revision == 21469:
+        # The warrior's two escort labels are correct; their monster links are swapped.
+        for name, wrong, right in (("Leão de Vinhas", 1989, 1991), ("Leão da Montanha", 1991, 1989)):
+            if label == name and href == f"http://www.divine-pride.net/database/monster/{wrong}/":
+                return f"http://www.divine-pride.net/database/monster/{right}/"
+    if (page == 2127 and revision == 21469 and label == "Cavaleiro da Tempestade"
+            and href == "http://www.divine-pride.net/database/monster/1252/"):
+        # The next row is Hatii (1252). This row names Stormy Knight (1251).
+        return "http://www.divine-pride.net/database/monster/1251/"
     if (page in FORGING_REVISIONS and FORGING_REVISIONS[page] == revision
             and label == "Fragmento Estelar" and href == "http://www.divine-pride.net/database/item/100/"):
         # The same forging article identifies Star Crumb (1000) in its materials table.
@@ -194,7 +215,27 @@ REVIEWED_PREREQUISITES = {
 }
 
 
+# The source and localized lists share the icon and URL. Check the skill label
+# too before replacing a prerequisite level in either document.
+REVIEWED_PREREQUISITE_LEVELS = {
+    (9115, 48544): (666, "Oratio.png", {"Oratio"}, 1, 5),
+    (11380, 51517): (11382, "Maestria_Celestial.png",
+                     {"Maestria Celestial", "Maestría Celestial", "Sky Mastery"}, 3, 5),
+}
+
+
 def update_skill_prerequisite(document, page, revision):
+    level_rule = REVIEWED_PREREQUISITE_LEVELS.get((page, revision))
+    if level_rule:
+        skill_page, icon, labels, old_level, new_level = level_rule
+        changed = False
+        links = document.xpath(".//li[.//a/img[contains(@src,$icon)]]/a[@href=$href]",
+                               icon="/" + icon, href=f"/wiki/{skill_page}")
+        for link in links:
+            if link.text in labels and (link.tail or "").strip() in {f"Nv. {old_level}", f"Lv. {old_level}"}:
+                link.tail = link.tail.replace(f". {old_level}", f". {new_level}")
+                changed = True
+        return changed
     rule = REVIEWED_PREREQUISITES.get((page, revision))
     if not rule:
         return False
@@ -209,6 +250,14 @@ def update_skill_prerequisite(document, page, revision):
     return bool(anchors)
 
 
+# Coordinates from client Navi_Npc, keyed by the bROWiki page, revision and source marker.
+# 17898 is the ruler of Moscovia. 21585 is Rachel's Madogear Manager.
+REVIEWED_COORDINATES = {
+    (2202, 43891): {("mosk_in", "131", "192"): ("mosk_in", "131", "92")},
+    (132, 47468): {("rachel", "106", "13"): ("rachel", "106", "134")},
+}
+
+
 def prepare(source, *, mark_infoboxes=False, preserve_presentation=False):
     document = html.fragment_fromstring(source["html"], create_parent="div")
     etree.strip_elements(document, etree.Comment, *MARKUP, with_tail=False)
@@ -216,6 +265,13 @@ def prepare(source, *, mark_infoboxes=False, preserve_presentation=False):
     excluded = " or ".join(chrome.format(name) for name in ("mw-editsection", "navbox", "toc"))
     for element in document.xpath(f".//*[{excluded}]"):
         element.drop_tree()
+    corrections = REVIEWED_COORDINATES.get((source.get("id"), source.get("sourceRevision")))
+    if corrections:
+        for marker in document.xpath('.//span[contains(concat(" ", normalize-space(@class), " "), " navi-copy ")]'):
+            point = tuple((child.text or "").strip() for child in marker)
+            if location := corrections.get(point):
+                for part, value in zip(marker, location, strict=True):
+                    part.text = value
     localize_links(document, mark_infoboxes, preserve_presentation)
     update_skill_prerequisite(document, source.get("id"), source.get("sourceRevision"))
     if source.get("id") in REVIEWED_DESTINATION_PAGES:

@@ -47,12 +47,15 @@ def build(manifest, navigation, originals, item_dir):
         page, revision = edition["id"], edition["sourceRevision"]
         if revisions.setdefault(page, revision) != revision:
             raise ValueError(f"Published editions for {page} reference different Portuguese snapshots")
+    linked_maps = set()
     for page, revision in revisions.items():
         original = load(originals / f"{page}.json")
         if original["id"] != page or original["sourceRevision"] != revision:
             raise ValueError(f"Source revision mismatch for {page}")
         if page in quest_witness and quest_witness[page].casefold() not in html.unescape(original["html"]).casefold():
             raise ValueError(f"Quest evidence absent from revision {revision}: {quest_witness[page]}")
+        for map_code in re.findall(r'divine-pride\.net/database/map/([a-z0-9_@-]+)/', original["html"]):
+            linked_maps.add(map_code)
         for kind, id_ in DATABASE.findall(original["html"]):
             linked[kind].add(int(id_))
             seen_in[kind, int(id_)].add((page, revision))
@@ -177,6 +180,18 @@ def build(manifest, navigation, originals, item_dir):
         row["browikiHeader"] = dict(zip(("en", "es"), pair))
         entities[f"skill:{number}"] = row
 
+    for page_id, effect in decisions.get("equipmentEffects", {}).items():
+        page = int(page_id)
+        if effect["revision"] != revisions[page]:
+            raise ValueError(f"Equipment effect revision changed for {page}")
+        for item in effect["items"]:
+            descriptions = client["item", item]["descriptions"]
+            for lang, name in effect["names"].items():
+                if f"[{name}]" not in COLOR.sub("", " ".join(descriptions[lang])):
+                    raise ValueError(f"Missing equipment effect {name!r} on item {item}/{lang}")
+        entities[f"effect:{page}"] = {**from_wiki(page), "names": named(effect["names"]),
+                                     "sourceItems": effect["items"]}
+
     for section, group in known.items():
         for page_id, row in group.items():
             page = int(page_id)
@@ -218,10 +233,23 @@ def build(manifest, navigation, originals, item_dir):
             row["names"][lang] = [witness, "client-items"]
         row["tooltipItems"] = info["items"]
 
-    map_ids = {m for m, _, _ in points} | set(decisions["maps"])
+    map_ids = {m for m, _, _ in points} | set(decisions["maps"]) | linked_maps
     for code in map_ids:
         if row := navigation["maps"].get(code):
             entities["map:" + code] = {"names": named(row)}
+    for code, witness in decisions.get("linkedMapAliases", {}).items():
+        page = witness["page"]
+        original = load(originals / f"{page}.json")
+        label = witness["pt"]
+        anchor = re.compile(
+            r'<a\b[^>]*\bhref="(?:https?:)?//(?:www\.)?divine-pride\.net/database/map/'
+            + re.escape(code) + r'/"[^>]*>(.*?)</a>', re.I | re.S
+        )
+        source_labels = {" ".join(html.unescape(re.sub(r"<[^>]+>", "", text)).split())
+                         for text in anchor.findall(original["html"])}
+        if original["sourceRevision"] != witness["revision"] or label not in source_labels:
+            raise ValueError(f"Map alias {label!r} no longer identifies {code} on page {page}")
+        entities["map:" + code]["ptAliases"] = [label]
     for id_, row in navigation["npcs"].items():
         point = (row["map"], row["x"], row["y"])
         if point in points or id_ in decisions["npcs"] or id_ in decisions["npcNavigationConflicts"]:
@@ -239,6 +267,12 @@ def build(manifest, navigation, originals, item_dir):
                 raise ValueError(f"Spanish journal evidence changed at {id_}")
             row["names"]["es"] = [witness["name"], "client-quest-log"]
             row["journal"] = {"quest": witness["quest"], "field": witness["field"]}
+        elif "dialogueKey" in conflict:
+            witness = navigation["dialogue"][conflict["dialogueKey"]]
+            if witness["names"].get("es") != conflict["esActor"] or witness["names"].get("pt") != conflict["pt"]:
+                raise ValueError(f"NPC speaker header differs from the reviewed dialogue at {id_}")
+            row["names"]["es"] = [conflict["esActor"], "client-dialogue"]
+            row.update(dialogueKey=conflict["dialogueKey"], dialogueFile=witness["path"])
         else:
             row["pending"] = ["es"]
 

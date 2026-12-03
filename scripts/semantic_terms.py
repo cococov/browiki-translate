@@ -69,11 +69,11 @@ class ClientNames:
 
 def coordinate(node):
     parent = node.getparent()
-    if node.tag != "span" or parent is None or len(parent) != 3 or parent[0] is not node:
+    if node.tag != "span" or parent is None or len(parent) != 3:
         return False
     return (all(child.tag == "span" and not len(child) for child in parent)
-            and re.fullmatch(r"[a-zA-Z0-9_@-]{1,32}", node.text or "")
-            and all(re.fullmatch(r"\d{1,4}", child.text or "") for child in list(parent)[1:]))
+            and re.fullmatch(r"[a-zA-Z0-9_@-]{1,32}", (parent[0].text or "").strip())
+            and all(re.fullmatch(r"\d{1,4}", (child.text or "").strip()) for child in list(parent)[1:]))
 
 
 def amount(value, locale):

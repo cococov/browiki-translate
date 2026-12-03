@@ -8,6 +8,7 @@ from urllib.parse import urlsplit
 
 DATA = Path(__file__).resolve().parents[1] / "data"
 DB_PATH = re.compile(r"/database/(item|monster|skill)/([1-9]\d*)(?:/[^?#]*)?")
+MAP_PATH = re.compile(r"/database/map/([a-z0-9_@-]+)/?")
 WIKI_PATH = re.compile(r"/wiki/([1-9]\d*)")
 SKILL_CODE = re.compile(r"[A-Za-z][A-Za-z0-9_]+ \(\d+\)")
 SLOT = re.compile(r"(\s*\[[0-4]\])$")
@@ -78,8 +79,13 @@ class Glossary:
             if (entry := self.article_titles.get(page_id)) and norm(source) == entry[0]:
                 return spaced(source, entry[1][locale == "es"])
             entity = self.by_page.get(page_id) or self.status_redirects.get(page_id)
-        elif url.hostname in {"www.divine-pride.net", "divine-pride.net"} and (db := DB_PATH.fullmatch(url.path)):
-            entity = f"{db[1]}:{db[2]}"
+        elif url.hostname in {"www.divine-pride.net", "divine-pride.net"} and not url.fragment:
+            if db := DB_PATH.fullmatch(url.path):
+                entity = f"{db[1]}:{db[2]}"
+            elif map_code := MAP_PATH.fullmatch(url.path):
+                entity = "map:" + map_code[1]
+            else:
+                return None
         else:
             return None
         row = self.entities.get(entity)

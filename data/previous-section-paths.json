@@ -153,6 +153,9 @@
   "130:en": {
     "wiki-start": [
       "lighthals"
+    ],
+    "user-content-Encantamento": [
+      "the-enchantment"
     ]
   },
   "131:en": {
@@ -178,6 +181,9 @@
   "138:en": {
     "wiki-start": [
       "death"
+    ],
+    "user-content-Encantamento": [
+      "the-enchantment"
     ]
   },
   "138:es": {
@@ -213,6 +219,9 @@
   "150:en": {
     "wiki-start": [
       "luti"
+    ],
+    "user-content-Encantamento": [
+      "the-enchantment"
     ]
   },
   "150:es": {
@@ -2578,11 +2587,17 @@
   "9133:en": {
     "wiki-start": [
       "paramedicated"
+    ],
+    "user-content-Culin.C3.A1ria": [
+      "the-culinary"
     ]
   },
   "9133:es": {
     "wiki-start": [
       "parametracion"
+    ],
+    "user-content-Culin.C3.A1ria": [
+      "culinaria"
     ]
   },
   "9134:en": {
@@ -4550,6 +4565,288 @@
   "10449:es": {
     "wiki-start": [
       "segunda-fe"
+    ]
+  },
+  "117:en": {
+    "user-content-Encantamento": [
+      "the-enchantment"
+    ]
+  },
+  "571:en": {
+    "user-content-Superaquecimento": [
+      "the-overheating"
+    ]
+  },
+  "573:en": {
+    "user-content-B.C3.B4nus_Mecatr.C3.B4nico": [
+      "the-mecatronic-bonus"
+    ]
+  },
+  "573:es": {
+    "user-content-B.C3.B4nus_Mecatr.C3.B4nico": [
+      "bonos-mecatronicos"
+    ]
+  },
+  "574:es": {
+    "user-content-Habilidades_evitadas": [
+      "habilidades-evitadas"
+    ]
+  },
+  "577:en": {
+    "user-content-B.C3.B4nus_Mecatr.C3.B4nico": [
+      "the-mecatronic-bonus"
+    ]
+  },
+  "577:es": {
+    "user-content-B.C3.B4nus_Mecatr.C3.B4nico": [
+      "bonos-mecatronicos"
+    ]
+  },
+  "579:en": {
+    "user-content-Superaquecimento": [
+      "the-overheating"
+    ]
+  },
+  "582:en": {
+    "user-content-Superaquecimento": [
+      "cooldown-2"
+    ]
+  },
+  "582:es": {
+    "user-content-Superaquecimento": [
+      "enfriamiento-2"
+    ]
+  },
+  "6677:en": {
+    "wiki-start": [
+      "investigation"
+    ]
+  },
+  "8561:en": {
+    "user-content-Habilidades_Universais": [
+      "the-universal-skills"
+    ]
+  },
+  "10441:en": {
+    "user-content-.C3.93leo_Ungido": [
+      "oil-of-the"
+    ]
+  },
+  "10441:es": {
+    "user-content-.C3.93leo_Ungido": [
+      "aceite-de-agujero"
+    ]
+  },
+  "10443:en": {
+    "user-content-Fervor_Espiritual": [
+      "spiritual-fervor"
+    ]
+  },
+  "10443:es": {
+    "user-content-Fervor_Espiritual": [
+      "fervor-espiritual"
+    ]
+  },
+  "10459:en": {
+    "user-content-Cicatriz_da_Justi.C3.A7a": [
+      "citators-of-justice"
+    ]
+  },
+  "10459:es": {
+    "user-content-Cicatriz_da_Justi.C3.A7a": [
+      "cicatria-de-justice"
+    ]
+  },
+  "10461:en": {
+    "user-content-Escudo_Refor.C3.A7ado": [
+      "strengthening-shield"
+    ]
+  },
+  "10461:es": {
+    "user-content-Escudo_Refor.C3.A7ado": [
+      "escudo-reforzado"
+    ]
+  },
+  "10465:en": {
+    "user-content-.C3.81rea_de_Efeito": [
+      "area-of-effect"
+    ]
+  },
+  "10465:es": {
+    "user-content-.C3.81rea_de_Efeito": [
+      "area-de-efecto"
+    ]
+  },
+  "10488:en": {
+    "user-content-Profana.C3.A7.C3.A3o": [
+      "the-profanation"
+    ]
+  },
+  "10490:en": {
+    "user-content-Esmagador": [
+      "the-wreck"
+    ]
+  },
+  "10490:es": {
+    "user-content-Esmagador": [
+      "esmagador"
+    ]
+  },
+  "10491:en": {
+    "user-content-Sismo": [
+      "the-earthquake"
+    ]
+  },
+  "10491:es": {
+    "user-content-Sismo": [
+      "el-sismo"
+    ]
+  },
+  "10496:en": {
+    "user-content-ABRs_afetados": [
+      "abbott-affected"
+    ]
+  },
+  "10497:en": {
+    "user-content-O_Soldado": [
+      "the-soldier"
+    ],
+    "user-content-Atributos": [
+      "attributes"
+    ]
+  },
+  "10497:es": {
+    "user-content-O_Soldado": [
+      "el-soldado"
+    ]
+  },
+  "10498:en": {
+    "user-content-O_Canhoneiro": [
+      "the-cannoner"
+    ],
+    "user-content-Atributos": [
+      "attributes"
+    ]
+  },
+  "10498:es": {
+    "user-content-O_Canhoneiro": [
+      "el-canonero"
+    ]
+  },
+  "10499:en": {
+    "user-content-A_Curandeira": [
+      "the-healer"
+    ],
+    "user-content-Atributos": [
+      "attributes"
+    ]
+  },
+  "10499:es": {
+    "user-content-A_Curandeira": [
+      "la-curante"
+    ]
+  },
+  "10500:en": {
+    "user-content-O_Escoteiro": [
+      "the-scotch"
+    ],
+    "user-content-Atributos": [
+      "attributes"
+    ]
+  },
+  "10500:es": {
+    "user-content-O_Escoteiro": [
+      "el-escudo"
+    ]
+  },
+  "11309:en": {
+    "user-content-Choque": [
+      "the-shock"
+    ]
+  },
+  "11309:es": {
+    "user-content-Choque": [
+      "choque"
+    ]
+  },
+  "11313:en": {
+    "user-content-Geladinho": [
+      "the-ice"
+    ]
+  },
+  "11313:es": {
+    "user-content-Geladinho": [
+      "gelado"
+    ]
+  },
+  "11315:en": {
+    "user-content-Gravita.C3.A7.C3.A3o": [
+      "gravity"
+    ]
+  },
+  "11315:es": {
+    "user-content-Gravita.C3.A7.C3.A3o": [
+      "gravitacion"
+    ]
+  },
+  "11326:en": {
+    "user-content-Zonzeira": [
+      "the-sun"
+    ]
+  },
+  "11326:es": {
+    "user-content-Zonzeira": [
+      "zones"
+    ]
+  },
+  "11334:en": {
+    "user-content-Arco-.C3.8Dris": [
+      "arco-iris"
+    ]
+  },
+  "11334:es": {
+    "user-content-Arco-.C3.8Dris": [
+      "arco-iris"
+    ]
+  },
+  "11379:en": {
+    "user-content-Alvo_Estelar": [
+      "the-star-target"
+    ]
+  },
+  "11386:en": {
+    "user-content-Sombra": [
+      "shadow"
+    ]
+  },
+  "11386:es": {
+    "user-content-Sombra": [
+      "sombra"
+    ]
+  },
+  "11387:en": {
+    "user-content-Sombra": [
+      "shadow"
+    ]
+  },
+  "11387:es": {
+    "user-content-Sombra": [
+      "sombra"
+    ]
+  },
+  "11388:en": {
+    "user-content-Pesadelo": [
+      "the-nightmare"
+    ]
+  },
+  "11390:en": {
+    "user-content-Sombra": [
+      "shadow"
+    ]
+  },
+  "11390:es": {
+    "user-content-Sombra": [
+      "sombra"
     ]
   }
 }

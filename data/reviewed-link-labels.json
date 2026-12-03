@@ -123,12 +123,6 @@
       "Palomita de Maíz"
     ]
   },
-  "http://www.divine-pride.net/database/item/12387/": {
-    "Rubis Arco-Íris": [
-      "Rainbow Ruby",
-      "Rubí arcoíris"
-    ]
-  },
   "http://www.divine-pride.net/database/item/12718/": {
     "Vípera": [
       "Leech End",
@@ -229,12 +223,6 @@
     "Pique": [
       "Solid Spear",
       "Lanza Solidificada"
-    ]
-  },
-  "http://www.divine-pride.net/database/item/535/": {
-    "Zé-Lanterna": [
-      "Pumpkin",
-      "Calabaza"
     ]
   },
   "http://www.divine-pride.net/database/item/550027/": {
@@ -861,6 +849,70 @@
     "Pêlo": [
       "Fur",
       "Pieles"
+    ]
+  },
+  "http://www.divine-pride.net/database/monster/1251/": {
+    "Cavaleiro da Tempestade": [
+      "Stormy Knight",
+      "Caballero Tormentoso"
+    ]
+  },
+  "http://www.divine-pride.net/database/monster/1991/": {
+    "Leão de Vinhas": [
+      "Tendrilion",
+      "León Enredadera"
+    ]
+  },
+  "http://www.divine-pride.net/database/monster/1989/": {
+    "Leão da Montanha": [
+      "Hillslion",
+      "León de Montaña"
+    ]
+  },
+  "http://www.divine-pride.net/database/monster/1693/": {
+    "Plasma Amarelo": [
+      "Yellow Plasma",
+      "Plasma amarillo"
+    ]
+  },
+  "http://www.divine-pride.net/database/monster/1695/": {
+    "Plasma Verde": [
+      "Green Plasma",
+      "Plasma verde"
+    ]
+  },
+  "http://www.divine-pride.net/database/monster/1717/": {
+    "Ferus Verde": [
+      "Green Ferus",
+      "Ferus verde"
+    ]
+  },
+  "http://www.divine-pride.net/database/monster/1670/": {
+    "Dimik Verde": [
+      "Green Dimik",
+      "Dimik Verde"
+    ]
+  },
+  "http://www.divine-pride.net/database/monster/2047/": {
+    "Nagas": [
+      "Magic Monsters (Nagas)",
+      "Monstruos mágicos (Nagas)"
+    ]
+  },
+  "http://www.divine-pride.net/database/monster/2049/": {
+    "Golens de Bradium": [
+      "Magic Monsters (Bradium Golems)",
+      "Monstruos mágicos (Gólems de Bradium)"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/6308/": {
+    "Relíquia Desconhecida": [
+      "Unknown Relic",
+      "Reliquia desconocida"
+    ],
+    "Relíquias Desconhecidas": [
+      "Unknown Relics",
+      "Reliquias desconocidas"
     ]
   }
 }

@@ -48,6 +48,10 @@ class GameTermsTest(unittest.TestCase):
     def test_named_links_do_not_change_contextual_labels_or_skills_with_the_same_name(self):
         for path, pt, es in [
             ("/wiki/150", "Lutie", "Lutie"),
+            ("https://www.divine-pride.net/database/map/ayo_dun01/", "Labirinto do Santuário Ancestral", "Laberinto del antiguo santuario de Ayothaya"),
+            ("https://www.divine-pride.net/database/map/gon_dun02/", "Tabuleiro de Go", "Damas del ermitaño de Kunlun"),
+            ("https://www.divine-pride.net/database/map/gon_dun02/", "Barqueiro de Kunlun", None),
+            ("https://www.divine-pride.net/database/map/gon_dun02/#NPCs", "Tabuleiro de Go", None),
             ("/wiki/150", "Papai Noel", None),
             ("/wiki/150#Natal", "Lutie", None),
             ("/wiki/10108", "Salvando Elyumina", "Rescatar a Elyumina"),

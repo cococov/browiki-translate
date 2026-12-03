@@ -527,8 +527,8 @@ description = ["Begin with the NPC “Ordinary Man” at lighthalzen (179, 170).
 ["2170"]
 revision = 27916
 source = "Segredos do Aeroplano"
-title = ["Secrets of the Airship", "Los secretos de la aeronave"]
-description = ["Talk to Hoi aboard the domestic airship and investigate what keeps the vessel in the air.", "Habla con Hoi a bordo de la aeronave de la ruta nacional e investiga qué la mantiene en el aire."]
+title = ["Secret of Airships", "El secreto de las Aeronaves"]
+description = ["Meet Hallen on the domestic airship and discover what keeps the two airships in flight.", "Habla con Hallen en la aeronave de vuelos nacionales e investiga cómo se mantienen en el aire las dos aeronaves."]
 
 ["2171"]
 revision = 40611
@@ -668,7 +668,7 @@ title = ["Guild Investigation", "Investigación en el gremio"]
 ["2202"]
 revision = 43891
 source = "Encontrando a Ilha-Baleia"
-title = ["Finding Whale Island", "En busca de la Isla Ballena"]
+title = ["Finding Whale Island", "En busca de la Isla de las ballenas"]
 description = ["Begin with the NPC “Berbayeff” at moscovia (171, 71).", "Empieza con el personaje «Berbayeff» en moscovia (171, 71)."]
 
 ["2203"]
@@ -923,7 +923,8 @@ description = ["Begin with the NPC “Dolangmal” at prontera (114, 77). The qu
 ["2261"]
 revision = 39020
 source = "Brincando com Gatinhos"
-description = ["Join Harry and the other kittens on Malangdo for games to cheer them up while they are far from home.", "Participa en los juegos de Harry y los demás gatitos de Malangdo para animarlos mientras están lejos de casa."]
+description = ["Help Rato cheer up Charo and the other kittens by racing between compasses and playing their memory game.", "Ayuda a Rato a animar a Charo y a los demás gatitos. Corre de una brújula a otra y juega a memorizar los colores."]
+title = ["Play with the baby cat", "Juegos con el gatito"]
 
 ["2262"]
 revision = 27897
@@ -1037,7 +1038,7 @@ title = ["Dreaming Boy", "El niño soñador"]
 ["2292"]
 revision = 47338
 source = "Aventuras em Eclage"
-description = ["Begin with the NPC “Fili” at ecl_fild01 (190, 93). The quest requires base level 120.", "Empieza con el personaje «Laphine cantante» en ecl_fild01 (190, 93). Necesitas nivel base 120."]
+description = ["Visit Fili in the field outside Eclage to help the Laphines, check on three adventurers and unlock the daily errands.", "Habla con Fili en el campo a las afueras de Eclage para ayudar a los laphines, comprobar cómo están los tres aventureros y acceder a los encargos diarios."]
 
 ["2293"]
 revision = 39803
@@ -1426,6 +1427,7 @@ description = ["This bROWiki test page lists pets, taming items, food, accessori
 ["6677"]
 revision = 44059
 source = "Investigar"
+title = ["Investigate", "Investigar"]
 description = ["This passive effect ignores the target’s DEF and increases the attacker’s ATK by half the DEF ignored.", "Este efecto pasivo ignora la DEF del objetivo y aumenta el ATQ del atacante en la mitad de la DEF ignorada."]
 
 ["6784"]
@@ -1889,7 +1891,7 @@ description = ["Visit Comodo to find the specter who admits adventurers to the G
 revision = 38642
 source = "Clarividência"
 title = ["Clairvoyance", "Clarividencia"]
-description = ["This passive effect reveals hidden opponents.", "Este efecto pasivo permite detectar a los adversarios ocultos."]
+description = ["Detect hidden opponents. They remain untargetable until revealed.", "Detecta a los enemigos ocultos. Siguen fuera del alcance de las habilidades dirigidas hasta que se revelan."]
 
 ["9355"]
 revision = 47501
@@ -2939,3 +2941,93 @@ description = ["Deal more damage with four Animal skills according to the percen
 revision = 51781
 source = "Cometas Lunáticos"
 description = ["Deal ranged physical damage in an area. Carrying a Carrot lets the skill consume one for a 20% chance to inflict Stun. From base level 100, your STR and base level affect damage.", "Ataca a distancia en área. Si llevas una Zanahoria, consume una y tiene un 20% de probabilidad de causar Aturdimiento. Desde el nivel base 100, influyen tu FUE y nivel."]
+
+["6845"]
+revision = 50538
+source = "Marcar em Brasa"
+description = ["Spend 1 coin to mark an enemy for 50 seconds. Marked targets lose 10 Flee and appear on your minimap. You can mark up to three at once.", "Consume 1 moneda para marcar a un enemigo durante 50 segundos. Los objetivos marcados pierden 10 de evasión y aparecen en tu minimapa. Puedes marcar hasta tres a la vez."]
+
+["6843"]
+revision = 50537
+source = "Ignição"
+description = ["Spend 1 coin to trigger your Binding Traps and Howling Mine charges within a 31×31 area. Trap damage depends on your DEX and the target’s remaining HP.", "Consume 1 moneda para activar tus trampas y cargas explosivas en un área de 31×31 celdas. El daño de las trampas depende de tu DES y de los HP restantes del objetivo."]
+
+["6837"]
+revision = 50530
+source = "Espiral Perfurante"
+description = ["Fire 1 Full Metal Jacket to deal ranged physical damage. Damage increases with the target’s DEF. The chance to inflict Bleeding rises from 40% to 80%.", "Dispara 1 Proyectil Recubierto para infligir daño físico a distancia. A mayor DEF del objetivo, mayor daño. La probabilidad de causar Sangrado sube del 40% al 80%."]
+
+["8561"]
+revision = 47218
+source = "Postura do Universo"
+description = ["Enter Universal Stance to increase all your stats. The EN and ES client descriptions say the stance grants access to skills from every stance.", "Adopta la Postura Universal para aumentar todos tus atributos. El cliente en español e inglés indica que podrás usar las habilidades de todas las posturas."]
+
+["9116"]
+revision = 46882
+source = "Vituperatum"
+description = ["Spend 1 Blue Gemstone to apply Lex Aeterna to the target and nearby enemies. Each affected enemy takes double damage from the next hit.", "Consume 1 Gema Azul para aplicar Lex Aeterna al objetivo y a los enemigos cercanos. Cada enemigo afectado recibe el doble de daño en el siguiente golpe."]
+
+["6850"]
+revision = 50543
+source = "Saque Rápido"
+description = ["After Chain Action triggers, fire extra shots. Enemies marked with Crimson Marker within 21×21 cells around you also take the shots.", "Tras activar Acción en Cadena, dispara proyectiles adicionales. También alcanzan a los enemigos con Marcador Carmesí en un área de 21×21 celdas a tu alrededor."]
+
+["9115"]
+revision = 48544
+source = "Convenio"
+description = ["As party leader, summon online party members on your map to your cell. Members can use /call to opt out. The skill is unavailable in instances.", "Como líder del grupo, reúne en tu celda a los miembros conectados en tu mapa. Pueden usar /call para evitar el traslado. La habilidad no funciona en instancias."]
+
+["6848"]
+revision = 50541
+source = "Reação Ilimitada"
+description = ["Spend 1 coin to gain a chance to fire an extra shot with any gun. At level 10, the effect lasts 180 seconds.", "Consume 1 moneda para tener la posibilidad de disparar un proyectil adicional con cualquier arma de fuego. En el nivel 10, el efecto dura 180 segundos."]
+
+["9434"]
+revision = 51702
+source = "Arremessar Amuleto"
+description = ["Throw all your summoned charms at one target. Their element determines the spell’s element, and the number consumed affects its damage.", "Lanza todos tus amuletos invocados a un objetivo. Su elemento determina el del hechizo. La cantidad de amuletos consumidos influye en el daño."]
+
+["8586"]
+revision = 47222
+source = "Controle Gravitacional"
+description = ["Lift a target for 5 seconds. Enemies cannot move, attack or use skills while airborne and take damage on landing. You can also lift an ally by holding Shift.", "Eleva a un objetivo durante 5 segundos. Los enemigos no pueden moverse, atacar ni usar habilidades en el aire y sufren daño al caer. Mantén Mayús para elevar a un aliado."]
+
+["8587"]
+revision = 47223
+source = "Advento Imperial"
+description = ["Deal physical damage in a 7×7 area around you with a chance to inflict Silence for 7 seconds. Mild Wind takes priority over your weapon’s element.", "Inflige daño físico en un área de 7×7 celdas a tu alrededor y puede causar Silencio durante 7 segundos. El elemento de Viento Suave tiene prioridad sobre el del arma."]
+
+["141"]
+revision = 38931
+source = "Ayothaya"
+description = ["Travel from Alberta to Ayothaya for 10,000 zeny. Find the ancient shrine, local quests, shops and storage on the city map.", "Viaja de Alberta a Ayothaya por 10.000 zeny. Consulta el mapa para encontrar el antiguo santuario, las misiones, las tiendas y el almacén."]
+
+["143"]
+revision = 38930
+source = "Dewata"
+description = ["Pay the Alberta Sailor 10,000 zeny to sail to Dewata. Find the Zati tribe, Krakatau Volcanic Island and Istana Cave.", "Paga 10.000 zeny al Marinero de Alberta para viajar a Dewata. Encuentra la aldea de la tribu zati, la Isla volcánica de Krakatau y la Cueva de Istana."]
+
+["144"]
+revision = 41004
+source = "Kunlun"
+description = ["Reach Kunlun from Alberta for 10,000 zeny. Find the Kunlun Envoy, local quests and the three dungeon maps beneath the floating island.", "Viaja de Alberta a Kunlun por 10.000 zeny. Encuentra al Enviado de Kunlun, las misiones de la isla flotante y los tres mapas de la mazmorra."]
+
+["145"]
+revision = 38923
+source = "Louyang"
+description = ["Sail from Alberta to Louyang for 10,000 zeny. Find Kunyang at the docks, visit the observation tower and explore the Royal Tomb.", "Viaja de Alberta a Luoyang por 10.000 zeny. Busca a Kunyang en los muelles, visita la torre panorámica y explora la Tumba real."]
+
+["149"]
+revision = 38590
+source = "Jawaii"
+description = ["Married characters can visit Jawaii from Izlude or Lasagna. Single characters can reach its singles bar from Prontera, but are confined to the bar.", "Los casados pueden viajar a Jawaii desde Izlude o Lasagna. Los solteros pueden llegar al bar de la isla desde Prontera y solo tienen acceso al bar."]
+
+["132"]
+revision = 47468
+source = "Rachel"
+description = ["Reach the capital of Arunafeltz by airship from Izlude for 1,200 zeny. Find the sanctuary of Freyja, local services and routes to the ice caves.", "Viaja en aeroplano desde Izlude hasta la capital de Arunafeltz por 1.200 zeny. Encuentra el santuario de Freyja, los servicios de la ciudad y la ruta a las cuevas de hielo."]
+
+["133"]
+revision = 42641
+source = "Veins"
+description = ["Veins is a mining town south of Rachel. Find local shops, the Guillotine Cross guild and maps of all three floors of Thor Volcano.", "Veins es una ciudad minera al sur de Rachel. Encuentra sus tiendas, el gremio de Cortadores de Cruces y los mapas de los tres pisos del volcán Thor."]

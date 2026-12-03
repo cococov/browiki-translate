@@ -164,3 +164,28 @@ test("the bathroom and library quests preserve the exact regional input strings"
     assert.ok(library.includes(locale === "en" ? "The Crow of the Fate" : "El cuervo del destino"));
   }
 });
+
+test("the Sapha quest exchanges the relic item for the certification item", () => {
+  for (const locale of ["en", "es"] as const) {
+    const dom = renderArticle(2247, locale);
+    assert.ok(labels(dom, 6308).has(locale === "en" ? "Unknown Relics" : "Reliquias desconocidas"));
+    assert.ok(labels(dom, 6304).has(locale === "en" ? "Sapha Certifications" : "Certificaciones Sapha"));
+    const text = dom.replace(/<[^>]+>/gu, " ").replace(/\s+/gu, " ");
+    assert.match(text, locale === "en"
+      ? /30 Unknown Relics.*?11 Sapha Certifications/u
+      : /30 Reliquias desconocidas.*?11 Certificaciones Sapha/u);
+  }
+});
+
+test("the God item castle links both nightmare escorts and both MVPs to distinct monsters", () => {
+  for (const locale of ["en", "es"] as const) {
+    const html = renderArticle(2127, locale);
+    const monsterLinks = [...html.matchAll(/<a\b[^>]*href="[^"]*\/database\/monster\/(\d+)\/?[^"]*"[^>]*>(.*?)<\/a>/gsu)]
+      .map(([, id, content]) => [id, content.replace(/<[^>]+>/gu, "").trim()]);
+    for (const [id, name] of (locale === "en"
+      ? [["1989", "Hillslion"], ["1991", "Tendrilion"], ["1251", "Stormy Knight"], ["1252", "Hatii"]]
+      : [["1989", "León de Montaña"], ["1991", "León Enredadera"], ["1251", "Caballero Tormentoso"], ["1252", "Hatii"]])) {
+      assert.ok(monsterLinks.some(([key, text]) => key === id && text === name), id + " " + name);
+    }
+  }
+});

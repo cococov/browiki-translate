@@ -10,6 +10,7 @@ from lxml import html
 from prose_grammar import player_instruction, repair_agreement
 from corpus_language import active_skill_type, class_table_label, structured_term
 from game_terms import Glossary
+from skill_columns import reviewed_skill_columns
 from skill_sp_costs import reviewed_cost_cells
 from item_label import item_count_separator, localized_item_label
 from semantic_terms import BONUS, ClientNames, coordinate, experience, localized_fragment, reward_amount
@@ -122,8 +123,10 @@ def main():
     glossary = Glossary()
     with (PROJECT / "data/skill-sp-costs.toml").open("rb") as stream:
         reviewed_sp = tomllib.load(stream)
+    with (PROJECT / "data/skill-regional-columns.toml").open("rb") as stream:
+        regional_columns = tomllib.load(stream)
     for name in ("skill-prose.toml", "equipment-language.toml", "corpus-language.toml", "clan-language.toml",
-                 "priority-quest-language.toml", "instance-priority.toml", "context-missions.toml",
+                 "priority-quest-language.toml", "instance-priority.toml", "city-language.toml", "context-missions.toml",
                  "context-skills.toml", "context-guides.toml", "context-instructions.toml"):
         file = PROJECT / "data" / name
         if file.exists():
@@ -147,8 +150,10 @@ def main():
         is_skill = str(page) in TERMINOLOGY["skillTitles"] or glossary.by_page.get(page, "").startswith("skill:")
         class_labels = phrases.get("class_equipment", {}) if glossary.by_page.get(page, "").startswith("class:") else {}
         skill_labels = phrases.get("skills", {}) if is_skill else {}
-        labels = phrases["shared"] | skill_labels | page_labels
+        map_labels = phrases["map_services"] if glossary.by_page.get(page, "").startswith("map:") else {}
+        labels = phrases["shared"] | map_labels | skill_labels | page_labels
         original = html.fromstring(html.tostring(prepare(source), encoding="unicode"))
+        column_cells = reviewed_skill_columns(original, regional_columns.get(str(page), []), source["sourceRevision"], locale)
         cost_cells = {}
         if str(page) in reviewed_sp:
             rule = reviewed_sp[str(page)]
@@ -234,6 +239,8 @@ def main():
                 if (locale == "es" and attr == "text" and old.tag in {"p", "li", "td"}
                         and not any(a.tag in {"blockquote", "q", "code", "pre"} for a in old.iterancestors())):
                     target = player_instruction(src, target)
+                if attr == "text" and old in column_cells:
+                    target = preserve_space(src, column_cells[old])
                 if attr == "text" and old in cost_cells:
                     target = preserve_space(src, cost_cells[old])
                 if current == target:

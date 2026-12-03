@@ -124,6 +124,12 @@ def structured_term(page, node, field, source, locale):
         return None
     value = normalize(source)
     order = LANGUAGES.index(locale)
+    # SOA_TOTEM_OF_TUTELARY (5422) consumes 10 Spirit Talismans in all three LATAM tooltips.
+    if (page == 11253 and field == "tail" and value == "1" and node.tag == "img"
+            and context.tag == "td" and context.xpath(
+                "preceding-sibling::td[1][normalize-space(.)='Item']"
+                " and ./span/a[contains(@href, '/item/1000563/')]")):
+        return preserve_space(source, "10 ×")
     # The regional NPC recipes (W+CyAQ and tOCyAQ) omit these two source ingredients.
     # Keep the source links while showing their actual required quantity.
     if page == 2135 and field == "text" and (

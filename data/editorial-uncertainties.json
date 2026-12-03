@@ -996,6 +996,18 @@
     }
   },
   {
+    "page": 2127,
+    "revision": 21469,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "monster:1251": "Cavaleiro da Tempestade is 1251 in all three client navigation tables. Revision 21469 links both Stormy Knight and Hatii to 1252. The other two labels Leão de Vinhas and Leão da Montanha are attached to each other’s IDs: the client establishes 1991 TENDRILRION and 1989 HILLSRION respectively.",
+      "monster:1949": "The source identifies consecutive guardian IDs 1949 and 1950. Adjacent native monster text keys VYoB and VooB name Sword Guardian and Bow Guardian; these two IDs have no entry in the local navigation manifest. Both original IDs and contextual names have been retained."
+    }
+  },
+  {
     "page": 2130,
     "revision": 39512,
     "locales": [
@@ -1143,6 +1155,18 @@
     }
   },
   {
+    "page": 2170,
+    "revision": 27916,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:16744": "The Portuguese guide calls the crew member Hoi. The navigation record at airplane 236,63 names Hallen in English and Portuguese, and the Spanish journal 8040 also names Hallen. The Spanish map label is Pabellones.",
+      "quest:security": "The same security system as in 2160 uses the consecutive trilingual native pairs RV3G/R13G, UF3G/Ul3G, and WF3G/Wl3G. Enter the two lines that the NPC actually displays within the sixty-second limit."
+    }
+  },
+  {
     "page": 2173,
     "revision": 27918,
     "locales": [
@@ -1195,6 +1219,28 @@
     }
   },
   {
+    "page": 2188,
+    "revision": 41640,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:pope": "Spanish quest 8100 explicitly calls the character la papisa and requires 40 Corazones glaciales. The name in the office guard navigation label is preserved separately."
+    }
+  },
+  {
+    "page": 2194,
+    "revision": 40740,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "quest:typed-oath": "The LATAM client contains the literal English and Spanish oath tokens tlcdAQ, ulcdAQ, vVcdAQ, wFcdAQ and w1cdAQ. Revision 40740 reports a bug on the Brazilian server and spells the English kingdom name Rune-Midgarts. The literal accepted form in the regional client is Rune-Midgard (singular)."
+    }
+  },
+  {
     "page": 2197,
     "revision": 40864,
     "locales": [
@@ -1220,6 +1266,18 @@
     }
   },
   {
+    "page": 2202,
+    "revision": 43891,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:17898": "bROWiki 43891 gives mosk_in 131/192. LATAM Navi_Npc locates this actor at mosk_in 131/92. The original says Czar Alexei III. The local navigation name is Char Alexsay III in EN/ES, the speaker header /r9SAQ uses Czar/Zar Alexsay III, and the quest journal 18112–18113 names him Csar/Zar Aleksay III. Quest text follows the journal and uses the client coordinates.",
+      "quest:whale-island": "Journals 18112–18115 call the destination Whale Island / Isla de las ballenas. The option for learning to play the instrument is recorded under yb9SAQ."
+    }
+  },
+  {
     "page": 2210,
     "revision": 39872,
     "locales": [
@@ -1228,6 +1286,17 @@
     ],
     "notes": {
       "quest:target-count": "Revision 39872 gives a hunt of 50 Alliance Soldiers in the infobox and a range of 30–50 in the walkthrough. The edition preserves the range and its maximum separately. Check the quest log for the currently assigned number."
+    }
+  },
+  {
+    "page": 2216,
+    "revision": 42405,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "quest:rayan-moore": "The Portuguese guide abbreviates the name as Ryan in one step and option. The dialogue key AlIS is Rayan?! in PT and EN and ¡¿Rayan?! in ES, consistent with the linked sequel."
     }
   },
   {
@@ -1275,6 +1344,28 @@
     ],
     "notes": {
       "quest:expedition-guards": "The coordinates in revision 27411 identify Expedition Guard Maha (14096), then Guard Aello (14097), Soldier (14098), and the Sapha envoy (14101). Spanish navigation is shifted among these actors. Journal 7182 confirms Aello and the delegate, while Maha and the Soldier keep their narrative identifications provisionally. Compare the map plus coordinates in navigation evidence."
+    }
+  },
+  {
+    "page": 2247,
+    "revision": 47706,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "item:6308": "Revision 47706 links the relics and their reward to the same item, 6304. The regional client distinguishes 6308 Unknown Relic / Reliquia desconocida / Relíquia Desconhecida from 6304 Sapha Certification. Both exchange rates are preserved."
+    }
+  },
+  {
+    "page": 2261,
+    "revision": 39020,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "quest:actors": "Rato, Charo, Rosy, Homnya and Nyangson are confirmed in journals 7242–7250. In Spanish the detective and his friend are Purrlock Holmes and Miauson. The label ?? in revision 39020 corresponds to the pillar crack identified in journal 7255."
     }
   },
   {
@@ -1361,6 +1452,17 @@
     }
   },
   {
+    "page": 2292,
+    "revision": 47338,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "quest:actor-names": "The map names of Fili and the first ten actors are displaced in the Spanish navigation. Quest journals 13051–13058 identify the four Laphines, Rossi, Euncheong and Nuevo Oz. Fili is confirmed by native dialogue wZpe. The client navigation labels are retained separately. EN uses Newoz in navigation and New Oz in the journal."
+    }
+  },
+  {
     "page": 2293,
     "revision": 39803,
     "locales": [
@@ -1369,6 +1471,17 @@
     ],
     "notes": {
       "source:reward-links": "The original repeats Moedas Esplendor (6081) and Erva-Mate (12814) in the infobox but the steps link to unrelated items 1061 and 12514. Both walkthrough links now use the reward IDs from the same revision."
+    }
+  },
+  {
+    "page": 2294,
+    "revision": 34706,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "quest:rank": "In navigation Jun Kardui is Mayor Jun Kardui and his dialogue and journal 7417 also use Mayor. Journal 7425 calls him the current king; the two titles refer to the same character. Spanish journal 7422 identifies Chief of Staff Shenime as Shinaim."
     }
   },
   {
@@ -1395,6 +1508,28 @@
     }
   },
   {
+    "page": 2318,
+    "revision": 42521,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "quest:knights": "At job level 35 the native dialogue CwkeAw and QQkeAw explicitly identifies De Thomas the Knight and HP Recovery While Moving. The Knight Order Member is the visible regional navigation label for prt_in 85,99. Essofeit is recorded in native PT as Knight Yeo Chi / Caballero Saltamontes (RxNgDQ)."
+    }
+  },
+  {
+    "page": 2330,
+    "revision": 43967,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "quest:hunter-test": "The regional prompt jq2aBg gives the target name as Job Change Monster / Monstruos de cambio de clase. fK2aBg confirms at least four targets and the switch. The ten interview choices and escape option are transcribed from the same dialogue archive."
+    }
+  },
+  {
     "page": 2337,
     "revision": 27630,
     "locales": [
@@ -1418,6 +1553,18 @@
     "provisionalTerms": [
       "npc:Maia"
     ]
+  },
+  {
+    "page": 2343,
+    "revision": 43204,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "monster:2035": "The bROWiki link calls 2035 Pedra Oca on this quest. The regional job-change journal 11111 calls the object hollow stone / Piedra de la futilidad. Other pages use this ID for manifestations of elemental energy, so the quest label is kept local.",
+      "quest:blue-aura": "The orb carriers in Splendide are W_NAGA (2047) and W_BRADIUM_GOLEM (2049), both called Magic Monster by the client. The timed trial instead links NAGA (1993) and BRADIUM_GOLEM (2024). Journal 11107 identifies the equipment requirement and the two targets."
+    }
   },
   {
     "page": 2357,
@@ -1600,6 +1747,17 @@
     "provisionalTerms": [
       "skill:unspecified"
     ]
+  },
+  {
+    "page": 6848,
+    "revision": 50541,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:RL_E_CHAIN": "At level 10 the regional skill descriptions and the source sidebar give 180 seconds. The original table lists 185."
+    }
   },
   {
     "page": 6987,
@@ -1815,6 +1973,17 @@
     }
   },
   {
+    "page": 8561,
+    "revision": 47218,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:SJ_UNIVERSESTANCE": "The English and Spanish client describe access to all stances; bROWiki describes only Universe skills. The guide attributes each reading to its source."
+    }
+  },
+  {
     "page": 8567,
     "revision": 50585,
     "locales": [
@@ -1944,6 +2113,17 @@
     ],
     "notes": {
       "skill:8011": "The infobox adds five seconds per level. The original table and all three client descriptions give 60/55/50/45/40 seconds."
+    }
+  },
+  {
+    "page": 9115,
+    "revision": 48544,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:5073": "AB_CONVENIO requires Oratio level 5 and Ancilla level 1 in all three regional tooltips. bROWiki revision 48544 gives Oratio level 1."
     }
   },
   {
@@ -2204,6 +2384,459 @@
     ],
     "notes": {
       "skill:5237": "The skill level table gives 45, 55, 65, 75 and 85 SP. The regional level entries give 84, 87, 90, 93 and 96, matching the infobox formula (81 + 3 × skill level)."
+    }
+  },
+  {
+    "page": 10441,
+    "revision": 50916,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "status:1190": "EFST_HOLY_OIL is called Oleum Sanctum in both LATAM English and Spanish status icons; the Portuguese icon is Óleo Ungido. The guide attributes the source formula to bROWiki; the client confirms scaling with base level and POW without specifying the exact equation."
+    }
+  },
+  {
+    "page": 10442,
+    "revision": 46264,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:5242": "All five regional English and Spanish client tooltip levels give +1/+2/+3/+4/+5 attack speed. Revision 46264 groups the attack speed column into +1/+1/+2/+2/+3. The logical level designations in merged cells preserve the original table structure."
+    }
+  },
+  {
+    "page": 10443,
+    "revision": 51654,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:5243": "The bROWiki paragraph says 9×9 cells. Its infobox and EN/ES regional tooltips specify 11×11 cells around the user. The regional client lists half of bonus critical damage and a 150-second Spirit Sphere exemption. The client status icon is EFST_MASSIVE_F_BLASTER (1326)."
+    }
+  },
+  {
+    "page": 10444,
+    "revision": 51661,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "status:1190": "The bonus hit applies to enemies affected by EFST_HOLY_OIL (Oleum Sanctum), and the regional skill tooltip lists critical damage at half the total bonus."
+    }
+  },
+  {
+    "page": 10445,
+    "revision": 50918,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:5245": "The English and Spanish regional tooltips apply the mark for 5 seconds at all levels. The PT source table increases from 1 to 5 seconds. The level column shows the regional duration and the prose records bROWiki’s values."
+    }
+  },
+  {
+    "page": 10447,
+    "revision": 50930,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:5247": "Both the Portuguese AP table and the regional data give 80, 70, 60, 50 and 40 AP. The infobox formula was 80 minus level × 10, which would incorrectly start at 70. The skill name is Aureola del Juez and its Spanish status icon EFST_SECOND_JUDGE (1232) reads Juicio."
+    }
+  },
+  {
+    "page": 10448,
+    "revision": 51501,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:5248": "Regional English and Spanish tooltips specify 7×7 at every level and either mark as an eligible target. The original area varies from 5×5 to 9×9. EFST_SECOND_BRAND (1231) is Brand of Judgment / Condena on the status icon."
+    }
+  },
+  {
+    "page": 10449,
+    "revision": 51496,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:5249-mechanics": "IQ_SECOND_FAITH has cooldownMs 700 at all five levels in the regional client. Its source infobox lists 1 second. The regional tooltip permits targets with either mark."
+    }
+  },
+  {
+    "page": 10450,
+    "revision": 51499,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:5250": "IQ_SECOND_JUDGEMENT permits either mark in a 7×7 area, while affected enemies with an existing Brand of Judgment have its duration refreshed for 5 seconds."
+    }
+  },
+  {
+    "page": 10451,
+    "revision": 51657,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:5251": "The Portuguese source lists two hits. IQ_THIRD_PUNISH regional tooltips specify three melee hits to marked targets within 7×7 and per-hit ATK 1850/3350/4850/6350/7850%. Half of total bonus critical damage applies."
+    }
+  },
+  {
+    "page": 10454,
+    "revision": 50932,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "status:1233": "The skill name Aureola de Llamas and the status icon Tercera Llama del Exorcismo (EFST_THIRD_EXOR_FLAME) refer to the same five-minute effect."
+    }
+  },
+  {
+    "page": 10458,
+    "revision": 51697,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:5262": "The skill’s regional cooldownMs values are 40000, 60000, 80000, 100000, 120000. The previous bROWiki values were 20, 40, 60, 80, 100 s. Unequipping the shield does not cancel the effect."
+    }
+  },
+  {
+    "page": 10459,
+    "revision": 50944,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "status:1222": "EFST_SPEAR_SCAR is displayed as Grand Judgment / Gran Juicio. The 150-second buff increases Vanishing Point and Cannon Spear damage even if the activation misses."
+    }
+  },
+  {
+    "page": 10461,
+    "revision": 51463,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:5265-mastery": "Both regional skill tooltips scale the Shield Mastery coefficient by Shield Shooting level (15/30/45/60/75). The Portuguese equation only gives 15. The status icon EFST_SHIELD_POWER (1223) is Shield Shooting / Tiro de Escudo."
+    }
+  },
+  {
+    "page": 10462,
+    "revision": 51754,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:5267": "At skill levels 1–10, both EN and ES client tooltips give a Spear Sword Mastery coefficient of 5 × skill level, rising to 10 × skill level with Holy Shield. The original formula uses only the level-10 values of 50 and 100. The PT tooltip diverges at level 2 under Holy Shield."
+    }
+  },
+  {
+    "page": 10465,
+    "revision": 46125,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:5269": "All three regional tooltips describe allies within 9×9; bROWiki ties 9×9 through 21×21 to the caster’s H.Plus. Both accounts are identified. The 2-second interval and the target’s maximum HP agree."
+    }
+  },
+  {
+    "page": 10467,
+    "revision": 46116,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:5271": "The regional client specifies cooldownMs 0 and afterCastDelayMs 1000. The original infobox lists a skill cooldown of 1 s. The one-second global delay is retained separately."
+    }
+  },
+  {
+    "page": 10468,
+    "revision": 46115,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:5272": "The regional client specifies cooldownMs 0 and afterCastDelayMs 1000. The original infobox lists a skill cooldown of 1 s. The one-second global delay is retained separately."
+    }
+  },
+  {
+    "page": 10469,
+    "revision": 52013,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:5273": "The Portuguese skill tooltip names Quietude (status icon Quiet / Quietud, 1206), whereas both EN and ES regional skill tooltips name Silence / Silencio. The guide attributes both. The Fidus Animus damage coefficient in all three tooltips rises by 10 per Arbitrium level."
+    }
+  },
+  {
+    "page": 10472,
+    "revision": 51637,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:5277": "The source normal and special damage formula uses base coefficients of 800 and 1200, inconsistent with its own table. The regional tooltip confirms the table coefficients of 1650 and 1800 per skill level. The formula with additional mastery scaling is explicitly attributed to bROWiki."
+    }
+  },
+  {
+    "page": 10473,
+    "revision": 46119,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:5278": "All regional tooltips give a duration of 180/210/240/270/300 seconds and the regional cost is 200/190/180/170/160 AP. The Portuguese article uses 120–240 seconds and 200 AP at all levels."
+    }
+  },
+  {
+    "page": 10474,
+    "revision": 46118,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:5279": "The client specifies 30 AP, 5 seconds of cooldown, no after-cast delay, and an area reaching 11×11. The bROWiki infobox says 150 AP, 60 seconds of cooldown, 1.5 seconds of delay and 11×1; its area table correctly reaches 11×11. Original MATK ranges 200–2000% or 300–3000%; the regional tooltip gives 2250–21150% or 2450–22700% versus Undead/Demon."
+    }
+  },
+  {
+    "page": 10478,
+    "revision": 52014,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:5283": "The regional client’s Mace Book Mastery coefficient is 10 × Petitio level, from 10 to 100. The original formula uses the first-level coefficient at every level."
+    }
+  },
+  {
+    "page": 10479,
+    "revision": 52012,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:5284": "The regional Flamen tooltip lists normal MATK of 800/1600/2400/3200/4000% and Demon/Undead MATK of 900/1800/2700/3600/4500%. The Portuguese table has different values at levels 4 and 5. The Fidus Animus coefficient increases by 5 per skill level."
+    }
+  },
+  {
+    "page": 10480,
+    "revision": 50853,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:5285-cost-duration": "Regional skill level costs are 152,149,146,143,140,137,134,131,128,125 AP. Duration is 30 × skill level in seconds. The source AP and duration formulas disagree with the client and its own table; source duration levels 7–9 were also shifted."
+    }
+  },
+  {
+    "page": 10486,
+    "revision": 50850,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:5291": "Both the Portuguese guide and the PT client tooltip specify two normal hits or three hits while hidden. The regional EN and ES tooltips specify two hits while under Cloaking or Cloaking Exceed, and do not give a hit count for the ordinary attack. The guide explicitly attributes both versions."
+    }
+  },
+  {
+    "page": 10487,
+    "revision": 51684,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:5292": "The regional cooldownMs and the bROWiki table give 5000,4125,3250,2375,1500 ms. The old infobox subtracted from level 1 instead of level 0. The skill requires at least one Spin Counter and grants Weapon Blocking Counter for ten seconds."
+    }
+  },
+  {
+    "page": 10489,
+    "revision": 51656,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:5294": "The EN/ES tooltips for SHC_FATAL_SHADOW_CROW identify the inflicted effect as Dark Claw / Garra Tenebrosa, at the learned level of skill 5001. The source calls it Ferida de Corvo. Duration is ten seconds and the bonus applies to Demi-Human and Dragon races."
+    }
+  },
+  {
+    "page": 10496,
+    "revision": 46097,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "robot:infinity-stats": "The ABR Mastery overview gives Infinity 150% of the Meister’s ATK and HP (+ twice the mastery level) and 90% DEF, whereas the dedicated Infinity article gives 300% ATK/HP and 60% DEF. The regional tooltip confirms scaling but does not specify the percentages. Both sets of figures are attributed to their respective Portuguese articles."
+    }
+  },
+  {
+    "page": 10497,
+    "revision": 46092,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:5302": "Battle Warrior increases Power Swing damage. The EN and ES regional tooltips explicitly describe one damage event displayed in two parts, whereas the original text says the number of attacks doubles. The robot’s own active ability is Battle Buster / Destructor de Batalla (8601)."
+    }
+  },
+  {
+    "page": 10498,
+    "revision": 46095,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:8602": "The Portuguese command name Canhão Pulverizador matches skill ID 8602, Dual Cannon Fire / Disparo de Cañón Doble. Dual Cannon temporarily doubles three different Meister skill attacks."
+    }
+  },
+  {
+    "page": 10499,
+    "revision": 51616,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:8603-8604": "The LATAM skill table identifies the summoned robot’s two abilities as Net Repair / Reparación de Red (8603) and Net Support / Soporte de Red (8604). The original distinguishes 10% HP vs 3% SP recovery."
+    }
+  },
+  {
+    "page": 10500,
+    "revision": 46091,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "robot:infinity-stats": "The ABR Mastery overview gives Infinity 150% of the Meister’s ATK and HP (+ twice the mastery level) and 90% DEF, whereas the dedicated Infinity article gives 300% ATK/HP and 60% DEF. The regional tooltip confirms scaling but does not specify the percentages. Both sets of figures are attributed to their respective Portuguese articles."
+    }
+  },
+  {
+    "page": 10502,
+    "revision": 46077,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:5312": "ABC_MAGIC_SWORD_M states in LATAM English, Spanish and Portuguese that the bonus is magical damage with a dagger or one-handed sword. The old bROWiki table header says physical despite the paragraph stating magical."
+    }
+  },
+  {
+    "page": 10503,
+    "revision": 48482,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:5313": "The regional tooltip durations and bROWiki level table agree on 60, 70, 80, 90 and 100 seconds. The original infobox starts ten seconds too high."
+    }
+  },
+  {
+    "page": 10506,
+    "revision": 52025,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:5316": "The regional tooltip and the table specify an initial 5×5 to 9×9 area. Each target hit triggers secondary damage in a 7×7 area according to the regional client; the Portuguese guide gives 3×3. Both confirm seven arrows consumed with at least eight equipped.",
+      "item:312021": "The source links Dom Infernal to 312014 (Dom Celestial). The LATAM item list identifies Dom Infernal as 312021 (Evil Spell / Don Infernal)."
+    }
+  },
+  {
+    "page": 10507,
+    "revision": 50881,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:5317": "The regional tooltip specifies two neutral magic hits per orb. The source describes the 9×9 area, five orbs and regeneration intervals without specifying the hit count."
+    }
+  },
+  {
+    "page": 10508,
+    "revision": 46083,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:5318": "The Portuguese guide reports full HP and SP recovery. Regional tooltips confirm the five-minute stat boosts without stating that the skill heals."
+    }
+  },
+  {
+    "page": 10510,
+    "revision": 52027,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:5320": "The Portuguese guide describes five strikes. The regional tooltip describes a sequence of thrusts and the chance of one additional activation, without specifying how many visible strikes are in each activation."
+    }
+  },
+  {
+    "page": 10511,
+    "revision": 51476,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:5321": "The LATAM tooltip confirms a 3-second field, hits every 0.3 seconds, a double hit whenever the caster is in the field, and no AP on autocast."
+    }
+  },
+  {
+    "page": 10512,
+    "revision": 52026,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:5322": "The regional tooltip specifies three total hits when Frenzy Shot triggers its extra hits. The Portuguese prose says three additional hits. The regional tooltip also specifies half the bonus critical damage.",
+      "item:312021": "The source links Dom Infernal to 312014 (Dom Celestial). The regional list identifies Dom Infernal as 312021 (Evil Spell / Don Infernal)."
     }
   },
   {

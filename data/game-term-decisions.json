@@ -139,6 +139,9 @@
     "paramk": 9133
   },
   "npcs": [
+    "17898",
+    "20209",
+    "21585",
     "25371"
   ],
   "entities": {
@@ -1041,13 +1044,23 @@
     "10057": [
       2210,
       "aldebaran"
+    ],
+    "8040": [
+      2170,
+      "airplane"
+    ],
+    "7242": [
+      2261,
+      "malangdo"
     ]
   },
   "questWikiAliases": {
     "11077": "Rei dos Venenos",
     "7581": "Eliminando Riscos",
     "7182": "Visita do Manuk",
-    "10057": "Outra Dimensão"
+    "10057": "Outra Dimensão",
+    "8040": "Segredos do Aeroplano",
+    "7242": "Brincando com Gatinhos"
   },
   "additionalSkills": {
     "203": {
@@ -1522,15 +1535,15 @@
       }
     },
     "2020": {
-      "key": "tP2/CA",
+      "key": "hYoB",
       "code": "RHYNCHO",
-      "sourcePage": 2239,
-      "pt": "Ryncho"
+      "sourcePage": 2127,
+      "pt": "Rhyncho"
     },
     "2021": {
-      "key": "tf2/CA",
+      "key": "hooB",
       "code": "PHYLLA",
-      "sourcePage": 2239,
+      "sourcePage": 2127,
       "pt": "Phylla"
     },
     "2320": {
@@ -1899,6 +1912,75 @@
       "code": "EP14_MORS_MOB5",
       "sourcePage": 2314,
       "pt": "Verit Profano"
+    },
+    "2443": {
+      "key": "u4sB",
+      "code": "AIRA",
+      "sourcePage": 2127,
+      "pt": "Aira"
+    },
+    "2444": {
+      "key": "vIsB",
+      "code": "KULUNA",
+      "sourcePage": 2127,
+      "pt": "Kuluna"
+    },
+    "2445": {
+      "key": "vYsB",
+      "code": "MALLINA",
+      "sourcePage": 2127,
+      "pt": "Mallina"
+    },
+    "2446": {
+      "key": "vosB",
+      "code": "EZELLA",
+      "sourcePage": 2127,
+      "pt": "Ezella"
+    },
+    "2447": {
+      "key": "v4sB",
+      "code": "LUNE",
+      "sourcePage": 2127,
+      "pt": "Lune"
+    },
+    "2448": {
+      "key": "wIsB",
+      "code": "MORIN",
+      "sourcePage": 2127,
+      "pt": "Morin"
+    },
+    "2449": {
+      "key": "wYsB",
+      "code": "NASARIN",
+      "sourcePage": 2127,
+      "pt": "Nasarin"
+    },
+    "1733": {
+      "key": "h4kB",
+      "code": "KIEL",
+      "sourcePage": 2127,
+      "pt": "Kiel",
+      "ptAliases": [
+        "Kiehl"
+      ]
+    },
+    "1875": {
+      "key": "FIoB",
+      "code": "TRISTAN_3RD",
+      "sourcePage": 2195,
+      "pt": "Tristan III",
+      "ptAliases": [
+        "Tristam III"
+      ]
+    },
+    "1985": {
+      "key": "YooB",
+      "code": "DANDELION",
+      "sourcePage": 2216,
+      "pt": "Dandelion",
+      "ptAliases": [
+        "Membros da Dandelion"
+      ]
     }
   },
   "statTooltips": {
@@ -3016,6 +3098,149 @@
       ],
       "pt": "Soldado",
       "esNavigation": "Sapha de Manuk"
+    },
+    "16744": {
+      "at": [
+        "airplane",
+        236,
+        63
+      ],
+      "pt": "Hallen",
+      "esNavigation": "Pabellones",
+      "esActor": "Hallen",
+      "quest": 8040,
+      "field": "Summary"
+    },
+    "14444": {
+      "at": [
+        "ecl_fild01",
+        222,
+        290
+      ],
+      "pt": "Laphine Cantando",
+      "esNavigation": "Laphine regador",
+      "esActor": "laphine cantante",
+      "quest": 13051,
+      "field": "Description"
+    },
+    "14445": {
+      "at": [
+        "ecl_fild01",
+        83,
+        263
+      ],
+      "pt": "Laphine Regando",
+      "esNavigation": "Laphine bailarina",
+      "esActor": "laphine regador",
+      "quest": 13052,
+      "field": "Description"
+    },
+    "14446": {
+      "at": [
+        "ecl_fild01",
+        163,
+        196
+      ],
+      "pt": "Laphine Dançando",
+      "esNavigation": "Laphine adorable",
+      "esActor": "laphine bailarín",
+      "quest": 13053,
+      "field": "Description"
+    },
+    "14447": {
+      "at": [
+        "ecl_fild01",
+        237,
+        181
+      ],
+      "pt": "Laphine Bonita",
+      "esNavigation": "Rosi",
+      "esActor": "laphine sonriente",
+      "quest": 13054,
+      "field": "Description"
+    },
+    "14448": {
+      "at": [
+        "ecl_tdun02",
+        99,
+        63
+      ],
+      "pt": "Rosi",
+      "esNavigation": "Euncheong",
+      "esActor": "Rossi",
+      "quest": 13056,
+      "field": "Summary"
+    },
+    "14449": {
+      "at": [
+        "ecl_tdun02",
+        84,
+        21
+      ],
+      "pt": "Rosi",
+      "esNavigation": "Euncheong",
+      "esActor": "Rossi",
+      "quest": 13056,
+      "field": "Summary"
+    },
+    "14450": {
+      "at": [
+        "ecl_tdun02",
+        22,
+        36
+      ],
+      "pt": "Rosi",
+      "esNavigation": "Euncheong",
+      "esActor": "Rossi",
+      "quest": 13056,
+      "field": "Summary"
+    },
+    "14451": {
+      "at": [
+        "ecl_tdun01",
+        11,
+        62
+      ],
+      "pt": "Euncheong",
+      "esNavigation": "Nuevo Oz",
+      "esActor": "Euncheong",
+      "quest": 13057,
+      "field": "Summary"
+    },
+    "14452": {
+      "at": [
+        "ecl_tdun01",
+        51,
+        103
+      ],
+      "pt": "Euncheong",
+      "esNavigation": "Nuevo Oz",
+      "esActor": "Euncheong",
+      "quest": 13057,
+      "field": "Summary"
+    },
+    "14453": {
+      "at": [
+        "ecl_tdun01",
+        98,
+        47
+      ],
+      "pt": "Euncheong",
+      "esNavigation": "Nuevo Oz",
+      "esActor": "Euncheong",
+      "quest": 13057,
+      "field": "Summary"
+    },
+    "14443": {
+      "at": [
+        "ecl_fild01",
+        190,
+        93
+      ],
+      "pt": "Fili",
+      "esNavigation": "Laphine cantante",
+      "esActor": "Fili",
+      "dialogueKey": "wZpe"
     }
   },
   "statusEffects": {
@@ -3186,6 +3411,122 @@
     },
     "5249": {
       "es": "Golpe Pantrocrátor"
+    }
+  },
+  "equipmentEffects": {
+    "6677": {
+      "revision": 44059,
+      "items": [
+        1230,
+        4399
+      ],
+      "names": {
+        "pt": "Investigar",
+        "en": "Investigate",
+        "es": "Investigar"
+      }
+    }
+  },
+  "linkedMapAliases": {
+    "ayo_dun01": {
+      "page": 141,
+      "revision": 38931,
+      "pt": "Labirinto do Santuário Ancestral"
+    },
+    "ayo_dun02": {
+      "page": 141,
+      "revision": 38931,
+      "pt": "Interior do Santuário Ancestral"
+    },
+    "lou_dun01": {
+      "page": 145,
+      "revision": 38923,
+      "pt": "A Tumba Real"
+    },
+    "lou_dun02": {
+      "page": 145,
+      "revision": 38923,
+      "pt": "Interior da Tumba Real"
+    },
+    "ra_san01": {
+      "page": 132,
+      "revision": 47468,
+      "pt": "Santuário de Freya - 1º andar"
+    },
+    "ra_san02": {
+      "page": 132,
+      "revision": 47468,
+      "pt": "Santuário de Freya - 2º andar"
+    },
+    "ra_san03": {
+      "page": 132,
+      "revision": 47468,
+      "pt": "Santuário de Freya - 3º andar"
+    },
+    "ra_san04": {
+      "page": 132,
+      "revision": 47468,
+      "pt": "Santuário de Freya - 4º andar"
+    },
+    "ra_san05": {
+      "page": 132,
+      "revision": 47468,
+      "pt": "Santuário de Freya - 5º andar"
+    },
+    "ice_dun01": {
+      "page": 132,
+      "revision": 47468,
+      "pt": "Caverna de Gelo - 1º andar"
+    },
+    "ice_dun02": {
+      "page": 132,
+      "revision": 47468,
+      "pt": "Caverna de Gelo - 2º andar"
+    },
+    "ice_dun03": {
+      "page": 132,
+      "revision": 47468,
+      "pt": "Caverna de Gelo - 3º andar"
+    },
+    "arug_dun01": {
+      "page": 133,
+      "revision": 42641,
+      "pt": "Calabouço do Feudo de Valfreyja"
+    },
+    "thor_v01": {
+      "page": 133,
+      "revision": 42641,
+      "pt": "Vulcão de Thor - 1º andar"
+    },
+    "thor_v02": {
+      "page": 133,
+      "revision": 42641,
+      "pt": "Vulcão de Thor - 2º andar"
+    },
+    "thor_v03": {
+      "page": 133,
+      "revision": 42641,
+      "pt": "Vulcão de Thor - 3º andar"
+    },
+    "dic_dun01": {
+      "page": 134,
+      "revision": 42653,
+      "pt": "Túnel Kamidal"
+    },
+    "dic_dun02": {
+      "page": 134,
+      "revision": 42653,
+      "pt": "Hall dos Scarabas"
+    },
+    "dic_dun03": {
+      "page": 134,
+      "revision": 42653,
+      "pt": "Hall dos Scarabas"
+    },
+    "nyd_dun01": {
+      "page": 136,
+      "revision": 32774,
+      "pt": "A Grande Ferida"
     }
   }
 }
