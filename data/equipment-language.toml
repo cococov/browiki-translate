@@ -294,6 +294,8 @@
 "+ 1.000.000 zeny." = ["+ 1,000,000 zeny.", "+ 1.000.000 zeny."]
 
 [81]
+"Raça" = ["Race", "Raza"]
+"Chefes de instância" = ["Instance bosses", "Jefes de instancia"]
 # MsgStringTable MSI_YOU_RECEIVE_MVP_{EXP,ITEM} and their suffixes.
 # Monster names use the LATAM navigation record by ID, or the witnessed bROWiki name pending verification.
 "Parabéns! Você ganhou!! Você recebeu xxxxx de EXP base!" = ["Congratulations! You are the MVP! Your reward EXP Points are xxxxx acquired!", "¡Felicitaciones! ¡Eres el MVP! ¡Adquiriste tus puntos de EXP xxxxx de premio!"]

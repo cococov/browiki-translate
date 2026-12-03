@@ -12,11 +12,11 @@ from lxml import html
 
 from audit_translations import protected_attrs
 from item_label import item_id
-from translate_articles import ARTICLES, LANGUAGES, PROJECT, prepare
+from translate_articles import ARTICLES, LANGUAGES, PROJECT, normalize, prepare
 
 LEDGER = PROJECT / "data/editorial-review.tsv"
 FIELDS = ("id", "locale", "source_revision", "edition_sha256", "source_fields",
-          "changed_text", "changed_tails", "changed_alt", "changed_links", "metadata_changes", "editorial_status", "decisions", "provisional_terms")
+          "changed_text", "changed_tails", "changed_alt", "changed_links", "metadata_changes", "decisions", "context_notes", "provisional_terms", "editorial_status")
 LOOP = re.compile(r"\b([^\W\d_]{2,})\b(?:[\s,;:!?.-]+\1\b){5,}", re.I)
 PHRASE_LOOP = re.compile(r"\b((?:[^\W_]+[ \t,.!?¿¡:;-]+){2,9}?)\1{3,}", re.I)
 DATABASE = re.compile(r"^https?://(?:www\.)?divine-pride\.net/database/(item|monster|skill)/([1-9]\d*)(?:[/?#]|$)")
@@ -33,7 +33,11 @@ class Baseline:
         self.revision = subprocess.check_output(
             ["git", "rev-parse", "--verify", revision + "^{commit}"], cwd=PROJECT, text=True).strip()
         self.git = subprocess.Popen(["git", "cat-file", "--batch"], cwd=PROJECT, stdin=subprocess.PIPE, stdout=subprocess.PIPE)
-        self.editions = {(e["id"], e["locale"]): e for e in json.loads(self.blob("data/translations.json"))}
+        try:
+            self.editions = {(e["id"], e["locale"]): e for e in json.loads(self.blob("data/translations.json"))}
+        except Exception:
+            self.close()
+            raise
 
     def blob(self, path):
         self.git.stdin.write(f"{self.revision}:{path}\n".encode())
@@ -49,6 +53,7 @@ class Baseline:
     def close(self):
         self.git.stdin.close()
         self.git.wait()
+        self.git.stdout.close()
 
 
 def edition_digest(edition, body):
@@ -60,20 +65,44 @@ def field_values(node):
     return (node.text or "", node.tail or "", node.get("alt", ""))
 
 
+def evidence_keys(record):
+    locales = record["locales"]
+    if (type(record["page"]) is not int or record["page"] < 1 or type(record["revision"]) is not int
+            or record["revision"] < 1 or not locales or len(locales) != len(set(locales))
+            or not set(locales) <= set(LANGUAGES)):
+        raise ValueError(f"Invalid editorial evidence scope: {record}")
+    return [(record["page"], record["revision"], locale) for locale in locales]
+
+
 class ReviewEvidence:
     def __init__(self):
         catalog = read_json(PROJECT / "data/game-terms.json")
         self.entities = catalog["entities"]
         self.sources = catalog["provenance"]["sources"]
         self.pages = {r["page"]: key for key, r in self.entities.items() if "page" in r}
-        self.uncertainties = read_json(PROJECT / "data/editorial-uncertainties.json")
+        self.notes = {}
+        self.provisional_notes = {}
+        for record in read_json(PROJECT / "data/editorial-uncertainties.json"):
+            page, revision = record["page"], record["revision"]
+            notes = record["notes"]
+            provisional = set(record.get("provisionalTerms", ()))
+            if not provisional <= notes.keys() or not all(isinstance(text, str) and text.strip() for text in notes.values()):
+                raise ValueError(f"Incomplete contextual note on {page}@{revision}")
+            for key in evidence_keys(record):
+                terms = self.notes.setdefault(key, set())
+                if terms & notes.keys():
+                    raise ValueError(f"Duplicate contextual note on {key}")
+                terms.update(notes)
+                self.provisional_notes.setdefault(key, set()).update(provisional)
         signatures = PROJECT / "data/editorial-signoffs.json"
         self.signoffs = read_json(signatures) if signatures.exists() else {}
         self.decisions = {}
         for decision in read_json(PROJECT / "data/semantic-review.json"):
-            for locale in decision["locales"]:
-                key = decision["page"], decision["revision"], locale
-                self.decisions.setdefault(key, []).append(decision)
+            for key in evidence_keys(decision):
+                entries = self.decisions.setdefault(key, [])
+                if any(normalize(previous["source"]) == normalize(decision["source"]) for previous in entries):
+                    raise ValueError(f"Duplicate semantic decision for {key}: {decision['source']}")
+                entries.append(decision)
         self.pending = {}
         for key, record in self.entities.items():
             for locale in LANGUAGES:
@@ -109,10 +138,10 @@ def audit(edition, source, original, baseline, evidence, differences=None):
         body = edition["markdown"]
     row = dict(id=page, locale=locale, source_revision=source["sourceRevision"], edition_sha256=edition_digest(edition, body))
     signature = evidence.signoffs.get(f"{page}:{locale}")
-    if signature and signature["revision"] == edition["sourceRevision"]:
-        current = signature["sha256"] == row["edition_sha256"]
-        if current == bool(edition.get("automatic")):
-            raise ValueError(f"Inconsistent sign-off and review status: {locale}/{page}")
+    signed = (signature is not None and signature["revision"] == edition["sourceRevision"]
+              and signature["sha256"] == row["edition_sha256"])
+    if signed == bool(edition.get("automatic")):
+        raise ValueError(f"Inconsistent sign-off and review status: {locale}/{page}")
     old = baseline.editions.get((page, locale))
     same_revision = old and old["sourceRevision"] == edition["sourceRevision"]
     meta = [k for k in ("title", "description") if not old or edition[k] != old[k]]
@@ -121,13 +150,20 @@ def audit(edition, source, original, baseline, evidence, differences=None):
         for key in meta:
             differences.append({"field": key, "pt": source.get(key), "before": old.get(key) if old else None,
                                 "after": edition[key]})
-    row["editorial_status"] = "screened" if edition.get("automatic") else "reviewed"
-    decisions = evidence.decisions.get((page, edition["sourceRevision"], locale), [])
+    row["editorial_status"] = "reviewed" if signed else "screened"
+    scope = (page, edition["sourceRevision"], locale)
+    decisions = evidence.decisions.get(scope, [])
+    if decisions:
+        source_fields = {normalize(value) for node in original.iter() for value in field_values(node)}
+        for entry in decisions:
+            if not entry["source"].strip() or normalize(entry["source"]) not in source_fields:
+                raise ValueError(f"Semantic decision has no Portuguese witness on {scope}: {entry['source']}")
     row["decisions"] = ",".join(f"{k}={sum(d['decision'] == k for d in decisions)}" for k in
                                 sorted({d["decision"] for d in decisions}))
     pending = set()
     evidence.check_term(evidence.pages.get(page), locale, pending)
-    pending.update(evidence.uncertainties.get(str(page), {}))
+    row["context_notes"] = ",".join(sorted(evidence.notes.get(scope, ())))
+    pending.update(evidence.provisional_notes.get(scope, ()))
     if "htmlFile" not in edition:
         row.update(source_fields="", changed_text="", changed_tails="", changed_alt="", changed_links="", provisional_terms=",".join(sorted(pending)))
         return row

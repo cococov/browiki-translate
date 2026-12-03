@@ -40,6 +40,14 @@ test("the source import timestamp advances only for newly imported bROWiki conte
     assert.equal(en.sourceRevision, 11);
     assert.equal(en.sourceImportedAt, updatedAt);
     assert.equal(es.sourceImportedAt, undefined);
+
+    const incoming = join(root, "incoming");
+    mkdirSync(join(incoming, "es"), { recursive: true });
+    writeFileSync(join(incoming, "es", "2.json"), JSON.stringify({ ...spanish, title: "Solo español", sourceRevision: 12 }));
+    execFileSync(process.execPath, [importer, incoming]);
+    [en, es] = JSON.parse(readFileSync(translations, "utf8"));
+    assert.equal(es.title, "Solo español");
+    assert.equal(en.sourceRevision, 11);
   } finally {
     rmSync(root, { recursive: true, force: true });
   }

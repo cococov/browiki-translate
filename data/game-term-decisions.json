@@ -62,7 +62,7 @@
     "client-dialogue": {
       "status": "verified",
       "version": "navigation",
-      "location": "LATAM indexed dialogue row in data/i18n/sc. The entity key identifies the row and dialogueFile identifies the versioned archive member."
+      "location": "LATAM indexed dialogue in data/i18n/sc. dialogueFile names the archive member. dialogueKey (or the clan entity key) identifies the translated row; monster entries pair this row with the game code for the linked ID."
     },
     "client-interface": {
       "status": "verified",

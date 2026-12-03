@@ -56,7 +56,7 @@ Para cotejar los nombres de objetos, monstruos y habilidades con el cliente LATA
 
 Las reglas de corrección usan el fragmento portugués de partida. `data/article-language.toml` contiene mecánicas y diálogos, `data/skill-prose.toml` contiene habilidades, `data/equipment-language.toml` contiene misiones y equipo, `data/clan-language.toml` recoge los encargos de clanes y `data/corpus-language.toml` reúne correcciones de prosa y tablas. Las misiones e instancias cotejadas con los diálogos del cliente se encuentran en `data/priority-quest-language.toml` y `data/instance-priority.toml`. `data/catalog-language.toml` vincula los cambios de título y resumen a una revisión concreta. Las decisiones sobre negaciones y repeticiones se pueden consultar en `data/semantic-review.json`.
 
-El glosario `data/game-terms.json` identifica cada entidad por tipo e ID. Para cada idioma guarda el nombre y la fuente. Los campos de alias conservan otras formas documentadas. Las fuentes, sus versiones y las tablas de navegación que el exportador no pudo leer se consignan en `provenance`. En `data/game-term-decisions.json` se mantienen las decisiones editoriales y los enlaces oficiales de Gravity. Los nombres pendientes en un artículo figuran en el registro de ediciones. Las excepciones que requieren leer el contexto completo se explican en `data/editorial-uncertainties.json`.
+El glosario `data/game-terms.json` identifica cada entidad por tipo e ID. Para cada idioma guarda el nombre y la fuente. Los campos de alias conservan otras formas documentadas. Las fuentes, sus versiones y las tablas de navegación que el exportador no pudo leer se consignan en `provenance`. En `data/game-term-decisions.json` se mantienen las decisiones editoriales y los enlaces oficiales de Gravity. Los nombres pendientes en un artículo figuran en el registro de ediciones. Las excepciones que requieren leer el contexto completo se explican en `data/editorial-uncertainties.json`. Cada nota identifica el artículo, la revisión portuguesa y los idiomas a los que se aplica. En el TSV, `context_notes` enumera esas notas y `provisional_terms` enumera los nombres pendientes de confirmación.
 
 Para reconstruir el glosario, genera primero el manifiesto del cliente con el exportador de ROLA Tools descrito arriba. Usa la misma instalación del cliente LATAM para exportar los nombres de navegación. Guarda las tres tablas de objetos `pt.json`, `es.json` y `en.json` en `.cache/client-items` y usa las revisiones portuguesas que corresponden a las ediciones guardadas.
 
@@ -92,7 +92,7 @@ python scripts/audit_editions.py .cache/browiki-source
 
 El registro `data/editorial-review.tsv` tiene una fila por artículo e idioma. Coteja los elementos, enlaces y texto alternativo contra la revisión portuguesa, y cuenta los campos modificados desde el commit indicado en la primera línea. Para reproducir la comparación, ese commit debe estar disponible en Git. El estado `screened` indica que la edición pasó las comprobaciones automáticas. El estado `reviewed` corresponde a una lectura completa de la edición. Tras comprobar título, resumen, párrafos, tablas, diálogos, pies y textos alternativos frente al original, `python scripts/sign_editions.py --record 95:es` permite registrar la edición concreta. Su firma cubre también el idioma y la revisión. Solo una coincidencia exacta permite reutilizar la firma. Para ver el portugués junto al texto anterior y al corregido, usa `python scripts/audit_editions.py .cache/browiki-source --diff 180:en`.
 
-Para reconstruir todas las ediciones desde los cuerpos anteriores a la revisión en un directorio temporal y cotejar sus firmas, ejecuta `python scripts/check-regeneration.py .cache/browiki-source --client-manifest .cache/client-terms/manifest.json`.
+La reconstrucción parte de un commit que ya contiene las traducciones de las mismas revisiones portuguesas. Cuando incorpores una revisión nueva, guarda sus traducciones en Git antes de aplicar las correcciones editoriales. Usa ese commit con `--baseline` en el auditor y en la reconstrucción. Para reconstruir todas las ediciones desde los cuerpos anteriores a la revisión en un directorio temporal y cotejar sus firmas, ejecuta `python scripts/check-regeneration.py .cache/browiki-source --client-manifest .cache/client-terms/manifest.json`.
 
 ### Fichas y revisiones del original
 
@@ -106,7 +106,7 @@ Ejecuta `pnpm content:revisions` para actualizar las fechas de las revisiones pu
 
 ### Ediciones revisadas
 
-Para importar una edición revisada, usa un JSON con una entrada por par ID e idioma y ejecuta `pnpm content:import /ruta/ediciones.json`.
+Para importar una edición revisada, usa un JSON con una entrada por par ID e idioma y ejecuta `pnpm content:import /ruta/ediciones.json`. Registra la firma del contenido importado antes de publicar. Para el ejemplo siguiente, el comando es `python scripts/sign_editions.py --record 89:es`. La auditoría y las pruebas comprueban que esa firma corresponde al contenido y a la revisión publicados.
 
 ```json
 [

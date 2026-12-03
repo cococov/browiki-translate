@@ -121,6 +121,15 @@ def preceding_count(anchor):
     return None
 
 
+def clan_count_separator(page, node):
+    # The clan lists put a plural quantity before the link. Keep an uninflected
+    # client label readable, including mass nouns such as Sticky Mucus.
+    if page not in {9901, 9902, 9903, 9904} or node.tag != "a":
+        return ""
+    item = item_id(node.get("href", ""))
+    return "× " if item and item not in COUNTED_FORMS and (preceding_count(node) or 0) > 1 else ""
+
+
 def localized_item_label(node, source, current, locale, client=None, glossary=None):
     """Return the replacement only when the source identifies an item or modifier."""
     anchor = node

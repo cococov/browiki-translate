@@ -10,7 +10,7 @@ from lxml import html
 from prose_grammar import player_instruction, repair_agreement
 from corpus_language import structured_term
 from game_terms import Glossary
-from item_label import COUNTED_FORMS, item_id, localized_item_label, preceding_count
+from item_label import clan_count_separator, localized_item_label
 from semantic_terms import BONUS, ClientNames, coordinate, experience, localized_fragment, reward_amount
 from audit_translations import protected_attrs
 from review_latam_names import edition_fields, read
@@ -201,16 +201,8 @@ def main():
                     anchor = old.getnext() if attr == "tail" else next(iter(old), None)
                     if anchor is not None and anchor.get("href") in {"/wiki/114", "/wiki/1831", "/wiki/3073", "/wiki/3074"}:
                         target = reward_amount(src, locale) or target
-                # In the clan delivery lists, quantities precede separate links. Keep an
-                # uninflected client name readable even for mass nouns such as Sticky Mucus.
-                if (page in {9901, 9902, 9903, 9904} and attr == "text" and old.tag == "a"
-                        and (item := item_id(old.get("href", ""))) and item not in COUNTED_FORMS
-                        and (preceding_count(old) or 0) > 1):
-                    target = preserve_space(src, "× " + target.strip().removeprefix("× "))
-                if page == 2341 and attr == "text" and old.tag == "td" and old.getprevious() is None:
-                    clue = old.getnext()
-                    if clue is not None and (answer := phrases["rune_answers"].get(normalize(clue.text_content()))):
-                        target = preserve_space(src, answer)
+                if attr == "text" and (separator := clan_count_separator(page, old)):
+                    target = preserve_space(src, separator + target.strip().removeprefix(separator))
                 container = old.getparent() if attr == "tail" else old
                 if container is not None and attr != "alt":
                     code = container if container.tag == "code" else next(container.iterancestors("code"), None)

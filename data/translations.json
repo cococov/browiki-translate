@@ -309,8 +309,7 @@
     "sourceRevision": 51945,
     "title": "MVP",
     "description": "How to recognize MVP monsters, who receives the MVP reward, and how its bonus EXP and item drops work.",
-    "automatic": true,
-    "htmlFile": "en/81-98caa02021afe6958ef2.html"
+    "htmlFile": "en/81-4d8e6c30cf44279a60b5.html"
   },
   {
     "id": 81,
@@ -318,7 +317,6 @@
     "sourceRevision": 51945,
     "title": "MVP",
     "description": "Cómo reconocer a los monstruos MVP, quién recibe la recompensa y cómo se reparten los objetos y la EXP adicional.",
-    "automatic": true,
     "htmlFile": "es/81-7153e00920d193c0ae56.html"
   },
   {
@@ -3899,7 +3897,6 @@
     "sourceRevision": 46406,
     "title": "Abundance",
     "description": "For 15 minutes, you recover 60 SP every 10 seconds. This continues even when you carry too much weight for normal SP recovery.",
-    "automatic": true,
     "htmlFile": "en/304-ca4967fceae82b3014eb.html"
   },
   {
@@ -3908,7 +3905,6 @@
     "sourceRevision": 46406,
     "title": "Abundancia",
     "description": "Durante 15 minutos, recuperas 60 SP cada 10 segundos. El efecto continúa aunque lleves demasiado peso para recuperar SP de forma natural.",
-    "automatic": true,
     "htmlFile": "es/304-ed4f31a269d09c2ba956.html"
   },
   {
@@ -5281,7 +5277,6 @@
     "sourceRevision": 46614,
     "title": "Haggle",
     "description": "Intimidate NPCs who run shops to buy items at a discount. The LATAM client excludes barter shops.",
-    "automatic": true,
     "htmlFile": "en/385-90380e988e8bd7195c0f.html"
   },
   {
@@ -5290,7 +5285,6 @@
     "sourceRevision": 46614,
     "title": "Extorsionar",
     "description": "Intimida a los NPCs que atienden las tiendas para comprar objetos con descuento. El cliente LATAM excluye los comercios de trueque.",
-    "automatic": true,
     "htmlFile": "es/385-e746dedba7a033f6644d.html"
   },
   {
@@ -5315,7 +5309,6 @@
     "sourceRevision": 46615,
     "title": "Scribble",
     "description": "Write a message of up to 20 characters on the ground.",
-    "automatic": true,
     "htmlFile": "en/387-0269c356f1fa70708f96.html"
   },
   {
@@ -5324,7 +5317,6 @@
     "sourceRevision": 46615,
     "title": "Grafiti",
     "description": "Escribe en el suelo un mensaje de hasta 20 caracteres.",
-    "automatic": true,
     "htmlFile": "es/387-5675d9c82bfd9774c48e.html"
   },
   {
@@ -5601,7 +5593,6 @@
     "sourceRevision": 46630,
     "title": "Preserve",
     "description": "For 10 minutes, you stop copying new skills through Intimidate. You keep the last skill you copied.",
-    "automatic": true,
     "htmlFile": "en/403-467255c1792009c29d28.html"
   },
   {
@@ -5610,7 +5601,6 @@
     "sourceRevision": 46630,
     "title": "Preservar",
     "description": "Durante 10 minutos, dejas de copiar habilidades nuevas con Plagio. Así conservas la última habilidad que copiaste.",
-    "automatic": true,
     "htmlFile": "es/403-ab80ea4b3c2ca1c201ab.html"
   },
   {
@@ -8597,7 +8587,6 @@
     "sourceRevision": 46798,
     "title": "Divest FAW",
     "description": "Consumes 1 Wrench to dismantle one FAW Silver Sniper or FAW Magic Decoy. You can dismantle your own unit or try to dismantle another player's unit.",
-    "automatic": true,
     "htmlFile": "en/580-40d6e050771f973c62e1.html"
   },
   {
@@ -8606,7 +8595,6 @@
     "sourceRevision": 46798,
     "title": "Descartar Francotirador",
     "description": "Consume 1 Llave inglesa para desmantelar un Francotirador Plateado o un Francotirador Mágico. Puedes desmantelar tu propia unidad o intentar desmantelar la de otro jugador.",
-    "automatic": true,
     "htmlFile": "es/580-135fb8abb7c48d3777f7.html"
   },
   {
@@ -8669,8 +8657,7 @@
     "sourceRevision": 46802,
     "title": "Infrared Scan",
     "description": "Requires a Madogear. Scans a 15×15 area around you to reveal enemies using Hiding.",
-    "automatic": true,
-    "htmlFile": "en/584-071e616c0d802826da5b.html"
+    "htmlFile": "en/584-44126d08489152d54808.html"
   },
   {
     "id": 584,
@@ -8678,8 +8665,7 @@
     "sourceRevision": 46802,
     "title": "Exploración Infrarroja",
     "description": "Necesitas pilotar un meca mágico. Explora un área de 15×15 celdas a tu alrededor para revelar a los enemigos que usan Ocultarse.",
-    "automatic": true,
-    "htmlFile": "es/584-2a0b547afef17ae36c04.html"
+    "htmlFile": "es/584-ac791c6e8f49afca6653.html"
   },
   {
     "id": 585,
@@ -9855,7 +9841,6 @@
     "sourceRevision": 46860,
     "title": "Spiritual Thrift",
     "description": "Reduces the amount of SP you spend on skills.",
-    "automatic": true,
     "htmlFile": "en/651-992a0bc341d61e9bb77e.html"
   },
   {
@@ -9864,7 +9849,6 @@
     "sourceRevision": 46860,
     "title": "Ahorro Espiritual",
     "description": "Reduce la cantidad de SP que gastas al usar habilidades.",
-    "automatic": true,
     "htmlFile": "es/651-5fb788b1bb6ac3b6879a.html"
   },
   {
@@ -10610,9 +10594,8 @@
     "locale": "en",
     "sourceRevision": 47096,
     "title": "Power Absorb",
-    "description": "Absorbs spiritual energy. Absorbs all Spirit Spheres from characters in the 5×5 area around you, including your own. Each sphere restores 1% of your SP as its caster.",
-    "automatic": true,
-    "htmlFile": "en/693-fdb7052516cd3f0aaa8f.html"
+    "description": "Absorbs spiritual energy. Absorbs all Spirit Spheres from characters in the 5×5 area around you, including your own. The caster recovers 1% SP per sphere absorbed.",
+    "htmlFile": "en/693-921ca07be4280e71f78a.html"
   },
   {
     "id": 693,
@@ -10620,8 +10603,7 @@
     "sourceRevision": 47096,
     "title": "Absorción de Poder",
     "description": "Absorbe energía espiritual. Absorbe todas las esferas espirituales de los personajes en un área de 5×5 celdas a tu alrededor, incluidas las tuyas.",
-    "automatic": true,
-    "htmlFile": "es/693-665b59199256bf558a6a.html"
+    "htmlFile": "es/693-0766b3fe5359d96c40c3.html"
   },
   {
     "id": 694,
@@ -11901,7 +11883,6 @@
     "sourceRevision": 50415,
     "title": "Increase Accuracy",
     "description": "Spend 4 coins to gain Hit +20, AGI +4 and DEX +4 for 1 minute.",
-    "automatic": true,
     "htmlFile": "en/769-d83e7ff2064ad507ce0f.html"
   },
   {
@@ -11910,7 +11891,6 @@
     "sourceRevision": 50415,
     "title": "Aumentar Precisión",
     "description": "Gastas 4 monedas para obtener Precisión +20, AGI +4 y DES +4 durante 1 minuto.",
-    "automatic": true,
     "htmlFile": "es/769-4ce996f5b19ab22a7b45.html"
   },
   {
@@ -13066,9 +13046,8 @@
     "locale": "en",
     "sourceRevision": 46385,
     "title": "Berserk",
-    "description": "Toggleable Provoke triggers its level 10 effect on you when your HP falls below 25% of its maximum.",
-    "automatic": true,
-    "htmlFile": "en/851-13870bf18d4a8ee74074.html"
+    "description": "Conditional Provoke triggers its level 10 effect on you when your HP falls below 25% of its maximum.",
+    "htmlFile": "en/851-4e99f2b2da334707a99f.html"
   },
   {
     "id": 851,
@@ -13076,7 +13055,6 @@
     "sourceRevision": 46385,
     "title": "Instinto de Supervivencia",
     "description": "Activa Provocar de nivel 10 sobre ti cuando tus HP caen por debajo del 25% de tus HP máximos.",
-    "automatic": true,
     "htmlFile": "es/851-ab54379258bb520480c9.html"
   },
   {
@@ -13209,7 +13187,6 @@
     "sourceRevision": 39334,
     "title": "Sand Attack",
     "description": "Kicks sand into the target's face.",
-    "automatic": true,
     "htmlFile": "en/859-4a4fe3c221a557ff3dc7.html"
   },
   {
@@ -13218,7 +13195,6 @@
     "sourceRevision": 39334,
     "title": "Ataque de Arena",
     "description": "Lanza arena con el pie a la cara del objetivo.",
-    "automatic": true,
     "htmlFile": "es/859-77a3b2d0f463418bed63.html"
   },
   {
@@ -13317,7 +13293,6 @@
     "sourceRevision": 39336,
     "title": "Find Stone",
     "description": "Picks up 1 Stone from the ground.",
-    "automatic": true,
     "htmlFile": "en/865-c66958c4a0800f867f10.html"
   },
   {
@@ -13326,7 +13301,6 @@
     "sourceRevision": 39336,
     "title": "Encontrar Piedra",
     "description": "Recoge 1 Piedra del suelo.",
-    "automatic": true,
     "htmlFile": "es/865-d4357901311f743e0786.html"
   },
   {
@@ -13648,18 +13622,16 @@
     "locale": "en",
     "sourceRevision": 50165,
     "title": "Item Appraisal",
-    "description": "Identifies an unidentified item without using a Magnifier. Items dropped by monsters must be identified before you can equip them.",
-    "automatic": true,
-    "htmlFile": "en/884-ec6917d9c8ff5ba2db58.html"
+    "description": "Identifies an unknown item without using a Magnifier. Items dropped by monsters must be identified before you can equip them.",
+    "htmlFile": "en/884-838350fe8d65bbf1e39c.html"
   },
   {
     "id": 884,
     "locale": "es",
     "sourceRevision": 50165,
     "title": "Identificar Objeto",
-    "description": "Identifica un objeto sin identificar sin gastar una Lupa. Los objetos que dejan caer los monstruos deben identificarse antes de que puedas equiparlos.",
-    "automatic": true,
-    "htmlFile": "es/884-4d4fe1d55260ad1f50fb.html"
+    "description": "Revela la identidad de un objeto sin gastar una Lupa. Los objetos que dejan caer los monstruos deben identificarse antes de que puedas equiparlos.",
+    "htmlFile": "es/884-d36bac79756f670f7700.html"
   },
   {
     "id": 885,
@@ -13685,7 +13657,6 @@
     "sourceRevision": 49972,
     "title": "Change Cart",
     "description": "Changes your pushcart's appearance. Your Base Level determines which designs are available.",
-    "automatic": true,
     "htmlFile": "en/886-34ffe4ac4e44ee771f80.html"
   },
   {
@@ -13694,7 +13665,6 @@
     "sourceRevision": 49972,
     "title": "Modificación de Carreta",
     "description": "Cambia el aspecto de tu carreta. Tu nivel base determina qué diseños puedes elegir.",
-    "automatic": true,
     "htmlFile": "es/886-0497f2cee7a2d853de54.html"
   },
   {
@@ -13882,9 +13852,8 @@
     "locale": "en",
     "sourceRevision": 46465,
     "title": "Ruwach",
-    "description": "Summons a divine flame for 10 seconds. Reveals enemies that are hidden in a 5×5 area around you.",
-    "automatic": true,
-    "htmlFile": "en/897-0cf393c79815f9427ba2.html"
+    "description": "Summons a divine flame for 10 seconds. Reveals enemies that are hidden in a 5×5 area around you. Revealed enemies take Holy magic damage equal to 145% of your MATK.",
+    "htmlFile": "en/897-d0a41c5d0bab5a2d16bf.html"
   },
   {
     "id": 897,
@@ -13892,7 +13861,6 @@
     "sourceRevision": 46465,
     "title": "Revelación",
     "description": "Invoca una llama divina durante 10 segundos. Revela a los enemigos ocultos en un área de 5×5 celdas a tu alrededor.",
-    "automatic": true,
     "htmlFile": "es/897-dd5ff623f5762681d7ad.html"
   },
   {
@@ -14907,7 +14875,6 @@
     "sourceRevision": 33233,
     "title": "To El Dicastes",
     "description": "Teleports the user to El Dicastes, the capital of the Sapha.",
-    "automatic": true,
     "htmlFile": "en/964-d04778ed4be72e436122.html"
   },
   {
@@ -14916,7 +14883,6 @@
     "sourceRevision": 33233,
     "title": "A El Dicastes",
     "description": "Teletransporta al usuario a El Dicastes, la capital de los sapha.",
-    "automatic": true,
     "htmlFile": "es/964-703b3fddc653e2619d67.html"
   },
   {
@@ -14958,32 +14924,32 @@
     "locale": "en",
     "sourceRevision": 33237,
     "title": "Slapping Herb",
-    "description": "A pungent, stimulating herb that removes Stun, Fear, Confusion and Hallucination.",
-    "htmlFile": "en/967-73ecfdb4663f39f232aa.html"
+    "description": "The LATAM tooltip calls this pungent herb Sadagui. It cures the selected target of Stun, Fear, Confusion and Hallucination.",
+    "htmlFile": "en/967-024825d60804106fb6bb.html"
   },
   {
     "id": 967,
     "locale": "es",
     "sourceRevision": 33237,
     "title": "Hierba Intensa",
-    "description": "Una hierba estimulante de olor intenso que elimina Aturdimiento, Miedo, Confusión y Alucinación.",
-    "htmlFile": "es/967-45c709183c48bd76f00c.html"
+    "description": "La descripción del cliente LATAM llama Sadagui a esta hierba de olor intenso. Cura al objetivo seleccionado de Aturdimiento, Miedo, Confusión y Alucinación.",
+    "htmlFile": "es/967-45d4fab03aaba19be00e.html"
   },
   {
     "id": 968,
     "locale": "en",
     "sourceRevision": 33238,
     "title": "Snow Flip",
-    "description": "An ice-cold flower petal that removes Burning, Bleeding, Sleep and Deep Sleep.",
-    "htmlFile": "en/968-b8a89cab872ef219ae88.html"
+    "description": "This ice-cold petal cures four conditions on the selected target: Burning, Bleeding, Sleep and Deep Sleep.",
+    "htmlFile": "en/968-ae1eaa6fbbe3303951cf.html"
   },
   {
     "id": 968,
     "locale": "es",
     "sourceRevision": 33238,
     "title": "Giro Nevado",
-    "description": "Un pétalo helado que elimina Ignición, Sangrado, Sueño y Sueño profundo.",
-    "htmlFile": "es/968-f819f62040f48880ec6a.html"
+    "description": "Este pétalo helado cura al objetivo seleccionado de Ignición, Sangrado, Sueño y Sueño profundo.",
+    "htmlFile": "es/968-5a6c221c3500428b4190.html"
   },
   {
     "id": 969,
@@ -15009,7 +14975,6 @@
     "sourceRevision": 41035,
     "title": "Marry Xmas",
     "description": "Plays a Christmas song that all characters in the 31×31 area around you can hear.",
-    "automatic": true,
     "htmlFile": "en/970-a4736a838d9cb99572c0.html"
   },
   {
@@ -15018,7 +14983,6 @@
     "sourceRevision": 41035,
     "title": "Feliz Navidad",
     "description": "Toca un villancico que pueden oír todos los personajes en un área de 31×31 celdas a tu alrededor.",
-    "automatic": true,
     "htmlFile": "es/970-40c470db0f5de3675005.html"
   },
   {
@@ -15026,16 +14990,16 @@
     "locale": "en",
     "sourceRevision": 33235,
     "title": "Peony Mommy",
-    "description": "An unusually warm flower petal that removes Freezing, Crystallization and Hypothermia.",
-    "htmlFile": "en/971-ee5096d76a79be9f5199.html"
+    "description": "This unusually warm petal cures three conditions on the selected target. The English tooltip calls them Frost, Frozen and Freezing. In bROWiki they are Freezing,…",
+    "htmlFile": "en/971-978a7565baed9aa87157.html"
   },
   {
     "id": 971,
     "locale": "es",
     "sourceRevision": 33235,
     "title": "Madre Peonía",
-    "description": "Un pétalo de flor extrañamente cálido que elimina Congelación, Cristalización y Hipotermia.",
-    "htmlFile": "es/971-9c60bb0100efb15e740d.html"
+    "description": "Este pétalo cálido cura tres estados del objetivo seleccionado. La descripción del cliente lo llama Peonía Materna y enumera Escarcha, Congelado y Congelación. En bROWiki los…",
+    "htmlFile": "es/971-45a7d7eddb046ab786b9.html"
   },
   {
     "id": 972,
@@ -20965,7 +20929,6 @@
     "sourceRevision": 47509,
     "title": "Geffen Magic Tournament",
     "description": "Travel to Geffen’s past and enter its solo magic tournament. You need base level 90 to compete.",
-    "automatic": true,
     "htmlFile": "en/6358-da54291422c10d8998cf.html"
   },
   {
@@ -20974,7 +20937,6 @@
     "sourceRevision": 47509,
     "title": "Torneo de Magia de Geffen",
     "description": "Viaja al pasado de Geffen y participa en su torneo individual de magia. Necesitas nivel base 90 para competir.",
-    "automatic": true,
     "htmlFile": "es/6358-fc98a59b4eabefb61322.html"
   },
   {
@@ -22309,7 +22271,7 @@
     "sourceRevision": 51770,
     "title": "Random Options",
     "description": "See which weapons and equipment can receive random options and which bonuses each can roll.",
-    "htmlFile": "en/6987-c8d9c733590b96f23525.html"
+    "htmlFile": "en/6987-e1c8f6f6fccbed58b9d6.html"
   },
   {
     "id": 6987,
@@ -22317,7 +22279,7 @@
     "sourceRevision": 51770,
     "title": "Bonificaciones aleatorias",
     "description": "Consulta qué armas y piezas de equipo admiten bonificaciones aleatorias y qué efectos pueden recibir.",
-    "htmlFile": "es/6987-3a02304a099a9ea4cb95.html"
+    "htmlFile": "es/6987-8cf8cdb7ce2073a130bd.html"
   },
   {
     "id": 6997,
@@ -23769,7 +23731,6 @@
     "sourceRevision": 40631,
     "title": "Airplane Invasion",
     "description": "Help Iris and Fenrir repel an attack on the airship and confront Captain Ferlock.",
-    "automatic": true,
     "htmlFile": "en/8108-7f8c3e3f5c6efacfe3d4.html"
   },
   {
@@ -23778,7 +23739,6 @@
     "sourceRevision": 40631,
     "title": "Invasión al Aeroplano",
     "description": "Ayuda a Iris y a Fenrir a repeler el ataque al aeroplano y enfréntate al capitán Ferlock.",
-    "automatic": true,
     "htmlFile": "es/8108-184a8862012f5fb42a8b.html"
   },
   {
@@ -27078,7 +27038,7 @@
     "title": "Battle Pass",
     "description": "Open the News tab in RODEX to claim the invitation and begin the Battle Pass missions.",
     "automatic": true,
-    "htmlFile": "en/10005-d3249069b389a93509e6.html"
+    "htmlFile": "en/10005-0bda582ce2b9a2abdd10.html"
   },
   {
     "id": 10005,
@@ -27087,7 +27047,7 @@
     "title": "Pase de batalla",
     "description": "Abre la pestaña de noticias de RODEX para recibir la invitación y empezar las misiones del Pase de Batalla.",
     "automatic": true,
-    "htmlFile": "es/10005-4265548bd431e4423593.html"
+    "htmlFile": "es/10005-fe6da823fb8bce9b5e1e.html"
   },
   {
     "id": 10008,
@@ -34158,7 +34118,7 @@
     "title": "Battle Pass 2",
     "description": "Claim the invitation from the News tab in RODEX to begin the second Battle Pass season.",
     "automatic": true,
-    "htmlFile": "en/12007-ee76afe5bc95a155d67a.html"
+    "htmlFile": "en/12007-60179c07e7c3a1dc7a6d.html"
   },
   {
     "id": 12007,
@@ -34167,6 +34127,6 @@
     "title": "Pase de batalla 2",
     "description": "Recoge la invitación en la pestaña de noticias de RODEX para empezar la segunda temporada del Pase de Batalla.",
     "automatic": true,
-    "htmlFile": "es/12007-af28ac212d1b6e7da1c8.html"
+    "htmlFile": "es/12007-0670d804c511de755e41.html"
   }
 ]

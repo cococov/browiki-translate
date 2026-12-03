@@ -1,131 +1,455 @@
-{
-  "110": {
-    "item:4766": "The ATQ +1% source link goes to ATK +2% (4766). The client description confirms +2% physical damage against Normal and Boss enemies. Preserve the source's +1% until the correct enchantment variant is identified.",
-    "item:4767": "The ATQ +2% source link goes to ATK +3% (4767). The client description confirms +3% physical damage against Normal and Boss enemies. Keep the source's +2% for these particular rows.",
-    "item:4869": "The +2% entry is in a Max HP row. Its target is ASPD 1 (4869), whose client description grants +4% attack speed. Keep the Max HP percentage shown in the original row.",
-    "item:4761": "Two DEF +6 cells point to MATK +2 (4761). The client describes +2% magic damage, not DEF. Preserve the original DEF value until its target is established."
+[
+  {
+    "page": 108,
+    "revision": 51759,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "item:48433": "The linked text is 4 in the upgrade step 3 → 4 for P. Crítico. Revision 51759 supplies no item name. Neither LATAM item table includes this ID; retain the numeric label."
+    },
+    "provisionalTerms": [
+      "item:48433"
+    ]
   },
-  "128": {
-    "item:4900": "Portuguese labels and the English item description specify Max HP +5%. The Spanish client name and tooltip use HSP +5%. Where the complete source label supplies the stat, retain the Spanish item name and specify HP máx. +5%."
+  {
+    "page": 110,
+    "revision": 51783,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "item:4766": "The ATQ +1% source link goes to ATK +2% (4766). The client description confirms +2% physical damage against Normal and Boss enemies. Preserve the source's +1% until the correct enchantment variant is identified.",
+      "item:4767": "The ATQ +2% source link goes to ATK +3% (4767). The client description confirms +3% physical damage against Normal and Boss enemies. Keep the source's +2% for these particular rows.",
+      "item:4869": "The +2% entry is in a Max HP row. Its target is ASPD 1 (4869), whose client description grants +4% attack speed. Keep the Max HP percentage shown in the original row.",
+      "item:4761": "Two DEF +6 cells point to MATK +2 (4761). The client describes +2% magic damage, not DEF. Preserve the original DEF value until its target is established."
+    }
   },
-  "6987": {
-    "item:6417": "The link labelled MiauMiau targets the Silvervine Fruit ID. Preserve the source quantity and label until the intended currency is confirmed.",
-    "npc:combiner-merchant": "The bROWiki revision names Vendedor de Combinadores inside the Shopping without an NPC ID or coordinates. Its name could not be matched to the LATAM Navi_Npc tables. The English and Spanish labels translate the Portuguese description provisionally."
+  {
+    "page": 128,
+    "revision": 50041,
+    "locales": [
+      "es"
+    ],
+    "notes": {
+      "item:4900": "Portuguese labels and the English item description specify Max HP +5%. The Spanish client name and tooltip use HSP +5%. Where the complete source label supplies the stat, retain the Spanish item name and specify HP máx. +5%."
+    }
   },
-  "11048": {
-    "monster:Giearth": "Portuguese appearance label in revision 49980; the LATAM monster table did not establish a unique EN/ES mapping.",
-    "monster:Goblin": "Portuguese appearance label in revision 49980; the LATAM monster table did not establish a unique EN/ES mapping.",
-    "monster:Mão de Ferro": "Portuguese appearance label in revision 49980; the LATAM monster table did not establish a unique EN/ES mapping.",
-    "monster:Estrela-do-Mar": "Portuguese appearance label in revision 49980; the LATAM monster table did not establish a unique EN/ES mapping.",
-    "monster:Ísis": "Portuguese appearance label in revision 49980; the LATAM monster table did not establish a unique EN/ES mapping.",
-    "monster:Bebê Ísis": "Portuguese appearance label in revision 49980; the LATAM monster table did not establish a unique EN/ES mapping.",
-    "monster:Golem": "Portuguese appearance label in revision 49980; the LATAM monster table did not establish a unique EN/ES mapping.",
-    "monster:Jakk Jakk Natalino": "Portuguese appearance label in revision 49980; the LATAM monster table did not establish a unique EN/ES mapping.",
-    "monster:Canhão de Fótons": "Portuguese appearance label in revision 49980; the LATAM monster table did not establish a unique EN/ES mapping.",
-    "monster:Atirador Wootan": "Portuguese appearance label in revision 49980; the LATAM monster table did not establish a unique EN/ES mapping.",
-    "monster:Nove-Caudas": "Portuguese appearance label in revision 49980; the LATAM monster table did not establish a unique EN/ES mapping."
+  {
+    "page": 153,
+    "revision": 42587,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "item:47960": "The linked text is +200 in an HP enchantment range (+100, +200, +300). Revision 42587 supplies no item name. Neither LATAM item table includes this ID; retain the numeric label."
+    },
+    "provisionalTerms": [
+      "item:47960"
+    ]
   },
-  "4420": {
-    "skill:2544": "bROWiki oldid=40858 gives MC_CARTDECORATE (2455) in the skill header. LATAM SkillInfoList maps the exact Portuguese page title to MC_CARTDECORATE (2544). The localized header uses that identity."
+  {
+    "page": 730,
+    "revision": 47204,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:unspecified": "The source header in bROWiki oldid=47204 uses Solar, Lunar, and Stellar Miracle and gives no game ID. The header and translation describe a passive effect; no numeric LATAM skill identity was inferred."
+    },
+    "provisionalTerms": [
+      "skill:unspecified"
+    ]
   },
-  "9374": {
-    "skill:3045": "bROWiki oldid=34179 gives ALL_LIGHTHALZEN_RECALL (3044) in the skill header. LATAM SkillInfoList maps the exact Portuguese page title to ALL_LIGHTHALZEN_RECALL (3045). The localized header uses that identity."
+  {
+    "page": 856,
+    "revision": 46384,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:145": "Revision 46384, Fatal Blow. The bROWiki table and Portuguese LATAM skill description start the Stun chance at Bash level 6. The English and Spanish LATAM descriptions both specify level 5. The exact server threshold has not been established."
+    }
   },
-  "10552": {
-    "skill:5363": "bROWiki oldid=46211 gives TR_NIPELHEIM_REQUIEM (5359) in the skill header. LATAM SkillInfoList maps the exact Portuguese page title to TR_NIPELHEIM_REQUIEM (5363). The localized header uses that identity."
+  {
+    "page": 901,
+    "revision": 47167,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:420": "Revision 47167 includes magic and area spells among attacks that can be blocked. All three LATAM tooltips describe ranged physical attacks first. English and Spanish only mention other attack types during Sprint status and PT explicitly adds melee attacks during Cólera. The article attributes magic to bROWiki."
+    }
   },
-  "10553": {
-    "skill:5364": "bROWiki oldid=46215 gives TR_JAWAII_SERENADE (5362) in the skill header. LATAM SkillInfoList maps the exact Portuguese page title to TR_PRON_MARCH (5364). The localized header uses that identity."
+  {
+    "page": 906,
+    "revision": 50401,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:411": "Revision 50401 says above level 7. All three LATAM tooltips explicitly grant the unarmed Sprint status starting at level 7. The fixed and variable cast-time columns add to the client totals at every level."
+    }
   },
-  "10562": {
-    "skill:5373": "bROWiki oldid=52036 gives EM_TERRA_DRIVE (5369) in the skill header. LATAM SkillInfoList maps the exact Portuguese page title to EM_TERRA_DRIVE (5373). The localized header uses that identity."
+  {
+    "page": 907,
+    "revision": 51603,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:493": "Revision 51603 specifies HP/SP +300% for ranked Taekwons at Base Level 90. English and Spanish client tooltips say maximum HP and SP are tripled, and the Portuguese tooltip confirms the top-ten eligibility without giving the multiplier. Both numerical descriptions are attributed."
+    }
   },
-  "11219": {
-    "skill:5407": "bROWiki oldid=51633 gives NW_SPIRAL_SHOOTING (i5407) in the skill header. LATAM SkillInfoList maps the exact Portuguese page title to NW_SPIRAL_SHOOTING (5407). The localized header uses that identity."
+  {
+    "page": 911,
+    "revision": 47179,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:418": "Revision 47179 and the Portuguese client tooltip specify a 15% activation chance. The English and Spanish client tooltips specify 20%. Server behavior is unverified."
+    }
   },
-  "11075": {
-    "class:source-description": "bROWiki oldid=48611 marks this class as future content and reuses the Ninja introduction from page 1791 (oldid=42021). The copied skill list and mechanics are not evidence about Druidas."
+  {
+    "page": 914,
+    "revision": 50441,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:423": "Revision 50441 says /doridori doubles SP recovery. English and Spanish client tooltips specify 3 additional SP, while the Portuguese tooltip gives no exact amount. The level table decreases from 10% to 1%; PT describes a chance to keep the scroll, whereas the English and Spanish tooltips describe a chance to use it. Which event the percentages measure remains unverified."
+    }
   },
-  "11076": {
-    "class:source-description": "bROWiki oldid=48621 marks this class as future content and reuses the Rebellion introduction from page 6804 (oldid=50014). The copied skill list and mechanics are not evidence about Karnos."
+  {
+    "page": 915,
+    "revision": 50431,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:422": "Revision 50431 says /doridori doubles HP recovery. English and Spanish client tooltips specify 30 additional HP. The Portuguese tooltip says recovery improves without giving a numerical value."
+    }
   },
-  "11077": {
-    "class:source-description": "bROWiki oldid=50602 marks this class as future content and reuses the Maestro introduction from page 10358 (oldid=47853). The copied skill list and mechanics are not evidence about Alitea."
+  {
+    "page": 964,
+    "revision": 33233,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:2534": "Revision 33233, To El Dicastes. The skill table gives 2 seconds of fixed casting; the Portuguese LATAM client description specifies 3 seconds. The server value is unconfirmed. The translated table retains the bROWiki value."
+    }
   },
-  "730": {
-    "skill:unspecified": "The source header in bROWiki oldid=47204 uses Solar, Lunar, and Stellar Miracle and gives no game ID. The header and translation describe a passive effect; no numeric LATAM skill identity was inferred."
+  {
+    "page": 4420,
+    "revision": 40858,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:2544": "bROWiki oldid=40858 gives MC_CARTDECORATE (2455) in the skill header. LATAM SkillInfoList maps the exact Portuguese page title to MC_CARTDECORATE (2544). The localized header uses that identity."
+    }
   },
-  "6677": {
-    "skill:unspecified": "The source header in bROWiki oldid=44059 uses Set Investigate and gives no game ID. The header and translation describe a passive effect; no numeric LATAM skill identity was inferred."
+  {
+    "page": 6358,
+    "revision": 47509,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "monster:2552": "Revision 47509 links the third-round thug to 2914, whose client code E_GEFFEN_MAGE_3_1 identifies the pre-tournament thief. The corrected link points to GEFFEN_MAGE_3_2 (2552). Ordre in Portuguese refers to this thug, whereas the EN/ES participant named Ordre is the fifth-round opponent (2555).",
+      "monster:2563": "The archived LATAM client calls the semifinalist Fei Kanabian in both English and Spanish (dialogue JcyWCA). The regional notice 98 instead uses Fay Kanabion in English and Fei Canabian in Spanish. The glossary retains both regional variants; the guide uses the name the player sees."
+    }
   },
-  "6784": {
-    "skill:unspecified": "The source header in bROWiki oldid=45534 uses Splash Damage and gives no game ID. The header and translation describe a passive effect; no numeric LATAM skill identity was inferred."
+  {
+    "page": 6677,
+    "revision": 44059,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:unspecified": "The source header in bROWiki oldid=44059 uses Set Investigate and gives no game ID. The header and translation describe a passive effect; no numeric LATAM skill identity was inferred."
+    },
+    "provisionalTerms": [
+      "skill:unspecified"
+    ]
   },
-  "9331": {
-    "skill:unspecified": "The source header in bROWiki oldid=38642 uses Clairvoyance and gives no game ID. The header and translation describe a passive effect; no numeric LATAM skill identity was inferred."
+  {
+    "page": 6784,
+    "revision": 45534,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:unspecified": "The source header in bROWiki oldid=45534 uses Splash Damage and gives no game ID. The header and translation describe a passive effect; no numeric LATAM skill identity was inferred."
+    },
+    "provisionalTerms": [
+      "skill:unspecified"
+    ]
   },
-  "9641": {
-    "skill:unspecified": "The source header in bROWiki oldid=36569 uses Magic Immune and gives no game ID. The header and translation describe a passive effect; no numeric LATAM skill identity was inferred."
+  {
+    "page": 6987,
+    "revision": 51770,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "item:6417": "The link labelled MiauMiau targets the Silvervine Fruit ID. Preserve the source quantity and label until the intended currency is confirmed.",
+      "npc:combiner-merchant": "The bROWiki revision names Vendedor de Combinadores inside the Shopping without an NPC ID or coordinates. Its name could not be matched to the LATAM Navi_Npc tables. The English and Spanish labels translate the Portuguese description provisionally."
+    },
+    "provisionalTerms": [
+      "npc:combiner-merchant"
+    ]
   },
-  "11072": {
-    "class:predecessor": "bROWiki oldid=52016 assigns the opposite predecessor to the table in Gravity’s expanded class announcement (https://ro.gnjoyamericas.com/en/news/notice/368). The catalog description omits this disputed relationship."
+  {
+    "page": 8108,
+    "revision": 40631,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "monster:3179": "Revision 40631 calls 3179 and 3186 blue and 3178 and 3185 golden, in both ordinary and Archbishop groups. The client has the same English and Spanish names for both colors; the guide distinguishes them explicitly. The regional community database reverses the Portuguese colors. The entries retain the database spellings separately from the source and client designations."
+    }
   },
-  "11073": {
-    "class:predecessor": "bROWiki oldid=49751 assigns the opposite predecessor to the table in Gravity’s expanded class announcement (https://ro.gnjoyamericas.com/en/news/notice/368). The catalog description omits this disputed relationship."
+  {
+    "page": 9331,
+    "revision": 38642,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:unspecified": "The source header in bROWiki oldid=38642 uses Clairvoyance and gives no game ID. The header and translation describe a passive effect; no numeric LATAM skill identity was inferred."
+    },
+    "provisionalTerms": [
+      "skill:unspecified"
+    ]
   },
-  "856": {
-    "skill:145": "Revision 46384, Fatal Blow. The bROWiki table and Portuguese LATAM skill description start the Stun chance at Bash level 6. The English and Spanish LATAM descriptions both specify level 5. The exact server threshold has not been established."
+  {
+    "page": 9374,
+    "revision": 34179,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:3045": "bROWiki oldid=34179 gives ALL_LIGHTHALZEN_RECALL (3044) in the skill header. LATAM SkillInfoList maps the exact Portuguese page title to ALL_LIGHTHALZEN_RECALL (3045). The localized header uses that identity."
+    }
   },
-  "964": {
-    "skill:2534": "Revision 33233, To El Dicastes. The skill table gives 2 seconds of fixed casting; the Portuguese LATAM client description specifies 3 seconds. The server value is unconfirmed. The translated table retains the bROWiki value."
+  {
+    "page": 9641,
+    "revision": 36569,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:unspecified": "The source header in bROWiki oldid=36569 uses Magic Immune and gives no game ID. The header and translation describe a passive effect; no numeric LATAM skill identity was inferred."
+    },
+    "provisionalTerms": [
+      "skill:unspecified"
+    ]
   },
-  "153": {
-    "item:47960": "The linked text is +200 in an HP enchantment range (+100, +200, +300). Revision 42587 supplies no item name. Neither LATAM item table includes this ID; retain the numeric label."
+  {
+    "page": 9901,
+    "revision": 40388,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:26337": "Revision 40388 points the final two steps to Shaam Rumi (prontera 204 259). LATAM navigation places the named Sword Clan leader Raffam Oranpere at prontera 32 325. The guide shows both locations with attribution.",
+      "npc:26347": "Revision 40388 gives aldeba_in 91 110, while the LATAM navigation coordinates of Groaning Man are aldeba_in 91 116.",
+      "quest:receipt-tier": "Revision 40388 lists 150–199 receipts followed by more than 200. The reward at exactly 200 is unspecified."
+    }
   },
-  "108": {
-    "item:48433": "The linked text is 4 in the upgrade step 3 → 4 for P. Crítico. Revision 51759 supplies no item name. Neither LATAM item table includes this ID; retain the numeric label."
+  {
+    "page": 9902,
+    "revision": 40385,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:26353": "Revision 40385 uses Link’s lhz_in03 258 35 coordinates again for Ordinary Man. Navigation places Ordinary Man at hu_in01 239 43.",
+      "item:7322": "Revision 40385 lists 35 Toxic Gas. LATAM dialogue BCPkCw requests 35 and FSPkCw requests 30. Both lines are in the same official locale table. The published walk-through preserves the 35 of its source.",
+      "quest:receipt-tier": "Revision 40385 leaves exactly 200 receipts outside its listed ranges."
+    }
   },
-  "9901": {
-    "npc:26337": "Revision 40388 points the final two steps to Shaam Rumi (prontera 204 259). LATAM navigation places the named Sword Clan leader Raffam Oranpere at prontera 32 325. The guide shows both locations with attribution.",
-    "npc:26347": "Revision 40388 gives aldeba_in 91 110, while the LATAM navigation coordinates of Groaning Man are aldeba_in 91 116.",
-    "quest:receipt-tier": "Revision 40388 lists 150–199 receipts followed by more than 200. The reward at exactly 200 is unspecified."
+  {
+    "page": 9903,
+    "revision": 41717,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:19910": "Revision 41717 gives prt_in 33 114, the Sword Clan leader’s location. The Arc Wand Clan leader, Devon Aire, is at prt_in 35 114 in LATAM navigation.",
+      "item:1093": "The low-level row in revision 41717 labels ID 1093 as Sticky Mucus. Both the icon and link identify the Empty Potion Bottle, confirmed by client dialogue AiTkCw and CyTkCw requesting one bottle alongside 123 Sticky Mucus.",
+      "quest:receipt-tier": "Revision 41717 leaves exactly 200 receipts outside its listed ranges."
+    }
   },
-  "9902": {
-    "npc:26353": "Revision 40385 uses Link’s lhz_in03 258 35 coordinates again for Ordinary Man. Navigation places Ordinary Man at hu_in01 239 43.",
-    "item:7322": "Revision 40385 lists 35 Toxic Gas. LATAM dialogue BCPkCw requests 35 and FSPkCw requests 30. Both lines are in the same official locale table. The published walk-through preserves the 35 of its source.",
-    "quest:receipt-tier": "Revision 40385 leaves exactly 200 receipts outside its listed ranges."
+  {
+    "page": 9904,
+    "revision": 40386,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "quest:receipt-tier": "Revision 40386 leaves exactly 200 receipts outside its listed ranges."
+    }
   },
-  "9903": {
-    "npc:19910": "Revision 41717 gives prt_in 33 114, the Sword Clan leader’s location. The Arc Wand Clan leader, Devon Aire, is at prt_in 35 114 in LATAM navigation.",
-    "item:1093": "The low-level row in revision 41717 labels ID 1093 as Sticky Mucus. Both the icon and link identify the Empty Potion Bottle, confirmed by client dialogue AiTkCw and CyTkCw requesting one bottle alongside 123 Sticky Mucus.",
-    "quest:receipt-tier": "Revision 41717 leaves exactly 200 receipts outside its listed ranges."
+  {
+    "page": 10552,
+    "revision": 46211,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:5363": "bROWiki oldid=46211 gives TR_NIPELHEIM_REQUIEM (5359) in the skill header. LATAM SkillInfoList maps the exact Portuguese page title to TR_NIPELHEIM_REQUIEM (5363). The localized header uses that identity."
+    }
   },
-  "9904": {
-    "quest:receipt-tier": "Revision 40386 leaves exactly 200 receipts outside its listed ranges."
+  {
+    "page": 10553,
+    "revision": 46215,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:5364": "bROWiki oldid=46215 gives TR_JAWAII_SERENADE (5362) in the skill header. LATAM SkillInfoList maps the exact Portuguese page title to TR_PRON_MARCH (5364). The localized header uses that identity."
+    }
   },
-  "901": {
-    "skill:420": "Revision 47167 includes magic and area spells among attacks that can be blocked. All three LATAM tooltips describe ranged physical attacks first. English and Spanish only mention other attack types during Sprint status and PT explicitly adds melee attacks during Cólera. The article attributes magic to bROWiki."
+  {
+    "page": 10562,
+    "revision": 52036,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:5373": "bROWiki oldid=52036 gives EM_TERRA_DRIVE (5369) in the skill header. LATAM SkillInfoList maps the exact Portuguese page title to EM_TERRA_DRIVE (5373). The localized header uses that identity."
+    }
   },
-  "906": {
-    "skill:411": "Revision 50401 says above level 7. All three LATAM tooltips explicitly grant the unarmed Sprint status starting at level 7. The fixed and variable cast-time columns add to the client totals at every level."
+  {
+    "page": 11048,
+    "revision": 49980,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "monster:Giearth": "Portuguese appearance label in revision 49980; the LATAM monster table did not establish a unique EN/ES mapping.",
+      "monster:Goblin": "Portuguese appearance label in revision 49980; the LATAM monster table did not establish a unique EN/ES mapping.",
+      "monster:Mão de Ferro": "Portuguese appearance label in revision 49980; the LATAM monster table did not establish a unique EN/ES mapping.",
+      "monster:Estrela-do-Mar": "Portuguese appearance label in revision 49980; the LATAM monster table did not establish a unique EN/ES mapping.",
+      "monster:Ísis": "Portuguese appearance label in revision 49980; the LATAM monster table did not establish a unique EN/ES mapping.",
+      "monster:Bebê Ísis": "Portuguese appearance label in revision 49980; the LATAM monster table did not establish a unique EN/ES mapping.",
+      "monster:Golem": "Portuguese appearance label in revision 49980; the LATAM monster table did not establish a unique EN/ES mapping.",
+      "monster:Jakk Jakk Natalino": "Portuguese appearance label in revision 49980; the LATAM monster table did not establish a unique EN/ES mapping.",
+      "monster:Canhão de Fótons": "Portuguese appearance label in revision 49980; the LATAM monster table did not establish a unique EN/ES mapping.",
+      "monster:Atirador Wootan": "Portuguese appearance label in revision 49980; the LATAM monster table did not establish a unique EN/ES mapping.",
+      "monster:Nove-Caudas": "Portuguese appearance label in revision 49980; the LATAM monster table did not establish a unique EN/ES mapping."
+    },
+    "provisionalTerms": [
+      "monster:Giearth",
+      "monster:Goblin",
+      "monster:Mão de Ferro",
+      "monster:Estrela-do-Mar",
+      "monster:Ísis",
+      "monster:Bebê Ísis",
+      "monster:Golem",
+      "monster:Jakk Jakk Natalino",
+      "monster:Canhão de Fótons",
+      "monster:Atirador Wootan",
+      "monster:Nove-Caudas"
+    ]
   },
-  "907": {
-    "skill:493": "Revision 51603 specifies HP/SP +300% for ranked Taekwons at Base Level 90. English and Spanish client tooltips say maximum HP and SP are tripled, and the Portuguese tooltip confirms the top-ten eligibility without giving the multiplier. Both numerical descriptions are attributed."
+  {
+    "page": 11072,
+    "revision": 52016,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "class:predecessor": "bROWiki oldid=52016 assigns the opposite predecessor to the table in Gravity’s expanded class announcement (https://ro.gnjoyamericas.com/en/news/notice/368). The catalog description omits this disputed relationship."
+    }
   },
-  "911": {
-    "skill:418": "Revision 47179 and the Portuguese client tooltip specify a 15% activation chance. The English and Spanish client tooltips specify 20%. Server behavior is unverified."
+  {
+    "page": 11073,
+    "revision": 49751,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "class:predecessor": "bROWiki oldid=49751 assigns the opposite predecessor to the table in Gravity’s expanded class announcement (https://ro.gnjoyamericas.com/en/news/notice/368). The catalog description omits this disputed relationship."
+    }
   },
-  "914": {
-    "skill:423": "Revision 50441 says /doridori doubles SP recovery. English and Spanish client tooltips specify 3 additional SP, while the Portuguese tooltip gives no exact amount. The level table decreases from 10% to 1%; PT describes a chance to keep the scroll, whereas the English and Spanish tooltips describe a chance to use it. Which event the percentages measure remains unverified."
+  {
+    "page": 11075,
+    "revision": 48611,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "class:source-description": "bROWiki oldid=48611 marks this class as future content and reuses the Ninja introduction from page 1791 (oldid=42021). The copied skill list and mechanics are not evidence about Druidas."
+    }
   },
-  "915": {
-    "skill:422": "Revision 50431 says /doridori doubles HP recovery. English and Spanish client tooltips specify 30 additional HP. The Portuguese tooltip says recovery improves without giving a numerical value."
+  {
+    "page": 11076,
+    "revision": 48621,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "class:source-description": "bROWiki oldid=48621 marks this class as future content and reuses the Rebellion introduction from page 6804 (oldid=50014). The copied skill list and mechanics are not evidence about Karnos."
+    }
   },
-  "6358": {
-    "monster:2552": "Revision 47509 links the third-round thug to 2914, whose client code E_GEFFEN_MAGE_3_1 identifies the pre-tournament thief. The corrected link points to GEFFEN_MAGE_3_2 (2552). Ordre in Portuguese refers to this thug, whereas the EN/ES participant named Ordre is the fifth-round opponent (2555).",
-    "monster:2563": "The archived LATAM client calls the semifinalist Fei Kanabian in both English and Spanish (dialogue JcyWCA). The regional notice 98 instead uses Fay Kanabion in English and Fei Canabian in Spanish. The glossary retains both regional variants; the guide uses the name the player sees."
+  {
+    "page": 11077,
+    "revision": 50602,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "class:source-description": "bROWiki oldid=50602 marks this class as future content and reuses the Maestro introduction from page 10358 (oldid=47853). The copied skill list and mechanics are not evidence about Alitea."
+    }
   },
-  "8108": {
-    "monster:3179": "Revision 40631 calls 3179 and 3186 blue and 3178 and 3185 golden, in both ordinary and Archbishop groups. The client has the same English and Spanish names for both colors; the guide distinguishes them explicitly. The regional community database reverses the Portuguese colors. The entries retain the database spellings separately from the source and client designations."
+  {
+    "page": 11219,
+    "revision": 51633,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:5407": "bROWiki oldid=51633 gives NW_SPIRAL_SHOOTING (i5407) in the skill header. LATAM SkillInfoList maps the exact Portuguese page title to NW_SPIRAL_SHOOTING (5407). The localized header uses that identity."
+    }
   }
-}
+]

@@ -699,7 +699,7 @@
 "Não pode ser usada enquanto pilota um M.E.C.H.A." = ["Cannot be used while piloting a Mado Gear.", "No se puede usar mientras se pilota un M.E.C.H.A."]
 
 ["884"]
-"Identifica um item não identificado sem o uso de uma" = ["Identifies an unidentified item without using a", "Identifica un objeto sin identificar sin gastar una"]
+"Identifica um item não identificado sem o uso de uma" = ["Identifies an unknown item without using a", "Revela la identidad de un objeto sin gastar una"]
 "Itens derrubados por" = ["Items dropped by", "Los objetos que dejan caer los"]
 "não podem ser equipados até serem identificados." = ["must be identified before you can equip them.", "deben identificarse antes de que puedas equiparlos."]
 
@@ -753,7 +753,7 @@
 "Possui uma animação diferente se o usuário estiver sob efeito de" = ["The animation changes if the user is under the effect of", "La animación cambia si el usuario está bajo el efecto de"]
 
 ["851"]
-"Ativa" = ["Toggleable", "Activa"]
+"Ativa" = ["Conditional", "Activa"]
 "em nível 10 quando o" = ["triggers its level 10 effect on you when your", "de nivel 10 sobre ti cuando tus"]
 "do personagem for menor que 25%." = ["falls below 25% of its maximum.", "caen por debajo del 25% de tus HP máximos."]
 "O efeito dura até que o" = ["The effect ends when your", "El efecto termina cuando tus"]
@@ -1201,8 +1201,8 @@
 ["584"]
 "Enquanto pilota um M.E.C.H.A." = ["Requires a Madogear.", "Necesitas pilotar un meca mágico."]
 "Rastreia as proximidades para revelar inimigos em" = ["Scans a 15×15 area around you to reveal enemies using", "Explora un área de 15×15 celdas a tu alrededor para revelar a los enemigos que usan"]
-"Oponentes ao redor terão sua" = ["All enemies in range lose", "Todos los enemigos dentro del alcance pierden"]
-"reduzida em 20% por 5 segundos independente se tiverem sido revelados ou não." = ["for 5 seconds, even if they were already visible. bROWiki and the Portuguese tooltip give a 20% reduction. The English and Spanish tooltips give 30%.", "durante 5 segundos, aunque ya fueran visibles. bROWiki y la descripción del cliente en portugués indican una reducción del 20%. En inglés y español, el cliente indica un 30%."]
+"Oponentes ao redor terão sua" = ["All enemies in range have their", "Todos los enemigos dentro del alcance tienen la"]
+"reduzida em 20% por 5 segundos independente se tiverem sido revelados ou não." = ["reduced for 5 seconds, even if they were already visible. bROWiki and the Portuguese tooltip give a 20% reduction. The English and Spanish tooltips give 30%.", "reducida durante 5 segundos, aunque ya fueran visibles. bROWiki y la descripción del cliente en portugués indican una reducción del 20%. En inglés y español, el cliente indica un 30%."]
 "esquiva" = ["Flee", "evasión"]
 
 ["651"]
@@ -1212,8 +1212,8 @@
 
 ["693"]
 "Remove todas as Esferas Espirituais dos personagens ao redor, incluindo as próprias." = ["Absorbs all Spirit Spheres from characters in the 5×5 area around you, including your own.", "Absorbe todas las esferas espirituales de los personajes en un área de 5×5 celdas a tu alrededor, incluidas las tuyas."]
-"Cada esfera absorvida é convertida em 1% de" = ["Each sphere restores 1% of your", "Por cada esfera absorbida, recuperas un 1% de tus"]
-"para o usuário." = ["as its caster.", "como lanzador."]
+"Cada esfera absorvida é convertida em 1% de" = ["The caster recovers 1%", "Recuperas un 1% de tus"]
+"para o usuário." = ["per sphere absorbed.", "por cada esfera que absorbas."]
 
 ["769"]
 "Por 1 minuto, garante" = ["Spend 4 coins to gain", "Gastas 4 monedas para obtener"]
@@ -1255,16 +1255,19 @@
 "Detecta oponentes" = ["Reveals enemies that are", "Revela a los enemigos"]
 "escondidos" = ["hidden", "ocultos"]
 "ao seu redor." = ["in a 5×5 area around you.", "en un área de 5×5 celdas a tu alrededor."]
-"Causa dano mágico de propriedade" = ["Revealed enemies take magic damage of the following element:", "Los enemigos revelados reciben daño mágico del elemento"]
-"equivalente a 145% do seu" = [". Damage is equal to 145% of your", "equivalente al 145% de tu"]
+"Causa dano mágico de propriedade" = ["Revealed enemies take", "Los enemigos revelados reciben daño mágico del elemento"]
+"equivalente a 145% do seu" = ["magic damage equal to 145% of your", "equivalente al 145% de tu"]
 
 ["967"]
+"Uma erva estimulante e com um cheiro muito forte que remove" = ["The LATAM tooltip calls this pungent herb Sadagui. It cures the selected target of", "La descripción del cliente LATAM llama Sadagui a esta hierba de olor intenso. Cura al objetivo seleccionado de"]
 "Consumíveis relacionados:" = ["Related consumables:", "Consumibles relacionados:"]
 
 ["968"]
+"A pétala de uma flor fria como o gelo, capaz de remover" = ["This ice-cold petal cures four conditions on the selected target:", "Este pétalo helado cura al objetivo seleccionado de"]
 "Consumíveis relacionados:" = ["Related consumables:", "Consumibles relacionados:"]
 
 ["971"]
+"A pétala de uma flor estranhamente quente, capaz de remover" = ["This unusually warm petal cures three conditions on the selected target. The English tooltip calls them Frost, Frozen and Freezing. In bROWiki they are", "Este pétalo cálido cura tres estados del objetivo seleccionado. La descripción del cliente lo llama Peonía Materna y enumera Escarcha, Congelado y Congelación. En bROWiki los estados son"]
 "Consumíveis relacionados:" = ["Related consumables:", "Consumibles relacionados:"]
 
 ["970"]

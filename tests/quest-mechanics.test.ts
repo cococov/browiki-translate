@@ -120,3 +120,19 @@ test("Geffen and the Airship preserve named opponents, the reset, and the two wy
     }
   }
 });
+
+test("MVP preserves each map code and the localized reward messages", () => {
+  for (const locale of ["en", "es"] as const) {
+    const file = getTranslation(81, locale)?.htmlFile;
+    assert.ok(file);
+    const html = readFileSync(new URL(`../data/article-bodies/${file}`, import.meta.url), "utf8");
+    for (const code of ["treasure02", "slabw01", "gld2_prt", "gld2_pay", "gld2_gef", "amicitia2"]) {
+      assert.ok(html.includes(`/database/map/${code}/">${code}</a>`));
+    }
+    for (const message of locale === "en"
+      ? ["Your reward item is xxxx", "Your reward EXP Points are xxxxx"]
+      : ["Tu objeto de premio es xxxx", "Adquiriste tus puntos de EXP xxxxx"]) {
+      assert.ok(html.includes(message));
+    }
+  }
+});
