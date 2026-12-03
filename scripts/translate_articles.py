@@ -266,6 +266,13 @@ REVIEWED_COORDINATES = {
     # Regional navigation markers for the quest actors Arorong, Knight of Armament, Rensiz and Nid.
     (11853, 51950): {("jor_nest", "65", "259"): ("jor_nest", "66", "260")},
     (10376, 49146): {("prontera", "277", "354"): ("prontera", "276", "355")},
+    (7233, 41637): {("prt_pri00", "51", "117"): ("prt_pri00", "51", "116")},  # Ellond Lawrence (23358)
+    (7304, 47337): {
+        ("prt_cas", "308", "200"): ("prt_cas", "309", "200"),  # Royal Head Chef (23683)
+        ("prt_cas", "302", "204"): ("prt_cas", "302", "205"),  # Dishwasher (23700)
+        ("prt_cas", "361", "124"): ("prt_cas", "358", "124"),  # Grilled Griffon (23701)
+    },
+    (8940, 49584): {("sp_rudus", "228", "350"): ("sp_rudus", "227", "351")},  # Suspicious Trace (24200)
     (6531, 27840): {("verus03", "129", "22"): ("verus03", "129", "21")},  # Bard (22813)
     (10378, 49593): {("s_atelier", "123", "59"): ("s_atelier", "122", "59")},  # Vicente (27250)
     (10099, 43684): {

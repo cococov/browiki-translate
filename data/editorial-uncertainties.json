@@ -60,6 +60,20 @@
     }
   },
   {
+    "page": 142,
+    "revision": 42682,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "character:Pedro Árvores": "The city origin story in bROWiki is the evidence for Pedro Árvores. No separate localized client name is attested for this lore character."
+    },
+    "provisionalTerms": [
+      "character:Pedro Árvores"
+    ]
+  },
+  {
     "page": 153,
     "revision": 42587,
     "locales": [
@@ -1805,6 +1819,17 @@
     ]
   },
   {
+    "page": 6842,
+    "revision": 50536,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:2568": "The English skill name in the client is Hit Barrel. The status EFST_HEAT_BARREL uses Heat Barrel. In ES the skill is Golpear el Barril and the status is Barril caliente."
+    }
+  },
+  {
     "page": 6848,
     "revision": 50541,
     "locales": [
@@ -1829,6 +1854,32 @@
     "provisionalTerms": [
       "npc:combiner-merchant"
     ]
+  },
+  {
+    "page": 7233,
+    "revision": 41637,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "quest:5415": "The LATAM client has eight prison objectives, Restricted Sector A–H (quests 5416–5423). The source text says seven prisoners but lists eight sectors. The locale editions use eight and preserve approach coordinates near the cells, which differ from the individual NPC markers.",
+      "npc:23358": "Client Navi_Npc places Ellond Lawrence at prt_pri00 (51, 116), one tile below the source command."
+    }
+  },
+  {
+    "page": 7304,
+    "revision": 47337,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:23683": "The Royal Head Chef is at prt_cas (309, 200) in Navi_Npc.",
+      "npc:23700": "The Dishwasher is at prt_cas (302, 205) in Navi_Npc.",
+      "npc:23701": "The Grilled Griffon is at prt_cas (358, 124) in Navi_Npc.",
+      "item:6935": "The quest item is High-Class Dish / Plato Lujoso. The monster that drops it is Plate / Plato Lujoso (GLASS_PLATE, 3455). The ingredient Manteira in the source matches Manteiga / Giantaurus Butter / Mantequilla in the client event dialogue XtGOBw."
+    }
   },
   {
     "page": 7520,
@@ -2151,6 +2202,17 @@
     }
   },
   {
+    "page": 8584,
+    "revision": 51423,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "status:1041": "The LATAM status labels are Star Mark / Marca estrella / Marca da Estrela. The Spanish and Portuguese skill tooltips call the effect marca estelar and Marca Estelar respectively."
+    }
+  },
+  {
     "page": 8585,
     "revision": 47221,
     "locales": [
@@ -2170,6 +2232,18 @@
     ],
     "notes": {
       "skill:2603": "Both EN and ES tooltips warn that trying to use Esha on a player stuns the caster. The PT-BR skill tooltip and bROWiki restrict the intended target to monsters."
+    }
+  },
+  {
+    "page": 8940,
+    "revision": 49584,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "exp": "bROWiki’s summary lists 900,000 base and job EXP. The steps list 300,000, 300,000, and 600,000 of each. The localized summary retains the source discrepancy pending confirmation of current rewards.",
+      "npc:24200": "The first Suspicious Trace NPC is at sp_rudus (227, 351) in Navi_Npc. The five optional trace locations further down the guide already match their markers."
     }
   },
   {
@@ -2214,6 +2288,17 @@
     ],
     "notes": {
       "skill:8011": "The infobox adds five seconds per level. The original table and all three client descriptions give 60/55/50/45/40 seconds."
+    }
+  },
+  {
+    "page": 9050,
+    "revision": 49903,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:8023": "The three skill tooltips agree on the replacement stats and the reduced DEF and end costs. The PT-BR tooltip explicitly assigns the DEF reduction to Eira. bROWiki gives the current SP basis and a 1% floor for hunger starting below 50%."
     }
   },
   {
@@ -2307,6 +2392,17 @@
     ],
     "notes": {
       "skill:3018": "LATAM describes one Earth Spirit per item and weapon property Earth at ten. bROWiki records extra equipment DEF, physical damage, earth resistance and extra damage against wind enemies, without confirming those effects in the regional tooltip."
+    }
+  },
+  {
+    "page": 9433,
+    "revision": 41580,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:3017": "EN and ES tooltips describe the weapon element changing to Wind at ten spirits. The PT-BR tooltip explicitly says physical damage against Water property targets rises, without mentioning the element change. The modifier in bROWiki is +30%. The skill tooltip calls the reagent Wind Charm in EN, while item 6514 is Wind Amulet."
     }
   },
   {
@@ -3330,6 +3426,17 @@
     ],
     "notes": {
       "class:source-description": "bROWiki oldid=50602 marks this class as future content and reuses the Maestro introduction from page 10358 (oldid=47853). The copied skill list and mechanics are not evidence about Alitea."
+    }
+  },
+  {
+    "page": 11119,
+    "revision": 49756,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "monster:21444": "The game label IZIB is Ancient Ninja’s Soul / Espíritu de Yeongwi / Alma de Yeongwi. The quest journal displays Soul of the Ancient Ninja / Alma del antiguo Ninja (ZnFYDQ). Use the combat label for the target. The actual dialogue options are Accept / Aceptar (hdBQDQ) and To the Inner World with Yeongwi / Al Mundo Interior con Yeongwi (hNBQDQ)."
     }
   },
   {

@@ -1500,6 +1500,7 @@ description = ["Help the kitchen staff in Prontera Castle prepare food for the b
 ["7233"]
 revision = 41637
 source = "Patrulha Prisional"
+title = ["Restricted Sector", "Sector restringido"]
 description = ["Visit Prontera’s prison and take statements from the inmates.", "Visita la prisión de Prontera y recoge las declaraciones de los reclusos."]
 
 ["7234"]
@@ -1761,7 +1762,8 @@ description = ["Elyumina wants to test her robotic creations. Enter the COR Memo
 ["8940"]
 revision = 49584
 source = "Procurando Patrick"
-description = ["Help Kaya investigate the disappearance of Patrick Kaufman and Marcus Holzman on behalf of their families.", "Ayuda a Kaya a averiguar qué ocurrió con Patrick Kaufman y Marcus Holzman en nombre de sus familias."]
+title = ["Looking for Patrick", "Buscando a Patrick"]
+description = ["Help Kaya Tos investigate the disappearance of Patrick Kaufman and Marcus Holzman on behalf of their families.", "Ayuda a Kaya a averiguar qué ocurrió con Patrick Kaufman y Marcus Holzman en nombre de sus familias."]
 
 ["8944"]
 revision = 51670

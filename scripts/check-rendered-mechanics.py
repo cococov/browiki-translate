@@ -24,6 +24,8 @@ CASES = (
     (7529, 50483, "block", r"HP máximo do personagem", r"maximum HP of the target", r"HP máximos del objetivo"),
     (7530, 50484, "block", r"HP máximo do usuário que conjurou", r"maximum HP of the caster", r"HP máximos de quien lanza"),
     (6358, 47509, "link:2564", r"Fenr", r"^Fenrir$", r"^Fenrir$"),
+    (7233, 41637, "block", r"Fale com os 7 prisioneiros",
+     r"Speak to the eight prisoners in sectors A–H", r"Habla con los ocho presos de los sectores A a H"),
     (8593, 50599, "block", r"menos que 10 de HP, a habilidade falha",
      r"fewer than 10 HP, the skill fails", r"menos de 10 HP, la habilidad falla"),
     (9159, 50640, "td", r"^7x7 células$", r"^3×3 cells$", r"^3×3 celdas$"),

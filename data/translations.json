@@ -362,7 +362,7 @@
     "title": "Quests",
     "description": "Find quests and learn how to complete them to earn rewards.",
     "automatic": true,
-    "htmlFile": "en/87-58564837115f242fff31.html"
+    "htmlFile": "en/87-6f59bcbbd034aef6a7e9.html"
   },
   {
     "id": 87,
@@ -371,7 +371,7 @@
     "title": "Misiones",
     "description": "Encuentra misiones y consulta cómo completarlas para obtener recompensas.",
     "automatic": true,
-    "htmlFile": "es/87-3b3121c496d915a5e8db.html"
+    "htmlFile": "es/87-39b739abc80113ef5daf.html"
   },
   {
     "id": 88,
@@ -380,7 +380,7 @@
     "title": "Eden Group",
     "description": "Join the Eden Group and find daily quests on the boards in the lobby.",
     "automatic": true,
-    "htmlFile": "en/88-cc9450e8084562abc231.html"
+    "htmlFile": "en/88-bad539f65ed7b61e67dd.html"
   },
   {
     "id": 88,
@@ -389,7 +389,7 @@
     "title": "Grupo del Edén",
     "description": "Inscríbete en el Grupo del Edén y consulta las misiones diarias en los tablones del vestíbulo.",
     "automatic": true,
-    "htmlFile": "es/88-de8e90015dbd60974cd6.html"
+    "htmlFile": "es/88-9588786fc0831b5095f8.html"
   },
   {
     "id": 89,
@@ -844,7 +844,7 @@
     "title": "Prontera",
     "description": "Prontera is the capital of The Kingdom of Rune-Midgard and home of 7 The Royal Families: The Gaebolg, Nerius, Wigner, Walther, Lugenburg, Richard and the Heine.",
     "automatic": true,
-    "htmlFile": "en/124-74affe8e5a0067d9150d.html"
+    "htmlFile": "en/124-1fd70a113de2d5626398.html"
   },
   {
     "id": 124,
@@ -853,7 +853,7 @@
     "title": "Prontera",
     "description": "Prontera es la capital de El Reino de Rune-Midgard y la casa de las 7 Familias reales: los Gaebolg, Nerius, Wigner, Walther, Lugenburg, Richard y Heine.",
     "automatic": true,
-    "htmlFile": "es/124-b9c16057d9932c643f8c.html"
+    "htmlFile": "es/124-1c5b5a000e812df8f13b.html"
   },
   {
     "id": 125,
@@ -1134,18 +1134,16 @@
     "locale": "en",
     "sourceRevision": 42682,
     "title": "Brasilis",
-    "description": "In Brazil, the colonial period to the years 70The name of the city comes from “Brazil”.",
-    "automatic": true,
-    "htmlFile": "en/142-f7ad5124c5c2531afb2f.html"
+    "description": "Brasilis draws inspiration from Brazil, from the colonial period through the 1970s. The city takes its name from Brasília.",
+    "htmlFile": "en/142-db88bd72a4de84c1ef13.html"
   },
   {
     "id": 142,
     "locale": "es",
     "sourceRevision": 42682,
     "title": "Brasilis",
-    "description": "Inspirada en Brasil entre el período colonial hasta los años 70, el nombre de la ciudad proviene de \"Brasil\".",
-    "automatic": true,
-    "htmlFile": "es/142-5652f4b79b21e7a72341.html"
+    "description": "Brasilis se inspira en el Brasil de la época colonial a la década de 1970. Su nombre proviene de Brasilia.",
+    "htmlFile": "es/142-e5026f0c9d958c6f7496.html"
   },
   {
     "id": 143,
@@ -20108,18 +20106,16 @@
     "locale": "en",
     "sourceRevision": 50536,
     "title": "Hit Barrel",
-    "description": "Heat the barrel of your weapon. Consume all active currencies to ensure the following effects: Conjuração fixa = -(Moedas consumidas × 5)%",
-    "automatic": true,
-    "htmlFile": "en/6842-61bc9dd66113dbc82124.html"
+    "description": "Heats your weapon’s barrel. Consumes every active coin charge and grants these effects for 60 seconds: Fixed cast time reduction = (Coins consumed × 5)%",
+    "htmlFile": "en/6842-232d2fa01e6e90531858.html"
   },
   {
     "id": 6842,
     "locale": "es",
     "sourceRevision": 50536,
     "title": "Golpear el Barril",
-    "description": "Calore el barril de su arma. Consume todas las monedas activas para garantizar los siguientes efectos: Conjuração fixa = -(Moedas consumidas × 5)%",
-    "automatic": true,
-    "htmlFile": "es/6842-35d7f49e1907ed9720e3.html"
+    "description": "Calienta el cañón de tu arma. Consume todas las monedas activas y aplica estos efectos durante 60 segundos: Reducción de conjuración fija = (monedas consumidas × 5) %",
+    "htmlFile": "es/6842-b223579ce83c83a69d47.html"
   },
   {
     "id": 6843,
@@ -20436,7 +20432,7 @@
     "title": "Royal Banquet",
     "description": "Begin with the NPC “Royal Errand Boy” at prontera (121, 72). The quest requires base level 100.",
     "automatic": true,
-    "htmlFile": "en/7229-c6f67501961ad51fe3b2.html"
+    "htmlFile": "en/7229-0b14516e1d768e78155d.html"
   },
   {
     "id": 7229,
@@ -20445,7 +20441,7 @@
     "title": "Banquete real",
     "description": "Empieza con el personaje «Mensajero Real» en prontera (121, 72). Necesitas nivel base 100.",
     "automatic": true,
-    "htmlFile": "es/7229-3808586a579ce1c632d3.html"
+    "htmlFile": "es/7229-9aae5c95f7fd1c75cfe3.html"
   },
   {
     "id": 7230,
@@ -20505,19 +20501,17 @@
     "id": 7233,
     "locale": "en",
     "sourceRevision": 41637,
-    "title": "Prison Patrol",
+    "title": "Restricted Sector",
     "description": "Visit Prontera’s prison and take statements from the inmates.",
-    "automatic": true,
-    "htmlFile": "en/7233-f7910f5c439456914c8e.html"
+    "htmlFile": "en/7233-fa7389f3acdf70fbe917.html"
   },
   {
     "id": 7233,
     "locale": "es",
     "sourceRevision": 41637,
-    "title": "Patrulla de Prisión",
+    "title": "Sector restringido",
     "description": "Visita la prisión de Prontera y recoge las declaraciones de los reclusos.",
-    "automatic": true,
-    "htmlFile": "es/7233-5d2662fd3a8c4abacc4e.html"
+    "htmlFile": "es/7233-3808f6f10ceae01abe59.html"
   },
   {
     "id": 7234,
@@ -20526,7 +20520,7 @@
     "title": "Adventures in Prison",
     "description": "Speak to prisoner 243AD265 in Prontera Prison to begin the requests inside the jail.",
     "automatic": true,
-    "htmlFile": "en/7234-53fb98ebba2ffd4085b9.html"
+    "htmlFile": "en/7234-8c98cb1d05ad3e0fc57d.html"
   },
   {
     "id": 7234,
@@ -20535,7 +20529,7 @@
     "title": "Aventuras en la cárcel",
     "description": "Habla con el recluso 243AD265 en la prisión de Prontera para empezar los encargos de la cárcel.",
     "automatic": true,
-    "htmlFile": "es/7234-82e6efd0f024dde55cde.html"
+    "htmlFile": "es/7234-9704719fb52e21760c85.html"
   },
   {
     "id": 7235,
@@ -20611,10 +20605,9 @@
     "id": 7304,
     "locale": "en",
     "sourceRevision": 47337,
-    "title": "Adventures in the kitchen",
+    "title": "Adventures in the Kitchen",
     "description": "Begin with the NPC “Royal Sauce Master” at prt_cas (319, 211). The quest requires base level 100.",
-    "automatic": true,
-    "htmlFile": "en/7304-53b0094b11970c55b69e.html"
+    "htmlFile": "en/7304-1245059330a2bea8cb78.html"
   },
   {
     "id": 7304,
@@ -20622,8 +20615,7 @@
     "sourceRevision": 47337,
     "title": "Aventuras en la cocina",
     "description": "Empieza con el personaje «Maestro de Salsas» en prt_cas (319, 211). Necesitas nivel base 100.",
-    "automatic": true,
-    "htmlFile": "es/7304-fdd48aa7eec9868299fa.html"
+    "htmlFile": "es/7304-ab7b4f8b5165a52c490f.html"
   },
   {
     "id": 7422,
@@ -21313,8 +21305,7 @@
     "sourceRevision": 41086,
     "title": "Teaching to Work",
     "description": "Hear Kalu’s story in Lasagna. The final part of the quest can be repeated.",
-    "automatic": true,
-    "htmlFile": "en/7646-33655537e5aab77b2c74.html"
+    "htmlFile": "en/7646-ec4e2e6e541ad666cc45.html"
   },
   {
     "id": 7646,
@@ -21322,8 +21313,7 @@
     "sourceRevision": 41086,
     "title": "Enseñando a trabajar",
     "description": "Escucha la historia de Kalu en Lasagna. La última parte de la misión se puede repetir.",
-    "automatic": true,
-    "htmlFile": "es/7646-6f4a270acd25f73fcb38.html"
+    "htmlFile": "es/7646-c2deec8955a4d35e7a02.html"
   },
   {
     "id": 7647,
@@ -22556,18 +22546,16 @@
     "locale": "en",
     "sourceRevision": 51423,
     "title": "Flash Kick",
-    "description": "It quickly hit a target. Deals 100% melee physical damage. Leave the opponent with one The Starmark.",
-    "automatic": true,
-    "htmlFile": "en/8584-a696b678bbf77fd7714d.html"
+    "description": "Kicks one target with stellar energy. Deals 100% melee physical damage. Applies a Star Mark. Up to five enemies can be marked at once. The mark’s duration depends on skill level.",
+    "htmlFile": "en/8584-d7d346d6bd16dba7c78c.html"
   },
   {
     "id": 8584,
     "locale": "es",
     "sourceRevision": 51423,
     "title": "Patada Destellante",
-    "description": "Se lanza rápidamente un objetivo. Inflige 100% de daño físico cuerpo a cuerpo. Deja al oponente una Marca Estrella.",
-    "automatic": true,
-    "htmlFile": "es/8584-772b57bc536848d3f097.html"
+    "description": "Da una patada cargada de energía estelar a un objetivo. Inflige un 100 % de daño físico cuerpo a cuerpo. Aplica una Marca estrella.",
+    "htmlFile": "es/8584-26d32276b0807add5a37.html"
   },
   {
     "id": 8585,
@@ -22622,18 +22610,16 @@
     "locale": "en",
     "sourceRevision": 47224,
     "title": "Star Creator's Book",
-    "description": "It creates a imitation of a heavenly body with 5x5 cells. The opponents who approach will be affected by gravitational force.",
-    "automatic": true,
-    "htmlFile": "en/8588-53278482a74775609319.html"
+    "description": "Creates an imaginary star with a 5×5 gravitational field. The field affects enemies that enter it.",
+    "htmlFile": "en/8588-cb835d51d58ce12fad11.html"
   },
   {
     "id": 8588,
     "locale": "es",
     "sourceRevision": 47224,
     "title": "Libro del Creador de Estrellas",
-    "description": "Crea una imitación de un cuerpo celeste con 5x5 células. Los oponentes que se acercan serán afectados por la fuerza gravitacional.",
-    "automatic": true,
-    "htmlFile": "es/8588-3631854d8afdeb8357fe.html"
+    "description": "Crea una estrella imaginaria con un campo gravitatorio de 5×5 celdas. El campo afecta a los enemigos que entran en su área.",
+    "htmlFile": "es/8588-f2b0772f13a1e2ac4ef3.html"
   },
   {
     "id": 8589,
@@ -22953,7 +22939,7 @@
     "title": "Ilusión",
     "description": "Investiga las desapariciones relacionadas con Rekenber a petición del presidente de la república.",
     "automatic": true,
-    "htmlFile": "es/8933-0d40b97d68d9e7b91dc5.html"
+    "htmlFile": "es/8933-47259e56c28ebe956752.html"
   },
   {
     "id": 8934,
@@ -22971,7 +22957,7 @@
     "title": "Aventuras en el Distrito",
     "description": "Llega al distrito COR por el portal de las afueras de Einbroch y acepta los encargos de la zona.",
     "automatic": true,
-    "htmlFile": "es/8934-42a5c18519d9fd31793f.html"
+    "htmlFile": "es/8934-f0977e10a7ba95f91d61.html"
   },
   {
     "id": 8935,
@@ -23032,18 +23018,16 @@
     "locale": "en",
     "sourceRevision": 49584,
     "title": "Looking for Patrick",
-    "description": "Help Kaya investigate the disappearance of Patrick Kaufman and Marcus Holzman on behalf of their families.",
-    "automatic": true,
-    "htmlFile": "en/8940-6c5ea6ad06410734dd0b.html"
+    "description": "Help Kaya Tos investigate the disappearance of Patrick Kaufman and Marcus Holzman on behalf of their families.",
+    "htmlFile": "en/8940-b4a33085f524850e1a2b.html"
   },
   {
     "id": 8940,
     "locale": "es",
     "sourceRevision": 49584,
-    "title": "En busca de Patrick",
+    "title": "Buscando a Patrick",
     "description": "Ayuda a Kaya a averiguar qué ocurrió con Patrick Kaufman y Marcus Holzman en nombre de sus familias.",
-    "automatic": true,
-    "htmlFile": "es/8940-a3fcf9b8d1d93fe0c705.html"
+    "htmlFile": "es/8940-1e145c6a7139a201c796.html"
   },
   {
     "id": 8944,
@@ -23304,18 +23288,16 @@
     "locale": "en",
     "sourceRevision": 49903,
     "title": "Over Boost",
-    "description": "He releases the dust from the butterflies to stimulate the Master and the Homunculus. Replacement of a Attack speed and a Flee for a fixed value.",
-    "automatic": true,
-    "htmlFile": "en/9050-fd17c66ebb35782099b3.html"
+    "description": "The effect from Eira applies to you and your homunculus. Sets attack speed and Flee to the values shown below. While the effect lasts, Eira has its DEF halved.",
+    "htmlFile": "en/9050-02d91cfbd0c027999bbd.html"
   },
   {
     "id": 9050,
     "locale": "es",
     "sourceRevision": 49903,
     "title": "Sobreimpulso",
-    "description": "Libera el polvo de las muñecas para estimular al Maestro y a Homúnculo. Substituye a Velocidad de ataque y a Evasión para un valor fijo.",
-    "automatic": true,
-    "htmlFile": "es/9050-6f3841a9f88223ab30bf.html"
+    "description": "El efecto de Eira se aplica a ti y a tu homúnculo. Fija la velocidad de ataque y la evasión en los valores de la tabla.",
+    "htmlFile": "es/9050-fe17ee059067e93d4a83.html"
   },
   {
     "id": 9090,
@@ -23623,8 +23605,7 @@
     "sourceRevision": 43955,
     "title": "Regional Mission of Izlude",
     "description": "Help exchange students from Moscovia, Port Malaya and Amatsu find the friend they left behind.",
-    "automatic": true,
-    "htmlFile": "en/9149-0181fb2ab39b9c9e88bd.html"
+    "htmlFile": "en/9149-c1d72b44517f3cbb3d61.html"
   },
   {
     "id": 9149,
@@ -23632,8 +23613,7 @@
     "sourceRevision": 43955,
     "title": "Misión Regional de Izlude",
     "description": "Ayuda a estudiantes de intercambio de Moscovia, Puerto Malaya y Amatsu a buscar a un amigo que quedó atrás.",
-    "automatic": true,
-    "htmlFile": "es/9149-8ae8d69a8d53eff6b512.html"
+    "htmlFile": "es/9149-2b952eb7a745c332f9c4.html"
   },
   {
     "id": 9150,
@@ -24148,18 +24128,16 @@
     "locale": "en",
     "sourceRevision": 41580,
     "title": "Wind Charm",
-    "description": "Use an amulet to invoke up to 10 Wind Spirit. Each amulet increases the MATK The ability and resistance to the attack of property Wind. To reach the maximum number of amulets:",
-    "automatic": true,
-    "htmlFile": "en/9433-8ee2de6373ea4264c578.html"
+    "description": "Consume one Wind Amulet to summon one Wind Spirit. You can have up to ten spirits at once. According to bROWiki, each spirit increases skill MATK and resistance to Wind.",
+    "htmlFile": "en/9433-f140726cadfc5f351600.html"
   },
   {
     "id": 9433,
     "locale": "es",
     "sourceRevision": 41580,
     "title": "Amuleto del Viento",
-    "description": "Utilice un amuleto para invocar hasta 10 Espíritus del Viento. Cada amuleto aumenta el ATQM las habilidades y la resistencia a los ataques de la propiedad Viento.",
-    "automatic": true,
-    "htmlFile": "es/9433-2d3b16cabc28c67ec331.html"
+    "description": "Consume un Encanto de viento para invocar un espíritu de viento. Puedes tener hasta diez espíritus a la vez.",
+    "htmlFile": "es/9433-475d5c7854c64b7b8ead.html"
   },
   {
     "id": 9434,
@@ -29405,8 +29383,7 @@
     "sourceRevision": 49756,
     "title": "Shinkiro and Shiranui Job Change",
     "description": "Take the job change quest for Shinkiro or Shiranui once you reach base level 200 and job level 70.",
-    "automatic": true,
-    "htmlFile": "en/11119-14bebf15bac601464bd3.html"
+    "htmlFile": "en/11119-0087d819756e62b0261e.html"
   },
   {
     "id": 11119,
@@ -29414,8 +29391,7 @@
     "sourceRevision": 49756,
     "title": "Cambio de clase a Shinkiro y Shiranui",
     "description": "Puedes empezar la misión de cambio a Shinkiro o Shiranui al alcanzar nivel base 200 y nivel de clase 70.",
-    "automatic": true,
-    "htmlFile": "es/11119-b9bb86c4e46cf18166cb.html"
+    "htmlFile": "es/11119-10bfa860c30eac8e6bf9.html"
   },
   {
     "id": 11122,
