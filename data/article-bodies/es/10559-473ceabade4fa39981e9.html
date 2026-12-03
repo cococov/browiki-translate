@@ -86,21 +86,21 @@
 <td colspan="2">
 <ul><li><span><a href="/wiki/10554"><img width="26" height="26" src="https://media.browiki.org/6/68/Estudo_Elemental.png"></a></span> <a href="/wiki/10554">Maestría del Libro Mágico</a> Nv. 2</li></ul>
 </td></tr></tbody></table>
-<p>Crea un campo eléctrico de 3 segundos en el suelo.
-</p><p>Cada 0,3 segundos, se disparan un rayo que causa daño mágico a la propiedad. <a href="/wiki/1854">Viento</a>.
-</p><p>Cada rayo tiene la oportunidad de infligir <a href="/wiki/10802">Corriente intensa</a> en los oponentes.
-</p><p>Si se <a href="/wiki/10566">Invocar Elemental: Procella</a> Se invoca, hay una bonificación en el daño causado.
+<p>Crea un campo eléctrico en el suelo durante 3 segundos.
+</p><p>Cada 0,3 segundos, un rayo inflige daño mágico de <a href="/wiki/1854">Viento</a>.
+</p><p>Cada rayo puede infligir <a href="/wiki/10802">Corriente intensa</a> a los enemigos.
+</p><p>Mientras <a href="/wiki/10566">Procella</a> esté invocada, el campo inflige más daño.
 </p>
 <table>
 <tbody><tr>
 <th rowspan="2">Nv.</th>
 <th colspan="2"><a href="/wiki/1825">ATQM</a> por rayo</th>
-<th rowspan="2">La oportunidad de<br><a href="/wiki/10802">Corriente intensa</a></th>
+<th rowspan="2">Probabilidad de <br><a href="/wiki/10802">Corriente intensa</a></th>
 <th rowspan="2"><a href="/wiki/1810">SP</a>
 </th></tr>
 <tr>
 <th>Normal</th>
-<th><a href="/wiki/10566">Invocar Elemental: Procella</a>
+<th><a href="/wiki/10566">Procella</a>
 </th></tr>
 <tr>
 <th>1
@@ -144,14 +144,14 @@
 </td></tr></tbody></table>
 <h3><span id="F.C3.B3rmula"></span><span id="Fórmula">Fórmula</span></h3>
 <p>Normal:<br>
-<code>Daño = {[Daño base + (FEI × 5)] × (nivel base ÷ 100)}%</code>
-</p><p>Elementos activos :<br>
-<code>Daño = {[Daño base + (FEI × 7)] × (nivel base ÷ 100)}%</code>
+<code>Daño = {[daño base + (HEC × 5)] × (nivel base ÷ 100)}%</code>
+</p><p>Con Procella invocada:<br>
+<code>Daño = {[daño base + (HEC × 7)] × (nivel base ÷ 100)}%</code>
 </p>
 <h2><span id="Notas">Notas</span></h2>
-<ul><li>No ataques a los oponentes dentro de <a href="/wiki/488">Área de Protección</a>.</li>
-<li>No inflúe el <a href="/wiki/74">estado alterado</a> Si equivocas el objetivo.</li>
-<li>La probabilidad de infección se cuenta cada 0,3 segundos dentro de la zona.</li>
+<ul><li>El campo no alcanza a los enemigos dentro de <a href="/wiki/488">Área de Protección</a>.</li>
+<li>No aplica el <a href="/wiki/74">estado alterado</a> si el rayo falla.</li>
+<li>Cada impacto sobre un enemigo en el área puede aplicar el estado alterado, cada 0,3 segundos.</li>
 <li>Armas relacionadas:
 <ul><li><sup>Nv. 190</sup>   <img alt="" src="https://static.divine-pride.net/images/items/item/550023.png" width="24" height="24"><span><a href="http://www.divine-pride.net/database/item/550023/">Bastón Gris-AD</a></span> <sup id="cite_ref-reforma_1-0"><a href="#cite_note-reforma-1"><span>[</span>1<span>]</span></a></sup></li>
 <li><sup>Nv. 220</sup>   <img alt="" src="https://static.divine-pride.net/images/items/item/540041.png" width="24" height="24"><span><a href="http://www.divine-pride.net/database/item/540041/">Grimorio Solidificado</a></span> <sup id="cite_ref-2"><a href="#cite_note-2"><span>[</span>2<span>]</span></a></sup></li>

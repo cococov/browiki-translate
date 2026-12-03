@@ -1953,7 +1953,8 @@ title = ["Phantasmagorika", "Fantasmagórica"]
 ["9897"]
 revision = 40462
 source = "Kung Fu Panda"
-description = ["Meet Po in Prontera to begin the Kung Fu Panda event quests.", "Busca a Po en Prontera para empezar las misiones del evento Kung Fu Panda."]
+description = ["Archived guide to the Kung Fu Panda event. It ran from August 19 to September 16, 2025, with daily quests from Po and Shifu.", "Guía del evento Kung Fu Panda, que se celebró del 19 de agosto al 16 de septiembre de 2025 con misiones diarias de Po y Shifu."]
+title = ["Kung Fu Panda", "Kung Fu Panda"]
 
 ["9901"]
 revision = 40388
@@ -3095,3 +3096,38 @@ description = ["Spend 125 AP to double damage from Sound Blend, Rhythm Shooting 
 revision = 47497
 source = "Amuleto de Terra"
 description = ["Use one Earth Amulet to summon an Earth Spirit. At ten spirits, your weapon changes to Earth, according to the regional client.", "Usa un Encanto de tierra para invocar a un espíritu de tierra. Con diez espíritus, tu arma adquiere el elemento Tierra según el cliente regional."]
+
+["148"]
+revision = 49187
+source = "Espaço Dimensional"
+description = ["Learn how to reach the Dimensional Gap and the instances you can enter there.", "Descubre cómo entrar en la Grieta Dimensional y qué instancias puedes visitar desde allí."]
+
+["10535"]
+revision = 46102
+source = "Cultivar Fada"
+description = ["Summons a wooden fairy that increases Spore Explosion damage. Consumes two Terrarium Bottles.", "Invoca un hada de madera que aumenta el daño de Explosión de Espora. Consume dos Frascos de Terrario."]
+
+["10559"]
+revision = 51490
+source = "Tormenta"
+description = ["Creates a field that deals Wind magic damage every 0.3 seconds for 3 seconds. Each hit can inflict Torrent.", "Crea un campo que inflige daño mágico de Viento cada 0,3 segundos durante 3 segundos. Cada impacto puede causar Corriente intensa."]
+
+["8583"]
+revision = 51418
+source = "Explosão Solar"
+description = ["Chain this skill immediately after Blaze Kick to deal melee physical damage to enemies in a 7×7 area.", "Encadena esta habilidad justo después de Patada Abrasadora para infligir daño físico cuerpo a cuerpo en un área de 7×7 celdas."]
+
+["9805"]
+revision = 46543
+source = "Arrullo"
+description = ["Casts a spell with a chance to inflict Deep Sleep on enemies in an area. Requires a Yellow Gemstone.", "Lanza un hechizo que puede causar Sueño profundo a los enemigos en un área. Requiere una Gema Amarilla."]
+
+["6847"]
+revision = 51431
+source = "Rajada Estilhaçante"
+description = ["Fires one shotgun bullet to deal ranged physical damage. The shrapnel can break upper headgear.", "Dispara una bala de escopeta para infligir daño físico a distancia. La metralla puede romper el equipo de cabeza de la posición superior."]
+
+["10551"]
+revision = 46219
+source = "Serenata de Jawaii"
+description = ["Increases S.MATK and movement speed for you and nearby party members for 180 seconds. A nearby partner increases the effect.", "Aumenta tu S.ATQM y tu velocidad de movimiento y las de tu grupo cercano durante 180 segundos. Otro intérprete cercano aumenta el efecto."]

@@ -59,6 +59,19 @@ CASES = (
     (10012, 42696, "block", r"A cada 3 segundos, o MVP regenera 0,5% de HP",
      r"Every 3 seconds, the MVP recovers 0\.5% of its HP",
      r"Cada 3 segundos, el MVP recupera el 0,5\s*% de sus HP"),
+    (6847, 51431, "td", r"^1 Projétil$", r"^1 bullet$", r"^1 bala$"),
+    (6847, 51431, "td", r"^Espingarda$", r"^Shotgun$", r"^Escopeta$"),
+    (8583, 51418, "block", r"após usar Chute Solar",
+     r"during the combo window immediately after Blaze Kick",
+     r"durante la ventana de combo inmediatamente después de Patada Abrasadora"),
+    (9805, 46543, "block", r"Não pode ser conjurada fora dos mapas de PvP e castelos",
+     r"only cast it on PvP maps and in castles", r"Solo puedes lanzarlo en mapas de PvP y en castillos"),
+    (10013, 42698, "block", r"possui 33 vezes mais DEF que sua versão normal",
+     r"has 33 times the DEF of its normal version", r"tiene 33 veces la DEF de su versión normal"),
+    (11117, 49750, "li", r"Aceite o desafio e prepare-se para uma instância",
+     r"Form a one-person party and accept the challenge", r"Forma un grupo de una sola persona y acepta el reto"),
+    (11117, 49750, "li", r"destruir a instância e solicitá-la novamente",
+     r"destroy the old instance and reserve a new one", r"destruye la instancia anterior y reserva una nueva"),
 )
 
 

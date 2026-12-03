@@ -362,7 +362,7 @@
     "title": "Quests",
     "description": "Find quests and learn how to complete them to earn rewards.",
     "automatic": true,
-    "htmlFile": "en/87-9b38558a49b87e7ab236.html"
+    "htmlFile": "en/87-44a49a2877568aceca7a.html"
   },
   {
     "id": 87,
@@ -371,7 +371,7 @@
     "title": "Misiones",
     "description": "Encuentra misiones y consulta cómo completarlas para obtener recompensas.",
     "automatic": true,
-    "htmlFile": "es/87-39b739abc80113ef5daf.html"
+    "htmlFile": "es/87-7bf3cd88878c32aaf6a8.html"
   },
   {
     "id": 88,
@@ -1203,17 +1203,15 @@
     "sourceRevision": 49187,
     "title": "Dimensional Gap",
     "description": "Learn how to reach the Dimensional Gap and the instances you can enter there.",
-    "automatic": true,
-    "htmlFile": "en/148-7d661b5ec9d52a9abcac.html"
+    "htmlFile": "en/148-eae1266c8942644d7d3e.html"
   },
   {
     "id": 148,
     "locale": "es",
     "sourceRevision": 49187,
     "title": "Grieta Dimensional",
-    "description": "Consulta cómo llegar al Espacio Dimensional y a qué instancias puedes entrar desde allí.",
-    "automatic": true,
-    "htmlFile": "es/148-5cfd6d07ea7321207e07.html"
+    "description": "Descubre cómo entrar en la Grieta Dimensional y qué instancias puedes visitar desde allí.",
+    "htmlFile": "es/148-b8832699f953c632e954.html"
   },
   {
     "id": 149,
@@ -20144,18 +20142,16 @@
     "locale": "en",
     "sourceRevision": 51431,
     "title": "Shattering Storm",
-    "description": "Consumes 1 projectile to fire shrapnel. Deals ranged physical damage with a chance to break the headgear of targets in the area.",
-    "automatic": true,
-    "htmlFile": "en/6847-20d0ea4e78d80d961f05.html"
+    "description": "Fires one shotgun bullet to deal ranged physical damage. The shrapnel can break upper headgear.",
+    "htmlFile": "en/6847-a1f1ba262a3af5b662c7.html"
   },
   {
     "id": 6847,
     "locale": "es",
     "sourceRevision": 51431,
     "title": "Tormenta Destructora",
-    "description": "Consume 1 proyectil para disparar metralla. Inflige daño físico a distancia con probabilidad de romper el equipo de cabeza de los objetivos del área.",
-    "automatic": true,
-    "htmlFile": "es/6847-74fa40ceea60acec767e.html"
+    "description": "Dispara una bala de escopeta para infligir daño físico a distancia. La metralla puede romper el equipo de cabeza de la posición superior.",
+    "htmlFile": "es/6847-b60cadb527a57f3eac13.html"
   },
   {
     "id": 6848,
@@ -22472,18 +22468,16 @@
     "locale": "en",
     "sourceRevision": 51418,
     "title": "Solar Explosion",
-    "description": "It can only be activated 2 seconds after using. Blaze Kick. It produces a great explosion. Causing physical body-to-body damage in opponents of the area of 7x7 cells.",
-    "automatic": true,
-    "htmlFile": "en/8583-d0a5480a98ccaec5a758.html"
+    "description": "Chain this skill immediately after Blaze Kick to deal melee physical damage to enemies in a 7×7 area.",
+    "htmlFile": "en/8583-ad72f5563ac4bddbb479.html"
   },
   {
     "id": 8583,
     "locale": "es",
     "sourceRevision": 51418,
     "title": "Explosión Solar",
-    "description": "Se puede activar sólo 2 segundos después de usar Patada Abrasadora. Crea una gran explosión. Causan daño físico cuerpo a cuerpo en los oponentes de la zona de 7x7 células.",
-    "automatic": true,
-    "htmlFile": "es/8583-85b4d070db94a84be62e.html"
+    "description": "Encadena esta habilidad justo después de Patada Abrasadora para infligir daño físico cuerpo a cuerpo en un área de 7×7 celdas.",
+    "htmlFile": "es/8583-2951b569e7e6a210dd72.html"
   },
   {
     "id": 8584,
@@ -22675,8 +22669,7 @@
     "sourceRevision": 41021,
     "title": "Star Emperor Job Change",
     "description": "Advance from Taekwon Master to Star Emperor. You need base level 99 and job level 50 to take the job change quest.",
-    "automatic": true,
-    "htmlFile": "en/8595-2faa1f243972b80b5e69.html"
+    "htmlFile": "en/8595-26a957bd5272403986e0.html"
   },
   {
     "id": 8595,
@@ -22684,8 +22677,7 @@
     "sourceRevision": 41021,
     "title": "Cambio de clase a Emperador Estelar",
     "description": "Completa el cambio de Maestro de Taekwon a Emperador Estelar. Para aceptar la misión necesitas nivel base 99 y nivel de clase 50.",
-    "automatic": true,
-    "htmlFile": "es/8595-67eb14b52d2a8273a687.html"
+    "htmlFile": "es/8595-07af201f5a9ccacd469f.html"
   },
   {
     "id": 8596,
@@ -23366,18 +23358,16 @@
     "locale": "en",
     "sourceRevision": 31644,
     "title": "Eden Group Instructors",
-    "description": "The missions given by the Eden Instructors are aimed at beginners and consist of basic lessons from the game.",
-    "automatic": true,
-    "htmlFile": "en/9136-36b095b6977447c2cfa0.html"
+    "description": "The Eden Group instructors teach new players the basics of the game.",
+    "htmlFile": "en/9136-a8cc621b119e97c91d40.html"
   },
   {
     "id": 9136,
     "locale": "es",
     "sourceRevision": 31644,
     "title": "Instructores del Grupo del Edén",
-    "description": "Las misiones que los Instructores de Edén dan están dirigidas a principiantes y consisten en lecciones básicas del juego.",
-    "automatic": true,
-    "htmlFile": "es/9136-1036b98cd0b9e9d94553.html"
+    "description": "Los instructores del Grupo del Edén enseñan las bases del juego a quienes empiezan.",
+    "htmlFile": "es/9136-b679c6639bf692aa3967.html"
   },
   {
     "id": 9137,
@@ -24324,18 +24314,16 @@
     "locale": "en",
     "sourceRevision": 46543,
     "title": "Arrullo",
-    "description": "It is a sleepy magic. Has a chance to inflict Deep Sleep on enemies in the area.",
-    "automatic": true,
-    "htmlFile": "en/9805-d6d20701b7299e9f25d8.html"
+    "description": "Casts a spell with a chance to inflict Deep Sleep on enemies in an area. Requires a Yellow Gemstone.",
+    "htmlFile": "en/9805-3bce79228c0793ca82da.html"
   },
   {
     "id": 9805,
     "locale": "es",
     "sourceRevision": 46543,
     "title": "Arrullo",
-    "description": "Es una magia sonolenta. Tiene una probabilidad de causar Sueño profundo a los enemigos que estén en el área.",
-    "automatic": true,
-    "htmlFile": "es/9805-84b5a5b4a00348767e4a.html"
+    "description": "Lanza un hechizo que puede causar Sueño profundo a los enemigos en un área. Requiere una Gema Amarilla.",
+    "htmlFile": "es/9805-78efe2f1bf18e6a9f1b6.html"
   },
   {
     "id": 9806,
@@ -24461,19 +24449,17 @@
     "id": 9897,
     "locale": "en",
     "sourceRevision": 40462,
-    "title": "The Kung Fu Panda",
-    "description": "Meet Po in Prontera to begin the Kung Fu Panda event quests.",
-    "automatic": true,
-    "htmlFile": "en/9897-93e8f6376c0cd61c4280.html"
+    "title": "Kung Fu Panda",
+    "description": "Archived guide to the Kung Fu Panda event. It ran from August 19 to September 16, 2025, with daily quests from Po and Shifu.",
+    "htmlFile": "en/9897-4c67aa8b9fa7dc277602.html"
   },
   {
     "id": 9897,
     "locale": "es",
     "sourceRevision": 40462,
-    "title": "El Kung Fu Panda",
-    "description": "Busca a Po en Prontera para empezar las misiones del evento Kung Fu Panda.",
-    "automatic": true,
-    "htmlFile": "es/9897-5d810330bbb0a01f51b8.html"
+    "title": "Kung Fu Panda",
+    "description": "Guía del evento Kung Fu Panda, que se celebró del 19 de agosto al 16 de septiembre de 2025 con misiones diarias de Po y Shifu.",
+    "htmlFile": "es/9897-634f392bd8b3305d7867.html"
   },
   {
     "id": 9901,
@@ -24843,8 +24829,7 @@
     "sourceRevision": 42698,
     "title": "Fall of Glast Heim",
     "description": "Follow Oscar into the past again and investigate Glast Heim’s fall. This version requires base level 170.",
-    "automatic": true,
-    "htmlFile": "en/10013-43888851d2656c86ae1a.html"
+    "htmlFile": "en/10013-a14d2cbc4230fe621c6b.html"
   },
   {
     "id": 10013,
@@ -24852,8 +24837,7 @@
     "sourceRevision": 42698,
     "title": "Caída de Glast Heim",
     "description": "Vuelve al pasado con Oscar e investiga la caída de Glast Heim. Esta versión requiere nivel base 170.",
-    "automatic": true,
-    "htmlFile": "es/10013-a54ad18c8238f3cb3055.html"
+    "htmlFile": "es/10013-85f50393cf80f81ec3b0.html"
   },
   {
     "id": 10049,
@@ -27926,18 +27910,16 @@
     "locale": "en",
     "sourceRevision": 46102,
     "title": "Create Wooden Fairy",
-    "description": "A cultivated Fada is ready for battle. As long as it is invoked, it guarantees additional effects.",
-    "automatic": true,
-    "htmlFile": "en/10535-cdaf99637e0fec7de300.html"
+    "description": "Summons a wooden fairy that increases Spore Explosion damage. Consumes two Terrarium Bottles.",
+    "htmlFile": "en/10535-7c53d01ff04582aba639.html"
   },
   {
     "id": 10535,
     "locale": "es",
     "sourceRevision": 46102,
     "title": "Crear Hada de Madera",
-    "description": "Despertar una Fada cultivada listo para la batalla. Mientras se invoca, garantiza efectos adicionales.",
-    "automatic": true,
-    "htmlFile": "es/10535-0828c2368d9a78ba7d08.html"
+    "description": "Invoca un hada de madera que aumenta el daño de Explosión de Espora. Consume dos Frascos de Terrario.",
+    "htmlFile": "es/10535-5350b867c6eb5dd95689.html"
   },
   {
     "id": 10536,
@@ -28196,18 +28178,16 @@
     "locale": "en",
     "sourceRevision": 46219,
     "title": "Jawaii Serenade",
-    "description": "He makes a harmonious presentation. Increases the S.MATK of all members of party around you. They will also have a movement speed +25%. This music has a Special Participation.",
-    "automatic": true,
-    "htmlFile": "en/10551-274c6c333e6d7bfa0132.html"
+    "description": "Increases S.MATK and movement speed for you and nearby party members for 180 seconds. A nearby partner increases the effect.",
+    "htmlFile": "en/10551-fec5cfd2847633797cc5.html"
   },
   {
     "id": 10551,
     "locale": "es",
     "sourceRevision": 46219,
     "title": "Serenata de Jawaii",
-    "description": "Hacen una presentación harmoniosa. Aumenta el S.ATQM de todos los miembros del grupo alrededor de ti. También tendrán una velocidad de movimiento +25%.",
-    "automatic": true,
-    "htmlFile": "es/10551-a61cc2e738e39e95fd87.html"
+    "description": "Aumenta tu S.ATQM y tu velocidad de movimiento y las de tu grupo cercano durante 180 segundos. Otro intérprete cercano aumenta el efecto.",
+    "htmlFile": "es/10551-81ce9b525d486679eda2.html"
   },
   {
     "id": 10552,
@@ -28330,18 +28310,16 @@
     "locale": "en",
     "sourceRevision": 51490,
     "title": "Lightning Land",
-    "description": "Create a 3 seconds electric field on the ground. Every 0.3 seconds, it displays a rays that causes magical property damage. Wind.",
-    "automatic": true,
-    "htmlFile": "en/10559-de1ae04667868207f5c6.html"
+    "description": "Creates a field that deals Wind magic damage every 0.3 seconds for 3 seconds. Each hit can inflict Torrent.",
+    "htmlFile": "en/10559-7ec2c41d20c040966fd3.html"
   },
   {
     "id": 10559,
     "locale": "es",
     "sourceRevision": 51490,
     "title": "Tierra de Relámpagos",
-    "description": "Crea un campo eléctrico de 3 segundos en el suelo. Cada 0,3 segundos, se disparan un rayo que causa daño mágico a la propiedad. Viento.",
-    "automatic": true,
-    "htmlFile": "es/10559-11b31748f93dbbcc9d2b.html"
+    "description": "Crea un campo que inflige daño mágico de Viento cada 0,3 segundos durante 3 segundos. Cada impacto puede causar Corriente intensa.",
+    "htmlFile": "es/10559-473ceabade4fa39981e9.html"
   },
   {
     "id": 10560,
@@ -29253,8 +29231,7 @@
     "sourceRevision": 49750,
     "title": "Night Watch Job Change",
     "description": "Take the job change quest for Night Watch once you reach base level 200 and job level 70.",
-    "automatic": true,
-    "htmlFile": "en/11117-042721f3a16d63fd2518.html"
+    "htmlFile": "en/11117-327f3eadc0e0806ad1d3.html"
   },
   {
     "id": 11117,
@@ -29262,8 +29239,7 @@
     "sourceRevision": 49750,
     "title": "Cambio de clase a Guerrillero",
     "description": "Puedes empezar la misión de cambio a Guerrillero al alcanzar nivel base 200 y nivel de clase 70.",
-    "automatic": true,
-    "htmlFile": "es/11117-a02d06d91a71e6f186e1.html"
+    "htmlFile": "es/11117-2939f0564556ef260873.html"
   },
   {
     "id": 11118,
