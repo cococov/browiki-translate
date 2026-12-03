@@ -309,7 +309,7 @@
     "sourceRevision": 51945,
     "title": "MVP",
     "description": "How to recognize MVP monsters, who receives the MVP reward, and how its bonus EXP and item drops work.",
-    "htmlFile": "en/81-d8aa557bece8b22a06b8.html"
+    "htmlFile": "en/81-8760bffc6a6101f34b73.html"
   },
   {
     "id": 81,
@@ -317,7 +317,7 @@
     "sourceRevision": 51945,
     "title": "MVP",
     "description": "Cómo reconocer a los monstruos MVP, quién recibe la recompensa y cómo se reparten los objetos y la EXP adicional.",
-    "htmlFile": "es/81-7153e00920d193c0ae56.html"
+    "htmlFile": "es/81-3b73e9c9ed299a15cd0b.html"
   },
   {
     "id": 82,
@@ -4259,7 +4259,6 @@
     "sourceRevision": 46580,
     "title": "Venom Splasher",
     "description": "Infects the target with a slow-acting poison. The poison explodes after a few seconds. The explosion ignores the target’s Flee and deals melee physical damage to nearby enemies.",
-    "automatic": true,
     "htmlFile": "en/347-bbe619a2d0dae5c5cb15.html"
   },
   {
@@ -4268,8 +4267,7 @@
     "sourceRevision": 46580,
     "title": "Estallido Venenoso",
     "description": "Infecta al objetivo con un veneno de acción lenta. El veneno explota tras unos segundos.",
-    "automatic": true,
-    "htmlFile": "es/347-5e591d7150d2cc1554e1.html"
+    "htmlFile": "es/347-3f4636f6955bf2a5530d.html"
   },
   {
     "id": 348,
@@ -4277,8 +4275,7 @@
     "sourceRevision": 39643,
     "title": "Venom Knife",
     "description": "Throw a Venom Knife at the target. Deals 500% ranged physical damage with a 100% chance to inflict Poison.",
-    "automatic": true,
-    "htmlFile": "en/348-c3ce6d4113e85f13401b.html"
+    "htmlFile": "en/348-e95be17a4a2189104080.html"
   },
   {
     "id": 348,
@@ -4286,8 +4283,7 @@
     "sourceRevision": 39643,
     "title": "Cuchillo Venenoso",
     "description": "Lanza un Cuchillo venenoso al objetivo. Inflige 500% de daño físico a distancia con un 100% de probabilidad de causar Veneno.",
-    "automatic": true,
-    "htmlFile": "es/348-8f569594cbf894b54c68.html"
+    "htmlFile": "es/348-241d7f5e03b8a7a0f9ba.html"
   },
   {
     "id": 349,
@@ -4295,8 +4291,7 @@
     "sourceRevision": 46581,
     "title": "Cloaking",
     "description": "Hide in the shadows and move while hidden. At levels 1 and 2, you must stand next to a wall to activate the skill. Higher skill levels improve your movement speed while cloaked.",
-    "automatic": true,
-    "htmlFile": "en/349-26d82cf889944ed359bb.html"
+    "htmlFile": "en/349-8fdb9ae799f1db6d7177.html"
   },
   {
     "id": 349,
@@ -4304,26 +4299,23 @@
     "sourceRevision": 46581,
     "title": "Ocultamiento",
     "description": "Ocúltate en las sombras y muévete sin salir de tu escondite. En los niveles 1 y 2, debes estar junto a una pared para activar la habilidad.",
-    "automatic": true,
-    "htmlFile": "es/349-d225541f79d5f6a6a1a9.html"
+    "htmlFile": "es/349-0d5753b79f9215f0e87e.html"
   },
   {
     "id": 350,
     "locale": "en",
     "sourceRevision": 46582,
     "title": "Sonic Acceleration",
-    "description": "Improves katar acceleration and grants the following effects.",
-    "automatic": true,
-    "htmlFile": "en/350-794d9bc343860298b4f1.html"
+    "description": "Increases Sonic Blow’s damage and final chance to hit by 90%. For example, a 30% hit chance rises to 57%.",
+    "htmlFile": "en/350-f943f694f422e9168565.html"
   },
   {
     "id": 350,
     "locale": "es",
     "sourceRevision": 46582,
     "title": "Aceleración Sónica",
-    "description": "Mejora la técnica de aceleración con katar y otorga los siguientes efectos.",
-    "automatic": true,
-    "htmlFile": "es/350-b178f63af2c6a97e8dcc.html"
+    "description": "Aumenta un 90% el daño de Impacto Sónico y su probabilidad final de acertar. Por ejemplo, una probabilidad del 30% sube al 57%.",
+    "htmlFile": "es/350-679c9f0896a24db5fd29.html"
   },
   {
     "id": 351,
@@ -4331,8 +4323,7 @@
     "sourceRevision": 51207,
     "title": "Sonic Blow",
     "description": "Strike the target eight times in quick succession with a katar. Deals melee physical damage with a chance to inflict Stun.",
-    "automatic": true,
-    "htmlFile": "en/351-9212b79e372452cc9e9d.html"
+    "htmlFile": "en/351-7038c7ed0990e4d5480e.html"
   },
   {
     "id": 351,
@@ -4340,8 +4331,7 @@
     "sourceRevision": 51207,
     "title": "Impacto Sónico",
     "description": "Golpea al objetivo ocho veces seguidas con un katar. Inflige daño físico cuerpo a cuerpo y puede causar Aturdimiento.",
-    "automatic": true,
-    "htmlFile": "es/351-a562429e707a5b12c876.html"
+    "htmlFile": "es/351-d99e7a15e32bd2e73fe6.html"
   },
   {
     "id": 352,
@@ -4349,7 +4339,6 @@
     "sourceRevision": 46584,
     "title": "Venom Dust",
     "description": "Cover the ground in poisonous mist. Enemies in the area have a 100% chance to suffer Poison.",
-    "automatic": true,
     "htmlFile": "en/352-82f240ccbe20d06f0e20.html"
   },
   {
@@ -4358,7 +4347,6 @@
     "sourceRevision": 46584,
     "title": "Polvo de Veneno",
     "description": "Cubre el suelo con una niebla venenosa. Los enemigos que se encuentren en el área tienen un 100% de probabilidad de sufrir Veneno.",
-    "automatic": true,
     "htmlFile": "es/352-bef21e8bc4451350a5a0.html"
   },
   {
@@ -4367,7 +4355,6 @@
     "sourceRevision": 50192,
     "title": "Katar Mastery",
     "description": "Increases your ATK when wielding a katar.",
-    "automatic": true,
     "htmlFile": "en/353-6fdde54f1d6018df20a1.html"
   },
   {
@@ -4376,7 +4363,6 @@
     "sourceRevision": 50192,
     "title": "Maestría de Katar",
     "description": "Aumenta tu ATQ cuando empuñas un katar.",
-    "automatic": true,
     "htmlFile": "es/353-31a4ac53b95cebbf0daa.html"
   },
   {
@@ -4385,8 +4371,7 @@
     "sourceRevision": 46586,
     "title": "Righthand Mastery",
     "description": "When dual wielding, reduces the damage penalty for the weapon in your right hand.",
-    "automatic": true,
-    "htmlFile": "en/354-4c66071c13293d21e190.html"
+    "htmlFile": "en/354-f4c89b1be47d816563ab.html"
   },
   {
     "id": 354,
@@ -4394,8 +4379,7 @@
     "sourceRevision": 46586,
     "title": "Maestría de Mano Derecha",
     "description": "Al llevar dos armas, reduce la penalización de daño del arma de la mano derecha.",
-    "automatic": true,
-    "htmlFile": "es/354-0e4c7c32e6cb24f3e537.html"
+    "htmlFile": "es/354-41dc4c23a705316bc79b.html"
   },
   {
     "id": 355,
@@ -4403,8 +4387,7 @@
     "sourceRevision": 46587,
     "title": "Lefthand Mastery",
     "description": "When dual wielding, reduces the damage penalty for the weapon in your left hand.",
-    "automatic": true,
-    "htmlFile": "en/355-7cf42bff7d0c25cd2708.html"
+    "htmlFile": "en/355-1b6df6f41eb070be4928.html"
   },
   {
     "id": 355,
@@ -4412,8 +4395,7 @@
     "sourceRevision": 46587,
     "title": "Maestría de Mano Izquierda",
     "description": "Al llevar dos armas, reduce la penalización de daño del arma de la mano izquierda.",
-    "automatic": true,
-    "htmlFile": "es/355-8c3162cbef1c28c36ad2.html"
+    "htmlFile": "es/355-330f9a70d54f11fdc437.html"
   },
   {
     "id": 356,
@@ -4421,7 +4403,6 @@
     "sourceRevision": 46590,
     "title": "Poison React",
     "description": "Prepare to counter incoming physical attacks. An incoming physical attack of the following element can trigger a counterattack: Poison. The counterattack deals amplified damage.",
-    "automatic": true,
     "htmlFile": "en/356-ece1efe95d6e8ff1f171.html"
   },
   {
@@ -4430,7 +4411,6 @@
     "sourceRevision": 46590,
     "title": "Reacción Venenosa",
     "description": "Prepárate para contraatacar cuando recibas ataques físicos. Puedes contraatacar al recibir un ataque físico de elemento Veneno. El contraataque inflige daño amplificado.",
-    "automatic": true,
     "htmlFile": "es/356-01673958d0851c26d9a2.html"
   },
   {
@@ -4439,7 +4419,6 @@
     "sourceRevision": 46589,
     "title": "Grimtooth",
     "description": "Requires Hiding to be active. Use your katar to deal physical damage to the target and nearby enemies.",
-    "automatic": true,
     "htmlFile": "en/357-85607fa73c3f6d952779.html"
   },
   {
@@ -4448,7 +4427,6 @@
     "sourceRevision": 46589,
     "title": "Colmillo Sombrío",
     "description": "Requiere Ocultarse en estado activo. Usa tu katar para infligir daño físico al objetivo y a los enemigos cercanos.",
-    "automatic": true,
     "htmlFile": "es/357-1e43e8e3db2af3fb2e57.html"
   },
   {
@@ -4457,7 +4435,6 @@
     "sourceRevision": 46357,
     "title": "Create Deadly Poison",
     "description": "Try to make a Poison Bottle from the materials listed below. If you fail, you lose 25% of your HP. Chance = [20 + (DEX × 0.4) + (LUK × 0.2)]%",
-    "automatic": true,
     "htmlFile": "en/358-b10f19116d8c57c48aae.html"
   },
   {
@@ -4466,7 +4443,6 @@
     "sourceRevision": 46357,
     "title": "Crear Veneno Mortal",
     "description": "Intenta crear una Botella de Veneno con los materiales de la lista. Si fallas, pierdes el 25% de tus HP. Probabilidad = [20 + (DES × 0,4) + (SUE × 0,2)]%",
-    "automatic": true,
     "htmlFile": "es/358-42ffbfec160a33e395a1.html"
   },
   {
@@ -4474,27 +4450,24 @@
     "locale": "en",
     "sourceRevision": 51635,
     "title": "Soul Destroyer",
-    "description": "Strike the target’s soul to deal ranged physical damage. This skill can deal critical damage.Learn more The chance to land a critical hit equals half the CRIT of the caster.",
-    "automatic": true,
-    "htmlFile": "en/359-95fba13c1fc1d7089f2b.html"
+    "description": "Deals ranged physical damage. The chance to land a critical hit equals half your CRIT.",
+    "htmlFile": "en/359-c81c4c6d838d0beb859f.html"
   },
   {
     "id": 359,
     "locale": "es",
     "sourceRevision": 51635,
     "title": "Destructor de Almas",
-    "description": "Golpea el alma del objetivo para infligir daño físico a distancia. Esta habilidad puede infligir daño crítico.Más información",
-    "automatic": true,
-    "htmlFile": "es/359-03f6e5e59a1560cf7412.html"
+    "description": "Inflige daño físico a distancia. La probabilidad de asestar un golpe crítico equivale a la mitad de tu CRIT.",
+    "htmlFile": "es/359-44470167118f197a506c.html"
   },
   {
     "id": 360,
     "locale": "en",
     "sourceRevision": 46359,
     "title": "Enchant Deadly Poison",
-    "description": "Use a Poison Bottle to coat your weapon and gain bonus ATK. Each physical attack has a chance to inflict Fatal Poison at the target.",
-    "automatic": true,
-    "htmlFile": "en/360-b75acdbc862cca7cbbec.html"
+    "description": "Use a Poison Bottle to coat your weapon and gain bonus ATK. Each physical attack has a chance to inflict Fatal Poison on the target.",
+    "htmlFile": "en/360-32c611b60d47e849e7a4.html"
   },
   {
     "id": 360,
@@ -4502,8 +4475,7 @@
     "sourceRevision": 46359,
     "title": "Imbuir Veneno Mortal",
     "description": "Consume una Botella de Veneno para impregnar tu arma y aumentar tu ATQ. Cada ataque físico tiene una probabilidad de causar Veneno fatal al objetivo.",
-    "automatic": true,
-    "htmlFile": "es/360-fd282b8a2161ab22e581.html"
+    "htmlFile": "es/360-c80fe800d6eb1d6c3d00.html"
   },
   {
     "id": 361,
@@ -4511,7 +4483,6 @@
     "sourceRevision": 46360,
     "title": "Meteor Assault",
     "description": "Strike enemies in a 5×5-cell area centered on yourself. Deals melee physical damage with a chance to inflict Blindness, Stun or Bleeding.",
-    "automatic": true,
     "htmlFile": "en/361-163cfb4ffdca1797454f.html"
   },
   {
@@ -4520,7 +4491,6 @@
     "sourceRevision": 46360,
     "title": "Asalto Meteórico",
     "description": "Golpea a los enemigos en un área de 5×5 celdas a tu alrededor. Inflige daño físico cuerpo a cuerpo y puede causar Ceguera, Aturdimiento o Sangrado.",
-    "automatic": true,
     "htmlFile": "es/361-a8576c6a87fc46d38a2f.html"
   },
   {
@@ -4529,7 +4499,6 @@
     "sourceRevision": 46361,
     "title": "Advanced Katar Mastery",
     "description": "Increases physical damage when wielding a katar.",
-    "automatic": true,
     "htmlFile": "en/362-6b0fa6af3d8cccd7ce36.html"
   },
   {
@@ -4538,7 +4507,6 @@
     "sourceRevision": 46361,
     "title": "Maestría de Katar Avanzada",
     "description": "Aumenta el daño físico al empuñar un katar.",
-    "automatic": true,
     "htmlFile": "es/362-fd1e938ea93c0484baa6.html"
   },
   {
@@ -4546,18 +4514,16 @@
     "locale": "en",
     "sourceRevision": 46591,
     "title": "Phantom Menace",
-    "description": "Heighten your instincts to sense hidden enemies. Unleash a threatening attack. It only hits hidden enemies, including those usingHiding, Cloaking...).",
-    "automatic": true,
-    "htmlFile": "en/363-b750b2ce1740c38dfdbf.html"
+    "description": "Heighten your instincts to sense hidden enemies. Unleash a threatening attack. Only hits hidden targets (Hiding, Cloaking...).",
+    "htmlFile": "en/363-7f27995f44bdb6272607.html"
   },
   {
     "id": 363,
     "locale": "es",
     "sourceRevision": 46591,
     "title": "Amenaza de Fantasma",
-    "description": "Agudiza tus instintos para detectar enemigos ocultos. Lanza un ataque intimidante. Solo alcanza a enemigos ocultos, incluidos quienes usanOcultarse, Ocultamiento...).",
-    "automatic": true,
-    "htmlFile": "es/363-9643e842fbc23a445b70.html"
+    "description": "Agudiza tus instintos para detectar enemigos ocultos. Lanza un ataque intimidante. Solo alcanza a objetivos ocultos (Ocultarse, Ocultamiento...).",
+    "htmlFile": "es/363-0c09cf6f08bbe1f5b2ca.html"
   },
   {
     "id": 365,
@@ -4565,8 +4531,7 @@
     "sourceRevision": 46593,
     "title": "Poisonous Weapon",
     "description": "Coat your weapon with one poison. Increases melee physical damage. The poison you choose determines the bonus you receive. Basic attacks have a chance to poison the target.",
-    "automatic": true,
-    "htmlFile": "en/365-c156f452f1b740356fcf.html"
+    "htmlFile": "en/365-a56c6ef6ef1d4fdfccf7.html"
   },
   {
     "id": 365,
@@ -4574,8 +4539,7 @@
     "sourceRevision": 46593,
     "title": "Arma Venenosa",
     "description": "Impregna tu arma con una toxina. Aumenta el daño físico cuerpo a cuerpo. La toxina que elijas determina la bonificación que recibes.",
-    "automatic": true,
-    "htmlFile": "es/365-851c1fedcaf986ea152f.html"
+    "htmlFile": "es/365-abe5e10e01c8870f1eea.html"
   },
   {
     "id": 366,
@@ -4583,7 +4547,6 @@
     "sourceRevision": 51381,
     "title": "Cross Ripper Slasher",
     "description": "Throw your katars at the target. Requires an active Spin Count from Rolling Cutter. Deals ranged physical damage to the target.",
-    "automatic": true,
     "htmlFile": "en/366-1b7a1d9642ed2ff79d87.html"
   },
   {
@@ -4592,7 +4555,6 @@
     "sourceRevision": 51381,
     "title": "Hoja Cruzada Giratoria",
     "description": "Lanza tus katares al objetivo. Requiere tener activo el recuento de giros de Espiral Cortante. Inflige daño físico a distancia al objetivo.",
-    "automatic": true,
     "htmlFile": "es/366-3b071c28974bc5d2f7c7.html"
   },
   {
@@ -4601,8 +4563,7 @@
     "sourceRevision": 49712,
     "title": "New Poison Creation",
     "description": "Create poisons from the ingredients listed below. Your level of New Poison Research determines which poisons you can create.",
-    "automatic": true,
-    "htmlFile": "en/367-576fc971052c8beae548.html"
+    "htmlFile": "en/367-32449cdc29d8aaa3af56.html"
   },
   {
     "id": 367,
@@ -4610,8 +4571,7 @@
     "sourceRevision": 49712,
     "title": "Creación de Veneno Nuevo",
     "description": "Crea toxinas con los ingredientes de la tabla. Tu nivel de Investigación de Veneno Nuevo determina qué toxinas puedes crear.",
-    "automatic": true,
-    "htmlFile": "es/367-70f3fc5fec6c8f901f51.html"
+    "htmlFile": "es/367-139b27f1e10b6ac706bc.html"
   },
   {
     "id": 368,
@@ -4619,7 +4579,6 @@
     "sourceRevision": 46596,
     "title": "Weapon Crush",
     "description": "Counter an incoming attack. Requires the following stance: Counter Stance. Deals melee physical damage equal to 100% of your ATK.",
-    "automatic": true,
     "htmlFile": "en/368-a348e9357087aa3224f8.html"
   },
   {
@@ -4628,7 +4587,6 @@
     "sourceRevision": 46596,
     "title": "Golpe Desarmador",
     "description": "Contraataca al recibir un ataque. Requiere la siguiente postura: Postura contraria. Inflige daño físico cuerpo a cuerpo equivalente al 100% de tu ATQ.",
-    "automatic": true,
     "htmlFile": "es/368-1c140f2ba94b095a9e8f.html"
   },
   {
@@ -4637,7 +4595,6 @@
     "sourceRevision": 52040,
     "title": "Dark Claw",
     "description": "Rake the target with a crow’s claws. Deals melee physical damage and inflicts Dark Crow on the target.",
-    "automatic": true,
     "htmlFile": "en/369-dd1fa65f3eff43bad2b5.html"
   },
   {
@@ -4646,7 +4603,6 @@
     "sourceRevision": 52040,
     "title": "Garra Tenebrosa",
     "description": "Araña al objetivo con las garras de un cuervo. Inflige daño físico cuerpo a cuerpo y aplica Cuervo oscuro al objetivo.",
-    "automatic": true,
     "htmlFile": "es/369-7760822a4e0bf81545e4.html"
   },
   {
@@ -4655,8 +4611,7 @@
     "sourceRevision": 46598,
     "title": "Venom Pressure",
     "description": "Requires Poisonous Weapon to be active. Deals 1,000% melee physical damage to the target. Has a chance to inflict the effect of the poison coating your weapon.",
-    "automatic": true,
-    "htmlFile": "en/370-c21cfa44c2afc6d3f9b3.html"
+    "htmlFile": "en/370-a5b167d30f81d2acfe1e.html"
   },
   {
     "id": 370,
@@ -4664,260 +4619,231 @@
     "sourceRevision": 46598,
     "title": "Presión de Veneno",
     "description": "Requiere Arma Venenosa en estado activo. Inflige un 1000% de daño físico cuerpo a cuerpo al objetivo. Puede aplicar al objetivo el efecto de la toxina que impregna tu arma.",
-    "automatic": true,
-    "htmlFile": "es/370-b85c567c64426eeec83d.html"
+    "htmlFile": "es/370-516e58c93972be5d86a9.html"
   },
   {
     "id": 371,
     "locale": "en",
     "sourceRevision": 51380,
     "title": "Rolling Cutter",
-    "description": "Spins the katar to strike nearby opponents. Deals melee physical damage in the area. Each spin adds 1 to your Spin Count , up to a maximum of 10.",
-    "automatic": true,
-    "htmlFile": "en/371-f3c4b319070f313219cc.html"
+    "description": "Spins the katar to strike nearby opponents. Deals melee physical damage in the area. Each spin adds 1 to your Spin Count for a maximum of 10.",
+    "htmlFile": "en/371-efa10ec19d1ebd2736f0.html"
   },
   {
     "id": 371,
     "locale": "es",
     "sourceRevision": 51380,
     "title": "Espiral Cortante",
-    "description": "Gira el katar para golpear a los oponentes cercanos. Inflige daño físico cuerpo a cuerpo en el área. Cada vuelta suma 1 al recuento de giros , hasta un máximo de 10.",
-    "automatic": true,
-    "htmlFile": "es/371-6a100355887200cc7bea.html"
+    "description": "Gira el katar para golpear a los oponentes cercanos. Inflige daño físico cuerpo a cuerpo en el área. Cada vuelta suma 1 al recuento de giros hasta un máximo de 10.",
+    "htmlFile": "es/371-9c9755599930b9ffc2b0.html"
   },
   {
     "id": 372,
     "locale": "en",
     "sourceRevision": 51649,
     "title": "Cross Impact",
-    "description": "Move to the target and deal melee physical damage. This skill can deal critical damage.Learn more The chance to land a critical hit equals half the CRIT of the caster.",
-    "automatic": true,
-    "htmlFile": "en/372-6f2b60e7f73dcf0138c0.html"
+    "description": "Closes the distance to the target and deals melee physical damage. The chance to land a critical hit equals half your CRIT.",
+    "htmlFile": "en/372-a2055da26839485399ec.html"
   },
   {
     "id": 372,
     "locale": "es",
     "sourceRevision": 51649,
     "title": "Impacto Cruzado",
-    "description": "Acércate al objetivo e inflige daño físico cuerpo a cuerpo. Esta habilidad puede infligir daño crítico.Más información",
-    "automatic": true,
-    "htmlFile": "es/372-d96267fa2c3b0feb8380.html"
+    "description": "Te acerca al objetivo e inflige daño físico cuerpo a cuerpo. La probabilidad de asestar un golpe crítico equivale a la mitad de tu CRIT.",
+    "htmlFile": "es/372-73adaddefa07121b38a5.html"
   },
   {
     "id": 373,
     "locale": "en",
     "sourceRevision": 46602,
     "title": "Poisonous Smoke",
-    "description": "It spreads a thin layer of poisoned nebula on the ground.",
-    "automatic": true,
-    "htmlFile": "en/373-64bbb1f66e3ec7c49212.html"
+    "description": "Every 2 seconds, enemies in the mist have a 20% chance to suffer the effect of the poison applied with Poisonous Weapon.",
+    "htmlFile": "en/373-2cef2b9319a6f5164a64.html"
   },
   {
     "id": 373,
     "locale": "es",
     "sourceRevision": 46602,
     "title": "Humo Venenoso",
-    "description": "Esparga una fina capa de neblina venosa en el suelo.",
-    "automatic": true,
-    "htmlFile": "es/373-52187967fbe88077726f.html"
+    "description": "Cada 2 segundos, los enemigos dentro de la niebla tienen un 20% de probabilidad de sufrir el efecto de la toxina aplicada con Arma Venenosa.",
+    "htmlFile": "es/373-cb469163926cfd8fa4a9.html"
   },
   {
     "id": 374,
     "locale": "en",
     "sourceRevision": 46603,
     "title": "Cloaking Exceed",
-    "description": "Entered into a state of Hiding. It prevents the detection of Insects and demons. As active, dren SP It allows you to receive up to 3 attacks without canceling the effect.",
-    "automatic": true,
-    "htmlFile": "en/374-413d27e07447550001a0.html"
+    "description": "Enter a state of Hiding. Even the following cannot detect you: Insects and Demons.",
+    "htmlFile": "en/374-3b4aca065c4693d7c19d.html"
   },
   {
     "id": 374,
     "locale": "es",
     "sourceRevision": 46603,
     "title": "Senda Secreta",
-    "description": "Entrar en un estado de Ocultarse. Impide la detección hasta que Insectos y demonios.",
-    "automatic": true,
-    "htmlFile": "es/374-9c25a9f56550660a278c.html"
+    "description": "Entra en estado de Ocultarse. Tampoco pueden detectarte los insectos y demonios.",
+    "htmlFile": "es/374-fe5046887e31abccd001.html"
   },
   {
     "id": 375,
     "locale": "en",
     "sourceRevision": 46605,
     "title": "Dark Illusion",
-    "description": "They are quickly approached to the target. Deals ranged physical damage equal to 100% of the ATK. There is a chance to self-conduct Cross Impact at the learned level.",
-    "automatic": true,
-    "htmlFile": "en/375-8f1b66643b563aaf193e.html"
+    "description": "Close the distance to the target instantly. Deals ranged physical damage equal to 100% of your ATK. Has a chance to autocast Cross Impact at the level you have learned.",
+    "htmlFile": "en/375-2c6f2eed50b466a9ea99.html"
   },
   {
     "id": 375,
     "locale": "es",
     "sourceRevision": 46605,
     "title": "Ilusión Oscura",
-    "description": "Se acerca rápidamente al objetivo. Inflige daño físico a distancia equivalente al 100% del ATQ. Hay oportunidad de auto-conjurar Impacto Cruzado en el nivel aprendido.",
-    "automatic": true,
-    "htmlFile": "es/375-53b1e1de81884adb9b39.html"
+    "description": "Acércate al objetivo de inmediato. Inflige daño físico a distancia equivalente al 100% de tu ATQ. Puede lanzar automáticamente Impacto Cruzado al nivel que hayas aprendido.",
+    "htmlFile": "es/375-c60badf80be067c69251.html"
   },
   {
     "id": 376,
     "locale": "en",
     "sourceRevision": 46606,
     "title": "Hallucination Walk",
-    "description": "It makes hallucinatory movements in the character. Improved A Flee, Immunity is guaranteed Extreme Vacuum It is possible to block magic damage.",
-    "automatic": true,
-    "htmlFile": "en/376-a7b6e348410d61b66557.html"
+    "description": "Move unpredictably to evade attacks. Increases your Flee, grants immunity to Extreme Vacuum and gives you a chance to block magic damage.",
+    "htmlFile": "en/376-ddd724c4425306385052.html"
   },
   {
     "id": 376,
     "locale": "es",
     "sourceRevision": 46606,
     "title": "Marcha Alucinadora",
-    "description": "Realizan movimientos alucinatorios en el personaje. Mejora a Evasión, garantiza la inmunidad a Vacío Extremo Y tiene la oportunidad de bloquear daños mágicos.",
-    "automatic": true,
-    "htmlFile": "es/376-c26f00d4cbc6a3382375.html"
+    "description": "Muévete de forma impredecible para eludir ataques. Aumenta tu evasión, te otorga inmunidad contra Vacío Extremo y te permite bloquear daño mágico con cierta probabilidad.",
+    "htmlFile": "es/376-5a9fe05a463462150283.html"
   },
   {
     "id": 377,
     "locale": "en",
     "sourceRevision": 46607,
     "title": "New Poison Research",
-    "description": "It learns how to prepare new toxins and increases its resistance to them. Improves the chances of success New Poison Creation. Increases the duration of Enchant Deadly Poison.",
-    "automatic": true,
-    "htmlFile": "en/377-d85092e671970f61187f.html"
+    "description": "Learn to create new poisons and gain resistance to them. Increases the success chance of New Poison Creation. Extends the duration of Enchant Deadly Poison.",
+    "htmlFile": "en/377-a810dcf5960a95f6cb9a.html"
   },
   {
     "id": 377,
     "locale": "es",
     "sourceRevision": 46607,
     "title": "Investigación de Veneno Nuevo",
-    "description": "Aprende a preparar nuevas toxinas y aumenta su resistencia contra ellas. Mejora las posibilidades de éxito en Creación de Veneno Nuevo. Aumenta la duración de Imbuir Veneno Mortal.",
-    "automatic": true,
-    "htmlFile": "es/377-f51e4178d9f39ac1d182.html"
+    "description": "Aprende a crear nuevas toxinas y aumenta tu resistencia a ellas. Aumenta la probabilidad de éxito de Creación de Veneno Nuevo. Prolonga la duración de Imbuir Veneno Mortal.",
+    "htmlFile": "es/377-10290302030f923061d5.html"
   },
   {
     "id": 378,
     "locale": "en",
     "sourceRevision": 50632,
     "title": "Venom Impression",
-    "description": "It potentially puts its poison into enemies. Reduce the target's resistance to property attacks Poison. In monsters The duration is reduced by half.",
-    "automatic": true,
-    "htmlFile": "en/378-ba783b9c212937cc31dc.html"
+    "description": "Make the target more vulnerable to Poison damage. Reduces the target’s resistance to attacks of the following element: Poison.",
+    "htmlFile": "en/378-9e11fcdc8c0d28866a16.html"
   },
   {
     "id": 378,
     "locale": "es",
     "sourceRevision": 50632,
     "title": "Impresión Venenosa",
-    "description": "Potenciará su veneno en los enemigos. Reduce la resistencia del objetivo a los ataques de propiedad Veneno. En monstruos La duración se reduce por la mitad.",
-    "automatic": true,
-    "htmlFile": "es/378-2c05bb229e3c4c9eac73.html"
+    "description": "Vuelve al objetivo más vulnerable al daño de elemento Veneno. Reduce la resistencia del objetivo a los ataques de elemento Veneno.",
+    "htmlFile": "es/378-0f14b2db2ccecef09fc6.html"
   },
   {
     "id": 379,
     "locale": "en",
     "sourceRevision": 46609,
     "title": "Weapon Blocking",
-    "description": "React to an attack quickly. You have a chance to block physical body damage received. By activating, it gives the status of Reflections for 10 seconds.",
-    "automatic": true,
-    "htmlFile": "en/379-d8605524d6a568ce25e7.html"
+    "description": "Prepare to counter incoming attacks. Grants a chance to block incoming melee physical damage. A successful block grants Counter Stance for 10 seconds.",
+    "htmlFile": "en/379-3351db37aeccb9b691fc.html"
   },
   {
     "id": 379,
     "locale": "es",
     "sourceRevision": 46609,
     "title": "Bloqueo de Arma",
-    "description": "Reagir a un ataque rápidamente. Tiene la oportunidad de bloquear los daños físicos cuerpo a cuerpo recibidos. Al activar, se concede el estado de Reflexión por 10 segundos.",
-    "automatic": true,
-    "htmlFile": "es/379-d3ea66dbaa0445fae708.html"
+    "description": "Prepárate para contraatacar. Otorga una probabilidad de bloquear el daño físico cuerpo a cuerpo que recibas. Al bloquear un ataque entras en Postura contraria durante 10 segundos.",
+    "htmlFile": "es/379-3effc564f8686a46508e.html"
   },
   {
     "id": 380,
     "locale": "en",
     "sourceRevision": 51382,
     "title": "Counter Slash",
-    "description": "It can only be used in a state of Reflections. React to an enemy attack. Deals melee physical damage that ignores DEF of nearby enemies.",
-    "automatic": true,
-    "htmlFile": "en/380-dd44af64a41b320aa5d6.html"
+    "description": "Requires the following stance: Counter Stance. Retaliate against an enemy attack. Deals melee physical damage and ignores the DEF of nearby opponents.",
+    "htmlFile": "en/380-231a3c908f721a5952a9.html"
   },
   {
     "id": 380,
     "locale": "es",
     "sourceRevision": 51382,
     "title": "Contragolpe",
-    "description": "Sólo se puede utilizar en el estado de Reflexión. Reacción a un ataque enemigo. Inflige daño físico cuerpo a cuerpo que ignora DEF de los enemigos cercanos.",
-    "automatic": true,
-    "htmlFile": "es/380-f06b66392ef2f2d7cb58.html"
+    "description": "Requiere la siguiente postura: Postura contraria. Contraataca tras un ataque enemigo. Inflige daño físico cuerpo a cuerpo e ignora la DEF de los enemigos cercanos.",
+    "htmlFile": "es/380-5a70fbf081b87b919003.html"
   },
   {
     "id": 381,
     "locale": "en",
     "sourceRevision": 46612,
     "title": "Mug",
-    "description": "Try to extorc a Monster Normal once. If you are successful, you will receive a small amount of money. Zeny.",
-    "automatic": true,
-    "htmlFile": "en/381-1f470ca363f95e350247.html"
+    "description": "Try to take zeny from a monster without boss status. You can collect zeny only once from each monster. On success, you gain a small amount of zeny.",
+    "htmlFile": "en/381-dd3d26f1f28f1eb84789.html"
   },
   {
     "id": 381,
     "locale": "es",
     "sourceRevision": 46612,
     "title": "Robar Moneda",
-    "description": "Intentando extorcir un Monstruo normal una sola vez. En caso de éxito, recibirá una pequeña cantidad en Zeny.",
-    "automatic": true,
-    "htmlFile": "es/381-457c97206ea1badd7bb4.html"
+    "description": "Intenta robar zeny a un monstruo que no sea de tipo jefe. Solo puedes robarle zeny una vez a cada monstruo. Si tienes éxito, obtienes una pequeña cantidad de zeny.",
+    "htmlFile": "es/381-058a2705e74ebb8e4e56.html"
   },
   {
     "id": 382,
     "locale": "en",
     "sourceRevision": 51450,
     "title": "Back Stab",
-    "description": "It moves instantly to the back of the target, causing physical damage body to body. It can be used with any weapon, but with Adagas the target is hit twice.",
-    "automatic": true,
-    "htmlFile": "en/382-52f3a1b29ad3db3ff125.html"
+    "description": "Move behind the target instantly and deal melee physical damage. Usable with any weapon. A dagger hits the target twice. A bow deals half damage. This attack grants a bonus to Hit.",
+    "htmlFile": "en/382-91c0ebc56ae3f1073626.html"
   },
   {
     "id": 382,
     "locale": "es",
     "sourceRevision": 51450,
     "title": "Puñalada por la Espalda",
-    "description": "Se mueve instantáneamente hacia la parte trasera del objetivo, causando daño físico cuerpo a cuerpo.",
-    "automatic": true,
-    "htmlFile": "es/382-980fe8c8bdad2c51959d.html"
+    "description": "Colócate al instante detrás del objetivo e inflige daño físico cuerpo a cuerpo. Puedes usar cualquier arma. Si usas una daga, golpeas dos veces al objetivo.",
+    "htmlFile": "es/382-91debe2d68ee77ebe69c.html"
   },
   {
     "id": 383,
     "locale": "en",
     "sourceRevision": 51219,
     "title": "Sightless Mind",
-    "description": "Soon, I go out of Hiding, Surprising the opponents in the area. Deals melee physical damage with a chance to inflict Blindness and Stun.",
-    "automatic": true,
-    "htmlFile": "en/383-2b4de179ca9696296abc.html"
+    "description": "Emerge from Hiding, surprising opponents in the area. Deals melee physical damage with a chance to cause Blindness or Stun. Targets hit become vulnerable for 10 seconds.",
+    "htmlFile": "en/383-2075cc7bf44f4b3ec890.html"
   },
   {
     "id": 383,
     "locale": "es",
     "sourceRevision": 51219,
     "title": "Asalto",
-    "description": "De repente se va de Ocultarse, sorprendente a los oponentes en la zona. Inflige daño físico cuerpo a cuerpo y puede causar Ceguera y Aturdimiento.",
-    "automatic": true,
-    "htmlFile": "es/383-8efc4ab249ca955fb246.html"
+    "description": "Sal de Ocultarse, sorprendiendo a los enemigos del área. Inflige daño físico cuerpo a cuerpo y puede causar Ceguera o Aturdimiento.",
+    "htmlFile": "es/383-d77fa7302f9d55d7a5e3.html"
   },
   {
     "id": 384,
     "locale": "en",
     "sourceRevision": 42945,
     "title": "Close Confine",
-    "description": "Algem the opponent along with you, making both immobile for 10 seconds. After the immobilization, you win Flee +50. It is possible to use Skills, items Attack during this state.",
-    "automatic": true,
-    "htmlFile": "en/384-4ffde2d9c4bbf1cc2915.html"
+    "description": "Restrain one target, immobilizing both of you for 10 seconds. While holding the target, you gain Flee +50. While restrained, you can use skills, use items and attack.",
+    "htmlFile": "en/384-b58a8fe9e31267c8f6bd.html"
   },
   {
     "id": 384,
     "locale": "es",
     "sourceRevision": 42945,
     "title": "Confinamiento",
-    "description": "Algamar al oponente junto con usted, haciendo ambos inmóviles por 10 segundos. Después de inmobilizar, usted gana Evasión +50.",
-    "automatic": true,
-    "htmlFile": "es/384-6048de8cf398279fbe47.html"
+    "description": "Sujeta a un objetivo. Ambos quedan inmovilizados durante 10 segundos. Mientras sujetas al objetivo, obtienes Evasión +50.",
+    "htmlFile": "es/384-f3e6eef2f677f4e3d7de.html"
   },
   {
     "id": 385,
@@ -4988,234 +4914,208 @@
     "locale": "en",
     "sourceRevision": 46617,
     "title": "Gank",
-    "description": "By performing physical attacks body to body, it allows autocasting Steal at the highest level.",
-    "automatic": true,
-    "htmlFile": "en/389-e9b85652412fe74d78ad.html"
+    "description": "Melee physical attacks can autocast Steal at your highest learned level.",
+    "htmlFile": "en/389-71d575e016e1b06b0d62.html"
   },
   {
     "id": 389,
     "locale": "es",
     "sourceRevision": 46617,
     "title": "Arrebatador",
-    "description": "Al realizar ataques físicos cuerpo a cuerpo, permite auto-conjurar Robar en el nivel más alto aprendido.",
-    "automatic": true,
-    "htmlFile": "es/389-815bde26eba151e0de97.html"
+    "description": "Los ataques físicos cuerpo a cuerpo pueden lanzar automáticamente Robar al nivel más alto que hayas aprendido.",
+    "htmlFile": "es/389-d3bf2163c556dbb34897.html"
   },
   {
     "id": 390,
     "locale": "en",
     "sourceRevision": 50194,
     "title": "Vulture's Eye",
-    "description": "Increases Hit and the Range of ranged attacks.",
-    "automatic": true,
-    "htmlFile": "en/390-23b48f8e34ab8540f87d.html"
+    "description": "Increases your Hit and the range of ranged attacks.",
+    "htmlFile": "en/390-ce5e8bc61082263ccdfd.html"
   },
   {
     "id": 390,
     "locale": "es",
     "sourceRevision": 50194,
     "title": "Ojo de Buitre",
-    "description": "Aumenta la Precisión y el Alcance de los ataques a distancia.",
-    "automatic": true,
-    "htmlFile": "es/390-c2b454f6235d477fa848.html"
+    "description": "Aumenta tu Precisión y el alcance de los ataques a distancia.",
+    "htmlFile": "es/390-f92a80cb8593752fbba0.html"
   },
   {
     "id": 391,
     "locale": "en",
     "sourceRevision": 50446,
     "title": "Sword Mastery",
-    "description": "Increases ATK when wielding a one-handed sword or dagger.",
-    "automatic": true,
-    "htmlFile": "en/391-306fa3e9aeff7b563f5b.html"
+    "description": "Increases your ATK when using one-handed swords or daggers.",
+    "htmlFile": "en/391-06e864022204472125e8.html"
   },
   {
     "id": 391,
     "locale": "es",
     "sourceRevision": 50446,
     "title": "Maestría de Espada",
-    "description": "Aumenta el ATQ al empuñar una espada de una mano o una daga.",
-    "automatic": true,
-    "htmlFile": "es/391-cdc77b52546c671a73e9.html"
+    "description": "Aumenta tu ATQ al usar espadas de una mano o dagas.",
+    "htmlFile": "es/391-47a9c38bc9cf37febd69.html"
   },
   {
     "id": 392,
     "locale": "en",
     "sourceRevision": 39841,
     "title": "Piece",
-    "description": "The flag of the castle of a The Clan. A random image will appear in the emblem. The effect only passes after someone uses the ability. Remover.",
-    "automatic": true,
-    "htmlFile": "en/392-c641b707d28eb90c8937.html"
+    "description": "The Portuguese LATAM client lists this guild flag skill as unimplemented. The English and Spanish tooltips describe replacing the guild emblem.",
+    "htmlFile": "en/392-1da017acdc00c102ac20.html"
   },
   {
     "id": 392,
     "locale": "es",
     "sourceRevision": 39841,
     "title": "Grafiti de Bandera",
-    "description": "Vandaliza la bandera del castillo de un Clán. Una imagen aleatoria aparecerá en el lugar del emblema. El efecto sólo pasa después de que alguien utilice la habilidad Removedor.",
-    "automatic": true,
-    "htmlFile": "es/392-3318e0ca8acbac3e1639.html"
+    "description": "El cliente LATAM en portugués indica que esta habilidad de bandera de gremio no está implementada. Las descripciones en español e inglés explican cómo reemplaza el emblema.",
+    "htmlFile": "es/392-36cd8602576d43a75221.html"
   },
   {
     "id": 393,
     "locale": "en",
     "sourceRevision": 51778,
     "title": "Intimidate",
-    "description": "By suffering damage from an offensive ability, it allows you to copy it to be used. The copied skills appear in the tab [and c] the tree of skills.",
-    "automatic": true,
-    "htmlFile": "en/393-96314af221833683f220.html"
+    "description": "Copy one offensive skill at a time and gain attack speed. Your Intimidate level determines the highest skill level you can copy.",
+    "htmlFile": "en/393-1cbc69242292a0085241.html"
   },
   {
     "id": 393,
     "locale": "es",
     "sourceRevision": 51778,
     "title": "Plagio",
-    "description": "Al sufrir daños de una habilidad ofensiva, permite copiarla para ser utilizada. Las habilidades copiadas aparecen en la tabla [etc] el árbol de las habilidades.",
-    "automatic": true,
-    "htmlFile": "es/393-35915468b6ad00c6919a.html"
+    "description": "Copia una habilidad ofensiva a la vez y aumenta tu velocidad de ataque. Tu nivel de Plagio determina el nivel máximo de la habilidad que puedes copiar.",
+    "htmlFile": "es/393-950f7a8f97dce16aa75c.html"
   },
   {
     "id": 394,
     "locale": "en",
     "sourceRevision": 50364,
     "title": "Double Strafe",
-    "description": "Fires 2 arrows in 1 attack. Deals ranged physical damage and consumes only one arrow.",
-    "automatic": true,
-    "htmlFile": "en/394-fe2e3dd364855b368b22.html"
+    "description": "Strike twice with a single bow attack. Deals ranged physical damage and consumes only one arrow.",
+    "htmlFile": "en/394-3e7b083f5f86ca654c8f.html"
   },
   {
     "id": 394,
     "locale": "es",
     "sourceRevision": 50364,
     "title": "Disparo Doble",
-    "description": "Dispara 2 flechas en 1 ataque. Inflige daño físico a distancia y consume una sola flecha.",
-    "automatic": true,
-    "htmlFile": "es/394-1bb1ae0e5f32c573b2c3.html"
+    "description": "Golpea dos veces con un solo ataque de arco. Inflige daño físico a distancia y consume una sola flecha.",
+    "htmlFile": "es/394-027cf795d7dfee5fbd75.html"
   },
   {
     "id": 395,
     "locale": "en",
     "sourceRevision": 46621,
     "title": "Snatch",
-    "description": "It intimidates your opponent. Deals melee physical damage and teleports the caster and target to a random location on the map.",
-    "automatic": true,
-    "htmlFile": "en/395-115a25cadb88622c9d70.html"
+    "description": "Intimidate the target. Deals melee physical damage and teleports you and the target to a random location on the same map.",
+    "htmlFile": "en/395-daeb8d701d46e9d8578e.html"
   },
   {
     "id": 395,
     "locale": "es",
     "sourceRevision": 46621,
     "title": "Intimidación",
-    "description": "Intimita a su adversario. Inflige daño físico cuerpo a cuerpo y teletransporta al usuario y al objetivo a un punto aleatorio del mapa.",
-    "automatic": true,
-    "htmlFile": "es/395-f9799cf52a2bb36a8977.html"
+    "description": "Intimida al objetivo. Inflige daño físico cuerpo a cuerpo y te teletransporta junto con el objetivo a un lugar aleatorio del mismo mapa.",
+    "htmlFile": "es/395-eb5132997cc11d153727.html"
   },
   {
     "id": 396,
     "locale": "en",
     "sourceRevision": 46622,
     "title": "Divest Weapon",
-    "description": "Try to remove the weapon from the opponent, preventing him from temporarily equipping it. In monsters, Reduce the ATK in 25%.",
-    "automatic": true,
-    "htmlFile": "en/396-fab9b5a5e36b72e9943b.html"
+    "description": "Try to strip the target’s weapon and temporarily prevent them from equipping another. Against monsters, reduces their ATK by 25%.",
+    "htmlFile": "en/396-b690c15bd0fb57b2b2de.html"
   },
   {
     "id": 396,
     "locale": "es",
     "sourceRevision": 46622,
     "title": "Quitar Arma",
-    "description": "Tenta eliminar el arma del oponente, impidiéndole equiparla temporalmente. En monstruos, Reduce el ATQ en el 25%.",
-    "automatic": true,
-    "htmlFile": "es/396-a6a922f22d667837b30b.html"
+    "description": "Intenta desequipar el arma del objetivo e impedirle equipar otra durante un tiempo. Contra monstruos, reduce su ATQ un 25%.",
+    "htmlFile": "es/396-d1777dca8ff7e77c1f19.html"
   },
   {
     "id": 397,
     "locale": "en",
     "sourceRevision": 46624,
     "title": "Divest Armor",
-    "description": "Try to remove the opponent's armor, preventing him from temporarily equipping it. In monsters, Reduce the VIT in 40%.",
-    "automatic": true,
-    "htmlFile": "en/397-4376fa0f4346961c3e42.html"
+    "description": "Try to strip the target’s armor and temporarily prevent them from equipping another suit of armor. Against monsters, reduces their VIT by 40%.",
+    "htmlFile": "en/397-e8071259a8df321c0b77.html"
   },
   {
     "id": 397,
     "locale": "es",
     "sourceRevision": 46624,
     "title": "Quitar Armadura",
-    "description": "Tenta eliminar la armadura del oponente, impidiéndole equiparla temporalmente. En monstruos, Reduce a VIT en el 40%.",
-    "automatic": true,
-    "htmlFile": "es/397-9b419cb887e0859234b8.html"
+    "description": "Intenta desequipar la armadura del objetivo e impedirle equipar otra durante un tiempo. Contra monstruos, reduce su VIT un 40%.",
+    "htmlFile": "es/397-e1fc07172d0cbb716eae.html"
   },
   {
     "id": 398,
     "locale": "en",
     "sourceRevision": 51973,
     "title": "Divest Helm",
-    "description": "Try to remove the opponent’s head-to-head equipment, preventing him from equipping it temporarily. In monsters, Reduce the INT in 40%.",
-    "automatic": true,
-    "htmlFile": "en/398-9b3b5ca11e4d33a0927c.html"
+    "description": "Try to strip the target’s upper headgear and temporarily prevent them from equipping another piece. Against monsters, reduces their INT by 40%.",
+    "htmlFile": "en/398-50b13b0e4f9cbc05bd5f.html"
   },
   {
     "id": 398,
     "locale": "es",
     "sourceRevision": 51973,
     "title": "Quitar Yelmo",
-    "description": "Trate de eliminar el equipo de cabeza del oponente, impidiéndolo equiparlo temporalmente. En monstruos, Reduce a INT en el 40%.",
-    "automatic": true,
-    "htmlFile": "es/398-958ed45d30b363b7fc75.html"
+    "description": "Intenta desequipar el accesorio de cabeza superior del objetivo e impedirle equipar otro durante un tiempo. Contra monstruos, reduce su INT un 40%.",
+    "htmlFile": "es/398-c9554d8af3d277a8282c.html"
   },
   {
     "id": 399,
     "locale": "en",
     "sourceRevision": 46626,
     "title": "Divest Shield",
-    "description": "Try to remove the opponent’s shield, preventing him from temporarily equipping it. In monsters, Reduce the DEF in 15 percent.",
-    "automatic": true,
-    "htmlFile": "en/399-feaf8e4b07517461b3d7.html"
+    "description": "Try to strip the target’s shield and temporarily prevent them from equipping another. Against monsters, reduces their DEF by 15%.",
+    "htmlFile": "en/399-95fd1a83a9adebdd263f.html"
   },
   {
     "id": 399,
     "locale": "es",
     "sourceRevision": 46626,
     "title": "Quitar Escudo",
-    "description": "Tenta eliminar el escudo del oponente, impidiéndole equiparlo temporalmente. En monstruos, Reduce a DEF en el 15%.",
-    "automatic": true,
-    "htmlFile": "es/399-0c611c94f73a32e97386.html"
+    "description": "Intenta desequipar el escudo del objetivo e impedirle equipar otro durante un tiempo. Contra monstruos, reduce su DEF un 15%.",
+    "htmlFile": "es/399-c0e3b7be0ba090a18214.html"
   },
   {
     "id": 400,
     "locale": "en",
     "sourceRevision": 46627,
     "title": "Stalk",
-    "description": "It allows you to move while you are in Hiding. Raising the skill level restores the speed of movement and reduced.",
-    "automatic": true,
-    "htmlFile": "en/400-197e1769ecf928929470.html"
+    "description": "Allows you to move while using Hiding. Higher skill levels offset the penalty to movement speed while hidden.",
+    "htmlFile": "en/400-b4adf5f444b10e3ea8ed.html"
   },
   {
     "id": 400,
     "locale": "es",
     "sourceRevision": 46627,
     "title": "Acechar",
-    "description": "Permite moverse mientras está en Ocultarse. Subir el nivel de la habilidad permite recuperar la Velocidad de movimiento reducida .",
-    "automatic": true,
-    "htmlFile": "es/400-1197e55b0a83a867c257.html"
+    "description": "Te permite moverte mientras usas Ocultarse. Cada nivel de habilidad reduce la penalización de velocidad de movimiento mientras estás oculto.",
+    "htmlFile": "es/400-a55d79a473fa5f389ea0.html"
   },
   {
     "id": 401,
     "locale": "en",
     "sourceRevision": 46628,
     "title": "Stealth",
-    "description": "It is used to prevent the detection of skills such as Ruwach and Sight. After 10 seconds invisible, a bonus of STR It will be given for 30 seconds.",
-    "automatic": true,
-    "htmlFile": "en/401-2f1bf4e9bef9401544d5.html"
+    "description": "Hide from detection skills such as Ruwach and Sight. After 10 seconds hidden, you gain bonus STR for 30 seconds.",
+    "htmlFile": "en/401-523ec58509caf10d2722.html"
   },
   {
     "id": 401,
     "locale": "es",
     "sourceRevision": 46628,
     "title": "Sigilo",
-    "description": "Se esconde para evitar la detección de habilidades como Revelación y Visión. Después de 10 segundos invisibles, un bonifico de FUE Se dará 30 segundos.",
-    "automatic": true,
-    "htmlFile": "es/401-2affa20e364654858258.html"
+    "description": "Ocúltate para evitar que te detecten habilidades como Revelación y Visión. Tras permanecer oculto 10 segundos, recibes una bonificación de FUE durante 30 segundos.",
+    "htmlFile": "es/401-baa4d3ec276c22ea83a1.html"
   },
   {
     "id": 402,
@@ -7948,7 +7848,7 @@
     "title": "Magnetic Field",
     "description": "It produces a field around M.E.C.H.A. It immobilizes opponents and the user itself. The 50th SP by user and the target.",
     "automatic": true,
-    "htmlFile": "en/564-1916184618d635568330.html"
+    "htmlFile": "en/564-0bedd7dcc5f2fc6b3fc5.html"
   },
   {
     "id": 564,
@@ -7957,7 +7857,7 @@
     "title": "Campo Magnético",
     "description": "Producir un campo alrededor de M.E.C.H.A. Imobiliza a los oponentes y al propio usuario. Drena 50 de SP por segundo del usuario y de los objetivos afectados.",
     "automatic": true,
-    "htmlFile": "es/564-c2511830f6efcdea2343.html"
+    "htmlFile": "es/564-dafe6798c019ad88b55b.html"
   },
   {
     "id": 565,
@@ -8635,7 +8535,7 @@
     "sourceRevision": 46345,
     "title": "Vaporize",
     "description": "Puts the homunculus to sleep. To wake it, use Call Homunculus.",
-    "htmlFile": "en/604-2f2c707af94081c4bc8d.html"
+    "htmlFile": "en/604-0a656685cb4bc9a9d781.html"
   },
   {
     "id": 604,
@@ -8643,7 +8543,7 @@
     "sourceRevision": 46345,
     "title": "Evaporización",
     "description": "Pone al homúnculo a dormir. Para despertarlo, usa Invocar Homúnculo.",
-    "htmlFile": "es/604-ca87e5e8d68868d90e53.html"
+    "htmlFile": "es/604-370f6470d245e916c2b9.html"
   },
   {
     "id": 605,
@@ -11885,7 +11785,7 @@
     "sourceRevision": 41972,
     "title": "Illusion - Bewitch",
     "description": "Uses a genjutsu illusion. May swap your position with the target's, inflicting Confusion with a 25% chance on you and a 75% chance on your opponent.",
-    "htmlFile": "en/815-a6ade4a409e3f3e2d087.html"
+    "htmlFile": "en/815-7e760c17df1f4ba7d858.html"
   },
   {
     "id": 815,
@@ -11893,7 +11793,7 @@
     "sourceRevision": 41972,
     "title": "Ilusión: Embrujo",
     "description": "Usa una ilusión de genjutsu. Puede intercambiar tu posición con la del objetivo y causar Confusión con un 25% de probabilidad para ti y un 75% para el enemigo.",
-    "htmlFile": "es/815-83b39c60e8235c3b812a.html"
+    "htmlFile": "es/815-317fd6e27130a6fbb0a4.html"
   },
   {
     "id": 816,
@@ -14349,8 +14249,7 @@
     "sourceRevision": 42187,
     "title": "Crusader",
     "description": "Crusaders use their shields both to guard against attacks and to strike their opponents.",
-    "automatic": true,
-    "htmlFile": "en/1745-eda3ef37b4b1e1c7ce60.html"
+    "htmlFile": "en/1745-828fd4a90f9e30ff3885.html"
   },
   {
     "id": 1745,
@@ -14358,8 +14257,7 @@
     "sourceRevision": 42187,
     "title": "Cruzado",
     "description": "Los Cruzados usan el escudo tanto para protegerse de los ataques como para golpear a sus adversarios.",
-    "automatic": true,
-    "htmlFile": "es/1745-51d7fa7b8ca0800462f9.html"
+    "htmlFile": "es/1745-c8649b4213ce67f1560d.html"
   },
   {
     "id": 1746,
@@ -14367,8 +14265,7 @@
     "sourceRevision": 37566,
     "title": "Lord Knight",
     "description": "The Lord Knight job follows High Swordman. Its skill tree includes Bowling Bash and Aura Blade.",
-    "automatic": true,
-    "htmlFile": "en/1746-623aca65f3a85d49cef8.html"
+    "htmlFile": "en/1746-95bd11d33780c0586bc9.html"
   },
   {
     "id": 1746,
@@ -14376,26 +14273,23 @@
     "sourceRevision": 37566,
     "title": "Lord Caballero",
     "description": "Puedes pasar de Espadachín T. a Lord Caballero. Entre sus habilidades están Golpe Expansivo y Aura de Espada.",
-    "automatic": true,
-    "htmlFile": "es/1746-7ff2121b7f1c8b3d66a3.html"
+    "htmlFile": "es/1746-91fe82c961f9038adeac.html"
   },
   {
     "id": 1747,
     "locale": "en",
     "sourceRevision": 44361,
     "title": "Rune Knight",
-    "description": "Mixing the power of the sword with the arcanic energy, the Rune Knights chose to follow the path of war.",
-    "automatic": true,
-    "htmlFile": "en/1747-f48cc901eeb446bb5d9d.html"
+    "description": "Rune Knights combine swordsmanship with arcane magic.",
+    "htmlFile": "en/1747-c1e8cf74e33e4923a36d.html"
   },
   {
     "id": 1747,
     "locale": "es",
     "sourceRevision": 44361,
     "title": "Caballero Rúnico",
-    "description": "Mezclando el poder de la espada con la energía arcana, los Caballeros Rúnicos optaron por seguir el camino de la guerra.",
-    "automatic": true,
-    "htmlFile": "es/1747-8654be7188e39328e3ad.html"
+    "description": "Los Caballeros Rúnicos combinan la esgrima con la magia arcana.",
+    "htmlFile": "es/1747-32c9d19893a70b8bb320.html"
   },
   {
     "id": 1748,
@@ -14403,8 +14297,7 @@
     "sourceRevision": 44362,
     "title": "Royal Guard",
     "description": "The Royal Guard job follows Paladin. Its skill tree includes Vanishing Point and Genesis Ray.",
-    "automatic": true,
-    "htmlFile": "en/1748-6088ca949854327c2955.html"
+    "htmlFile": "en/1748-def71e563ea1ae7fda7d.html"
   },
   {
     "id": 1748,
@@ -14412,8 +14305,7 @@
     "sourceRevision": 44362,
     "title": "Guardia Real",
     "description": "Puedes pasar de Paladín a Guardia Real. Entre sus habilidades están Punto de Fuga y Rayo Génesis.",
-    "automatic": true,
-    "htmlFile": "es/1748-ec1c52a5ea7df4132c27.html"
+    "htmlFile": "es/1748-cadd6037f6aeb97e0369.html"
   },
   {
     "id": 1749,
@@ -14453,8 +14345,7 @@
     "sourceRevision": 42234,
     "title": "Rogue",
     "description": "The Rogue job follows Thief. Its skill tree includes Back Stab and Double Strafe.",
-    "automatic": true,
-    "htmlFile": "en/1751-abd1a8e2efec1b42a82e.html"
+    "htmlFile": "en/1751-fb5c54b4b31ef4eca3b9.html"
   },
   {
     "id": 1751,
@@ -14462,8 +14353,7 @@
     "sourceRevision": 42234,
     "title": "Pícaro",
     "description": "Puedes pasar de Ladrón a Pícaro. Entre sus habilidades están Puñalada por la Espalda y Disparo Doble.",
-    "automatic": true,
-    "htmlFile": "es/1751-c3b1c576893cd9422eac.html"
+    "htmlFile": "es/1751-7aea815947e22df08e30.html"
   },
   {
     "id": 1752,
@@ -14471,8 +14361,7 @@
     "sourceRevision": 34222,
     "title": "Assassin Cross",
     "description": "The Assassin Cross job follows High Thief. Its skill tree includes Katar Mastery and Cloaking.",
-    "automatic": true,
-    "htmlFile": "en/1752-f2a380314d99f8f46e16.html"
+    "htmlFile": "en/1752-88d349b532cfbc43d111.html"
   },
   {
     "id": 1752,
@@ -14480,8 +14369,7 @@
     "sourceRevision": 34222,
     "title": "Asesino Cruzado",
     "description": "Puedes pasar de Ladrón T. a Asesino Cruzado. Entre sus habilidades están Maestría de Katar y Ocultamiento.",
-    "automatic": true,
-    "htmlFile": "es/1752-33e9485a11dfaca7476f.html"
+    "htmlFile": "es/1752-d3f3b843e5e824ad25b7.html"
   },
   {
     "id": 1753,
@@ -14489,8 +14377,7 @@
     "sourceRevision": 36366,
     "title": "Paladin",
     "description": "The Paladin job follows High Swordman. Its skill tree includes Holy Cross and Faith.",
-    "automatic": true,
-    "htmlFile": "en/1753-0314a54ff022dfd067ae.html"
+    "htmlFile": "en/1753-03c31d3a42a742f241ab.html"
   },
   {
     "id": 1753,
@@ -14498,8 +14385,7 @@
     "sourceRevision": 36366,
     "title": "Paladín",
     "description": "Puedes pasar de Espadachín T. a Paladín. Entre sus habilidades están Cruz Sagrada y Fe.",
-    "automatic": true,
-    "htmlFile": "es/1753-563495b37e5fbd84ac5d.html"
+    "htmlFile": "es/1753-920a2b3a77183ea6094f.html"
   },
   {
     "id": 1754,
@@ -14507,8 +14393,7 @@
     "sourceRevision": 36368,
     "title": "Stalker",
     "description": "The Stalker job follows High Thief. Its skill tree includes Back Stab and Double Strafe.",
-    "automatic": true,
-    "htmlFile": "en/1754-cd35fbb11ab206ffa3b0.html"
+    "htmlFile": "en/1754-20213ef07a19374949a3.html"
   },
   {
     "id": 1754,
@@ -14516,8 +14401,7 @@
     "sourceRevision": 36368,
     "title": "Perseguidor",
     "description": "Puedes pasar de Ladrón T. a Perseguidor. Entre sus habilidades están Puñalada por la Espalda y Disparo Doble.",
-    "automatic": true,
-    "htmlFile": "es/1754-441363a807ef859abf4b.html"
+    "htmlFile": "es/1754-b3a5c00a02c2d8e1bb49.html"
   },
   {
     "id": 1755,
@@ -14525,8 +14409,7 @@
     "sourceRevision": 44368,
     "title": "Glt. Cross",
     "description": "The Glt. Cross job follows Assassin Cross. Its skill tree includes New Poison Research and Rolling Cutter.",
-    "automatic": true,
-    "htmlFile": "en/1755-62cfa2425dc944a292e3.html"
+    "htmlFile": "en/1755-daccebf6ffb7dff02e0e.html"
   },
   {
     "id": 1755,
@@ -14534,8 +14417,7 @@
     "sourceRevision": 44368,
     "title": "Cortador de Cruces",
     "description": "Puedes pasar de Asesino Cruzado a Cortador de Cruces. Entre sus habilidades están Investigación de Veneno Nuevo y Espiral Cortante.",
-    "automatic": true,
-    "htmlFile": "es/1755-647ec89bb1ce556d93bd.html"
+    "htmlFile": "es/1755-9fc251315f28e27ac00b.html"
   },
   {
     "id": 1756,
@@ -14543,8 +14425,7 @@
     "sourceRevision": 44369,
     "title": "Shadow Chaser",
     "description": "The Shadow Chaser job follows Stalker. Its skill tree includes Fatal Menace and Triangle Shot.",
-    "automatic": true,
-    "htmlFile": "en/1756-bf3ed66889258930197e.html"
+    "htmlFile": "en/1756-a2324ae6ebb00019cbbe.html"
   },
   {
     "id": 1756,
@@ -14552,8 +14433,7 @@
     "sourceRevision": 44369,
     "title": "Perseguidor de Sombras",
     "description": "Puedes pasar de Perseguidor a Perseguidor de Sombras. Entre sus habilidades están Amenaza Mortal y Tiro Triangular.",
-    "automatic": true,
-    "htmlFile": "es/1756-09085ec59a362b579085.html"
+    "htmlFile": "es/1756-3290d79aa16d3ec5312e.html"
   },
   {
     "id": 1757,
@@ -14577,8 +14457,7 @@
     "sourceRevision": 42276,
     "title": "Hunter",
     "description": "The Hunter job follows Archer. Its skill tree includes Land Mine and Blitz Beat.",
-    "automatic": true,
-    "htmlFile": "en/1758-4a7c8027157e070e1ec8.html"
+    "htmlFile": "en/1758-ab9efd807de2af9ba56f.html"
   },
   {
     "id": 1758,
@@ -14586,8 +14465,7 @@
     "sourceRevision": 42276,
     "title": "Cazador",
     "description": "Puedes pasar de Arquero a Cazador. Entre sus habilidades están Mina Terrestre y Bombardeo Feroz.",
-    "automatic": true,
-    "htmlFile": "es/1758-375a7a3f88b2d8e7f029.html"
+    "htmlFile": "es/1758-a19fe6ffe6f822bf14ab.html"
   },
   {
     "id": 1759,
@@ -14595,8 +14473,7 @@
     "sourceRevision": 38779,
     "title": "Sniper",
     "description": "The Sniper job follows High Archer. Its skill tree includes Land Mine and Blitz Beat.",
-    "automatic": true,
-    "htmlFile": "en/1759-2ca27b9f3d47fa9828c7.html"
+    "htmlFile": "en/1759-c6599624470b67a0a8dc.html"
   },
   {
     "id": 1759,
@@ -14604,8 +14481,7 @@
     "sourceRevision": 38779,
     "title": "Francotirador",
     "description": "Puedes pasar de Arquero T. a Francotirador. Entre sus habilidades están Mina Terrestre y Bombardeo Feroz.",
-    "automatic": true,
-    "htmlFile": "es/1759-d7f47f67753e383c8c11.html"
+    "htmlFile": "es/1759-249bd1923b126f54bc53.html"
   },
   {
     "id": 1760,
@@ -14613,8 +14489,7 @@
     "sourceRevision": 34228,
     "title": "Minstrel",
     "description": "The Minstrel job follows High Archer. Its skill tree includes Music Lessons and Acoustic Rhythm.",
-    "automatic": true,
-    "htmlFile": "en/1760-d013f6ec2781a7b5c3dc.html"
+    "htmlFile": "en/1760-42374fcf64423471702c.html"
   },
   {
     "id": 1760,
@@ -14622,8 +14497,7 @@
     "sourceRevision": 34228,
     "title": "Ministril",
     "description": "Puedes pasar de Arquero T. a Ministril. Entre sus habilidades están Lecciones de Música y Ritmo Acústico.",
-    "automatic": true,
-    "htmlFile": "es/1760-340e65a8b565368bf5e4.html"
+    "htmlFile": "es/1760-87c8bebaae01ec4d4cd9.html"
   },
   {
     "id": 1761,
@@ -14631,8 +14505,7 @@
     "sourceRevision": 34230,
     "title": "Destiny Dancer",
     "description": "The Destiny Dancer job follows High Archer. Its skill tree includes Dance Lessons and Acoustic Rhythm.",
-    "automatic": true,
-    "htmlFile": "en/1761-9492096d70a9d7603be2.html"
+    "htmlFile": "en/1761-8cebe5f992c2df7fb30e.html"
   },
   {
     "id": 1761,
@@ -14640,8 +14513,7 @@
     "sourceRevision": 34230,
     "title": "Gitana",
     "description": "Puedes pasar de Arquero T. a Gitana. Entre sus habilidades están Lecciones de Baile y Ritmo Acústico.",
-    "automatic": true,
-    "htmlFile": "es/1761-35c753e43f4bf830b628.html"
+    "htmlFile": "es/1761-7939a5075703f861a26c.html"
   },
   {
     "id": 1762,
@@ -15576,7 +15448,7 @@
     "title": "Dyes",
     "description": "Find Louitz in Alberta and Molgenstein in Geffen to learn how to make the solutions used to produce dyes.",
     "automatic": true,
-    "htmlFile": "en/2135-e97b89081f5dc0429580.html"
+    "htmlFile": "en/2135-458cc615b88c90c0c5d4.html"
   },
   {
     "id": 2135,
@@ -15585,7 +15457,7 @@
     "title": "Tintes",
     "description": "Busca a Louitz en Alberta y a Molgenstein en Geffen para aprender a preparar las soluciones que se usan para fabricar tintes.",
     "automatic": true,
-    "htmlFile": "es/2135-9d157f6f4c55a82bf4ff.html"
+    "htmlFile": "es/2135-13d4599164b94de1a7c3.html"
   },
   {
     "id": 2136,
@@ -15903,19 +15775,19 @@
     "id": 2155,
     "locale": "en",
     "sourceRevision": 44634,
-    "title": "The Solitary Father",
+    "title": "The Lonely Father",
     "description": "1 Illusion Flower 2 Hammers of Blacksmith 1 Emperium Anvil 90 Minerais aleatórios",
     "automatic": true,
-    "htmlFile": "en/2155-126c22c8b4bd3679f982.html"
+    "htmlFile": "en/2155-3ffbccffacd0f3f86487.html"
   },
   {
     "id": 2155,
     "locale": "es",
     "sourceRevision": 44634,
-    "title": "Padre solitario",
+    "title": "El padre solitario",
     "description": "1 Flor de ilusión 2 Martillos de Herrero 1 Yunque de emperium 90 Minerais aleatórios",
     "automatic": true,
-    "htmlFile": "es/2155-9d1874301c1e966e1b71.html"
+    "htmlFile": "es/2155-a346de7847006cff3f8e.html"
   },
   {
     "id": 2156,
@@ -16216,7 +16088,7 @@
     "title": "Juperos Core",
     "description": "1 Crest Piece (Blue) 1 Crest Piece (Blue) 1 Crest Piece (Blue)",
     "automatic": true,
-    "htmlFile": "en/2174-ed2d28be56e42fc973e5.html"
+    "htmlFile": "en/2174-7c213a83c9cc91c59d63.html"
   },
   {
     "id": 2174,
@@ -16225,7 +16097,7 @@
     "title": "Núcleo de Juperos",
     "description": "1 Trozo de emblema (verde) 1 Trozo de emblema (naranja) 1 Trozo de emblema (morado)",
     "automatic": true,
-    "htmlFile": "es/2174-2b50a203c3e283922def.html"
+    "htmlFile": "es/2174-9a73feefd80987a19a3d.html"
   },
   {
     "id": 2175,
@@ -16386,7 +16258,7 @@
     "title": "The Rebellion",
     "description": "Begin with the NPC “Shede” at hugel (70, 137). The quest requires base level 60.",
     "automatic": true,
-    "htmlFile": "en/2184-27dbdad41be114c0083e.html"
+    "htmlFile": "en/2184-6c8565f4ea2d5b53f81c.html"
   },
   {
     "id": 2184,
@@ -16395,7 +16267,7 @@
     "title": "La rebelión",
     "description": "Empieza con el personaje «Shede» en hugel (70, 137). Necesitas nivel base 60.",
     "automatic": true,
-    "htmlFile": "es/2184-f138d383d266ef4b331d.html"
+    "htmlFile": "es/2184-b100b32419f959edbed1.html"
   },
   {
     "id": 2185,
@@ -16504,7 +16376,7 @@
     "title": "Bard’s Tale",
     "description": "Clear a bard’s name before Rune-Midgard’s intelligence service arrests him for spying.",
     "automatic": true,
-    "htmlFile": "en/2191-43f8a6f4edd00c65d8eb.html"
+    "htmlFile": "en/2191-68aac607b28bdaa1f16d.html"
   },
   {
     "id": 2191,
@@ -16513,7 +16385,7 @@
     "title": "Relato del bardo",
     "description": "Ayuda a un bardo a demostrar su inocencia antes de que los servicios secretos de Rune-Midgard lo arresten por espionaje.",
     "automatic": true,
-    "htmlFile": "es/2191-b55753ac23fa97a044e5.html"
+    "htmlFile": "es/2191-3451fe4a28106b23656c.html"
   },
   {
     "id": 2192,
@@ -16538,7 +16410,7 @@
     "title": "Brothers in Veins",
     "description": "12 Milk 60 Jellopys 7 Empty Bottles 5 Monster's Feed 1 Unripe Apple 2 Yellow Potions 1 Steel",
     "automatic": true,
-    "htmlFile": "en/2193-2ce52220535bc144627f.html"
+    "htmlFile": "en/2193-972683f7a67f362b5743.html"
   },
   {
     "id": 2193,
@@ -16547,7 +16419,7 @@
     "title": "Hermanos en Veins",
     "description": "12 Leche 60 Jellopys 7 Botellas Vacías 5 Comida para Monstruos 1 Manzana Verde 2 Pociones Amarillas 1 Acero",
     "automatic": true,
-    "htmlFile": "es/2193-e58b83f045e2db1e7676.html"
+    "htmlFile": "es/2193-a6ec564b26684078d20f.html"
   },
   {
     "id": 2194,
@@ -16770,7 +16642,7 @@
     "title": "Crow of Destiny",
     "description": "Help a reader find his favorite author and discover why the stories he thought were fiction seem familiar.",
     "automatic": true,
-    "htmlFile": "en/2207-b2e1673e9991a03659be.html"
+    "htmlFile": "en/2207-a14d37b79131b8664fef.html"
   },
   {
     "id": 2207,
@@ -16779,7 +16651,7 @@
     "title": "El cuervo del destino",
     "description": "Ayuda a un lector a buscar a su autor favorito y descubre por qué le resultan familiares unas historias que creía ficticias.",
     "automatic": true,
-    "htmlFile": "es/2207-38702ea0a5e11c7aa564.html"
+    "htmlFile": "es/2207-2fd6f0ef262071ce836c.html"
   },
   {
     "id": 2208,
@@ -16788,16 +16660,16 @@
     "title": "Endless Tower",
     "description": "Sail from Alberta to a mysterious island and climb the tower that rises above the clouds.",
     "automatic": true,
-    "htmlFile": "en/2208-5153115a3c7880b76d5e.html"
+    "htmlFile": "en/2208-38eb45c38ea8e6be7e2b.html"
   },
   {
     "id": 2208,
     "locale": "es",
     "sourceRevision": 48329,
-    "title": "Torre sin Fin",
+    "title": "Torre sin fin",
     "description": "Zarpa de Alberta hacia una isla misteriosa y sube a la torre que se alza sobre las nubes.",
     "automatic": true,
-    "htmlFile": "es/2208-ee4b6c1e55122d6e7fa2.html"
+    "htmlFile": "es/2208-cd104559fcb9490fa6a0.html"
   },
   {
     "id": 2209,
@@ -16892,7 +16764,7 @@
     "title": "Discovering a New Environment",
     "description": "Begin with the NPC “Marian” at mid_camp (222, 283). The quest requires base level 70.",
     "automatic": true,
-    "htmlFile": "en/2214-d784c1fb148f21185d29.html"
+    "htmlFile": "en/2214-42088e73dfbea23e405a.html"
   },
   {
     "id": 2214,
@@ -16901,7 +16773,7 @@
     "title": "Descubriendo un nuevo entorno",
     "description": "Empieza con el personaje «Marian» en mid_camp (222, 283). Necesitas nivel base 70.",
     "automatic": true,
-    "htmlFile": "es/2214-566b365f43b6c02166af.html"
+    "htmlFile": "es/2214-8cc527fbdcf09b373c65.html"
   },
   {
     "id": 2215,
@@ -16994,7 +16866,7 @@
     "title": "Bathroom Ghost",
     "description": "Speak to the children in Brasilis and investigate the ghost said to haunt the restroom at a local attraction.",
     "automatic": true,
-    "htmlFile": "en/2221-a36c6788ad591fd77bdd.html"
+    "htmlFile": "en/2221-048cf64176ca55d2de9c.html"
   },
   {
     "id": 2221,
@@ -17003,7 +16875,7 @@
     "title": "El fantasma del baño",
     "description": "Habla con los niños de Brasilis e investiga la aparición que, según la leyenda local, ronda el baño de un lugar turístico.",
     "automatic": true,
-    "htmlFile": "es/2221-8f1d593ceab4e769ff55.html"
+    "htmlFile": "es/2221-4e32684d036cfa87cfd0.html"
   },
   {
     "id": 2222,
@@ -17110,7 +16982,7 @@
     "title": "The Ring of the Wise King",
     "description": "Help build a device that translates the languages of the two peoples in Splendide and Manuk.",
     "automatic": true,
-    "htmlFile": "en/2228-c7f782acffd910cea9e6.html"
+    "htmlFile": "en/2228-b0549f67d288eb1e5aa8.html"
   },
   {
     "id": 2228,
@@ -17119,7 +16991,7 @@
     "title": "El anillo del rey sabio",
     "description": "Ayuda a fabricar un dispositivo que traduzca los idiomas de los pueblos de Splendide y Manuk.",
     "automatic": true,
-    "htmlFile": "es/2228-e86fac93dd954e54f553.html"
+    "htmlFile": "es/2228-5018f7cc4a6225db4aeb.html"
   },
   {
     "id": 2229,
@@ -17650,7 +17522,7 @@
     "title": "Troubling Rumors",
     "description": "Find Giacomo Girolamo in Lighthalzen and investigate the troubling rumors.",
     "automatic": true,
-    "htmlFile": "en/2270-a00c4e4f61d235990fc5.html"
+    "htmlFile": "en/2270-10095549c8ad3f7e4ce7.html"
   },
   {
     "id": 2270,
@@ -17659,7 +17531,7 @@
     "title": "Rumores preocupantes",
     "description": "Busca a Giacomo Girolamo en Lighthalzen e investiga los rumores que circulan.",
     "automatic": true,
-    "htmlFile": "es/2270-8d80b06e0e24e36f90d3.html"
+    "htmlFile": "es/2270-d1252bf49885dfa7e32c.html"
   },
   {
     "id": 2271,
@@ -17668,7 +17540,7 @@
     "title": "Wolfchev Laboratory",
     "description": "Enter Wolfchev’s laboratory and confront the test subjects waiting to be awakened.",
     "automatic": true,
-    "htmlFile": "en/2271-8aba2513e0c9274eb1a6.html"
+    "htmlFile": "en/2271-716547c8b0eb25be85ca.html"
   },
   {
     "id": 2271,
@@ -17677,7 +17549,7 @@
     "title": "Laboratorio de Wolfchev",
     "description": "Entra en el laboratorio de Wolfchev y enfréntate a los sujetos de sus experimentos.",
     "automatic": true,
-    "htmlFile": "es/2271-158595f34cb5aa02680b.html"
+    "htmlFile": "es/2271-3568a8ca96669bb12dc7.html"
   },
   {
     "id": 2272,
@@ -17984,7 +17856,7 @@
     "title": "The Mysterious Theft",
     "description": "2 Yggdrasil Berries 2 Yggdrasil Seeds 2 Concentration Potions 20 Piles Of Acorn",
     "automatic": true,
-    "htmlFile": "en/2302-4a43fae14fe5fef12fde.html"
+    "htmlFile": "en/2302-ee4f3fdbda5f4a90b632.html"
   },
   {
     "id": 2302,
@@ -17993,25 +17865,25 @@
     "title": "El robo misterioso",
     "description": "2 Bayas de Yggdrasil 2 Semillas de Yggdrasil 2 Pociones de Concentración 20 Pilas de bellotas",
     "automatic": true,
-    "htmlFile": "es/2302-d6acb27db24371ea5531.html"
+    "htmlFile": "es/2302-e208eff9f6be5cf4a48f.html"
   },
   {
     "id": 2303,
     "locale": "en",
     "sourceRevision": 27892,
-    "title": "Instructor of Training",
+    "title": "Training Instructors",
     "description": "Take the instructor’s missions during the Training Edition of the War of Emperium.",
     "automatic": true,
-    "htmlFile": "en/2303-340e0e5f5dad22deda3a.html"
+    "htmlFile": "en/2303-1e1ec08d0cd5038dabd2.html"
   },
   {
     "id": 2303,
     "locale": "es",
     "sourceRevision": 27892,
-    "title": "Instructor de entrenamiento",
+    "title": "Instructores de entrenamiento",
     "description": "Acepta las misiones del instructor durante la edición de entrenamiento de la Guerra del Emperium.",
     "automatic": true,
-    "htmlFile": "es/2303-d91068914bc7db79291d.html"
+    "htmlFile": "es/2303-aa01555f5d91952bc171.html"
   },
   {
     "id": 2304,
@@ -18087,19 +17959,19 @@
     "id": 2308,
     "locale": "en",
     "sourceRevision": 37398,
-    "title": "The Dimensional Journey",
+    "title": "Dimension Traveller",
     "description": "Investigate a pile of rags in Morroc and discover a passage through space and time.",
     "automatic": true,
-    "htmlFile": "en/2308-79ec9e00c012e988ee58.html"
+    "htmlFile": "en/2308-8fbb6987a6905e7d40bc.html"
   },
   {
     "id": 2308,
     "locale": "es",
     "sourceRevision": 37398,
-    "title": "Viaje Dimensional",
+    "title": "Viajero dimensional",
     "description": "Investiga un montón de trapos en Morroc y descubre un pasaje a través del espacio y el tiempo.",
     "automatic": true,
-    "htmlFile": "es/2308-dacfc52b32dabd746438.html"
+    "htmlFile": "es/2308-c0d9cf22cc8754e71b52.html"
   },
   {
     "id": 2309,
@@ -18156,7 +18028,7 @@
     "title": "Bios Island",
     "description": "Travel to Bios Island in pursuit of Morroc’s followers. The instance requires base level 160.",
     "automatic": true,
-    "htmlFile": "en/2313-964b08d71d6cf89ff3c5.html"
+    "htmlFile": "en/2313-2b96b3ed95132beac6a8.html"
   },
   {
     "id": 2313,
@@ -18165,7 +18037,7 @@
     "title": "Isla Bios",
     "description": "Viaja a la Isla Bios tras los seguidores de Morroc. La instancia requiere nivel base 160.",
     "automatic": true,
-    "htmlFile": "es/2313-652c3d28e8f188daadf1.html"
+    "htmlFile": "es/2313-f0062a00b2e08defd106.html"
   },
   {
     "id": 2314,
@@ -18754,7 +18626,7 @@
     "title": "Geneticist Job Change",
     "description": "Advance from Biochemist to Geneticist. You need base level 99 and job level 70 to take the job change quest.",
     "automatic": true,
-    "htmlFile": "en/2349-f08b33bdbe1594fb8fe3.html"
+    "htmlFile": "en/2349-48545c72a9b40c26799c.html"
   },
   {
     "id": 2349,
@@ -18763,7 +18635,7 @@
     "title": "Cambio de clase a Genetista",
     "description": "Completa el cambio de Bioquímico a Genetista. Para aceptar la misión necesitas nivel base 99 y nivel de clase 70.",
     "automatic": true,
-    "htmlFile": "es/2349-473ae4ee528ab295956f.html"
+    "htmlFile": "es/2349-4fa93b5b47808db51127.html"
   },
   {
     "id": 2350,
@@ -18896,7 +18768,7 @@
     "title": "Crafting Firearms",
     "description": "Visit the Gunslinger guild in Einbroch to craft firearms for Gunslingers and their later jobs.",
     "automatic": true,
-    "htmlFile": "en/2357-e9c315957824ff6c1aef.html"
+    "htmlFile": "en/2357-b683bcdcd90122838754.html"
   },
   {
     "id": 2357,
@@ -18905,7 +18777,7 @@
     "title": "Fabricación de armas de fuego",
     "description": "Visita el gremio de Pistoleros en Einbroch para fabricar armas de fuego para los Pistoleros y sus evoluciones.",
     "automatic": true,
-    "htmlFile": "es/2357-7be45a0a446cf48872dd.html"
+    "htmlFile": "es/2357-273b9b444e4e24a57278.html"
   },
   {
     "id": 2361,
@@ -21114,7 +20986,7 @@
     "title": "Achievements",
     "description": "Different from Quests, the Conquistas system brings tasks so that a player can explore a little more of the Ragnarök Online.",
     "automatic": true,
-    "htmlFile": "en/7224-a106f6a3a0352d798d78.html"
+    "htmlFile": "en/7224-8ac091e998ad10b6510f.html"
   },
   {
     "id": 7224,
@@ -21123,7 +20995,7 @@
     "title": "Logros",
     "description": "Diferencias de las Misiones, el sistema de Conquistas trae tareas para que un jugador pueda explorar más un poco de Ragnarök Online.",
     "automatic": true,
-    "htmlFile": "es/7224-96cb5e8df6002141e7f0.html"
+    "htmlFile": "es/7224-0483a48a6ee397a0cffe.html"
   },
   {
     "id": 7226,
@@ -22934,54 +22806,48 @@
     "locale": "en",
     "sourceRevision": 47205,
     "title": "Lunar Stance",
-    "description": "Concentrate the power of the moon on the body. Allowing to use New Moon Kick, Full Moon Kick and Lunar Luminance. At each level, it increases its HP max.",
-    "automatic": true,
-    "htmlFile": "en/8558-3a9b5688c51b3774e5ab.html"
+    "description": "Enables lunar skills and increases your maximum HP by 3–5% while the stance is active.",
+    "htmlFile": "en/8558-e0680624248f5ac041fa.html"
   },
   {
     "id": 8558,
     "locale": "es",
     "sourceRevision": 47205,
     "title": "Postura Lunar",
-    "description": "Concentra el poder de la Luna en el cuerpo. Permite usar Patada de Luna Nueva, Patada de Luna Llena y Luminancia Lunar. En cada nivel, aumenta su HP máx.",
-    "automatic": true,
-    "htmlFile": "es/8558-480e64f7051021cde82c.html"
+    "description": "Habilita las habilidades lunares y aumenta tus HP máximos un 3–5% mientras dura la postura.",
+    "htmlFile": "es/8558-7557105a46d53a24bed3.html"
   },
   {
     "id": 8559,
     "locale": "en",
     "sourceRevision": 47494,
     "title": "Solar Stance",
-    "description": "Concentrate the power of the sun on the body. Allowing to use Blaze Kick, Solar Explosion and Solar Luminance. At each level, it increases the Physical damage.",
-    "automatic": true,
-    "htmlFile": "en/8559-f249f9cee82e7df67427.html"
+    "description": "Enables solar skills and increases your ATK by 3–5% while the stance is active.",
+    "htmlFile": "en/8559-3a974b4d94aca0e5adb2.html"
   },
   {
     "id": 8559,
     "locale": "es",
     "sourceRevision": 47494,
     "title": "Postura Solar",
-    "description": "Concentra el poder del Sol en el cuerpo. Permite usar Patada Abrasadora, Explosión Solar y Luminancia Solar. En cada nivel, aumenta el Daño físico.",
-    "automatic": true,
-    "htmlFile": "es/8559-4a7f8d50910c0295321d.html"
+    "description": "Habilita las habilidades solares y aumenta tu ATQ un 3–5% mientras dura la postura.",
+    "htmlFile": "es/8559-a473a0f4786818f9a0e5.html"
   },
   {
     "id": 8560,
     "locale": "en",
     "sourceRevision": 47213,
     "title": "Stellar Stance",
-    "description": "Concentrate the power of the stars on your body. Allowing to use Flash Kick, Falling Stars and Stellar Luminance. At each level, it increases its Attack speed.",
-    "automatic": true,
-    "htmlFile": "en/8560-62670220024e74114b81.html"
+    "description": "Enables stellar skills and increases your attack speed by 6–10% while the stance is active.",
+    "htmlFile": "en/8560-5c3c178cfa93f8c2a86a.html"
   },
   {
     "id": 8560,
     "locale": "es",
     "sourceRevision": 47213,
     "title": "Postura Estelar",
-    "description": "Concentra el poder de las estrellas en el cuerpo. Permite usar Patada Destellante, Estrellas Fugaces y Luminancia Estelar. En cada nivel, aumenta su Velocidad de ataque.",
-    "automatic": true,
-    "htmlFile": "es/8560-4d244028f2d4e3248986.html"
+    "description": "Habilita las habilidades estelares y aumenta tu velocidad de ataque un 6–10% mientras dura la postura.",
+    "htmlFile": "es/8560-8ffa5e167ddbd9c4cca8.html"
   },
   {
     "id": 8561,
@@ -23006,18 +22872,16 @@
     "locale": "en",
     "sourceRevision": 47219,
     "title": "Solar, Lunar, and Stellar Record",
-    "description": "Remove the adjustments registered by the skills of Perception and The Opposition.",
-    "automatic": true,
-    "htmlFile": "en/8562-54df20104362ddd2eed9.html"
+    "description": "Clears designated maps at level 1, designated monsters at level 2, and both at level 3.",
+    "htmlFile": "en/8562-d45234269e63335b29f8.html"
   },
   {
     "id": 8562,
     "locale": "es",
     "sourceRevision": 47219,
     "title": "Registro Solar, Lunar y Estelar",
-    "description": "Apaga los ajustes registrados por las habilidades de Percepción y La oposición.",
-    "automatic": true,
-    "htmlFile": "es/8562-dae708a8d253a34015c0.html"
+    "description": "Borra los mapas designados en el nivel 1, los monstruos en el nivel 2 y ambas selecciones en el nivel 3.",
+    "htmlFile": "es/8562-d39616ff722cdc7edd46.html"
   },
   {
     "id": 8563,
@@ -23042,18 +22906,16 @@
     "locale": "en",
     "sourceRevision": 50587,
     "title": "Soul Collection",
-    "description": "It allows you to attract souls that are wandering around the world to close to you. You get 1 soul at each time determined by the level of skill.",
-    "automatic": true,
-    "htmlFile": "en/8564-270ef5314854fe9f6760.html"
+    "description": "Collects 1 soul every 60 seconds at level 1 and every 20 seconds at level 5. You can initially hold up to 5 souls.",
+    "htmlFile": "en/8564-5bbd7d1e1a0a4cd2e4b2.html"
   },
   {
     "id": 8564,
     "locale": "es",
     "sourceRevision": 50587,
     "title": "Colección de Almas",
-    "description": "Permite atraer a las almas que están vagando por el mundo hacia cerca de usted. Ganar 1 Alma en cada tiempo determinado por el nivel de habilidad.",
-    "automatic": true,
-    "htmlFile": "es/8564-5b2da4e2037691d509b2.html"
+    "description": "Recolecta 1 alma cada 60 segundos en el nivel 1 y cada 20 segundos en el nivel 5. Al principio puedes reunir hasta 5 almas.",
+    "htmlFile": "es/8564-05fecf698cb087435c06.html"
   },
   {
     "id": 8565,
@@ -23096,18 +22958,16 @@
     "locale": "en",
     "sourceRevision": 50585,
     "title": "Soul Circulation",
-    "description": "He releases the prisoned Spirit and turns it into a fixed amount of SP. It can only be used in itself or in members of the party with an active spirit.",
-    "automatic": true,
-    "htmlFile": "en/8567-44af99b837dd218bc8f2.html"
+    "description": "Consumes an active spirit on you or a party member to restore 50, 100 or 150 SP at skill levels 1, 2 or 3.",
+    "htmlFile": "en/8567-0143823e3f019234db4a.html"
   },
   {
     "id": 8567,
     "locale": "es",
     "sourceRevision": 50585,
     "title": "Circulación de Almas",
-    "description": "Libera al Espíritu encarcelado y lo convierte en una cantidad fija de SP. Se puede utilizar solo en sí mismo o en miembros del grupo con espíritu activo.",
-    "automatic": true,
-    "htmlFile": "es/8567-ed3bd8723e47c6880a0f.html"
+    "description": "Consume un espíritu activo tuyo o de un miembro de tu grupo para recuperar 50, 100 o 150 SP en los niveles de habilidad 1, 2 o 3.",
+    "htmlFile": "es/8567-29a17a9aa42924ab59f9.html"
   },
   {
     "id": 8568,
@@ -23132,72 +22992,64 @@
     "locale": "en",
     "sourceRevision": 47208,
     "title": "Lunar Luminance",
-    "description": "Use the power of the moon light. Temporary damage to Full Moon Kick.",
-    "automatic": true,
-    "htmlFile": "en/8569-b8775ff6e5ee9854fd95.html"
+    "description": "Increases the damage of Full Moon Kick by 5–25% for 20–60 seconds, depending on skill level.",
+    "htmlFile": "en/8569-d479aff82f804efe611f.html"
   },
   {
     "id": 8569,
     "locale": "es",
     "sourceRevision": 47208,
     "title": "Luminancia Lunar",
-    "description": "Utiliza el poder de la luz de la luna. Aumenta temporalmente el daño de Patada de Luna Llena.",
-    "automatic": true,
-    "htmlFile": "es/8569-3aa2b40839d148eaea21.html"
+    "description": "Aumenta el daño de Patada de Luna Llena entre un 5% y un 25% durante 20 a 60 segundos, según el nivel de habilidad.",
+    "htmlFile": "es/8569-62c6854cf9b22f312947.html"
   },
   {
     "id": 8570,
     "locale": "en",
     "sourceRevision": 47212,
     "title": "Solar Luminance",
-    "description": "Use the power of the sunlight. Temporary damage to Solar Explosion.",
-    "automatic": true,
-    "htmlFile": "en/8570-6c6b879989d87c4e5559.html"
+    "description": "Increases the damage of Solar Explosion by 5–25% for 20–60 seconds, depending on skill level.",
+    "htmlFile": "en/8570-f12f8a6ff02a406d89d9.html"
   },
   {
     "id": 8570,
     "locale": "es",
     "sourceRevision": 47212,
     "title": "Luminancia Solar",
-    "description": "Utiliza el poder de la luz del sol. Aumenta temporalmente el daño de Explosión Solar.",
-    "automatic": true,
-    "htmlFile": "es/8570-84ef30b432827c93e584.html"
+    "description": "Aumenta el daño de Explosión Solar entre un 5% y un 25% durante 20 a 60 segundos, según el nivel de habilidad.",
+    "htmlFile": "es/8570-57af058382c046665401.html"
   },
   {
     "id": 8571,
     "locale": "en",
     "sourceRevision": 47217,
     "title": "Stellar Luminance",
-    "description": "Use the power of the star's light. Temporary damage to Falling Stars.",
-    "automatic": true,
-    "htmlFile": "en/8571-f8bb876e17c76c6de4d0.html"
+    "description": "Increases the damage of Falling Stars by 5–25% for 20–60 seconds, depending on skill level.",
+    "htmlFile": "en/8571-fce050771a29ff133e21.html"
   },
   {
     "id": 8571,
     "locale": "es",
     "sourceRevision": 47217,
     "title": "Luminancia Estelar",
-    "description": "Utiliza el poder de la luz de las estrellas. Aumenta temporalmente el daño de Estrellas Fugaces.",
-    "automatic": true,
-    "htmlFile": "es/8571-83277f2de7bc02b0fccc.html"
+    "description": "Aumenta el daño de Estrellas Fugaces entre un 5% y un 25% durante 20 a 60 segundos, según el nivel de habilidad.",
+    "htmlFile": "es/8571-a78bc11a0d3d3e3fbcaf.html"
   },
   {
     "id": 8572,
     "locale": "en",
     "sourceRevision": 50597,
     "title": "Kaute",
-    "description": "5 Souls to Regenerate SP at the cost of HP.",
-    "automatic": true,
-    "htmlFile": "en/8572-15567888a3e5b2958fb9.html"
+    "description": "Consumes 5 souls and some of your HP to restore the target’s SP. You must have at least 30% of your maximum HP to cast it.",
+    "htmlFile": "en/8572-737a2805bd6e9a9b9322.html"
   },
   {
     "id": 8572,
     "locale": "es",
     "sourceRevision": 50597,
     "title": "Kaute",
-    "description": "Consume 5 almas para regenerar el SP A costa de HP.",
-    "automatic": true,
-    "htmlFile": "es/8572-d06cce5a7919adca2db4.html"
+    "description": "Consume 5 almas y parte de tus HP para restaurar los SP del objetivo. Necesitas al menos el 30% de tus HP máximos para usarla.",
+    "htmlFile": "es/8572-bf1d061d65fd059b7dca.html"
   },
   {
     "id": 8573,
@@ -23222,72 +23074,64 @@
     "locale": "en",
     "sourceRevision": 50595,
     "title": "Shadow Soul",
-    "description": "Consumed 1 The soul to slave the spirit of a Dark being in the target. Give a bonus of CRIT and increases a Attack speed.",
-    "automatic": true,
-    "htmlFile": "en/8574-64fbe154fa886f21f8c6.html"
+    "description": "Consumes 1 soul and increases CRIT and attack speed for you or another player.",
+    "htmlFile": "en/8574-906defcab67e07660a8c.html"
   },
   {
     "id": 8574,
     "locale": "es",
     "sourceRevision": 50595,
     "title": "Alma Sombría",
-    "description": "Consumir 1 alma para esclavizar el espíritu de un ser oscuro en el objetivo. Ofrece una bonificación de CRIT y aumenta a Velocidad de ataque.",
-    "automatic": true,
-    "htmlFile": "es/8574-30a0a67d0126268ea099.html"
+    "description": "Consume 1 alma y aumenta el CRIT y la velocidad de ataque de tu personaje o de otro jugador.",
+    "htmlFile": "es/8574-2c972cc1a6397d1d465e.html"
   },
   {
     "id": 8575,
     "locale": "en",
     "sourceRevision": 50592,
     "title": "Fairy Soul",
-    "description": "Consumed 1 The soul to slave the spirit of a Fada in the target. Give a bonus of MATK and reduction in variable cast time.",
-    "automatic": true,
-    "htmlFile": "en/8575-58cb1843f4cab5561e77.html"
+    "description": "Spend 1 soul to increase MATK and reduce variable cast time for yourself or another player.",
+    "htmlFile": "en/8575-5dc5bea88f80d7531a85.html"
   },
   {
     "id": 8575,
     "locale": "es",
     "sourceRevision": 50592,
     "title": "Alma de Hada",
-    "description": "Consumir 1 alma para esclavizar el espíritu de una Fada en el objetivo. Ofrece una bonificación de ATQM y la reducción en tiempo de lanzamiento variable.",
-    "automatic": true,
-    "htmlFile": "es/8575-1382079d55e0b976c6a7.html"
+    "description": "Gasta 1 alma para aumentar el ATQM y reducir el tiempo de lanzamiento variable de tu personaje o de otro jugador.",
+    "htmlFile": "es/8575-1e7d2b92010733a769f0.html"
   },
   {
     "id": 8576,
     "locale": "en",
     "sourceRevision": 50594,
     "title": "Falcon Soul",
-    "description": "Consumes 1 soul to bind a falcon's spirit to the target. Give a bonus of ATK and increases a Hit.",
-    "automatic": true,
-    "htmlFile": "en/8576-e8ad70a78802994574e0.html"
+    "description": "Consumes 1 soul and increases ATK and Hit for you or another player.",
+    "htmlFile": "en/8576-eb60725536c7bfcf88ac.html"
   },
   {
     "id": 8576,
     "locale": "es",
     "sourceRevision": 50594,
     "title": "Alma de Halcón",
-    "description": "Consume 1 alma para vincular el espíritu de un halcón al objetivo. Ofrece una bonificación de ATQ y aumenta a Precisión.",
-    "automatic": true,
-    "htmlFile": "es/8576-2fba8a127331077c91e3.html"
+    "description": "Consume 1 alma y aumenta el ATQ y la precisión de tu personaje o de otro jugador.",
+    "htmlFile": "es/8576-583ad73778e452b7b517.html"
   },
   {
     "id": 8577,
     "locale": "en",
     "sourceRevision": 50596,
     "title": "Golem Soul",
-    "description": "Consumes 1 soul to bind a golem's spirit to the target. Give a bonus of DEF and MDEF.",
-    "automatic": true,
-    "htmlFile": "en/8577-ce09f0faaf25429767b7.html"
+    "description": "Consumes 1 soul and increases DEF and MDEF for you or another player.",
+    "htmlFile": "en/8577-68af6c3498043b282c53.html"
   },
   {
     "id": 8577,
     "locale": "es",
     "sourceRevision": 50596,
     "title": "Alma de Gólem",
-    "description": "Consume 1 alma para vincular el espíritu de un gólem al objetivo. Ofrece una bonificación de DEF y DEFM.",
-    "automatic": true,
-    "htmlFile": "es/8577-b79aa21086c501010d94.html"
+    "description": "Consume 1 alma y aumenta la DEF y la DEFM de tu personaje o de otro jugador.",
+    "htmlFile": "es/8577-76ffee769d5f6a5a9570.html"
   },
   {
     "id": 8578,
@@ -24601,8 +24445,7 @@
     "sourceRevision": 46508,
     "title": "Radius",
     "description": "Enhances your magic. Reduces the fixed cast time of your skills. Spells cast by a Warlock have greater range.",
-    "automatic": true,
-    "htmlFile": "en/9158-57261c61ffe3ae125d23.html"
+    "htmlFile": "en/9158-b18ddade81efd35a869e.html"
   },
   {
     "id": 9158,
@@ -24610,8 +24453,7 @@
     "sourceRevision": 46508,
     "title": "Radius",
     "description": "Potencia tu magia. Reduce el tiempo de lanzamiento fijo de tus habilidades. Los hechizos de la clase Brujo tienen mayor alcance.",
-    "automatic": true,
-    "htmlFile": "es/9158-fa9a9283eea8a48ea0a4.html"
+    "htmlFile": "es/9158-2d36f1e40669e2acc87a.html"
   },
   {
     "id": 9159,

@@ -2620,3 +2620,73 @@ description = ["Spend 1 coin to move instantly to a chosen cell. Your first use 
 revision = 46497
 source = "Lançar Magia"
 description = ["At level 1, casts a memorized spell. At level 2, fires all summoned elemental spheres at one target.", "En el nivel 1, lanza un hechizo memorizado. En el nivel 2, lanza todas las esferas elementales invocadas contra un objetivo."]
+
+["8558"]
+revision = 47205
+source = "Postura Lunar"
+description = ["Enables lunar skills and increases your maximum HP by 3–5% while the stance is active.", "Habilita las habilidades lunares y aumenta tus HP máximos un 3–5% mientras dura la postura."]
+
+["8559"]
+revision = 47494
+source = "Postura Solar"
+description = ["Enables solar skills and increases your ATK by 3–5% while the stance is active.", "Habilita las habilidades solares y aumenta tu ATQ un 3–5% mientras dura la postura."]
+
+["8560"]
+revision = 47213
+source = "Postura Estelar"
+description = ["Enables stellar skills and increases your attack speed by 6–10% while the stance is active.", "Habilita las habilidades estelares y aumenta tu velocidad de ataque un 6–10% mientras dura la postura."]
+
+["8562"]
+revision = 47219
+source = "Registro Solar, Lunar e Estelar"
+description = ["Clears designated maps at level 1, designated monsters at level 2, and both at level 3.", "Borra los mapas designados en el nivel 1, los monstruos en el nivel 2 y ambas selecciones en el nivel 3."]
+
+["8564"]
+revision = 50587
+source = "Coletar Alma"
+description = ["Collects 1 soul every 60 seconds at level 1 and every 20 seconds at level 5. You can initially hold up to 5 souls.", "Recolecta 1 alma cada 60 segundos en el nivel 1 y cada 20 segundos en el nivel 5. Al principio puedes reunir hasta 5 almas."]
+
+["8567"]
+revision = 50585
+source = "Absorver Espírito"
+description = ["Consumes an active spirit on you or a party member to restore 50, 100 or 150 SP at skill levels 1, 2 or 3.", "Consume un espíritu activo tuyo o de un miembro de tu grupo para recuperar 50, 100 o 150 SP en los niveles de habilidad 1, 2 o 3."]
+
+["8569"]
+revision = 47208
+source = "Luz Lunar"
+description = ["Increases the damage of Full Moon Kick by 5–25% for 20–60 seconds, depending on skill level.", "Aumenta el daño de Patada de Luna Llena entre un 5% y un 25% durante 20 a 60 segundos, según el nivel de habilidad."]
+
+["8570"]
+revision = 47212
+source = "Luz Solar"
+description = ["Increases the damage of Solar Explosion by 5–25% for 20–60 seconds, depending on skill level.", "Aumenta el daño de Explosión Solar entre un 5% y un 25% durante 20 a 60 segundos, según el nivel de habilidad."]
+
+["8571"]
+revision = 47217
+source = "Luz Estelar"
+description = ["Increases the damage of Falling Stars by 5–25% for 20–60 seconds, depending on skill level.", "Aumenta el daño de Estrellas Fugaces entre un 5% y un 25% durante 20 a 60 segundos, según el nivel de habilidad."]
+
+["8572"]
+revision = 50597
+source = "Kaute"
+description = ["Consumes 5 souls and some of your HP to restore the target’s SP. You must have at least 30% of your maximum HP to cast it.", "Consume 5 almas y parte de tus HP para restaurar los SP del objetivo. Necesitas al menos el 30% de tus HP máximos para usarla."]
+
+["8574"]
+revision = 50595
+source = "Espírito das Sombras"
+description = ["Consumes 1 soul and increases CRIT and attack speed for you or another player.", "Consume 1 alma y aumenta el CRIT y la velocidad de ataque de tu personaje o de otro jugador."]
+
+["8575"]
+revision = 50592
+source = "Espírito da Fada"
+description = ["Spend 1 soul to increase MATK and reduce variable cast time for yourself or another player.", "Gasta 1 alma para aumentar el ATQM y reducir el tiempo de lanzamiento variable de tu personaje o de otro jugador."]
+
+["8576"]
+revision = 50594
+source = "Espírito do Falcão"
+description = ["Consumes 1 soul and increases ATK and Hit for you or another player.", "Consume 1 alma y aumenta el ATQ y la precisión de tu personaje o de otro jugador."]
+
+["8577"]
+revision = 50596
+source = "Espírito do Golem"
+description = ["Consumes 1 soul and increases DEF and MDEF for you or another player.", "Consume 1 alma y aumenta la DEF y la DEFM de tu personaje o de otro jugador."]

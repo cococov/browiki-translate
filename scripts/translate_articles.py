@@ -165,6 +165,21 @@ def clan_ingredient_icon(node):
     return None
 
 
+def update_soul_prerequisite(document, page, revision):
+    # All three LATAM clients require SP_SOULUNITY (2605) level 5 for
+    # Shadow Soul and Fairy Soul. The source copied the Soul Circulation row.
+    if (page, revision) not in {(8574, 50595), (8575, 50592)}:
+        return False
+    changed = False
+    for row in document.xpath(".//li[a[@href='/wiki/8567']]"):
+        for anchor in row.xpath(".//a[@href='/wiki/8567']"):
+            anchor.set("href", "/wiki/8573")
+            for icon in anchor.xpath("./img[@src='https://media.browiki.org/6/62/Absorver_Esp%C3%ADrito.png']"):
+                icon.set("src", "https://media.browiki.org/e/e7/Uni%C3%A3o_Espiritual.png")
+            changed = True
+    return changed
+
+
 def prepare(source, *, mark_infoboxes=False, preserve_presentation=False):
     document = html.fragment_fromstring(source["html"], create_parent="div")
     etree.strip_elements(document, etree.Comment, *MARKUP, with_tail=False)
@@ -173,6 +188,7 @@ def prepare(source, *, mark_infoboxes=False, preserve_presentation=False):
     for element in document.xpath(f".//*[{excluded}]"):
         element.drop_tree()
     localize_links(document, mark_infoboxes, preserve_presentation)
+    update_soul_prerequisite(document, source.get("id"), source.get("sourceRevision"))
     if source.get("id") in REVIEWED_DESTINATION_PAGES:
         for link in document.iter("a"):
             href = link.get("href")

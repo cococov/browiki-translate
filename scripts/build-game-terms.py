@@ -210,7 +210,7 @@ def build(manifest, navigation, originals, item_dir):
             entities["map:" + code] = {"names": named(row)}
     for id_, row in navigation["npcs"].items():
         point = (row["map"], row["x"], row["y"])
-        if point in points or str(id_) in decisions["npcs"]:
+        if point in points or id_ in decisions["npcs"] or id_ in decisions["npcNavigationConflicts"]:
             entities[f"npc:{id_}"] = {"at": list(point), "names": named(row["names"])}
 
     for id_, conflict in decisions["npcNavigationConflicts"].items():

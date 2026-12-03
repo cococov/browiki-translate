@@ -188,7 +188,7 @@ test("edited class prose is also used in the localized article description", () 
 });
 
 test("edited skill and instance prose preserves mechanics, commands and boss names", () => {
-  assert.match(body(394, "en"), /Fires 2 arrows in 1 attack\./);
+  assert.match(body(394, "en"), /Strike twice with a single bow attack\./);
   assert.match(body(394, "es"), /consume una sola flecha/);
   assert.match(body(977, "en"), />\/call<\/a>/);
   assert.match(body(977, "es"), />\/call<\/a>/);

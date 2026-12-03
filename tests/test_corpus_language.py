@@ -13,6 +13,13 @@ class StructuredTermsTest(unittest.TestCase):
         node = html.fromstring(fragment)
         return structured_term(page, node, "text", node.text, locale)
 
+    def test_maximum_level_fix_leaves_level_four_in_the_table(self):
+        row = html.fromstring("<tr><td><b>Níveis</b></td><td>4</td></tr>")
+        self.assertEqual(structured_term(8570, row[1], "text", "4", "es"), "5")
+        level = html.fromstring("<tr><td>4</td><td>+20%</td><td>50 segundos</td></tr>")
+        self.assertIsNone(structured_term(8570, level[0], "text", "4", "es"))
+        self.assertIsNone(structured_term(8569, row[1], "text", "4", "en"))
+
     def test_active_type_and_verb_in_frenzy(self):
         row = html.fromstring('<tr><td><b>Tipo</b></td><td>Ativa</td></tr>')
         self.assertEqual(active_skill_type(row[1], "Ativa", "en"), "Active")

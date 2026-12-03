@@ -15,6 +15,7 @@ from item_label import item_count_separator, localized_item_label
 from semantic_terms import BONUS, ClientNames, coordinate, experience, localized_fragment, reward_amount
 from audit_translations import protected_attrs
 from review_latam_names import edition_fields, read
+from translate_articles import update_soul_prerequisite
 from translate_articles import LANGUAGES, PROJECT, REVIEWED_DESTINATION_PAGES, SKIP_TEXT, TERMINOLOGY, reviewed_article_href, normalize, prepare, preserve_space
 
 INLINE = {"a", "b", "strong", "em", "i", "span", "u", "small", "code", "font", "big"}
@@ -156,7 +157,7 @@ def main():
         translated = html.fromstring(body)
         before_html = html.tostring(translated, encoding="unicode")
         before = [normalize(n.text_content()) for n in translated.iter("p")]
-        dirty = False
+        dirty = update_soul_prerequisite(translated, page, source["sourceRevision"])
         for old, new in zip(original.iter(), translated.iter(), strict=True):
             if page in REVIEWED_DESTINATION_PAGES and new.tag == "a" and new.get("href"):
                 href = reviewed_article_href(page, old.text, new.get("href"))

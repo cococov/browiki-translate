@@ -325,41 +325,89 @@
   "1745:en": {
     "user-content-Constru.C3.A7.C3.A3o_do_Personagem": [
       "construction-of-the-character"
+    ],
+    "user-content-Escudeiros": [
+      "the-shield"
+    ],
+    "user-content-Redentores": [
+      "the-rescue"
+    ],
+    "user-content-Lanceiros": [
+      "the-lancers"
     ]
   },
   "1745:es": {
     "user-content-Constru.C3.A7.C3.A3o_do_Personagem": [
       "construccion-del-personaje"
+    ],
+    "user-content-Escudeiros": [
+      "escudos"
+    ],
+    "user-content-Redentores": [
+      "redentores"
+    ],
+    "user-content-Lanceiros": [
+      "lanzadores"
     ]
   },
   "1746:en": {
     "user-content-Constru.C3.A7.C3.A3o_do_Personagem": [
       "construction-of-the-character"
+    ],
+    "user-content-Esgrimistas": [
+      "the-sgrimists"
+    ],
+    "user-content-Lanceiros": [
+      "the-lancers"
+    ],
+    "user-content-Lordes_TE": [
+      "lord-of-you"
     ]
   },
   "1746:es": {
     "user-content-Constru.C3.A7.C3.A3o_do_Personagem": [
       "construccion-del-personaje"
+    ],
+    "user-content-Esgrimistas": [
+      "esgrimistas"
+    ],
+    "user-content-Lanceiros": [
+      "lanzadores"
+    ],
+    "user-content-Lordes_TE": [
+      "senor-te"
     ]
   },
   "1747:en": {
     "user-content-Constru.C3.A7.C3.A3o_do_Personagem": [
       "construction-of-the-character"
+    ],
+    "user-content-Encantos_e_Sombrios": [
+      "famous-and-shadow"
     ]
   },
   "1747:es": {
     "user-content-Constru.C3.A7.C3.A3o_do_Personagem": [
       "construccion-del-personaje"
+    ],
+    "user-content-Encantos_e_Sombrios": [
+      "encantos-y-sombras"
     ]
   },
   "1748:en": {
     "user-content-Constru.C3.A7.C3.A3o_do_Personagem": [
       "construction-of-the-character"
+    ],
+    "user-content-Encantos_e_Sombrios": [
+      "famous-and-shadow"
     ]
   },
   "1748:es": {
     "user-content-Constru.C3.A7.C3.A3o_do_Personagem": [
       "construccion-del-personaje"
+    ],
+    "user-content-Encantos_e_Sombrios": [
+      "encantos-y-sombras"
     ]
   },
   "1750:en": {
@@ -387,101 +435,251 @@
   "1751:en": {
     "user-content-Constru.C3.A7.C3.A3o_do_Personagem": [
       "construction-of-the-character"
+    ],
+    "user-content-Saqueadores": [
+      "the-sackers"
+    ],
+    "user-content-Ladinos": [
+      "rogues"
+    ],
+    "user-content-Autoconjuradores": [
+      "autocasting"
     ]
   },
   "1751:es": {
     "user-content-Constru.C3.A7.C3.A3o_do_Personagem": [
       "construccion-del-personaje"
+    ],
+    "user-content-Saqueadores": [
+      "saqueadores"
+    ],
+    "user-content-Ladinos": [
+      "picaros"
+    ],
+    "user-content-Autoconjuradores": [
+      "autoconductores"
     ]
   },
   "1752:en": {
     "user-content-Constru.C3.A7.C3.A3o_do_Personagem": [
       "construction-of-the-character"
+    ],
+    "user-content-Duelistas": [
+      "duelists"
+    ],
+    "user-content-Cr.C3.ADticos": [
+      "criticists"
+    ],
+    "user-content-Algozes_TE": [
+      "some-of-you"
     ]
   },
   "1752:es": {
     "user-content-Constru.C3.A7.C3.A3o_do_Personagem": [
       "construccion-del-personaje"
+    ],
+    "user-content-Duelistas": [
+      "duelistas"
+    ],
+    "user-content-Cr.C3.ADticos": [
+      "criticos"
+    ],
+    "user-content-Algozes_TE": [
+      "algo-te"
     ]
   },
   "1753:en": {
     "user-content-Constru.C3.A7.C3.A3o_do_Personagem": [
       "construction-of-the-character"
+    ],
+    "user-content-Escudeiros": [
+      "the-shield"
+    ],
+    "user-content-Redentores": [
+      "the-rescue"
+    ],
+    "user-content-Lanceiros": [
+      "the-lancers"
+    ],
+    "user-content-Paladinos_TE": [
+      "the-paladines"
     ]
   },
   "1753:es": {
     "user-content-Constru.C3.A7.C3.A3o_do_Personagem": [
       "construccion-del-personaje"
+    ],
+    "user-content-Escudeiros": [
+      "escudos"
+    ],
+    "user-content-Redentores": [
+      "redentores"
+    ],
+    "user-content-Lanceiros": [
+      "lanzadores"
+    ],
+    "user-content-Paladinos_TE": [
+      "paladinos-te"
     ]
   },
   "1754:en": {
     "user-content-Constru.C3.A7.C3.A3o_do_Personagem": [
       "construction-of-the-character"
+    ],
+    "user-content-Saqueadores": [
+      "the-sackers"
+    ],
+    "user-content-Ladinos": [
+      "rogues"
+    ],
+    "user-content-Autoconjuradores": [
+      "autocasting"
+    ],
+    "user-content-Desordeiros_TE": [
+      "disorders-are-you"
     ]
   },
   "1754:es": {
     "user-content-Constru.C3.A7.C3.A3o_do_Personagem": [
       "construccion-del-personaje"
+    ],
+    "user-content-Saqueadores": [
+      "saqueadores"
+    ],
+    "user-content-Ladinos": [
+      "picaros"
+    ],
+    "user-content-Autoconjuradores": [
+      "autoconductores"
+    ],
+    "user-content-Desordeiros_TE": [
+      "desordenes-te"
     ]
   },
   "1755:en": {
     "user-content-Constru.C3.A7.C3.A3o_do_Personagem": [
       "construction-of-the-character"
+    ],
+    "user-content-Encantos_e_Sombrios": [
+      "famous-and-shadow"
     ]
   },
   "1755:es": {
     "user-content-Constru.C3.A7.C3.A3o_do_Personagem": [
       "construccion-del-personaje"
+    ],
+    "user-content-Encantos_e_Sombrios": [
+      "encantos-y-sombras"
     ]
   },
   "1756:en": {
     "user-content-Constru.C3.A7.C3.A3o_do_Personagem": [
       "construction-of-the-character"
+    ],
+    "user-content-Encantos_e_Sombrios": [
+      "famous-and-shadow"
     ]
   },
   "1756:es": {
     "user-content-Constru.C3.A7.C3.A3o_do_Personagem": [
       "construccion-del-personaje"
+    ],
+    "user-content-Encantos_e_Sombrios": [
+      "encantos-y-sombras"
     ]
   },
   "1758:en": {
     "user-content-Constru.C3.A7.C3.A3o_do_Personagem": [
       "construction-of-the-character"
+    ],
+    "user-content-Domadores": [
+      "domes"
+    ],
+    "user-content-Sapadores": [
+      "the-sweaters"
     ]
   },
   "1758:es": {
     "user-content-Constru.C3.A7.C3.A3o_do_Personagem": [
       "construccion-del-personaje"
+    ],
+    "user-content-Domadores": [
+      "domadores"
+    ],
+    "user-content-Sapadores": [
+      "sapatores"
     ]
   },
   "1759:en": {
     "user-content-Constru.C3.A7.C3.A3o_do_Personagem": [
       "construction-of-the-character"
+    ],
+    "user-content-Domadores": [
+      "domes"
+    ],
+    "user-content-Sapadores": [
+      "the-sweaters"
+    ],
+    "user-content-Atiradores_de_Elite_TE": [
+      "the-elite-shooter"
     ]
   },
   "1759:es": {
     "user-content-Constru.C3.A7.C3.A3o_do_Personagem": [
       "construccion-del-personaje"
+    ],
+    "user-content-Domadores": [
+      "domadores"
+    ],
+    "user-content-Sapadores": [
+      "sapatores"
+    ],
+    "user-content-Atiradores_de_Elite_TE": [
+      "elitos-de-elite-te"
     ]
   },
   "1760:en": {
     "user-content-Constru.C3.A7.C3.A3o_do_Personagem": [
       "construction-of-the-character"
+    ],
+    "user-content-Solistas": [
+      "solists"
+    ],
+    "user-content-Maestros": [
+      "the-teachers"
+    ],
+    "user-content-Menestr.C3.A9is_TE": [
+      "mastered-you"
     ]
   },
   "1760:es": {
     "user-content-Constru.C3.A7.C3.A3o_do_Personagem": [
       "construccion-del-personaje"
+    ],
+    "user-content-Maestros": [
+      "maestros"
+    ],
+    "user-content-Menestr.C3.A9is_TE": [
+      "maestria-te"
     ]
   },
   "1761:en": {
     "user-content-Constru.C3.A7.C3.A3o_do_Personagem": [
       "construction-of-the-character"
+    ],
+    "user-content-Solistas": [
+      "solists"
+    ],
+    "user-content-Ciganas_TE": [
+      "the-riga"
     ]
   },
   "1761:es": {
     "user-content-Constru.C3.A7.C3.A3o_do_Personagem": [
       "construccion-del-personaje"
+    ],
+    "user-content-Ciganas_TE": [
+      "los-ciganos-te"
     ]
   },
   "1762:en": {
@@ -1751,11 +1949,17 @@
   "2357:en": {
     "wiki-start": [
       "creation-of-firearms"
+    ],
+    "user-content-Quest_de_armas": [
+      "quest-of-weapons"
     ]
   },
   "2357:es": {
     "wiki-start": [
       "creacion-de-armas-de-fuego"
+    ],
+    "user-content-Quest_de_armas": [
+      "quest-de-armas"
     ]
   },
   "3038:en": {
@@ -3464,6 +3668,61 @@
   "2316:es": {
     "user-content-Mudan.C3.A7a_de_Classe:_Superaprendizes_EX": [
       "cambios-de-clase-superaprendizes-ex"
+    ]
+  },
+  "383:en": {
+    "user-content-Surpreendido": [
+      "surprised"
+    ]
+  },
+  "383:es": {
+    "user-content-Surpreendido": [
+      "sorprendido"
+    ]
+  },
+  "390:en": {
+    "user-content-Nota": [
+      "note-of"
+    ]
+  },
+  "2155:en": {
+    "wiki-start": [
+      "the-solitary-father"
+    ]
+  },
+  "2155:es": {
+    "wiki-start": [
+      "padre-solitario"
+    ]
+  },
+  "2303:en": {
+    "wiki-start": [
+      "instructor-of-training"
+    ]
+  },
+  "2303:es": {
+    "wiki-start": [
+      "instructor-de-entrenamiento"
+    ]
+  },
+  "2308:en": {
+    "wiki-start": [
+      "the-dimensional-journey"
+    ]
+  },
+  "2308:es": {
+    "wiki-start": [
+      "viaje-dimensional"
+    ]
+  },
+  "2313:en": {
+    "user-content-Pr.C3.AAmio_do_Her.C3.B3i": [
+      "the-hero-award"
+    ]
+  },
+  "2313:es": {
+    "user-content-Pr.C3.AAmio_do_Her.C3.B3i": [
+      "premio-del-heroe"
     ]
   }
 }

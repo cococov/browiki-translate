@@ -63,6 +63,28 @@
     }
   },
   {
+    "page": 564,
+    "revision": 46781,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:2272": "The source maximum is 1. All three LATAM tooltips list three levels, and the skill table lists all three."
+    }
+  },
+  {
+    "page": 604,
+    "revision": 46345,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:244": "All three regional AM_REST descriptions and the single skill level in the client give level 1 as the maximum. The source infobox says 5."
+    }
+  },
+  {
     "page": 608,
     "revision": 46341,
     "locales": [
@@ -462,6 +484,17 @@
     }
   },
   {
+    "page": 815,
+    "revision": 41972,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:3021": "The three regional KO_GENWAKU descriptions and the five rows of the guide give a maximum of 5. The source infobox says 1."
+    }
+  },
+  {
     "page": 816,
     "revision": 51434,
     "locales": [
@@ -758,6 +791,72 @@
     ],
     "notes": {
       "item:7776": "The LATAM English and Spanish item descriptions call the NPC Saint Gravity, and the Portuguese item description names Mister Peso. All three point to prontera 134,125; bROWiki gives itemmall 35,75. The edition preserves the separate source and client locations."
+    }
+  },
+  {
+    "page": 1752,
+    "revision": 34222,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "job-change:2350": "The class overview gives base level 99 and job level 60. The corresponding job change quest (Mudança de Classe: Sicários, bROWiki oldid 49174) gives base level 99 and job level 70 for this transcendent class. Both editions distinguish the two sources."
+    }
+  },
+  {
+    "page": 1753,
+    "revision": 36366,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "job-change:2342": "The class overview gives base level 99 and job level 60. The corresponding job change quest (Mudança de Classe: Guardiões Reais, bROWiki oldid 41019) gives base level 99 and job level 70 for this transcendent class. Both editions distinguish the two sources."
+    }
+  },
+  {
+    "page": 1754,
+    "revision": 36368,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "job-change:2351": "The class overview gives base level 99 and job level 60. The corresponding job change quest (Mudança de Classe: Renegados, bROWiki oldid 44630) gives base level 99 and job level 70 for this transcendent class. Both editions distinguish the two sources."
+    }
+  },
+  {
+    "page": 1759,
+    "revision": 38779,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "job-change:2345": "The class overview gives base level 99 and job level 60. The corresponding job change quest (Mudança de Classe: Sentinelas, bROWiki oldid 41012) gives base level 99 and job level 70 for this transcendent class. Both editions distinguish the two sources."
+    }
+  },
+  {
+    "page": 1760,
+    "revision": 34228,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "job-change:2346": "The class overview gives base level 99 and job level 60. The corresponding job change quest (Mudança de Classe: Trovadores, bROWiki oldid 41014) gives base level 99 and job level 70 for this transcendent class. Both editions distinguish the two sources."
+    }
+  },
+  {
+    "page": 1761,
+    "revision": 34230,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "job-change:2347": "The class overview gives base level 99 and job level 60. The corresponding job change quest (Mudança de Classe: Musas, bROWiki oldid 41013) gives base level 99 and job level 70 for this transcendent class. Both editions distinguish the two sources."
     }
   },
   {
@@ -1108,6 +1207,17 @@
     }
   },
   {
+    "page": 4421,
+    "revision": 46735,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:2535": "The client contains two internal levels for ALL_BUYING_STORE. The PT-BR player tooltip and the source specify maximum level 1 for the quest skill. The ES/EN tooltips omit a maximum. Retain the player-visible level."
+    }
+  },
+  {
     "page": 6358,
     "revision": 47509,
     "locales": [
@@ -1132,6 +1242,17 @@
     "provisionalTerms": [
       "skill:unspecified"
     ]
+  },
+  {
+    "page": 6726,
+    "revision": 33246,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:693": "ALL_PARTYFLEE has ten internal entries, all costing 1 SP. The guide documents the level-1 consumable effect. None of the three skill descriptions identifies a learnable ten-level skill."
+    }
   },
   {
     "page": 6784,
@@ -1182,6 +1303,105 @@
     ],
     "notes": {
       "monster:3179": "Revision 40631 calls 3179 and 3186 blue and 3178 and 3185 golden, in both ordinary and Archbishop groups. The client has the same English and Spanish names for both colors; the guide distinguishes them explicitly. The regional community database reverses the Portuguese colors. The entries retain the database spellings separately from the source and client designations."
+    }
+  },
+  {
+    "page": 8559,
+    "revision": 47494,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:2591": "The English and Spanish skill descriptions for SJ_SUNSTANCE specify ATK +3/4/5%. The Portuguese describes this as physical damage. The damage-stat link in the Portuguese revision is preserved."
+    }
+  },
+  {
+    "page": 8567,
+    "revision": 50585,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:2608": "SP_SOULREVOLVE region tooltips disagree on the beneficiary of the SP recovery. EN/ES say the caster, PT-BR says the target. Both interpretations and their origins are identified; server behavior remains unverified."
+    }
+  },
+  {
+    "page": 8570,
+    "revision": 47212,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:2590": "The source infobox says four levels, but the original table and all three LATAM tooltips give five. Only the maximum-level cell is corrected."
+    }
+  },
+  {
+    "page": 8571,
+    "revision": 47217,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:2577": "The source infobox says four levels, but the original table and all three LATAM tooltips give five. Only the maximum-level cell is corrected."
+    }
+  },
+  {
+    "page": 8572,
+    "revision": 50597,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:2612": "All three tooltips identify family members and an HP threshold of 30%. EN/ES also list soul-bound targets. The PT-BR tooltip and bROWiki omit that category."
+    }
+  },
+  {
+    "page": 8574,
+    "revision": 50595,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:2597": "EN and ES skill descriptions exclude targets with a different active spirit. PT-BR specifies one spirit at a time. The wiki claims a new spirit replaces the old. The note attributes both readings. All three tooltips require Soul Bind Lv. 5, while the copied prerequisite links to Soul Circulation Lv. 2."
+    }
+  },
+  {
+    "page": 8575,
+    "revision": 50592,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:2599": "EN and ES skill descriptions exclude targets with a different active spirit. PT-BR specifies one spirit at a time. The wiki claims a new spirit replaces the old. The note attributes both readings. All three tooltips require Soul Bind Lv. 5, while the copied prerequisite links to Soul Circulation Lv. 2."
+    }
+  },
+  {
+    "page": 8576,
+    "revision": 50594,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:2598": "EN and ES skill descriptions exclude targets with a different active spirit. PT-BR specifies one spirit at a time. The wiki claims a new spirit replaces the old. The note attributes both readings."
+    }
+  },
+  {
+    "page": 8577,
+    "revision": 50596,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:2596": "EN and ES skill descriptions exclude targets with a different active spirit. PT-BR specifies one spirit at a time. The wiki claims a new spirit replaces the old. The note attributes both readings."
     }
   },
   {

@@ -136,3 +136,16 @@ test("MVP preserves each map code and the localized reward messages", () => {
     }
   }
 });
+
+test("Soul buffs link the prerequisite shown in the regional skill tree", () => {
+  for (const locale of ["en", "es"] as const) {
+    for (const [id, page, level] of [[8574, 8573, 5], [8575, 8573, 5], [8576, 8567, 2], [8577, 8567, 2]]) {
+      const file = getTranslation(id, locale)?.htmlFile;
+      assert.ok(file);
+      const body = readFileSync(new URL(`../data/article-bodies/${file}`, import.meta.url), "utf8");
+      assert.match(body, new RegExp(`href="/wiki/${page}">[^<]+</a> (?:Lv|Nv)\\. ${level}</li>`));
+    }
+  }
+  assert.match(articleText(8572, "en"), /restore the target’s SP at the cost of your own HP/);
+  assert.match(articleText(8572, "es"), /tus familiares/);
+});

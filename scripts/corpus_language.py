@@ -100,6 +100,17 @@ def cast_time_component(context, value, locale):
     return value.replace("Nv.", "nivel de habilidad")
 
 
+# Original maximum and LATAM maximum. These discrepancies are corroborated
+# by the tooltips in all three languages and logged per revision in the ledger.
+REGIONAL_LEVEL_CAPS = {
+    564: ("1", "3"),   # NC_MAGNETICFIELD
+    604: ("5", "1"),   # AM_REST
+    815: ("1", "5"),   # KO_GENWAKU
+    8570: ("4", "5"),  # SJ_LIGHTOFSUN
+    8571: ("4", "5"),  # SJ_LIGHTOFSTAR
+}
+
+
 def structured_term(page, node, field, source, locale):
     if field == "alt":
         return None
@@ -125,6 +136,11 @@ def structured_term(page, node, field, source, locale):
             label = pair[order]
             return preserve_space(source, label.lower() if value.islower() else label)
         return None
+    # Check only the infobox row. A "4" in a skill-level table remains level 4.
+    if field == "text" and context.tag == "td" and page in REGIONAL_LEVEL_CAPS:
+        source_cap, regional_cap = REGIONAL_LEVEL_CAPS[page]
+        if value == source_cap and context.xpath("preceding-sibling::td[1][normalize-space(.)='Níveis']"):
+            return preserve_space(source, regional_cap)
     if page == 77 and value.casefold() in LABELS and (context.tag in {"th", "td"} or next(context.iterancestors("td", "th"), None) is not None):
         return preserve_space(source, LABELS[value.casefold()][order])
     if (page == 707 and context.tag == "td" and value == "1,2 segundos"

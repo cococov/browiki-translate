@@ -141,6 +141,13 @@ class GameTermsTest(unittest.TestCase):
         self.assertEqual(stat["tooltipItems"], [311080, 311081])
         self.assertEqual(self.terms.entities["attribute:T.CRIT"]["names"]["pt"][0], "T.CRÍT")
 
+    def test_actor_name_when_the_guide_points_near_the_navigation_position(self):
+        actor = self.terms.entities["npc:14437"]
+        self.assertEqual(actor["at"], ["eclage", 137, 169])
+        self.assertEqual(actor["navigationLabels"]["es"][0], "Moreng")
+        self.assertEqual(actor["names"]["es"], ["Tato", "client-quest-log"])
+        self.assertEqual(actor["journal"]["quest"], 11320)
+
     def test_existing_item_records_are_covered(self):
         names = json.loads((ROOT / "data/item-names.json").read_text())
         for item_id, current in names.items():

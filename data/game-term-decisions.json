@@ -1533,6 +1533,96 @@
       "code": "BANGUNGOT_3",
       "pt": "Pilar dos Espíritos",
       "sourcePage": 2287
+    },
+    "1646": {
+      "key": "L4kB",
+      "code": "B_SEYREN",
+      "sourcePage": 2270,
+      "pt": "Lorde Seyren"
+    },
+    "1647": {
+      "key": "MIkB",
+      "code": "B_EREMES",
+      "sourcePage": 2270,
+      "pt": "Algoz Eremes"
+    },
+    "1648": {
+      "key": "MYkB",
+      "code": "B_HARWORD",
+      "sourcePage": 2270,
+      "pt": "Mestre-ferreiro Harword",
+      "ptAliases": [
+        "Mestre-Ferreiro Howard"
+      ]
+    },
+    "1649": {
+      "key": "MokB",
+      "code": "B_MAGALETA",
+      "sourcePage": 2270,
+      "pt": "Sumo Margaretha",
+      "ptAliases": [
+        "Sumo Sacerdotisa Margaretha"
+      ]
+    },
+    "1650": {
+      "key": "M4kB",
+      "code": "B_SHECIL",
+      "sourcePage": 2270,
+      "pt": "Atiradora Cecil",
+      "ptAliases": [
+        "Atiradora de Elite Cecil"
+      ]
+    },
+    "1651": {
+      "key": "NIkB",
+      "code": "B_KATRINN",
+      "sourcePage": 2270,
+      "pt": "Arquimaga Kathryne"
+    },
+    "2235": {
+      "key": "LIsB",
+      "code": "B_RANDEL",
+      "sourcePage": 2270,
+      "pt": "Paladino Randel"
+    },
+    "2236": {
+      "key": "LYsB",
+      "code": "B_FLAMEL",
+      "sourcePage": 2270,
+      "pt": "Criador Flamer",
+      "ptAliases": [
+        "Criador Flamel"
+      ]
+    },
+    "2237": {
+      "key": "LosB",
+      "code": "B_CELIA",
+      "sourcePage": 2270,
+      "pt": "Professora Celia"
+    },
+    "2238": {
+      "key": "L4sB",
+      "code": "B_CHEN",
+      "sourcePage": 2270,
+      "pt": "Mestre Chen"
+    },
+    "2239": {
+      "key": "MIsB",
+      "code": "B_GERTIE",
+      "sourcePage": 2270,
+      "pt": "Desordeira Gertie"
+    },
+    "2240": {
+      "key": "MYsB",
+      "code": "B_ALPHOCCIO",
+      "sourcePage": 2270,
+      "pt": "Menestrel Alphoccio"
+    },
+    "2241": {
+      "key": "MosB",
+      "code": "B_TRENTINI",
+      "sourcePage": 2270,
+      "pt": "Cigana Trentini"
     }
   },
   "statTooltips": {
@@ -2518,6 +2608,42 @@
       "esActor": "Gatti",
       "quest": 5053,
       "field": "Summary"
+    },
+    "14409": {
+      "at": [
+        "eclage",
+        164,
+        102
+      ],
+      "pt": "Cruyan",
+      "esNavigation": "Balumin",
+      "esActor": "Cruyan",
+      "quest": 9231,
+      "field": "Description"
+    },
+    "14410": {
+      "at": [
+        "ecl_fild01",
+        98,
+        299
+      ],
+      "pt": "Balumin",
+      "esNavigation": "Comerciante errante",
+      "esActor": "Balumin",
+      "quest": 9232,
+      "field": "Description"
+    },
+    "14411": {
+      "at": [
+        "eclage",
+        222,
+        131
+      ],
+      "pt": "Mercador Errante",
+      "esNavigation": "Poppy",
+      "esActor": "Comerciante errante",
+      "quest": 9233,
+      "field": "Description"
     }
   },
   "statusEffects": {

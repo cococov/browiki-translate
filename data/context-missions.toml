@@ -492,6 +492,163 @@
 "não recebe nenhum dano de uma determinada" = ["takes no damage from attacks of a particular", "no recibe daño de los ataques de un determinado"]
 "propriedade" = ["element", "elemento"]
 
+# bROWiki oldid=47205
+[8558]
+"Concentra o poder da Lua no corpo." = ["Draws on the power of the moon.", "Aprovecha el poder de la luna."]
+"Permite usar" = ["Lets you use", "Te permite usar"]
+"A cada nível, aumenta seu" = ["Each level raises your", "Cada nivel aumenta tus"]
+"Não tem duração, pode ser ligada e desligada pelo usuário." = ["You can toggle the stance on or off. It lasts until canceled.", "Puedes activar o desactivar la postura. Dura hasta que se cancela."]
+"Não pode ser usada simultaneamente com a" = ["Cannot be used together with", "No se puede combinar con"]
+"máx." = ["limit", "máximos"]
+
+# bROWiki oldid=47494
+[8559]
+"Concentra o poder do Sol no corpo." = ["Draws on the power of the sun.", "Aprovecha el poder del sol."]
+"Permite usar" = ["Lets you use", "Te permite usar"]
+"A cada nível, aumenta o" = ["Each level increases your", "Cada nivel aumenta tu"]
+"Não tem duração, pode ser ligada e desligada pelo usuário." = ["You can toggle the stance on or off. It lasts until canceled.", "Puedes activar o desactivar la postura. Dura hasta que se cancela."]
+"Não pode ser usada simultaneamente com a" = ["Cannot be used together with", "No se puede combinar con"]
+"dano físico" = ["ATK", "ATQ"]
+"Dano físico" = ["ATK", "ATQ"]
+
+# bROWiki oldid=47213
+[8560]
+"Concentra o poder das Estrelas no corpo." = ["Draws on the power of the stars.", "Aprovecha el poder de las estrellas."]
+"Permite usar" = ["Lets you use", "Te permite usar"]
+"A cada nível, aumenta sua" = ["Each level increases your", "Cada nivel aumenta tu"]
+"Não tem duração, pode ser ligada e desligada pelo usuário." = ["You can toggle the stance on or off. It lasts until canceled.", "Puedes activar o desactivar la postura. Dura hasta que se cancela."]
+"Não pode ser usada simultaneamente com a" = ["Cannot be used together with", "No se puede combinar con"]
+"velocidade de ataque" = ["attack speed", "velocidad de ataque"]
+
+# bROWiki oldid=47219
+[8562]
+"Apaga os alinhamentos registrados pelas habilidades de" = ["Clears the maps or monsters you designated with", "Borra los mapas o monstruos que designaste con"]
+"Percepção" = ["Solar, Lunar and Stellar Perception", "Percepción Solar, Lunar y Estelar"]
+"Oposição" = ["Solar, Lunar and Stellar Opposition", "Oposición Solar, Lunar y Estelar"]
+"Registro" = ["Selection cleared", "Selección que se borra"]
+"Reseta mapas" = ["Selected maps", "Mapas designados"]
+"Reseta monstros" = ["Selected monsters", "Monstruos designados"]
+"Reseta mapas e monstros" = ["Both maps and monsters", "Mapas y monstruos"]
+"Maratona Estelar" = ["Racing (Star Gladiator) 3", "Carreras (Emperador Estelar) 3"]
+"Sombrios relacionados:" = ["Related Shadow equipment:", "Equipo sombrío relacionado:"]
+
+# bROWiki oldid=50587
+[8564]
+"Permite atrair as almas que estão vagando pelo mundo para perto de você." = ["Draws wandering souls to you.", "Atrae hacia ti las almas errantes."]
+"Ganha 1 Alma a cada tempo determinado pelo nível da habilidade." = ["You collect 1 soul at each interval shown below.", "Obtienes 1 alma cada vez que transcurre el intervalo indicado en la tabla."]
+"Cada Alma concede" = ["Each soul grants", "Cada alma otorga"]
+"+3 e duram 10 minutos." = ["+3 and lasts 10 minutes.", "+3 y dura 10 minutos."]
+"Coleta de almas" = ["Collection interval", "Intervalo de recolección"]
+"A coleta termina quando o número de almas atinge o limite determinado por" = ["Collection stops at the limit set by", "Dejas de reunir almas al alcanzar el límite de"]
+"ou até 5 almas, se não tiver aprendido a habilidade." = ["or at 5 souls if you have not learned it.", "o al reunir 5 almas si aún no has aprendido esa habilidad."]
+"O status pode ser cancelado por" = ["The collection effect can be removed by", "El efecto de recolección se puede cancelar con"]
+", mas não remove as Almas já coletadas." = [", but you keep the souls you have already collected.", ", pero conservas las almas que ya reuniste."]
+"e derivados." = ["or similar effects.", "u otros efectos similares."]
+"As Almas não serão perdidas se o usuário morrer ou mudar de zonas." = ["You keep your souls when you die or change maps.", "Conservas las almas al morir o cambiar de mapa."]
+"O status pode ser ativado ou desativado." = ["You can turn collection on or off.", "Puedes activar o desactivar la recolección."]
+"As Almas não podem ser removidas por" = ["You keep your souls even if someone uses", "Conservas las almas aunque alguien use"]
+
+# bROWiki oldid=50585
+[8567]
+"Usuário e membros do" = ["You and members of your", "Tú y los miembros de tu"]
+"Liberta o Espírito aprisionado e o converte em uma quantia fixa de" = ["Converts an active spirit into a fixed amount of", "Convierte un espíritu activo en una cantidad fija de"]
+"Só pode ser usada em si ou em membros do" = ["Use it on yourself or another member of your", "Puedes usarla en ti o en otro miembro de tu"]
+"com Espírito ativo." = ["who has an active spirit.", "que tenga un espíritu activo."]
+"Usar a habilidade cancela o Espírito do alvo." = ["The target loses the spirit. The EN and ES client tooltips say the caster recovers SP. The PT-BR tooltip says the target recovers SP.", "El objetivo pierde el espíritu. Las descripciones del cliente en ES y EN indican que el lanzador recupera los SP. La de PT-BR indica que los recupera el objetivo."]
+"Cancela qualquer Espírito, incluindo os de classe." = ["Removes any spirit, including class spirits.", "Elimina cualquier espíritu, incluidos los de clase."]
+
+# bROWiki oldid=47208
+[8569]
+"Usa o poder da luz da Lua." = ["Gathers moonlight.", "Reúne la luz de la luna."]
+"Aumenta temporariamente o dano de" = ["Temporarily increases the damage dealt by", "Aumenta temporalmente el daño de"]
+"Postura:" = ["Required stance", "Postura requerida"]
+"Postura" = ["Required stance", "Postura requerida"]
+"Solar" = ["Solar", "Solar"]
+"Estelar" = ["Stellar", "Estelar"]
+
+# bROWiki oldid=47212
+[8570]
+"Usa o poder da da luz do Sol." = ["Gathers sunlight.", "Reúne la luz del sol."]
+"Aumenta temporariamente o dano de" = ["Temporarily increases the damage dealt by", "Aumenta temporalmente el daño de"]
+"Postura:" = ["Required stance", "Postura requerida"]
+"Postura" = ["Required stance", "Postura requerida"]
+"Solar" = ["Solar", "Solar"]
+"Estelar" = ["Stellar", "Estelar"]
+
+# bROWiki oldid=47217
+[8571]
+"Usa o poder da luz das Estrelas." = ["Gathers starlight.", "Reúne la luz de las estrellas."]
+"Aumenta temporariamente o dano de" = ["Temporarily increases the damage dealt by", "Aumenta temporalmente el daño de"]
+"Postura:" = ["Required stance", "Postura requerida"]
+"Postura" = ["Required stance", "Postura requerida"]
+"Solar" = ["Solar", "Solar"]
+"Estelar" = ["Stellar", "Estelar"]
+
+# bROWiki oldid=50597
+[8572]
+"Usuário," = ["You,", "Tú,"]
+"familiares" = ["family members", "familiares"]
+"Consome 5 almas para regenerar o" = ["Consumes 5 souls to restore the target’s", "Consume 5 almas para restaurar los"]
+"ao custo do" = ["at the cost of your own", "del objetivo a costa de tus propios"]
+"Não pode ser usada se seu" = ["You must have at least 30% of your maximum", "Necesitas al menos el 30% de tus"]
+"atual for menor que 30%." = ["remaining to use Kaute.", "máximos para usar Kaute."]
+"Habilidade de categoria" = ["As a skill in the", "Como habilidad de la categoría"]
+": só pode ser usada em si, nos" = [" family, Kaute can target you, your", ", Kaute se puede usar en ti, en tus"]
+", em outros" = [", other", ", en otros"]
+"e suas evoluções." = ["and their advanced classes. The EN and ES tooltips also list Soul Bind targets.", "y en sus clases avanzadas. Las descripciones en ES y EN incluyen a los objetivos de Lazo de Almas."]
+
+# bROWiki oldid=50595
+[8574]
+"1 Alma" = ["1 soul", "1 alma"]
+"Concede um bônus de" = ["Increases", "Aumenta"]
+"e aumenta a" = ["and", "y"]
+"Morrer cancela o efeito do espírito." = ["The effect ends when the target dies.", "El efecto termina cuando muere el objetivo."]
+"O alvo não pode ter mais de um Espírito ativo, um novo espírito vai sobrepor o efeito do antigo." = ["A target can have only one active spirit. The EN and ES tooltips say you cannot cast this skill on a target with a different spirit. bROWiki describes it as replacing the previous spirit.", "Cada objetivo puede tener un solo espíritu activo. Según las descripciones en ES y EN, no puedes usar la habilidad en quien ya tenga otro espíritu. bROWiki indica que el nuevo reemplaza al anterior."]
+"Isso é válido também para os Espíritos de classe." = ["bROWiki includes class spirits in this restriction.", "bROWiki incluye en esta restricción los espíritus de clase."]
+"Consome 1 alma para escravizar o espírito de um ser Sombrio no alvo." = ["Consumes 1 soul to grant a shadow spirit to you or another player.", "Consume 1 alma para otorgar un espíritu sombrío a tu personaje o a otro jugador."]
+"Absorver Espírito" = ["Soul Bind", "Lazo de Almas"]
+"Nv. 2" = ["Lv. 5", "Nv. 5"]
+"Velocidade" = ["Attack", "Velocidad"]
+"de ataque" = [" speed", " de ataque"]
+"velocidade de ataque" = ["attack speed", "la velocidad de ataque"]
+
+# bROWiki oldid=50592
+[8575]
+"1 Alma" = ["1 soul", "1 alma"]
+"Concede um bônus de" = ["Increases", "Aumenta"]
+"e aumenta a" = ["and", "y"]
+"Morrer cancela o efeito do espírito." = ["The effect ends when the target dies.", "El efecto termina cuando muere el objetivo."]
+"O alvo não pode ter mais de um Espírito ativo, um novo espírito vai sobrepor o efeito do antigo." = ["A target can have only one active spirit. The EN and ES tooltips say you cannot cast this skill on a target with a different spirit. bROWiki describes it as replacing the previous spirit.", "Cada objetivo puede tener un solo espíritu activo. Según las descripciones en ES y EN, no puedes usar la habilidad en quien ya tenga otro espíritu. bROWiki indica que el nuevo reemplaza al anterior."]
+"Isso é válido também para os Espíritos de classe." = ["bROWiki includes class spirits in this restriction.", "bROWiki incluye en esta restricción los espíritus de clase."]
+"Consome 1 alma para escravizar o espírito de uma Fada no alvo." = ["Consumes 1 soul to grant a fairy spirit to you or another player.", "Consume 1 alma para otorgar un espíritu de hada a tu personaje o a otro jugador."]
+"Absorver Espírito" = ["Soul Bind", "Lazo de Almas"]
+"Nv. 2" = ["Lv. 5", "Nv. 5"]
+"Conjuração" = ["Variable cast", "Tiempo de lanzamiento"]
+"variável" = [" time", " variable"]
+"e redução na" = ["and reduces", "y reduce el"]
+"é acumulativa com" = ["stacks with bonuses from", "se acumula con las bonificaciones del"]
+"de mesmo efeito." = ["with the same effect.", "con el mismo efecto."]
+"equipamentos" = ["equipment", "equipo"]
+
+# bROWiki oldid=50594
+[8576]
+"1 Alma" = ["1 soul", "1 alma"]
+"Concede um bônus de" = ["Increases", "Aumenta"]
+"e aumenta a" = ["and", "y"]
+"Morrer cancela o efeito do espírito." = ["The effect ends when the target dies.", "El efecto termina cuando muere el objetivo."]
+"O alvo não pode ter mais de um Espírito ativo, um novo espírito vai sobrepor o efeito do antigo." = ["A target can have only one active spirit. The EN and ES tooltips say you cannot cast this skill on a target with a different spirit. bROWiki describes it as replacing the previous spirit.", "Cada objetivo puede tener un solo espíritu activo. Según las descripciones en ES y EN, no puedes usar la habilidad en quien ya tenga otro espíritu. bROWiki indica que el nuevo reemplaza al anterior."]
+"Isso é válido também para os Espíritos de classe." = ["bROWiki includes class spirits in this restriction.", "bROWiki incluye en esta restricción los espíritus de clase."]
+"Precisão" = ["Hit", "Precisión"]
+
+# bROWiki oldid=50596
+[8577]
+"1 Alma" = ["1 soul", "1 alma"]
+"Concede um bônus de" = ["Increases", "Aumenta"]
+"e aumenta a" = ["and", "y"]
+"Morrer cancela o efeito do espírito." = ["The effect ends when the target dies.", "El efecto termina cuando muere el objetivo."]
+"O alvo não pode ter mais de um Espírito ativo, um novo espírito vai sobrepor o efeito do antigo." = ["A target can have only one active spirit. The EN and ES tooltips say you cannot cast this skill on a target with a different spirit. bROWiki describes it as replacing the previous spirit.", "Cada objetivo puede tener un solo espíritu activo. Según las descripciones en ES y EN, no puedes usar la habilidad en quien ya tenga otro espíritu. bROWiki indica que el nuevo reemplaza al anterior."]
+"Isso é válido também para os Espíritos de classe." = ["bROWiki includes class spirits in this restriction.", "bROWiki incluye en esta restricción los espíritus de clase."]
+
 # bROWiki oldid=47220
 [8578]
 "A penalidade é permanente, mas pode ser removida ao reiniciar as habilidades." = ["The vision penalty persists until you reset your skills.", "La penalización de visión se mantiene hasta que reinicias tus habilidades."]
@@ -533,9 +690,9 @@
 # bROWiki oldid=46508
 [9158]
 "Afeta somente habilidades de" = ["The range and cast time bonuses apply only to spells learned as a", "Las bonificaciones de alcance y tiempo de lanzamiento solo afectan a las habilidades de"]
-". Não afeta magias de" = [". The bonus excludes spells learned as a", ". No afecta a las habilidades de"]
+". Não afeta magias de" = [". They exclude spells learned as a", ". No se aplican a los hechizos de"]
 "Não acumula com outras reduções de" = ["Does not stack with other percentage reductions to", "No se acumula con otras reducciones porcentuales del"]
-"em porcentagem, como" = ["including those from", "como las de"]
+"em porcentagem, como" = ["such as the bonuses from", "como las que otorgan"]
 
 # bROWiki oldid=47503
 [9356]
