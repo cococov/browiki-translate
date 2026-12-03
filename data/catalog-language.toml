@@ -468,7 +468,7 @@ description = ["Choose one of three blacksmiths in Umbala. You must finish that 
 ["2157"]
 revision = 33291
 source = "O Passado deu Errado"
-title = ["When the Past Went Wrong", "Cuando el pasado salió mal"]
+title = ["The past went wrong", "El pasado salió mal"]
 description = ["Meet Kain Himere aboard the airship and help a father search for his missing daughter. The quest unlocks equipment repair in Einbech.", "Conoce a Kain Himere a bordo de la aeronave y ayuda a un padre a buscar a su hija. La misión desbloquea la reparación de equipo en Einbech."]
 
 ["2158"]
@@ -685,6 +685,7 @@ title = ["Banishing Winter", "El fin del invierno"]
 revision = 27944
 source = "Ressurreição de Satã Morroc"
 description = ["Historical quest about Satan Morroc’s return. The source records its removal and explains how to reach moc_fild22 through the Dimensional Gap.", "Misión histórica sobre el regreso de Satan Morroc. La fuente documenta su retirada y explica cómo llegar a moc_fild22 por la Grieta Dimensional."]
+title = ["Resurrection of Satan Morocc", "Resurrección de Satán Morocc"]
 
 ["2206"]
 revision = 27945
@@ -771,7 +772,7 @@ description = ["Begin with the NPC “Candy maker” at brasilis (187, 162).", "
 ["2223"]
 revision = 27980
 source = "Vitória-Régia"
-title = ["Giant Water Lily", "El nenúfar gigante"]
+title = ["Brasilis Water Lily", "Nenúfar de Brasilis"]
 description = ["Investigate the legend of a giant water lily near the falls of Brasilis and the girl who fell in love with the moon.", "Investiga la leyenda de un nenúfar gigante cerca de las cataratas de Brasilis y de la niña que se enamoró de la luna."]
 
 ["2224"]
@@ -942,6 +943,7 @@ description = ["Help Cleanyang look for the missing biscuits on Malangdo.", "Ayu
 revision = 39010
 source = "Gatos em Perigo"
 description = ["Investigate why expired cans of food are reaching Malangdo’s cats.", "Investiga cómo han llegado latas de comida caducada a los gatos de Malangdo."]
+title = ["Help the Bad Cats in Danger!", "¡Ayuda a los gatos malos en peligro!"]
 
 ["2267"]
 revision = 39019
@@ -1063,6 +1065,7 @@ title = ["A Fairy’s Worries", "Las preocupaciones de un hada"]
 revision = 28020
 source = "Memórias do Professor Fabre"
 description = ["Begin with the NPC “Professor Worm” at ecl_tdun04 (26, 39). The quest requires base level 120.", "Empieza con el personaje «Profesor Lombriz» en ecl_tdun04 (26, 39). Necesitas nivel base 120."]
+title = ["Getting back Professor Worm's memory", "Recuperación de la memoria del profesor Gusano"]
 
 ["2302"]
 revision = 27893
@@ -2467,3 +2470,39 @@ description = ["Boosts basic attack damage and physical damage against Demi-Huma
 revision = 51459
 source = "Corte e Massacre"
 description = ["Strike twice with a two-handed weapon. A sword deals melee physical damage and a spear deals ranged physical damage to the target and nearby enemies.", "Asesta dos golpes al objetivo y a los enemigos cercanos. Con una espada de dos manos infliges daño físico cuerpo a cuerpo y con una lanza de dos manos, daño físico a distancia."]
+
+["10413"]
+revision = 46017
+source = "Acumular Poder"
+description = ["Using a piercing skill grants 1 Charge stack. Once you have 10 stacks, the next piercing skill deals increased damage.", "Usar una habilidad perforante otorga 1 punto de Poder. Al reunir 10 puntos, la siguiente habilidad perforante inflige más daño."]
+
+["10414"]
+revision = 51460
+source = "Cólera Esmagadora"
+description = ["Deals ranged physical damage to the target and nearby enemies. The damage depends in part on the weight and level of the equipped weapon.", "Inflige daño físico a distancia al objetivo y a los enemigos cercanos. El peso y el nivel del arma equipada influyen en el daño."]
+
+["10415"]
+revision = 50819
+source = "Aura Draconiana"
+description = ["Deals ranged physical damage to one target, with a bonus against Demi-Human and Angel monsters. After attacking, you gain Dragonic Aura for 300 seconds.", "Inflige daño físico a distancia a un objetivo y causa más daño a monstruos de las razas Humano y Ángel. Tras el ataque, obtienes Aura de Dragón durante 300 segundos."]
+
+["10417"]
+revision = 46042
+source = "Posição de Ataque"
+description = ["Increases P.ATK and S.MATK while reducing equipment DEF. Enables Overslash and Shield Shooting.", "Aumenta P.ATQ y S.ATQM a cambio de reducir la DEF que te otorga el equipo. Te permite usar Golpe del Destino y Lanzamiento de Escudo."]
+
+["10418"]
+revision = 49699
+source = "Posição de Defesa"
+description = ["Increases equipment DEF and reduces equipment ATK. Requires a shield. Changing shields ends the stance.", "Aumenta la DEF que te otorga el equipo y reduce su ATQ. Requiere un escudo. Cambiar de escudo cancela la postura."]
+
+["10419"]
+revision = 51753
+source = "Golpe do Destino"
+description = ["Strikes enemies in a 7x7-cell area. The attack hits 3, 5 or 7 times depending on the number of visible enemies. Requires Attack Stance.", "Golpea a los enemigos en un área de 7x7 celdas. El ataque asesta 3, 5 o 7 golpes según el número de enemigos visibles. Requiere Posición de Ataque."]
+
+["10275"]
+revision = 50301
+source = "Talentos"
+title = ["Talents", "Talentos"]
+description = ["Fourth-job characters gain talent points from Base Level 201. Learn how each talent affects damage, healing and resistance and how to spend or reset your points.", "A partir del nivel base 201, las cuartas clases reciben puntos de talento. Consulta cómo influyen en el daño, la curación y la resistencia y cómo asignarlos o reiniciarlos."]

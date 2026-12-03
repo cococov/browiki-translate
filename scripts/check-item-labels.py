@@ -78,7 +78,7 @@ def main():
                 expected = localized_item_label(pt, label, text, lang, glossary=glossary)
                 if expected is not None:
                     report[lang, "recognized"] += 1
-                    expected = item_count_separator(page, pt) + expected.strip()
+                    expected = item_count_separator(page, pt, label) + expected.strip()
                     if text != expected:
                         errors.append(f"{page}/{lang} item {item} {label!r}: {text!r}, expected {expected!r}")
     for lang in ("en", "es"):

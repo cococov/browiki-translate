@@ -204,7 +204,7 @@ def main():
                     anchor = old.getnext() if attr == "tail" else next(iter(old), None)
                     if anchor is not None and anchor.get("href") in {"/wiki/114", "/wiki/1831", "/wiki/3073", "/wiki/3074"}:
                         target = reward_amount(src, locale) or target
-                if attr == "text" and (separator := item_count_separator(page, old)):
+                if attr == "text" and (separator := item_count_separator(page, old, src)):
                     target = preserve_space(src, separator + target.strip().removeprefix(separator))
                 if page == 2341 and attr == "text" and old.tag == "td" and old.getprevious() is None:
                     clue = old.getnext()

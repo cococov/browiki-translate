@@ -30,6 +30,16 @@ class GameTermsTest(unittest.TestCase):
             if any(label[1] == "provisional" for label in row["names"].values()):
                 self.assertTrue(row.get("witnesses"), key)
 
+    def test_status_effects_keep_the_item_and_skill_names_attested_by_the_client(self):
+        record = self.terms.entities["status:wiki-10797"]
+        self.assertEqual(record["section"], [74, "Escuridão"])
+        self.assertEqual(record["names"]["es"], ["Oscuridad Profunda", "client-items"])
+        self.assertEqual(record["clientAliases"]["es"], ["Oscuridad"])
+        node = html.fromstring('<a href="/wiki/10800">Azar</a>')
+        self.assertEqual(self.terms.linked(node, "Azar", "en"), "Unlucky")
+        self.assertEqual(self.terms.linked(node, "Azar", "es"), "Infortunio")
+        self.assertIsNone(self.terms.linked(node, "Otra cosa", "es"))
+
     def test_named_links_do_not_change_contextual_labels_or_skills_with_the_same_name(self):
         for path, pt, es in [
             ("/wiki/150", "Lutie", "Lutie"),

@@ -112,7 +112,7 @@
     "title": "Attributes",
     "description": "It is displayed as \"A + B\" in the The window of attributes of your character, where A is soft MDEF and B is hard MDEF.",
     "automatic": true,
-    "htmlFile": "en/66-971edc5e5c096fd71308.html"
+    "htmlFile": "en/66-f9addf9bd21558f73bbd.html"
   },
   {
     "id": 66,
@@ -121,7 +121,7 @@
     "title": "Atributos",
     "description": "Se muestra como \"A + B\" en la La ventana de atributos de tu personaje, donde A es la DEFM de atributos y B, la DEFM de equipo.",
     "automatic": true,
-    "htmlFile": "es/66-e48d242017b4cb785761.html"
+    "htmlFile": "es/66-c8fbf6454890986fb5be.html"
   },
   {
     "id": 67,
@@ -256,7 +256,7 @@
     "title": "Status Effects",
     "description": "See how negative status effects work and how to prevent or remove them.",
     "automatic": true,
-    "htmlFile": "en/74-072f181b03c716a045e8.html"
+    "htmlFile": "en/74-e71bd91abf8d59647206.html"
   },
   {
     "id": 74,
@@ -265,7 +265,7 @@
     "title": "Efectos negativos",
     "description": "Consulta cómo funcionan los estados negativos y cómo prevenirlos o quitarlos.",
     "automatic": true,
-    "htmlFile": "es/74-0832b9c5e8034bd87b39.html"
+    "htmlFile": "es/74-687ae3932c7590ba8bd8.html"
   },
   {
     "id": 76,
@@ -362,7 +362,7 @@
     "title": "Quests",
     "description": "Find quests and learn how to complete them to earn rewards.",
     "automatic": true,
-    "htmlFile": "en/87-29263316f419110933ed.html"
+    "htmlFile": "en/87-46c29081d723e033a6d9.html"
   },
   {
     "id": 87,
@@ -371,7 +371,7 @@
     "title": "Misiones",
     "description": "Encuentra misiones y consulta cómo completarlas para obtener recompensas.",
     "automatic": true,
-    "htmlFile": "es/87-6b8d28761dbf3a9d04c9.html"
+    "htmlFile": "es/87-cc514fa8d82fd45925e1.html"
   },
   {
     "id": 88,
@@ -880,7 +880,7 @@
     "title": "Einbech",
     "description": "When the genius Strahlenstein created the first steam engine, the The Republic of Schwartzwald He began to prosper.",
     "automatic": true,
-    "htmlFile": "en/126-9491a475acfd4f4a908b.html"
+    "htmlFile": "en/126-a1f02481db22200a66e4.html"
   },
   {
     "id": 126,
@@ -889,7 +889,7 @@
     "title": "Einbech",
     "description": "Cuando el genio Strahlenstein creó el primer motor a vapor, la República de Schwartzwald comenzó a prosperar.",
     "automatic": true,
-    "htmlFile": "es/126-e98ef4d98b9d2f850003.html"
+    "htmlFile": "es/126-362560316b969f2717e1.html"
   },
   {
     "id": 127,
@@ -1094,7 +1094,7 @@
     "title": "Eclage",
     "description": "The recent disturbance of the Bifröst Guardian led Midgard’s greatest adventurers to overcome the mysterious cloud that covered the passage between Jötunheimr and Alfheim,…",
     "automatic": true,
-    "htmlFile": "en/139-8c691929ce958aab4d44.html"
+    "htmlFile": "en/139-cfa68305ec895f2f8ed5.html"
   },
   {
     "id": 139,
@@ -1103,7 +1103,7 @@
     "title": "Eclage",
     "description": "La reciente perturbación de la Guardia de Bifröst hizo que los mayores aventureros de Midgard vencieran la misteriosa neblina que cubría el paso entre Jötunheimr y Álfheim,…",
     "automatic": true,
-    "htmlFile": "es/139-6594b0532a6fe69b9253.html"
+    "htmlFile": "es/139-42af21ee9eff77be1235.html"
   },
   {
     "id": 140,
@@ -1148,7 +1148,7 @@
     "title": "Brasilis",
     "description": "In Brazil, the colonial period to the years 70The name of the city comes from “Brazil”.",
     "automatic": true,
-    "htmlFile": "en/142-3532480385404c3b9eef.html"
+    "htmlFile": "en/142-7007c8ba16d1b4045b38.html"
   },
   {
     "id": 142,
@@ -1157,7 +1157,7 @@
     "title": "Brasilis",
     "description": "Inspirada en Brasil entre el período colonial hasta los años 70, el nombre de la ciudad proviene de \"Brasil\".",
     "automatic": true,
-    "htmlFile": "es/142-25cc0409d3a08c801450.html"
+    "htmlFile": "es/142-901b1d5280f0b0712cfb.html"
   },
   {
     "id": 143,
@@ -1310,7 +1310,7 @@
     "title": "Malangdo",
     "description": "The group The Cat's Foot It is composed and administered by members of the elusive race of the Dorams, catlike humanoids with a greedy streak and an appetite for fish!",
     "automatic": true,
-    "htmlFile": "en/151-bff860988c51131f56a6.html"
+    "htmlFile": "en/151-07519fdcd20f8dc843ae.html"
   },
   {
     "id": 151,
@@ -1319,7 +1319,7 @@
     "title": "Malangdo",
     "description": "El grupo Pato de gato Se compone y administrado por miembros de la raza elusiva de los Dorams, humanoides felinos con debilidad por las riquezas y el pescado.",
     "automatic": true,
-    "htmlFile": "es/151-6b874fe76423fc8a4fea.html"
+    "htmlFile": "es/151-74c6133715e1dd85b992.html"
   },
   {
     "id": 153,
@@ -2178,270 +2178,240 @@
     "locale": "en",
     "sourceRevision": 46671,
     "title": "Slow Grace",
-    "description": "It begins a sentimental dance. Reduces Attack speed and the movement of the opponents around you. Goals hit will lose all the positive effects that increase speed.",
-    "automatic": true,
-    "htmlFile": "en/210-2f825180af8337552cb9.html"
+    "description": "Performs a sentimental dance. Reduces attack speed and movement speed of nearby enemies. Affected targets lose all effects that increase their speed.",
+    "htmlFile": "en/210-90d50e8e3fae3942658d.html"
   },
   {
     "id": 210,
     "locale": "es",
     "sourceRevision": 46671,
     "title": "Nomeolvides",
-    "description": "Comienza una danza sentimental. Reduce la Velocidad de ataque y de movimientos de los oponentes alrededor de ellos.",
-    "automatic": true,
-    "htmlFile": "es/210-1f08e2d71850a6f0292b.html"
+    "description": "Interpreta una danza sentimental. Reduce la velocidad de ataque y de movimiento de los enemigos cercanos.",
+    "htmlFile": "es/210-05d043b090150021523a.html"
   },
   {
     "id": 211,
     "locale": "en",
     "sourceRevision": 39650,
     "title": "Charming Wink",
-    "description": "Flerta with the target to have 100% chance of inflicting Confusion or of alucination for 12 seconds.",
-    "automatic": true,
-    "htmlFile": "en/211-080b67a064f3b5307a58.html"
+    "description": "Winks at the target with a 100% base chance to inflict Confusion or Hallucination for 12 seconds.",
+    "htmlFile": "en/211-46838ee5fb2df5e5d581.html"
   },
   {
     "id": 211,
     "locale": "es",
     "sourceRevision": 39650,
     "title": "Guiño Encantador",
-    "description": "Flerta con el objetivo para tener 100% de probabilidad de infligir Confusión o Alucinación por 12 segundos.",
-    "automatic": true,
-    "htmlFile": "es/211-2b87ca721175f7a7f91d.html"
+    "description": "Le guiña el ojo al objetivo con una probabilidad base del 100% de causar Confusión o Alucinación por 12 segundos.",
+    "htmlFile": "es/211-bc5d5bf8055a354b44f5.html"
   },
   {
     "id": 212,
     "locale": "en",
     "sourceRevision": 46672,
     "title": "Focus Ballet",
-    "description": "Start a classic dance. The caster and members of the party gain a bonus to Hit.",
-    "automatic": true,
-    "htmlFile": "en/212-9ac5500feb5956479f7e.html"
+    "description": "Performs a classical dance. The caster and members of the party gain a bonus to Hit.",
+    "htmlFile": "en/212-4c7216b629a86da736e4.html"
   },
   {
     "id": 212,
     "locale": "es",
     "sourceRevision": 46672,
     "title": "Ballet en Foco",
-    "description": "Comienza una danza clásica. Quien usa la habilidad y los miembros del grupo reciben una bonificación de Precisión.",
-    "automatic": true,
-    "htmlFile": "es/212-e3c06355bd4a8e80a649.html"
+    "description": "Interpreta una danza clásica. Quien usa la habilidad y los miembros del grupo obtienen una bonificación de Precisión.",
+    "htmlFile": "es/212-60a238e42e76a8dbc309.html"
   },
   {
     "id": 214,
     "locale": "en",
     "sourceRevision": 46678,
     "title": "Mental Sensing",
-    "description": "Start a wicked duet. The user and members of the party They will receive more Experience Class and Class in defeat monsters.",
-    "automatic": true,
-    "htmlFile": "en/214-b2b8110a57e4caacb126.html"
+    "description": "Performs an ensemble inspired by greed. You and the members of your party gain additional experience for both Base Level and Job Level when defeating monsters.",
+    "htmlFile": "en/214-98e31adbb7ef5bb59bc6.html"
   },
   {
     "id": 214,
     "locale": "es",
     "sourceRevision": 46678,
     "title": "Percepción Mental",
-    "description": "Comienza un dueto ganadero. El usuario y los miembros del grupo recibirán más Experiencia de clase y de base, por derrotar monstruos.",
-    "automatic": true,
-    "htmlFile": "es/214-7c5ed1123bddd3237f88.html"
+    "description": "Interpreta un dueto inspirado en la codicia. Tú y los miembros de tu grupo ganan más experiencia de base y de clase al derrotar monstruos.",
+    "htmlFile": "es/214-e9e7211d65c02b388d5c.html"
   },
   {
     "id": 215,
     "locale": "en",
     "sourceRevision": 46676,
     "title": "Lullaby",
-    "description": "Start a sleepy duet. Opponents in the 9x9 cell area around the user will have 100% chance of receiving Sleep. The Sleep It lasts 60 seconds.",
-    "automatic": true,
-    "htmlFile": "en/215-5751d407bb7b1751a1fa.html"
+    "description": "Performs a sleepy ensemble. Enemies in the 9×9 area around you have a 100% base chance to receive Sleep. The Sleep lasts 60 seconds.",
+    "htmlFile": "en/215-bf72ded798a5c10c46e3.html"
   },
   {
     "id": 215,
     "locale": "es",
     "sourceRevision": 46676,
     "title": "Canción de Cuna",
-    "description": "Comienza un dueto sonolento. Los oponentes en la zona de 9x9 células alrededor del usuario tendrán 100% de probabilidad de recibir sueño. El sueño Duración de 60 segundos.",
-    "automatic": true,
-    "htmlFile": "es/215-ed097a212e6db5975c4d.html"
+    "description": "Interpreta un dueto que induce el sueño. Los enemigos en un área de 9×9 celdas a tu alrededor tienen una probabilidad base del 100% de sufrir sueño. El sueño dura 60 segundos.",
+    "htmlFile": "es/215-941a47724eda0b68f4ec.html"
   },
   {
     "id": 216,
     "locale": "en",
     "sourceRevision": 46679,
     "title": "Power Cord",
-    "description": "It starts an ambitious duet. The user and members of the party You will be able to cancel the consumption of 1 Gema when using Skills.",
-    "automatic": true,
-    "htmlFile": "en/216-e23039c5e99f4412a5bb.html"
+    "description": "Performs an ambitious ensemble. You and the members of your party consume 1 fewer gemstone when using skills.",
+    "htmlFile": "en/216-3329cdb6afb4479628ed.html"
   },
   {
     "id": 216,
     "locale": "es",
     "sourceRevision": 46679,
     "title": "Acorde Potente",
-    "description": "Comienza un dueto ambicioso. El usuario y los miembros del grupo Se le dará el efecto de cancelar el consumo de 1 Gema al usar Habilidades.",
-    "automatic": true,
-    "htmlFile": "es/216-affc238f8e871078dc1c.html"
+    "description": "Interpreta un dueto ambicioso. Tú y los miembros de tu grupo consumen 1 gema menos al usar habilidades.",
+    "htmlFile": "es/216-60e6c3d740a237fa5943.html"
   },
   {
     "id": 217,
     "locale": "en",
     "sourceRevision": 46680,
     "title": "Classical Pluck",
-    "description": "Start a frenetic duet. Opponents in the 9x9 cell area around the user will be prevented from using Skills. At the time of activation, you have 100% chance of inflicting Confusion.",
-    "automatic": true,
-    "htmlFile": "en/217-a78390367df5a0d9128d.html"
+    "description": "Performs a frantic ensemble. Enemies in the 9×9 area around you cannot use skills. When activated, it has a 100% base chance to inflict Confusion.",
+    "htmlFile": "en/217-943f91d3c357a66154e0.html"
   },
   {
     "id": 217,
     "locale": "es",
     "sourceRevision": 46680,
     "title": "Punteo Clásico",
-    "description": "Comienza un dueto frenético. Los oponentes en la zona de 9x9 células alrededor del usuario serán prohibidos de usar Habilidades.",
-    "automatic": true,
-    "htmlFile": "es/217-587d4dc097bc611721fe.html"
+    "description": "Interpreta un dueto frenético. Los enemigos en un área de 9×9 celdas a tu alrededor no pueden usar habilidades.",
+    "htmlFile": "es/217-d2c94fbc5cea28fd6b7c.html"
   },
   {
     "id": 218,
     "locale": "en",
     "sourceRevision": 46681,
     "title": "Acoustic Rhythm",
-    "description": "Start a friendly duet. The user and members of the party They will increase tolerance to some. status effects. It also increases resistance to Fire, Water, Wind and Earth.",
-    "automatic": true,
-    "htmlFile": "en/218-d44d85fe7f725520eefd.html"
+    "description": "Performs a comforting ensemble. You and the members of your party gain resistance to certain status effects. It also increases resistance to Fire, Water, Wind and Earth.",
+    "htmlFile": "en/218-3bab12dcd88986b42347.html"
   },
   {
     "id": 218,
     "locale": "es",
     "sourceRevision": 46681,
     "title": "Ritmo Acústico",
-    "description": "Comienza un dueto acogedor. El usuario y los miembros del grupo que aumentará la tolerancia a algunos estados alterados.",
-    "automatic": true,
-    "htmlFile": "es/218-8d25c17d567f18ed0be4.html"
+    "description": "Interpreta un dueto reconfortante. Tú y los miembros de tu grupo ganan resistencia a ciertos estados alterados. También aumenta la resistencia a Fuego, Agua, Viento y Tierra.",
+    "htmlFile": "es/218-71d7aef7361fb30c3380.html"
   },
   {
     "id": 219,
     "locale": "en",
     "sourceRevision": 46682,
     "title": "Down Tempo",
-    "description": "It starts a duet. Opponents in the 9x9 cell area around the user will have 100% chance of having a DEF and zerada.",
-    "automatic": true,
-    "htmlFile": "en/219-95ea49b609568eb3f542.html"
+    "description": "Performs an off-key ensemble. Enemies in the 9×9 area around you have a 100% chance to have their DEF reduced to zero.",
+    "htmlFile": "en/219-ade96aba8d9e99c717a8.html"
   },
   {
     "id": 219,
     "locale": "es",
     "sourceRevision": 46682,
     "title": "Ritmo Lento",
-    "description": "Comienza un dueto desesperado. Los oponentes en la zona de 9x9 células alrededor del usuario tendrán 100% de probabilidad de tener una DEF y zerada.",
-    "automatic": true,
-    "htmlFile": "es/219-4973e6512c6daa467bb4.html"
+    "description": "Interpreta un dueto desafinado. Los enemigos en un área de 9×9 celdas a tu alrededor tienen una probabilidad del 100% de ver su DEF reducida a cero.",
+    "htmlFile": "es/219-40aa0b9fb8459c467bc4.html"
   },
   {
     "id": 220,
     "locale": "en",
     "sourceRevision": 46683,
     "title": "Battle Theme",
-    "description": "Start a duet of battle. The user and members of the party They will have yours ATK and DEF increased .",
-    "automatic": true,
-    "htmlFile": "en/220-90e7e34fd83f4f91dd39.html"
+    "description": "Performs a battle ensemble. You and the members of your party gain bonuses to ATK and DEF while it is active.",
+    "htmlFile": "en/220-dba2fd8a63a0deeac55f.html"
   },
   {
     "id": 220,
     "locale": "es",
     "sourceRevision": 46683,
     "title": "Tambor Ensordecedor",
-    "description": "Comienza un dueto de batalla. El usuario y los miembros del grupo Tendrán su ATQ y DEF aumentados .",
-    "automatic": true,
-    "htmlFile": "es/220-91a141238614313b93ea.html"
+    "description": "Interpreta un dueto de batalla. Tú y los miembros de tu grupo ganan bonificaciones de ATQ y DEF mientras está activo.",
+    "htmlFile": "es/220-86b333c96d871532573f.html"
   },
   {
     "id": 221,
     "locale": "en",
     "sourceRevision": 46684,
     "title": "Hermode's Rod",
-    "description": "It starts an epic performance. Allies entering the 7x7 cell area will be affected by Magic Immunity.",
-    "automatic": true,
-    "htmlFile": "en/221-479193e55129a1bf49e4.html"
+    "description": "Performs an epic song. Allies who enter the 7×7 area gain Magic Immunity. While inside the area, they cannot use skills and lose all active positive and negative effects.",
+    "htmlFile": "en/221-f40c51fe9370ef15b012.html"
   },
   {
     "id": 221,
     "locale": "es",
     "sourceRevision": 46684,
     "title": "Báculo de Hermode",
-    "description": "Comienza una actuación épica. Los aliados que entran en la zona de células 7x7 serán afectados por Inmunidad mágica.",
-    "automatic": true,
-    "htmlFile": "es/221-14d5d6d393164a4ff456.html"
+    "description": "Interpreta una canción épica. Los aliados que entran en el área de 7×7 celdas obtienen Inmunidad mágica.",
+    "htmlFile": "es/221-a47c0b8f0f9c3a7d0ba6.html"
   },
   {
     "id": 222,
     "locale": "en",
     "sourceRevision": 46685,
     "title": "Marionette Control",
-    "description": "Press Shift to transfer half your stats to a member of your party. As long as the artist is active, he cannot use any other skills.",
-    "automatic": true,
-    "htmlFile": "en/222-d1fd4ccc9707a2d0c03c.html"
+    "description": "Press Shift to transfer half your stats to a member of your party. The performer cannot use other skills while the effect is active.",
+    "htmlFile": "en/222-f9a830a373e38d2d9cae.html"
   },
   {
     "id": 222,
     "locale": "es",
     "sourceRevision": 46685,
     "title": "Control de Marionetas",
-    "description": "Pulsa Mayús (Shift) para transferir la mitad de tus atributos a un miembro de tu grupo. Mientras esté activo, el artista no podrá usar otras habilidades.",
-    "automatic": true,
-    "htmlFile": "es/222-cc1b41932cc513bb48e8.html"
+    "description": "Pulsa Mayús (Shift) para transferir la mitad de tus atributos a un miembro de tu grupo. Mientras el efecto esté activo, el artista no puede usar otras habilidades.",
+    "htmlFile": "es/222-c5ad9a053dc0346069af.html"
   },
   {
     "id": 223,
     "locale": "en",
     "sourceRevision": 46686,
     "title": "Tarot Card of Fate",
-    "description": "Read the letters and define the fate of a target. Sortee 1 of 14 tarot cards randomly. Each card has a chance to cause adverse effects.",
-    "automatic": true,
-    "htmlFile": "en/223-947d533fd2e45eecbf59.html"
+    "description": "Reads the cards to determine the target’s fate. Draws 1 of 14 tarot cards at random. Each card can produce a different adverse effect.",
+    "htmlFile": "en/223-53056286ea73bf18f177.html"
   },
   {
     "id": 223,
     "locale": "es",
     "sourceRevision": 46686,
     "title": "Tarot del Destino",
-    "description": "Lea las cartas y defina el destino de un objetivo. Sorte 1 de las 14 tarotadas aleatoriamente. Cada carta tiene la posibilidad de causar efectos adversos.",
-    "automatic": true,
-    "htmlFile": "es/223-1b4f4fe4fb8a8c7f68dd.html"
+    "description": "Lee las cartas para determinar el destino del objetivo. Roba al azar 1 de las 14 cartas del tarot. Cada carta puede causar un efecto adverso distinto.",
+    "htmlFile": "es/223-4613ba6942cddc50010e.html"
   },
   {
     "id": 225,
     "locale": "en",
     "sourceRevision": 51286,
     "title": "Arrow Vulcan",
-    "description": "Displays a sheet metralader on one target. Deals ranged physical damage based on Property The ammunition equipped. Damage = {[Base damage] × (Base Level ÷ 100)}%",
-    "automatic": true,
-    "htmlFile": "en/225-7be9f7895417596782fb.html"
+    "description": "Fires a barrage of arrows at one target. Deals ranged physical damage based on the element of the equipped ammunition. Damage = {[Base damage] × (Base Level ÷ 100)}%",
+    "htmlFile": "en/225-84906e0b58d36bdcb776.html"
   },
   {
     "id": 225,
     "locale": "es",
     "sourceRevision": 51286,
     "title": "Volcán Flecha",
-    "description": "Dispone una metralhadora de hojas en un solo objetivo. Inflige daño físico a distancia en función de Propiedad munición equipada. Daño = {[Daño base] × (nivel base ÷ 100)}%",
-    "automatic": true,
-    "htmlFile": "es/225-37df5444162fafc39c9c.html"
+    "description": "Dispara una ráfaga de flechas contra un objetivo. Inflige daño físico a distancia según el elemento de la munición equipada. Daño = {[Daño base] × (nivel base ÷ 100)}%",
+    "htmlFile": "es/225-c57a9e5227378f7ebcbb.html"
   },
   {
     "id": 226,
     "locale": "en",
     "sourceRevision": 49074,
     "title": "Sheltering Bliss",
-    "description": "It starts an atypical double presentation. The artists will remain immobile, but they will push opponents and prevent them from approaching the area.",
-    "automatic": true,
-    "htmlFile": "en/226-681fe4a3c45b11c51f84.html"
+    "description": "Starts an ensemble with another performer. The performers remain stationary and push enemies away, preventing them from entering the area.",
+    "htmlFile": "en/226-be9366029b7accbedcde.html"
   },
   {
     "id": 226,
     "locale": "es",
     "sourceRevision": 49074,
     "title": "Dicha Protectora",
-    "description": "Comienza una presentación atípica en doble. Los artistas quedarán inmóviles, pero empujarán a los oponentes y impedirán que se acerquen a la zona.",
-    "automatic": true,
-    "htmlFile": "es/226-97d5e37df7cc00533590.html"
+    "description": "Inicia un dueto con otro artista. Los artistas permanecen inmóviles y empujan a los enemigos para impedirles entrar en el área.",
+    "htmlFile": "es/226-a2d0f463a08968ee67a3.html"
   },
   {
     "id": 227,
@@ -2464,630 +2434,610 @@
     "locale": "en",
     "sourceRevision": 46690,
     "title": "Lover Symphony",
-    "description": "It begins an agitated dance. Increases MDEF Resistance to property Ghost and Holy Two members of party.",
-    "automatic": true,
-    "htmlFile": "en/228-84bd85431331bd36e93c.html"
+    "description": "Performs a lively dance. Increases MDEF and resistance to the Ghost and Holy elements for members of your party.",
+    "htmlFile": "en/228-7a4d6d97d28450793194.html"
   },
   {
     "id": 228,
     "locale": "es",
     "sourceRevision": 46690,
     "title": "Sinfonía del Amante",
-    "description": "Comienza una danza agitada. Aumenta la DEFM La resistencia a las propiedades Fantasma y Sagrado dos miembros del grupo.",
-    "automatic": true,
-    "htmlFile": "es/228-b9f6a24353a2ceb6f5a6.html"
+    "description": "Interpreta una danza animada. Aumenta la DEFM y la resistencia a los elementos Fantasma y Sagrado para los miembros de tu grupo.",
+    "htmlFile": "es/228-55f9859b8f648626fb54.html"
   },
   {
     "id": 229,
     "locale": "en",
     "sourceRevision": 50149,
     "title": "Frigg's Song",
-    "description": "The Goddess of Fertility. All the characters around will have the HP max. Every 1 second, they will regenerate the HP.",
-    "automatic": true,
-    "htmlFile": "en/229-f5ca6f51762377fb5ef7.html"
+    "description": "Sings to the goddess of fertility. All nearby characters gain additional HP capacity. Every second they also recover HP.",
+    "htmlFile": "en/229-95dc3a721d0a11602242.html"
   },
   {
     "id": 229,
     "locale": "es",
     "sourceRevision": 50149,
     "title": "Canción de Frigg",
-    "description": "Canta a la diosa de la fertilidad. Todos los personajes que se encuentran alrededor de HP máx. Y cada 1 segundo, se regenerarán el HP.",
-    "automatic": true,
-    "htmlFile": "es/229-600a13ba011f4af92553.html"
+    "description": "Canta a la diosa de la fertilidad. Todos los personajes cercanos obtienen más HP máximos. Además, cada segundo recuperan HP.",
+    "htmlFile": "es/229-9eb598bf72e6c8cfc4d2.html"
   },
   {
     "id": 230,
     "locale": "en",
     "sourceRevision": 46694,
     "title": "Siren's Voice",
-    "description": "The music of the sea. Has a chance to inflict Fascination temporarily in the opponents around. Chance = [(Chance base) + (Nv. de Domínio Musical × 2) + (Job Level ÷ 2)]%",
-    "automatic": true,
-    "htmlFile": "en/230-3b1d1ea09d820d36cc5b.html"
+    "description": "Sings the seductive melody of the sea. Has a chance to inflict Fascination temporarily on nearby enemies. Chance = [base chance + (Voice Lessons level × 2) + (Job Level ÷ 2)]%",
+    "htmlFile": "en/230-51b2dd36f24f5a8f17ad.html"
   },
   {
     "id": 230,
     "locale": "es",
     "sourceRevision": 46694,
     "title": "Voz de Sirena",
-    "description": "Canta la melodía sedutora de los mares. Tiene una probabilidad de causar Fascinación temporalmente en los oponentes.",
-    "automatic": true,
-    "htmlFile": "es/230-35e7f35a15adff4f86e0.html"
+    "description": "Canta una melodía seductora del mar. Tiene una probabilidad de causar Fascinación temporalmente a los enemigos cercanos.",
+    "htmlFile": "es/230-a185e48cf47064d6c71a.html"
   },
   {
     "id": 231,
     "locale": "en",
     "sourceRevision": 50144,
     "title": "Voice Lessons",
-    "description": "It masteres music techniques, allowing you to increase the SP max. As long as it is immobile, every 10 seconds it regenerates the SP in a fixed amount.",
-    "automatic": true,
-    "htmlFile": "en/231-f8dc953f5e4dbba5727a.html"
+    "description": "Mastering musical techniques raises your SP capacity. When you stand still, every 10 seconds you recover SP in a fixed amount.",
+    "htmlFile": "en/231-ca2678aadaaff2a5abaf.html"
   },
   {
     "id": 231,
     "locale": "es",
     "sourceRevision": 50144,
     "title": "Lecciones de Voz",
-    "description": "La música se basa en las técnicas, lo que permite aumentar la SP máx. Siempre que se encuentra inmóvil, cada 10 segundos, regenera el SP en una cantidad fija.",
-    "automatic": true,
-    "htmlFile": "es/231-50a2bbc653a6ac83dfc1.html"
+    "description": "Domina las técnicas musicales para aumentar tus SP máximos. Mientras permaneces inmóvil, cada 10 segundos recuperas SP en una cantidad fija.",
+    "htmlFile": "es/231-0b86ab6fe12213c88925.html"
   },
   {
     "id": 232,
     "locale": "en",
     "sourceRevision": 46696,
     "title": "Improvised Song",
-    "description": "Improve a presentation. You have a chance to remove Coral effects on the chosen character.",
-    "automatic": true,
-    "htmlFile": "en/232-b9335c98cf010ae87ae0.html"
+    "description": "Improvises a performance. Has a chance to remove chorus effects from the selected character.",
+    "htmlFile": "en/232-ddb1f1cf9014dff77fda.html"
   },
   {
     "id": 232,
     "locale": "es",
     "sourceRevision": 46696,
     "title": "Canción Improvisada",
-    "description": "Impresiona una presentación. Tiene la oportunidad de retirar los efectos actuantes de Coral sobre el personaje seleccionado.",
-    "automatic": true,
-    "htmlFile": "es/232-94c3a186d6091c2ce23f.html"
+    "description": "Improvisa una actuación. Puede eliminar los efectos de coro del personaje seleccionado.",
+    "htmlFile": "es/232-0e6250928a5fcec09de7.html"
   },
   {
     "id": 233,
     "locale": "en",
     "sourceRevision": 46697,
     "title": "Deep Sleep Lullaby",
-    "description": "Start a deeper ninar song against the target. The enemy and opponents around will have the chance to suffer Deep Sleep for 60 seconds, maximum.",
-    "automatic": true,
-    "htmlFile": "en/233-3fbde6187484f1624894.html"
+    "description": "Sings a deep lullaby to the target. The target and nearby enemies have a chance to fall into Deep Sleep for up to 60 seconds. Can only be used on maps for PvP and War of Emperium.",
+    "htmlFile": "en/233-e7a7f2d422e3dc4e7ecb.html"
   },
   {
     "id": 233,
     "locale": "es",
     "sourceRevision": 46697,
     "title": "Canción de Descanso",
-    "description": "Comienza una canción de ninar más profunda contra el objetivo. El enemigo y los oponentes alrededor tendrán la oportunidad de sufrir Sueño profundo por 60 segundos, al máximo.",
-    "automatic": true,
-    "htmlFile": "es/233-96a35530f555b75c960e.html"
+    "description": "Le canta una nana profunda al objetivo. El objetivo y los enemigos cercanos pueden caer en Sueño profundo durante un máximo de 60 segundos.",
+    "htmlFile": "es/233-69b4e9d440fff0409578.html"
   },
   {
     "id": 234,
     "locale": "en",
     "sourceRevision": 46698,
     "title": "Gloomy Shyness",
-    "description": "It starts a depressive melody. The target will increase the cost of SP and in fixed cast time. They will also have a Attack speed and Flee and reduced.",
-    "automatic": true,
-    "htmlFile": "en/234-9f8f24e03aad57cc4c9b.html"
+    "description": "Plays a gloomy melody. Affected targets spend more SP and have a longer fixed cast time. It also reduces their attack speed and Flee while active.",
+    "htmlFile": "en/234-cad99eaab2a04e71772e.html"
   },
   {
     "id": 234,
     "locale": "es",
     "sourceRevision": 46698,
     "title": "Timidez Sombría",
-    "description": "Comienza una melodía deprimida. Los objetivos afectados tendrán un aumento en el coste de SP y en tiempo de lanzamiento fijo.",
-    "automatic": true,
-    "htmlFile": "es/234-ec36d2816cfc0235216d.html"
+    "description": "Interpreta una melodía sombría. Los objetivos afectados gastan más SP y tienen un mayor tiempo de lanzamiento fijo.",
+    "htmlFile": "es/234-991002e6ed69919edaf2.html"
   },
   {
     "id": 235,
     "locale": "en",
     "sourceRevision": 46699,
     "title": "Song of Despair",
-    "description": "It creates a funeral sound in the form of a trap. The opponent who approaches the area of 3x3 cells will be temporaryly immobilized.",
-    "automatic": true,
-    "htmlFile": "en/235-a8715ccee72c4102494a.html"
+    "description": "Creates a trap from a mournful sound. Temporarily immobilizes an enemy that enters the 3×3 area.",
+    "htmlFile": "en/235-90bc5b2629949df620d4.html"
   },
   {
     "id": 235,
     "locale": "es",
     "sourceRevision": 46699,
     "title": "Canción de la Desesperación",
-    "description": "Crea un sonido funebre en forma de trampa. El oponente que se acerca a la zona de 3x3 células será inmovilizado temporalmente.",
-    "automatic": true,
-    "htmlFile": "es/235-5c3065eab6328a227c9e.html"
+    "description": "Crea una trampa con un sonido fúnebre. Inmoviliza temporalmente al enemigo que entra en el área de 3×3 celdas.",
+    "htmlFile": "es/235-8f4738f8df42d57c039c.html"
   },
   {
     "id": 236,
     "locale": "en",
     "sourceRevision": 46700,
     "title": "Death Valley",
-    "description": "It recits verses of a poetry from the Valley of Death to revive a dead character.",
-    "automatic": true,
-    "htmlFile": "en/236-2bbf69744b8177582e21.html"
+    "description": "Recites a poem from the valley of death to revive a fallen character.",
+    "htmlFile": "en/236-25d98b55110357ff562d.html"
   },
   {
     "id": 236,
     "locale": "es",
     "sourceRevision": 46700,
     "title": "Canción de Regreso",
-    "description": "Recita versos de una poesía del valle de la muerte para revivir a un personaje muerto.",
-    "automatic": true,
-    "htmlFile": "es/236-6a8312faabf6ab63198f.html"
+    "description": "Recita un poema del valle de la muerte para revivir a un personaje caído.",
+    "htmlFile": "es/236-68b9f4d6cab37a74ef39.html"
   },
   {
     "id": 237,
     "locale": "en",
     "sourceRevision": 51416,
     "title": "Reverberation",
-    "description": "Reverbers a sound wave on the target and nearby opponents. Deals magic damage based on Property The arm equipped.",
-    "automatic": true,
-    "htmlFile": "en/237-9788074cd6b707790d51.html"
+    "description": "Sends a sound wave through the target and nearby enemies. Deals magic damage based on the element of the equipped arrow.",
+    "htmlFile": "en/237-d3469eb1a2e653f02334.html"
   },
   {
     "id": 237,
     "locale": "es",
     "sourceRevision": 51416,
     "title": "Reverberación",
-    "description": "Reverbera una onda sonora en el objetivo y en los oponentes cercanos. Inflige daño mágico en función de Propiedad de la armadura equipada.",
-    "automatic": true,
-    "htmlFile": "es/237-ae700e328a9aa0d9b9ad.html"
+    "description": "Envía una onda sonora que alcanza al objetivo y a los enemigos cercanos. Inflige daño mágico según el elemento de la flecha equipada.",
+    "htmlFile": "es/237-6bb42dfed157547db458.html"
   },
   {
     "id": 238,
     "locale": "en",
     "sourceRevision": 46691,
     "title": "Swing Dance",
-    "description": "It begins a contagious dance. All members of the party gain 40% movement speed and their Attack speed also increases. They will also have a fixed cast time and reduced.",
+    "description": "Performs a lively dance. Members of your party gain 40% movement speed and their attack speed also increases. They also have a shorter fixed cast time while the effect lasts.",
     "automatic": true,
-    "htmlFile": "en/238-04821a95bf82609cad3d.html"
+    "htmlFile": "en/238-365cd733f9c0bdd2cd34.html"
   },
   {
     "id": 238,
     "locale": "es",
     "sourceRevision": 46691,
     "title": "Baile Swing",
-    "description": "Comienza una danza contagiosa. Todos los miembros del grupo se moverán un 40 % más rápido y su Velocidad de ataque también aumenta.",
+    "description": "Interpreta una danza animada. Los miembros de tu grupo se moverán un 40 % más rápido y su velocidad de ataque también aumenta.",
     "automatic": true,
-    "htmlFile": "es/238-0777125b479c67c76396.html"
+    "htmlFile": "es/238-e57340f9c57f37d300a9.html"
   },
   {
     "id": 239,
     "locale": "en",
     "sourceRevision": 51415,
     "title": "Metallic Sound",
-    "description": "It emits two sharp noises. Deals magic damage of the element Neutral on the target. The opponents with Sleep or Deep Sleep They will suffer 150% more damage.",
+    "description": "Emits two high-pitched sounds. Deals magic damage of the element Neutral on the target.",
     "automatic": true,
-    "htmlFile": "en/239-29bf07a5a105d61ac4b5.html"
+    "htmlFile": "en/239-9160643ddd99dd109c1d.html"
   },
   {
     "id": 239,
     "locale": "es",
     "sourceRevision": 51415,
     "title": "Sonido Metálico",
-    "description": "Emite dos ruidos agudos. Inflige daño mágico de elemento Neutral al objetivo. Los oponentes con sueño o Sueño profundo Sucesivamente sufrirán un 150% de daño.",
+    "description": "Emite dos sonidos agudos. Inflige daño mágico de elemento Neutral al objetivo.",
     "automatic": true,
-    "htmlFile": "es/239-2275c3c4d88f6add5346.html"
+    "htmlFile": "es/239-d2b946c74d8de26d6957.html"
   },
   {
     "id": 240,
     "locale": "en",
     "sourceRevision": 46692,
     "title": "Moonlight Serenade",
-    "description": "Start a mythical dance. Increases the MATK Two members of party.",
+    "description": "Performs a mystical dance. Increases the MATK of all members of your party.",
     "automatic": true,
-    "htmlFile": "en/240-dd21ac649f44734b9bc8.html"
+    "htmlFile": "en/240-1a3bf7d00ed002d7ef61.html"
   },
   {
     "id": 240,
     "locale": "es",
     "sourceRevision": 46692,
     "title": "Serenata de Luz de Luna",
-    "description": "Comienza una danza mística. Aumenta el ATQM dos miembros del grupo.",
+    "description": "Interpreta una danza mística. Aumenta el ATQM de los miembros de tu grupo.",
     "automatic": true,
-    "htmlFile": "es/240-d8e4616a3d4e65d16595.html"
+    "htmlFile": "es/240-255ad50bc2cfe33480e1.html"
   },
   {
     "id": 241,
     "locale": "en",
     "sourceRevision": 50146,
     "title": "Circle of Nature",
-    "description": "He sings a song of nature. All members of the party Around 31x31 cells will have natural regeneration of the HP and accelerated.",
+    "description": "Sings about nature’s cycle. Members of your party within a 31×31 area regain HP more quickly through natural recovery.",
     "automatic": true,
-    "htmlFile": "en/241-cc4a4ffc4e0570280de1.html"
+    "htmlFile": "en/241-17482891701a41b9a270.html"
   },
   {
     "id": 241,
     "locale": "es",
     "sourceRevision": 50146,
     "title": "Círculo de la Naturaleza",
-    "description": "Es una canción de circulación de la naturaleza. Todos los miembros del grupo alrededor de 31x31 células tendrán la regeneración natural de HP acelerada .",
+    "description": "Entona un canto sobre el ciclo de la naturaleza. Los miembros de tu grupo en un área de 31×31 celdas regeneran HP más rápido de forma natural.",
     "automatic": true,
-    "htmlFile": "es/241-ba4d4226715cd980f7b8.html"
+    "htmlFile": "es/241-69c9a0a0468c343d978b.html"
   },
   {
     "id": 243,
     "locale": "en",
     "sourceRevision": 46705,
     "title": "Great Echo",
-    "description": "Strains the voice to produce a thunderous echo. Deals ranged physical damage to targets around the enemy.",
+    "description": "Strains the voice to produce a thunderous echo. Deals ranged physical damage to enemies around the target. Can be used alone. Performing it with another artist doubles its damage.",
     "automatic": true,
-    "htmlFile": "en/243-545451a64f86f7c4bdc2.html"
+    "htmlFile": "en/243-0da51cb4e39798a121bc.html"
   },
   {
     "id": 243,
     "locale": "es",
     "sourceRevision": 46705,
     "title": "Gran Eco",
-    "description": "Fuerza la voz para crear un eco atronador. Inflige daño físico a distancia a los objetivos que rodean al enemigo.",
+    "description": "Fuerza la voz para crear un eco atronador. Inflige daño físico a distancia a los enemigos alrededor del objetivo.",
     "automatic": true,
-    "htmlFile": "es/243-63131614771d4f0d1870.html"
+    "htmlFile": "es/243-63ed1590d933f18fe49a.html"
   },
   {
     "id": 244,
     "locale": "en",
     "sourceRevision": 50040,
     "title": "Song Of Mana",
-    "description": "Start a spiritual coral. Healed or SP Increases natural regeneration of SP Two members of party. Regen. de SP = {(Base + [(Nv. de Domínio Musical ÷ 2) × 20]}%",
+    "description": "Starts a spirited chorus. Restores SP and increases natural recovery of SP of all members of your party. SP recovery = {base + [(Voice Lessons level ÷ 2) × 20]}%",
     "automatic": true,
-    "htmlFile": "en/244-36fc4d6f011c02e36be6.html"
+    "htmlFile": "en/244-9a25bbfa61d31bc89839.html"
   },
   {
     "id": 244,
     "locale": "es",
     "sourceRevision": 50040,
     "title": "Canción de Maná",
-    "description": "Comienza un coral espiritual. Cura el SP Aumenta la regeneración natural de SP dos miembros del grupo. Regen. de SP = {(Base + [(Nv. de Domínio Musical ÷ 2) × 20]}%",
+    "description": "Inicia un coro animado. Restaura SP y acelera la regeneración natural de SP de los miembros de tu grupo. Regeneración de SP = {base + [(nivel de Lecciones de Voz ÷ 2) × 20]}%",
     "automatic": true,
-    "htmlFile": "es/244-0bb066b3c44d43fcef55.html"
+    "htmlFile": "es/244-3d7cedc3b968f4d1e4ba.html"
   },
   {
     "id": 245,
     "locale": "en",
     "sourceRevision": 46708,
     "title": "Sinking Melody",
-    "description": "Start a classic coral. You have the chance to drain SP to reduce the amount of time and also to reduce the INT The opponents around the user.",
+    "description": "Starts a classical chorus. May drain a percentage of the target’s SP capacity every second and lower the INT of nearby enemies.",
     "automatic": true,
-    "htmlFile": "en/245-d91eda52531f06df1846.html"
+    "htmlFile": "en/245-ad6581c111a3c258f9b4.html"
   },
   {
     "id": 245,
     "locale": "es",
     "sourceRevision": 46708,
     "title": "Melodía Debilitadora",
-    "description": "Comienza un coral clásico. Tiene la oportunidad de drenar el SP por segundo y también reducir la INT dos oponentes alrededor del usuario.",
+    "description": "Inicia un coro clásico. Puede drenar un porcentaje de los SP máximos por segundo y reducir la INT de los enemigos cercanos. Se puede utilizar en mapas de PvP y Guerra del Emperium.",
     "automatic": true,
-    "htmlFile": "es/245-ef5ab42a98e8737935b9.html"
+    "htmlFile": "es/245-334bbb9fc6e9625385d0.html"
   },
   {
     "id": 246,
     "locale": "en",
     "sourceRevision": 46709,
     "title": "Warcry from Beyond",
-    "description": "Start a melancholic coral. There is a chance to reduce the STR and the HP The opponents around the user. It can only be used on maps. PvP and War of Emperium.",
+    "description": "Starts a melancholy chorus. May reduce the STR and the HP capacity of nearby enemies. It can only be used on maps. PvP and War of Emperium.",
     "automatic": true,
-    "htmlFile": "en/246-6369758cbc88fed89fbb.html"
+    "htmlFile": "en/246-c5e6e93bdb4156fa786a.html"
   },
   {
     "id": 246,
     "locale": "es",
     "sourceRevision": 46709,
     "title": "Lloro de Guerra",
-    "description": "Comienza un coral melancólico. Tiene la oportunidad de reducir la FUE y el HP Los oponentes alrededor del usuario. Se puede utilizar en mapas de PvP y Guerra del Emperium.",
+    "description": "Inicia un coro melancólico. Puede reducir la FUE y el HP máximos de los enemigos cercanos. Se puede utilizar en mapas de PvP y Guerra del Emperium.",
     "automatic": true,
-    "htmlFile": "es/246-2ae39ed3076a7c507161.html"
+    "htmlFile": "es/246-12b27dcce2ba0181a583.html"
   },
   {
     "id": 247,
     "locale": "en",
     "sourceRevision": 46712,
     "title": "Dances with Wargs",
-    "description": "Start a dance coral. All members of the party They will increase Attack speed Physical damage to distance.",
+    "description": "Starts a lively chorus. Members of your party gain attack speed and ranged physical damage.",
     "automatic": true,
-    "htmlFile": "en/247-c8f5d0f2a95089fda9cb.html"
+    "htmlFile": "en/247-10529f80794eb03ea760.html"
   },
   {
     "id": 247,
     "locale": "es",
     "sourceRevision": 46712,
     "title": "Bailes con Worgs",
-    "description": "Comienza un coral bailante. Todos los miembros del grupo tendrán un aumento de Velocidad de ataque daño físico a distancia.",
+    "description": "Inicia un coro animado. Los miembros de tu grupo ganan velocidad de ataque y daño físico a distancia.",
     "automatic": true,
-    "htmlFile": "es/247-f45b9a4b28f2452614c6.html"
+    "htmlFile": "es/247-07a369e60d54018fabeb.html"
   },
   {
     "id": 248,
     "locale": "en",
     "sourceRevision": 46711,
     "title": "Saturday Night Fever",
-    "description": "Start a frenetic coral. You have the chance to activate Madness The opponents around the user. It can only be used on maps. PvP and War of Emperium.",
+    "description": "Starts a frantic chorus. Has a chance to inflict Madness on nearby enemies. It can only be used on maps. PvP and War of Emperium.",
     "automatic": true,
-    "htmlFile": "en/248-e760d802a5c0d69ecbfc.html"
+    "htmlFile": "en/248-97ab3b79c851bc86b5fd.html"
   },
   {
     "id": 248,
     "locale": "es",
     "sourceRevision": 46711,
     "title": "Fiebre de Sábado por la Noche",
-    "description": "Comienza un coral frenético. Tiene la oportunidad de activar La locura en los oponentes alrededor del usuario. Se puede utilizar en mapas de PvP y Guerra del Emperium.",
+    "description": "Inicia un coro frenético. Puede causar Locura a los enemigos cercanos. Se puede utilizar en mapas de PvP y Guerra del Emperium.",
     "automatic": true,
-    "htmlFile": "es/248-903a5683bae80e2882bf.html"
+    "htmlFile": "es/248-82bb5ef5940044d4c4a2.html"
   },
   {
     "id": 249,
     "locale": "en",
     "sourceRevision": 46713,
     "title": "Infinite Humming",
-    "description": "Start a coral. All members of the party You will have a magical damage bonus of all Properties. Bônus = [(Nv. da habilidade × 4) + (Nv. de Domínio Musical ÷ 2)]%",
+    "description": "Starts a whispered chorus. Members of your party gain a bonus to magic damage of all elements. Bonus = [(skill level × 4) + (Voice Lessons level ÷ 2)]%",
     "automatic": true,
-    "htmlFile": "en/249-258ad63b256f82dcb124.html"
+    "htmlFile": "en/249-546177a654d913374372.html"
   },
   {
     "id": 249,
     "locale": "es",
     "sourceRevision": 46713,
     "title": "Zumbido Infinito",
-    "description": "Comienza un coral sucesivo. Todos los miembros del grupo Tendrán un bonifico de daño mágico de todas las Propiedades.",
+    "description": "Inicia un coro susurrado. Los miembros de tu grupo obtienen una bonificación de daño mágico de todos los elementos.",
     "automatic": true,
-    "htmlFile": "es/249-193ebb2b3d67663ddcae.html"
+    "htmlFile": "es/249-3fc8d4c18fbea5b794ee.html"
   },
   {
     "id": 250,
     "locale": "en",
     "sourceRevision": 46714,
     "title": "Lerad's Dew",
-    "description": "Start a calm coral. Increases the HP Maximum of members of party. HP máx. = {[(Nv. da habilidade × 3) + 2] + (Nv. de Domínio Musical ÷ 3)}%",
+    "description": "Starts a gentle chorus. Increases the HP capacity of members of your party. Maximum HP = {[(skill level × 3) + 2] + (Voice Lessons level ÷ 3)}%",
     "automatic": true,
-    "htmlFile": "en/250-df3adb81342331075f57.html"
+    "htmlFile": "en/250-838277c6e7ac3c6fb720.html"
   },
   {
     "id": 250,
     "locale": "es",
     "sourceRevision": 46714,
     "title": "Rocío de Lerad",
-    "description": "Comienza un coral tranquilo. Aumenta el HP máximo de los miembros del grupo. HP máx. = {[(Nv. da habilidade × 3) + 2] + (Nv. de Domínio Musical ÷ 3)}%",
+    "description": "Inicia un coro tranquilo. Aumenta el HP máximos de los miembros de tu grupo. HP máximos = {[(nivel de habilidad × 3) + 2] + (nivel de Lecciones de Voz ÷ 3)}%",
     "automatic": true,
-    "htmlFile": "es/250-1bec6962509bbc910ff0.html"
+    "htmlFile": "es/250-5772bdd5b436d95c438e.html"
   },
   {
     "id": 251,
     "locale": "en",
     "sourceRevision": 46716,
     "title": "Song of Destruction",
-    "description": "It starts a destructive coral. It has a chance to activate the destruction effect on opponents around the user.",
+    "description": "Starts a destructive chorus. Has a chance to inflict the destruction effect on nearby enemies. Affected targets take double damage for the entire duration.",
     "automatic": true,
-    "htmlFile": "en/251-aed3cab56aa9b1305591.html"
+    "htmlFile": "en/251-b39a8ac0bff8e6f789c6.html"
   },
   {
     "id": 251,
     "locale": "es",
     "sourceRevision": 46716,
     "title": "Canción de la Destrucción",
-    "description": "Comienza un coral destructivo. Tiene la oportunidad de activar el efecto de destrucción en los oponentes alrededor del usuario.",
+    "description": "Inicia un coro devastador. Puede aplicar el efecto de destrucción a los enemigos cercanos. Los objetivos afectados reciben el doble de daño mientras dure el efecto.",
     "automatic": true,
-    "htmlFile": "es/251-9fc08e6a1192c4543025.html"
+    "htmlFile": "es/251-560432093515635457ec.html"
   },
   {
     "id": 252,
     "locale": "en",
     "sourceRevision": 46717,
     "title": "Perfect Tablature",
-    "description": "He played a music with his mouth. The user and members of the party It will have an increase in Flee and a Perfect Dodge.",
+    "description": "Whistles a tune. You and the members of your party gain a bonus to Flee and a Perfect Dodge.",
     "automatic": true,
-    "htmlFile": "en/252-ac51c434f5c45418641f.html"
+    "htmlFile": "en/252-1a1d84d7ac0c89d84c79.html"
   },
   {
     "id": 252,
     "locale": "es",
     "sourceRevision": 46717,
     "title": "Tablatura Perfecta",
-    "description": "Toma una música con la boca. El usuario y los miembros del grupo tendrán un aumento en Evasión y a Evasión perfecta.",
+    "description": "Silba una melodía. Tú y los miembros de tu grupo obtienen una bonificación de Evasión y a Evasión perfecta.",
     "automatic": true,
-    "htmlFile": "es/252-91e167d4d41350df6bd4.html"
+    "htmlFile": "es/252-1babf437c602c604a944.html"
   },
   {
     "id": 253,
     "locale": "en",
     "sourceRevision": 46718,
     "title": "Impressive Riff",
-    "description": "Plays a song for the sunset. The user and members of the party gain increased Attack speed.",
+    "description": "Plays a tune for the setting sun. You and the members of your party gain a bonus to attack speed.",
     "automatic": true,
-    "htmlFile": "en/253-f02791a72933deeca836.html"
+    "htmlFile": "en/253-13bd3342160fa4736f76.html"
   },
   {
     "id": 253,
     "locale": "es",
     "sourceRevision": 46718,
     "title": "Asesino del Desierto",
-    "description": "Toca una canción para la puesta de sol. El usuario y los miembros del grupo aumentan su Velocidad de ataque.",
+    "description": "Toca una melodía para el atardecer. Tú y los miembros de tu grupo obtienen una bonificación de velocidad de ataque.",
     "automatic": true,
-    "htmlFile": "es/253-2aa9fbf888f5f945145e.html"
+    "htmlFile": "es/253-c57a89e147a7f7b62186.html"
   },
   {
     "id": 254,
     "locale": "en",
     "sourceRevision": 46719,
     "title": "Unchained Serenade",
-    "description": "He played a bad music. Deals magic damage of the element Neutral All of the opponents around 9x9 user cells. Damage = {[Base damage] × (Job Level do usuário ÷ 10)}%",
+    "description": "Plays a discordant tune. Deals magic damage of the element Neutral to all enemies in a 9×9 area around you. Damage = {[base damage] × (caster’s Job Level ÷ 10)}%",
     "automatic": true,
-    "htmlFile": "en/254-4273e5d35de109220270.html"
+    "htmlFile": "en/254-fe001c32aa04cc015a17.html"
   },
   {
     "id": 254,
     "locale": "es",
     "sourceRevision": 46719,
     "title": "Disonancia",
-    "description": "Es una música desagradable. Inflige daño mágico de elemento Neutral en todos los oponentes alrededor de 9x9 células del usuario.",
+    "description": "Toca una melodía discordante. Inflige daño mágico de elemento Neutral a todos los enemigos en un área de 9×9 celdas a tu alrededor.",
     "automatic": true,
-    "htmlFile": "es/254-3e6a5366501ef0c3de22.html"
+    "htmlFile": "es/254-cf814e440d4636bb36cc.html"
   },
   {
     "id": 255,
     "locale": "en",
     "sourceRevision": 50371,
     "title": "Melody Strike",
-    "description": "Put a flame on the roads of a violin and shoot twice. Deals ranged physical damage based on Property The ammunition equipped.",
+    "description": "Places an arrow on the strings of a violin and shoots twice. Deals ranged physical damage based on the element of the equipped ammunition.",
     "automatic": true,
-    "htmlFile": "en/255-26e8b626f5789565f8ea.html"
+    "htmlFile": "en/255-03e0d28af9baf9532e75.html"
   },
   {
     "id": 255,
     "locale": "es",
     "sourceRevision": 50371,
     "title": "Ataque Musical",
-    "description": "Ponga una flecha en las cordas de un violín y atiende dos veces. Inflige daño físico a distancia en función de Propiedad munición equipada.",
+    "description": "Coloca una flecha en las cuerdas de un violín y dispara dos veces. Inflige daño físico a distancia según el elemento de la munición equipada.",
     "automatic": true,
-    "htmlFile": "es/255-d19e704caf0f85fa6367.html"
+    "htmlFile": "es/255-53c93a7f988ef20503d1.html"
   },
   {
     "id": 256,
     "locale": "en",
     "sourceRevision": 50246,
     "title": "Music Lessons",
-    "description": "Learn to have notions of rhythm, increasing the SP max. When you use musical instruments, increase the ATK and a Attack speed.",
+    "description": "Improves your sense of rhythm, increasing your SP max. When wielding a musical instrument, you gain ATK and a Attack speed.",
     "automatic": true,
-    "htmlFile": "en/256-fcf3aab2281b2c3f3fa6.html"
+    "htmlFile": "en/256-06c1f00c614ace219c5b.html"
   },
   {
     "id": 256,
     "locale": "es",
     "sourceRevision": 50246,
     "title": "Lecciones de Música",
-    "description": "Aprende a tener nociones de ritmo, aumentando el SP máx. Cuando se utiliza instrumentos musicales, aumenta el ATQ y a Velocidad de ataque.",
+    "description": "Mejora tu sentido del ritmo y aumenta tus SP máx. Cuando equipas un instrumento musical, aumentan tu ATQ y a Velocidad de ataque.",
     "automatic": true,
-    "htmlFile": "es/256-31a498cf80f6f649ee94.html"
+    "htmlFile": "es/256-8b6e045c6277dbeb2d84.html"
   },
   {
     "id": 257,
     "locale": "en",
     "sourceRevision": 46721,
     "title": "Song of Lutie",
-    "description": "It speaks a mystical music. The user and members of the party You will have a bonus HP and in the receiving treatment.",
+    "description": "Plays a mystical song. You and the members of your party gain a bonus to HP capacity and healing received.",
     "automatic": true,
-    "htmlFile": "en/257-ddd6b256522f9258da76.html"
+    "htmlFile": "en/257-6e41b9fc2c02fb517ae4.html"
   },
   {
     "id": 257,
     "locale": "es",
     "sourceRevision": 46721,
     "title": "Manzanas de Idun",
-    "description": "Es una música mística. El usuario y los miembros del grupo Tendrán un bonifico de HP y en la cura recibida.",
+    "description": "Toca una canción mística. Tú y los miembros de tu grupo obtienen una bonificación de HP máximos y de curación recibida.",
     "automatic": true,
-    "htmlFile": "es/257-4f84a6b0f2e68c814e1b.html"
+    "htmlFile": "es/257-76e2fce5054cb3ff4905.html"
   },
   {
     "id": 258,
     "locale": "en",
     "sourceRevision": 46722,
     "title": "Unbarring Octave",
-    "description": "A joke to try to make it Freezing on the user's screen. In the maps of PvP, it can affect opponents and allies (1% chance).",
+    "description": "Tells a bad joke for a chance to inflict Freezing on enemies within the bard’s screen.",
     "automatic": true,
-    "htmlFile": "en/258-525eaa04e2f154a46837.html"
+    "htmlFile": "en/258-73c36bc47f47a9574d2c.html"
   },
   {
     "id": 258,
     "locale": "es",
     "sourceRevision": 46722,
     "title": "Octava Disonante",
-    "description": "Cuenta una broma para intentar infligir Congelación que aparecen en la pantalla del usuario. En los mapas de PvP, puede afectar a los oponentes y aliados (1% de probabilidad).",
+    "description": "Cuenta un mal chiste que puede causar Congelación a los enemigos que estén en la pantalla del bardo.",
     "automatic": true,
-    "htmlFile": "es/258-4f47e3ec5a60a8b42219.html"
+    "htmlFile": "es/258-a043edab586a7e3f2f00.html"
   },
   {
     "id": 259,
     "locale": "en",
     "sourceRevision": 46723,
     "title": "Magic Strings",
-    "description": "He played poetical music. The user and members of the party It will be a reduction in time. Variable cast time and after the conjunction",
+    "description": "Plays a poetic melody. You and the members of your party gain a reduction in Variable cast time and after-cast delay.",
     "automatic": true,
-    "htmlFile": "en/259-4d5006030be054da1ee4.html"
+    "htmlFile": "en/259-582808ca4da320e71455.html"
   },
   {
     "id": 259,
     "locale": "es",
     "sourceRevision": 46723,
     "title": "Poema de Bragi",
-    "description": "Es una música poética. El usuario y los miembros del grupo Se reducirá el tiempo de Conjuración variable y de post-conjuración",
+    "description": "Toca una melodía poética. Tú y los miembros de tu grupo obtienen una reducción del tiempo de Conjuración variable y de la demora posterior al lanzamiento.",
     "automatic": true,
-    "htmlFile": "es/259-df65e59abdb498c4dfe9.html"
+    "htmlFile": "es/259-e61963ec18cbe71bb964.html"
   },
   {
     "id": 260,
     "locale": "en",
     "sourceRevision": 39649,
     "title": "Pang Voice",
-    "description": "Increase the volume of the voice to have a 100% chance of inflicting Confusion or Bleeding The opponent for 12 seconds.",
+    "description": "Raises your voice with a 100% base chance to inflict Confusion or Bleeding on the target for 12 seconds.",
     "automatic": true,
-    "htmlFile": "en/260-c0e2d46c0601112321b3.html"
+    "htmlFile": "en/260-a86e66d95fc40fd1bdd9.html"
   },
   {
     "id": 260,
     "locale": "es",
     "sourceRevision": 39649,
     "title": "Voz Chillona",
-    "description": "Aumenta el volumen de la voz para tener un 100% de probabilidad de infligir Confusión o Sangrado En el oponente por 12 segundos.",
+    "description": "Alza la voz con una probabilidad base del 100% de causar Confusión o Sangrado al objetivo durante 12 segundos.",
     "automatic": true,
-    "htmlFile": "es/260-aa13559fbc13e825b735.html"
+    "htmlFile": "es/260-fbb7fcb87602b59e2e81.html"
   },
   {
     "id": 261,
     "locale": "en",
     "sourceRevision": 46724,
     "title": "Echo Song",
-    "description": "Start a sound music. All members of the party The user will receive a bonus. DEF. DEF = [(Nv. da habilidade × 6) + Nv. de Domínio Musical + (Nv. de Classe ÷4)]%",
+    "description": "Plays an echoing melody. Members of your party within sight gain a bonus to DEF. DEF = [(skill level × 6) + Voice Lessons level + (Job Level ÷ 4)]%",
     "automatic": true,
-    "htmlFile": "en/261-86afbfe1da71bebd7bcc.html"
+    "htmlFile": "en/261-7fdf2e8028645d72b343.html"
   },
   {
     "id": 261,
     "locale": "es",
     "sourceRevision": 46724,
     "title": "Canción del Eco",
-    "description": "Comienza una música eco. Todos los miembros del grupo En la pantalla del usuario recibirá un bonifico de DEF.",
+    "description": "Toca una melodía que produce eco. Los miembros de tu grupo que aparecen en tu pantalla obtienen una bonificación de DEF.",
     "automatic": true,
-    "htmlFile": "es/261-0898c4f56a19291aec2a.html"
+    "htmlFile": "es/261-858ecffb0e74c6836a59.html"
   },
   {
     "id": 262,
     "locale": "en",
     "sourceRevision": 46725,
     "title": "Harmonize",
-    "description": "It makes a harmony with its goal. Reduce all Attributes User and opponent.",
+    "description": "Harmonizes with the target. Reduces all stats of both the caster and the target.",
     "automatic": true,
-    "htmlFile": "en/262-2c7d82560435b0e713da.html"
+    "htmlFile": "en/262-1273776aba804b9f62e5.html"
   },
   {
     "id": 262,
     "locale": "es",
     "sourceRevision": 46725,
     "title": "Armonizar",
-    "description": "Harmoniza con su objetivo. Reduce todos los Atributos del usuario y del oponente.",
+    "description": "Armoniza con el objetivo. Reduce todos los atributos del usuario y del objetivo.",
     "automatic": true,
-    "htmlFile": "es/262-dca06129034063250efe.html"
+    "htmlFile": "es/262-91f756c717c5612ed7a7.html"
   },
   {
     "id": 263,
     "locale": "en",
     "sourceRevision": 46726,
     "title": "Windmill Rush",
-    "description": "He speaks a accelerated music. All members of the party The user will receive a bonus. ATK And they will have a speed of movement increased by 25%.",
+    "description": "Plays an upbeat tune. Members of your party within sight gain a bonus to ATK and their movement speed increases by 25%.",
     "automatic": true,
-    "htmlFile": "en/263-903a800580f2b85909fc.html"
+    "htmlFile": "en/263-bb99898cd7e62fa49497.html"
   },
   {
     "id": 263,
     "locale": "es",
     "sourceRevision": 46726,
     "title": "Sinfonía de los Vientos",
-    "description": "Es una música acelerada. Todos los miembros del grupo En la pantalla del usuario recibirá un bonifico de ATQ Y tendrán a Velocidad de movimiento Aumentada en 25%.",
+    "description": "Toca una melodía enérgica. Los miembros de tu grupo que aparecen en tu pantalla obtienen una bonificación de ATQ y su velocidad de movimiento aumenta un 25%.",
     "automatic": true,
-    "htmlFile": "es/263-2c9ce805b01a9f14669a.html"
+    "htmlFile": "es/263-436f1a927d1bc10788d2.html"
   },
   {
     "id": 264,
@@ -9143,7 +9093,7 @@
     "sourceRevision": 46831,
     "title": "Special Pharmacy",
     "description": "Improves potion-making ability. Produces potions from the ingredients listed in the manual. Higher skill levels increase the number of potions you can make at once.",
-    "htmlFile": "en/620-9448340f718aaca4eecb.html"
+    "htmlFile": "en/620-d1078031ad923d2d544b.html"
   },
   {
     "id": 620,
@@ -9151,7 +9101,7 @@
     "sourceRevision": 46831,
     "title": "Farmacia Especial",
     "description": "Mejora la capacidad para preparar pociones. Produce pociones con los ingredientes que indica el manual. Al subir el nivel de habilidad, puedes preparar más pociones a la vez.",
-    "htmlFile": "es/620-cb449ef1a0d0de99830e.html"
+    "htmlFile": "es/620-b3201174c7a0ecb3d376.html"
   },
   {
     "id": 621,
@@ -9255,7 +9205,7 @@
     "sourceRevision": 46838,
     "title": "Change Material",
     "description": "Converts materials into new items. You have a chance to receive extra items. Use the exact quantities. If a recipe calls for 45 units, do not use 46.",
-    "htmlFile": "en/627-6587c8f775c859b034c7.html"
+    "htmlFile": "en/627-d4a1b0bcf98472b5a163.html"
   },
   {
     "id": 627,
@@ -9263,7 +9213,7 @@
     "sourceRevision": 46838,
     "title": "Cambiar Material",
     "description": "Transforma materiales en objetos nuevos. Hay una probabilidad de recibir objetos adicionales. Usa las cantidades exactas. Si una receta pide 45 unidades, no uses 46.",
-    "htmlFile": "es/627-0ef69f6eedcf8927afd7.html"
+    "htmlFile": "es/627-3c29b484589d776e7f5e.html"
   },
   {
     "id": 628,
@@ -11004,18 +10954,16 @@
     "locale": "en",
     "sourceRevision": 47198,
     "title": "Solar, Lunar and Stellar Team-Up",
-    "description": "Align your attacks with your party. Attacking with Counter Kick, and the Monk from yours party You will have more chances of using Raging Trifecta Blow.",
-    "automatic": true,
-    "htmlFile": "en/729-1a224d395de279a024a1.html"
+    "description": "Coordinate your attacks with your party. When you use Counter Kick, a Monk in your party has a higher chance to trigger Raging Trifecta Blow.",
+    "htmlFile": "en/729-8f17f14a762ed9040d2a.html"
   },
   {
     "id": 729,
     "locale": "es",
     "sourceRevision": 47198,
     "title": "Alianza Solar, Lunar y Estelar",
-    "description": "Alinear sus ataques con su grupo. Al atacar con Contrapatada, el O Monje de su grupo Tendrá más posibilidades de usar Golpe Trifecta Furiosa.",
-    "automatic": true,
-    "htmlFile": "es/729-97b33338e58275e04023.html"
+    "description": "Coordina tus ataques con tu grupo. Cuando usas Contrapatada, un Monje de tu grupo tiene más probabilidades de activar Golpe Trifecta Furiosa.",
+    "htmlFile": "es/729-36fd9b1a258d0960c062.html"
   },
   {
     "id": 730,
@@ -11040,90 +10988,80 @@
     "locale": "en",
     "sourceRevision": 47199,
     "title": "Solar, Lunar and Stellar Opposition",
-    "description": "Mark the target permanently with a solar, lunar or star alignment. Only 1 target can be aligned by level, totaling 3 different targets.",
-    "automatic": true,
-    "htmlFile": "en/731-7648e5087c6e59ced8dd.html"
+    "description": "Permanently designates a target as solar, lunar or stellar. Each level lets you designate one target, for a total of three different targets.",
+    "htmlFile": "en/731-cc41aebb1f08c322500b.html"
   },
   {
     "id": 731,
     "locale": "es",
     "sourceRevision": 47199,
     "title": "Oposición Solar, Lunar y Estelar",
-    "description": "Marca permanentemente el objetivo con un alineamiento solar, lunar o estelar. Sólo 1 objetivo puede ser alineado por nivel, totalizando 3 objetivos diferentes.",
-    "automatic": true,
-    "htmlFile": "es/731-79c7152a9b26e4f22bea.html"
+    "description": "Asigna al objetivo una alineación solar, lunar o estelar permanente. Cada nivel te permite designar un objetivo, hasta un total de tres objetivos distintos.",
+    "htmlFile": "es/731-b65d1c674dae4ce95837.html"
   },
   {
     "id": 732,
     "locale": "en",
     "sourceRevision": 47200,
     "title": "Solar, Lunar and Stellar Perception",
-    "description": "Permanently mark the map with a solar, lunar or star alignment. Only 1 map can be aligned by level, totaling 3 different maps.",
-    "automatic": true,
-    "htmlFile": "en/732-c7c00023d1a24870b663.html"
+    "description": "Permanently designates a map as solar, lunar or stellar. Each level lets you designate one map, for a total of three different maps.",
+    "htmlFile": "en/732-602e7e5f105e16c347a9.html"
   },
   {
     "id": 732,
     "locale": "es",
     "sourceRevision": 47200,
     "title": "Percepción Solar, Lunar y Estelar",
-    "description": "Marque permanentemente el mapa con un alineación solar, lunar o estelar. Sólo 1 mapa puede ser alineado por nivel, totalizando 3 mapas diferentes.",
-    "automatic": true,
-    "htmlFile": "es/732-a6a32d779274cc9a98e4.html"
+    "description": "Asigna al mapa una alineación solar, lunar o estelar permanente. Cada nivel te permite designar un mapa, hasta un total de tres mapas distintos.",
+    "htmlFile": "es/732-a30987a6e1d2fcd8d65b.html"
   },
   {
     "id": 733,
     "locale": "en",
     "sourceRevision": 47201,
     "title": "Solar, Lunar and Stellar Shadow",
-    "description": "It sacrifices its own vision to improve the senses. Increases Attack speed Your screen will be dark. This effect only works when it reaches the level of class 50 as Taekwon Master.",
-    "automatic": true,
-    "htmlFile": "en/733-2fd810622480f7930b00.html"
+    "description": "Sacrifices some of your vision to sharpen your other senses. Increases your attack speed and darkens your screen. This effect begins at Job Level 50 as a Taekwon Master.",
+    "htmlFile": "en/733-341996b624f9d33deb5f.html"
   },
   {
     "id": 733,
     "locale": "es",
     "sourceRevision": 47201,
     "title": "Sombra Solar, Lunar y Estelar",
-    "description": "Sacrifica su propia visión para mejorar los sentidos. Aumenta la Velocidad de ataque y su pantalla quedará oscura.",
-    "automatic": true,
-    "htmlFile": "es/733-098dc456e82b8df5d368.html"
+    "description": "Sacrificas parte de tu campo visual para agudizar los demás sentidos. Aumenta tu velocidad de ataque y oscurece la pantalla.",
+    "htmlFile": "es/733-e8444e31877aa4b8dab7.html"
   },
   {
     "id": 734,
     "locale": "en",
     "sourceRevision": 47202,
     "title": "Solar, Lunar and Stellar Courier",
-    "description": "Increases the load capacity. This effect works only on maps you have aligned.",
-    "automatic": true,
-    "htmlFile": "en/734-2f27535ce1147c622e7b.html"
+    "description": "Increases your weight limit. This effect works only on maps you have aligned.",
+    "htmlFile": "en/734-3c9cb1b4f52fc5fea175.html"
   },
   {
     "id": 734,
     "locale": "es",
     "sourceRevision": 47202,
     "title": "Mensajero Solar, Lunar y Estelar",
-    "description": "Aumenta la capacidad de carga. Este efecto solo funciona en mapas alineados.",
-    "automatic": true,
-    "htmlFile": "es/734-b1a4b8753356eb7e176a.html"
+    "description": "Aumenta tu capacidad de carga. Este efecto solo funciona en mapas alineados.",
+    "htmlFile": "es/734-5f04f0af584b78339d92.html"
   },
   {
     "id": 735,
     "locale": "en",
     "sourceRevision": 50282,
     "title": "Solar, Lunar and Stellar Union",
-    "description": "The body and the Taekwon Master Spirit in synergy to ensure the following effects:",
-    "automatic": true,
-    "htmlFile": "en/735-28d4cee9e5e08a42fc77.html"
+    "description": "Combines your body with Taekwon Master Spirit to grant the following effects:",
+    "htmlFile": "en/735-cf3a08856663e7c53f20.html"
   },
   {
     "id": 735,
     "locale": "es",
     "sourceRevision": 50282,
     "title": "Unión Solar, Lunar y Estelar",
-    "description": "Unir el cuerpo y el Espíritu de Maestro de Taekwon en sinergía para garantizar los siguientes efectos:",
-    "automatic": true,
-    "htmlFile": "es/735-b8c0d2b07cc4955b4bba.html"
+    "description": "Une tu cuerpo al Espíritu de Maestro de Taekwon y obtienes los siguientes efectos:",
+    "htmlFile": "es/735-0025a22201b52c3f8cea.html"
   },
   {
     "id": 736,
@@ -11386,180 +11324,160 @@
     "locale": "en",
     "sourceRevision": 50565,
     "title": "Kaina",
-    "description": "Increases the SP It provides a maximum refinement bonus in Happy Break. Reduce the cost of SP The following skills, according to the basic level.",
-    "automatic": true,
-    "htmlFile": "en/753-dfcc7e9f7bbbac11e969.html"
+    "description": "Increases maximum SP and improves the recovery from Happy Break. Reduces the SP cost of the following skills based on your Base Level.",
+    "htmlFile": "en/753-b66e2c94f6a2dbfebc43.html"
   },
   {
     "id": 753,
     "locale": "es",
     "sourceRevision": 50565,
     "title": "Kaina",
-    "description": "Aumenta el SP máximo y proporciona una bonificación de regeneración en Feliz Descanso. Reduce el coste de SP de las siguientes habilidades, según el nivel de base.",
-    "automatic": true,
-    "htmlFile": "es/753-01f60a0863aae8314deb.html"
+    "description": "Aumenta los SP máximos y mejora la recuperación de Feliz Descanso. Reduce el costo de SP de las siguientes habilidades según tu nivel base.",
+    "htmlFile": "es/753-22febcb0d3d8e68d4acf.html"
   },
   {
     "id": 754,
     "locale": "en",
     "sourceRevision": 50563,
     "title": "Kaite",
-    "description": "Protect the character with spiritual energy. Give you 50% chance of reflecting unique target magic.",
-    "automatic": true,
-    "htmlFile": "en/754-433df0cee92675af5ad3.html"
+    "description": "Protects the target with spiritual energy. Grants a 50% chance to reflect single-target spells. Healing spells cast on the target are reflected and do not heal it.",
+    "htmlFile": "en/754-8a8374be1d147a56645d.html"
   },
   {
     "id": 754,
     "locale": "es",
     "sourceRevision": 50563,
     "title": "Kaite",
-    "description": "Protege el personaje con energía espiritual. Dale un 50% de probabilidad de reflejar magia de un solo objetivo.",
-    "automatic": true,
-    "htmlFile": "es/754-cdbfda782612bab3e263.html"
+    "description": "Protege al objetivo con energía espiritual. Otorga un 50 % de probabilidad de reflejar hechizos de un solo objetivo.",
+    "htmlFile": "es/754-f8dfbd0e3476f1b6d4b8.html"
   },
   {
     "id": 755,
     "locale": "en",
     "sourceRevision": 50564,
     "title": "Kaizel",
-    "description": "Protect the character with spiritual energy. It allows you to resurrect with a value of HP after the death. The first 3 Seconds of life, it has the effect of Kyrie Eleison.",
-    "automatic": true,
-    "htmlFile": "en/755-5518570ae6b3a02cd1b9.html"
+    "description": "Protects the target with spiritual energy. The target revives with a percentage of its maximum HP after death.",
+    "htmlFile": "en/755-0581b3a1698e2c2598c1.html"
   },
   {
     "id": 755,
     "locale": "es",
     "sourceRevision": 50564,
     "title": "Kaizel",
-    "description": "Protege el personaje con energía espiritual. Que se resucita con un valor de HP después de morir. En los primeros 3 segundos de vida, se produce el efecto de Kyrie Eleison.",
-    "automatic": true,
-    "htmlFile": "es/755-3d755523494b1f079287.html"
+    "description": "Protege al objetivo con energía espiritual. Al morir, el objetivo revive con un porcentaje de sus HP máximos.",
+    "htmlFile": "es/755-7c4fea151839e0752f1d.html"
   },
   {
     "id": 756,
     "locale": "en",
     "sourceRevision": 50567,
     "title": "Kaupe",
-    "description": "Protect the character with spiritual energy. It gives you the opportunity to block a single attack.",
-    "automatic": true,
-    "htmlFile": "en/756-5573b9df4e8fc1cf49a5.html"
+    "description": "Protects the target with spiritual energy. Grants a chance to block a single attack.",
+    "htmlFile": "en/756-8e1d6ebe5848ea0ff128.html"
   },
   {
     "id": 756,
     "locale": "es",
     "sourceRevision": 50567,
     "title": "Kaupe",
-    "description": "Protege el personaje con energía espiritual. Dale la oportunidad de bloquear un solo ataque.",
-    "automatic": true,
-    "htmlFile": "es/756-0aaee1a677eafa1700ca.html"
+    "description": "Protege al objetivo con energía espiritual. Otorga una probabilidad de bloquear un ataque.",
+    "htmlFile": "es/756-7f51ac739e595c2d7331.html"
   },
   {
     "id": 757,
     "locale": "en",
     "sourceRevision": 50560,
     "title": "Eska",
-    "description": "Forcing the target to enter the state of Mental Strength. Reduce the Movement and a Attack speed of a monster. Fix the values of DEF in 90 and MDEF between 0 and 90.",
-    "automatic": true,
-    "htmlFile": "en/757-d9027284f45133726cb0.html"
+    "description": "Forces the target into the state granted by Mental Strength. Reduces the movement speed and attack speed of the target monster.",
+    "htmlFile": "en/757-cfa768c3d05911240fbc.html"
   },
   {
     "id": 757,
     "locale": "es",
     "sourceRevision": 50560,
     "title": "Eska",
-    "description": "Obligar al objetivo a entrar en Armadura Espiritual. Reducir el movimiento y a Velocidad de ataque de un monstruo. Fijar los valores de DEF En los 90 y DEFM Entre 0 y 90.",
-    "automatic": true,
-    "htmlFile": "es/757-df33e7d409f30ffb3fab.html"
+    "description": "Hace que el objetivo entre en el estado de Armadura Espiritual. Reduce la velocidad de movimiento y la velocidad de ataque del monstruo.",
+    "htmlFile": "es/757-82eec260028c2d5eb5cf.html"
   },
   {
     "id": 758,
     "locale": "en",
     "sourceRevision": 50561,
     "title": "Eske",
-    "description": "Forcing a monster to stay with DEF -50% and ATK +300%. After the conjuration, the character has 3 seconds to use. Esma.",
-    "automatic": true,
-    "htmlFile": "en/758-c25c602e2e128746fe3c.html"
+    "description": "Applies the following modifiers to a monster: DEF -50% and ATK +300%. After casting, you have 3 seconds to use Esma.",
+    "htmlFile": "en/758-cb858616ea87b092ed4a.html"
   },
   {
     "id": 758,
     "locale": "es",
     "sourceRevision": 50561,
     "title": "Eske",
-    "description": "Forza a un monstruo a quedar con DEF -50% y ATQ +300%. Después de la conjuración, el personaje tiene 3 segundos para usar Esma.",
-    "automatic": true,
-    "htmlFile": "es/758-88e152ec120f78099464.html"
+    "description": "Aplica al monstruo los siguientes modificadores: DEF -50% y ATQ +300%. Después de lanzarla, tienes 3 segundos para usar Esma.",
+    "htmlFile": "es/758-e590ed51a7df3274ca8c.html"
   },
   {
     "id": 759,
     "locale": "en",
     "sourceRevision": 51297,
     "title": "Esma",
-    "description": "It cuts down spiritual circles. Deals magic damage of the element Neutral on the target. The number of spiritual circles increases according to the level.",
-    "automatic": true,
-    "htmlFile": "en/759-fcd4933db1923339a3b7.html"
+    "description": "Summons cutting rings of spiritual energy. The rings deal magic damage of the Neutral element to the target. The number of rings increases with skill level.",
+    "htmlFile": "en/759-e66fed7ba33e5e4b98aa.html"
   },
   {
     "id": 759,
     "locale": "es",
     "sourceRevision": 51297,
     "title": "Esma",
-    "description": "Conjuga círculos espirituales cortantes. Inflige daño mágico de elemento Neutral al objetivo. La cantidad de círculos espirituales aumenta con el nivel.",
-    "automatic": true,
-    "htmlFile": "es/759-04d8059e3fc5ea8097cb.html"
+    "description": "Invoca anillos cortantes de energía espiritual. Los anillos infligen daño mágico de elemento Neutral al objetivo. La cantidad de anillos aumenta con el nivel de la habilidad.",
+    "htmlFile": "es/759-b958a604ee2cd7bf0e0c.html"
   },
   {
     "id": 760,
     "locale": "en",
     "sourceRevision": 50558,
     "title": "Estin",
-    "description": "He is a spiritual linen. Knockback monsters It causes magical damage to the target. Small. Level 7 allows you to use Esma 3 seconds after the conjunction.",
-    "automatic": true,
-    "htmlFile": "en/760-41b3c7f123986f80ca35.html"
+    "description": "Summons a spiritual blade. Knocks monsters back and deals magic damage only to targets that are Small. At level 7, you can use Esma within 3 seconds of casting this skill.",
+    "htmlFile": "en/760-f84625c4c150cdde5cc4.html"
   },
   {
     "id": 760,
     "locale": "es",
     "sourceRevision": 50558,
     "title": "Estin",
-    "description": "Evancula una lâmina espiritual. Empuje monstruos para atrás y causar daño mágico en los objetivos Pequeños. En el nivel 7, se permite Esma 3 segundos después de la conjunción.",
-    "automatic": true,
-    "htmlFile": "es/760-bd0328eb3002bb79bd99.html"
+    "description": "Invoca una espada espiritual. Empuja a los monstruos hacia atrás y solo inflige daño mágico a objetivos pequeños.",
+    "htmlFile": "es/760-a242f488fda9bc250f0f.html"
   },
   {
     "id": 761,
     "locale": "en",
     "sourceRevision": 50559,
     "title": "Estun",
-    "description": "It is a spiritual smoke. Has a chance to inflict Stun for 2 seconds in monsters The Medium. Cause magical damage to all the targets The size.",
-    "automatic": true,
-    "htmlFile": "en/761-fd48e5211a56db6785a4.html"
+    "description": "Conjures a cloud of spiritual smoke. May inflict Stun for 2 seconds on monsters of Medium size.",
+    "htmlFile": "en/761-e9e0e14bbd088c53771d.html"
   },
   {
     "id": 761,
     "locale": "es",
     "sourceRevision": 50559,
     "title": "Estun",
-    "description": "Es una fumaje espiritual. Tiene una probabilidad de causar Aturdimiento por 2 segundos en monstruos Medios. Causa daño mágico en los objetivos de todos el tamaño.",
-    "automatic": true,
-    "htmlFile": "es/761-fea15ee385e977a48f43.html"
+    "description": "Invoca una nube de humo espiritual. Puede infligir Aturdimiento durante 2 segundos a monstruos medianos.",
+    "htmlFile": "es/761-da142146e2b310b8d58d.html"
   },
   {
     "id": 762,
     "locale": "en",
     "sourceRevision": 50562,
     "title": "Eswoo",
-    "description": "Take a monster to reduce the speed of movement. If conjured again in a hunted monster, the user will be under Stun temporarily.",
-    "automatic": true,
-    "htmlFile": "en/762-5a3673abb63cbd773157.html"
+    "description": "Shrinks a monster, reducing its movement speed. Recasting it on a monster that is already shrunk inflicts Stun on the caster temporarily.",
+    "htmlFile": "en/762-69169eb1c51c381a2207.html"
   },
   {
     "id": 762,
     "locale": "es",
     "sourceRevision": 50562,
     "title": "Eswoo",
-    "description": "Encuentra un monstruo para reducir la Velocidad de movimiento. Si se conjurada de nuevo en un monstruo encubierto, el usuario quedará bajo Aturdimiento temporalmente.",
-    "automatic": true,
-    "htmlFile": "es/762-9ec35a3458dac0249f3b.html"
+    "description": "Encoge a un monstruo y reduce su velocidad de movimiento. Si vuelves a lanzarla sobre un monstruo que ya está encogido, sufres Aturdimiento temporalmente.",
+    "htmlFile": "es/762-458ed62d814769df24b7.html"
   },
   {
     "id": 763,
@@ -14428,108 +14346,96 @@
     "locale": "en",
     "sourceRevision": 49908,
     "title": "Tinder Breaker",
-    "description": "Available only in the mode The Garry. Pula toward the target, causing fixed damage that increases according to the basic level of Homunculus.",
-    "automatic": true,
-    "htmlFile": "en/957-318cb49dbef782325689.html"
+    "description": "Requires Grappler mode. Eleanor leaps toward the target and deals fixed damage based on her Base Level.",
+    "htmlFile": "en/957-2a4286289ae1c04bc21b.html"
   },
   {
     "id": 957,
     "locale": "es",
     "sourceRevision": 49908,
     "title": "Rompepiernas",
-    "description": "Disponible sólo en la forma Garra. Pular hacia el objetivo, causando daño fijo que aumenta conforme al nivel de base del Homúnculo.",
-    "automatic": true,
-    "htmlFile": "es/957-ba768c17291b7b494e99.html"
+    "description": "Requiere el modo Contendiente. Eleanor salta hacia el objetivo e inflige daño fijo que aumenta con su nivel base.",
+    "htmlFile": "es/957-ea567d87294fcb9e7ac9.html"
   },
   {
     "id": 958,
     "locale": "en",
     "sourceRevision": 49911,
     "title": "Silvervein Rush",
-    "description": "It can only be used 2 seconds after Sonic Claw, in the way Battle. Causes other physical damage body to body property neutral, Consuming 1 sphere.",
-    "automatic": true,
-    "htmlFile": "en/958-b7481d0debd71fc2d6e8.html"
+    "description": "Use within 2 seconds of Sonic Claw, in Fighter mode. Deals another melee physical hit of the Neutral element, consuming 1 sphere.",
+    "htmlFile": "en/958-6a03c0bd737aa75b27d2.html"
   },
   {
     "id": 958,
     "locale": "es",
     "sourceRevision": 49911,
     "title": "Ráfaga Trepadora",
-    "description": "Se puede usar sólo 2 segundos después Garra Sónica, En el modo Batalla. Causa otro daño físico cuerpo a cuerpo de propiedad neutral, Consumir 1 esfera.",
-    "automatic": true,
-    "htmlFile": "es/958-533f63da1b9def85031c.html"
+    "description": "Úsala durante los 2 segundos siguientes a Garra Sónica, en modo Luchador. Inflige otro golpe físico cuerpo a cuerpo de elemento neutral, y consume 1 esfera.",
+    "htmlFile": "es/958-8b71c7079bee410e0a8a.html"
   },
   {
     "id": 959,
     "locale": "en",
     "sourceRevision": 49916,
     "title": "Pain Killer",
-    "description": "You will inject an anesthetic poison into your master. Active Endure Increases resistance to the damages received. Damage reduzido = Resistência × (Nível do homunculus ÷ 150)",
-    "automatic": true,
-    "htmlFile": "en/959-ebbc7bc17bfd2703ab5d.html"
+    "description": "Sera injects her owner with an anesthetic venom. Activates Endure and increases resistance to incoming damage. Damage reduction = resistance × (homunculus level ÷ 150)",
+    "htmlFile": "en/959-1aac070ce9d7ccd7442c.html"
   },
   {
     "id": 959,
     "locale": "es",
     "sourceRevision": 49916,
     "title": "Analgésico",
-    "description": "Se inyectará un veneno anestésico en su maestro. Activa Aguante y aumenta la resistencia contra los daños recibidos. Daño reduzido = Resistência × (Nível do homunculus ÷ 150)",
-    "automatic": true,
-    "htmlFile": "es/959-e7fe7fa44814441c8a2a.html"
+    "description": "Sera inyecta un veneno anestésico a su dueño. Activa Aguante y aumenta la resistencia al daño recibido. Reducción de daño = resistencia × (nivel del homúnculo ÷ 150)",
+    "htmlFile": "es/959-5e46e04c5375059d5441.html"
   },
   {
     "id": 960,
     "locale": "en",
     "sourceRevision": 49917,
     "title": "Summon Legion",
-    "description": "Call a snake to attack the target temporarily. Increasing the level of skill allows you to invoke new types of bees.",
-    "automatic": true,
-    "htmlFile": "en/960-f37c99fedd64bca52529.html"
+    "description": "Sera summons a swarm to attack the target for a limited time. Higher skill levels summon stronger insects.",
+    "htmlFile": "en/960-e52856d8bec067f5ea3d.html"
   },
   {
     "id": 960,
     "locale": "es",
     "sourceRevision": 49917,
     "title": "Invocar a Legión",
-    "description": "Invoca un agujero para atacar el objetivo temporalmente. Aumentar el nivel de habilidad permite invocar nuevos tipos de abejas.",
-    "automatic": true,
-    "htmlFile": "es/960-bb2d9681cf62ae84137c.html"
+    "description": "Sera invoca un enjambre que ataca al objetivo durante un tiempo limitado. Los niveles superiores de la habilidad invocan insectos más fuertes.",
+    "htmlFile": "es/960-2228d6ed17e84d097331.html"
   },
   {
     "id": 961,
     "locale": "en",
     "sourceRevision": 49915,
     "title": "Poison Mist",
-    "description": "It spreads a toxic cloud in the area. Causing Magic Property Damage poison once per second. The damage is affected by DEX and the Base Level of the Homunculus.",
-    "automatic": true,
-    "htmlFile": "en/961-f356e4a7ad6adcd7b25f.html"
+    "description": "Sera spreads a toxic mist over the area. It deals magic damage of the poison element once per second. Damage scales with DEX and the Base Level of the Homunculus.",
+    "htmlFile": "en/961-22f98f3efc2e3bfa4884.html"
   },
   {
     "id": 961,
     "locale": "es",
     "sourceRevision": 49915,
     "title": "Neblina Venenosa",
-    "description": "Es una neblina tóxica en la zona. Causan daños mágicos de propiedad veneno una vez por segundo. El daño se afecta por DES y el nivel base del Homúnculo.",
-    "automatic": true,
-    "htmlFile": "es/961-0609a9a82985e780590f.html"
+    "description": "Sera extiende una neblina tóxica sobre la zona. Inflige daño mágico de elemento veneno una vez por segundo. El daño aumenta con la DES y el nivel base del Homúnculo.",
+    "htmlFile": "es/961-a4ddb8708adada5a1292.html"
   },
   {
     "id": 962,
     "locale": "en",
     "sourceRevision": 49914,
     "title": "Needle of Paralysis",
-    "description": "Inject a paralyzing poison into the enemy. Deals melee physical damage of the element poison that ignores DEF of the target.",
-    "automatic": true,
-    "htmlFile": "en/962-bdf4d2c198ede902b3e0.html"
+    "description": "Sera injects the enemy with paralyzing venom. Deals melee physical damage of the poison element, ignoring the target's DEF stat.",
+    "htmlFile": "en/962-83cee9e6af371b8a3657.html"
   },
   {
     "id": 962,
     "locale": "es",
     "sourceRevision": 49914,
     "title": "Aguja de Parálisis",
-    "description": "Injetar un veneno paralizante en el enemigo. Inflige daño físico cuerpo a cuerpo de elemento veneno que ignora DEF del objetivo.",
-    "automatic": true,
-    "htmlFile": "es/962-59c4cd48fbdcb9dd31cb.html"
+    "description": "Sera inyecta al enemigo un veneno paralizante. Inflige daño físico cuerpo a cuerpo de elemento veneno que ignora la DEF del objetivo.",
+    "htmlFile": "es/962-9a54ef7bc7bb78dc70ad.html"
   },
   {
     "id": 963,
@@ -14584,18 +14490,16 @@
     "locale": "en",
     "sourceRevision": 40632,
     "title": "Increase Capacity",
-    "description": "Increases the limit of The weight maximum that can be charged.",
-    "automatic": true,
-    "htmlFile": "en/966-d7c3fdf4ad6d39b88c5c.html"
+    "description": "Increases the maximum weight you can carry.",
+    "htmlFile": "en/966-47dc15317ba8c3616016.html"
   },
   {
     "id": 966,
     "locale": "es",
     "sourceRevision": 40632,
     "title": "Aumentar Capacidad",
-    "description": "Aumentan el límite de peso máximo que se puede cargar.",
-    "automatic": true,
-    "htmlFile": "es/966-70cfc1a3e7a8dabb821a.html"
+    "description": "Aumenta el límite de peso que puedes cargar.",
+    "htmlFile": "es/966-2e94d863924172349dd8.html"
   },
   {
     "id": 967,
@@ -14634,18 +14538,16 @@
     "locale": "en",
     "sourceRevision": 33229,
     "title": "Ray of Protection",
-    "description": "God’s light, removing status effects They are guaranteed immunity while active.",
-    "automatic": true,
-    "htmlFile": "en/969-659d22ae91e5c7af2f82.html"
+    "description": "Divine light removes the following status effects and grants immunity to them for the duration of the skill.",
+    "htmlFile": "en/969-1d2cb2977becc3c80afc.html"
   },
   {
     "id": 969,
     "locale": "es",
     "sourceRevision": 33229,
     "title": "Luz protectora",
-    "description": "Recibe la luz divina, eliminando estados alterados garantizar su inmunidad mientras está activa.",
-    "automatic": true,
-    "htmlFile": "es/969-ced0af81906d0473d12c.html"
+    "description": "La luz divina elimina los siguientes estados alterados y te hace inmune a ellos mientras dure la habilidad.",
+    "htmlFile": "es/969-ed3ef0571cc582b296f6.html"
   },
   {
     "id": 970,
@@ -14684,18 +14586,16 @@
     "locale": "en",
     "sourceRevision": 38645,
     "title": "Power of Odin",
-    "description": "Bless the target with the power of the God of God at the expense of becoming more vulnerable.",
-    "automatic": true,
-    "htmlFile": "en/972-83a029297efe137c466b.html"
+    "description": "Blesses the target with Odin's power, increasing its attack at the cost of defense.",
+    "htmlFile": "en/972-a343ff89d490d3c69b90.html"
   },
   {
     "id": 972,
     "locale": "es",
     "sourceRevision": 38645,
     "title": "El Poder de Odín",
-    "description": "Bendeza el objetivo con la fuerza del Dios de los dioses a costa de ser más vulnerable.",
-    "automatic": true,
-    "htmlFile": "es/972-1eb653e96f1b49c3a3a7.html"
+    "description": "Bendice al objetivo con el poder de Odín. Aumenta su ataque a costa de su defensa.",
+    "htmlFile": "es/972-ad9b5a856465f574e0e5.html"
   },
   {
     "id": 974,
@@ -15987,7 +15887,6 @@
     "sourceRevision": 27743,
     "title": "Healthy Eating",
     "description": "Show Morrison a piece of Meat in Prontera. Marc Hansen in Payon can then make juice from fruit and empty bottles for 3 Zeny.",
-    "automatic": true,
     "htmlFile": "en/2001-19c3d84652fb854fc6ef.html"
   },
   {
@@ -15996,8 +15895,7 @@
     "sourceRevision": 27743,
     "title": "Alimentación saludable",
     "description": "Muéstrale un trozo de Carne a Morrison en Prontera. Marc Hansen en Payon podrá prepararte jugos con fruta y botellas vacías por 3 Zeny.",
-    "automatic": true,
-    "htmlFile": "es/2001-d404ea5f40e28ff01fa1.html"
+    "htmlFile": "es/2001-2f040346d4fff3d928f2.html"
   },
   {
     "id": 2002,
@@ -16149,7 +16047,6 @@
     "sourceRevision": 39512,
     "title": "Forgotten Bard",
     "description": "Help a wandering bard in Geffen remember the verse he has forgotten.",
-    "automatic": true,
     "htmlFile": "en/2130-42f217f03b6951aeb993.html"
   },
   {
@@ -16158,7 +16055,6 @@
     "sourceRevision": 39512,
     "title": "Bardo olvidado",
     "description": "Ayuda a un bardo errante de Geffen a recordar el verso que ha olvidado.",
-    "automatic": true,
     "htmlFile": "es/2130-6d887d90704415145a37.html"
   },
   {
@@ -16322,7 +16218,7 @@
     "title": "History of Momotaro",
     "description": "Begin with the NPC “Publisher” at amatsu (223, 236).",
     "automatic": true,
-    "htmlFile": "en/2140-96e8290f07f61fba3fc5.html"
+    "htmlFile": "en/2140-b00fefc7e7668814bbac.html"
   },
   {
     "id": 2140,
@@ -16331,7 +16227,7 @@
     "title": "Historia de Momotaro",
     "description": "Empieza con el personaje «Editorial» en amatsu (223, 236).",
     "automatic": true,
-    "htmlFile": "es/2140-dba2ff1127c031c8a5c6.html"
+    "htmlFile": "es/2140-d382ed78be14d8895015.html"
   },
   {
     "id": 2141,
@@ -16339,7 +16235,6 @@
     "sourceRevision": 33177,
     "title": "Meet the Dead",
     "description": "Help Erious in Prontera send a message to his wife Elly. Feylin’s spell determines your reward.",
-    "automatic": true,
     "htmlFile": "en/2141-d5b11ab79d200cd68da9.html"
   },
   {
@@ -16348,7 +16243,6 @@
     "sourceRevision": 33177,
     "title": "Reunión con los muertos",
     "description": "Ayuda a Erious en Prontera a enviarle un mensaje a su esposa Elly. Tu recompensa depende del hechizo de Feylin.",
-    "automatic": true,
     "htmlFile": "es/2141-ffe13de7f60535df2053.html"
   },
   {
@@ -16459,19 +16353,17 @@
     "id": 2148,
     "locale": "en",
     "sourceRevision": 35939,
-    "title": "The Thai Soup",
+    "title": "Thai Soup",
     "description": "Begin with the NPC “Einon” at ayothaya (196, 265). The quest requires base level 50.",
-    "automatic": true,
-    "htmlFile": "en/2148-1d89714e54483a4af0dc.html"
+    "htmlFile": "en/2148-58223fca37ded3bcfcf2.html"
   },
   {
     "id": 2148,
     "locale": "es",
     "sourceRevision": 35939,
-    "title": "Sopa Tailandesa",
+    "title": "Sopa tailandesa",
     "description": "Empieza con el personaje «Einon» en ayothaya (196, 265). Necesitas nivel base 50.",
-    "automatic": true,
-    "htmlFile": "es/2148-3a4e93543bb52b137e7a.html"
+    "htmlFile": "es/2148-61ece710137b9aaebc48.html"
   },
   {
     "id": 2149,
@@ -16480,7 +16372,7 @@
     "title": "The Engagement Ring",
     "description": "Help a woman in Ayothaya find her fiancé and recover his engagement ring.",
     "automatic": true,
-    "htmlFile": "en/2149-b6bdf84dbf3db43bc4fc.html"
+    "htmlFile": "en/2149-9d4de9f43acafe006324.html"
   },
   {
     "id": 2149,
@@ -16489,7 +16381,7 @@
     "title": "El anillo de compromiso",
     "description": "Ayuda a una mujer de Ayothaya a encontrar a su prometido y recuperar su anillo de compromiso.",
     "automatic": true,
-    "htmlFile": "es/2149-b2f54d07b27d18762445.html"
+    "htmlFile": "es/2149-2752bc99f1c28ba892ad.html"
   },
   {
     "id": 2150,
@@ -16516,7 +16408,7 @@
     "title": "Medicinal Herb",
     "description": "Begin with the NPC “Doctor” at lou_in02 (265, 69). The quest requires base level 40.",
     "automatic": true,
-    "htmlFile": "en/2151-69b8ee2e1d9516367d47.html"
+    "htmlFile": "en/2151-563aa7c2a3b7453524aa.html"
   },
   {
     "id": 2151,
@@ -16525,7 +16417,7 @@
     "title": "Hierba medicinal",
     "description": "Empieza con el personaje «Doctor» en lou_in02 (265, 69). Necesitas nivel base 40.",
     "automatic": true,
-    "htmlFile": "es/2151-bf298f426775c7b9e169.html"
+    "htmlFile": "es/2151-8a60393cac9a5dcd563f.html"
   },
   {
     "id": 2152,
@@ -16603,8 +16495,7 @@
     "sourceRevision": 39015,
     "title": "Umbala Blacksmiths",
     "description": "Choose one of three blacksmiths in Umbala. You must finish that blacksmith’s request before you can accept another.",
-    "automatic": true,
-    "htmlFile": "en/2156-1e6557b76461e8340fcc.html"
+    "htmlFile": "en/2156-418db444ab7eb4c2b8dc.html"
   },
   {
     "id": 2156,
@@ -16612,26 +16503,25 @@
     "sourceRevision": 39015,
     "title": "Herreros de Umbala",
     "description": "Elige a uno de los tres herreros de Umbala. Debes completar su encargo antes de aceptar el de otro.",
-    "automatic": true,
-    "htmlFile": "es/2156-277b9b235ad42aec677d.html"
+    "htmlFile": "es/2156-f9840199cda9b56921bd.html"
   },
   {
     "id": 2157,
     "locale": "en",
     "sourceRevision": 33291,
-    "title": "When the Past Went Wrong",
+    "title": "The past went wrong",
     "description": "Meet Kain Himere aboard the airship and help a father search for his missing daughter. The quest unlocks equipment repair in Einbech.",
     "automatic": true,
-    "htmlFile": "en/2157-bbd9fdd12c7564492c03.html"
+    "htmlFile": "en/2157-d0fef297dfb7581739cd.html"
   },
   {
     "id": 2157,
     "locale": "es",
     "sourceRevision": 33291,
-    "title": "Cuando el pasado salió mal",
+    "title": "El pasado salió mal",
     "description": "Conoce a Kain Himere a bordo de la aeronave y ayuda a un padre a buscar a su hija. La misión desbloquea la reparación de equipo en Einbech.",
     "automatic": true,
-    "htmlFile": "es/2157-38ea642d98ff7f9d16c6.html"
+    "htmlFile": "es/2157-9f77ce7a283b1005c568.html"
   },
   {
     "id": 2158,
@@ -16640,7 +16530,7 @@
     "title": "The Lovers",
     "description": "Begin with the NPC “Calla” at ein_in01 (31, 138).",
     "automatic": true,
-    "htmlFile": "en/2158-7ed06e18bfdebe8b71e9.html"
+    "htmlFile": "en/2158-013612632c7c14812e31.html"
   },
   {
     "id": 2158,
@@ -16649,7 +16539,7 @@
     "title": "Los amantes",
     "description": "Empieza con el personaje «Calla» en ein_in01 (31, 138).",
     "automatic": true,
-    "htmlFile": "es/2158-a6685d2e948fbc0f0558.html"
+    "htmlFile": "es/2158-9bb30a768813cebd15dd.html"
   },
   {
     "id": 2159,
@@ -16766,7 +16656,7 @@
     "title": "Weapons Shipment",
     "description": "Protect Rekenber’s mysterious shipment from its attackers. The quest starts in Lighthalzen.",
     "automatic": true,
-    "htmlFile": "en/2166-dc17282ddf0affde5920.html"
+    "htmlFile": "en/2166-ba74e57136c038868b26.html"
   },
   {
     "id": 2166,
@@ -16775,7 +16665,7 @@
     "title": "El cargamento de armas",
     "description": "Protege el misterioso cargamento de Rekenber de quienes lo atacan. La misión comienza en Lighthalzen.",
     "automatic": true,
-    "htmlFile": "es/2166-6e8b5e88b6feeb8fa68f.html"
+    "htmlFile": "es/2166-9445b660a2a30a696eda.html"
   },
   {
     "id": 2167,
@@ -16889,7 +16779,6 @@
     "sourceRevision": 27918,
     "title": "Exploring Juperos",
     "description": "Find a statue in the Juperos ruins and show your transparent plates to Feyruz, the Scholar in Juno. She accepts one plate at a time.",
-    "automatic": true,
     "htmlFile": "en/2173-2799dc581674901ab785.html"
   },
   {
@@ -16898,7 +16787,6 @@
     "sourceRevision": 27918,
     "title": "Exploración de Juperos",
     "description": "Busca una estatua en las ruinas de Juperos y llévale tus placas transparentes a Feyruz, la Erudita de Juno. Recibe una placa a la vez.",
-    "automatic": true,
     "htmlFile": "es/2173-49ea80b0c17ca2f1a823.html"
   },
   {
@@ -17132,7 +17020,7 @@
     "title": "The Missing Child",
     "description": "Help Vincent in Rachel investigate a disappearance linked to a secret relationship.",
     "automatic": true,
-    "htmlFile": "en/2187-bd13bf18d2094d6703b3.html"
+    "htmlFile": "en/2187-084d9a93648f15aeb20f.html"
   },
   {
     "id": 2187,
@@ -17141,7 +17029,7 @@
     "title": "El niño desaparecido",
     "description": "Ayuda a Vincent, en Rachel, a investigar una desaparición relacionada con un romance secreto.",
     "automatic": true,
-    "htmlFile": "es/2187-771c0de21b5a435f34b6.html"
+    "htmlFile": "es/2187-7ed7e4481d507cc5eb65.html"
   },
   {
     "id": 2188,
@@ -17167,7 +17055,6 @@
     "sourceRevision": 44257,
     "title": "The Mage in the Ice Cave",
     "description": "A request from one of Freya’s followers leads to a mage who cannot control his magic in the ice cave.",
-    "automatic": true,
     "htmlFile": "en/2189-2546a1a9322710d0e267.html"
   },
   {
@@ -17176,7 +17063,6 @@
     "sourceRevision": 44257,
     "title": "El mago de la cueva de hielo",
     "description": "El encargo de una devota de Freya te lleva hasta un mago que ha perdido el control de su magia en la cueva de hielo.",
-    "automatic": true,
     "htmlFile": "es/2189-26f20923731cb4913613.html"
   },
   {
@@ -17307,19 +17193,19 @@
     "id": 2197,
     "locale": "en",
     "sourceRevision": 40864,
-    "title": "Consolidation of debt",
-    "description": "Begin with the NPC “Muff” at comodo (224, 187). The quest requires base level 60.",
+    "title": "Consolidating Heavy Debt",
+    "description": "Help Muff recover a damaged debt note in Comodo. Bring materials to Dorian in Izlude and repair his magic dryer.",
     "automatic": true,
-    "htmlFile": "en/2197-ff42a772c8b28ac3b2ac.html"
+    "htmlFile": "en/2197-2b38a210183a7df7792a.html"
   },
   {
     "id": 2197,
     "locale": "es",
     "sourceRevision": 40864,
-    "title": "Consolidación de la deuda",
-    "description": "Empieza con el personaje «Manguito» en comodo (224, 187). Necesitas nivel base 60.",
+    "title": "Consolidación de grandes deudas",
+    "description": "Ayuda a Muff a recuperar una nota de deuda en Comodo. Lleva los materiales a Dorian en Izlude y repara su secadora mágica.",
     "automatic": true,
-    "htmlFile": "es/2197-84b2859641fb82442cc5.html"
+    "htmlFile": "es/2197-cc8286a49345bb3d1d69.html"
   },
   {
     "id": 2198,
@@ -17379,7 +17265,6 @@
     "sourceRevision": 40909,
     "title": "Guild Investigation",
     "description": "Help the Rogue Guild investigate the Z Gang. Follow the agents from Prontera to Morroc, show the requested mask and collect your rewards.",
-    "automatic": true,
     "htmlFile": "en/2201-277bb4d6ae7e7f68207d.html"
   },
   {
@@ -17388,7 +17273,6 @@
     "sourceRevision": 40909,
     "title": "Investigación en el gremio",
     "description": "Ayuda al gremio de Pícaros a investigar a la Banda Z. Sigue a los agentes desde Prontera hasta Morroc, muestra la máscara y recoge las recompensas.",
-    "automatic": true,
     "htmlFile": "es/2201-30f9bf710b3a7ed10250.html"
   },
   {
@@ -17449,19 +17333,19 @@
     "id": 2205,
     "locale": "en",
     "sourceRevision": 27944,
-    "title": "The Resurrection of Satan Morroc",
+    "title": "Resurrection of Satan Morocc",
     "description": "Historical quest about Satan Morroc’s return. The source records its removal and explains how to reach moc_fild22 through the Dimensional Gap.",
     "automatic": true,
-    "htmlFile": "en/2205-8886728ac3bc53649c17.html"
+    "htmlFile": "en/2205-6a73d036923a843b922d.html"
   },
   {
     "id": 2205,
     "locale": "es",
     "sourceRevision": 27944,
-    "title": "La resurrección de Satan Morroc",
+    "title": "Resurrección de Satán Morocc",
     "description": "Misión histórica sobre el regreso de Satan Morroc. La fuente documenta su retirada y explica cómo llegar a moc_fild22 por la Grieta Dimensional.",
     "automatic": true,
-    "htmlFile": "es/2205-6d0f8018cfdebec59254.html"
+    "htmlFile": "es/2205-0dec8802195fded306b8.html"
   },
   {
     "id": 2206,
@@ -17663,10 +17547,10 @@
     "id": 2217,
     "locale": "en",
     "sourceRevision": 27911,
-    "title": "Temporary employment",
+    "title": "Temporary Employment",
     "description": "Watch for an announcement at the expedition camp recruiting five temporary workers.",
     "automatic": true,
-    "htmlFile": "en/2217-437ba139eef4d9bc41b3.html"
+    "htmlFile": "en/2217-10690eb1dd71555a18e9.html"
   },
   {
     "id": 2217,
@@ -17675,7 +17559,7 @@
     "title": "Empleo temporal",
     "description": "Espera el anuncio del campamento de la expedición que solicita cinco trabajadores temporales.",
     "automatic": true,
-    "htmlFile": "es/2217-32968ff542131cac8ba0.html"
+    "htmlFile": "es/2217-c0bac9f9241dec5f1588.html"
   },
   {
     "id": 2218,
@@ -17683,7 +17567,6 @@
     "sourceRevision": 27910,
     "title": "Don’t escape from reality",
     "description": "Speak to Iromo in Alberta to start the quest. You can repeat it after 24 hours.",
-    "automatic": true,
     "htmlFile": "en/2218-e24d5d4e0c801c4b900a.html"
   },
   {
@@ -17692,7 +17575,6 @@
     "sourceRevision": 27910,
     "title": "No escapes de la realidad",
     "description": "Habla con Iromo en Alberta para empezar la misión. Puedes repetirla una vez transcurridas 24 horas.",
-    "automatic": true,
     "htmlFile": "es/2218-573406bdf03a2bddf5d3.html"
   },
   {
@@ -17737,7 +17619,6 @@
     "sourceRevision": 41633,
     "title": "Guarana quest",
     "description": "Begin with the NPC “Candy maker” at brasilis (187, 162).",
-    "automatic": true,
     "htmlFile": "en/2222-61f1fb6423781fc5fe17.html"
   },
   {
@@ -17746,26 +17627,25 @@
     "sourceRevision": 41633,
     "title": "Misión de guaraná",
     "description": "Empieza con el personaje «Fabricante de Dulces» en brasilis (187, 162).",
-    "automatic": true,
     "htmlFile": "es/2222-e9dca40feca60f76acb6.html"
   },
   {
     "id": 2223,
     "locale": "en",
     "sourceRevision": 27980,
-    "title": "Giant Water Lily",
+    "title": "Brasilis Water Lily",
     "description": "Investigate the legend of a giant water lily near the falls of Brasilis and the girl who fell in love with the moon.",
     "automatic": true,
-    "htmlFile": "en/2223-5c152eba1725a6c8ecc1.html"
+    "htmlFile": "en/2223-8e028ed3982dbd8e510b.html"
   },
   {
     "id": 2223,
     "locale": "es",
     "sourceRevision": 27980,
-    "title": "El nenúfar gigante",
+    "title": "Nenúfar de Brasilis",
     "description": "Investiga la leyenda de un nenúfar gigante cerca de las cataratas de Brasilis y de la niña que se enamoró de la luna.",
     "automatic": true,
-    "htmlFile": "es/2223-7a0b78a17b8c7ba5d244.html"
+    "htmlFile": "es/2223-2009fd07c6ff232c1fed.html"
   },
   {
     "id": 2224,
@@ -17893,7 +17773,6 @@
     "sourceRevision": 40127,
     "title": "Lin's Request",
     "description": "Accept the wanted notice in the camp. Cross the light bridge in the dungeon and hunt down a Dandelion fugitive.",
-    "automatic": true,
     "htmlFile": "en/2231-716da88e120298b6c1f8.html"
   },
   {
@@ -17902,7 +17781,6 @@
     "sourceRevision": 40127,
     "title": "La petición de Lin",
     "description": "Acepta el aviso de «Se busca» en el campamento. Cruza el puente de luces en la mazmorra y da caza a un fugitivo de Diente de León.",
-    "automatic": true,
     "htmlFile": "es/2231-bf795cc7e5a49f0747fb.html"
   },
   {
@@ -17943,19 +17821,19 @@
     "id": 2240,
     "locale": "en",
     "sourceRevision": 27997,
-    "title": "The tribe of Jaty",
+    "title": "The Jaty Tribe",
     "description": "Learn the history of a tribe on Dewata and its connection to a bird of paradise.",
     "automatic": true,
-    "htmlFile": "en/2240-69c37509e0b7347212a4.html"
+    "htmlFile": "en/2240-4ef4f573706b3bf603bd.html"
   },
   {
     "id": 2240,
     "locale": "es",
     "sourceRevision": 27997,
-    "title": "La tribu de los Jaty",
+    "title": "La tribu Jaty",
     "description": "Descubre la historia de una tribu de Dewata y su relación con un ave del paraíso.",
     "automatic": true,
-    "htmlFile": "es/2240-4a72df73029a1e3ebb86.html"
+    "htmlFile": "es/2240-e664ae970482be6dc87b.html"
   },
   {
     "id": 2241,
@@ -18053,7 +17931,6 @@
     "sourceRevision": 27999,
     "title": "Request from Frede",
     "description": "Speak to Frede in El Dicastes and find out what happened to his friends.",
-    "automatic": true,
     "htmlFile": "en/2246-cf8f8e5ab3ef24cc4ae9.html"
   },
   {
@@ -18062,7 +17939,6 @@
     "sourceRevision": 27999,
     "title": "La solicitud de Frede",
     "description": "Habla con Frede en El Dicastes y averigua qué les sucedió a sus amigos.",
-    "automatic": true,
     "htmlFile": "es/2246-eb0a39c7194102e74d1c.html"
   },
   {
@@ -18089,7 +17965,6 @@
     "sourceRevision": 41082,
     "title": "Cheshire’s Call",
     "description": "Help the Secret Adjutant collect evidence near the dimensional rift outside El Dicastes. Bring 10 of each of the three items.",
-    "automatic": true,
     "htmlFile": "en/2248-f97d9b0c191993747b3a.html"
   },
   {
@@ -18098,7 +17973,6 @@
     "sourceRevision": 41082,
     "title": "La llamada de Cheshire",
     "description": "Ayuda al ayudante secreto a reunir pruebas junto a la grieta dimensional de El Dicastes. Lleva 10 unidades de cada uno de los tres objetos.",
-    "automatic": true,
     "htmlFile": "es/2248-5c00efeb098e61b685eb.html"
   },
   {
@@ -18143,7 +18017,6 @@
     "sourceRevision": 39017,
     "title": "The Lost Guardian",
     "description": "Investigate a mist-filled maze and its connection to the guardian of Yggdrasil.",
-    "automatic": true,
     "htmlFile": "en/2251-296e1068251b2b16003b.html"
   },
   {
@@ -18152,7 +18025,6 @@
     "sourceRevision": 39017,
     "title": "La guardiana perdida",
     "description": "Investiga un laberinto cubierto de niebla y su relación con la guardiana de Yggdrasil.",
-    "automatic": true,
     "htmlFile": "es/2251-ac847e630d6c1a573f90.html"
   },
   {
@@ -18160,8 +18032,7 @@
     "locale": "en",
     "sourceRevision": 42406,
     "title": "Lope and Euridi",
-    "description": "Speak to Euridi in Mora and follow Lope’s trail. Show Pitt 30 clues and keep them for the Knights Head.",
-    "automatic": true,
+    "description": "Start in Mora by helping Euridi find Lope. The quest lists 60 of Lope’s Clues and awards 12 Mora Coins across two turn-ins.",
     "htmlFile": "en/2252-9e7695f27791a6e6229a.html"
   },
   {
@@ -18169,8 +18040,7 @@
     "locale": "es",
     "sourceRevision": 42406,
     "title": "Lope y Euridi",
-    "description": "Habla con Euridi en Mora y sigue el rastro de Lope. Muéstrale 30 pistas a Pitt y resérvalas para la Líder de Caballeros.",
-    "automatic": true,
+    "description": "Ayuda a Euridi en Mora a encontrar a Lope. La misión indica 60 Pistas de Lope y otorga 12 Monedas Mora en dos entregas.",
     "htmlFile": "es/2252-f9a1e5b93f62411def8d.html"
   },
   {
@@ -18215,7 +18085,6 @@
     "sourceRevision": 27851,
     "title": "A New Day for Cheshire",
     "description": "Accept Cheshire’s request in Bifröst. You can repeat the quest after 24 hours.",
-    "automatic": true,
     "htmlFile": "en/2255-ab0aefa46718a8760c53.html"
   },
   {
@@ -18224,7 +18093,6 @@
     "sourceRevision": 27851,
     "title": "Un nuevo día para Cheshire",
     "description": "Acepta la petición de Cheshire en Bifröst. Puedes repetir la misión cada 24 horas.",
-    "automatic": true,
     "htmlFile": "es/2255-47ccc8b3005316c3182e.html"
   },
   {
@@ -18287,8 +18155,7 @@
     "sourceRevision": 27897,
     "title": "Nyadventure-Stop the Bang!",
     "description": "Meet the detective in Malangdo to obtain the adventure card for the noisy machine quest.",
-    "automatic": true,
-    "htmlFile": "en/2262-074a01d2f94a8c23d1df.html"
+    "htmlFile": "en/2262-a06bb87fdd65a999b36b.html"
   },
   {
     "id": 2262,
@@ -18296,7 +18163,6 @@
     "sourceRevision": 27897,
     "title": "Miauventura: ¡Detengan la explosión!",
     "description": "Busca al detective en Malangdo para conseguir la tarjeta de aventura de la misión de la máquina ruidosa.",
-    "automatic": true,
     "htmlFile": "es/2262-5e3eeddc7f3de6feeb3b.html"
   },
   {
@@ -18339,19 +18205,19 @@
     "id": 2266,
     "locale": "en",
     "sourceRevision": 39010,
-    "title": "Cats in Danger",
+    "title": "Help the Bad Cats in Danger!",
     "description": "Investigate why expired cans of food are reaching Malangdo’s cats.",
     "automatic": true,
-    "htmlFile": "en/2266-1a5ee0cdc3acb64a9c13.html"
+    "htmlFile": "en/2266-ba30a9d43f7abba8b6cf.html"
   },
   {
     "id": 2266,
     "locale": "es",
     "sourceRevision": 39010,
-    "title": "Los gatos en peligro",
+    "title": "¡Ayuda a los gatos malos en peligro!",
     "description": "Investiga cómo han llegado latas de comida caducada a los gatos de Malangdo.",
     "automatic": true,
-    "htmlFile": "es/2266-766d5b51f9962db98469.html"
+    "htmlFile": "es/2266-29a714e3216147d53fa7.html"
   },
   {
     "id": 2267,
@@ -18448,7 +18314,7 @@
     "title": "Cautious Village",
     "description": "Talk to the guard in Port Malaya and learn how to earn the trust of the islanders.",
     "automatic": true,
-    "htmlFile": "en/2272-d19df6e332b7503588d4.html"
+    "htmlFile": "en/2272-fc0261a7e6feacef8b41.html"
   },
   {
     "id": 2272,
@@ -18457,7 +18323,7 @@
     "title": "La aldea cautelosa",
     "description": "Habla con el guardia en Puerto Malaya y descubre cómo ganarte la confianza de los isleños.",
     "automatic": true,
-    "htmlFile": "es/2272-a00f299edcccf5537196.html"
+    "htmlFile": "es/2272-2fff9f52a10182e1a19f.html"
   },
   {
     "id": 2282,
@@ -18572,7 +18438,7 @@
     "title": "Buwaya Cave",
     "description": "Enter Buwaya’s cave and learn how to escape the chest in which the monster traps its victims.",
     "automatic": true,
-    "htmlFile": "en/2288-0adb1d8e543955233104.html"
+    "htmlFile": "en/2288-e05f0320c69bfebd5407.html"
   },
   {
     "id": 2288,
@@ -18581,7 +18447,7 @@
     "title": "Cueva de Buwaya",
     "description": "Entra en la cueva de Buwaya y descubre cómo escapar del cofre donde el monstruo encierra a sus víctimas.",
     "automatic": true,
-    "htmlFile": "es/2288-59ccd4bd6b5cee0baf33.html"
+    "htmlFile": "es/2288-04bedd95075935c26238.html"
   },
   {
     "id": 2289,
@@ -18730,36 +18596,36 @@
     "locale": "en",
     "sourceRevision": 28018,
     "title": "A Fairy’s Worries",
-    "description": "1 Refined Bradium 1 Rune of Darkness 1 Bloody Rune",
+    "description": "Speak to Wuhari in Eclage, visit his brother Wuhuru in prison and recover the missing research.",
     "automatic": true,
-    "htmlFile": "en/2300-ed0ec065da8b0b556e9a.html"
+    "htmlFile": "en/2300-d56e99a203633e060f6e.html"
   },
   {
     "id": 2300,
     "locale": "es",
     "sourceRevision": 28018,
     "title": "Las preocupaciones de un hada",
-    "description": "1 Bradium refinado 1 Runa de la Oscuridad 1 Runa sangrienta",
+    "description": "Habla con Wuhari en Eclage, visita a su hermano Wuhuru en la prisión y recupera los resultados de la investigación.",
     "automatic": true,
-    "htmlFile": "es/2300-0d445ea5d19742d8b996.html"
+    "htmlFile": "es/2300-4f9b5be3051eb6dd8925.html"
   },
   {
     "id": 2301,
     "locale": "en",
     "sourceRevision": 28020,
-    "title": "Memories of Professor Fabre",
-    "description": "Begin with the NPC “Professor Worm” at ecl_tdun04 (26, 39). The quest requires base level 120.",
+    "title": "Getting back Professor Worm's memory",
+    "description": "Help Professor Worm recover his memories in Bifrost Tower. Find his diary frogs, gather Star Shape Mushrooms and hunt 15 blue Lichterns.",
     "automatic": true,
-    "htmlFile": "en/2301-a5180b41c91d7751227d.html"
+    "htmlFile": "en/2301-f4c0a270fe71a62c7c08.html"
   },
   {
     "id": 2301,
     "locale": "es",
     "sourceRevision": 28020,
-    "title": "Memorias del profesor Fabre",
-    "description": "Empieza con el personaje «Profesor Lombriz» en ecl_tdun04 (26, 39). Necesitas nivel base 120.",
+    "title": "Recuperación de la memoria del profesor Gusano",
+    "description": "Ayuda al profesor Gusano (Profesor Lombriz en la navegación) a recuperar su memoria en la Torre de Bifröst. Busca las ranas-diario, reúne setas y caza 15 Lichtern azules.",
     "automatic": true,
-    "htmlFile": "es/2301-251e6ff34b1333399eba.html"
+    "htmlFile": "es/2301-70c10712ce00a31e43db.html"
   },
   {
     "id": 2302,
@@ -19391,7 +19257,6 @@
     "sourceRevision": 27633,
     "title": "Taekwon Master Job Change",
     "description": "Advance from TaeKwon Boy to Taekwon Master. You need job level 40 to take the job change quest.",
-    "automatic": true,
     "htmlFile": "en/2340-cec29354808d1c3d7a57.html"
   },
   {
@@ -19400,7 +19265,6 @@
     "sourceRevision": 27633,
     "title": "Cambio de clase a Maestro de Taekwon",
     "description": "Completa el cambio de Taekwon a Maestro de Taekwon. Para aceptar la misión necesitas nivel de clase 40.",
-    "automatic": true,
     "htmlFile": "es/2340-41b1e432d40c1ff5c78b.html"
   },
   {
@@ -19426,7 +19290,7 @@
     "title": "Royal Guard Job Change",
     "description": "Advance from Paladin to Royal Guard. You need base level 99 and job level 70 to take the job change quest.",
     "automatic": true,
-    "htmlFile": "en/2342-e58b1b5959c4e7f0892f.html"
+    "htmlFile": "en/2342-7cc452f3017930293348.html"
   },
   {
     "id": 2342,
@@ -19435,7 +19299,7 @@
     "title": "Cambio de clase a Guardia Real",
     "description": "Completa el cambio de Paladín a Guardia Real. Para aceptar la misión necesitas nivel base 99 y nivel de clase 70.",
     "automatic": true,
-    "htmlFile": "es/2342-adee31e768bef0cab9f6.html"
+    "htmlFile": "es/2342-27fc8a27189a226f1a3e.html"
   },
   {
     "id": 2343,
@@ -23178,7 +23042,7 @@
     "title": "Adventures in Malangdo",
     "description": "Speak to Rican on Malangdo to begin a quest that can be repeated after 23 hours.",
     "automatic": true,
-    "htmlFile": "en/7864-c380104e6d963e219b58.html"
+    "htmlFile": "en/7864-7e00da0bf35e464d2f94.html"
   },
   {
     "id": 7864,
@@ -23187,7 +23051,7 @@
     "title": "Aventuras en Malangdo",
     "description": "Habla con Rican en Malangdo para empezar una misión que se puede repetir cada 23 horas.",
     "automatic": true,
-    "htmlFile": "es/7864-e507664fc7d7e5e4f6b8.html"
+    "htmlFile": "es/7864-b6bad8dfc4943414d794.html"
   },
   {
     "id": 7890,
@@ -27166,18 +27030,16 @@
     "locale": "en",
     "sourceRevision": 50301,
     "title": "Talents",
-    "description": "Your character gains talents upon reaching Class 4.",
-    "automatic": true,
-    "htmlFile": "en/10275-c4759a4fa3700d0bce49.html"
+    "description": "Fourth-job characters gain talent points from Base Level 201. Learn how each talent affects damage, healing and resistance and how to spend or reset your points.",
+    "htmlFile": "en/10275-2c4165da478a98fc1b7c.html"
   },
   {
     "id": 10275,
     "locale": "es",
     "sourceRevision": 50301,
     "title": "Talentos",
-    "description": "Tu personaje obtiene talentos al alcanzar la clase 4.",
-    "automatic": true,
-    "htmlFile": "es/10275-1c72502de9dbc52a8662.html"
+    "description": "A partir del nivel base 201, las cuartas clases reciben puntos de talento. Consulta cómo influyen en el daño, la curación y la resistencia y cómo asignarlos o reiniciarlos.",
+    "htmlFile": "es/10275-257691ae48c84f1a90ab.html"
   },
   {
     "id": 10277,
@@ -27816,54 +27678,48 @@
     "locale": "en",
     "sourceRevision": 46017,
     "title": "Charging Pierce",
-    "description": "By using Performing Skills, it accumulates 1 point of power. When accumulating 10 points, the next damage of the perforating skill will be amplified.",
-    "automatic": true,
-    "htmlFile": "en/10413-e3977228eb6afd5cbaea.html"
+    "description": "Using a piercing skill grants 1 Charge stack. Once you have 10 stacks, the next piercing skill deals increased damage.",
+    "htmlFile": "en/10413-57eb0671f98a0e90cc9e.html"
   },
   {
     "id": 10413,
     "locale": "es",
     "sourceRevision": 46017,
     "title": "Acumular Poder",
-    "description": "Al usar Habilidades perfurantes, acumula 1 punto de poder. Cuando se acumulan 10 puntos, el siguiente daño de la habilidad perforante se amplificará.",
-    "automatic": true,
-    "htmlFile": "es/10413-b73bfe8fc5283e11fcf3.html"
+    "description": "Usar una habilidad perforante otorga 1 punto de Poder. Al reunir 10 puntos, la siguiente habilidad perforante inflige más daño.",
+    "htmlFile": "es/10413-66d8c802ef1ec3eb9c21.html"
   },
   {
     "id": 10414,
     "locale": "en",
     "sourceRevision": 51460,
     "title": "Madness Crusher",
-    "description": "The dragon's choler. It smashes a target, causing physical damage to the distance in opponents around it. ATK = [Base damage + (7 x POW) + (Peso x Nível)] x (Base Level ÷ 100)}%",
-    "automatic": true,
-    "htmlFile": "en/10414-8c97abe8b314fa5c4b59.html"
+    "description": "Deals ranged physical damage to the target and nearby enemies. The damage depends in part on the weight and level of the equipped weapon.",
+    "htmlFile": "en/10414-84a554ba068a9a06c37e.html"
   },
   {
     "id": 10414,
     "locale": "es",
     "sourceRevision": 51460,
     "title": "Cólera Aplastante",
-    "description": "Despertar la colera del dragón. Esmaga un objetivo, causando daño físico a distancia en los oponentes alrededor de él.",
-    "automatic": true,
-    "htmlFile": "es/10414-9e3cb922bb1d8b0c9a39.html"
+    "description": "Inflige daño físico a distancia al objetivo y a los enemigos cercanos. El peso y el nivel del arma equipada influyen en el daño.",
+    "htmlFile": "es/10414-d529ec132bd664106b18.html"
   },
   {
     "id": 10415,
     "locale": "en",
     "sourceRevision": 50819,
     "title": "Dragonic Aura",
-    "description": "Concentrate the power of the dragon on a single target. Deals ranged physical damage to the enemy. Inflates a damage bonus on racist opponents Demi-Human and Angel.",
-    "automatic": true,
-    "htmlFile": "en/10415-55561880e734d91d3890.html"
+    "description": "Deals ranged physical damage to one target, with a bonus against Demi-Human and Angel monsters. After attacking, you gain Dragonic Aura for 300 seconds.",
+    "htmlFile": "en/10415-25e631fcb225d229bca2.html"
   },
   {
     "id": 10415,
     "locale": "es",
     "sourceRevision": 50819,
     "title": "Aura de Dragón",
-    "description": "Concentra el poder del dragón en un único objetivo. Inflige daño físico a distancia al enemigo. Influye una bonificación de daño en los oponentes de las razas Humano y Ángel.",
-    "automatic": true,
-    "htmlFile": "es/10415-ab9f91494d30f0a403de.html"
+    "description": "Inflige daño físico a distancia a un objetivo y causa más daño a monstruos de las razas Humano y Ángel. Tras el ataque, obtienes Aura de Dragón durante 300 segundos.",
+    "htmlFile": "es/10415-5a1190c0240620c9a8a9.html"
   },
   {
     "id": 10416,
@@ -27886,54 +27742,48 @@
     "locale": "en",
     "sourceRevision": 46042,
     "title": "Attack Stance",
-    "description": "Enter in a warning state. Increases the P.ATK and S.MATK. Reduce your DEF by equipment. In this state, it is possible to use: It can be disabled when used again.",
-    "automatic": true,
-    "htmlFile": "en/10417-30e8ea4a8b15bb9ca338.html"
+    "description": "Increases P.ATK and S.MATK while reducing equipment DEF. Enables Overslash and Shield Shooting.",
+    "htmlFile": "en/10417-ca72e01bf007b7a4790e.html"
   },
   {
     "id": 10417,
     "locale": "es",
     "sourceRevision": 46042,
     "title": "Posición de Ataque",
-    "description": "Entrar en un estado de alerta. Aumenta el P.ATQ y S.ATQM. Reduce su DEF por el equipo. En este estado, se puede utilizar: Puede desactivarse al usar de nuevo.",
-    "automatic": true,
-    "htmlFile": "es/10417-f380bade1f5948eccdeb.html"
+    "description": "Aumenta P.ATQ y S.ATQM a cambio de reducir la DEF que te otorga el equipo. Te permite usar Golpe del Destino y Lanzamiento de Escudo.",
+    "htmlFile": "es/10417-1628334954021b74e0a3.html"
   },
   {
     "id": 10418,
     "locale": "en",
     "sourceRevision": 49699,
     "title": "Guard Stance",
-    "description": "Enter a protection state. Increases your DEF by equipment. Reduce the ATK by equipment. In this state, it is possible to use: It can be disabled when used again.",
-    "automatic": true,
-    "htmlFile": "en/10418-858d470e8698c9f434b1.html"
+    "description": "Increases equipment DEF and reduces equipment ATK. Requires a shield. Changing shields ends the stance.",
+    "htmlFile": "en/10418-a2c8cbf63e6b6a7ed194.html"
   },
   {
     "id": 10418,
     "locale": "es",
     "sourceRevision": 49699,
     "title": "Postura de Defensa",
-    "description": "Entrar en un estado de protección. Aumentar su DEF por el equipo. Reducir el ATQ por el equipo. En este estado, se puede utilizar: Puede desactivarse al usar de nuevo.",
-    "automatic": true,
-    "htmlFile": "es/10418-e2ec4c297d9185584be5.html"
+    "description": "Aumenta la DEF que te otorga el equipo y reduce su ATQ. Requiere un escudo. Cambiar de escudo cancela la postura.",
+    "htmlFile": "es/10418-6ff5931f2e971517e1d8.html"
   },
   {
     "id": 10419,
     "locale": "en",
     "sourceRevision": 51753,
     "title": "Overslash",
-    "description": "The strike 3 The target and the opponents around. Deals melee physical damage. The strikes increase according to the number of enemies in the area.",
-    "automatic": true,
-    "htmlFile": "en/10419-1bce719f20ae2ba39064.html"
+    "description": "Strikes enemies in a 7x7-cell area. The attack hits 3, 5 or 7 times depending on the number of visible enemies. Requires Attack Stance.",
+    "htmlFile": "en/10419-fc3fb605ce1bfa38ea79.html"
   },
   {
     "id": 10419,
     "locale": "es",
     "sourceRevision": 51753,
     "title": "Golpe del Destino",
-    "description": "Golpe 3 veces al objetivo y los oponentes alrededor. Inflige daño físico cuerpo a cuerpo. Los golpes aumentan según el número de enemigos en la zona.",
-    "automatic": true,
-    "htmlFile": "es/10419-e5a94657910b4b4a0e31.html"
+    "description": "Golpea a los enemigos en un área de 7x7 celdas. El ataque asesta 3, 5 o 7 golpes según el número de enemigos visibles. Requiere Posición de Ataque.",
+    "htmlFile": "es/10419-a1ab5795499ebbcefef2.html"
   },
   {
     "id": 10420,
@@ -28820,9 +28670,9 @@
     "locale": "en",
     "sourceRevision": 52013,
     "title": "Arbitrium",
-    "description": "He releases the light of free will, which will explode in a dark sound. Light causes magical property damage Holy with a single target. This attack has a chance to the silence.",
+    "description": "He releases the light of free will, which will explode in a dark sound. Light causes magical property damage Holy with a single target. This attack has a chance to Quiet.",
     "automatic": true,
-    "htmlFile": "en/10469-472242e5d9e88581953a.html"
+    "htmlFile": "en/10469-516c42d21cb167935dff.html"
   },
   {
     "id": 10469,
@@ -28831,7 +28681,7 @@
     "title": "Arbitrium",
     "description": "Libera la luz del libre arbitrio, que explotará en un sonido sombrío. La luz causa daño mágico de propiedad Sagrado en un único objetivo.",
     "automatic": true,
-    "htmlFile": "es/10469-2cc693de2d8a9b360598.html"
+    "htmlFile": "es/10469-cddbc238c6ab4e7134d5.html"
   },
   {
     "id": 10470,
@@ -29468,18 +29318,18 @@
     "locale": "en",
     "sourceRevision": 50652,
     "title": "Misfortune Rush",
-    "description": "It immediately reaches the opponent. Deals melee physical damage with a chance to inflict Bad Luck. ATK = {[(Base damage + (5 × POW)] × (Base Level ÷ 100}%",
+    "description": "It immediately reaches the opponent. Deals melee physical damage with a chance to inflict Unlucky. ATK = {[(Base damage + (5 × POW)] × (Base Level ÷ 100}%",
     "automatic": true,
-    "htmlFile": "en/10505-20a9b9d4881c29f6d307.html"
+    "htmlFile": "en/10505-40b9b0d02416e46e2b46.html"
   },
   {
     "id": 10505,
     "locale": "es",
     "sourceRevision": 50652,
     "title": "Salto del Infortunio",
-    "description": "Pulsar inmediatamente hasta el oponente. Inflige daño físico cuerpo a cuerpo y puede causar Mala suerte. ATQ = {[(Daño base + (5 × POD)] × (nivel base ÷ 100}%",
+    "description": "Pulsar inmediatamente hasta el oponente. Inflige daño físico cuerpo a cuerpo y puede causar Infortunio. ATQ = {[(Daño base + (5 × POD)] × (nivel base ÷ 100}%",
     "automatic": true,
-    "htmlFile": "es/10505-8ed9c405e83be6023beb.html"
+    "htmlFile": "es/10505-884043e90112876c77c6.html"
   },
   {
     "id": 10506,
@@ -29992,7 +29842,7 @@
     "title": "Create Wooden Warrior",
     "description": "A barbaric is ready for the battle. As long as it is invoked, it guarantees additional effects.",
     "automatic": true,
-    "htmlFile": "en/10534-b4c961a2e34667039a20.html"
+    "htmlFile": "en/10534-934930532b44834279f1.html"
   },
   {
     "id": 10534,
@@ -30001,7 +29851,7 @@
     "title": "Crear Guerrero de Madera",
     "description": "Despertar un barbaro cultivado listo para la batalla. Mientras se invoca, garantiza efectos adicionales.",
     "automatic": true,
-    "htmlFile": "es/10534-d315a71a9a4497a50479.html"
+    "htmlFile": "es/10534-46614b3f1feef7ee94bb.html"
   },
   {
     "id": 10535,
@@ -30010,7 +29860,7 @@
     "title": "Create Wooden Fairy",
     "description": "A cultivated Fada is ready for battle. As long as it is invoked, it guarantees additional effects.",
     "automatic": true,
-    "htmlFile": "en/10535-56515ecde6664b08af19.html"
+    "htmlFile": "en/10535-4aa73ef152214238dce8.html"
   },
   {
     "id": 10535,
@@ -30019,7 +29869,7 @@
     "title": "Crear Hada de Madera",
     "description": "Despertar una Fada cultivada listo para la batalla. Mientras se invoca, garantiza efectos adicionales.",
     "automatic": true,
-    "htmlFile": "es/10535-4a47e940a1144f983d33.html"
+    "htmlFile": "es/10535-968971b196c0e9553b06.html"
   },
   {
     "id": 10536,
@@ -30064,7 +29914,7 @@
     "title": "Create Hell Tree",
     "description": "A tree grown in hell is ready for battle.",
     "automatic": true,
-    "htmlFile": "en/10538-3c0c9a8d4a88128addd8.html"
+    "htmlFile": "en/10538-582fe43e611d73f9b79c.html"
   },
   {
     "id": 10538,
@@ -30073,7 +29923,7 @@
     "title": "Crear Árbol del Infierno",
     "description": "Despertar un árbol cultivado en el infierno listo para la batalla.",
     "automatic": true,
-    "htmlFile": "es/10538-fa8a29ac81235c1c0344.html"
+    "htmlFile": "es/10538-f794be705a2c38823f45.html"
   },
   {
     "id": 10539,
@@ -30242,9 +30092,9 @@
     "locale": "en",
     "sourceRevision": 46213,
     "title": "Loki Capriccio",
-    "description": "Start a melancholic presentation. Can only be used on maps for PvP or War of Emperium. Give you a chance to inflict Confusion and Bad Luck all the enemies around you.",
+    "description": "Start a melancholic presentation. Can only be used on maps for PvP or War of Emperium. Give you a chance to inflict Confusion and Unlucky all the enemies around you.",
     "automatic": true,
-    "htmlFile": "en/10548-b2c867b835fcc3bbb824.html"
+    "htmlFile": "en/10548-3f34e0c048fbe4f4831c.html"
   },
   {
     "id": 10548,
@@ -30253,7 +30103,7 @@
     "title": "Capricho de Loki",
     "description": "Comienza una presentación melancólica. Solo se puede usar en mapas de PvP o Guerra del Emperium.",
     "automatic": true,
-    "htmlFile": "es/10548-06e79e2acbab31ac5fa9.html"
+    "htmlFile": "es/10548-73e0e250e6d088d513f5.html"
   },
   {
     "id": 10549,
@@ -30314,9 +30164,9 @@
     "locale": "en",
     "sourceRevision": 46211,
     "title": "Nifflheim Requiem",
-    "description": "Start a funeral presentation. Can only be used on maps for PvP or War of Emperium. Give you a chance to inflict The sadness and Curse all the enemies around you.",
+    "description": "Start a funeral presentation. Can only be used on maps for PvP or War of Emperium. Give you a chance to inflict Gloom and Curse all the enemies around you.",
     "automatic": true,
-    "htmlFile": "en/10552-8a2e726930d12e628d95.html"
+    "htmlFile": "en/10552-f96df1ea325b39effc06.html"
   },
   {
     "id": 10552,
@@ -30325,7 +30175,7 @@
     "title": "Réquiem de Nifflheim",
     "description": "Comienza una presentación funeraria. Solo se puede usar en mapas de PvP o Guerra del Emperium.",
     "automatic": true,
-    "htmlFile": "es/10552-08c888246ae2c3a2e2f8.html"
+    "htmlFile": "es/10552-c1145697df7db0f62807.html"
   },
   {
     "id": 10553,
@@ -30422,18 +30272,18 @@
     "locale": "en",
     "sourceRevision": 52035,
     "title": "Diamond Storm",
-    "description": "It forms a diamond storm on the ground. Deals magic damage of the element Water The area is 9x9 cells. Opponents will have the chance to suffer. Colded.",
+    "description": "It forms a diamond storm on the ground. Deals magic damage of the element Water The area is 9x9 cells. Opponents will have the chance to suffer. Rapid Cooling.",
     "automatic": true,
-    "htmlFile": "en/10558-45040fe0fdb0c6ea5029.html"
+    "htmlFile": "en/10558-413071c576a08cb4315b.html"
   },
   {
     "id": 10558,
     "locale": "es",
     "sourceRevision": 52035,
     "title": "Tormenta de Diamantes",
-    "description": "Formó una tormenta de diamantes en el suelo. Inflige daño mágico de elemento Agua en la zona de 9x9 células. Los oponentes tendrán la oportunidad de sufrir refrigeración.",
+    "description": "Formó una tormenta de diamantes en el suelo. Inflige daño mágico de elemento Agua en la zona de 9x9 células. Los oponentes tendrán la oportunidad de sufrir Congelación súbita.",
     "automatic": true,
-    "htmlFile": "es/10558-9ef4cb109798665dda27.html"
+    "htmlFile": "es/10558-8d6e17f0517b69a1e931.html"
   },
   {
     "id": 10559,
@@ -30442,7 +30292,7 @@
     "title": "Lightning Land",
     "description": "Create a 3 seconds electric field on the ground. Every 0.3 seconds, it displays a rays that causes magical property damage. Wind.",
     "automatic": true,
-    "htmlFile": "en/10559-1bd42b77f45220a6073c.html"
+    "htmlFile": "en/10559-fe63a050c60c570b7243.html"
   },
   {
     "id": 10559,
@@ -30451,7 +30301,7 @@
     "title": "Tierra de Relámpagos",
     "description": "Crea un campo eléctrico de 3 segundos en el suelo. Cada 0,3 segundos, se disparan un rayo que causa daño mágico a la propiedad. Viento.",
     "automatic": true,
-    "htmlFile": "es/10559-d5d6f9936ecd37b1381d.html"
+    "htmlFile": "es/10559-77f987d2fc84f078b9d0.html"
   },
   {
     "id": 10560,
@@ -30460,7 +30310,7 @@
     "title": "Venom Swamp",
     "description": "Creates a toxic swamp on the ground for 3 seconds. Every 0.3 seconds, a burst of poisonous gas deals magic damage of the element Poison.",
     "automatic": true,
-    "htmlFile": "en/10560-9558028211a531b68c85.html"
+    "htmlFile": "en/10560-45594c65bc9033f32149.html"
   },
   {
     "id": 10560,
@@ -30478,7 +30328,7 @@
     "title": "Conflagration",
     "description": "Create a conflaged zone of 3 seconds on the ground. Every 0.3 seconds, a flame explodes and causes magical property damage. Fire.",
     "automatic": true,
-    "htmlFile": "en/10561-b6803681906eb683db9d.html"
+    "htmlFile": "en/10561-dd18117bfa125ae3a0bf.html"
   },
   {
     "id": 10561,
@@ -30487,25 +30337,25 @@
     "title": "Conflagración",
     "description": "Crea una zona conflagrada de 3 segundos en el suelo. Cada 0,3 segundos, una llama explota y causa daño mágico a la propiedad Fuego.",
     "automatic": true,
-    "htmlFile": "es/10561-6e542abeb26d1aca0101.html"
+    "htmlFile": "es/10561-9c71569353a5f4672424.html"
   },
   {
     "id": 10562,
     "locale": "en",
     "sourceRevision": 52036,
     "title": "Terra Drive",
-    "description": "Moving the concrete above the earth. Deals magic damage of the element Earth The area is 9x9 cells. Opponents will have the chance to suffer. Concrete.",
+    "description": "Moving the concrete above the earth. Deals magic damage of the element Earth The area is 9x9 cells. Opponents will have the chance to suffer. Crystallization.",
     "automatic": true,
-    "htmlFile": "en/10562-81b22569b8fea715b566.html"
+    "htmlFile": "en/10562-edf631df00e00388c070.html"
   },
   {
     "id": 10562,
     "locale": "es",
     "sourceRevision": 52036,
     "title": "Impulso de Tierra",
-    "description": "Movimiento del concreto por encima de la tierra. Inflige daño mágico de elemento Tierra en la zona de 9x9 células. Los oponentes tendrán la oportunidad de sufrir Concretación.",
+    "description": "Movimiento del concreto por encima de la tierra. Inflige daño mágico de elemento Tierra en la zona de 9x9 células. Los oponentes tendrán la oportunidad de sufrir Cristalización.",
     "automatic": true,
-    "htmlFile": "es/10562-fd6b431c880dc2e19198.html"
+    "htmlFile": "es/10562-d1d25fe4c93482bd61ee.html"
   },
   {
     "id": 10563,

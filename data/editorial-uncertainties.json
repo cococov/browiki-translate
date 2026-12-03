@@ -118,6 +118,72 @@
     }
   },
   {
+    "page": 629,
+    "revision": 46841,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:68": "The original SP header gives 10 + 2 × level, contrary to the per-level rows of the same Portuguese revision. The LATAM SkillInfoList SP field for every level of skill 68 agrees with the table: 10 + 4 × level (14–30 SP). The localized header uses that progression."
+    }
+  },
+  {
+    "page": 642,
+    "revision": 39653,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:1014": "bROWiki gives 100% HP as the cost. The PT PR_REDEMPTIO tooltip says all HP, while the English and Spanish LATAM descriptions state the caster is left at 1 HP. All agree on 800 SP and revival with 50% HP."
+    }
+  },
+  {
+    "page": 653,
+    "revision": 46863,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:2042": "The original SP header gives 130 + 15 × level, contrary to the per-level rows of the same Portuguese revision. The LATAM SkillInfoList SP field for every level of skill 2042 agrees with the table: 180 + 20 × level (200, 220, 240 SP). The localized header uses that progression."
+    }
+  },
+  {
+    "page": 659,
+    "revision": 51981,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:2053": "The original SP header gives 120 + 30 × level, contrary to the per-level rows of the same Portuguese revision. The LATAM SkillInfoList SP field for every level of skill 2053 agrees with the table: 30 + 5 × level (35–55 SP). The localized header uses that progression."
+    }
+  },
+  {
+    "page": 666,
+    "revision": 46876,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:2046": "The original SP header gives 33 + 3 × level, contrary to the per-level rows of the same Portuguese revision. The LATAM SkillInfoList SP field for every level of skill 2046 agrees with the table: 32 + 3 × level (35–62 SP). The localized header uses that progression."
+    }
+  },
+  {
+    "page": 668,
+    "revision": 46878,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:2050": "The original SP header gives constant 70 SP, contrary to the per-level rows of the same Portuguese revision. The LATAM SkillInfoList SP field for every level of skill 2050 agrees with the table: 200 + 40 × level (240, 280, 320, 360 SP). The localized header uses that progression."
+    }
+  },
+  {
     "page": 730,
     "revision": 47204,
     "locales": [
@@ -130,6 +196,50 @@
     "provisionalTerms": [
       "skill:unspecified"
     ]
+  },
+  {
+    "page": 731,
+    "revision": 47199,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "ui:MSI_STAR_ANGEL": "The source gives the reset message with restaurados. LATAM msgstringtable_ml.csv MSI_STAR_ANGEL supplies the literal English and Spanish messages. TK_HPTIME / TK_SPTIME: skill 423 distinguishes the Spanish skill Feliz Descanso from its status Descanso feliz."
+    }
+  },
+  {
+    "page": 732,
+    "revision": 47200,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "ui:MSI_STAR_ANGEL": "The angel name and reset message follow LATAM msgstringtable_ml.csv MSI_STAR_ANGEL. Skill 423 identifies the Happy Break status (Descanso feliz)."
+    }
+  },
+  {
+    "page": 735,
+    "revision": 50282,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:444": "bROWiki says the caster dies when attacking at 20% HP. The English and Spanish SG_FUSION descriptions specify less than 20% of maximum HP. Both damage costs apply to the caster."
+    }
+  },
+  {
+    "page": 761,
+    "revision": 50559,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:468": "bROWiki and the Portuguese SL_STUN description identify Medium targets for Stun and bROWiki allows damage on all sizes. The English and Spanish tooltips say only Medium monsters take damage. Both readings are shown."
+    }
   },
   {
     "page": 856,
@@ -231,6 +341,28 @@
     }
   },
   {
+    "page": 958,
+    "revision": 49911,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:8029": "The level 5 row of bROWiki prints 1.20%. All three MH_SILVERVEIN_RUSH tooltips list 1.250%, between 1,000% and 1,500% in the next rows. The localized table uses 1,250%."
+    }
+  },
+  {
+    "page": 960,
+    "revision": 49917,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:8018": "The IDs 2158–2160 are the summoned creatures. The INSECT types for each skill level in MH_SUMMON_LEGION confirm Hornet, Giant Hornet (GIANT_HONET) and Luciola Vespa. The localized labels retain the number of summons and their variant IDs."
+    }
+  },
+  {
     "page": 964,
     "revision": 33233,
     "locales": [
@@ -239,6 +371,17 @@
     ],
     "notes": {
       "skill:2534": "Revision 33233, To El Dicastes. The skill table gives 2 seconds of fixed casting; the Portuguese LATAM client description specifies 3 seconds. The server value is unconfirmed. The translated table retains the bROWiki value."
+    }
+  },
+  {
+    "page": 966,
+    "revision": 40632,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "item:7776": "The LATAM English and Spanish item descriptions call the NPC Saint Gravity, and the Portuguese item description names Mister Peso. All three point to prontera 134,125; bROWiki gives itemmall 35,75. The edition preserves the separate source and client locations."
     }
   },
   {
@@ -256,6 +399,20 @@
     ]
   },
   {
+    "page": 2151,
+    "revision": 43987,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "dialogue:forms": "The codes contain three Portuguese form titles. The client journal does not show the three exact strings needed for this input in EN or ES; the guide identifies the source language and asks the player to copy the given title."
+    },
+    "provisionalTerms": [
+      "dialogue:forms"
+    ]
+  },
+  {
     "page": 2156,
     "revision": 39015,
     "locales": [
@@ -267,6 +424,20 @@
     },
     "provisionalTerms": [
       "item:19979"
+    ]
+  },
+  {
+    "page": 2166,
+    "revision": 40487,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "monster:1592": "The LATAM monster record has no display name. The guide retains the PT name Brutamontes with a descriptive gloss for the two waves."
+    },
+    "provisionalTerms": [
+      "monster:1592"
     ]
   },
   {
@@ -300,6 +471,20 @@
     ]
   },
   {
+    "page": 2197,
+    "revision": 40864,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "dialogue:dryer-password": "The original requires the literal Teoria das Ondas Tricentrífugas. The Latin American quest journal confirms Dorian and the machine but does not supply a locale-specific password. The guide identifies this as bROWiki’s spelling."
+    },
+    "provisionalTerms": [
+      "dialogue:dryer-password"
+    ]
+  },
+  {
     "page": 2231,
     "revision": 40127,
     "locales": [
@@ -328,6 +513,40 @@
       "monster:2193",
       "monster:2194"
     ]
+  },
+  {
+    "page": 2288,
+    "revision": 40635,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "monster:2329": "The original links this instance monster to 2329. No label appears for the ID in the LATAM monster export. The link retains the original name or its spelling alongside a descriptive translation.",
+      "monster:2330": "The original links this instance monster to 2330. No label appears for the ID in the LATAM monster export. The link retains the original name or its spelling alongside a descriptive translation.",
+      "monster:2331": "The original links this instance monster to 2331. No label appears for the ID in the LATAM monster export. The link retains the original name or its spelling alongside a descriptive translation.",
+      "monster:2332": "The original links this instance monster to 2332. No label appears for the ID in the LATAM monster export. The link retains the original name or its spelling alongside a descriptive translation.",
+      "monster:2333": "The original links this instance monster to 2333. No label appears for the ID in the LATAM monster export. The link retains the original name or its spelling alongside a descriptive translation."
+    },
+    "provisionalTerms": [
+      "monster:2329",
+      "monster:2330",
+      "monster:2331",
+      "monster:2332",
+      "monster:2333"
+    ]
+  },
+  {
+    "page": 2300,
+    "revision": 28018,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "item:617": "The table identifies the Old Purple Box as item 617. The same label in the reward step links to nonexistent 0000 in the Portuguese source. The localized link uses the reward-table ID."
+    },
+    "provisionalTerms": []
   },
   {
     "page": 2339,
@@ -554,6 +773,28 @@
     ],
     "notes": {
       "skill:5205": "O artigo relaciona a recuperação às espadas consumidas, mas SkillDescript do cliente LATAM, em PT, ES e EN, relaciona-a aos inimigos atingidos. Sem acerto, nenhuma espada volta."
+    }
+  },
+  {
+    "page": 10415,
+    "revision": 50819,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:5210": "LATAM SkillDescript in PT, ES and EN gives 3,650% ATK per level or 3,800% per level against Demi-Human and Angel enemies. Its damage buff lists three skills. The annotated bROWiki table and fourth skill reflect the source revision."
+    }
+  },
+  {
+    "page": 10419,
+    "revision": 51753,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:5266": "The source formula uses a flat ×10 mastery multiplier. All three LATAM tooltips give ×10 at level 1 through ×100 at level 10. The localized formula includes the Overslash level."
     }
   },
   {

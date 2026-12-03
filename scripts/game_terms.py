@@ -24,6 +24,7 @@ def spaced(original, label):
 class Glossary:
     def __init__(self, directory=DATA):
         self.entities = json.loads((directory / "game-terms.json").read_text())["entities"]
+        self.status_redirects = {r["redirectPage"]: key for key, r in self.entities.items() if "redirectPage" in r}
         self.by_page = {r["page"]: key for key, r in self.entities.items() if "page" in r}
         metadata = tomllib.loads((directory / "catalog-language.toml").read_text())
         published = json.loads((directory / "translations.json").read_text())
@@ -35,6 +36,8 @@ class Glossary:
             if "title" in row and titles.get(int(key)) == row["source"]
             and all(revisions.get((int(key), lang)) == row["revision"] for lang in ("en", "es"))
         }
+        self.status_headings = {(r["section"][0], norm(r["names"]["pt"][0])): r for r in self.entities.values()
+                                if "redirectPage" in r}
         self.navigation = defaultdict(list)
         for k, r in self.entities.items():
             if k.startswith("npc:") and "at" in r:
@@ -48,6 +51,8 @@ class Glossary:
         return row.get("display", {}).get(locale) or next(iter(row.get("names", {}).get(locale, [])), None)
 
     def on_page(self, page, source, locale):
+        if row := self.status_headings.get((page, norm(source))):
+            return spaced(source, row["names"][locale][0])
         if pair := self.fragments.get(page, {}).get(norm(source)):
             return spaced(source, pair[locale == "es"])
         if (entry := self.article_titles.get(page)) and norm(source) == entry[0]:
@@ -72,7 +77,7 @@ class Glossary:
             page_id = int(page[1])
             if (entry := self.article_titles.get(page_id)) and norm(source) == entry[0]:
                 return spaced(source, entry[1][locale == "es"])
-            entity = self.by_page.get(page_id)
+            entity = self.by_page.get(page_id) or self.status_redirects.get(page_id)
         elif url.hostname in {"www.divine-pride.net", "divine-pride.net"} and (db := DB_PATH.fullmatch(url.path)):
             entity = f"{db[1]}:{db[2]}"
         else:

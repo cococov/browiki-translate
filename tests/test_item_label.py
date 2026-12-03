@@ -5,7 +5,7 @@ from types import SimpleNamespace
 from xml.etree.ElementTree import fromstring
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
-from item_label import localized_item_label
+from item_label import item_count_separator, localized_item_label
 
 
 class ItemLabelTest(unittest.TestCase):
@@ -55,6 +55,22 @@ class ItemLabelTest(unittest.TestCase):
         self.assertEqual(self.label(19118, "Super Óculos Poring (1)", "Las gafas", "es",
                                     {"pt": "Super Óculos Poring"}), "Gafas de sol Poring (1)")
         self.assertIsNone(self.label(6417, "Fruta dos Gatos (1)", "1", "en", {"pt": "Fruta dos Gatos"}))
+
+    def test_recipe_count_applies_to_a_nested_item_name(self):
+        try:
+            from lxml import html
+        except ImportError:
+            self.skipTest("Recipe DOM requires lxml")
+        row = html.fromstring(
+            '<tr><td>5 <span><a href="http://www.divine-pride.net/database/item/7455/">'
+            '<i>Molho Picante</i></a></span></td><td><a href="http://www.divine-pride.net/'
+            'database/item/7455/">Molho Picante</a></td></tr>'
+        )
+        anchor, standalone = list(row.iter("a"))
+        for node in (anchor, anchor[0]):
+            self.assertEqual(item_count_separator(620, node, "Molho Picante"), "× ")
+        self.assertEqual(item_count_separator(620, anchor[0], "Molho"), "")
+        self.assertEqual(item_count_separator(620, standalone, "Molho Picante"), "")
 
     def test_quantity_and_id_alone_do_not_identify_the_label(self):
         self.assertIsNone(self.label(6417, "2 MiauMiau", "2 MiauMiau", "es", {"pt": "Fruta dos Gatos"}))

@@ -261,6 +261,28 @@ def build(manifest, navigation, originals, item_dir):
         entities["clan:" + key] = {"names": named(dialogue["names"], "client-dialogue"),
                                   "sourcePage": page, "dialogueFile": dialogue["path"]}
 
+    for redirect, config in decisions["statusEffects"].items():
+        entry = catalog[int(redirect)]
+        names = config["names"]
+        source_key = "client-items" if config["kind"] == "item" else "client-skill-description"
+        if not entry.get("redirect") or entry.get("fragment") != names["pt"]:
+            raise ValueError(f"Status effect redirect changed on {redirect}")
+        record = {"names": named(names, source_key), "section": [entry["target"], entry["fragment"]],
+                  "redirectPage": int(redirect), "tooltipEntity": f"{config['kind']}:{config['id']}"}
+        witnesses = [(config["kind"], config["id"], names)]
+        if variant := config.get("skillVariant"):
+            witnesses.append(("skill", variant["id"], variant["names"]))
+            record["variantSkill"] = variant["id"]
+            record["clientAliases"] = {lang: [value] for lang, value in variant["names"].items()
+                                       if value != names[lang]}
+        for kind, number, labels in witnesses:
+            for locale, label in labels.items():
+                description = (item_tables[locale][number]["description"] if kind == "item"
+                               else " ".join(client[kind, number]["descriptions"][locale]))
+                if not re.search(r"(?<!\w)" + re.escape(label) + r"(?!\w)", COLOR.sub("", description), re.I):
+                    raise ValueError(f"Missing status effect {label} in {locale}/{kind}:{number}")
+        entities["status:wiki-" + redirect] = record
+
     ui_source = decisions["sources"]["client-interface"]
     ui_source["sha256"] = navigation["hashes"][ui_source["file"]]
     for key, config in decisions["interface"].items():

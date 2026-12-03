@@ -75,6 +75,11 @@
       "version": "navigation",
       "file": "System/spanish/OngoingQuestInfoList_True.lub",
       "location": "Spanish quest journal, identified by quest ID and field."
+    },
+    "client-skill-description": {
+      "status": "verified",
+      "version": "client",
+      "location": "LATAM SkillDescript, status effect named in the description of the specified skill ID."
     }
   },
   "maps": {
@@ -2111,6 +2116,248 @@
       ],
       "pt": "Jovem Desconfiado",
       "esNavigation": "Administrador de la Nube Forestal"
+    },
+    "14357": {
+      "at": [
+        "ecl_in02",
+        98,
+        32
+      ],
+      "pt": "Guarda de Eclage",
+      "esNavigation": "Wuhari"
+    },
+    "14359": {
+      "at": [
+        "eclage",
+        282,
+        255
+      ],
+      "pt": "Wuhari",
+      "esNavigation": "Wuhuru",
+      "esActor": "Wuhari",
+      "quest": 14118,
+      "field": "Title"
+    },
+    "14360": {
+      "at": [
+        "ecl_in02",
+        149,
+        117
+      ],
+      "pt": "Wuhuru",
+      "esNavigation": "Masione",
+      "esActor": "Wuhuru",
+      "quest": 14123,
+      "field": "Title"
+    },
+    "14361": {
+      "at": [
+        "eclage",
+        200,
+        272
+      ],
+      "pt": "Masione",
+      "esNavigation": "Goatie",
+      "esActor": "Masione",
+      "quest": 14126,
+      "field": "Description"
+    },
+    "14362": {
+      "at": [
+        "eclage",
+        163,
+        228
+      ],
+      "pt": "Goatie",
+      "esNavigation": "Svery",
+      "esActor": "Goatie",
+      "quest": 14126,
+      "field": "Summary"
+    },
+    "14363": {
+      "at": [
+        "eclage",
+        170,
+        195
+      ],
+      "pt": "Svery",
+      "esNavigation": "Pompe",
+      "esActor": "Svery",
+      "quest": 14128,
+      "field": "Description"
+    },
+    "14364": {
+      "at": [
+        "eclage",
+        126,
+        151
+      ],
+      "pt": "Pompe",
+      "esNavigation": "Giranni",
+      "esActor": "Pompe",
+      "quest": 14135,
+      "field": "Title"
+    },
+    "14365": {
+      "at": [
+        "ecl_fild01",
+        70,
+        285
+      ],
+      "pt": "Giranni",
+      "esNavigation": "Un cadáver de Laphine",
+      "esActor": "Giranni",
+      "quest": 14138,
+      "field": "Summary"
+    },
+    "14366": {
+      "at": [
+        "ecl_fild01",
+        269,
+        165
+      ],
+      "pt": "Um cadáver de Laphine",
+      "esNavigation": "Dandy"
+    }
+  },
+  "statusEffects": {
+    "10797": {
+      "kind": "item",
+      "id": 100516,
+      "names": {
+        "pt": "Escuridão",
+        "en": "Deep Darkness",
+        "es": "Oscuridad Profunda"
+      },
+      "skillVariant": {
+        "id": 5204,
+        "names": {
+          "pt": "Escuridão",
+          "en": "Darkness",
+          "es": "Oscuridad"
+        }
+      }
+    },
+    "10798": {
+      "kind": "skill",
+      "id": 5369,
+      "names": {
+        "pt": "Esfriamento",
+        "en": "Rapid Cooling",
+        "es": "Congelación súbita"
+      }
+    },
+    "10799": {
+      "kind": "item",
+      "id": 100519,
+      "names": {
+        "pt": "Ardência",
+        "en": "Blaze",
+        "es": "Incendio"
+      },
+      "skillVariant": {
+        "id": 5372,
+        "names": {
+          "pt": "Ardência",
+          "en": "Fire",
+          "es": "Incendio"
+        }
+      }
+    },
+    "10800": {
+      "kind": "item",
+      "id": 100520,
+      "names": {
+        "pt": "Azar",
+        "en": "Unlucky",
+        "es": "Infortunio"
+      },
+      "skillVariant": {
+        "id": 5315,
+        "names": {
+          "pt": "Azar",
+          "en": "Misfortune",
+          "es": "Infortunio"
+        }
+      }
+    },
+    "10801": {
+      "kind": "skill",
+      "id": 5373,
+      "names": {
+        "pt": "Concretação",
+        "en": "Crystallization",
+        "es": "Cristalización"
+      }
+    },
+    "10802": {
+      "kind": "skill",
+      "id": 5370,
+      "names": {
+        "pt": "Eletrificação",
+        "en": "Torrent",
+        "es": "Corriente intensa"
+      }
+    },
+    "10803": {
+      "kind": "item",
+      "id": 100521,
+      "names": {
+        "pt": "Intoxicação",
+        "en": "Severe Poison",
+        "es": "Intoxicación"
+      },
+      "skillVariant": {
+        "id": 5371,
+        "names": {
+          "pt": "Intoxicação",
+          "en": "Severe Poison",
+          "es": "Veneno intenso"
+        }
+      }
+    },
+    "10804": {
+      "kind": "item",
+      "id": 100518,
+      "names": {
+        "pt": "Letargia",
+        "en": "Lethargy",
+        "es": "Letargo"
+      }
+    },
+    "10805": {
+      "kind": "item",
+      "id": 100517,
+      "names": {
+        "pt": "Quietude",
+        "en": "Quiet",
+        "es": "Quietud"
+      },
+      "skillVariant": {
+        "id": 5273,
+        "names": {
+          "pt": "Quietude",
+          "en": "Silence",
+          "es": "Silencio"
+        }
+      }
+    },
+    "10806": {
+      "kind": "item",
+      "id": 100522,
+      "names": {
+        "pt": "Tristeza",
+        "en": "Gloom",
+        "es": "Melancolía"
+      },
+      "skillVariant": {
+        "id": 5363,
+        "names": {
+          "pt": "Tristeza",
+          "en": "Depression",
+          "es": "Melancolía"
+        }
+      }
     }
   }
 }
