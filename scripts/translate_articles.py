@@ -101,10 +101,13 @@ def localize_links(document, mark_infoboxes=False, preserve_presentation=False):
 
 NOVICE_REWARD_PAGES = {2324, 2325, *range(4875, 4882)}
 FORGING_REVISIONS = {539: 46755, 541: 46757, 542: 46758, 543: 46756, 544: 46759, 545: 46754, 546: 46760}
-REVIEWED_DESTINATION_PAGES = FORGING_REVISIONS.keys() | {119, 123, 124, 1998, 2127, 2133, 2247, 2293, 2300, 2326, 3021, 4874, 6358, 7549, 9902, 10102, 10506, 10512, 10517} | NOVICE_REWARD_PAGES
+REVIEWED_DESTINATION_PAGES = FORGING_REVISIONS.keys() | {119, 123, 124, 1998, 2127, 2133, 2247, 2293, 2300, 2326, 3021, 4874, 6358, 7549, 9902, 10102, 10506, 10512, 10517, 11898} | NOVICE_REWARD_PAGES
 
 
 def reviewed_article_href(page, label, href, revision=None):
+    if (page == 11898 and revision == 51921 and label == "Geleira Congelada"
+            and href == "http://www.divine-pride.net/database/map/jor_back2/"):
+        return "http://www.divine-pride.net/database/map/jor_back3/"
     if (page == 124 and revision == 48039 and label == "Labirinto da Floresta"
             and href == "http://www.divine-pride.net/database/map/com_d02_i/"):
         return "http://www.divine-pride.net/database/map/prt_mz03_i/"

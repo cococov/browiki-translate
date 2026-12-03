@@ -3104,11 +3104,17 @@
   "11898:en": {
     "wiki-start": [
       "the-underground-hiding"
+    ],
+    "user-content-Procurando_o_Esconderijo_Subterr.C3.A2neo": [
+      "looking-for-the-underground-hiding"
     ]
   },
   "11898:es": {
     "wiki-start": [
       "escondido-subterraneo"
+    ],
+    "user-content-Procurando_o_Esconderijo_Subterr.C3.A2neo": [
+      "buscando-el-escondite-subterraneo"
     ]
   },
   "203:en": {
@@ -5104,6 +5110,31 @@
   "130:es": {
     "user-content-Itens_Biol.C3.B3gicos": [
       "items-biologicos"
+    ]
+  },
+  "6839:en": {
+    "user-content-Antimat.C3.A9ria": [
+      "antimateria"
+    ]
+  },
+  "6839:es": {
+    "user-content-Antimat.C3.A9ria": [
+      "antimaterias"
+    ]
+  },
+  "10109:en": {
+    "wiki-start": [
+      "the-restricted-area"
+    ]
+  },
+  "10546:en": {
+    "user-content-Desarranjo_Musical": [
+      "the-musical-disappearance"
+    ]
+  },
+  "10546:es": {
+    "user-content-Desarranjo_Musical": [
+      "desarrollo-musical"
     ]
   }
 }

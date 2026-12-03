@@ -38,6 +38,13 @@ CASES = (
     (8593, 50599, "block", r"menos que 10 de HP, a habilidade falha",
      r"fewer than 10 HP, the skill fails", r"menos de 10 HP, la habilidad falla"),
     (9159, 50640, "td", r"^7x7 células$", r"^3×3 cells$", r"^3×3 celdas$"),
+    (8563, 47225, "td", r"\(Nv\. da hab\. × 30\) - 180",
+     r"180 seconds − \(skill level × 30 seconds\)", r"180 segundos − \(nivel de habilidad × 30 segundos\)"),
+    (10377, 49173, "block", r"destrua a Energia da Água",
+     r"destroy the Water Essence", r"destruye el Elemento del agua"),
+    (10380, 49631, "block", r"Bafomé Primordial até três vezes",
+     r"Baphomet three times in total", r"Bafomé Primordial tres veces en total"),
+    (10546, 50959, "td", r"^1 flecha$", r"^1 arrow$", r"^1 flecha$"),
 )
 
 

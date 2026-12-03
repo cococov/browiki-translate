@@ -829,7 +829,7 @@
     "sourceRevision": 48039,
     "title": "Prontera",
     "description": "Prontera is the capital of the Kingdom of Rune-Midgard and home to seven royal families: Gaebolg, Nerius, Wigner, Walther, Lugenburg, Richard and Heine.",
-    "htmlFile": "en/124-2d4585e718b3895cf96a.html"
+    "htmlFile": "en/124-39b77667bf5e8ecbaa18.html"
   },
   {
     "id": 124,
@@ -837,7 +837,7 @@
     "sourceRevision": 48039,
     "title": "Prontera",
     "description": "Prontera es la capital del Reino de Rune-Midgard y hogar de siete familias reales: Gaebolg, Nerius, Wigner, Walther, Lugenburg, Richard y Heine.",
-    "htmlFile": "es/124-206376c9f1776a96c76f.html"
+    "htmlFile": "es/124-0108d85d1190431dc710.html"
   },
   {
     "id": 125,
@@ -19938,18 +19938,16 @@
     "locale": "en",
     "sourceRevision": 50529,
     "title": "Slug Shot",
-    "description": "Consumes 1 Lethal projectile to cause a serious damage. Deals ranged physical damage and knocks the target back 6 cells.",
-    "automatic": true,
-    "htmlFile": "en/6834-14d606e2b90975af240e.html"
+    "description": "Consumes 1 Lethal projectile to deal heavy damage. Deals ranged physical damage and knocks the target back 6 cells.",
+    "htmlFile": "en/6834-4e2ca83cd9c2b5743384.html"
   },
   {
     "id": 6834,
     "locale": "es",
     "sourceRevision": 50529,
     "title": "Destrucción Primordial",
-    "description": "Consume 1 Proyectil Letal para causar un daño grave. Inflige daño físico a distancia y empuja al objetivo 6 celdas hacia atrás.",
-    "automatic": true,
-    "htmlFile": "es/6834-118235cab0eb1d193465.html"
+    "description": "Consume 1 Proyectil Letal para infligir daño considerable. Inflige daño físico a distancia y empuja al objetivo 6 celdas hacia atrás.",
+    "htmlFile": "es/6834-d81471c24c75064c519c.html"
   },
   {
     "id": 6835,
@@ -20026,18 +20024,16 @@
     "locale": "en",
     "sourceRevision": 50534,
     "title": "Anti Material Blast",
-    "description": "Atirate 1 prothelial to cause physical damage at a distance. Has a chance to inflict Antimateria on the target.",
-    "automatic": true,
-    "htmlFile": "en/6839-e210d5aedf7f1c02fb7e.html"
+    "description": "Fires 1 bullet to deal ranged physical damage. Has a chance to inflict Anti-material on the target.",
+    "htmlFile": "en/6839-a910258a6e48bc1810d2.html"
   },
   {
     "id": 6839,
     "locale": "es",
     "sourceRevision": 50534,
     "title": "Explosión Antimaterial",
-    "description": "Atir 1 proyectil para causar daño físico a distancia. Tiene una probabilidad de causar Antimaterias al objetivo.",
-    "automatic": true,
-    "htmlFile": "es/6839-d8f1c21981b909885f9d.html"
+    "description": "Dispara 1 bala para infligir daño físico a distancia. Puede infligir Antimateria al objetivo.",
+    "htmlFile": "es/6839-24bd60a88b4528d823a3.html"
   },
   {
     "id": 6840,
@@ -21293,8 +21289,7 @@
     "sourceRevision": 47343,
     "title": "Adventures in Lasagna",
     "description": "Visit the chef in Lasagna to receive a daily task suited to your character’s base level.",
-    "automatic": true,
-    "htmlFile": "en/7647-109aa4cda4cfed0e2888.html"
+    "htmlFile": "en/7647-c4900900e1ea257a18da.html"
   },
   {
     "id": 7647,
@@ -21302,8 +21297,7 @@
     "sourceRevision": 47343,
     "title": "Aventuras en Lasagna",
     "description": "Visita al chef de Lasagna para recibir un encargo diario adecuado al nivel base de tu personaje.",
-    "automatic": true,
-    "htmlFile": "es/7647-87dc9df5f602e3d3417e.html"
+    "htmlFile": "es/7647-0fb3261352f3eb412568.html"
   },
   {
     "id": 7697,
@@ -22170,18 +22164,16 @@
     "locale": "en",
     "sourceRevision": 47225,
     "title": "Book of Dimensions",
-    "description": "It uses the vast cosmic knowledge. It allows to connect dimensions to improve other skills in the universe.",
-    "automatic": true,
-    "htmlFile": "en/8563-8044470e04bd1c3417aa.html"
+    "description": "Draws on cosmic knowledge to connect dimensions. Enhances other Universe skills for 60 seconds.",
+    "htmlFile": "en/8563-93d2d86c2bc0d5970ad4.html"
   },
   {
     "id": 8563,
     "locale": "es",
     "sourceRevision": 47225,
     "title": "Libro de Dimensiones",
-    "description": "Utiliza el amplio conocimiento cósmico. Permite conectar dimensiones para mejorar otras habilidades del universo.",
-    "automatic": true,
-    "htmlFile": "es/8563-9f8f41e690c00fa5adc6.html"
+    "description": "Usa el conocimiento cósmico para conectar dimensiones. Mejora otras habilidades de la postura Universo durante 60 segundos.",
+    "htmlFile": "es/8563-be153993b033ca2a529d.html"
   },
   {
     "id": 8564,
@@ -24376,18 +24368,16 @@
     "locale": "en",
     "sourceRevision": 49901,
     "title": "Pyroclastic",
-    "description": "Increases your ATK and the dieter. The bonus to ATK It is set at the level of The homunculus.",
-    "automatic": true,
-    "htmlFile": "en/9806-a1c482ce4e14370402db.html"
+    "description": "Increases the owner’s weapon ATK and Dieter’s ATK. The ATK bonus scales with the level of the Homunculus.",
+    "htmlFile": "en/9806-e5cdfaa32de9d97e847c.html"
   },
   {
     "id": 9806,
     "locale": "es",
     "sourceRevision": 49901,
     "title": "Piroclástico",
-    "description": "Aumentar su ATQ y de Dieter. La bonificación de ATQ Se suman al nivel de Homunculos.",
-    "automatic": true,
-    "htmlFile": "es/9806-16d1b46b774ffd82ce15.html"
+    "description": "Aumenta el ATQ del arma del dueño y el ATQ de Dieter. El bono de ATQ aumenta con el nivel del Homúnculo.",
+    "htmlFile": "es/9806-1d510b9686e6052e0a16.html"
   },
   {
     "id": 9808,
@@ -25195,10 +25185,9 @@
     "id": 10109,
     "locale": "en",
     "sourceRevision": 44307,
-    "title": "The restricted area",
+    "title": "Restricted Area",
     "description": "Investigate the restricted area of Varmunt’s mansion and the magic your character absorbed while traveling with the sage.",
-    "automatic": true,
-    "htmlFile": "en/10109-5c90e8c387e1604de083.html"
+    "htmlFile": "en/10109-568394f9fc730bf40eff.html"
   },
   {
     "id": 10109,
@@ -25206,8 +25195,7 @@
     "sourceRevision": 44307,
     "title": "Zona restringida",
     "description": "Investiga la zona restringida de la mansión de Varmunt y la magia que absorbió tu personaje durante sus viajes con el sabio.",
-    "automatic": true,
-    "htmlFile": "es/10109-255ee582efb2ad741f9f.html"
+    "htmlFile": "es/10109-1eb84604aa83a52a1741.html"
   },
   {
     "id": 10110,
@@ -25757,8 +25745,7 @@
     "sourceRevision": 49173,
     "title": "Elemental Master Job Change",
     "description": "Advance from Sorcerer to Elemental Master. You need base level 200 and job level 70 to take the job change quest.",
-    "automatic": true,
-    "htmlFile": "en/10377-5cc053c7795af64b1e5d.html"
+    "htmlFile": "en/10377-584780422fc11b6349f9.html"
   },
   {
     "id": 10377,
@@ -25766,8 +25753,7 @@
     "sourceRevision": 49173,
     "title": "Cambio de clase a Elementalista",
     "description": "Completa el cambio de Conjurador a Elementalista. Para aceptar la misión necesitas nivel base 200 y nivel de clase 70.",
-    "automatic": true,
-    "htmlFile": "es/10377-7d34853cfed71f019e10.html"
+    "htmlFile": "es/10377-d995dbedce9529bd36e9.html"
   },
   {
     "id": 10378,
@@ -25809,8 +25795,7 @@
     "sourceRevision": 49631,
     "title": "Inquisitor Job Change",
     "description": "Advance from Sura to Inquisitor. You need base level 200 and job level 70 to take the job change quest.",
-    "automatic": true,
-    "htmlFile": "en/10380-f681549648626f96ea5f.html"
+    "htmlFile": "en/10380-be7edebbd0daa0de46c7.html"
   },
   {
     "id": 10380,
@@ -25818,8 +25803,7 @@
     "sourceRevision": 49631,
     "title": "Cambio de clase a Inquisidor",
     "description": "Completa el cambio de Sura a Inquisidor. Para aceptar la misión necesitas nivel base 200 y nivel de clase 70.",
-    "automatic": true,
-    "htmlFile": "es/10380-5dfa4ea00299b92b8b33.html"
+    "htmlFile": "es/10380-f37806d2aa2506a35ad1.html"
   },
   {
     "id": 10381,
@@ -28162,18 +28146,16 @@
     "locale": "en",
     "sourceRevision": 50959,
     "title": "Sound Blend",
-    "description": "Prepar a mixture of sounds against the opponent. A target will be marked with The Musical Disappearance for a few seconds.",
-    "automatic": true,
-    "htmlFile": "en/10546-c5e930dd91dd5eb15a8c.html"
+    "description": "Create a blend of sounds to mark an enemy. Applies Sound Stigma to one target for a few seconds.",
+    "htmlFile": "en/10546-8026c316c2b7d72ecc61.html"
   },
   {
     "id": 10546,
     "locale": "es",
     "sourceRevision": 50959,
     "title": "Mezcla de Sonidos",
-    "description": "Preparar una mezcla de sonidos contra el oponente. Un objetivo será marcado con Desarrollo Musical por unos segundos.",
-    "automatic": true,
-    "htmlFile": "es/10546-9592a2d07710953e9ace.html"
+    "description": "Combina sonidos para marcar a un enemigo. Aplica Marca Sonora a un objetivo durante unos segundos.",
+    "htmlFile": "es/10546-4a5576119ccd58298f92.html"
   },
   {
     "id": 10547,
@@ -28370,18 +28352,16 @@
     "locale": "en",
     "sourceRevision": 52035,
     "title": "Diamond Storm",
-    "description": "It forms a diamond storm on the ground. Deals magic damage of the element Water The area is 9x9 cells. Opponents will have the chance to suffer. Rapid Cooling.",
-    "automatic": true,
-    "htmlFile": "en/10558-413071c576a08cb4315b.html"
+    "description": "Summons a diamond storm on a ground cell. The storm deals Water magic damage in a 9×9-cell area. The storm can inflict Rapid Cooling.",
+    "htmlFile": "en/10558-4cfd04961504ee0cc1ee.html"
   },
   {
     "id": 10558,
     "locale": "es",
     "sourceRevision": 52035,
     "title": "Tormenta de Diamantes",
-    "description": "Formó una tormenta de diamantes en el suelo. Inflige daño mágico de elemento Agua en la zona de 9x9 células. Los oponentes tendrán la oportunidad de sufrir Congelación súbita.",
-    "automatic": true,
-    "htmlFile": "es/10558-8d6e17f0517b69a1e931.html"
+    "description": "Invoca una tormenta de diamantes en el suelo. La tormenta inflige daño mágico de Agua en un área de 9×9 celdas. La tormenta puede infligir Congelación súbita.",
+    "htmlFile": "es/10558-0e15a0b866120df95333.html"
   },
   {
     "id": 10559,
@@ -29031,8 +29011,7 @@
     "sourceRevision": 48246,
     "title": "Kumamon",
     "description": "Meet Kumamon in Prontera and travel to the farm in Kumamoto with Varmunt.",
-    "automatic": true,
-    "htmlFile": "en/11039-f0d82597ef42bfa0a69f.html"
+    "htmlFile": "en/11039-1b76ceff1f4dce7805ff.html"
   },
   {
     "id": 11039,
@@ -29040,8 +29019,7 @@
     "sourceRevision": 48246,
     "title": "Kumamon",
     "description": "Busca a Kumamon en Prontera y viaja con Varmunt a la granja de Kumamoto.",
-    "automatic": true,
-    "htmlFile": "es/11039-b8b655d3cf1571faca35.html"
+    "htmlFile": "es/11039-5b316df5f79b52b555f7.html"
   },
   {
     "id": 11047,
@@ -31287,8 +31265,7 @@
     "sourceRevision": 51921,
     "title": "Underground Hideout",
     "description": "Begin with the NPC “Horuru” at icas_in (32, 184). The quest requires base level 200.",
-    "automatic": true,
-    "htmlFile": "en/11898-48790a51720876748407.html"
+    "htmlFile": "en/11898-e7711e3b5004f11264a4.html"
   },
   {
     "id": 11898,
@@ -31296,8 +31273,7 @@
     "sourceRevision": 51921,
     "title": "Escondite subterráneo",
     "description": "Empieza con el personaje «Horuru» en icas_in (32, 184). Necesitas nivel base 200.",
-    "automatic": true,
-    "htmlFile": "es/11898-541b9d93d86162961e34.html"
+    "htmlFile": "es/11898-e3b2a5245a291c5552bf.html"
   },
   {
     "id": 11899,

@@ -2004,6 +2004,28 @@
     ]
   },
   {
+    "page": 6834,
+    "revision": 50529,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:2570": "SkillDescript identifies the shotgun, distance penalty and Lethal projectile / Proyectil Letal. The description says 3 or more cells in EN and ES. The Portuguese tooltip and source both state farther than 3 cells. Retain the source’s explicit fourth-cell threshold pending a live combat check."
+    }
+  },
+  {
+    "page": 6839,
+    "revision": 50534,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:2569": "SkillDescript names the Anti-material / Antimateria effect and confirms consumption of one bullet. The Portuguese tooltip lists resistance to Humano and Doram. The English text describes player damage resistance, and bROWiki names Humano. Preserve the source’s Human resistance calculation pending a live check of Doram targets."
+    }
+  },
+  {
     "page": 6842,
     "revision": 50536,
     "locales": [
@@ -2243,6 +2265,17 @@
     }
   },
   {
+    "page": 7647,
+    "revision": 47343,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "quest:14546–14591": "The five headings use LATAM journal 14546 and 14588–14591. Monster names follow the Navi_Mob targets 3496–3501. The journal also uses Reef Lunatic / Lunática de arrecife and Hunter Desert Wolf / Lobo del desierto cazador for the same objectives, and lets the player report to the chef or the respective field NPC."
+    }
+  },
+  {
     "page": 7697,
     "revision": 50481,
     "locales": [
@@ -2284,6 +2317,17 @@
     ],
     "notes": {
       "skill:SJ_UNIVERSESTANCE": "The English and Spanish client describe access to all stances; bROWiki describes only Universe skills. The guide attributes each reading to its source."
+    }
+  },
+  {
+    "page": 8563,
+    "revision": 47225,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:2586": "The source infobox subtracts 180 from 30 × skill level, yielding negative cooldowns. Its own values 150, 120, 90, 60 and 30 seconds establish 180 − 30 × level. SkillDescript confirms the 5-second Nova Explosion window and 30-second lifespan, 2 defensive orbs and durability equal to max SP."
     }
   },
   {
@@ -2621,6 +2665,17 @@
     ]
   },
   {
+    "page": 9806,
+    "revision": 49901,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:8042": "SkillDescript specifies Dieter’s ATK and the weapon ATK of its owner. The weapon lock and equipment swapping conditions come from source 49901. The distinct LATAM SP activation schedule remains in the infobox."
+    }
+  },
+  {
     "page": 9812,
     "revision": 46342,
     "locales": [
@@ -2757,6 +2812,17 @@
     }
   },
   {
+    "page": 10109,
+    "revision": 44307,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "dialogue:automaton": "Client dialogue 720f1a9508c69a7cb4a84f15cd662bb1e19d4cedcf4c264727e17fafaf2d3817 rows lkPkBw, uUPkBw and v0PkBw specify the three selections. Rows 5UPkBw and E0TkBw identify CAROTA-88 and Blimp25 (EN) / Bimp25 (ES and PT), called Bimb25 in the source."
+    }
+  },
+  {
     "page": 10313,
     "revision": 49603,
     "locales": [
@@ -2779,6 +2845,17 @@
     }
   },
   {
+    "page": 10377,
+    "revision": 49173,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "dialogue:elemental-master": "Client dialogue 47fd93937a0b348192cfb47859f1a41eb35bfe470bc9b984a9d4113cea1fc42a rows IkBhDA, WkBhDA, aUBhDA, akBhDA, fkBhDA, f0BhDA confirm Yoop/Yup, Master/Maestra Egnoloria, the water and earth bosses and their fragments. The source identifies both essences as attackable targets to destroy."
+    }
+  },
+  {
     "page": 10378,
     "revision": 49593,
     "locales": [
@@ -2791,6 +2868,19 @@
     "provisionalTerms": [
       "monster:20828"
     ]
+  },
+  {
+    "page": 10380,
+    "revision": 49631,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "dialogue:inquisitor": "Client dialogue c2743ad1e05493235a1cb8445e2eeed48a5befb519d238bfd4e73e4231 rows QEuBDA, nkuBDA, tkuBDA, uUuBDA, vUuBDA, yEuBDA, 0UuBDA, 1EuBDA and 3UuBDA confirm the Inn Employee label, dialogue choices, two repeats after the first fight, closing an open instance before the next attempt, solo party requirement and spending unused skill points.",
+      "npc:27284": "Seriang in English dialogue (Navi_Npc leaves the Korean label 세량), Seryang in Spanish navigation, Serang in PT navigation and the source. The guided approach cell is one X and two Y from the NPC position.",
+      "monster:primordial-baphomet": "Client dialogue 268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3 row S5EB names the test Baphomet in EN and Bafomé Primordial in ES/PT."
+    }
   },
   {
     "page": 10407,
@@ -3437,6 +3527,17 @@
     }
   },
   {
+    "page": 10546,
+    "revision": 50959,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:5357": "SkillDescript names Sound Stigma / Marca Sonora / Desarranjo Musical. It identifies the projectile as an arrow and confirms the equipped arrow at the time damage is dealt. The PT tooltip explicitly consumes one equipped arrow. The guide preserves the timing and dispel rules from the source and uses the client SPL/HEC/FEI abbreviation."
+    }
+  },
+  {
     "page": 10552,
     "revision": 46211,
     "locales": [
@@ -3456,6 +3557,17 @@
     ],
     "notes": {
       "skill:5364": "bROWiki oldid=46215 gives TR_JAWAII_SERENADE (5362) in the skill header. LATAM SkillInfoList maps the exact Portuguese page title to TR_PRON_MARCH (5364). The localized header uses that identity."
+    }
+  },
+  {
+    "page": 10558,
+    "revision": 52035,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:5369": "SkillDescript confirms 9×9 cells, Water, Rapid Cooling / Congelación súbita / Esfriamento, and the increased damage while the water elemental Diluvio / Diluvium is summoned."
     }
   },
   {
@@ -3522,6 +3634,18 @@
     ],
     "notes": {
       "skill:8053": "All three LATAM tooltips place level 4 in a 5×5 area. bROWiki groups it under 3×3. The EN and ES tooltips refer to Neurotoxin Mandara / Neurotoxina Mandara. The Spanish tooltip table displays RES for the physical resistance attribute (TEN), and the Portuguese tooltip displays RES where bROWiki uses TEN."
+    }
+  },
+  {
+    "page": 11039,
+    "revision": 48246,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "quest:23443–23449": "The LATAM journal names Kumamoto Farm Experience and Eye-Popping Taste, assigns one tomato and one watermelon to the harvest, and asks to recover five of each fruit for Watermelon Poring. Source 48246 identifies the monsters (22713 and 22712) in the recovery task. These are distinct from the inventory rewards (106886 and 106885).",
+      "dialogue:watermelon-poring": "Client dialogue 309b55dd11ce1582a1fa5a25ad3dd64fb7c9f9dba603d6b74121eda049968294 row 1D4vDQ identifies Watermelon Poring / Poring Sandía / Poring Melancia. Map clb_kuma identifies the farm in each region."
     }
   },
   {
@@ -3679,6 +3803,18 @@
       "monster:21533": "Client db code EP19_MD_JUNCEA_S and the name dialog record d5IB identify Simulation Juncea / Juncea de Simulación. The instance dialogue cbb7DQ uses a Spanish variant, Junca de simulación."
     },
     "provisionalTerms": []
+  },
+  {
+    "page": 11898,
+    "revision": 51921,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "quest:17650–17662": "The LATAM journal confirms the five planting cells each in Frozen Scale Plains / Llanura de Escamas Congeladas (jor_back2) and Frozen Scale Glacier / Glaciar de Escamas Congeladas (jor_back3). The source’s daily glacier link goes to jor_back2. Correct the daily destination to match the journal and the five glacier navigation buttons.",
+      "npc:Horuru": "Client Navi_Npc identifies Horuru at icas_in (32, 184), ID 28325, and icecastle (27, 126), ID 28321. The main and daily walkthroughs retain their original start and report locations."
+    }
   },
   {
     "page": 11900,

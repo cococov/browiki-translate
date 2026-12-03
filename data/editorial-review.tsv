@@ -94,8 +94,8 @@ id	locale	source_revision	edition_sha256	source_fields	changed_text	changed_tail
 122	es	50027	33377030f5332845b0b51969a9b74f2160bdb4a4776f443de83b97bc72f01f07	196	67	3	0	0	description		corrected=1	map:moc_prydn1,map:moc_prydn2		reviewed
 123	en	42647	5fddd697002524a87ed44522eee26dbbb8189059a128b0beaf9e5586de4f3e0a	205	84	2	0	0	description			map:gld2_pay,npc:Lorde Irine	guide:96,instance:covil_vermes,npc:Lorde Irine	reviewed
 123	es	42647	1a0ebd81a6c1852c50e4066ea5104739f8b2012f13e52f5061bc9f9132850ee9	205	73	1	0	0	description			map:gld2_pay,npc:Lorde Irine	guide:96,instance:covil_vermes,npc:Lorde Irine	reviewed
-124	en	48039	90d3ef2f9219bf9b245f7f5ddb6bb9fce9618a6d3bbc7b553f7bc2f8c8aea928	418	129	9	0	0	description			map:gef_fild06,map:prt_mz03_i,npc:23712,npc:23713	guide:6752,guide:96,instance:fortaleza_voadora,instance:salao_ymir	reviewed
-124	es	48039	1788e0b8794ce792df6fe15da6470bd5fcd4999229de7c893f7e2b23029e4362	418	104	9	0	0	description			map:gef_fild06,map:prt_mz03_i,npc:23712,npc:23713	guide:6752,guide:96,instance:fortaleza_voadora,instance:salao_ymir	reviewed
+124	en	48039	bf86a111556489c168818b1259f6fbe03c83d539e765bed3220843be78277ff1	418	131	9	0	0	description			map:gef_fild06,map:prt_mz03_i,npc:23712,npc:23713	guide:6752,guide:96,instance:fortaleza_voadora,instance:salao_ymir	reviewed
+124	es	48039	c3f913f671dfe361e6195fa4eea14c13f0d2414c7a666f007d02116ecf5c3b3f	418	107	9	0	0	description			map:gef_fild06,map:prt_mz03_i,npc:23712,npc:23713	guide:6752,guide:96,instance:fortaleza_voadora,instance:salao_ymir	reviewed
 125	en	44641	d45eb06405ef81723189688ea5b65352b3f24350b720a95140c2354bd2d53d50	74	22	5	0	0	description			npc:15874		reviewed
 125	es	44641	bf00b72bc47a16d90f1d6826647a4756fc587b53d4d531a65c3fe1f830af18c1	74	20	5	0	0	description		corrected=2	npc:15874		reviewed
 126	en	52055	10b796d921c0fc9476a36d324f6e614bce40d6997e8590f6b45f6011026fd0cf	283	96	5	0	0	description			item:merchant,map:ein_d02_i	instance:base_militar,instance:lab_werner	reviewed
@@ -2460,8 +2460,8 @@ id	locale	source_revision	edition_sha256	source_fields	changed_text	changed_tail
 6832	es	50527	8b4fc341dceec4d2940dac401f0ec0b1c4835ddcc38aa3cf4757dcdde279b8fa	90	13	0	0	0	description					screened
 6833	en	51313	8708710805ca3c06546c0928b3daad2d0855bbcdbac98f271b86600c11511a01	121	15	1	0	0	description					screened
 6833	es	51313	dfe71995ee95991003cfc6db4824d6f3a013a2f18c0ebeef180d87ecacb1fbe1	121	13	1	0	0	description					screened
-6834	en	50529	319905a5f90b6af0d3b93c020c96205f9785a7462b6d643ef49245087895d3e2	97	17	1	0	0	description					screened
-6834	es	50529	719a79ee29b068f99b0c86b7ae1f1d2c2c5380a56a6eb705c325434994bb1bea	97	10	1	0	0	description		corrected=2			screened
+6834	en	50529	4ef7d9c788442e3465c19093f92d1c86776d81905e6506d7e35e4df6372d6d14	97	27	5	0	0	description			skill:2570		reviewed
+6834	es	50529	6dcbb81842ea457220b56ccd881a6590006e39ad7905e185f35d4d54dcf41302	97	20	4	0	0	description		corrected=2	skill:2570		reviewed
 6835	en	51428	3286c989b676af5403b698c784236ec64df6883a61ac31c216cde2ed3662bbf7	180	11	0	0	0	description				guide:10939,instance:glastheim_infernal,instance:mausoleu_magoas	screened
 6835	es	51428	539df4c03ab0d18bf66106bb81190ddaf7379597e66732307229da3886bea7be	180	10	0	0	0	description				guide:10939,instance:glastheim_infernal,instance:mausoleu_magoas	screened
 6836	en	51312	b8b2b6772c8bcf87c8f7a619c1f902ee1aa3421d63cfdd04f40dbcafe270e649	297	11	0	0	0	description					screened
@@ -2470,8 +2470,8 @@ id	locale	source_revision	edition_sha256	source_fields	changed_text	changed_tail
 6837	es	50530	aee68b21a43f1a5b7b626bce35d7eb938423daffd3f54869e8f1e69470cee6de	70	11	3	0	0	description					reviewed
 6838	en	51429	d101c58e5ec1c1d14338bd54d66f350e30d2e7a27f3128d286554fa67d8b2f43	180	10	0	0	0	description				guide:10939,instance:mausoleu_magoas	screened
 6838	es	51429	eb46e26fb114c91ace91fbc638d75df93582f69fcfa3dbde844393fec26ab917	180	14	0	0	0	description		corrected=1		guide:10939,instance:mausoleu_magoas	screened
-6839	en	50534	3318f87fa1717641e46d013f482a45c405f76da8300a684e3f1a7defdad814d8	92	12	1	0	0	description					screened
-6839	es	50534	5b5e7d7e20f7d07e3c0ede625e25cf34b18ab106815259040c44f6679cefe294	92	9	1	0	0	description					screened
+6839	en	50534	b218ea9cc537de9f952161f9fb5d2c65275b490177b3106cc29086497ffedc66	92	21	3	0	0	description			skill:2569		reviewed
+6839	es	50534	0e40cc2b691653db36694421d5f189ea1d3a353fb35d54018bab552cfabd3da1	92	17	3	0	0	description			skill:2569		reviewed
 6840	en	51433	1582acbb13490b2f1fcc974345be8ef5d537114b8ae37e3185a18d3293fa0efe	235	24	0	0	0	description				guide:10939,instance:glastheim_infernal,instance:mausoleu_magoas	screened
 6840	es	51433	7661e11dcb15932e31816c66ea3f5e9aa3cede56f35835c0635be7e8ad8fc55b	235	25	0	0	0	description		already-corrected=1		guide:10939,instance:glastheim_infernal,instance:mausoleu_magoas	screened
 6841	en	50535	7273f374887d7e56115f2fa89bd4c49ec8d2efb667e5e66ceb1b4c5c6cbf7efd	38	7	3	0	0	description					reviewed
@@ -2622,8 +2622,8 @@ id	locale	source_revision	edition_sha256	source_fields	changed_text	changed_tail
 7645	es	25260	ac24057a9100aa904f96f86550607ab2868c1a7c9762db03d2ce2d42f9df034d	42	5	5	0	0	title,description					reviewed
 7646	en	41086	bd9bfdb35fc895db9779dfbb80eae33dee23709232c7bb103c6eb1735ed4f17b	78	18	5	0	0	description					reviewed
 7646	es	41086	c4b7bda1b4c4a6ed6ff36ea14cbb8cb3c946d1e26079ed79131f5802649aedfc	78	19	5	0	0	description					reviewed
-7647	en	47343	aa9a9516df71c0cbc1e93dd077eeb5369933c3d6e53aa6df23957694d2e82445	106	13	10	0	0	description					screened
-7647	es	47343	683ba8f1f229433bd36086f8ce67e2f8e389032737be49908ca49f5b4d879a2f	106	13	10	0	0	description					screened
+7647	en	47343	22390a34424234f303720e37f59cbe899b9ba4cb6b518b5aaee1988712b791a2	106	37	17	0	0	description			quest:14546–14591		reviewed
+7647	es	47343	0930d428ae4bb79e62b3a7c7d6965018f4972ff883686f5c6d8d63de7818c1d5	106	37	17	0	0	description			quest:14546–14591		reviewed
 7697	en	50481	236323788ba958ae625c4f25fe97179b9309a4134f40716435d9c8d33e09fe01	77	12	4	0	0	description			skill:5041	guide:96	reviewed
 7697	es	50481	5240386c00cc6dbac3d4eabc84b36a05ce72acbecacbb96998df67162003bf25	77	12	4	0	0	description			skill:5041	guide:96	reviewed
 7698	en	51781	f594611322c21f72f83d0e4447039623e7b9258affc5987bca84b3d2b24cf1ef	167	18	5	0	0	description				guide:10939	reviewed
@@ -2726,8 +2726,8 @@ id	locale	source_revision	edition_sha256	source_fields	changed_text	changed_tail
 8561	es	47218	53666b8adf698bfe9523c443172c065bf5a0caa1bc76c47c268bb5c9fa01d7db	54	10	0	0	0	description	equivalent=1		skill:SJ_UNIVERSESTANCE		reviewed
 8562	en	47219	c4d1f540499dcbe8d30db2660600c233a2e0dce50209bc6477e9ea82cb31733f	43	11	0	0	0	description					reviewed
 8562	es	47219	4c220d39fc198dfbeeec813700ae535642256e78e6ab3ed2449b639bfd8948ba	43	12	0	0	0	description					reviewed
-8563	en	47225	067992e79a12daefb4909291f852e45e76e4f8cd642fd55e8b16804f07a5ad93	80	3	1	0	0	description				guide:96	screened
-8563	es	47225	c4e7bc553cd9ef17e319411223fbf148dc19dcb0e3492b998146773d2615842a	80	4	0	0	0	description				guide:96	screened
+8563	en	47225	52041012fe8bba32006982944d559b8c4b0591dbc79af531d6e1bf280d81dec6	80	17	7	0	0	description			skill:2586	guide:96	reviewed
+8563	es	47225	cdd79273c6a15c7dfaa84d62c0ae14eb747ff2ce53da52da0773b64e99973604	80	17	7	0	0	description			skill:2586	guide:96	reviewed
 8564	en	50587	d055eedf2a071f678ab1404487c74ecc0f58a6d755b9965739aa4d9559ad7fa4	48	10	4	0	0	description					reviewed
 8564	es	50587	26b61fcda496ee896a0e54e2fb4f3ef0976a3f2756b380fc13299d4e67cdd7df	48	11	4	0	0	description					reviewed
 8565	en	50586	ca2a392f10b20461b657b45ea8994b9d5fbb38b9c02f383b9e7e0dd57e778f40	76	9	0	0	0	description		corrected=1			reviewed
@@ -2984,8 +2984,8 @@ id	locale	source_revision	edition_sha256	source_fields	changed_text	changed_tail
 9687	es	46430	4a3b7c9c5e8ce6e3b4dc2899079eb73986812cc1cef3ba60deb3f4547bcd8ed5	51	8	0	0	0	description					reviewed
 9805	en	46543	858efc49b569165f9dfe99ed3b3dfe8605ff8b115dcb84cec571ee3fb1b1969c	118	15	2	0	0	description				guide:96	screened
 9805	es	46543	d18f0482cd65211788c18c85b84edd9a402d5f215b0e0b28d8078292734bc279	118	24	2	0	0	description				guide:96	screened
-9806	en	49901	598b9a633eab5fd0d0ab0527ebb98f6347c376b49327abdeb0f39a7f7d9bec81	115	11	0	0	0	description					screened
-9806	es	49901	d2cb483b65a8f5778ae1716d94ec4e728f1efe6520771bf24e19a86fcf867df2	115	10	0	0	0	description					screened
+9806	en	49901	21616d9d2f8ccd3de9bec5ed719543f3175d8e416c26246d33386431507acc6e	115	15	3	0	0	description			skill:8042		reviewed
+9806	es	49901	2ab5c503e22a4a5264e1837c4a855c2ca6b13b528e3643ae31755dd317448e24	115	13	3	0	0	description			skill:8042		reviewed
 9808	en	39648	0b72c97335fd41f822f00e4704c62aba4c6fa4b6a0356c547c4c846aa288de0a	34	10	2	0	0	description				guide:2320	reviewed
 9808	es	39648	5bd083ff9d72bcc3bc6513945c58ed45b8c518141eb767be55f4c0febe7e621e	34	9	2	0	0	description		already-corrected=1		guide:2320	reviewed
 9812	en	46342	2291ed54520ffcb49594a14692eb784e5e924387a14ea78cc310d839a10dfd27	34	8	4	0	2	description			skill:243		reviewed
@@ -3078,8 +3078,8 @@ id	locale	source_revision	edition_sha256	source_fields	changed_text	changed_tail
 10106	es	43721	c03a98d81ea46de368ae27a2848396828f133cebc4fd62622512809edfb087bf	64	26	4	0	0	description		corrected=1	instance:Pitaya Farm,npc:Silka	instance:fazenda_pitayas	reviewed
 10108	en	43711	48693e6a39f4034147ad08608074dbc0df328f9bf8d6b0c50588aa4991d6d4f7	57	21	3	0	0	title,description			monster:20667	instance:ortus_aqua	reviewed
 10108	es	43711	7d141660f65ef7dd727785699fe0a13bc35c42c16da4005fced11b45fa3afbae	57	21	3	0	0	title,description			monster:20667	instance:ortus_aqua	reviewed
-10109	en	44307	1588e6b872e6bf57d45600809c02838be0438b409a2016ddf10b2c4fd628dd15	54	6	0	0	0	description				instance:jardim_secreto	screened
-10109	es	44307	52eb48b9c82b91d918e41f26b83dceb722c535300d29510af6581aa84d750fd9	54	5	0	0	0	description				instance:jardim_secreto	screened
+10109	en	44307	5a77c729f986e317d4e6f5786c51463be0085e61bed4d6e48fa96b6ce8e0652b	54	25	4	0	0	title,description			dialogue:automaton	instance:jardim_secreto	reviewed
+10109	es	44307	2afbd4684584829505b53a35f6d95ea91168284453f86846ac3bab893a9efd8f	54	23	3	0	0	description			dialogue:automaton	instance:jardim_secreto	reviewed
 10110	en	49918	185b0cb99005c73d1eb966974337e39c309c0339b1f928d73e02114b0a36029f	38	2	1	0	0	description				skill:771	reviewed
 10110	es	49918	4cb0a3441684b87e0dd120a11ca66b722d031ab6dd493f38311339c3191b8083	38	1	0	0	0					skill:771	reviewed
 10116	en	47375	a83a34f588e4edf0fedb195ed5669e8dc12e9a3a3a1ed9a820e99a8df8cd63ce	57	4	3	0	0	description					reviewed
@@ -3142,14 +3142,14 @@ id	locale	source_revision	edition_sha256	source_fields	changed_text	changed_tail
 10359	es	47852	c6057e0fd778f426d4c9f7acf65b98380c44c3f5cc735bf6ab505658f4aaad5e	120	16	1	1	0	description					screened
 10376	en	49146	a95edb30188b0ec95146880a5dc894f2a323b890aed10ab881d94b11ac36106f	60	22	2	0	0	description			npc:27281	monster:20825,monster:20826	reviewed
 10376	es	49146	34784584246f453861b83e5aef0ef6a77bfc041726d53ad43a1d6486d31c630b	60	22	2	0	0	description			npc:27281	monster:20825,monster:20826	reviewed
-10377	en	49173	13f597196cbe4aef12e3613328aa2c26df8dde96bf7765dd34fc6d9e12b374a4	91	9	0	0	0	description				monster:2035,monster:20559	screened
-10377	es	49173	f032b848184a1d1ba9dd0d323083611868c37d35617720b61abc513323b85460	91	11	0	0	0	description				monster:2035,monster:20559	screened
+10377	en	49173	3808339f664a2df231d89c80c6a575910f9a9424649e4c33fb94e4f40ae0e3f0	91	30	5	0	0	description			dialogue:elemental-master	monster:2035,monster:20559	reviewed
+10377	es	49173	3c1ff40835847d2351cde01be209e0126d1a5319b4c1025fa7605fbcf40823b3	91	27	5	0	0	description			dialogue:elemental-master	monster:2035,monster:20559	reviewed
 10378	en	49593	40e927a7d1bd7c2952d16ba9db98c73082291ba5d5b3631ec41741a1d7c3a597	78	27	3	0	0	description			monster:20828	monster:20828	reviewed
 10378	es	49593	ad71fe6daa04ae88d7cb2b0a6360ac63700fafdb0c52cccc1ec9947b5db0bcab	78	29	4	0	0	description			monster:20828	monster:20828	reviewed
 10379	en	49614	f744d261d1ec349633340a92b217ffae600574bfa77f78e2475af5d13249fb98	128	10	1	0	0	description					screened
 10379	es	49614	00e9ec3704d6847746f69af196dda96d2184dafcedf94b93bf3b9085a6af1f6b	128	15	1	0	0	description					screened
-10380	en	49631	ea2d500fa7658cc04307bff5075577f90370e6cec6282ae2045434810fcbfd9a	84	9	0	0	0	description				monster:20829	screened
-10380	es	49631	263d33b74be6d01e187e5e8f3d6f75a6b811a0f52c76f2a0e201525753083ac4	84	6	0	0	0	description				monster:20829	screened
+10380	en	49631	0275cfc1683cb2f00436f2dcb36ee03aa291506614d1dc797440b4ac93d0e42a	84	37	8	0	0	description			dialogue:inquisitor,monster:primordial-baphomet,npc:27284	monster:20829	reviewed
+10380	es	49631	40fba9795da1d1468de830a1c8f8cf418d92e32f2cdcd10a0e5d87d631911c98	84	30	8	0	0	description			dialogue:inquisitor,monster:primordial-baphomet,npc:27284	monster:20829	reviewed
 10381	en	49672	933a91fd9f774b87f545c58d1f1cb1564af19fa20e7cb0f36cb3a417c9ccb42b	124	8	0	0	0	description				monster:20821	screened
 10381	es	49672	deffd494318a9fbd572c88d9e000afe4baa773e9746bf14178ea0b758c0b1959	124	7	0	0	0	description				monster:20821	screened
 10382	en	49673	949ea67bed6ac0353cbbb1c5ef6eb16f3c0b275027eadc5452eb62ea626ea50f	126	6	0	0	0	description				monster:20821	screened
@@ -3438,8 +3438,8 @@ id	locale	source_revision	edition_sha256	source_fields	changed_text	changed_tail
 10544	es	51510	84eccac8f8ae12765a408f2235031697a6e6a48f137ce38790816887cd565d0d	138	9	0	0	0	description				guide:10939,instance:mausoleu_magoas	screened
 10545	en	51509	9b92a745406f7dc6b8fed4d7153e657824d207f3968e30ee2cb2231d589bf4f9	146	38	0	0	0	description				instance:mausoleu_magoas	screened
 10545	es	51509	b7d2b7b2daebaa0961e8721bc7dab3aa3c581fed50bdbdfdb980c6f4707b668e	146	13	0	0	0	description				instance:mausoleu_magoas	screened
-10546	en	50959	9b5f6e0ea7c69d04090fc5b883b1a16d88b4095bdb01b8c0227760fc227bf6d2	94	5	0	0	0	description					screened
-10546	es	50959	a4df8b966ce820351d1bc6710aa188b3ddf195333ce25518d917a07e01fbfa0d	94	6	0	0	0	description					screened
+10546	en	50959	8a4af00beac32ab3931a0d72bffb2f849af8a3b64e706804f46e2f4c56624394	94	19	4	0	0	description			skill:5357		reviewed
+10546	es	50959	1633cb744cb487d91a37b4e372a0899d004dc338bafb4563301e7a9ff1f2f590	94	20	4	0	0	description			skill:5357		reviewed
 10547	en	46305	b0993d4dd7872d0852011676afc72c2296d0dc24157e9a44a90ce58230297fb3	125	5	1	0	0	description					screened
 10547	es	46305	91ffb9a4de5fb501c6412015892df08dd80425aa95ab9373ad1904d573d01ef6	125	10	2	0	0	description					screened
 10548	en	46213	cdfbd8775fcb795b01f4a3574be0fcaca0764df7895df1e41188d57438fa3709	115	13	1	0	0	description				guide:96	screened
@@ -3462,8 +3462,8 @@ id	locale	source_revision	edition_sha256	source_fields	changed_text	changed_tail
 10556	es	46050	077aaadb6171e6e3f93707cb0d0cb2be4757041f685d10d653ac7fe685594ed0	60	6	1	0	0	description				guide:96	reviewed
 10557	en	46047	cf92520f3b79991be66d5b68d369a11042ca2228a965a67d50f8ae830baa0d53	58	7	3	0	0	description					reviewed
 10557	es	46047	2c32f9fd3ff85df724b2e4c770578b7c6496f1b1a3a87a9234e2c6d7e7932f84	58	8	4	0	0	title,description					reviewed
-10558	en	52035	cb6101623dbdb93718ba4d5d191eb044954ff6e7dd0c347e2e0212d9bffd65ac	115	28	0	0	0	description				instance:mausoleu_magoas	screened
-10558	es	52035	bbcaebd6bf4cb1742f0cffe69b989312c058b1fa802c017208f64bd6be245d72	115	19	0	0	0	description		already-corrected=1		instance:mausoleu_magoas	screened
+10558	en	52035	3bfd948cd22eb2a3ef51d0ea7591db24d986d4508b890fd3db8d2ec3bab4549e	115	37	3	0	0	description			skill:5369	instance:mausoleu_magoas	reviewed
+10558	es	52035	f8646777ef031f9e70314ab0a9b7d3c3dfd48698fb589951e840b15b13ce4061	115	30	3	0	0	description		already-corrected=1	skill:5369	instance:mausoleu_magoas	reviewed
 10559	en	51490	76a0378727fd811cdcb6800c3546bf477ac8c9d7d0bf1cae33d0f93b69195b1c	138	28	0	0	0	description				guide:10939,instance:mausoleu_magoas	screened
 10559	es	51490	9cc21230bc8cf36064a88ed51330a4d7cd0cf2fea5edc678c135eb881cca5af6	138	16	0	0	0	description				guide:10939,instance:mausoleu_magoas	screened
 10560	en	51492	62801ea105d1829b5b785a08a426af4f9be7fdcd2fe64dd9355f06cc2321c508	114	29	2	0	0	description					screened
@@ -3540,8 +3540,8 @@ id	locale	source_revision	edition_sha256	source_fields	changed_text	changed_tail
 11031	es	49118	7856b21a9d1851d03807fd716448a6720f6143aef47b6d4e5faaf83a483b3c7b	96	8	0	0	0						screened
 11032	en	50747	d87c91a29c21a4547c86006eaa98aab6da86df52fa5126313241f02e313de6b2	655	211	0	0	0	description					screened
 11032	es	50747	a2dd538ff225664494f53e24d6d9bb17fc0fea048a375a297551f8efa7f3da86	655	7	0	0	0	description					screened
-11039	en	48246	44ea22cea5211c38ca6b43fe524747acd5666f234402f79433342d8ad45541f9	88	7	0	0	0	description				monster:22712,monster:22713	screened
-11039	es	48246	ea48f6bc78f350dea17911b2160d6a349fc71dbd1abe0870c54a0db52986c69c	88	8	0	0	0	description				monster:22712,monster:22713	screened
+11039	en	48246	a86753ab6d72ff3551fb52eacf3891a54dda3b7b9ee20b47b3bb8b11638c36eb	88	28	5	0	0	description			dialogue:watermelon-poring,quest:23443–23449	monster:22712,monster:22713	reviewed
+11039	es	48246	fef6f1337c4d6f5099c6ed7d1d96c14049a73c6eb77b645359839fc26377f640	88	30	5	0	0	description			dialogue:watermelon-poring,quest:23443–23449	monster:22712,monster:22713	reviewed
 11047	en	51672	fdc0a61472251e0a2f2e4c52f574a69b9c09a7d5e0c17e3d6ac5a15bae61fd28	838	111	6	0	0	description				instance:constellation_tower,monster:20994,monster:20995,monster:20996,monster:20998,monster:20999,monster:21000,monster:21001,monster:21002,monster:21003,monster:21004,monster:21005,monster:21006,monster:21007,monster:21008,monster:21009,monster:21010,monster:21011,monster:21012,monster:21013,monster:21014,monster:21015,monster:21016,monster:21017,monster:21018,monster:21019,monster:21020,monster:21021,monster:21022,monster:21023,monster:21024,monster:21025,monster:21026,monster:21027,monster:21028,monster:21029,monster:21030,monster:21031,monster:21032,monster:21033,monster:21034,monster:21035,monster:21036,monster:21037,monster:21038,monster:21039,monster:21040,monster:21041,monster:21042,monster:21043,monster:21044,monster:21045,monster:21046,monster:21047,monster:21325,monster:21326,monster:21327,monster:21328,monster:21329,monster:21330,monster:21331,monster:21332,monster:21333,monster:21334,monster:21335,monster:21336,monster:21337,monster:21338,monster:21339,monster:21340,monster:21341,monster:21342,monster:21343,monster:21344,monster:21345,monster:21346,monster:21347,monster:21348,monster:21349,monster:21350,monster:21351,monster:21352,monster:21353,monster:21354,monster:21355,monster:21356,monster:21357,monster:21358,monster:21359,skill:685,skill:771	screened
 11047	es	51672	80de896d73a40705a382f99f19907347e28c88ef10786c3decc08c6b869e1253	838	59	6	0	0	description		corrected=1		instance:constellation_tower,monster:20994,monster:20995,monster:20996,monster:20998,monster:20999,monster:21000,monster:21001,monster:21002,monster:21003,monster:21004,monster:21005,monster:21006,monster:21007,monster:21008,monster:21009,monster:21010,monster:21011,monster:21012,monster:21013,monster:21014,monster:21015,monster:21016,monster:21017,monster:21018,monster:21019,monster:21020,monster:21021,monster:21022,monster:21023,monster:21024,monster:21025,monster:21026,monster:21027,monster:21028,monster:21029,monster:21030,monster:21031,monster:21032,monster:21033,monster:21034,monster:21035,monster:21036,monster:21037,monster:21038,monster:21039,monster:21040,monster:21041,monster:21042,monster:21043,monster:21044,monster:21045,monster:21046,monster:21047,monster:21325,monster:21326,monster:21327,monster:21328,monster:21329,monster:21330,monster:21331,monster:21332,monster:21333,monster:21334,monster:21335,monster:21336,monster:21337,monster:21338,monster:21339,monster:21340,monster:21341,monster:21342,monster:21343,monster:21344,monster:21345,monster:21346,monster:21347,monster:21348,monster:21349,monster:21350,monster:21351,monster:21352,monster:21353,monster:21354,monster:21355,monster:21356,monster:21357,monster:21358,monster:21359,skill:685,skill:771	screened
 11048	en	49980	97fe2167049ad20bc83bf906cd2818c01a228813a8fc0d046c669dd226ec1673	248	41	2	0	0				monster:Atirador Wootan,monster:Bebê Ísis,monster:Canhão de Fótons,monster:Estrela-do-Mar,monster:Giearth,monster:Goblin,monster:Golem,monster:Jakk Jakk Natalino,monster:Mão de Ferro,monster:Nove-Caudas,monster:Ísis	monster:21546,monster:Atirador Wootan,monster:Bebê Ísis,monster:Canhão de Fótons,monster:Estrela-do-Mar,monster:Giearth,monster:Goblin,monster:Golem,monster:Jakk Jakk Natalino,monster:Mão de Ferro,monster:Nove-Caudas,monster:Ísis,skill:771	screened
@@ -3814,8 +3814,8 @@ id	locale	source_revision	edition_sha256	source_fields	changed_text	changed_tail
 11881	es	51942	b2065540bd9315bf9d182ad57d2f917406e7376ebc7e4b977cf05969f0352a30	523	34	0	0	0					instance:patrulha_aguia	screened
 11897	en	51923	26ed6ef63cb01ece8ba80fffc0c891f8ab8da7b92b5db55711aa5d445445bb9e	159	6	2	0	0	title,description					screened
 11897	es	51923	b343a207afcacd6939af36d70ad6a89604e6e3f35d6d5a89d0c63a33794e7f4a	159	7	2	0	0	title,description					screened
-11898	en	51921	55293213c4dccc197905e7789c6b2f4d75f877c177a6bcaf6f78d65dbaa9d002	117	5	3	0	0	title,description					screened
-11898	es	51921	d389ccbf580dbbdefb86e63b31a2105c5462ad6a88d5b199bee3792b4fdc3470	117	5	3	0	0	title,description					screened
+11898	en	51921	6426282a47563c4537651e9e52de00cd74515b48990a93ae08512490c40d7763	117	34	10	0	1	title,description			npc:Horuru,quest:17650–17662		reviewed
+11898	es	51921	6cf17ff24e782682f2e605d18932ff62d7bc4f4a8d9ebd13d6930fee85c91fd1	117	32	10	0	1	title,description			npc:Horuru,quest:17650–17662		reviewed
 11899	en	51924	a80a68c4d575867f464c73c91fe03a5ddcd3392277e7054381781b21599cea73	216	13	1	0	0	description					screened
 11899	es	51924	d2d04aedf403f55831fea9098a8fe4622073c3c86627c5a182a317bb40d65fd6	216	15	1	0	0	description		corrected=1			screened
 11900	en	51925	b6c8139f3caa7036701047810c2fa9693848c497a8debcb49cd07c5615aea5dd	51	18	2	0	0	description			quest:18134		reviewed
