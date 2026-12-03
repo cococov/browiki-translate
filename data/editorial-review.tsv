@@ -1054,8 +1054,8 @@ id	locale	source_revision	edition_sha256	source_fields	changed_text	changed_tail
 627	es	46838	b2b380c7f6859b035d868a6abb2d2c5d2b32d3cdd9248eb5a70481de94854480	358	154	0	0	0	description					reviewed
 628	en	51557	5fa8cbc5c9288b85b19f2702575898da25fdbdc370182f5fd58f0a0fff03b6f9	224	23	0	0	0	description				guide:10939,instance:glastheim_infernal,instance:mausoleu_magoas	screened
 628	es	51557	95d7ec0a15fd9924c79e2cb6a34c119f07bbbf4a4189858d210aa550e1e83616	224	12	1	0	0	description				guide:10939,instance:glastheim_infernal,instance:mausoleu_magoas	screened
-629	en	46841	4974e3db43390d11a688c5df03c74e130d7b6df8c36696514c1a2e07e90e46de	58	3	0	0	0						screened
-629	es	46841	841fb466578c3793307154ce38b3b62e62bbb080a00db1b08398499f89f9207b	58	4	0	0	0	description					screened
+629	en	46841	4974e3db43390d11a688c5df03c74e130d7b6df8c36696514c1a2e07e90e46de	58	3	0	0	0				skill:68		screened
+629	es	46841	841fb466578c3793307154ce38b3b62e62bbb080a00db1b08398499f89f9207b	58	4	0	0	0	description			skill:68		screened
 630	en	51968	622d0a8cdad36ad869f94325f9cba1f6b9312658fe2295015b04bcd4c6f3ecc8	70	17	2	0	0	description					screened
 630	es	51968	bfe62d9a9cc073a61709c6d47bc5355d3b5f010683cac905544473fee719c8b4	70	9	2	0	0	description					screened
 631	en	46842	8ab21d94e82e95985fe2da156d72af491e73dc512d16304ef8dd132a8afaba09	79	5	0	0	0	description					screened
@@ -1080,8 +1080,8 @@ id	locale	source_revision	edition_sha256	source_fields	changed_text	changed_tail
 640	es	46850	033d81b9da0e36254b6d78c3667f1fb4c42e02fe689b4e18f246ad5f9f6e0e29	53	6	1	0	0	description		corrected=1			screened
 641	en	51257	50d3e5c330dd5ac12601010b04d96a6b49b8324aacd5ebf7e7a259724b992582	223	15	0	0	0	description				instance:edda_biolab	screened
 641	es	51257	82dc39c4ad2f280e68a7c9c48e462a61344d00dae406451a4711b946efff497e	223	16	1	0	0	description		already-corrected=1		instance:edda_biolab	screened
-642	en	39653	e8fe57bc6e8c487448988f55f1459ba640eef63fd08f06cf86a02556fb9ad649	35	3	2	0	0	description				guide:2323	screened
-642	es	39653	262a0b33c933b46fbd36ff581220de6835cee69af624fa0bdb58c0f054ffbd2e	35	3	2	0	0	description		equivalent=1		guide:2323	screened
+642	en	39653	e8fe57bc6e8c487448988f55f1459ba640eef63fd08f06cf86a02556fb9ad649	35	3	2	0	0	description			skill:1014	guide:2323	screened
+642	es	39653	262a0b33c933b46fbd36ff581220de6835cee69af624fa0bdb58c0f054ffbd2e	35	3	2	0	0	description		equivalent=1	skill:1014	guide:2323	screened
 643	en	46851	f637dcfb9ee034a5151ac190dd2b5528ad93ba3ea7e7e01433c2d6d64b81ae74	68	4	0	0	0						screened
 643	es	46851	b2c974a42908603c15714677cc08b8aa8c682769e0d871e0d9bc6ecf0af5f1ec	68	4	0	0	0						screened
 644	en	46852	c0db775e09dd9ce0f580a5af727411a72f6bd3be0326e77d1d941a0b5288d191	83	8	1	0	0	description				item:29147	screened
@@ -1102,8 +1102,8 @@ id	locale	source_revision	edition_sha256	source_fields	changed_text	changed_tail
 651	es	46860	ac017493e36d4390645e34525064b4b415cf7eda4267b28cc14cdb14ca277c3b	28	4	1	0	0	description					reviewed
 652	en	51977	783e5e1168d95de01afc3998c6e41b88149b62d3a0009d2c9b0fb312eb8f5b41	412	31	2	0	0	description				guide:10939,instance:edda_biolab,instance:glastheim_infernal,instance:ilha_bios,instance:mausoleu_magoas	screened
 652	es	51977	a3afcbc04cedbc4b9ce4f781dde467938072a7e4704f8773cd9f5400fba44f85	412	25	2	0	0	description		corrected=2		guide:10939,instance:edda_biolab,instance:glastheim_infernal,instance:ilha_bios,instance:mausoleu_magoas	screened
-653	en	46863	375e06baf9147c952d1a5e94736e3478aec8d926b5c26393c761f18f95665fd6	76	3	1	0	0	description					screened
-653	es	46863	f9a383b4fcfff794357232fa04a018dcc95aea5b13fe34c2c78923977737b761	76	8	1	0	0	description					screened
+653	en	46863	375e06baf9147c952d1a5e94736e3478aec8d926b5c26393c761f18f95665fd6	76	3	1	0	0	description			skill:2042		screened
+653	es	46863	f9a383b4fcfff794357232fa04a018dcc95aea5b13fe34c2c78923977737b761	76	8	1	0	0	description			skill:2042		screened
 654	en	51980	45d88123913d61708a3b2984dd6dd67dc71644d32693c93bb6c564e1deed338e	93	6	1	0	0	description					screened
 654	es	51980	3af46714df7b21ecb2c14e225a229c609cc207805234ba1705c848d8da934881	93	11	1	0	0	description					screened
 655	en	46865	2fbbfd64a78d35ff9847862d3fa6f6b10e8fa177de2e45cf3ecd2ec32fe6443e	59	2	0	0	0	description					screened
@@ -1114,8 +1114,8 @@ id	locale	source_revision	edition_sha256	source_fields	changed_text	changed_tail
 657	es	46868	0d4f76d7773ee979516d6aebcefa8f31233386d303dd7c8d5b8915922421f1ac	97	5	0	0	0	description					screened
 658	en	39839	0e344b03e90ea3ae2b0ce32e444988ffa90ebac37c804c1cc501b5d56379aa52	61	5	2	0	0	description					screened
 658	es	39839	dcd21fd3e937701f305d29011748e99d04043538139036193ef51993066fefa8	61	6	2	0	0	description					screened
-659	en	51981	ee0ef69e6e4a9fa89ede58dc2cf8c0c7338c3d1b83b372f7910d654e174ef28b	66	5	1	0	0	description					screened
-659	es	51981	1c6077d064fb14afaf9fb6fccf32908291f3a5137561d72c4674c4d9a1655058	66	6	1	0	0	description					screened
+659	en	51981	ee0ef69e6e4a9fa89ede58dc2cf8c0c7338c3d1b83b372f7910d654e174ef28b	66	5	1	0	0	description			skill:2053		screened
+659	es	51981	1c6077d064fb14afaf9fb6fccf32908291f3a5137561d72c4674c4d9a1655058	66	6	1	0	0	description			skill:2053		screened
 660	en	51404	29ea7658f6b29789a34d010e1a342fd44100c83e29192c84fed752db76c40aa6	289	11	0	0	0	description				guide:10939,instance:edda_biolab,instance:mausoleu_magoas	screened
 660	es	51404	8cdf5220cad0e9dee2413712ad6dffdc347a708bd540723c30cbc2500c09d1eb	289	14	0	0	0	description				guide:10939,instance:edda_biolab,instance:mausoleu_magoas	screened
 661	en	46871	cdb7c8bcd2309850e2519c88fe2670cf3c3cae401bf39f51351504a4a8b6a891	125	11	0	0	0	description					screened
@@ -1128,12 +1128,12 @@ id	locale	source_revision	edition_sha256	source_fields	changed_text	changed_tail
 664	es	46874	0dc368d19a7a0ca08cab6a80e270a3d6b28b5bea7da7ac899aed9250503c8e60	75	7	2	0	0	description		corrected=1			screened
 665	en	46875	1744ffd66af3b2c4a9f8040a83924ce77b53f876b62cbeb04114c7bf027bad89	107	10	0	0	0	description					screened
 665	es	46875	fcc2907f761d6b1a3f33005cec419402a41226d0b3e493314bfe7d2e07ce19d3	107	10	0	0	0	description					screened
-666	en	46876	0d2f5f7d0b226d8a7740ef12ecff3a4bb54c50ba9bb5e87ad378bf0b0b4cbe9b	90	4	0	0	0	description					screened
-666	es	46876	86d5a37732c70516c0d4c4ec06aa2ab3681b8be64247e5efad6949e992d29bd9	90	4	0	0	0	description					screened
+666	en	46876	0d2f5f7d0b226d8a7740ef12ecff3a4bb54c50ba9bb5e87ad378bf0b0b4cbe9b	90	4	0	0	0	description			skill:2046		screened
+666	es	46876	86d5a37732c70516c0d4c4ec06aa2ab3681b8be64247e5efad6949e992d29bd9	90	4	0	0	0	description			skill:2046		screened
 667	en	46877	0b1ac7e00a2ecf03692d69dfe0d4bdf2017605e997539346fa08c932c77410b8	93	3	0	0	0						screened
 667	es	46877	f634e4c58214a3494f33e07b49f25e59dc0611bb94fa17a076d548b25b9e9240	93	5	0	0	0			already-corrected=1			screened
-668	en	46878	9944fbc5770be566deaff72afdf75024af7b7fbe61a1fe57ed0836a4efbfc53c	79	4	1	0	0	description				instance:sonho_sombrio	screened
-668	es	46878	d392af9a4c95ce09725b581a0641073e8b5afc9987e1470a6eefc44aea7cc32d	79	5	1	0	0	description				instance:sonho_sombrio	screened
+668	en	46878	9944fbc5770be566deaff72afdf75024af7b7fbe61a1fe57ed0836a4efbfc53c	79	4	1	0	0	description			skill:2050	instance:sonho_sombrio	screened
+668	es	46878	d392af9a4c95ce09725b581a0641073e8b5afc9987e1470a6eefc44aea7cc32d	79	5	1	0	0	description			skill:2050	instance:sonho_sombrio	screened
 669	en	46879	69d803d80414182599b45b09691e9205e3439dbd471ca3beb32cf23db0ef65f4	71	8	0	0	0	description					screened
 669	es	46879	c76c44972c95faf619c320077db8ca6a66d8ccca0d052d46deda6445d22e7358	71	12	0	0	0	description					screened
 670	en	46880	ca2ed6b3e9844616e030b1c2734764da3286b16d0b0b2a9b816c0c4ce71375ff	78	4	0	0	0	description					screened
