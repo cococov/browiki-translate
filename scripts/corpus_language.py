@@ -52,6 +52,15 @@ LEVEL_RANGE = re.compile(r"\[Nv\.\s*(\d+)\s*~\s*(\d+)\]")
 BLOCK_TAGS = {"td", "th", "li", "span", "p", "b", "i", "code", "small", "font", "em", "strong"}
 
 
+def active_skill_type(node, source, locale):
+    if node.tag != "td" or len(node) or source.strip() != "Ativa":
+        return None
+    label = node.getprevious()
+    if label is not None and label.tag in {"td", "th"} and normalize(label.text_content()) == "Tipo":
+        return preserve_space(source, "Active" if locale == "en" else "Activa")
+    return None
+
+
 def cast_time_component(context, value, locale):
     # The two operands in a skill's casting row share a unit after their spans.
     if not ("," in value or "Nv." in value):

@@ -184,6 +184,39 @@
     }
   },
   {
+    "page": 691,
+    "revision": 47094,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:371": "bROWiki and the Portuguese CH_TIGERFIST tooltip require Raging Thrust (O Último Dragão). The English and Spanish tooltip descriptions instead name Raging Quadruple Blow / Golpe Furioso Cuádruple. The prerequisites and combo table are preserved; both descriptions are identified in the text."
+    }
+  },
+  {
+    "page": 697,
+    "revision": 47100,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:2348": "bROWiki states that Energy Gain can coexist with both Revitalize and Convert. The Portuguese SR_GENTLETOUCH_REVITALIZE tooltip prohibits combining it with Convert only, while the English and Spanish descriptions also prohibit Energy Gain. Both readings are identified on the page."
+    }
+  },
+  {
+    "page": 713,
+    "revision": 47112,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:2335": "LATAM SkillInfoList lists 40 SP at every level. The bROWiki table lists 80, 70, 60, 50 and 40 SP; its header has another inconsistent formula. The localized rows identify the client cost and preserve the varying bROWiki costs. The English and Spanish tooltips also specify single-target magic attacks."
+    }
+  },
+  {
     "page": 730,
     "revision": 47204,
     "locales": [
@@ -242,6 +275,51 @@
     }
   },
   {
+    "page": 811,
+    "revision": 41966,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:3008": "For 120 DEX and 120 LUK, the Portuguese success formula yields about 79.17% at skill level 10. Its rounded 80% example omits the level. The example now identifies that assumption."
+    }
+  },
+  {
+    "page": 827,
+    "revision": 49387,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:3023": "The source header gives a 3×3 minimum and duration 4 × level. Its rows and all three KG_KAGEHUMI client descriptions give 5×5 to 13×13 and 5–9 seconds, respectively. The localized header matches the rows and client."
+    }
+  },
+  {
+    "page": 829,
+    "revision": 49386,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:3026": "The bROWiki example spends 95 of the original 100 SP with a 5% discount from Mikatsuki. The parity of the remaining SP determines the MATK modifier. A positive modifier requires that the remaining SP be even, so the starting SP must have the same parity as the final cost."
+    }
+  },
+  {
+    "page": 846,
+    "revision": 46658,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "item:1031": "The iron-arrow row labels the ingredient Pequeno Chifre Maligno (client 1038) but links to Mantis Scythe (1031). The cursed-arrow row links the same Portuguese label correctly to 1038. Both identities are provided in the ambiguous row; ingredient, quantity and href stay aligned.",
+      "item:2328": "Wooden Mail IDs 2328/2329 and Silver Robe IDs 2332/2333 have identical names in all three client locales but yield different quantities. The guide identifies the variants by ID."
+    }
+  },
+  {
     "page": 856,
     "revision": 46384,
     "locales": [
@@ -250,6 +328,29 @@
     ],
     "notes": {
       "skill:145": "Revision 46384, Fatal Blow. The bROWiki table and Portuguese LATAM skill description start the Stun chance at Bash level 6. The English and Spanish LATAM descriptions both specify level 5. The exact server threshold has not been established."
+    }
+  },
+  {
+    "page": 876,
+    "revision": 49268,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "item:12000": "bROWiki labels item 12000 as a level 2 Frost Diver scroll. Its LATAM client names and use descriptions identify it as level 5. The other scroll in the row (700) is level 1.",
+      "item:4323": "The link labeled Carta Hatii points to 4323, Hatii Bebe Card. Its client description confirms the Frost Diver autocast; the adult Hatii card increases the chance when equipped alongside it."
+    }
+  },
+  {
+    "page": 896,
+    "revision": 49975,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:28025": "The map landmark Lápide do Viajante appears in the LATAM NPC table at 28025–28029 with the same names: Traveler’s Stone Monument / Estela del viajero."
     }
   },
   {
@@ -399,6 +500,17 @@
     ]
   },
   {
+    "page": 2145,
+    "revision": 49032,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "source:rough-stone-yield": "The paragraph gives 6–10 fragments from a rough stone. The table below gives 1–5 and no source explains the difference. Keep both figures where the Portuguese revision places them."
+    }
+  },
+  {
     "page": 2151,
     "revision": 43987,
     "locales": [
@@ -425,6 +537,17 @@
     "provisionalTerms": [
       "item:19979"
     ]
+  },
+  {
+    "page": 2159,
+    "revision": 28082,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "source:level-brackets": "The source EXP table includes level 41 in both its first and second ranges. Retain the two ranges as printed in revision 28082."
+    }
   },
   {
     "page": 2166,
@@ -499,6 +622,29 @@
     ]
   },
   {
+    "page": 2239,
+    "revision": 39893,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "source:instance-duration": "The Portuguese revision gives 2 hours 30 minutes for the instance. LATAM quest 3136 describes a 4-hour dungeon timer. Report the Portuguese duration in the table and record the client discrepancy."
+    }
+  },
+  {
+    "page": 2263,
+    "revision": 27898,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:18519": "Revision 27898 calls the card seller Mione and the race official Ízis. The client dialogue in dc96809d1463c0c9f5ec38da5a09aceb5249a3c9dc31e607e837fe93041fb6a0.csv assigns both the exchange and the race result report to Roku. Navi places Roku at malangdo 215, 201. The source retains 215, 211 in its navigation link.",
+      "source:beginning-compass": "The Portuguese source gives (21, 204) for the Beginning Compass. The client names the device but has no navi coordinates for it. Preserve the coordinates from revision 27898."
+    }
+  },
+  {
     "page": 2268,
     "revision": 35762,
     "locales": [
@@ -535,6 +681,28 @@
       "monster:2332",
       "monster:2333"
     ]
+  },
+  {
+    "page": 2289,
+    "revision": 39003,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "monster:2328": "Revision 39003 uses MA_DRUM (2328) for both the cauldrons and the gongs. Client dialogue rows fX9KCA and fn9KCA display separate labels but do not establish separate monster IDs."
+    }
+  },
+  {
+    "page": 2293,
+    "revision": 39803,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "source:reward-links": "The original repeats Moedas Esplendor (6081) and Erva-Mate (12814) in the infobox but the steps link to unrelated items 1061 and 12514. Both walkthrough links now use the reward IDs from the same revision."
+    }
   },
   {
     "page": 2300,
@@ -795,6 +963,39 @@
     ],
     "notes": {
       "skill:5266": "The source formula uses a flat ×10 mastery multiplier. All three LATAM tooltips give ×10 at level 1 through ×100 at level 10. The localized formula includes the Overslash level."
+    }
+  },
+  {
+    "page": 10429,
+    "revision": 51483,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:5227": "The PT level table lists 45, 55, 65, 75 and 85 SP. LATAM skillinfolist levels for AG_TORNADO_STORM give 78, 82, 86, 90 and 94, consistent with the 74 + 4 × skill level formula in the same revision. Both localized tables use the client costs."
+    }
+  },
+  {
+    "page": 10431,
+    "revision": 51478,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:5229": "The PT lead gives 3 seconds while the infobox gives 5. The PT-BR client tooltip for AG_FLORAL_FLARE_ROAD specifies 5 seconds, with hits every 0.5 seconds. The EN and ES tooltips do not specify a duration. The localized lead and summary use 5 seconds."
+    }
+  },
+  {
+    "page": 10432,
+    "revision": 52076,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:5230": "The PT table gives 4,450% for the meteorites at level 7. All three AG_ASTRAL_STRIKE tooltips give 4,550%. This is the meteorite value, distinct from the normal asteroid impact and the enhanced impact against Undead and Dragon monsters."
     }
   },
   {

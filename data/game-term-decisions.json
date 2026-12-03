@@ -80,6 +80,11 @@
       "status": "verified",
       "version": "client",
       "location": "LATAM SkillDescript, status effect named in the description of the specified skill ID."
+    },
+    "client-quest-3137": {
+      "status": "verified",
+      "version": "navigation",
+      "location": "System/{english,spanish}/OngoingQuestInfoList_True.lub, quest 3137.Title. Quest 3136.Description independently names the same instance boss."
     }
   },
   "maps": {
@@ -687,6 +692,38 @@
       "ptAliases": [
         "Detale Esqueleto"
       ]
+    },
+    "monster:2022": {
+      "code": "S_NYDHOG",
+      "sourcePage": 2239,
+      "names": {
+        "pt": [
+          "Sombra de Nidhogg",
+          "browiki"
+        ],
+        "es": [
+          "Sombra de Nidhogg",
+          "client-quest-3137"
+        ],
+        "en": [
+          "Nidhoggur's Shadow",
+          "client-quest-3137"
+        ]
+      },
+      "journal": {
+        "quest": 3137,
+        "field": "Title"
+      },
+      "clientAliases": {
+        "en": [
+          [
+            "Shadow of Nidhogg",
+            "client-dialogue"
+          ]
+        ]
+      },
+      "dialogueKey": "HQMYDA",
+      "dialogueFile": "data/i18n/sc/c4bd7c0425fcc73dfa225636b4f6cbfecbad7eb80350f70fe7efb97520b6912c.csv"
     }
   },
   "linkedForms": {
@@ -1449,6 +1486,42 @@
       "databaseLabels": {
         "es": "Ferlock"
       }
+    },
+    "2020": {
+      "key": "tP2/CA",
+      "code": "RHYNCHO",
+      "sourcePage": 2239,
+      "pt": "Ryncho"
+    },
+    "2021": {
+      "key": "tf2/CA",
+      "code": "PHYLLA",
+      "sourcePage": 2239,
+      "pt": "Phylla"
+    },
+    "2320": {
+      "key": "a39KCA",
+      "code": "BAKONAWA_1",
+      "sourcePage": 2289,
+      "pt": "Bakonawa"
+    },
+    "2321": {
+      "key": "h39KCA",
+      "code": "BAKONAWA_2",
+      "sourcePage": 2289,
+      "pt": "Bakonawa Depois da Lua"
+    },
+    "2322": {
+      "key": "i39KCA",
+      "code": "BAKONAWA_3",
+      "sourcePage": 2289,
+      "pt": "Bakonawa Enfurecido"
+    },
+    "2334": {
+      "key": "jX9KCA",
+      "code": "G_WAKWAK",
+      "sourcePage": 2289,
+      "pt": "Fantoche de Bakonawa"
     }
   },
   "statTooltips": {
@@ -2218,6 +2291,42 @@
       ],
       "pt": "Um cadáver de Laphine",
       "esNavigation": "Dandy"
+    },
+    "17194": {
+      "at": [
+        "ra_in01",
+        235,
+        194
+      ],
+      "pt": "Katinshuell",
+      "esNavigation": "Catinshuell",
+      "esActor": "Katinshuell",
+      "quest": 8108,
+      "field": "Title"
+    },
+    "17196": {
+      "at": [
+        "rachel",
+        73,
+        244
+      ],
+      "pt": "Lachellen",
+      "esNavigation": "Lachelles",
+      "esActor": "Lachellen",
+      "quest": 8107,
+      "field": "Title"
+    },
+    "20421": {
+      "at": [
+        "yuno",
+        129,
+        156
+      ],
+      "pt": "Luc Tomwa",
+      "esNavigation": "Corazón de cadena",
+      "esActor": "Chainheart",
+      "quest": 10090,
+      "field": "Summary"
     }
   },
   "statusEffects": {

@@ -611,7 +611,7 @@ description = ["A request from one of Freya’s followers leads to a mage who ca
 ["2190"]
 revision = 40672
 source = "Mistério de Bruspetti"
-description = ["Begin with the NPC “Katinshuell” at ra_in01 (235, 194). The quest requires base level 50.", "Empieza con el personaje «Catinshuell» en ra_in01 (235, 194). Necesitas nivel base 50."]
+description = ["Start with Katinshuell at ra_in01 (235, 194) to investigate the disappearance of Bruspetti. You need base level 50.", "Habla con Katinshuell en ra_in01 (235, 194) para investigar la desaparición de Bruspetti. Necesitas nivel base 50."]
 
 ["2191"]
 revision = 40863
@@ -827,7 +827,8 @@ description = ["Meet Garton in Manuk and prove you can face the local monsters."
 ["2239"]
 revision = 39893
 source = "Ninho de Nidhogg"
-description = ["Investigate the enigmatic gate guarded by two petrified figures and enter Nidhogg’s Nest.", "Investiga la puerta enigmática que custodian dos figuras petrificadas y entra en el Nido de Nidhogg."]
+description = ["Investigate the mysterious gate guarded by two petrified figures and enter Nidhoggur's Nest.", "Investiga la puerta que custodian dos figuras petrificadas y entra en el Nido de Nidhogg."]
+title = ["Nidhoggur's Nest", "Nido de Nidhogg"]
 
 ["2240"]
 revision = 27997
@@ -930,14 +931,14 @@ description = ["Meet the detective in Malangdo to obtain the adventure card for 
 ["2263"]
 revision = 27898
 source = "Corrida Duruduru"
-title = ["Duruduru Race", "Carrera Duruduru"]
-description = ["Visit Mione on Malangdo to obtain the adventure card for the Duruduru race.", "Visita a Mione en Malangdo para obtener la tarjeta de aventura de la carrera Duruduru."]
+title = ["Nyadventure-Duruduru Race", "Miauventura: Carrera Duruduru"]
+description = ["Obtain Adventure Card A from Roku and visit the five compasses on Malangdo in the order given by your quest log.", "Consigue la Carta Aventura A de Roku y visita las cinco brújulas de Malangdo en el orden que indica tu diario."]
 
 ["2264"]
 revision = 39018
 source = "Ache os Biscoitos"
-title = ["Find the Biscuits", "Encuentra las galletas"]
-description = ["Help Cleanyang look for the missing biscuits on Malangdo.", "Ayuda a Cleanyang a buscar las galletas que faltan en Malangdo."]
+title = ["The Origin of Bugs", "El origen de los bichos"]
+description = ["Help Cleanyang find the biscuits hidden aboard the ship and discover why the bugs keep coming back.", "Ayuda a Cleanyang a encontrar las galletas escondidas en el barco y a descubrir por qué siguen apareciendo bichos."]
 
 ["2266"]
 revision = 39010
@@ -949,6 +950,7 @@ title = ["Help the Bad Cats in Danger!", "¡Ayuda a los gatos malos en peligro!"
 revision = 39019
 source = "Humor dos Jogadores"
 description = ["Begin with the NPC “Cat Gamers Director” at mal_in01 (31, 210). The quest requires base level 60.", "Empieza con el personaje «Director de Cat Gamers» en mal_in01 (31, 210). Necesitas nivel base 60."]
+title = ["The Mood of the Players", "Estado de ánimo de los jugadores"]
 
 ["2268"]
 revision = 35762
@@ -2506,3 +2508,48 @@ revision = 50301
 source = "Talentos"
 title = ["Talents", "Talentos"]
 description = ["Fourth-job characters gain talent points from Base Level 201. Learn how each talent affects damage, healing and resistance and how to spend or reset your points.", "A partir del nivel base 201, las cuartas clases reciben puntos de talento. Consulta cómo influyen en el daño, la curación y la resistencia y cómo asignarlos o reiniciarlos."]
+
+["10420"]
+revision = 50868
+source = "Projeção Maldita"
+description = ["Deals Undead magic damage to one target and temporarily negates its magic immunity. The status applies even if the attack misses.", "Inflige daño mágico de elemento Muerto viviente a un objetivo y anula temporalmente su inmunidad mágica. El estado se aplica incluso si el ataque falla."]
+
+["10422"]
+revision = 51756
+source = "Cascata de Cristal"
+description = ["Summons crystals that deal Water magic damage to enemies around you every 0.5 seconds for 4 seconds.", "Invoca cristales que infligen daño mágico de elemento Agua a los enemigos a tu alrededor cada 0,5 segundos durante 4 segundos."]
+
+["10423"]
+revision = 51757
+source = "Portal do Submundo"
+description = ["Creates an illusory portal on the ground. Enemies within its area take Dark magic damage every 0.3 seconds.", "Crea un portal ilusorio en el suelo. Los enemigos dentro del área reciben daño mágico de elemento Oscuro cada 0,3 segundos."]
+
+["10425"]
+revision = 51758
+source = "Espíritos Ancestrais"
+description = ["Summons spirits to deal Ghost magic damage to the target and nearby enemies. The number of spirits increases with skill level.", "Invoca espíritus que infligen daño mágico de elemento Fantasma al objetivo y a los enemigos cercanos. El número de espíritus aumenta con el nivel de habilidad."]
+
+["10426"]
+revision = 52108
+source = "Stratum Tremor"
+description = ["Shakes the selected area, dealing Earth magic damage to enemies every 0.4 seconds.", "Hace temblar el área seleccionada e inflige daño mágico de elemento Tierra a los enemigos cada 0,4 segundos."]
+
+["10429"]
+revision = 51483
+source = "Ciclone"
+description = ["Creates a cyclone on the ground. It deals Wind magic damage every 0.3 seconds for 3 seconds.", "Crea un ciclón en el suelo. Inflige daño mágico de elemento Viento cada 0,3 segundos durante 3 segundos."]
+
+["10430"]
+revision = 46302
+source = "Perícia com Cajado de Duas Mãos"
+description = ["Increases S.MATK while you wield a two-handed staff.", "Aumenta tu S.ATQM mientras usas un báculo de dos manos."]
+
+["10431"]
+revision = 51478
+source = "Vereda Floral Incandescente"
+description = ["Creates a trail of fiery flowers that deals Fire magic damage every 0.5 seconds for 5 seconds.", "Crea un sendero de flores de fuego que inflige daño mágico de elemento Fuego cada 0,5 segundos durante 5 segundos."]
+
+["10432"]
+revision = 52076
+source = "Colisão Astral"
+description = ["Drops an asteroid followed by 6 seconds of meteorites. The initial impact deals extra damage to Undead and Dragon monsters.", "Deja caer un asteroide y después meteoritos durante 6 segundos. El impacto inicial inflige daño adicional a monstruos de las razas Muerto viviente y Dragón."]

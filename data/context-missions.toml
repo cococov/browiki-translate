@@ -738,6 +738,97 @@
 "Encantamento" = ["Enchanting", "Encantamiento"]
 "Regen. de" = ["Recovery of", "Recuperación de"]
 
+# bROWiki oldid=50868
+[10420]
+"Projeta uma magia infectante em um alvo único." = ["Casts an infectious spell on a single target.", "Lanzas un hechizo infeccioso contra un solo objetivo."]
+"Tem 100% de chance de infligir o estado de [" = ["Has a 100% chance to inflict [", "Tiene un 100% de probabilidad de aplicar ["]
+"Negação Mágica" = ["Magic Nullification", "Anulación mágica"]
+"] no oponente." = ["] on the target.", "] al objetivo."]
+"Duração da Negação" = ["Nullification duration", "Duración de la anulación"]
+"Cancela a" = ["Temporarily disables the", "Anula temporalmente la"]
+"Imunidade Mágica" = ["magic immunity", "inmunidad mágica"]
+"do alvo." = ["of the target.", "del objetivo."]
+"Essa é a única habilidade de propriedade" = ["bROWiki identifies this as the only skill that deals", "bROWiki identifica esta habilidad como la única que inflige daño de elemento"]
+"no jogo." = ["damage in this revision.", "en esta revisión."]
+"Inflige o efeito mesmo se o usuário errar o oponente." = ["The status is applied even if the attack misses.", "El estado se aplica incluso si el ataque falla."]
+"ATQM = {[Dano base + (5 × FEI)] × (Nv. base ÷ 100)}%" = ["MATK = [(Base damage + 5 × SPL) × (Base Level ÷ 100)]%", "ATQM = [(Daño base + 5 × HEC) × (nivel base ÷ 100)]%"]
+
+# bROWiki oldid=51756
+[10422]
+"Cria uma chuva de cristais que dura 4 segundos." = ["Summons a rain of crystals around you for 4 seconds.", "Invocas una lluvia de cristales a tu alrededor durante 4 segundos."]
+"A cada 0,5 segundos, causa dano mágico de propriedade" = ["Every 0.5 seconds, the crystals deal", "Cada 0,5 segundos, los cristales infligen daño mágico de elemento"]
+"ao seu redor." = ["magic damage to nearby enemies.", "a los enemigos a tu alrededor."]
+"Não atinge oponentes no" = ["Cannot hit enemies standing on", "No alcanza a los enemigos que están sobre"]
+"ATQM = {[Dano base + (5 × FEI)] × (Nv. base ÷ 100)}%" = ["MATK = [(Base damage + 5 × SPL) × (Base Level ÷ 100)]%", "ATQM = [(Daño base + 5 × HEC) × (nivel base ÷ 100)]%"]
+"Encantamento" = ["Enchanting", "Encantamiento"]
+
+# bROWiki oldid=51757
+[10423]
+"Cria no chão a ilusão de um portal para o mundo das trevas por alguns segundos." = ["Creates an illusory portal to the underworld on the ground for a few seconds.", "Creas en el suelo la ilusión de un portal al inframundo durante unos segundos."]
+"A cada 0,3 segundos, causa dano mágico de propriedade" = ["Every 0.3 seconds, the portal deals", "Cada 0,3 segundos, el portal inflige daño mágico de elemento"]
+"na área." = ["magic damage to enemies in the area.", "a los enemigos dentro del área."]
+"Não atinge oponentes em" = ["Cannot hit enemies standing on", "No alcanza a los enemigos que están sobre"]
+"ATQM = {[Dano base + (5 × FEI)] × (Nv. base ÷ 100)}%" = ["MATK = [(Base damage + 5 × SPL) × (Base Level ÷ 100)]%", "ATQM = [(Daño base + 5 × HEC) × (nivel base ÷ 100)]%"]
+"Encantamento" = ["Enchanting", "Encantamiento"]
+"Regen. de" = ["Recovery of", "Recuperación de"]
+
+# bROWiki oldid=51758
+[10425]
+"Invoca espíritos de tempos antigos para atacarem um alvo." = ["Summons ancient spirits to strike a target.", "Invocas espíritus ancestrales para atacar al objetivo."]
+"Causa dano mágico de propriedade" = ["The spirits deal", "Los espíritus infligen daño mágico de elemento"]
+"em todos ao redor do oponente." = ["magic damage to the target and nearby enemies.", "al objetivo y a los enemigos cercanos."]
+"por Espírito" = ["per spirit", "por espíritu"]
+"Espíritos" = ["Spirits", "Espíritus"]
+"ATQM = {[Dano base + (3 × FEI)] × (Nv. base ÷ 100)}%" = ["MATK = [(Base damage + 3 × SPL) × (Base Level ÷ 100)]%", "ATQM = [(Daño base + 3 × HEC) × (nivel base ÷ 100)]%"]
+"Encantamento" = ["Enchanting", "Encantamiento"]
+
+# bROWiki oldid=52108
+[10426]
+"Move estratos de terra no terreno selecionado." = ["Shakes the ground in the targeted area.", "Haces temblar el suelo en el área seleccionada."]
+"A cada 0,4 segundos, causa dano mágico de propriedade" = ["Every 0.4 seconds, the tremor deals", "Cada 0,4 segundos, el temblor inflige daño mágico de elemento"]
+"em todos os oponentes." = ["magic damage to enemies in the area.", "a los enemigos dentro del área."]
+"Não atinge oponentes em" = ["Cannot hit enemies standing on", "No alcanza a los enemigos que están sobre"]
+"Dano = {[Dano base + (5 × FEI)] × (Nv. base ÷ 100)}%" = ["Damage = [(Base damage + 5 × SPL) × (Base Level ÷ 100)]%", "Daño = [(Daño base + 5 × HEC) × (nivel base ÷ 100)]%"]
+
+# bROWiki oldid=51483
+[10429]
+"Movimenta o ar com a mão, criando um ciclone de 3 segundos chão." = ["Creates a cyclone on the ground for 3 seconds.", "Creas un ciclón en el suelo que dura 3 segundos."]
+"A cada 0,3 segundos, causa dano mágico propriedade" = ["Every 0.3 seconds, the cyclone deals magic damage of the following element:", "Cada 0,3 segundos, el ciclón inflige daño mágico de elemento"]
+"Não causa dano em cima do" = ["Deals no damage to enemies standing on", "No inflige daño a los enemigos que están sobre"]
+"ATQM = {[Dano base + (5 × FEI)] × (Nv. base ÷ 100)}%" = ["MATK = [(Base damage + 5 × SPL) × (Base Level ÷ 100)]%", "ATQM = [(Daño base + 5 × HEC) × (nivel base ÷ 100)]%"]
+"45" = ["78", "78"]
+"55" = ["82", "82"]
+"65" = ["86", "86"]
+"75" = ["90", "90"]
+"85" = ["94", "94"]
+
+# bROWiki oldid=46302
+[10430]
+"Cajado de Duas Mãos" = ["Two-handed staff", "Báculo de dos manos"]
+"Aprimora seus movimentos mágicos com varinhas." = ["Improves your mastery of two-handed staves.", "Mejoras tu dominio de los báculos de dos manos."]
+"Ao equipar armas do tipo Cajado de Duas mãos, aumenta seu" = ["Wielding a two-handed staff increases your", "Al equipar un báculo de dos manos, aumenta tu"]
+"Não funciona com cajados de uma mão." = ["The bonus does not apply to one-handed staves.", "Los báculos de una mano no reciben esta bonificación."]
+
+# bROWiki oldid=51478
+[10431]
+"Abre uma trilha de flores de magma no chão por 3 segundos." = ["Creates a trail of fiery flowers on the ground for 5 seconds.", "Creas en el suelo un sendero de flores de fuego que dura 5 segundos."]
+"A cada 0,5 segundos, causa dano mágico propriedade" = ["Every 0.5 seconds, the flowers deal", "Cada 0,5 segundos, las flores infligen daño mágico de elemento"]
+"em quem estiver na área." = ["magic damage to enemies in the area.", "a los enemigos dentro del área."]
+"ATQM = {[Dano base + (5 × FEI)] × (Nv. base ÷ 100)}%" = ["MATK = [(Base damage + 5 × SPL) × (Base Level ÷ 100)]%", "ATQM = [(Daño base + 5 × HEC) × (nivel base ÷ 100)]%"]
+"Encantamento" = ["Enchanting", "Encantamiento"]
+
+# bROWiki oldid=52076
+[10432]
+"Derruba um asteroide na área selecionada." = ["Drops an asteroid on the selected area.", "Haces caer un asteroide sobre el área seleccionada."]
+"Tanto o asteroide quanto os meteoritos causam dano mágico de propriedade" = ["The initial impact and the meteorites both deal magic damage, and their element is", "Tanto el impacto inicial como los meteoritos infligen daño mágico de elemento"]
+"Oponentes das raças" = ["Both", "Los monstruos de las razas"]
+"recebem um bônus no dano causado pelo asteroide." = ["monsters take extra damage from the asteroid.", "reciben daño adicional del asteroide."]
+"do Asteroide" = ["of initial impact", "del impacto inicial"]
+"Asteroide:" = ["Asteroid:", "Asteroide:"]
+"Não afeta oponentes dentro do" = ["Cannot hit enemies standing on", "No alcanza a los enemigos que están sobre"]
+"ATQM = {[Dano base + (10 × FEI)] × (Nv. base ÷ 100)}%" = ["MATK = [(Base damage + 10 × SPL) × (Base Level ÷ 100)]%", "ATQM = [(Daño base + 10 × HEC) × (nivel base ÷ 100)]%"]
+"4.450%" = ["4,550%", "4.550%"]
+
 # bROWiki oldid=46041
 [10456]
 "Escudo" = ["Shield", "Escudo"]

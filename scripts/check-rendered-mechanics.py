@@ -8,6 +8,8 @@ from pathlib import Path
 
 from lxml import html
 
+from item_label import item_id, preceding_count
+
 ROOT = Path(__file__).resolve().parents[1]
 # Each expression belongs to one row or paragraph in the cited revision.
 CASES = (
@@ -37,11 +39,60 @@ def check(tree, selector, pattern, location):
         raise ValueError(f"{location}: missing {pattern!r} in {selector}")
 
 
+ITEM_QUANTITY = re.compile(r"^(\d+(?:[.,]\d{3})*)(?:\s*[×x]\s*|\s+)(?=[^\W\d_]|\[)")
+ITEM_MODIFIER = re.compile(r"\[\s*[0-4]\s*\]|[+]\s*\d+")
+
+
+def list_quantity(anchor):
+    quantity = preceding_count(anchor)
+    if quantity is not None:
+        return quantity
+    # The renderer moves the first quantity to its own column. Subsequent
+    # ingredients and rewards can still have a count beside an item icon.
+    for child in (anchor, *anchor.iterancestors()):
+        parent = child.getparent()
+        if parent is None or "wiki-list-content" not in parent.get("class", "").split():
+            continue
+        previous = child.getprevious()
+        if previous is not None and (previous.tail or "").strip().isdecimal():
+            return int(previous.tail.strip())
+        if next(parent.iter("a"), None) is anchor:
+            label = parent.getprevious()
+            if label is not None and "wiki-list-label" in label.get("class", "").split():
+                text = label.text_content().strip().rstrip("×").strip()
+                return int(text) if text.isdecimal() else None
+        break
+    return None
+
+
+def item_quantities(tree):
+    quantities = Counter()
+    for anchor in tree.iter("a"):
+        item = item_id(anchor.get("href", ""))
+        if not item:
+            continue
+        text = anchor.text_content().strip()
+        # Collapsed equipment tables display the item name in their summary.
+        # An accessible link label alone does not make the quantity visible.
+        if anchor.get("aria-label", "").startswith(("Item details for ", "Ficha del objeto ")):
+            panels = anchor.xpath('ancestor::details[1]/summary[1]')
+            text = panels[0].text_content().strip() if panels else ""
+        if not text:
+            continue
+        inside = ITEM_QUANTITY.match(text)
+        outside = list_quantity(anchor)
+        modifiers = tuple(ITEM_MODIFIER.findall(text))
+        if inside or outside is not None or modifiers:
+            quantities[item, inside[1] if inside else "", outside, modifiers] += 1
+    return quantities
+
+
 def check_coordinates(editions, originals, build):
     pages = sorted({page for page, _ in editions})
     slugs = article_slugs(pages)
     checked = 0
     missing = []
+    checked_items = 0
     for page, slug in zip(pages, slugs, strict=True):
         source = json.loads((originals / f"{page}.json").read_text())
         tree = html.fromstring(source["html"])
@@ -60,10 +111,16 @@ def check_coordinates(editions, originals, build):
             actual = Counter(article.xpath('.//button[starts-with(@title,"/navi ")]/@title'))
             if actual != expected:
                 missing.append((locale, page, dict(expected - actual), dict(actual - expected)))
+            stored = html.fromstring((ROOT / "data/article-bodies" / edition["htmlFile"]).read_text())
+            expected_items = item_quantities(stored)
+            lost_items = expected_items - item_quantities(article)
+            if lost_items:
+                raise ValueError(f"Rendered item count, slot or refinement changed on {page}/{locale}: {dict(lost_items)}")
+            checked_items += sum(expected_items.values())
             checked += sum(actual.values())
     if missing:
         raise ValueError(f"Coordinate discrepancies on {len(missing)} editions: {missing[:12]}")
-    print(f"{len(editions)} rendered editions checked, including {checked} navigation commands.")
+    print(f"{len(editions)} rendered editions checked, including {checked} navigation commands and {checked_items} item quantities or modifiers.")
 
 
 def article_slugs(pages):

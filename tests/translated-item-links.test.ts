@@ -119,3 +119,14 @@ test("Lukie's four freezing traps and the seven Varmeal Tickets have different i
     assert.ok(text.includes(locale === "en" ? "4 Freezing Traps" : "4 Trampas Congeladoras"));
   }
 });
+
+test("the two fairy quest rewards link to their item IDs in the walkthrough and infobox", () => {
+  for (const locale of ["en", "es"] as const) {
+    const dom = renderArticle(2293, locale);
+    for (const id of [6081, 12814]) {
+      assert.ok(dom.split(`/database/item/${id}/`).length >= 3);
+    }
+    assert.equal(labels(dom, 1061).size, 0);
+    assert.equal(labels(dom, 12514).size, 0);
+  }
+});

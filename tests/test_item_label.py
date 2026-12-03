@@ -72,6 +72,13 @@ class ItemLabelTest(unittest.TestCase):
         self.assertEqual(item_count_separator(620, anchor[0], "Molho"), "")
         self.assertEqual(item_count_separator(620, standalone, "Molho Picante"), "")
 
+    def test_chorus_preserves_the_plural_client_label_even_for_one_lozenge(self):
+        from lxml import html
+        for count in (1, 2, 10):
+            td = html.fromstring(f'<td>{count} <span><a href="https://www.divine-pride.net/database/item/11513/">Pastilha Refrescante</a></span></td>')
+            self.assertEqual(item_count_separator(244, td[0][0], "Pastilha Refrescante"), "× ")
+            self.assertEqual(item_count_separator(252, td[0][0], "Pastilha Refrescante"), "")
+
     def test_quantity_and_id_alone_do_not_identify_the_label(self):
         self.assertIsNone(self.label(6417, "2 MiauMiau", "2 MiauMiau", "es", {"pt": "Fruta dos Gatos"}))
         self.assertIsNone(self.label(12202, "30 minutos", "30 minutes", "en"))

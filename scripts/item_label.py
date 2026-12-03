@@ -124,7 +124,8 @@ def preceding_count(anchor):
 def item_count_separator(page, node, source):
     # Recipe and clan lists put a plural quantity before the link. Keep an uninflected
     # client label readable, including mass nouns such as Sticky Mucus.
-    if page not in {616, 617, 620, 627, 9901, 9902, 9903, 9904}:
+    chorus = 243 <= page <= 251
+    if not chorus and page not in {616, 617, 620, 627, 9901, 9902, 9903, 9904}:
         return ""
     anchor = node
     while anchor is not None and anchor.tag in {"span", "i", "em", "b", "strong", "small"}:
@@ -132,7 +133,11 @@ def item_count_separator(page, node, source):
     if anchor is None or anchor.tag != "a" or source.strip() != "".join(anchor.itertext()).strip():
         return ""
     item = item_id(anchor.get("href", ""))
-    return "× " if item and item not in COUNTED_FORMS and (preceding_count(anchor) or 0) > 1 else ""
+    count = preceding_count(anchor) or 0
+    if chorus:
+        # The Spanish client names item 11513 in the plural even for one unit.
+        return "× " if item == "11513" and count >= 1 else ""
+    return "× " if item and item not in COUNTED_FORMS and count > 1 else ""
 
 
 def localized_item_label(node, source, current, locale, client=None, glossary=None):

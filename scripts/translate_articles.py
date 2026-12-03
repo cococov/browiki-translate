@@ -100,13 +100,20 @@ def localize_links(document, mark_infoboxes=False, preserve_presentation=False):
 
 
 NOVICE_REWARD_PAGES = {2324, 2325, *range(4875, 4882)}
-REVIEWED_DESTINATION_PAGES = {2133, 2300, 2326, 3021, 6358, 9902, 10102} | NOVICE_REWARD_PAGES
+REVIEWED_DESTINATION_PAGES = {2133, 2293, 2300, 2326, 3021, 6358, 9902, 10102} | NOVICE_REWARD_PAGES
 
 
 def reviewed_article_href(page, label, href):
     # The quest lists its Old Purple Box (617) in the reward table but links the same payment to 0000 in the steps.
     if page == 2300 and label == "Velha Caixa Roxa" and href == "http://www.divine-pride.net/database/item/0000/":
         return "http://www.divine-pride.net/database/item/617/"
+    # The fairy quest repeats the same reward names in its infobox. The steps
+    # link Splendide Coins to Witch Starsand and Slapping Herb to Weapon Polish.
+    if page == 2293:
+        if label == "Moedas Esplendor" and href == "http://www.divine-pride.net/database/item/1061/":
+            return "http://www.divine-pride.net/database/item/6081/"
+        if label == "Erva-Mate" and href == "http://www.divine-pride.net/database/item/12514/":
+            return "http://www.divine-pride.net/database/item/12814/"
     # The third-round thug is GEFFEN_MAGE_3_2 (2552). The source reuses the
     # pre-tournament thief link (2914, E_GEFFEN_MAGE_3_1) in this one round.
     if page == 6358 and label == "Valentão de Geffen" and href == "http://www.divine-pride.net/database/monster/2914/":

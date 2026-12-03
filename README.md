@@ -90,6 +90,8 @@ python scripts/check-item-labels.py .cache/browiki-source
 python scripts/audit_editions.py .cache/browiki-source
 ```
 
+La comprobación de objetos coteja las cantidades, las ranuras y el refinamiento del original con la edición guardada. Después de compilar, `check-rendered-mechanics.py` comprueba que se sigan viendo esos datos y los comandos `/navi`, incluso cuando la lista muestra la cantidad en una columna separada.
+
 El registro `data/editorial-review.tsv` tiene una fila por artículo e idioma. Coteja los elementos, enlaces y texto alternativo contra la revisión portuguesa, y cuenta los campos modificados desde el commit indicado en la primera línea. Para reproducir la comparación, ese commit debe estar disponible en Git. El estado `screened` indica que la edición pasó las comprobaciones automáticas. El estado `reviewed` corresponde a una lectura completa de la edición. Tras comprobar título, resumen, párrafos, tablas, diálogos, pies y textos alternativos frente al original, `python scripts/sign_editions.py --record 95:es` permite registrar la edición concreta. Su firma cubre también el idioma y la revisión. Solo una coincidencia exacta permite reutilizar la firma. Para ver el portugués junto al texto anterior y al corregido, usa `python scripts/audit_editions.py .cache/browiki-source --diff 180:en`.
 
 Antes de publicar esta revisión, ejecuta `python scripts/audit_editions.py .cache/browiki-source --require-reviewed`. El comando informa cuántas ediciones quedan por leer y solo termina con éxito cuando cada firma coincide con el contenido actual.

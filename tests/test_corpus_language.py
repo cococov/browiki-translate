@@ -5,13 +5,20 @@ from pathlib import Path
 from lxml import html
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
-from corpus_language import structured_term
+from corpus_language import active_skill_type, structured_term
 
 
 class StructuredTermsTest(unittest.TestCase):
     def term(self, fragment, locale, page=81):
         node = html.fromstring(fragment)
         return structured_term(page, node, "text", node.text, locale)
+
+    def test_active_type_and_verb_in_frenzy(self):
+        row = html.fromstring('<tr><td><b>Tipo</b></td><td>Ativa</td></tr>')
+        self.assertEqual(active_skill_type(row[1], "Ativa", "en"), "Active")
+        self.assertEqual(active_skill_type(row[1], "Ativa", "es"), "Activa")
+        effect = html.fromstring('<li>Ativa <a href="/wiki/855">Vigor</a>.</li>')
+        self.assertIsNone(active_skill_type(effect, effect.text, "en"))
 
     def test_monster_section_and_label_must_match(self):
         self.assertEqual(self.term('<a href="/wiki/77#Tamanho">Médio</a>', "es"), "Mediano")

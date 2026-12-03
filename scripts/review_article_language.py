@@ -8,7 +8,7 @@ from pathlib import Path
 from lxml import html
 
 from prose_grammar import player_instruction, repair_agreement
-from corpus_language import structured_term
+from corpus_language import active_skill_type, structured_term
 from game_terms import Glossary
 from item_label import item_count_separator, localized_item_label
 from semantic_terms import BONUS, ClientNames, coordinate, experience, localized_fragment, reward_amount
@@ -183,6 +183,9 @@ def main():
                     target = repair_tail(src, target, new)
                 if exp and attr in ("text", "tail"):
                     target = exp[0 if attr == "text" else 1]
+                elif is_skill and attr == "text" and target.strip() in {"Activates", "Activa"} and (
+                        category := active_skill_type(old, src, locale)):
+                    target = category
                 elif attr == "text" and coordinate(old):
                     target = src
                 elif attr == "text" and old.tag in {"td", "th"} and not len(old) and normalize(src) == "Não":
