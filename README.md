@@ -134,7 +134,7 @@ Para ilustraciones de bROWiki, usa la URL HTTPS de `media.browiki.org` en Markdo
 
 El Dockerfile construye la salida standalone de Next.js con el catálogo local. Sirve por el puerto 3000. En Dokploy se puede usar una aplicación separada con el Dockerfile y configurar el dominio `wiki.rolatools.com` con HTTPS. El registro DNS debe dirigir el subdominio al destino de esa aplicación.
 
-La compilación pregenera las fichas con contenido publicado en español e inglés. Las fichas en portugués y las fichas que todavía enlazan al original se generan y quedan en la caché de Next.js desde la primera visita. El buscador consulta el catálogo local en cada solicitud. Los cambios de catálogo o traducción se publican con un nuevo despliegue.
+La compilación pregenera las fichas con contenido publicado en español e inglés. Las fichas en portugués y las fichas que todavía enlazan al original se generan y quedan en la caché de Next.js desde la primera visita. El buscador consulta el catálogo local en cada solicitud. Los cambios de catálogo o traducción se publican con un nuevo despliegue. La fecha local de cada edición se guarda como `localModifiedAt` en `data/translations.json`. Se recuperó inicialmente del historial de Git. La importación la actualiza si cambian el título, el resumen, el cuerpo, la revisión de origen asociada o el estado editorial. El pie general muestra la fecha más reciente entre las ediciones y la ficha portuguesa muestra la más reciente de sus dos traducciones. Las fechas de bROWiki se conservan por separado.
 
 ## Licencia del código
 

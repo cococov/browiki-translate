@@ -56,9 +56,20 @@ def main():
         generated = rebuild(target or Path(tmp), baseline, args.source.resolve(),
                             args.client_manifest.resolve() if args.client_manifest else None)
         actual = json.loads((PROJECT / "data/translations.json").read_text())
-        def index(editions):
-            return {(e["id"], e["locale"]): e for e in editions}
-        wanted, got = index(actual), index(generated)
+        def content_index(editions):
+            return {(e["id"], e["locale"]): {k: v for k, v in e.items() if k != "localModifiedAt"}
+                    for e in editions}
+        wanted, got = content_index(actual), content_index(generated)
+        if target:
+            published_dates = {(e["id"], e["locale"]): e.get("localModifiedAt") for e in actual}
+            for index, edition in enumerate(generated):
+                key = (edition["id"], edition["locale"])
+                if got[key] == wanted.get(key):
+                    date = published_dates[key]
+                    generated[index] = {**({"localModifiedAt": date} if date else {}), **got[key]}
+            with (target / "data/translations.json").open("w") as stream:
+                json.dump(generated, stream, ensure_ascii=False, indent=2)
+                stream.write("\n")
         differences = [key for key in wanted.keys() | got.keys() if wanted.get(key) != got.get(key)]
         if differences:
             sample = ", ".join(f"{p}:{l}" for p, l in sorted(differences)[:15])

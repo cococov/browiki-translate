@@ -13,6 +13,7 @@ export type Translation = {
   locale: ReadingLocale;
   sourceRevision: number;
   sourceImportedAt?: string;
+  localModifiedAt?: string;
   title: string;
   description: string;
   automatic?: boolean;
@@ -28,6 +29,8 @@ const editions = imported as Translation[];
 const pageNames: Record<string, string[]> = gameNames.pages;
 const selectedTitles: Record<string, number[]> = gameNames.titles;
 const translations = new Map(editions.map(article => [`${article.id}:${article.locale}`, article]));
+export const latestLocalModification = editions.reduce<string | undefined>((latest, { localModifiedAt }) =>
+  localModifiedAt && (!latest || localModifiedAt > latest) ? localModifiedAt : latest, undefined);
 // The original bROWiki editions were published in commit 9ac5cb45.
 const initialSourceImport = "2026-12-01T04:49:03.000Z";
 export const lastSourceImport = editions.reduce(
@@ -71,6 +74,12 @@ export function entryPath(locale: Locale, entry: Entry, fragment = "") {
 }
 
 export const getTranslation = (id: number, locale: ReadingLocale) => translations.get(`${id}:${locale}`);
+export function getLocalModification(id: number, locale: Locale) {
+  if (locale !== "pt") return getTranslation(id, locale)?.localModifiedAt;
+  const spanish = getTranslation(id, "es")?.localModifiedAt;
+  const english = getTranslation(id, "en")?.localModifiedAt;
+  return spanish && english ? (spanish > english ? spanish : english) : (spanish ?? english);
+}
 export const getReference = (id: number, locale: ReadingLocale) => references[id]?.[locale];
 
 export function editionKind(translation: Pick<Translation, "automatic"> | undefined, hasReference: boolean): EditionKind {

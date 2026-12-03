@@ -5,7 +5,7 @@ import { tmpdir } from "node:os";
 import { join } from "node:path";
 import test from "node:test";
 
-test("the source import timestamp advances only for newly imported bROWiki content", () => {
+test("source imports and local modifications keep separate timestamps", () => {
   const root = mkdtempSync(join(tmpdir(), "wiki-source-import-"));
   try {
     const data = join(root, "data");
@@ -20,7 +20,7 @@ test("the source import timestamp advances only for newly imported bROWiki conte
     const title = "Example";
     const first = new Date(0).toISOString();
     const english = { id: 2, locale: "en", title, description: "", html: "<p>Example</p>", sourceRevision: 10 };
-    writeFileSync(translations, JSON.stringify([{ ...english, sourceImportedAt: first, htmlFile: "en/example.html" }]));
+    writeFileSync(translations, JSON.stringify([{ ...english, sourceImportedAt: first, localModifiedAt: first, htmlFile: "en/example.html" }]));
 
     function importEditions(editions: object[]) {
       writeFileSync(input, JSON.stringify(editions));
@@ -32,13 +32,22 @@ test("the source import timestamp advances only for newly imported bROWiki conte
     let [en, es] = importEditions([{ ...english, title: "Edited example" }, spanish]);
     assert.equal(en.sourceImportedAt, first);
     assert.equal(es.sourceImportedAt, undefined);
+    assert.ok(en.localModifiedAt > first);
+    assert.ok(es.localModifiedAt > first);
+    const localDates = [en.localModifiedAt, es.localModifiedAt];
+    [en, es] = importEditions([{ ...english, title: "Edited example" }, spanish]);
+    assert.deepEqual([en.localModifiedAt, es.localModifiedAt], localDates);
 
     [en, es] = importEditions([{ ...english, sourceRevision: 11 }]);
     assert.ok(en.sourceImportedAt > first);
     const updatedAt = en.sourceImportedAt;
+    assert.equal(en.localModifiedAt, updatedAt);
+    assert.equal(es.localModifiedAt, localDates[1]);
     [en, es] = importEditions([{ ...english, sourceRevision: 10 }, { ...spanish, sourceRevision: 11 }]);
     assert.equal(en.sourceRevision, 11);
     assert.equal(en.sourceImportedAt, updatedAt);
+    assert.equal(en.localModifiedAt, updatedAt);
+    assert.notEqual(es.localModifiedAt, localDates[1]);
     assert.equal(es.sourceImportedAt, undefined);
 
     const incoming = join(root, "incoming");
