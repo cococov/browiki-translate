@@ -102,8 +102,15 @@ class GameTermsTest(unittest.TestCase):
             self.assertEqual(row["source"], wiki[int(page)], page)
             self.assertEqual(row["revision"], revisions[int(page)], page)
             self.assertTrue("title" in row or "description" in row)
-            for key in set(row) - {"source", "revision"}:
-                self.assertIn(key, ["title", "description"])
+            fields = {"title", "description"}
+            technical = {"source", "revision"}
+            if row.get("archiveMaestroPlaceholder"):
+                fields.update(("regionalOverview", "regionalGuideLabel", "archiveLabel"))
+                technical.update(("archiveMaestroPlaceholder", "regionalGuide"))
+                self.assertTrue(row["regionalGuide"].startswith("https://ragnarokonline.gungho.jp/"))
+                self.assertTrue(fields - {"title", "description"} <= set(row), page)
+            for key in set(row) - technical:
+                self.assertIn(key, fields)
                 self.assertEqual(len(row[key]), 2, page)
                 self.assertTrue(all(isinstance(t, str) and t.strip() for t in row[key]))
         self.assertEqual(catalog["10108"]["title"], ["Saving Elyumina", "Rescatar a Elyumina"])
