@@ -3272,6 +3272,17 @@
     }
   },
   {
+    "page": 10308,
+    "revision": 50787,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:5301": "LATAM SkillDescript uses ABR (Automatic Battle Robot) in English, Autómata de Batalla Rápida in Spanish and Autômato de Batalha Rápida in Portuguese."
+    }
+  },
+  {
     "page": 10313,
     "revision": 49603,
     "locales": [
@@ -4498,6 +4509,18 @@
     "provisionalTerms": [
       "monster:22755–22758"
     ]
+  },
+  {
+    "page": 11852,
+    "revision": 51952,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "quest:5973": "LATAM QuestInfo 5973 and 5977 confirm the 04:00 reset for both quests. Navi_Npc 28215 and 28218 confirm the coordinates. QuestInfo 5978 and 5979 supply the name of the optional quest, the hill and the officer; the menu appears in script lines Id4EDg and It4EDg.",
+      "quest:5975": "Client script lines 5Zv1DQ and 5pv1DQ confirm the patrol reward is withheld if nobody completes the route and that the captain can offer a solo retry."
+    }
   },
   {
     "page": 11853,

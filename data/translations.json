@@ -25347,8 +25347,7 @@
     "sourceRevision": 48840,
     "title": "Shadow Cross",
     "description": "Shadow Crosses master stealth and striking with deadly precision.",
-    "automatic": true,
-    "htmlFile": "en/10300-103b4b17e8a840d82700.html"
+    "htmlFile": "en/10300-ce8a0e19b20c2e51334c.html"
   },
   {
     "id": 10300,
@@ -25356,8 +25355,7 @@
     "sourceRevision": 48840,
     "title": "Ejecutor",
     "description": "Los Ejecutores dominan el sigilo y los ataques de precisión letal.",
-    "automatic": true,
-    "htmlFile": "es/10300-4438996361dce22ff84d.html"
+    "htmlFile": "es/10300-a832d6ffb0c984d65fc1.html"
   },
   {
     "id": 10305,
@@ -25382,18 +25380,16 @@
     "locale": "en",
     "sourceRevision": 50787,
     "title": "Meister",
-    "description": "Meisters advance from Mechanic and build ABR combat machines.",
-    "automatic": true,
-    "htmlFile": "en/10308-92c4a4cf6a84b471c203.html"
+    "description": "Meisters advance from Mechanic and build Automatic Battle Robots (ABRs).",
+    "htmlFile": "en/10308-dfd95c2f679d28f337f5.html"
   },
   {
     "id": 10308,
     "locale": "es",
     "sourceRevision": 50787,
     "title": "Meister",
-    "description": "La clase Meister deriva de Mecánico y permite construir máquinas de combate ABR.",
-    "automatic": true,
-    "htmlFile": "es/10308-8736ce1e70ed3f4e8fcf.html"
+    "description": "La clase Meister deriva de Mecánico y permite construir Autómatas de Batalla Rápida (ABR).",
+    "htmlFile": "es/10308-ec459c26e110960e06aa.html"
   },
   {
     "id": 10312,
@@ -25557,8 +25553,7 @@
     "sourceRevision": 50791,
     "title": "Biolo",
     "description": "The Biolo job follows Geneticist. Its skill tree includes Bionic Pharmacy and Research Report.",
-    "automatic": true,
-    "htmlFile": "en/10355-4d872d402a7e8dd8922c.html"
+    "htmlFile": "en/10355-e645984b8d7a7bc0a915.html"
   },
   {
     "id": 10355,
@@ -25566,8 +25561,7 @@
     "sourceRevision": 50791,
     "title": "Biólogo",
     "description": "Puedes pasar de Genetista a Biólogo. Entre sus habilidades están Manipular Poción y Eureka.",
-    "automatic": true,
-    "htmlFile": "es/10355-db9efc6791f17c683bee.html"
+    "htmlFile": "es/10355-28b39a4372fd0699ec2d.html"
   },
   {
     "id": 10356,
@@ -25575,8 +25569,7 @@
     "sourceRevision": 48498,
     "title": "Cardinal",
     "description": "The Cardinal job follows Arch Bishop. Its skill tree includes Arbitrium and Argutus Telum.",
-    "automatic": true,
-    "htmlFile": "en/10356-59221ce9b118fcf94ac6.html"
+    "htmlFile": "en/10356-3a17562cd704c507790d.html"
   },
   {
     "id": 10356,
@@ -25584,8 +25577,7 @@
     "sourceRevision": 48498,
     "title": "Cardenal",
     "description": "Puedes pasar de Arzobispo a Cardenal. Entre sus habilidades están Arbitrium y Argutus Telum.",
-    "automatic": true,
-    "htmlFile": "es/10356-69c3fd3ef3c8ed08721b.html"
+    "htmlFile": "es/10356-a8139ffe5f83a5290892.html"
   },
   {
     "id": 10357,
@@ -30933,8 +30925,7 @@
     "sourceRevision": 51952,
     "title": "Eagle Patrol",
     "description": "Join the patrol protecting Issgard from a mysterious serpent cult.",
-    "automatic": true,
-    "htmlFile": "en/11852-818a7ee775e81ab5a268.html"
+    "htmlFile": "en/11852-ad380e4c72563df9b397.html"
   },
   {
     "id": 11852,
@@ -30942,8 +30933,7 @@
     "sourceRevision": 51952,
     "title": "Patrulla del Águila",
     "description": "Únete a la patrulla que protege a Issgard de una misteriosa secta de la serpiente.",
-    "automatic": true,
-    "htmlFile": "es/11852-eba056d3f7a1f6f2dab1.html"
+    "htmlFile": "es/11852-c3bd116b6ff700dbe398.html"
   },
   {
     "id": 11853,

@@ -94,6 +94,16 @@ CASES = (
      r"Using the skill ends New Moon mode", r"Al usarla, termina el modo Luna nueva"),
     (6784, 45534, "li", r"atinge armadilhas e oponentes",
      r"hits traps and enemies", r"alcanza a las trampas y a los enemigos"),
+    (10308, 50787, "block", r"Autômatos de Batalha Rápida \(ABR\)",
+     r"Automatic Battle Robots \(ABRs\)", r"Autómatas de Batalla Rápida \(ABR\)"),
+    (10300, 48840, "li", r"^.*Machado na esquerda dá -20$",
+     r"axe in the left hand gives a −20 penalty", r"hacha en la mano izquierda aplica una penalización de −20"),
+    (11852, 51952, "td", r"Reseta 4 da manhã", r"Resets at 04:00", r"Reinicia a las 04:00"),
+    (11852, 51952, "li", r"Um membro do grupo deve acompanhar a Patrulha em 5 checkpoints",
+     r"At least one member of the party must follow the patrol through all 5 checkpoints",
+     r"Al menos un integrante del grupo debe seguir a la patrulla por los 5 puntos de control"),
+    (11852, 51952, "li", r"Informar número de membros",
+     r"Report the patrol headcount", r"Informar el número de patrulleros"),
 )
 
 

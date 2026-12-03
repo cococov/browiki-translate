@@ -8,9 +8,9 @@ Retoma en `/Users/cococov/code/browiki-translate`, rama `fix/revision-trilingue-
 |---|---:|
 | Revisiones portuguesas cotejadas | 1.912 |
 | Ediciones ES/EN cotejadas con el original | 3.824 |
-| Lectura completa y firma válida para el contenido guardado | 3.200 |
-| Lectura pendiente | 624 |
-| Artículos pendientes | 312, en ambos idiomas |
+| Lectura completa y firma válida para el contenido guardado | 3.210 |
+| Lectura pendiente | 614 |
+| Artículos pendientes | 307, en ambos idiomas |
 
 El commit de relevo original, `deb215d7`, tenía 2.816 firmas. El registro durable de cobertura está en `data/editorial-review.tsv` y los hashes de cada lectura en `data/editorial-signoffs.json`. La cola vigente está en `.cache/editorial-audit/relevo/pendientes.tsv`, con ID, títulos, revisión e idioma. `.cache/editorial-audit/relevo/inventario.py` genera una vista ordenada por número de palabras en portugués.
 
@@ -18,17 +18,17 @@ El commit de relevo original, `deb215d7`, tenía 2.816 firmas. El registro durab
 
 Se verificaron en cada idioma los botones `/navi mosk_in 131/92`, del zar en la misión 2202 (bROWiki 43891, Navi_Npc 17898), y `/navi rachel 106/134`, del encargado de mecas en la ficha 132 (bROWiki 47468, Navi_Npc 21585). El script local `.cache/editorial-audit/relevo/check-navi.py` comprueba las páginas compiladas, incluida la ausencia de las coordenadas anteriores.
 
-La captura `.cache/editorial-audit/clean105a` corresponde a las 3.200 ediciones firmadas. Su registro `captured105.log` verifica 8.973 IDs de objetos con cero discrepancias. Para compilar y comprobar rutas, secciones, coordenadas y mecánicas:
+La captura `.cache/editorial-audit/clean106c` corresponde a las 3.210 ediciones firmadas. Su registro `captured106c.log` verifica 8.973 IDs de objetos con cero discrepancias. Para compilar y comprobar rutas, secciones, coordenadas y mecánicas:
 
 ```sh
 audit=.cache/editorial-audit
 py=/tmp/browiki-mt/bin/python
 node scripts/article-paths.mjs update "$audit/relevo/rutas-publicadas.json"
-node scripts/article-paths.mjs snapshot "$audit/routes105.json"
+node scripts/article-paths.mjs snapshot "$audit/routes106.json"
 pnpm build
-"$py" -B scripts/section-aliases.py update .next/server/app "$audit/routes105.json" "$audit/previous-sections.json"
+"$py" -B scripts/section-aliases.py update .next/server/app "$audit/routes106.json" "$audit/previous-sections.json"
 pnpm build
-"$py" -B scripts/section-aliases.py check .next/server/app "$audit/routes105.json" "$audit/previous-sections.json"
+"$py" -B scripts/section-aliases.py check .next/server/app "$audit/routes106.json" "$audit/previous-sections.json"
 node scripts/article-paths.mjs check "$audit/relevo/rutas-publicadas.json"
 "$py" -B scripts/check-rendered-mechanics.py .cache/browiki-source
 "$py" -B "$audit/relevo/check-navi.py"
@@ -49,7 +49,8 @@ pnpm lint
 - Se firmaron 11114, 10553, 8592, 8371, 9976, 11219, 8383, 8580, 8590, 7890, 2502 y 10548. Las pruebas cubren las cinco marcas de la aguja en la misión de Emperador Celestial, el consumo de seis balas de Tiro en Espiral, el daño de Patada de Luna Nueva y Espa, y las cuatro Gran Naturaleza que pide Arivero al ir a Juno.
 - Se firmaron 10340, 9142, 9146, 10552, 10543, 6851, 8937, 10538, 10545, 9157, 11031 y 7232. Se comprobó el coste decreciente de AP de Árbol del Infierno, la flecha equipada de Lluvia de Rosas y Furia Metálica, y las opciones del cliente para recolectar la Media Flor y preparar la salsa del castillo de Prontera.
 - Se firmaron 8581, 10527, 6835, 6784 y 10547. Se comprobó el modo Luna nueva de Patada de Luna Llena, el consumo de tres balas de Baile de Fuego y que el daño en área alcanza trampas. El ATQM adicional de Botánica se conserva según la revisión portuguesa y queda documentado como provisional.
-- Las fichas de Cardenal, Meister, Ejecutor y Biólogo tienen reglas preparadas en `.cache/editorial-audit/cortos105-classes`. También están pendientes Patrulla del Águila (11852), Espacio Infinito (9285) y Gatchaman (10202). Los textos cotejados están en `.cache/editorial-audit/relevo/cortos104`; las opciones localizadas del cliente están en `.cache/editorial-audit/relevo/diario105.json`.
+- Se firmaron Cardenal (10356), Meister (10308), Ejecutor (10300), Biólogo (10355) y Patrulla del Águila (11852). Se corrigieron las siglas de talentos, el nombre de los ABR, la penalización del hacha en la mano izquierda y los requisitos y opciones de la patrulla.
+- Siguen Espacio Infinito (9285) y Gatchaman (10202) en `.cache/editorial-audit/relevo/cortos104`. El diario y las opciones localizadas están en `.cache/editorial-audit/quest-journal-all.json` y `.cache/editorial-audit/relevo/diario105.json`. Las identidades de monstruos por ID están en `.cache/editorial-audit/relevo/monstruos107.json`.
 - Sigue usando los nombres de navegación para localizar al personaje y los del diario al citar el texto del juego. Si difieren el cliente, la revisión portuguesa o los idiomas, registra el conflicto en `data/editorial-uncertainties.json`. Las correcciones persistentes se aplican durante la regeneración.
 
 ## Rutina para un modelo de menor coste
