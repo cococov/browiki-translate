@@ -893,6 +893,73 @@
     }
   },
   {
+    "page": 1780,
+    "revision": 34217,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "job-change:2348": "The class overview gives base level 99 and job level 60. The corresponding job change quest (Mudança de Classe: Mecânicos, bROWiki oldid 42954) gives base level 99 and job level 70 for this transcendent class. Both editions distinguish the two sources."
+    }
+  },
+  {
+    "page": 1781,
+    "revision": 34204,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "job-change:2352": "The class overview gives base level 99 and job level 60. The corresponding job change quest (Mudança de Classe: Arcebispos, bROWiki oldid 50765) gives base level 99 and job level 70 for this transcendent class. Both editions distinguish the two sources."
+    }
+  },
+  {
+    "page": 1782,
+    "revision": 38771,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "job-change:2349": "The class overview gives base level 99 and job level 60. The corresponding job change quest (Mudança de Classe: Bioquímicos, bROWiki oldid 41359) gives base level 99 and job level 70 for this transcendent class. Both editions distinguish the two sources."
+    }
+  },
+  {
+    "page": 1783,
+    "revision": 42117,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "job-change:2353": "The class overview gives base level 99 and job level 60. The corresponding job change quest (Mudança de Classe: Shuras, bROWiki oldid 41015) gives base level 99 and job level 70 for this transcendent class. Both editions distinguish the two sources."
+    }
+  },
+  {
+    "page": 1790,
+    "revision": 42035,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:2236": "The pistol guide links to Aimed Bolt (RA_AIMEDBOLT, 2236), which is a Ranger bow skill. Its own list of pistol skills names Trigger Happy Shot (GS_RAPIDSHOWER, 515). Both linked skills are identified distinctly instead of assigning the Ranger skill or its damage claim to this build."
+    }
+  },
+  {
+    "page": 1795,
+    "revision": 44378,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "job-change:2316": "The job quest (bROWiki oldid 41024) adds job level 10 to base level 45 for the first change, and job level 99 to base level 99 to expand. The overview omits the job requirements.",
+      "ui:supernovice-chant": "LATAM msgstringtable_ml.csv (SHA-256 71223ed32f624ef269dc0e1639dd034464251a6e015cef680029af0631428197), MSI_SUPERNOVICE1 through MSI_SUPERNOVICE4, supplies the four locale-dependent strings surrounding the player name. PT uses Eu sou and um Eterno Aprendiz!, and EN uses I am and Super Novice~. The Portuguese and Spanish examples preserve the source comma; English uses the spacing of the English sequence. The name is a placeholder. The in-game trigger has not been tested."
+    }
+  },
+  {
     "page": 1998,
     "revision": 43933,
     "locales": [
@@ -932,6 +999,19 @@
     ]
   },
   {
+    "page": 2135,
+    "revision": 34341,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "recipe:mixture": "Morgenstein lists Alcohol, Karvodailnirol and an Empty Bottle for Mixture, plus 4,000 Zeny (regional dialogue W+CyAQ). Counteragent uses Detrimindexta instead (UuCyAQ). The Portuguese article also lists Detrimindexta under Mixture. Its required quantity there is zero.",
+      "recipe:green-dye": "Java Dullihan lists 5 Blue Herbs, 20 Green Herbs and 20 Yellow Herbs, plus a Counteragent, a Mixture and an Empty Bottle (tOCyAQ). The Portuguese article adds 20 Red Herbs. Their required quantity for green dye is zero.",
+      "recipe:blue-dye": "The Portuguese table gives a fee of 3,600 Zeny. Java Dullihan explicitly requests 3,500 Zeny in EN and ES regional dialogue s+CyAQ."
+    }
+  },
+  {
     "page": 2142,
     "revision": 44635,
     "locales": [
@@ -966,6 +1046,17 @@
     "provisionalTerms": [
       "dialogue:forms"
     ]
+  },
+  {
+    "page": 2155,
+    "revision": 44634,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "quest:spoken-phrases": "The four inputs differ between regional versions. For Waltboughst, Hein, Reyghema and Kayron, the regional script gives the standalone responses n/ijAg, cfijAg, QPijAg and CvijAg. The subsequent dialogue accepts each response."
+    }
   },
   {
     "page": 2156,
@@ -1019,6 +1110,17 @@
     "provisionalTerms": [
       "item:7354"
     ]
+  },
+  {
+    "page": 2174,
+    "revision": 52111,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "item:7357-7359": "The English client gives items 7356–7359 the same display name, Crest Piece (Blue). The Spanish client identifies the four IDs as blue, green, orange and purple respectively. The English guide keeps the tooltip name and identifies each variant."
+    }
   },
   {
     "page": 2182,
@@ -1218,6 +1320,17 @@
     ]
   },
   {
+    "page": 2357,
+    "revision": 30485,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:20338": "The Portuguese guide calls this Garrison quest recipient Raabe. Garrison explicitly sends the player to Lavet (XTjQAg). ZDfQAg names the NPC Lavet in PT and EN and Lava in the ES navigation label, while the ES dialogue also says Lavet. Navi places the NPC at lighthalzen 322,247, one cell from the guide."
+    }
+  },
+  {
     "page": 3075,
     "revision": 38552,
     "locales": [
@@ -1325,6 +1438,17 @@
     ],
     "notes": {
       "skill:5019": "The original says the target is at half HP. The PT-BR LATAM tooltip specifies below 50% HP. EN and ES call the target weakened. The localized editions give the explicit threshold."
+    }
+  },
+  {
+    "page": 7521,
+    "revision": 50453,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:5020": "The EN description says detection skills can reveal the user, while the source lists Ruwach, Improve Concentration and Sight as unable to cancel the skill. ES/PT also specify Provoke and received magic damage as cancel conditions. The guide identifies the two sources explicitly."
     }
   },
   {
@@ -1438,6 +1562,17 @@
     }
   },
   {
+    "page": 9028,
+    "revision": 49890,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:8016": "The original repeats the literal loyalty rank “Nenhuma” as a minimum. The Portuguese LATAM description specifies high loyalty in the evolved form as a prerequisite to learn the skill. The EN/ES descriptions specify that using it reduces intimacy to exactly 1; the table and the PT tooltip confirm the maximum HP multipliers."
+    }
+  },
+  {
     "page": 9029,
     "revision": 49877,
     "locales": [
@@ -1446,6 +1581,28 @@
     ],
     "notes": {
       "skill:8008": "The bROWiki infobox formula would produce negative durations. The level table and all three client tooltips give 1, 3 and 5 minutes. These are the durations in both localized infoboxes."
+    }
+  },
+  {
+    "page": 9038,
+    "revision": 49879,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:8010": "The infobox adds five seconds per level. The original table and all three client descriptions instead give 60/55/50/45/40 seconds. The duration formula is corrected to subtract five seconds per level."
+    }
+  },
+  {
+    "page": 9039,
+    "revision": 49880,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:8011": "The infobox adds five seconds per level. The original table and all three client descriptions give 60/55/50/45/40 seconds."
     }
   },
   {
@@ -1486,6 +1643,17 @@
     "provisionalTerms": [
       "skill:unspecified"
     ]
+  },
+  {
+    "page": 9812,
+    "revision": 46342,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:243": "The guide copied Bioethics as the prerequisite. EN, ES and PT-BR require skill AM_REST (244) Lv. 1. The guide and PT tooltip distinguish calling the existing homunculus with one Seed of Life from creating a random one with an Embryo."
+    }
   },
   {
     "page": 9863,
@@ -1731,6 +1899,17 @@
     }
   },
   {
+    "page": 10765,
+    "revision": 49561,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:8044": "The ES/EN descriptions specify two Fire hits once a second for five seconds. The guide and PT-BR tooltip omit the number of hits and element."
+    }
+  },
+  {
     "page": 11048,
     "revision": 49980,
     "locales": [
@@ -1839,52 +2018,6 @@
     ],
     "notes": {
       "skill:5407": "bROWiki oldid=51633 gives NW_SPIRAL_SHOOTING (i5407) in the skill header. LATAM SkillInfoList maps the exact Portuguese page title to NW_SPIRAL_SHOOTING (5407). The localized header uses that identity."
-    }
-  },
-  {
-    "page": 2174,
-    "revision": 52111,
-    "locales": [
-      "en",
-      "es"
-    ],
-    "notes": {
-      "item:7357-7359": "The English client gives items 7356–7359 the same display name, Crest Piece (Blue). The Spanish client identifies the four IDs as blue, green, orange and purple respectively. The English guide keeps the tooltip name and identifies each variant."
-    }
-  },
-  {
-    "page": 2135,
-    "revision": 34341,
-    "locales": [
-      "en",
-      "es"
-    ],
-    "notes": {
-      "recipe:mixture": "Morgenstein lists Alcohol, Karvodailnirol and an Empty Bottle for Mixture, plus 4,000 Zeny (regional dialogue W+CyAQ). Counteragent uses Detrimindexta instead (UuCyAQ). The Portuguese article also lists Detrimindexta under Mixture. Its required quantity there is zero.",
-      "recipe:green-dye": "Java Dullihan lists 5 Blue Herbs, 20 Green Herbs and 20 Yellow Herbs, plus a Counteragent, a Mixture and an Empty Bottle (tOCyAQ). The Portuguese article adds 20 Red Herbs. Their required quantity for green dye is zero.",
-      "recipe:blue-dye": "The Portuguese table gives a fee of 3,600 Zeny. Java Dullihan explicitly requests 3,500 Zeny in EN and ES regional dialogue s+CyAQ."
-    }
-  },
-  {
-    "page": 2357,
-    "revision": 30485,
-    "locales": [
-      "en",
-      "es"
-    ],
-    "notes": {
-      "npc:20338": "The Portuguese guide calls this Garrison quest recipient Raabe. Garrison explicitly sends the player to Lavet (XTjQAg). ZDfQAg names the NPC Lavet in PT and EN and Lava in the ES navigation label, while the ES dialogue also says Lavet. Navi places the NPC at lighthalzen 322,247, one cell from the guide."
-    }
-  },
-  {
-    "page": 2155,
-    "revision": 44634,
-    "locales": [
-      "en",
-      "es"
-    ],
-    "notes": {
-      "quest:spoken-phrases": "The four inputs differ between regional versions. For Waltboughst, Hein, Reyghema and Kayron, the regional script gives the standalone responses n/ijAg, cfijAg, QPijAg and CvijAg. The subsequent dialogue accepts each response."
     }
   }
 ]

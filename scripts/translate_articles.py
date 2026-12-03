@@ -165,19 +165,28 @@ def clan_ingredient_icon(node):
     return None
 
 
-def update_soul_prerequisite(document, page, revision):
-    # All three LATAM clients require SP_SOULUNITY (2605) level 5 for
-    # Shadow Soul and Fairy Soul. The source copied the Soul Circulation row.
-    if (page, revision) not in {(8574, 50595), (8575, 50592)}:
+# Registered by page and exact Portuguese revision. Both links in the same
+# prerequisite row (icon and label) should lead to the skill the client lists.
+REVIEWED_PREREQUISITES = {
+    (8574, 50595): (8567, 8573, "6/62/Absorver_Esp%C3%ADrito.png", "e/e7/Uni%C3%A3o_Espiritual.png"),
+    (8575, 50592): (8567, 8573, "6/62/Absorver_Esp%C3%ADrito.png", "e/e7/Uni%C3%A3o_Espiritual.png"),
+    (9812, 46342): (601, 604, "1/18/Bio%C3%A9tica.png", "a/a6/Vaporizar.png"),
+}
+
+
+def update_skill_prerequisite(document, page, revision):
+    rule = REVIEWED_PREREQUISITES.get((page, revision))
+    if not rule:
         return False
-    changed = False
-    for row in document.xpath(".//li[a[@href='/wiki/8567']]"):
-        for anchor in row.xpath(".//a[@href='/wiki/8567']"):
-            anchor.set("href", "/wiki/8573")
-            for icon in anchor.xpath("./img[@src='https://media.browiki.org/6/62/Absorver_Esp%C3%ADrito.png']"):
-                icon.set("src", "https://media.browiki.org/e/e7/Uni%C3%A3o_Espiritual.png")
-            changed = True
-    return changed
+    previous, corrected, old_icon, new_icon = rule
+    old_href = f"/wiki/{previous}"
+    selector = ".//li[a[@href=$url]][.//a/img[@src=$icon]]//a[@href=$url]"
+    anchors = document.xpath(selector, url=old_href, icon="https://media.browiki.org/" + old_icon)
+    for anchor in anchors:
+        anchor.set("href", f"/wiki/{corrected}")
+        for icon in anchor.xpath("./img[@src=$url]", url="https://media.browiki.org/" + old_icon):
+            icon.set("src", "https://media.browiki.org/" + new_icon)
+    return bool(anchors)
 
 
 def prepare(source, *, mark_infoboxes=False, preserve_presentation=False):
@@ -188,7 +197,7 @@ def prepare(source, *, mark_infoboxes=False, preserve_presentation=False):
     for element in document.xpath(f".//*[{excluded}]"):
         element.drop_tree()
     localize_links(document, mark_infoboxes, preserve_presentation)
-    update_soul_prerequisite(document, source.get("id"), source.get("sourceRevision"))
+    update_skill_prerequisite(document, source.get("id"), source.get("sourceRevision"))
     if source.get("id") in REVIEWED_DESTINATION_PAGES:
         for link in document.iter("a"):
             href = link.get("href")

@@ -674,56 +674,56 @@ id	locale	source_revision	edition_sha256	source_fields	changed_text	changed_tail
 428	es	51456	d9d22dc1487967a1fcc5201fdbb85362deb60cb8001d18a486e54558fdf7a702	241	29	2	0	0	description		equivalent=1		guide:10939,instance:mausoleu_magoas	reviewed
 429	en	46477	4399d2f36c28eb670511478a25057a369984cea66bf4852ca97dafc42c3b6052	102	33	1	0	0	description					reviewed
 429	es	46477	b80b318654a96774856ad8638fa6d1e28ef8e1515605c081a88a24899e13273e	102	21	1	0	0	description					reviewed
-430	en	50327	ad7c912767dd334ccd4aa8daac21ef307c0c7a96afbede33f2ea1f2f3ddb590b	155	13	1	0	0	description				instance:edda_biolab	screened
-430	es	50327	7d7492b211ee2305882c7bf4c9393a61d5de3c3d952b15806ddead60fd7a5726	155	14	1	0	0	description				instance:edda_biolab	screened
-431	en	46471	142d087f804b882735008e96fbcba937c0a8c7f0509fd2d48184031f5a72bdb8	143	21	0	0	0	description					screened
-431	es	46471	dbef9fc49da721affc8810261d85a006fb76ddac33d86ea40060cb8ad5e216d4	143	16	0	0	0	description		already-corrected=1,corrected=1			screened
-432	en	46474	dcae3663ff4968ace1363689d536d92fea6deb6c9eff7a296acf5f90782399fc	90	5	0	0	0	description					screened
-432	es	46474	7083013466b2d06023faacae3a0f3f08928547c3fb5e201e67fc6fed23723c61	90	8	0	0	0	description					screened
-433	en	39645	fe803b1cb57ef69b61331381ce4d70aa55f659d2ca55e26af7ad4d32c1d9cd3e	33	4	0	0	0	description		already-corrected=1		guide:2356	screened
-433	es	39645	65f1c8807023b72102d6c921e2476b05f7cf9e00364cbbf6a7c4b2c307b86edf	33	5	0	0	0	description		already-corrected=1		guide:2356	screened
-434	en	50328	8635a5ebe13d3c89f5d5acd6212ddd879be2a3eb889fa34d830e5b316cf18977	179	11	1	0	0	description				guide:10939,instance:edda_biolab	screened
-434	es	50328	3bb0d9e1c021efb2d9464c7c144bba3bf4439d03ac818888c33a9d09929eb18c	179	14	1	0	0	description				guide:10939,instance:edda_biolab	screened
-435	en	51454	d8c0d214304120521d4a4a7fa32621e4ebe221c1cfa7a7825d091d6e4d7655c1	150	19	0	0	0	description					screened
-435	es	51454	4f84be6d16f64fb61ab03cdacd008a2d5055a14337a8b4c8fc3ec02b2104a464	150	13	0	0	0	description					screened
-436	en	51457	d9987402cf7195f93c99e5643c235fd3034aedb5141b87cec291f07037e92af0	167	10	0	0	0	description				instance:ilha_bios	screened
-436	es	51457	512d0e315ccdce4dbd4188a79ad4ea088a23000aad7a9ee0ba69c6f938f059ec	167	18	0	0	0					instance:ilha_bios	screened
-437	en	49056	86e8363fc625d4e51d95c315ab01c8e2e3c96d54af7ad906c6375909a6d38561	109	7	0	0	0	description				skill:349,skill:350	screened
-437	es	49056	8d937ebb2c025f63ebf50bfbecacff748d9a9bdf0942b8a0d1ce4b14846084c6	109	9	0	0	0	description		equivalent=1		skill:349,skill:350	screened
-438	en	50164	e4f22f96d8100ec70b21c554a65e647e5298e712930dcc9fb845765403ece896	58	5	0	0	0	description					screened
-438	es	50164	f6233cb995ab315c4f857643047ae466d99cfed9af8e470c891e48f7d0ceb9b4	58	5	0	0	0	description					screened
-439	en	46476	18ec8c9253014bfb8cf3e21c860709e7e2347fd6b017e585fe17c764be83d459	79	6	0	0	0	description					screened
-439	es	46476	e76393a372c287b3879323643f066073382dabd89607ae343fd5a67db8ddaca5	79	7	0	0	0	description					screened
-440	en	51455	000f965cae9954ce414ebb8c7c04597e0e780b7a57ba50f2583d88e0f723e991	142	13	1	0	0	description					screened
-440	es	51455	080480fc217b349df0ace97e04bf31ae3c2e5eae87eb9ae384ec732f921474b0	142	21	1	0	0	description					screened
-441	en	50492	f8efa17e1b7cfba4e85ad3b7b02b75ba8c3c901ce87c9aa55fd224f8a5935a6f	146	8	1	0	0	description					screened
-441	es	50492	d6f256977c02b953c2ece9a5766e8c62fbcddebd77ae14ebc1ace5e3c6087ce7	146	9	1	0	0	description					screened
-442	en	46916	37cc3905a731a8fe5af65ea8f33ad3517c9f95945d04a8c676c6f1d217957018	102	6	0	0	0	description				guide:10939,instance:edda_biolab	screened
-442	es	46916	b957f0795267ff2eebba9c80662a2a0abb276161448c248518fd7e10a4223e60	102	10	0	0	0	description				guide:10939,instance:edda_biolab	screened
-443	en	46502	e7dd2d4367f20ceea465838d5a7736d946fba21f6860d2f27d90faefb291c5a5	77	3	0	0	0	description					screened
-443	es	46502	65621b0a5239742958bb3fff99e3524ed06921baadb43e3faf499a70dd9aabea	77	2	0	0	0	description					screened
-444	en	46499	531ba7fbea933cecd1f4191b982ea58174149d3c1833e00aae6da2aa1364d0d9	51	4	0	0	0						screened
-444	es	46499	cfcfa5cbbb6b2d5220481b4f72df13f6b8c3b40b0ba8c177b6dfce8bfab386cb	51	3	1	0	0						screened
-445	en	46503	76d595c99baef858806727f938cf7984002ee92227f233a329692b0136dd1f64	84	1	0	0	0	description					screened
-445	es	46503	e64c1111b3d52555b940db1c3605cd1b6e63e1d3947ac33e605fcf01ec31320a	84	3	0	0	0	description					screened
-446	en	49381	07e8697a0418bf3c4382c8b93931ae1882268d08d3037d3143b4d2ccc9c818e2	102	13	0	0	0	description				guide:10939,instance:edda_biolab	screened
-446	es	49381	450d5bcd26093fffe301fcf554bf599d1afd48c75dff121e2e0a7b21d78fa9b4	102	11	0	0	0	description				guide:10939,instance:edda_biolab	screened
-447	en	51392	2c0f2f6951ed4ac666c6d97764306b5a256da7baa6a43b1bdaee247717de2630	179	23	0	0	0	description				guide:10939,instance:glastheim_infernal,instance:mausoleu_magoas	screened
-447	es	51392	951c9a0081a0bc4569f415c81ecca72de83307680ea0ec77213fdf7b3332e74e	179	19	0	0	0	description				guide:10939,instance:glastheim_infernal,instance:mausoleu_magoas	screened
-448	en	49806	c5d2676d4ff4cb189c5de047a47c22d7edb002c9d9ae6d71fe0fe5dc28291e0b	136	16	0	0	0	description				guide:10939,instance:edda_biolab,instance:glastheim_infernal	screened
-448	es	49806	d9f0c53b4ba78b1854d6a0454a118d0f80e550ea07c93f4353bfbdb3c2d212b9	136	13	0	0	0	description				guide:10939,instance:edda_biolab,instance:glastheim_infernal	screened
-449	en	51395	d392ca9407a051e7568d8669ae653235235f8bf1ad24d580eb2e74d148ad997f	170	16	1	0	0	description				guide:10939,instance:mansion_desilusion	screened
-449	es	51395	2d9269b07eb7b53fb7f21946137deaabe17a9532d0fba73071a2c19868cb94cc	170	16	0	0	0	description				guide:10939,instance:mansion_desilusion	screened
-450	en	51391	6e1f54d172df943d2fb3b1e901407db589019b7fb87b89ec77b99d6d2e4fff4e	173	15	1	0	0	description				guide:10939,instance:glastheim_infernal,instance:mausoleu_magoas	screened
-450	es	51391	fd74091b33b3448c83cd4173e006ace3c68d0f3ce37b09405702099e59c21e45	173	13	1	0	0	description		already-corrected=1		guide:10939,instance:glastheim_infernal,instance:mausoleu_magoas	screened
-453	en	46487	b5d711fe120e34e64df383deaa889663fd7497e5f57453ab30ef72a02fd8c5c8	94	8	0	0	0	description				instance:edda_biolab,instance:palacio_mag	screened
-453	es	46487	e9b631933366d708a5af4f48488ec39b74c27992b7ae29d535fab4c14f2fb4d0	94	10	0	0	0	description				instance:edda_biolab,instance:palacio_mag	screened
-454	en	51390	6a45f4c9755ca7bf34be261d9da1fbe93158ef79c72363329eaab5d4be9019f8	176	23	0	0	0	description				guide:10939,instance:glastheim_infernal	screened
-454	es	51390	ca6c08aa60949b81095b369a97c59f726361e0752b8e9b28db1d7c8b4e08dd16	176	16	0	0	0	description				guide:10939,instance:glastheim_infernal	screened
-456	en	46489	f1c152f51c7b227d11ded57cc3a06c5bdde2b131772983ab162664a09dfd30f9	50	1	0	0	0	description				guide:2356	screened
-456	es	46489	74e7e7821239f6a6233879fb5dedd65b8ceaac68ff43ae39df63b1ae117e95be	50	2	0	0	0	description				guide:2356	screened
-457	en	46490	6afb7f431571344019955443230f7beda8f0ab4f11aead44e8f21560af640b26	95	9	1	0	0	description					screened
-457	es	46490	126d8321d50ba822594056a2444cbab4057f51e989dfae9d97a795ccbdb96e4f	95	6	1	0	0	description		corrected=1			screened
+430	en	50327	73b3aa112465df6971d60e34a5c1b5a0809510196529ad0924a1fe9ee6bc4f27	155	25	2	0	0	description				instance:edda_biolab	reviewed
+430	es	50327	c96974c20423745a1901800cd2da27478a918a3dd5953b5b3e6d1b41557f3c9d	155	27	2	0	0	description				instance:edda_biolab	reviewed
+431	en	46471	9141ae025b1b346153b6d5c35ecf1fa60827cc91a1cf8acdc364acb82d99a3ac	143	26	1	0	0	description					reviewed
+431	es	46471	0d2662696f0050371bc3403f083633e4cba4f3343b00da23fd14e32247a3c322	143	22	1	0	0	description		already-corrected=1,corrected=1			reviewed
+432	en	46474	362431a92bf61ee51119d88864454b8493d5c6ba1e361a8a8b05d41a87e1f89c	90	17	3	0	0	description					reviewed
+432	es	46474	26870f9c457d9efa4abe60e117bb99537cbc0f57b17278d2d08072c62f3f5415	90	20	3	0	0	description					reviewed
+433	en	39645	be16357b7ab28dae014e0f50e29baa0e8727853ac2fedde1c9bea25b7c7c701c	33	7	0	0	0	description		already-corrected=1		guide:2356	reviewed
+433	es	39645	790fe3d4bbedd97c31c112002e76a5eb0af3c2c32b2cba96e89293d30a1e3bd4	33	8	0	0	0	description		already-corrected=1		guide:2356	reviewed
+434	en	50328	4b904894b35be4972779221da928f52e1ea6c75cdbbdb4cf1673505712e6aa21	179	20	1	0	0	description				guide:10939,instance:edda_biolab	reviewed
+434	es	50328	16f4987544c3c59556e3921a2c6024270d671e9b2c02866eae68941d18699282	179	23	1	0	0	description				guide:10939,instance:edda_biolab	reviewed
+435	en	51454	28d4015aa313f6947903e53f3c6cc65128a2e5334a69a65a06f1c89a5e38be7d	150	25	0	0	0	description					reviewed
+435	es	51454	ab6441a9e57e269dadb8dee44df57d9bb8fbf18105aeff7820b58cbc05442348	150	20	0	0	0	description					reviewed
+436	en	51457	996cacd8e5c56f4016e54da291ca6cdc92274a3a368257e8cf016d519d7fca66	167	24	4	0	0	description				instance:ilha_bios	reviewed
+436	es	51457	2fc1e7e0856391f5af680c5b245d62ba514488af71ce76c692b248dbd3a82ec3	167	31	4	0	0	description				instance:ilha_bios	reviewed
+437	en	49056	c436fb78cd0edbe95d459908a7de90a7facd3632068ee3da6fe91776dacc9469	109	20	7	0	0	description				skill:349,skill:350	reviewed
+437	es	49056	2d0a8745d59dfc72d9f116bb96d31da96a5b203c27d5376f63f7747eb2e504af	109	23	7	0	0	description		equivalent=1		skill:349,skill:350	reviewed
+438	en	50164	50c6c94a43b40daf1a85bbfe432ed5405afd918a03c440510a2d1ca650e34d33	58	12	5	0	0	description					reviewed
+438	es	50164	59f8577886f9de7e803cdd07547428037ac73694bfaa71cad4e92bcf0000c74e	58	13	5	0	0	description					reviewed
+439	en	46476	222bdcdd56a0b414d081e81b53796139c2095f59436dcec46e5b0ebae4195a36	79	10	1	0	0	description					reviewed
+439	es	46476	06462305edeb0bf7ab14a3fa8bc9fad519613b2a7024830a2dbf52c5d1df42fd	79	12	1	0	0	description					reviewed
+440	en	51455	79232004116824fb1d1ea10634f09be4b739c57f6a129dd17e82d107d1efbc41	142	19	2	0	0	description					reviewed
+440	es	51455	5d83caf893cdc93755f17c0e5ca4aad8ec3a29654db26fc77826b77ac0e092e5	142	26	3	0	0	description					reviewed
+441	en	50492	d82e77d381bc08258c77f82acfd63959bebaf48a63c29ca11c8e6685d5bcdb74	146	16	2	0	0	description					reviewed
+441	es	50492	cf8e1ff223dd78f8a2ea9fadcd3ee4b0941aa98abab6a9fdf9dd61299790a423	146	17	2	0	0	description					reviewed
+442	en	46916	8b4644f719315ebf2c3a22221838877f8718ee4d9824a14bd4cc6c8d8d542218	102	13	0	0	0	description				guide:10939,instance:edda_biolab	reviewed
+442	es	46916	7662302e4e3bd7fd22677f2e7d3b280a1413b258cee55e5e269796bfb30ff2ac	102	17	0	0	0	description				guide:10939,instance:edda_biolab	reviewed
+443	en	46502	336ada82988e6188cd11778a24febc7514a199ed1c4cb9c83c7e99aefb42dffe	77	9	7	0	0	description					reviewed
+443	es	46502	4fe3b36a1b675769874075019a492be1ba6ef4f754e6b0e16f9560e2f3fee03a	77	9	7	0	0	description					reviewed
+444	en	46499	dc253d0c3eef5263ba9cec22056e0a031e0447c7941f65dd0d77ca4cac7ddaee	51	11	5	0	0	description					reviewed
+444	es	46499	7854d676010ef9debf53a5867be0e7b2b12c19458abc022138a7baab0f533943	51	12	5	0	0	description					reviewed
+445	en	46503	b0765f5d942dbc7ec5198428308026591f34705b4c12e8e4612f2d28950bd7af	84	9	1	0	0	description					reviewed
+445	es	46503	e7cc3d10ba34b7d94de8a6b247ef7bc3de51b44ac6554db9618830347da78c55	84	11	1	0	0	description					reviewed
+446	en	49381	0af3bdbc075074b2d717944ee6678d6c371c65d92b19677b057eb5850af1c03c	102	17	1	0	0	description				guide:10939,instance:edda_biolab	reviewed
+446	es	49381	eb9a304f65dca76720d5df7fcd086e120b0278c231fedd6787e05147dd04f78e	102	16	1	0	0	description				guide:10939,instance:edda_biolab	reviewed
+447	en	51392	b334232fbecbeb32eab14a9867252971ed21b5dc9cc2663290d44c4ad2345f90	179	33	2	0	0	description				guide:10939,instance:glastheim_infernal,instance:mausoleu_magoas	reviewed
+447	es	51392	7ebce17066528c11a24ef62c07a18238a63b41d13ba041dba02c287e25dee85a	179	30	3	0	0	description				guide:10939,instance:glastheim_infernal,instance:mausoleu_magoas	reviewed
+448	en	49806	35712b4724c61f256b6ddd6e73207e8edbafe71f768357186d2ab94cd0d52891	136	22	0	0	0	description				guide:10939,instance:edda_biolab,instance:glastheim_infernal	reviewed
+448	es	49806	85514a6c8fdadcb152aad85122bbc4953fdd8d84b01f57f8f2dbdbea1ac99c4a	136	20	0	0	0	description				guide:10939,instance:edda_biolab,instance:glastheim_infernal	reviewed
+449	en	51395	1e9e465e215df07f45b5bcdc78c8fc2cff35a7aad9803df55f4c55cf065fbada	170	25	2	0	0	description				guide:10939,instance:mansion_desilusion	reviewed
+449	es	51395	b4cf6227c67cecb63859f3f78006be5cbc28ec2d45a745bb9a522adc1b6fab3d	170	26	1	0	0	description				guide:10939,instance:mansion_desilusion	reviewed
+450	en	51391	0eaa97f6bd5e346bbdd3e766376e22ea15f51b94cf96619d891092bc1c69475f	173	23	1	0	0	description				guide:10939,instance:glastheim_infernal,instance:mausoleu_magoas	reviewed
+450	es	51391	1c8da60890b2df405d52387aeaf1c2681dcebda78026320b0ee4ae1c97eb756f	173	22	1	0	0	description		already-corrected=1		guide:10939,instance:glastheim_infernal,instance:mausoleu_magoas	reviewed
+453	en	46487	717ff4b0329d4371dd8eef491f1ef3ea43811546eb65b07a91e3d5739996a8b9	94	14	1	0	0	description				instance:edda_biolab,instance:palacio_mag	reviewed
+453	es	46487	9d174d61f533d7c34198a4ba06370a33743354c6f1bde33c45f5e2a427a730db	94	15	1	0	0	description				instance:edda_biolab,instance:palacio_mag	reviewed
+454	en	51390	c37b73b6918854977248f445cbec54d2139ccc66f432c9663bfd464511e31cbc	176	37	3	0	0	description				guide:10939,instance:glastheim_infernal	reviewed
+454	es	51390	1d5fb3ac4dc16ec6692687685797be965f984b38018b1cd669925dec395f5364	176	31	3	0	0	description				guide:10939,instance:glastheim_infernal	reviewed
+456	en	46489	2eb56a2192601b73cecec40593f272734e2a1743ae2a7b6af41d60eb2c21a252	50	11	3	0	0	description				guide:2356	reviewed
+456	es	46489	f60fa3b15dd70615d01d82f731f1f0b7b337040187cd9dd3715a45df569337f3	50	12	3	0	0	description				guide:2356	reviewed
+457	en	46490	5b85afccfe35e4b075dae9c549e073dd549a84b944ecfbf2e7abaae58a74424b	95	25	5	0	0	description					reviewed
+457	es	46490	837bb031072a13e2930c4c96eb4b3cb19556f422952280811559999442828790	95	24	6	0	0	description		corrected=1			reviewed
 459	en	46491	83700ba96cc355d9ffcc07bb6918b9efacdcba057640183753f5e30a4a229a6f	69	5	0	0	0	description					screened
 459	es	46491	daf2b61bbc8e88ed2c020b1dcfbcce51886134550e27c3b1e5cdcf7c9588ff09	69	8	0	0	0	description					screened
 460	en	51393	94f665866137488e6be994bd9a09d79286d65f9cb9b1387308aa3f64a19d5c1f	162	16	0	0	0	description				guide:10939,instance:edda_biolab	screened
@@ -1752,30 +1752,30 @@ id	locale	source_revision	edition_sha256	source_fields	changed_text	changed_tail
 1760	es	34228	e1199208606f15ada6228a1c61583b77820202c18b274a17cfb2f24f0b678a6d	213	40	8	0	0	description			job-change:2346	guide:96	reviewed
 1761	en	34230	c8a312787f20858158bf808f19382d68a5c946e05a204e0a865db65021b28951	212	46	8	2	0	description			job-change:2347	guide:96	reviewed
 1761	es	34230	82f7e14b4ae7e283aa95d28c52e3023db03854c128f4120bfca05a1929aeba16	212	39	8	1	0	description		corrected=1	job-change:2347	guide:96	reviewed
-1762	en	44370	4f20b1be24ce791470d2e731cbb7dcc8f8259c0cefa28703b4a9937d23203170	199	49	6	1	0	description					reviewed
-1762	es	44370	61363c7f744c5b389320e46a5633950ca185a0565b43491d95176d522ff1f6e0	199	43	6	0	0	description					reviewed
-1763	en	44371	40a09776fa554b02893a9fdc1c9e4b7453d5d7352b46ac00368c0e8f75e0b733	175	50	6	2	0	description			npc:maestro-song		reviewed
-1763	es	44371	0c50fae4fc841dcd92f98cbde5852cf65965e9a1f057e32980350c53f4a650a9	175	45	6	0	0	description			npc:maestro-song		reviewed
+1762	en	44370	00d1c50e43f3edc42a82b4006eb51d826bb0e58680a2e9bf3b42ac38b5eb77a1	199	49	6	1	0	description					reviewed
+1762	es	44370	be8c95df0681b5ef8c553bf7e84c815383c35c20cd97173dea4ec3a760a9689d	199	43	6	0	0	description					reviewed
+1763	en	44371	7b13f6f8c1a1041a1e40ea3a51402d99280a68d89cd3970bba5e7eab5f3d08cc	175	50	6	2	0	description			npc:maestro-song		reviewed
+1763	es	44371	7b9fbf750d5a1a2a2ffdabbd148fa629632962ba4de1d3d6c3bcacfe834b2a01	175	45	6	0	0	description			npc:maestro-song		reviewed
 1764	en	39080	90c56ed6cc615453d21e65e5cda34282d4b6a581d2cc27fc2582dd7f0827aba1	174	40	6	2	0	description				guide:2320	reviewed
 1764	es	39080	30bd3fdaf5719b566edf12b70e050e871eecb89e61612a96865ac17627846d89	174	33	6	0	0	description				guide:2320	reviewed
 1765	en	39078	d0d9698f12724e26f45d977d84b3caea6d2eeacdb44ce13a4f8e86821c03685a	173	38	6	2	0	description				guide:2320	reviewed
 1765	es	39078	4770ac7d85b9153db7facdcaca74b2fa32a9ec1877d40dea6b4fb36d71a36d64	173	31	6	1	0	description				guide:2320	reviewed
-1766	en	47933	22158ab76a5f42afd27d4b40d5a35c9c9bac4213109e179437d1e2e2cad5b778	176	51	6	2	0	description					reviewed
-1766	es	47933	74aaada593921291763de8aaff5946b4b330ed7e5371448c5e30c615fbe98204	176	46	6	1	0	description					reviewed
+1766	en	47933	3fcf34ddad8df929ec26b1288e3d27a19b4bddf66f1affc44c142ad00194c6cd	176	51	6	2	0	description					reviewed
+1766	es	47933	4e94390c881009127a790e8c3889d2c2a3310b2cb4886e2b71cedcb2a873c59c	176	46	6	1	0	description					reviewed
 1767	en	42168	e8628761677ffc39894fe2bc84a2f69040b42c2165260b7440776ea575a544e6	113	9	3	1	0					guide:2356	reviewed
 1767	es	42168	8f545f40a78f706f20620807898edf71755d30dd87f40e710e928fbdb79905aa	113	10	1	1	0					guide:2356	reviewed
 1768	en	42197	02fa5724d37a769ca82db3c08ae5d8f1251baa5d4ac296fa77ea5173e361d309	140	33	3	1	0	description				guide:2356	reviewed
 1768	es	42197	261385f017ce0c962e5b018557c383d30147d759eda0205f2167850a7f27e879	140	27	3	1	0	description		corrected=3		guide:2356	reviewed
 1769	en	34208	f4c579f82fce108c169e3a67fa7df8cf3337deaac829a54826c1d63de47a2465	180	43	5	1	0	description			job-change:2343	guide:96	reviewed
 1769	es	34208	0f25461c0a88cd849d8f979a4accb187a17129fcf58480b29cfde82d460843f2	180	36	5	1	0	description			job-change:2343	guide:96	reviewed
-1770	en	52073	acac0cdd87d176e9f1e3ad992dee8497bebdef97844f4328147c33da18116380	172	53	6	1	0	description					reviewed
-1770	es	52073	7f1d732d66315c74069c8e5c9c5db09bc4decc9941e25fb6bc3de366ab4ed954	172	46	6	1	0	description					reviewed
+1770	en	52073	1df01ee06de2de20bf526565c21d3e3dbb6f22758ea2d3db9e081ede75d847f4	172	53	6	1	0	description					reviewed
+1770	es	52073	476f9778e1cc527d7e340cac151a4c2f276bb1b5ff633c92ef9264dd25044597	172	46	6	1	0	description					reviewed
 1771	en	42211	029bcbcc2ecc788d8a848655c246f7ad4ac7f7846853f605825bedb54a8c37a6	228	50	11	2	0	description				guide:2356	reviewed
 1771	es	42211	3e6e589ad61a38e27510619be6cefd0587d03964af13b7d26f080d99dcca18e8	228	44	11	1	0	description				guide:2356	reviewed
 1772	en	42097	a48329de930ffd88f69f53b2c62d2dea6b1889f8125cb5e57b474008c8dc90d7	237	53	9	2	0	description			job-change:2344	guide:96	reviewed
 1772	es	42097	41aed98eb10af47d8901e749ba3d31a37605cae91f168fd78a20b3c7f0c88a0e	237	46	9	1	0	description			job-change:2344	guide:96	reviewed
-1773	en	49713	e339542e6cfd02d389bcbed10e046bbe9a73bbb08251f9dfa7b51f0f75921d59	222	53	7	2	0	description					reviewed
-1773	es	49713	c0721406c75d81ef012c1204a49829448bfcdc374c778116aea2af8316d81689	222	47	7	1	0	description					reviewed
+1773	en	49713	70486abeac74c58c5af9b5a78e8ac58f299866a559330175fa2d5243523daccc	222	53	7	2	0	description					reviewed
+1773	es	49713	743e1daa9cb14e03fbe5941730960bf7d0c134ec0cf4d7a95b1ef4bfe09efeb2	222	47	7	1	0	description					reviewed
 1774	en	42144	70e0d98e9881f3df22bd1ae7e41103a2b3de79853d690a99a52937478d3231f5	111	13	2	2	0	description	equivalent=1			guide:2321	reviewed
 1774	es	42144	17d052d824621cbddc4a6c74aaae6c6e6ccafe83f675c987aad6d260d1c9a015	111	14	1	1	0	description	equivalent=1			guide:2321	reviewed
 1775	en	42131	73f5fc93f2f242c516480e88356b23af5575c244bc43999b34991f92e2fbf0f9	113	13	2	2	0	description				guide:2323	reviewed
@@ -1788,42 +1788,42 @@ id	locale	source_revision	edition_sha256	source_fields	changed_text	changed_tail
 1778	es	42249	291203f1f00047d7d1a6146f424b393e029599ea07ed0aecffc366cecd29c2e6	170	35	4	1	0	description				guide:2321	reviewed
 1779	en	42268	b409fff4f0f2b613cc98cf0e9401b130cb65b561859bf1bd8fe7f90bd1914062	198	43	7	3	0	description				guide:2323	reviewed
 1779	es	42268	a1a7d2dbd276a399b8d3eb3d311784950d0256a313c9e7cdb29777287f7fee13	198	36	7	3	0	description				guide:2323	reviewed
-1780	en	34217	a3132444cc9eff05e5f233c4664b854845c2cc53f99dc944afbae543539a5505	187	24	1	2	0	description				guide:96	screened
-1780	es	34217	24c883dfa4981829d8cee02206bfc376244b895a159e269b2525df5823c9783b	187	18	1	1	0	description				guide:96	screened
-1781	en	34204	531c46c6a1b3385a4e6af8738aa555ac611a1ed5a9a49c19d14fa35e9662886a	274	27	1	4	0	description				guide:96	screened
-1781	es	34204	30345bf53690551877de03b5e79ff55aebaf2419d09a8c8819669b6acdb32e23	274	19	1	3	0	description				guide:96	screened
-1782	en	38771	d0839ecd6d8ab7bb599b7a4e3c90c502581f4c9df9f3f86b0759cee5728ad3c0	206	28	1	2	0	description				guide:96	screened
-1782	es	38771	ca9e66798a6ccfa61d4335dfeb69e1ace2d5f44d8604f92ba97d9ba69c3015a5	206	21	1	1	0	description		corrected=1		guide:96	screened
-1783	en	42117	f00dedaa6204023036ca69c2273727fb4ceb86429b2594bef2a8e6f7b2594e50	236	26	1	3	0	description				guide:96	screened
-1783	es	42117	07cdd8f50f54f1d7ec17a340f10de0b277870f6c9d057076cd9ff9a29fd4c62d	236	20	1	3	0	description				guide:96	screened
-1784	en	44364	824e190bd28ba0cd296f4c6e7e9da17ea6c85c2280d02a221de7e831cb124957	198	25	1	2	0	description					screened
-1784	es	44364	6f3e3221e135bfe852752c9fa578fa0b577e005d11d8a9591dfe3d1ebdcdc38a	198	19	1	1	0	description					screened
-1785	en	44366	7d7762e0e2596fc0554bbe46c642ab2eaf04adb744a480c5eac0a426276b659d	212	27	1	4	0	description					screened
-1785	es	44366	43381452daac6207dc1f6e2603c61f2c70bcfcc15d7bd4f346cc1eb7d2e0bbec	212	20	1	3	0	description					screened
-1786	en	51162	ce8e4a97f193918c10f9072d9c4554358c8d13545dded2b9288bf0a744bdbd6f	203	26	1	2	0	description					screened
-1786	es	51162	7e073ee8dae938aa4639cb59827a00e1ca9839e3200fb9ca60ee572abc62912e	203	19	1	1	0	description					screened
-1788	en	44367	e81fb4e0ad427167b4d88234dee4c0881f351d5b55239d6cf5e13b1fd36c5db9	209	27	1	3	0	description					screened
-1788	es	44367	3af78293ba8401c159c37c549d8eb9d6d2934fd71b21500657930aafa0dff2b9	209	21	1	3	0	description					screened
+1780	en	34217	4032a7f96e0289909a2c83e4f65a57c04f21b2d564df1212562a11c40894d82d	187	41	5	2	0	description			job-change:2348	guide:96	reviewed
+1780	es	34217	db8404f59d7e65a283dbb5d5750d753a4d5c0c8a86d6b90cca6241eae170bae4	187	36	5	1	0	description			job-change:2348	guide:96	reviewed
+1781	en	34204	de996b8cac961552d95fc891141e3f515aedbcef353e84fadf6a1d36b81be946	274	67	19	4	0	description			job-change:2352	guide:96	reviewed
+1781	es	34204	25d46d014f292c641718e77f7c685f8c4ca3ac983202ba360af819afd6253722	274	63	19	3	0	description			job-change:2352	guide:96	reviewed
+1782	en	38771	b4ca43205f68a8ee54f0849712fa0476abab56c5f5233520931c0c258a3feb2b	206	47	6	2	0	description			job-change:2349	guide:96	reviewed
+1782	es	38771	893a16006752462f9a665cbb1ce57986d06eadf9cc9f6f829b34e310cbf28e9c	206	43	6	1	0	description		corrected=1	job-change:2349	guide:96	reviewed
+1783	en	42117	bba5e4a111851edd26e877a86a09054daa3ea94a8e465fabf9e037098269b84b	236	51	9	3	0	description			job-change:2353	guide:96	reviewed
+1783	es	42117	82b69c069997a576219f1e46af3dc6d6b1e2a835bff44dd1c3ddb9be7139a3cd	236	45	9	3	0	description			job-change:2353	guide:96	reviewed
+1784	en	44364	1e2e942464684a838336c6e379516d362ecc9bce90b0e30d6e2af71b672d8b7c	198	54	11	2	0	description					reviewed
+1784	es	44364	f5a2c29be91833d89b7a8a6989f1727ad2fed219fb62ee9cdad6980c4130109d	198	49	11	1	0	description					reviewed
+1785	en	44366	02e980c8744a6329779ff84b9a0c7f81e7b536d151037e1c1deb0f111461dc8f	212	56	7	4	0	description					reviewed
+1785	es	44366	ec708b1b10b8c1b820e43faf6a0a7fd82106f74c9be7580af74de35fcb6adc08	212	50	7	3	0	description					reviewed
+1786	en	51162	7e716e3398c6a6d35e2785b2a060b25f02977b18d94b2e5e6b4ae3f01cdcf538	203	55	8	2	0	description					reviewed
+1786	es	51162	52ad5b5847f62742faf7a90d10e792887c1b2e32d561700ebdd5d3f1052c38bc	203	49	8	1	0	description					reviewed
+1788	en	44367	0c94fb1f50a142c4d0ae880f8289bdad9d17ce43cee3e4380a457abe103a6c99	209	58	7	3	0	description					reviewed
+1788	es	44367	b4b6961de03c51b6019c14a4e9d98d72fa1ee9862f6f58dcc169da67696e7a14	209	53	7	3	0	description					reviewed
 1789	en	36125	68a1435cb2cd5a6d9bfb0badeb95fdce51f1b21913b5e4b8c99c97c0d0df35e8	157	33	9	0	0	description					reviewed
 1789	es	36125	6a6de3cf543c1f4892ef53110d7e0eba3fd79d9a9e8f615ddebf5c235e8f066e	157	27	9	0	0	description		corrected=1			reviewed
-1790	en	42035	71f8ebf8a8d6d5d318175ad2eb8e1b4170189a3270715a3f32052b6464a3c3e3	333	13	0	1	0	description					screened
-1790	es	42035	e565de66f3e44cccedd20da2159cf8551fb26c9c2eb49490af54ff2a7bff27aa	333	11	0	1	0	description					screened
+1790	en	42035	d8efb1634cbf3ff2dd9d4906b3ae166bf8915831094f2667b93a7dec2d76e61b	333	87	22	1	0	description			skill:2236		reviewed
+1790	es	42035	34c383da82870ee27240c6bb5c41f9371f0aef709f0fe75a8e696974afe027d1	333	77	22	1	0	description			skill:2236		reviewed
 1791	en	42021	d2eb438e2b646024358ec9bf9d6600feb839b2c042598a1117d50cf213f65360	176	32	4	1	0	description					reviewed
 1791	es	42021	f823496331c9a3819eec1239664d07f7b2882c4058b05237ee9fc9e7bfa3d577	176	26	4	1	0	description		corrected=1			reviewed
-1792	en	42047	8110afd30b567b5d9fdec84392fe316526b5cedf2384cb54528d25b8977e7a3b	199	22	1	1	0	description					screened
-1792	es	42047	b2e8d877b2436f30b4c13632dc73bc67de555af46dd528027d016a0497ceb941	199	15	1	0	0	description					screened
-1793	en	42048	846cff370641f6ebd803056e3c0dec07f6fe0df9bcab7716c0420eb30c0fcd98	218	25	1	1	0	description				guide:96	screened
-1793	es	42048	3c25f281695427f85ee37e044d6aa5fd5cdc5d0574d830c48d17bbb47fb3f797	218	18	1	1	0	description				guide:96	screened
+1792	en	42047	bfab226aae9b3445ea8ec6797fd3993ead580a3355d0784359d28897078b0b23	199	43	6	1	0	description					reviewed
+1792	es	42047	fdfec2e64c8e3911615a652ee3488a702c80f152261f13d6318559a0592e4697	199	37	6	0	0	description					reviewed
+1793	en	42048	375492a2e8b0ab1e3859d93f1d3fb83d9445c53d4f517a7308b1ef87fce229c9	218	55	11	1	0	description				guide:96	reviewed
+1793	es	42048	e9560cc896411d0e17ae3cfbff39e11ae3d9fc04754c4777a4c10df62c2559de	218	46	12	1	0	description				guide:96	reviewed
 1794	en	34184	5570fa3a290a8d8053171068776f05110de67869470862689945573ab6f0f9ec	74	8	2	3	0						reviewed
 1794	es	34184	58ea71e5fa8acc863ed07b7770b703f43f88af7e322d6de7cde5ba5595df28c2	74	9	2	2	0						reviewed
-1795	en	44378	8a76015974ab5f63bd5603656307319040a1d33a2df4e1a61f2d8176add7533a	361	24	1	3	0	description					screened
-1795	es	44378	818cf1f509ab044acd05a5e11e6dc5ace86f994179330624c6f43d45e3fbc272	361	17	1	2	0	description					screened
-1796	en	44375	7d13b87995f42ba79cf5a3fd6fdb25964d484a515fb997b5e0e0b25f08cde635	153	25	1	1	0	description					screened
-1796	es	44375	cfefc7b5b4d13921a7ca24d8ca45a7687726fe0031ced0373c284172a24a573a	153	18	1	1	0	description					screened
-1797	en	44376	48fce82348c0a477bf1472f2ae5f7975e0899bd7aed510671472d1073988350e	153	25	1	1	0	description					screened
-1797	es	44376	0b72decafb7c656312de7c215b80f88b839f3912f65a52092108efbfe6c6cf7b	153	18	1	1	0	description					screened
-1808	en	37520	20308cb53e6a2d7317c141c0136ef4ef62a5522a23f94302d7c467ae8e5e88b3	392	1	1	0	0						screened
-1808	es	37520	8a6d9d892ffcdc782820e51fdf5a05b52505b7c6a273779aae7c6b75c7f11d77	392	2	1	0	0		equivalent=1	corrected=1			screened
+1795	en	44378	02c23679c20dbf3b57c81f9fe3a115c424e8f6c55b6191e8a21acc777655be36	361	91	28	3	0	description			job-change:2316,ui:supernovice-chant		reviewed
+1795	es	44378	4b92b2f4068a58afc00580e762f6bf79f5c3f947bc24490c9044eb4a71127723	361	82	28	2	0	description			job-change:2316,ui:supernovice-chant		reviewed
+1796	en	44375	5691e30da848d1e256119382dba57872e3913487abdedc9185faa3549ce92af4	153	55	6	1	0	description					reviewed
+1796	es	44375	f6f03012bee1fbcf729f68cbafa9c0cd076d459e9a906ea8508f241774cab62d	153	49	6	1	0	description					reviewed
+1797	en	44376	5b5b7cea2f9bf5c77b6ce6413d12dcddc5407a903333ba718e8350ecd3ff288e	153	58	6	1	0	description					reviewed
+1797	es	44376	31ff81625af548429bbbd4a057b2c41c7dd86d7225ec0824863b29a75f3df7ce	153	52	6	1	0	description					reviewed
+1808	en	37520	8d733063985fae8b0170317d4c0349b0fdc4e7bb37c9a2723744c6b55fbad5de	392	128	15	0	0	description					reviewed
+1808	es	37520	126395400130be514482d5d387744ec9627adc0e327494d9ede5810685d967f2	392	140	16	0	0	description	equivalent=1	corrected=1			reviewed
 1998	en	43933	b5119038e66459a989dfe790505f9e9f45c9d60e50b8cae8cd7ae8be4ceb79cf	35	8	1	0	2	description			item:7312		reviewed
 1998	es	43933	853c6b5247d208764c24648e885803082f9907e4c599c0519a462edc914e8493	35	11	1	0	2	description			item:7312		reviewed
 1999	en	44260	28092b856c375bb7b03af4bdcafdca9f2b4d99f2d3a74fa5e07e3e1920655b15	108	33	0	0	0	description			quest:1999-clues	quest:1999-clues	reviewed
@@ -2544,8 +2544,8 @@ id	locale	source_revision	edition_sha256	source_fields	changed_text	changed_tail
 7519	es	50450	2fca927ee66d8622af0adee8e2635dfbc87a25bbcbae1bf1325cd5b24dd16168	32	12	1	0	0						reviewed
 7520	en	50451	e92a215ac49307e5b66b50aeaaa6801bd7844660f464bf6d85a189cf06e32f62	35	8	1	0	0	description			skill:5019		reviewed
 7520	es	50451	6eeff6ca43dd5d19d99243d9215191a7a33f806fcdf11c59443ea6f96f348188	35	10	1	0	0	description			skill:5019		reviewed
-7521	en	50453	75d4f67ae8588065b940d48399b66bf7a4ed13d0a6428cd24cc9d1d36a4af00d	47	3	0	0	0	description					screened
-7521	es	50453	1d0bb4773323a88b478907cf23d59bf2ce0eb2dab44651194c33722185ca43fa	47	3	0	0	0	description					screened
+7521	en	50453	9bc6e75938e7ebe6fc98c8f5de29a78e35d0a8edf25b9b076dfd53908e4986a8	47	12	4	0	0	description			skill:5020		reviewed
+7521	es	50453	6dec904115f06b76ab55ed3a41432dcb4de5765e1e989b1840bfb0bdd80d8407	47	11	4	0	0	description			skill:5020		reviewed
 7522	en	50454	6e4b87879b8f95d242a2ba3f8f5d108b3103c92eb779c318f61f42eb0c62e80f	69	12	0	0	0	description					screened
 7522	es	50454	87235d00f10a33d4e5f62a9da4651e984bbbf0400d3218e0b8a28621490e908d	69	13	0	0	0	description					screened
 7523	en	50452	612b4f998a431cad95025cb2ddde4be0e15886f1324cc1264e5c05224b058b69	64	5	0	0	0	description				guide:96	screened
@@ -2836,24 +2836,24 @@ id	locale	source_revision	edition_sha256	source_fields	changed_text	changed_tail
 9014	es	50028	a2300b477cfadf910742f4063cc17a64498bb7a455f6c84e075aa5a6b30676b3	251	18	2	0	0	description		corrected=2		monster:20520,monster:20521,monster:20522,monster:20523,monster:20524,skill:685	screened
 9016	en	49867	674ed9eaef439616e259f9acb738a88717f74f39f9e69f91af74d9b9a2015bd3	137	30	2	0	0	title,description					screened
 9016	es	49867	566b26b5171bf2310ff08bbe328ca801b24221041c61f1ebe853bb0cd67d5c5f	137	23	2	0	0	title,description		corrected=1			screened
-9028	en	49890	6e62aabf388859cd5d35f93b852b33ed049d2f28d565cb69cf48ab760ed9959f	55	2	0	0	0	description					screened
-9028	es	49890	3adaabc7c541296e18c50a9c630e3c18ff6af487245a83b82299df93ab299afe	55	5	0	0	0	description					screened
+9028	en	49890	1a71c0206ac0b91d6d55ba868308b338fd470de430f84a817b69bf6c399af22b	55	13	11	0	0	description			skill:8016		reviewed
+9028	es	49890	4e4d8e0a7387e91ce4766d8c6db903e4ad959706d463ba80e8c757fe17b9bbae	55	17	10	0	0	description			skill:8016		reviewed
 9029	en	49877	6aae79b45bdb28b0eaaeed925c882c6cec34b2b49519991ad0338b81f522c8d8	49	7	2	0	0	description		corrected=1	skill:8008		reviewed
 9029	es	49877	3b6c196f398c4a6daa6d8f6b70e7d41a39d13bda934687b64e3c89d02df2ba22	49	7	2	0	0	description			skill:8008		reviewed
 9030	en	50238	8465ccb2324ae791e8a57fe6c7fd47ed7885c446a28021c7b3a116132c1f8f38	58	5	0	0	0	description					screened
 9030	es	50238	bd4ec6385062e86b0f7c2c281dd33f8afce04bd184fe78ecc5d46c92b947a594	58	7	0	0	0	description					screened
-9031	en	47103	05a5434358d0b15ace63fff269d44089a86662552a30706aaf28a6891c692636	42	3	1	0	0	description					screened
-9031	es	47103	282ecea728768ab92b0a2447210adfca983d055a5d79bf409d6c8aaf2c960485	42	4	1	0	0	description					screened
+9031	en	47103	931bb78efc10bd9eda3111919ebbc108365e755934ff2d878dc2cff342463409	42	7	2	0	0	description					reviewed
+9031	es	47103	83f78b2a167b754f434ff5a77d5cbf979033948d469c2e8a91cbe4880ad4d04f	42	8	3	0	0	description					reviewed
 9032	en	51356	cdd567e46b6ba7759f7e828c9214311cb400d6748e7c0673101ca770f604a29a	218	17	2	0	0	description				guide:10939,instance:glastheim_infernal	screened
 9032	es	51356	d79d2ea4fb8f167eac15cc8bd1496870eb48c197cf83f342bc8fba541e861ea0	218	26	2	0	0	description				guide:10939,instance:glastheim_infernal	screened
-9033	en	49905	4f90e17820165db08420ccd54f5ad0cc355681a132b01a5f73ec7335107f54f6	62	5	2	0	0	description					screened
-9033	es	49905	dd57fc9f76fe34892b900e13ebdf826095f98893d05f59ac4bc0915096c5f603	62	8	2	0	0	description		corrected=1			screened
+9033	en	49905	832bf18b6a14815caae98ee902c89b129fd9427000a74043e8356abd4f2d358c	62	8	4	0	0	description					reviewed
+9033	es	49905	2544cafea13e90e5fcc1eb965df764c8652e046d3bb79def65c8cb9db3fe35d4	62	11	4	0	0	description		corrected=1			reviewed
 9034	en	49974	71e97a6d9fff7c0d25d84c46a815ee70f2452143325a0920f7971f719a73a9c2	46	1	0	0	0	description					screened
 9034	es	49974	10a8e46d6bbf7d5ba795018aa18395c3569cb4c5ef48bcbc877b89341cbbe968	46	3	0	0	0						screened
-9038	en	49879	358b9d77dcb2053ddcffd251fb61e95b4fb09302eb117765b892c815fb2f6570	69	3	0	0	0	description					screened
-9038	es	49879	06ac4ecf05b95385fd68b3862e14d2ce1f91a3034d462f06853d7798f3b9bcce	69	6	0	0	0						screened
-9039	en	49880	e90525e6bb03a1f04e3866efd92de9a4f8ada4fe067d8ef6748748c88bb3c790	60	5	0	0	0	description					screened
-9039	es	49880	36a41b5f15fbb57a3e96e91e107d81eee678cef74895ba741ebd643627b2f3dd	60	6	0	0	0	description					screened
+9038	en	49879	a15d90e090e532c8a45c12d8a0fb794626387d264858901c0c7354e38aaf0e6e	69	8	4	0	0	description			skill:8010		reviewed
+9038	es	49879	d49a02e658cfec6700520af6a808c80f31895620a4ef7cd858584834d2ea39c0	69	10	4	0	0	description			skill:8010		reviewed
+9039	en	49880	f97b1e1c02fb0a30481294541253acc01fda0e8fdd0cd259e9826ad9baecc61e	60	8	2	0	0	description			skill:8011		reviewed
+9039	es	49880	f90969e8d4d700a37a4e921adadc2ae42f08c5a2f14aee29f13d210748f6e7d3	60	10	2	0	0	description			skill:8011		reviewed
 9050	en	49903	d7072094234d6f194fff482fbfe1b69596f38ab51fb7182a1a6a4f8c7694d500	96	6	0	0	0	description					screened
 9050	es	49903	238668cf5d8a36a16506a045bde5a6742c3aa42209aaf385eb27dad96e982323	96	9	0	0	0	description					screened
 9090	en	47502	8b5a30adf4cb9fd76f888ee1881650b6c7977f90d2bdd4dff6dbc7d1678109f6	1010	21	1	0	0		corrected=1			skill:5028	screened
@@ -2980,16 +2980,16 @@ id	locale	source_revision	edition_sha256	source_fields	changed_text	changed_tail
 9685	es	40849	a49ec50bbb666747d1ed385745354fcd4211adf7b922e8b32ad93f375ad1e914	247	36	6	0	0	description				instance:maldicao_glastheim,monster:2464,monster:2465,monster:2466,monster:2467,monster:2468,monster:2469,monster:2470,monster:2471,monster:2472,monster:2473,monster:2474,monster:2475,monster:2476	screened
 9686	en	40645	bef66fe3e48ca518a50ef7ec057829b8bbaf895527b6db892f8ecc3cb69bab96	260	37	5	0	0	description				instance:maldicao_glastheim,instance:ogh_sombria,monster:3139,monster:3140,monster:3141,monster:3142,monster:3143,monster:3144,monster:3145,monster:3146,monster:3147,monster:3148,monster:3149,monster:3150,monster:3151	screened
 9686	es	40645	c1f02094e7f720cadc9ebea9eb1b7142b4ff124a4183603942e66c76792d2926	260	41	6	0	0	description				instance:maldicao_glastheim,instance:ogh_sombria,monster:3139,monster:3140,monster:3141,monster:3142,monster:3143,monster:3144,monster:3145,monster:3146,monster:3147,monster:3148,monster:3149,monster:3150,monster:3151	screened
-9687	en	46430	6786dda601c58cf1c9c98b5be193e99441e272228c75ef556297cc59066a0458	51	3	0	0	0						screened
-9687	es	46430	951988047ae2f2b0dba1692ace698d621d2751041263e5caef6ebf6b75baf027	51	4	0	0	0						screened
+9687	en	46430	97241825460958e9dd647c3bc01df95c62896999f3a24114e0d54b638e3a7c62	51	8	0	0	0	description					reviewed
+9687	es	46430	4a3b7c9c5e8ce6e3b4dc2899079eb73986812cc1cef3ba60deb3f4547bcd8ed5	51	8	0	0	0	description					reviewed
 9805	en	46543	858efc49b569165f9dfe99ed3b3dfe8605ff8b115dcb84cec571ee3fb1b1969c	118	15	2	0	0	description				guide:96	screened
 9805	es	46543	d18f0482cd65211788c18c85b84edd9a402d5f215b0e0b28d8078292734bc279	118	24	2	0	0	description				guide:96	screened
 9806	en	49901	598b9a633eab5fd0d0ab0527ebb98f6347c376b49327abdeb0f39a7f7d9bec81	115	11	0	0	0	description					screened
 9806	es	49901	d2cb483b65a8f5778ae1716d94ec4e728f1efe6520771bf24e19a86fcf867df2	115	10	0	0	0	description					screened
 9808	en	39648	0b72c97335fd41f822f00e4704c62aba4c6fa4b6a0356c547c4c846aa288de0a	34	10	2	0	0	description				guide:2320	reviewed
 9808	es	39648	5bd083ff9d72bcc3bc6513945c58ed45b8c518141eb767be55f4c0febe7e621e	34	9	2	0	0	description		already-corrected=1		guide:2320	reviewed
-9812	en	46342	2de8fb398de738590b628f96bec13b57de3296c8b651681236970962964cc6e2	34	1	0	0	0	description					screened
-9812	es	46342	2837c1e3643c81e62ccea8c24917e63cac4bcae23c33c2312d17d93e40cf01c6	34	4	0	0	0	description					screened
+9812	en	46342	2291ed54520ffcb49594a14692eb784e5e924387a14ea78cc310d839a10dfd27	34	8	4	0	2	description			skill:243		reviewed
+9812	es	46342	e60e7e82c25dc29fc501850ceada9f1af9e3427addf0d78720ca5fe9e26d1a19	34	9	4	0	2	description			skill:243		reviewed
 9835	en	50010	18a2be495eccec3511e278ab7ccad42ce63b08f1a39428f6ae948f8592a1bdec	408	12	1	0	0	description				instance:vila_porings	screened
 9835	es	50010	d81d9cb55bf3a75e04f88d0220f19518b1682e457f7ff62efccf67874a5cd486	408	17	1	0	0	description		corrected=2		instance:vila_porings	screened
 9862	en	44227	aa9b0a177c8088b6f06bcb913efdffc93c159adc900f9860dee2b7098a5eefeb	280	0	2	0	0	title,description	equivalent=1				screened
@@ -3494,14 +3494,14 @@ id	locale	source_revision	edition_sha256	source_fields	changed_text	changed_tail
 10761	es	49572	92135db270551fc6435e928c6d87c23abfcaa528078a40a602fc24c8c5b4008a	70	5	2	0	0	description					screened
 10762	en	49573	29d73b5ffc3c7005279b4d13d755b22301bc6de0074893219199e4181262128f	74	15	2	0	0	description					screened
 10762	es	49573	8befd1d2dd26e94479bd4d1cd914d2621dd12661efb838696dc4ae63160f235f	74	9	2	0	0	description					screened
-10763	en	49574	d8886ed145c87c645c15bacebf515e65255e2d2e986e320a8de5e0252dfbb2d4	75	3	0	0	0	description					screened
-10763	es	49574	77f1f06cdc255a5eb37045d1ee205ccdeb8d67ba2a1881022f6a403eb3fef32f	75	2	0	0	0	description					screened
+10763	en	49574	4e5e8c3f807ebf6dd93d643d5ad78e54a3eed246220fb3990ba00d1adab51432	75	4	1	0	0	description					reviewed
+10763	es	49574	701c408aaa9eb359972724d4460a0974619d82f0532b6e3dc7c21b122df6cc5e	75	4	1	0	0	description					reviewed
 10764	en	49576	ce83ea38d9e43eb62d934ecb6085ed875ae873d85f32c3cfad5a4d3222c260d1	41	3	1	0	0	description					reviewed
 10764	es	49576	68e1ab0b16218a08fac9efcb7f7765f638eb422889a01c86026a48d88ab5f467	41	4	1	0	0	description					reviewed
-10765	en	49561	61a064d5e7f18366659145a145ced02b901f1f0d12d4b5d0fef5a9036de6e781	77	3	0	0	0	description		corrected=1			screened
-10765	es	49561	95d87ab1655a2028e132d2e1d552069e6a1792d492b04239e07a5139ed50cef0	77	9	0	0	0	description					screened
-10766	en	49557	b3d839670920fd1aadde5b5e711ef8dcf51fced81010ac8c847299f0f7a7e549	70	3	0	0	0	description					screened
-10766	es	49557	a451fae3dafe7b25a0dd106f650cc28ec599b559e4f531d7176d529f94241b32	70	4	0	0	0	description					screened
+10765	en	49561	099cb2e73831e199c8a83ca7e1ac8cd96164c3c7359ad45b4e0b5a7706aef53f	77	8	3	0	0	description		corrected=1	skill:8044		reviewed
+10765	es	49561	f57004b1635af4e2be158e6cd6ba3cd7e47eb5e36ebd2540d32f4bfc26e02dd4	77	12	3	0	0	description			skill:8044		reviewed
+10766	en	49557	2a467e3636a2d03972758d71ed7584d9a2b171fc0336e0bc2df23aeed52c4c3a	70	4	1	0	0	description					reviewed
+10766	es	49557	2e9eceb831ba56884d1eb4d544fdbd9d2c9a1d5916f79d0b71e1c5352db80e5b	70	5	1	0	0	description					reviewed
 10767	en	49558	abf2338f262667850b7832199bcf30280b464175ea24b4856ae6f2d52640d87a	70	14	1	0	0	description					screened
 10767	es	49558	c8466a6471fd2bf150ad3a2b3ad274e0c755905c2d1a17e2a1e7ad9dc2f8804a	70	5	1	0	0	description					screened
 10768	en	49559	eb4035f82b9ef0d883753271c699706c312769866597bb43972ca1cb677bd676	77	15	1	0	0	description					screened
@@ -3518,8 +3518,8 @@ id	locale	source_revision	edition_sha256	source_fields	changed_text	changed_tail
 10773	es	49568	bf6e8e78823535fd1e9d7c93ec066dd749f7df3a45dc770b9aff9acc30214946	54	3	1	0	0	description					reviewed
 10774	en	49569	f01d7850051e4522a9592928513a7c8104c7d7e7d1b1ba3582c547a98f4b31df	108	15	0	0	0	description					screened
 10774	es	49569	b8ec98f8ac337e17ad15a44f96d1d35dc5db4783d121a0c33f5142854d527465	108	13	0	0	0	description					screened
-10775	en	49570	38f81ff22b7ea7d469b69e8b0b8445fd0125a1cbd3e52dbd5bdf4e28991388ea	71	15	1	0	0	description					screened
-10775	es	49570	62abdd6aaf31c20f98c8afb893548cfced43680aaed52a6942b9e263e1ca673d	71	5	1	0	0	description					screened
+10775	en	49570	24b7fd40875c4ecdd0041e297956685e2111193dc3557a22777780b7300fceea	71	19	3	0	0	description					reviewed
+10775	es	49570	97a8505e15c403e899d161be8ec4d3ee12f7b8fb4ff0f72ca06971c819eb7b74	71	8	3	0	0	description					reviewed
 10939	en	50140	6ee8490f747679a030d92cf6bf34ccb3eb0124b87169f88d3d3322dc711b0907	754	16	0	0	0					guide:10939	screened
 10939	es	50140	4c3037a4c23fa52495bb9c217dfc13ddc9a7298b6b1541e19320fd2eb44bd6d1	754	12	3	0	0					guide:10939	screened
 10940	en	52068	a28865b0f7167d2860ffc0d56e6a0a8b0f30acf0b14ca9c9700c69376c7b5f30	217	3	0	0	0						screened

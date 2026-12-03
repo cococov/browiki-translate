@@ -2690,3 +2690,64 @@ description = ["Consumes 1 soul and increases ATK and Hit for you or another pla
 revision = 50596
 source = "Espírito do Golem"
 description = ["Consumes 1 soul and increases DEF and MDEF for you or another player.", "Consume 1 alma y aumenta la DEF y la DEFM de tu personaje o de otro jugador."]
+
+["7521"]
+revision = 50453
+source = "Gato-Mia"
+description = ["Hide in a bush until you use the skill again. Provoke or magic damage can end the effect.", "Ocúltate en un arbusto hasta que vuelvas a usar la habilidad. Provocar o recibir daño mágico puede cancelar el efecto."]
+
+["9028"]
+revision = 49890
+source = "Bioexplosão"
+description = ["Vanilmirth sacrifices itself to damage nearby enemies. Damage scales with its maximum HP, and its intimacy drops to 1.", "Vanilmirth se sacrifica para infligir daño a los enemigos cercanos. El daño depende de sus HP máximos y su lealtad baja a 1."]
+
+["9031"]
+revision = 47103
+source = "Chute Rasteiro"
+description = ["A leg sweep damages enemies within 5×5 cells. Players are forced to sit, and ordinary monsters are stunned for 1–4 seconds.", "Un barrido golpea a los enemigos en un área de 5×5 celdas. Obliga a los jugadores a sentarse y aturde a los monstruos comunes durante 1 a 4 segundos."]
+
+["9033"]
+revision = 49905
+source = "Luz da Vida"
+description = ["Eira revives its owner on death. The owner returns with 20–100% HP, depending on skill level.", "Eira revive a su dueño cuando muere. El dueño recupera entre un 20% y un 100% de sus HP, según el nivel de habilidad."]
+
+["9812"]
+revision = 46342
+source = "Despertar Homunculus"
+description = ["Use a Seed of Life to recall a resting homunculus. If you have none, an Embryo creates a random homunculus instead.", "Usa una Semilla de vida para invocar a tu homúnculo en reposo. Si aún no tienes uno, un Embrión permite crear un homúnculo al azar."]
+
+["10765"]
+revision = 49561
+source = "Grande Fornalha"
+description = ["Dieter places a furnace for 5 seconds. Each second it hits nearby enemies twice with Fire melee physical damage that ignores DEF.", "Dieter coloca un horno durante 5 segundos. Cada segundo inflige dos golpes físicos cuerpo a cuerpo de Fuego que ignoran la DEF de los enemigos cercanos."]
+
+["10766"]
+revision = 49557
+source = "Têmpera"
+description = ["Dieter grants its owner +6 to +15 P.ATK for 45–180 seconds, depending on skill level.", "Dieter otorga a su dueño entre +6 y +15 de P.ATQ durante 45 a 180 segundos, según el nivel de habilidad."]
+
+["10763"]
+revision = 49574
+source = "Couro Dourado"
+description = ["Bayeri increases its owner’s physical and magic resistance by 3–30 for 30–120 seconds.", "Bayeri aumenta entre 3 y 30 puntos la resistencia física y mágica de su dueño durante 30 a 120 segundos."]
+
+["10775"]
+revision = 49570
+source = "Ferroada"
+description = ["Sera fires a Poison stinger at one target. The ranged physical attack ignores the target’s DEF.", "Sera dispara un aguijón de Veneno contra un enemigo. El ataque físico a distancia ignora la DEF del objetivo."]
+
+["9038"]
+revision = 49879
+source = "Voo Frenético"
+description = ["Filir gains ATK and attack speed. The effect lasts 60 seconds at level 1 and 40 seconds at level 5.", "Filir gana ATQ y velocidad de ataque. El efecto dura 60 segundos en el nivel 1 y 40 segundos en el nivel 5."]
+
+["9039"]
+revision = 49880
+source = "Voo Acelerado"
+description = ["Filir gains 20–60 Flee. The effect lasts 60 seconds at level 1 and 40 seconds at level 5.", "Filir gana entre 20 y 60 de evasión. El efecto dura 60 segundos en el nivel 1 y 40 segundos en el nivel 5."]
+
+["1808"]
+revision = 37520
+source = "BROWiki"
+description = ["Learn how to contribute to bRO Wiki, edit guides and use its formatting and color references.", "Conoce las reglas de bRO Wiki, cómo colaborar en sus guías y cómo usar sus ejemplos de formato y color."]
+

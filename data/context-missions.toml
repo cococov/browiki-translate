@@ -435,6 +435,22 @@
 "A partir do nível 30 de base, a habilidade tem 20% de chance de ser autoconjurada uma segunda vez após ser usada." = ["Starting at Base Level 30, Bite has a 20% chance to activate a second time.", "A partir del nivel base 30, Morder tiene un 20% de probabilidad de activarse una segunda vez."]
 "A cada 30 níveis de base, a chance aumenta em 10%." = ["The chance increases by 10 percentage points every 30 Base Levels.", "La probabilidad aumenta 10 puntos porcentuales cada 30 niveles base."]
 
+# bROWiki oldid=50453
+[7521]
+"Esconde-se em um arbusto para evitar ataques de quaisquer oponentes." = ["Hide in a bush to evade enemy attacks.", "Ocúltate en un arbusto para evitar los ataques enemigos."]
+"Não tem duração, deverá ser usada novamente para cancelar o efeito." = ["The effect lasts until canceled. Use the skill again to leave the bush.", "El efecto dura hasta que se cancela. Vuelve a usar la habilidad para salir del arbusto."]
+"O usuário pode receber" = ["You can still gain", "Puedes seguir obteniendo"]
+"nesse estado." = ["while hidden.", "mientras estás oculto."]
+"Não é detectado por monstros da raça" = ["According to bROWiki, the following enemies cannot detect you while hidden:", "Según bROWiki, los siguientes enemigos no pueden detectarte mientras estás oculto:"]
+"monstros" = ["boss", "monstruos"]
+"chefes." = ["monsters.", "de tipo jefe."]
+"Não é cancelada por habilidades de detecção como" = ["The EN tooltip says detection skills can reveal you. bROWiki specifically lists these skills as unable to cancel Hide:", "La descripción inglesa dice que las habilidades de detección pueden revelarte. bROWiki indica que las siguientes habilidades no cancelan Ocultar:"]
+"Pode ser cancelada com" = ["The effect ends if you are targeted by", "El efecto termina si te alcanzan con"]
+"ou receber danos mágicos." = ["or take magic damage.", "o si recibes daño mágico."]
+"Enquanto estiver nesse estado, o comando" = ["While hidden, you cannot use", "Mientras estás oculto, no puedes usar"]
+"é desabilitado." = ["to shake your head.", "para mover la cabeza."]
+"Na moita, personagens masculinos exibem olhos azuis e femininos, amarelos." = ["In the bush, male characters show blue eyes and female characters show yellow eyes.", "En el arbusto, los personajes masculinos muestran ojos azules y los femeninos, amarillos."]
+
 # bROWiki oldid=50455
 [7524]
 "Fica de quatro para reduzir todo o dano físico e mágico em 90% por 6 segundos." = ["Drop to all fours to reduce incoming physical and magic damage by 90% for 6 seconds.", "Te agachas a cuatro patas y reduces un 90% el daño físico y mágico que recibes durante 6 segundos."]
@@ -675,12 +691,82 @@
 "Para invocar um" = ["To summon", "Para invocar a"]
 "Labirinto" = ["Twisted Labyrinth Forest", "Ilusión del laberinto"]
 
+# bROWiki oldid=49890
+[9028]
+"Lealdade:" = ["Required intimacy (PT-BR tooltip)", "Lealtad requerida (descripción PT-BR)"]
+"Nenhuma" = ["high intimacy", "lealtad alta"]
+"evoluído" = ["after evolution", "evolucionado"]
+"Causa dano físico corpo a corpo que ignora a" = ["Deals melee physical damage that ignores the", "Inflige daño físico cuerpo a cuerpo que ignora la"]
+"e a" = ["and", "y la"]
+"esquiva" = ["Flee", "evasión"]
+"dos alvos próximos." = ["of nearby targets.", "de los objetivos cercanos."]
+"O ataque matará seu" = ["The explosion kills your", "La explosión mata a tu"]
+"homunculus" = ["homunculus", "homúnculo"]
+"e reduzirá a lealdade para 1 ponto (indo para" = ["and reduces its intimacy to 1 point. It becomes", "y reduce su lealtad a 1 punto. Pasa a ser"]
+"inimigo" = ["hostile", "hostil"]
+"ATQ" = ["Damage", "Daño"]
+"Máx. × 1,0" = ["max. × 1.0", "máximos × 1,0"]
+"Máx. × 1,5" = ["max. × 1.5", "máximos × 1,5"]
+"Máx. × 2,0" = ["max. × 2.0", "máximos × 2,0"]
+"Após a explosão, é possível reviver seu" = ["After the explosion, you can revive your", "Después de la explosión, puedes revivir a tu"]
+"usando" = ["with", "con"]
+"É preciso que a lealdade do" = ["To learn Self-Destruction, the PT-BR tooltip says your", "Para aprender Autodestrucción, la descripción en PT-BR indica que tu"]
+"esteja, no mínimo, em" = ["must have", "debe tener"]
+", para usar a habilidade." = [" in its evolved form.", " en su forma evolucionada."]
+")." = [".", "."]
+
 # bROWiki oldid=49877
 [9029]
 "[60 - (Nv. da habilidade × 120)] segundos" = ["1 / 3 / 5 minutes at skill levels 1 / 2 / 3", "1 / 3 / 5 minutos en los niveles de habilidad 1 / 2 / 3"]
 "Aumenta o" = ["Raises the", "Aumenta el"]
 "do" = ["of your", "de tu"]
 "Homunculus" = ["homunculus", "homúnculo"]
+
+# bROWiki oldid=47103
+[9031]
+"Agacha e gira o pé para atingir oponentes ao redor." = ["Crouch and sweep your leg to strike nearby enemies.", "Agáchate y barre con la pierna para golpear a los enemigos cercanos."]
+"Força personagens a se sentarem e" = ["Forces players to sit. Affected", "Obliga a los jugadores a sentarse. Los"]
+"monstros" = ["monsters", "monstruos"]
+"a sofrerem" = ["suffer", "afectados sufren"]
+"por 1 a 4 segundos." = ["for 1 to 4 seconds.", "durante 1 a 4 segundos."]
+"Não funciona em" = ["Does not work on", "No afecta a los"]
+"do tipo chefe." = ["with Boss status.", "de tipo jefe."]
+"A conjuração pode ser interrompida." = ["The cast can be interrupted.", "El lanzamiento se puede interrumpir."]
+"atordoamento" = ["Stun", "Aturdimiento"]
+
+# bROWiki oldid=49905
+[9033]
+"Light of Regenerate" = ["Light of Regeneration / Luz de Regeneración", "Light of Regeneration / Luz de Regeneración"]
+"Mestre" = ["Homunculus owner", "Dueño del homúnculo"]
+"nível 128" = ["level 128", "de nivel 128"]
+"Ativa uma luz que ressuscitará o mestre ao morrer." = ["Eira places a light on its owner that revives the owner upon death.", "Eira envuelve a su dueño en una luz que lo revive si muere."]
+"Aumentar o nível da habilidade aumenta a quantia de" = ["Higher skill levels restore more", "A mayor nivel de habilidad, más"]
+"regenerada ao reviver." = ["when the owner revives.", "recupera el dueño al revivir."]
+"O" = ["The", "El"]
+"terá prioridade sobre a habilidade." = ["takes priority over this skill.", "tiene prioridad sobre esta habilidad."]
+
+# bROWiki oldid=49879
+[9038]
+"Aumenta o" = ["Increases the", "Aumenta el"]
+"e a" = ["and", "y la"]
+"velocidade de ataque" = ["attack speed", "velocidad de ataque"]
+"do" = ["of your", "de tu"]
+"homunculus" = ["homunculus", "homúnculo"]
+"Velocidade" = ["Attack", "Velocidad"]
+"de ataque" = [" speed", " de ataque"]
+"É cancelada se o" = ["The effect ends if your", "El efecto termina si tu"]
+"trocar de mapa, morrer ou sumir pelo" = ["changes maps, dies or is put to rest with", "cambia de mapa, muere o entra en reposo con"]
+"[65 + (Nv. da habilidade × 5)] segundos" = ["[65 − (Skill Level × 5)] seconds", "[65 − (nivel de habilidad × 5)] segundos"]
+
+# bROWiki oldid=49880
+[9039]
+"Aumenta a" = ["Increases the", "Aumenta la"]
+"esquiva" = ["Flee", "evasión"]
+"do" = ["of your", "de tu"]
+"homunculus" = ["homunculus", "homúnculo"]
+"É cancelada se o" = ["The effect ends if your", "El efecto termina si tu"]
+"trocar de mapa, morrer ou sumir pelo" = ["changes maps, dies or is put to rest with", "cambia de mapa, muere o entra en reposo con"]
+"[65 + (Nv. da habilidade × 5)] segundos" = ["[65 − (Skill Level × 5)] seconds", "[65 − (nivel de habilidad × 5)] segundos"]
 
 # bROWiki oldid=41636
 [9143]
@@ -725,6 +811,14 @@
 "No nível 2, a" = ["At level 2, the", "En el nivel 2, el"]
 "propriedade" = ["element", "elemento"]
 
+# bROWiki oldid=46430
+[9687]
+"Escudo" = ["Shield", "Escudo"]
+"Temporariamente aumenta a resistência a danos refletidos." = ["Reduces incoming reflected damage for 180 seconds.", "Durante 180 segundos, reduce el daño reflejado que recibes."]
+"Não é cancelada após ser conjurada novamente." = ["Casting the skill again does not cancel the effect.", "Volver a usar la habilidad no cancela el efecto."]
+"Não é cancelada se o escudo for" = ["The effect remains active if your shield is", "El efecto sigue activo si te"]
+"removido" = ["unequipped", "quitas el escudo"]
+
 # bROWiki oldid=39648
 [9808]
 "Simula um disparo de flecha para causar 500% de dano físico a distância de propriedade" = ["Fires a phantom arrow that deals 500% of ATK as ranged physical damage. Its element is", "Dispara una flecha ilusoria que inflige daño físico a distancia equivalente al 500% del ATQ. Su elemento es"]
@@ -735,6 +829,20 @@
 "propriedade" = ["element", "elemento"]
 "será sempre" = ["is always", "siempre es"]
 "independente da flecha equipada." = ["regardless of the arrow you have equipped.", "sin importar qué flecha tengas equipada."]
+
+# bROWiki oldid=46342
+[9812]
+"Item" = ["Item", "Objeto"]
+"Bioética" = ["Vaporize", "Evaporización"]
+"Chama um" = ["Recalls a", "Vuelve a invocar a un"]
+"Homunculus" = ["homunculus", "homúnculo"]
+"vaporizado" = ["previously put to rest", "en reposo"]
+"a partir de uma" = ["using one", "con una"]
+"O" = ["The", "El"]
+"ficará ativo por 30 minutos." = ["stays active for 30 minutes.", "permanece activo durante 30 minutos."]
+"Se você não tiver um" = ["If you do not yet have a", "Si aún no tienes un"]
+", então será consumido um" = [", the skill consumes an", ", la habilidad consume un"]
+"para criar um aleatoriamente." = ["to create one at random.", "para crear uno al azar."]
 
 # bROWiki oldid=41614
 [9978]
@@ -1418,11 +1526,35 @@
 "do" = ["for your", "del"]
 "Potencializa o brilho do chifre do" = ["Makes the horn glow more brightly on", "Intensifica el brillo del cuerno de"]
 
+# bROWiki oldid=49574
+[10763]
+"Emana luz através da pele, afetando seu dono." = ["Bayeri’s hide glows and grants a bonus to its owner.", "La piel de Bayeri brilla y otorga una bonificación a su dueño."]
+"Aumenta a" = ["Temporarily increases the", "Aumenta temporalmente la"]
+"do mestre temporariamente." = ["of the homunculus’s owner.", "del dueño del homúnculo."]
+
 # bROWiki oldid=49576
 [10764]
 "Aquece o corpo do" = ["Raises the body temperature of", "Eleva la temperatura corporal de"]
 "Aumenta o" = ["Increases", "Aumenta el"]
 "do" = ["for your", "del"]
+
+# bROWiki oldid=49561
+[10765]
+"Levanta uma grande fornalha do chão." = ["Dieter creates a furnace on the ground.", "Dieter crea un horno en el suelo."]
+"Durante 5 segundos, causa dano físico corpo a corpo a cada 1 segundo." = ["For 5 seconds, the furnace deals two hits of Fire melee physical damage to nearby enemies once per second.", "Durante 5 segundos, el horno inflige dos golpes físicos cuerpo a cuerpo de Fuego a los enemigos cercanos una vez por segundo."]
+"O dano ignora a" = ["The damage ignores the", "El daño ignora la"]
+"dos alvos na área ao redor do forno." = ["of enemies around the furnace.", "de los enemigos que rodean el horno."]
+"A" = ["Damage scales with the", "El daño depende de la"]
+"e o nível base do" = ["and base level of the", "y del nivel base del"]
+"Homunculus" = ["homunculus", "homúnculo"]
+"influenciam no dano infligido." = ["that casts the skill.", "que usa la habilidad."]
+"Apenas 1 Fornalha pode estar ativa simultaneamente." = ["Only one furnace can be active at a time.", "Solo puede haber un horno activo a la vez."]
+
+# bROWiki oldid=49557
+[10766]
+"Mestre e Homunculus" = ["Homunculus and owner", "Homúnculo y dueño"]
+"Aumenta o" = ["Temporarily increases the", "Aumenta temporalmente el"]
+"do mestre temporariamente." = ["of the homunculus’s owner.", "del dueño del homúnculo."]
 
 # bROWiki oldid=49541
 [10769]
@@ -1440,6 +1572,17 @@
 "Aumenta o" = ["Increases", "Aumenta el"]
 "da" = ["for your", "del"]
 "Dá uma polida no ferrão da" = ["Polishes the stinger of", "Pule el aguijón de"]
+
+# bROWiki oldid=49570
+[10775]
+"Expele o ferrão para infligir um ataque bem dolorido." = ["Sera fires her stinger at one enemy.", "Sera dispara el aguijón contra un enemigo."]
+"Causa dano físico à distância de propriedade" = ["Deals ranged physical damage of the", "Inflige daño físico a distancia de elemento"]
+"em 1 único alvo." = ["element to one target.", "a un objetivo."]
+"O ataque ignora a" = ["Ignores the target’s", "Ignora la"]
+"do oponente." = ["when dealing damage.", "del objetivo."]
+"O dano é afetado pela" = ["Damage scales with the", "El daño aumenta con la"]
+"e nível de base do" = ["and base level of the", "y el nivel base del"]
+"Homunculus" = ["homunculus", "homúnculo"]
 
 # bROWiki oldid=48779
 [11213]

@@ -137,12 +137,16 @@ test("MVP preserves each map code and the localized reward messages", () => {
   }
 });
 
-test("Soul buffs link the prerequisite shown in the regional skill tree", () => {
+test("Soul buffs and Call Homunculus link the prerequisites shown in the regional skill tree", () => {
   for (const locale of ["en", "es"] as const) {
-    for (const [id, page, level] of [[8574, 8573, 5], [8575, 8573, 5], [8576, 8567, 2], [8577, 8567, 2]]) {
+    for (const [id, page, level] of [[8574, 8573, 5], [8575, 8573, 5], [8576, 8567, 2], [8577, 8567, 2], [9812, 604, 1]]) {
       const file = getTranslation(id, locale)?.htmlFile;
       assert.ok(file);
       const body = readFileSync(new URL(`../data/article-bodies/${file}`, import.meta.url), "utf8");
+      if (id === 9812) {
+        assert.match(body, /href="\/wiki\/604"><img[^>]+\/Vaporizar\.png">/u);
+        assert.ok(body.includes(locale === "en" ? ">Vaporize</a>" : ">Evaporización</a>"));
+      }
       assert.match(body, new RegExp(`href="/wiki/${page}">[^<]+</a> (?:Lv|Nv)\\. ${level}</li>`));
     }
   }

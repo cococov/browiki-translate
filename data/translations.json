@@ -5542,450 +5542,400 @@
     "locale": "en",
     "sourceRevision": 50327,
     "title": "Earth Spike",
-    "description": "Heal sharp columns from the ground to reach a single target. Each column causes 200% of the MATK of the element Earth.",
-    "automatic": true,
-    "htmlFile": "en/430-de5abb66a3f5ff9fd2e1.html"
+    "description": "Raise sharp stone spikes from the ground beneath one target. Each spike deals 200% of your MATK as damage of the following element: Earth.",
+    "htmlFile": "en/430-f48298f515dfe1cca818.html"
   },
   {
     "id": 430,
     "locale": "es",
     "sourceRevision": 50327,
     "title": "Pico de Tierra",
-    "description": "Levanta columnas afiadas del suelo para alcanzar un único objetivo. Cada columna causa el 200% del ATQM de elemento Tierra.",
-    "automatic": true,
-    "htmlFile": "es/430-7c43fb9a06667fac01b5.html"
+    "description": "Levanta pilares de piedra afilados bajo un solo objetivo. Cada pilar inflige un 200% de tu ATQM como daño de elemento Tierra.",
+    "htmlFile": "es/430-715d230ba8afd060adda.html"
   },
   {
     "id": 431,
     "locale": "en",
     "sourceRevision": 46471,
     "title": "Frost Nova",
-    "description": "Refrigerate the air around you. Deals magic damage with a chance to inflict Freezing to the nearby targets.",
-    "automatic": true,
-    "htmlFile": "en/431-37962d3eb902fe24d6b7.html"
+    "description": "Freeze the air around you. Deals magic damage and can inflict Freezing on nearby targets.",
+    "htmlFile": "en/431-cee5d66a48d2c7fbdf5d.html"
   },
   {
     "id": 431,
     "locale": "es",
     "sourceRevision": 46471,
     "title": "Congelar",
-    "description": "Refría el aire alrededor de ti. Inflige daño mágico con probabilidad de causar Congelación en los objetivos cercanos.",
-    "automatic": true,
-    "htmlFile": "es/431-122c1812127e35ca215f.html"
+    "description": "Enfría el aire a tu alrededor. Inflige daño mágico y puede causar Congelación a los objetivos cercanos.",
+    "htmlFile": "es/431-ce4997cb0ce180b7207d.html"
   },
   {
     "id": 432,
     "locale": "en",
     "sourceRevision": 46474,
     "title": "Waterball",
-    "description": "Control the water that touches the feet. It scars liquid spheres that cause magical damage to the target. The higher the level of skill, the greater the area with water needed.",
-    "automatic": true,
-    "htmlFile": "en/432-705d9b35168a10489b3c.html"
+    "description": "Draw on the water beneath your feet. Fire water spheres to deal magic damage to the target. Higher skill levels require a larger area of water to fire all the spheres.",
+    "htmlFile": "en/432-9f4d7fa269fb01d70536.html"
   },
   {
     "id": 432,
     "locale": "es",
     "sourceRevision": 46474,
     "title": "Bola de Agua",
-    "description": "Controlar el agua que toca los pies. Dispara esferas líquidas que causan daño mágico en el objetivo. Cuanto mayor sea el nivel de habilidad, mayor será la zona con agua necesaria.",
-    "automatic": true,
-    "htmlFile": "es/432-692aad41a163a5ed0602.html"
+    "description": "Usa el agua bajo tus pies. Dispara esferas de agua que infligen daño mágico al objetivo.",
+    "htmlFile": "es/432-2e89a32215741197d977.html"
   },
   {
     "id": 433,
     "locale": "en",
     "sourceRevision": 39645,
     "title": "Sight Blaster",
-    "description": "Summons a fireball that floats around you for 15 minutes. Enemies that enter the 3x3-cell area around the fireball take 600% magic damage and are knocked back.",
-    "automatic": true,
-    "htmlFile": "en/433-e19f35b0051d9d57cbea.html"
+    "description": "Summon a fireball that floats around you for up to 15 minutes. An enemy that enters the fireball’s 3×3-cell area takes 600% magic damage and is knocked back.",
+    "htmlFile": "en/433-8f3b345abcccec096760.html"
   },
   {
     "id": 433,
     "locale": "es",
     "sourceRevision": 39645,
     "title": "Destello de Visión",
-    "description": "Invoca una bola de fuego que flota a tu alrededor durante 15 minutos.",
-    "automatic": true,
-    "htmlFile": "es/433-c402f7e4e917f9aac549.html"
+    "description": "Invoca una bola de fuego que flota a tu alrededor durante un máximo de 15 minutos.",
+    "htmlFile": "es/433-7b85a2dca2f72b837c73.html"
   },
   {
     "id": 434,
     "locale": "en",
     "sourceRevision": 50328,
     "title": "Heaven's Drive",
-    "description": "Control the ground to raise spots in the area of 5x5 cells. Each specimens cause 125% of the MATK of the element Earth. Discovering opponents in Hiding.",
-    "automatic": true,
-    "htmlFile": "en/434-7cfd1e128ca1b5b83baf.html"
+    "description": "Raise spikes from the ground across a 5×5-cell area. Each spike deals 125% of your MATK as damage of the following element: Earth. Reveals enemies using Hiding.",
+    "htmlFile": "en/434-2d4998c3001ec125d347.html"
   },
   {
     "id": 434,
     "locale": "es",
     "sourceRevision": 50328,
     "title": "Furia Terrenal",
-    "description": "Controlar el suelo para levantar espetos en la zona de 5x5 células. Cada especie causa el 125% del ATQM de elemento Tierra. Descubre a los oponentes en Ocultarse.",
-    "automatic": true,
-    "htmlFile": "es/434-7c7355c233a86a3f9dc9.html"
+    "description": "Levanta púas del suelo en un área de 5×5 celdas. Cada púa inflige un 125% de tu ATQM como daño de elemento Tierra. Revela a los enemigos que usen Ocultarse.",
+    "htmlFile": "es/434-20806068615c423bfe8c.html"
   },
   {
     "id": 435,
     "locale": "en",
     "sourceRevision": 51454,
     "title": "Lord of Vermilion",
-    "description": "He is the son of Odin. Shoot the trunk that causes magical property damage Wind. There is a chance to cause Blindness.",
-    "automatic": true,
-    "htmlFile": "en/435-dedfb07bec26ed180185.html"
+    "description": "Call down the wrath of Odin’s son. Strike with lightning to deal magic damage of the following element: Wind. Has a chance to cause Blindness.",
+    "htmlFile": "en/435-c6b54b955185a0bb0cc6.html"
   },
   {
     "id": 435,
     "locale": "es",
     "sourceRevision": 51454,
     "title": "Ira de Thor",
-    "description": "El hombre se enojó con la ira del hijo de Odin. Tiro trunfos que causan daños mágicos a la propiedad Viento. Tiene la oportunidad de causar Ceguera.",
-    "automatic": true,
-    "htmlFile": "es/435-63dda3068ad2a0660265.html"
+    "description": "Invoca la ira del hijo de Odín. Lanza descargas que infligen daño mágico de elemento Viento. Puede causar Ceguera.",
+    "htmlFile": "es/435-58718365e9ab188bd729.html"
   },
   {
     "id": 436,
     "locale": "en",
     "sourceRevision": 51457,
     "title": "Storm Gust",
-    "description": "It creates an intense snowball storm for 4.5 seconds in a 9x9 cell area. Snowballs have 3x3 cells of size and cause magical property damage Water every 0.45 seconds.",
-    "automatic": true,
-    "htmlFile": "en/436-2c0c80924846c30c3388.html"
+    "description": "Summon a blizzard for 4.5 seconds over a selected 9×9-cell area. Each snowball covers 3×3 cells and deals magic damage of the following element: Water every 0.45 seconds.",
+    "htmlFile": "en/436-5453a81d6e7efadc7e8a.html"
   },
   {
     "id": 436,
     "locale": "es",
     "sourceRevision": 51457,
     "title": "Ventisca",
-    "description": "Crea una intensa tormenta de bolas de nieve durante 4,5 segundos en una área de 9x9 células.",
-    "automatic": true,
-    "htmlFile": "es/436-a48dbedcdde98a66cfd7.html"
+    "description": "Desata una ventisca durante 4,5 segundos sobre un área de 9×9 celdas. Cada bola de nieve cubre 3×3 celdas e inflige daño mágico de elemento Agua cada 0,45 segundos.",
+    "htmlFile": "es/436-d16319bcbd364892242e.html"
   },
   {
     "id": 437,
     "locale": "en",
     "sourceRevision": 49056,
     "title": "Quagmire",
-    "description": "It turns the soil into a pantanosa area. Reduces AGI, and a DEX and 50% of speed of movement the target of the area. Only 3 pants can be active at the same time.",
-    "automatic": true,
-    "htmlFile": "en/437-7842169d25395265c003.html"
+    "description": "Turn the ground into a marsh. Reduces AGI, DEX and halves the movement speed of targets in the area. Only 3 marshes can be active at a time.",
+    "htmlFile": "en/437-a5271a3a83c97c249bdf.html"
   },
   {
     "id": 437,
     "locale": "es",
     "sourceRevision": 49056,
     "title": "Pantano",
-    "description": "Transforma el suelo en una zona pantanosa. Reduce la AGI, a DES y el 50% de Velocidad de movimiento en los objetivos de la zona.",
-    "automatic": true,
-    "htmlFile": "es/437-e4a8593cf0df5c2fff23.html"
+    "description": "Convierte el suelo en un pantano. Reduce la AGI, la DES y reduce a la mitad la velocidad de movimiento de los objetivos dentro del área.",
+    "htmlFile": "es/437-e69dffe15c48c23ef720.html"
   },
   {
     "id": 438,
     "locale": "en",
     "sourceRevision": 50164,
     "title": "Sense",
-    "description": "Analyze a target to know your nature. Revealed the HP, SP, DEF, MDEF, Property, race and size. A window with this information will appear for the user and members of the party.",
-    "automatic": true,
-    "htmlFile": "en/438-5cc6921b35f00f9fc78a.html"
+    "description": "Analyze a monster to reveal its stats. Displays the monster’s HP, SP, DEF, MDEF, element, race and size. The information appears in a window for you and your party.",
+    "htmlFile": "en/438-269886039c5ddb897409.html"
   },
   {
     "id": 438,
     "locale": "es",
     "sourceRevision": 50164,
     "title": "Sentido Sobrenatural",
-    "description": "Analizar un objetivo para conocer su naturaleza. Descubre el HP, SP, DEF, DEFM, Propiedad, raza y tamaño.",
-    "automatic": true,
-    "htmlFile": "es/438-4e13f391bf6c18e5a0d5.html"
+    "description": "Analiza a un monstruo para conocer sus estadísticas. Muestra los siguientes datos del monstruo: HP, SP, DEF, DEFM, elemento, raza y tamaño.",
+    "htmlFile": "es/438-0a9f4509f7de75388159.html"
   },
   {
     "id": 439,
     "locale": "en",
     "sourceRevision": 46476,
     "title": "Sightrasher",
-    "description": "It can only be used if Sight be active. It spreads flames in 8 directions around it, causing magical damage and pushing opponents.",
-    "automatic": true,
-    "htmlFile": "en/439-dd846f9a76c56e823f83.html"
+    "description": "Requires Sight to be active. Send flames in eight directions, dealing magic damage and knocking enemies back.",
+    "htmlFile": "en/439-eac29939eb1cdb115110.html"
   },
   {
     "id": 439,
     "locale": "es",
     "sourceRevision": 46476,
     "title": "Explosión de Llamas",
-    "description": "Sólo se puede utilizar si Visión Están activos . Esparce las llamas en 8 direcciones alrededor de ella, causando daños mágicos y empujando a los oponentes.",
-    "automatic": true,
-    "htmlFile": "es/439-c49c7a3ca0251157b0f9.html"
+    "description": "Requiere Visión en estado activo. Lanza llamas en ocho direcciones para infligir daño mágico y empujar a los enemigos.",
+    "htmlFile": "es/439-43f61dd3c5d0c98eb7db.html"
   },
   {
     "id": 440,
     "locale": "en",
     "sourceRevision": 51455,
     "title": "Jupitel Thunder",
-    "description": "It carries high-tension shocks on the target. Deals magic damage of the element Wind equal to 100% of the user's MATK by shock. Push the opponent back.",
-    "automatic": true,
-    "htmlFile": "en/440-6817232b9da00e820d57.html"
+    "description": "Strike the target with high-voltage bolts. Deals magic damage of the following element: Wind equal to 100% of your MATK per bolt. Knocks the target back.",
+    "htmlFile": "en/440-a33103b0c2e30208037b.html"
   },
   {
     "id": 440,
     "locale": "es",
     "sourceRevision": 51455,
     "title": "Trueno de Jupitel",
-    "description": "Descarga choques de alta tensión en el objetivo. Inflige daño mágico de elemento Viento equivalente al 100% del ATQM por el choque. Empujando al oponente hacia atrás.",
-    "automatic": true,
-    "htmlFile": "es/440-a0408eb474d4651dd898.html"
+    "description": "Golpea al objetivo con descargas eléctricas. Inflige daño mágico de elemento Viento equivalente al 100% de tu ATQM por descarga. Empuja al objetivo hacia atrás.",
+    "htmlFile": "es/440-500c89383e7a9eda8e6b.html"
   },
   {
     "id": 441,
     "locale": "en",
     "sourceRevision": 50492,
     "title": "Mystical Amplification",
-    "description": "It expands the magical powers. Increases the MATK temporarily.",
-    "automatic": true,
-    "htmlFile": "en/441-1a5239d2b937f46661a2.html"
+    "description": "Amplify your magic power. Increases your MATK temporarily.",
+    "htmlFile": "en/441-e2618dd918ce8e5f6082.html"
   },
   {
     "id": 441,
     "locale": "es",
     "sourceRevision": 50492,
     "title": "Amplificación Mística",
-    "description": "Amplifica los poderes mágicos. Aumenta el ATQM temporalmente.",
-    "automatic": true,
-    "htmlFile": "es/441-74f680f5e961ff776856.html"
+    "description": "Amplifica tu poder mágico. Aumenta tu ATQM durante un tiempo.",
+    "htmlFile": "es/441-4c6dd5fd4f97bb954dc8.html"
   },
   {
     "id": 442,
     "locale": "en",
     "sourceRevision": 46916,
     "title": "Gravitational Field",
-    "description": "Increases gravity on the ground. They are pressing all the enemies in the area. Every pressure causes magical property damage Neutral. Damage = [Base damage × (Base Level ÷ 100)]%",
-    "automatic": true,
-    "htmlFile": "en/442-0b6ba8a2a3dd49fca57a.html"
+    "description": "Increase gravity in a ground-targeted area. All enemies in the area are subjected to repeated pressure. Each hit deals magic damage of the following element: Neutral.",
+    "htmlFile": "en/442-ffcb0703798362f4b848.html"
   },
   {
     "id": 442,
     "locale": "es",
     "sourceRevision": 46916,
     "title": "Campo Gravitatorio",
-    "description": "Aumenta la gravedad en el suelo. Hacer presión en todos los enemigos en la zona. Cada presión causa daño mágico de propiedad Neutral. Daño = [Daño base × (nivel base ÷ 100)]%",
-    "automatic": true,
-    "htmlFile": "es/442-6e52847b9f18084f6e21.html"
+    "description": "Aumenta la gravedad en un área del suelo. Todos los enemigos del área sufren golpes de presión sucesivos. Cada golpe inflige daño mágico de elemento Neutral.",
+    "htmlFile": "es/442-d75cb09b5c4cfe358ba3.html"
   },
   {
     "id": 443,
     "locale": "en",
     "sourceRevision": 46502,
     "title": "Soul Drain",
-    "description": "Increases the SP max. Absorbs SP from monsters defeated with magic. Only magical skills with unique targets will absorb SP.",
-    "automatic": true,
-    "htmlFile": "en/443-5c86dc105161961ebcdf.html"
+    "description": "Increases your SP maximum Recover SP when you defeat monsters with magic. According to the Spanish and Portuguese LATAM tooltips, only single-target spells restore SP.",
+    "htmlFile": "en/443-2d98847f345810959305.html"
   },
   {
     "id": 443,
     "locale": "es",
     "sourceRevision": 46502,
     "title": "Drenaje de Almas",
-    "description": "Aumenta el SP máx. Absorbe SP de los monstruos derrotados con magia. Solo las habilidades mágicas con objetivos únicos absorberán SP.",
-    "automatic": true,
-    "htmlFile": "es/443-6462ac8640fcbcfb81de.html"
+    "description": "Aumenta tu SP máximos Recupera SP al derrotar monstruos con magia.",
+    "htmlFile": "es/443-0be23173d7ece17f3523.html"
   },
   {
     "id": 444,
     "locale": "en",
     "sourceRevision": 46499,
     "title": "Stave Crasher",
-    "description": "The one throws Physical attack The distance to the target, based on ATK and MATK.",
-    "automatic": true,
-    "htmlFile": "en/444-030675c1a5c60ceebfaf.html"
+    "description": "Strike with a physical attack at range, using both ATK and MATK.",
+    "htmlFile": "en/444-5584c9ef428f2676d58a.html"
   },
   {
     "id": 444,
     "locale": "es",
     "sourceRevision": 46499,
     "title": "Golpe mágico",
-    "description": "Lanza un Atentado físico La distancia en el objetivo, basada en ATQ y ATQM.",
-    "automatic": true,
-    "htmlFile": "es/444-60b4ccee58fca6be9a1f.html"
+    "description": "Lanza un ataque físico a distancia, basado en tu ATQ y ATQM.",
+    "htmlFile": "es/444-2d513b9ff380f0991687.html"
   },
   {
     "id": 445,
     "locale": "en",
     "sourceRevision": 46503,
     "title": "Ganbantein",
-    "description": "It is a magic in Latin. You have 80% chance of completely or partially canceling the soil skills in the selected area.",
-    "automatic": true,
-    "htmlFile": "en/445-c671fdd9b01735740d4a.html"
+    "description": "Chant a spell in Latin. Has an 80% chance to erase ground skills in the selected area, either fully or partially.",
+    "htmlFile": "en/445-0db1d7e38a73c335ed81.html"
   },
   {
     "id": 445,
     "locale": "es",
     "sourceRevision": 46503,
     "title": "Ganbantein",
-    "description": "Conjura una magia en latín. Tiene un 80% de probabilidad de anular totalmente o parcialmente las habilidades de suelo en la zona seleccionada.",
-    "automatic": true,
-    "htmlFile": "es/445-3122b9d0aae996c09837.html"
+    "description": "Recita un hechizo en latín. Tiene un 80% de probabilidad de eliminar total o parcialmente las habilidades de suelo en el área seleccionada.",
+    "htmlFile": "es/445-ec381aae82e4d2c3f8d4.html"
   },
   {
     "id": 446,
     "locale": "en",
     "sourceRevision": 49381,
     "title": "Napalm Vulcan",
-    "description": "It reaches the target with telecinetic strikes. Deals magic damage of the element Ghost 3x3 cells around the opponent. Has a chance to inflict Curse.",
-    "automatic": true,
-    "htmlFile": "en/446-9818fbb3782e1ee2dc38.html"
+    "description": "Strike the target with telekinetic force. Deals magic damage of the following element: Ghost in a 3×3-cell area around the target. Can inflict Curse.",
+    "htmlFile": "en/446-39d5059e8b5bff4646ee.html"
   },
   {
     "id": 446,
     "locale": "es",
     "sourceRevision": 49381,
     "title": "Vulcano Napalm",
-    "description": "Atinge el objetivo con golpes telecinéticos. Inflige daño mágico de elemento Fantasma en la zona de 3x3 células alrededor del oponente. Tiene una probabilidad de causar Maldición.",
-    "automatic": true,
-    "htmlFile": "es/446-1640a63759f298bdaadb.html"
+    "description": "Golpea al objetivo con fuerza telequinética. Inflige daño mágico de elemento Fantasma en un área de 3×3 celdas alrededor del objetivo. Puede causar Maldición.",
+    "htmlFile": "es/446-8a9994891b904a205d5e.html"
   },
   {
     "id": 447,
     "locale": "en",
     "sourceRevision": 51392,
     "title": "Earth Strain",
-    "description": "Start a trembling at the selected point. Heal spots that rise the ground on a straight line of 15 cells. Deals magic damage of the element Earth The enemy affected.",
-    "automatic": true,
-    "htmlFile": "en/447-d84c47dc81ced86d7985.html"
+    "description": "Start an earthquake at the selected point. Spikes travel across the ground in a straight line for 15 cells. Deals magic damage of the following element: Earth to enemies hit.",
+    "htmlFile": "en/447-52a4c69eb29f977b9ee5.html"
   },
   {
     "id": 447,
     "locale": "es",
     "sourceRevision": 51392,
     "title": "Temblor Sísmico",
-    "description": "Comienza un tremor en el punto seleccionado. Levanta espetos que recorren el suelo en línea recta de 15 células. Inflige daño mágico de elemento Tierra los adversarios afectados.",
-    "automatic": true,
-    "htmlFile": "es/447-2d4fefd9ac55a6224fc0.html"
+    "description": "Provoca un temblor en el punto elegido. Las púas recorren el suelo en línea recta a lo largo de 15 celdas. Inflige daño mágico de elemento Tierra a los enemigos alcanzados.",
+    "htmlFile": "es/447-524d32397c5aa977e02e.html"
   },
   {
     "id": 448,
     "locale": "en",
     "sourceRevision": 49806,
     "title": "Hell Inferno",
-    "description": "Calls down hellfire on the target and nearby enemies. First, causing magical property damage Fire. Then hit the enemies 3 times, causing magical property damage Dark.",
-    "automatic": true,
-    "htmlFile": "en/448-9ba330ca8114b5d4c408.html"
+    "description": "Calls down hellfire on the target and nearby enemies. The first hit deals magic damage of the following element: Fire.",
+    "htmlFile": "en/448-ab6d438b6bec0abdd442.html"
   },
   {
     "id": 448,
     "locale": "es",
     "sourceRevision": 49806,
     "title": "Llamas de Hela",
-    "description": "Invoca fuego infernal contra el objetivo y los enemigos cercanos. En primer lugar, causa daño mágico de propiedad Fuego.",
-    "automatic": true,
-    "htmlFile": "es/448-fa470d1d975193c3f83f.html"
+    "description": "Invoca fuego infernal contra el objetivo y los enemigos cercanos. El primer golpe inflige daño mágico de elemento Fuego.",
+    "htmlFile": "es/448-9110d704e587d28d7b33.html"
   },
   {
     "id": 449,
     "locale": "en",
     "sourceRevision": 51395,
     "title": "Comet",
-    "description": "It opens pass to a huge comet in the selected area. Deals magic damage of the element Neutral. The attacked opponents will be affected by The Magic Victory.",
-    "automatic": true,
-    "htmlFile": "en/449-aca58836d0bea465a92d.html"
+    "description": "Summon a massive comet at the selected location. Deals magic damage of the following element: Neutral. Enemies hit are afflicted with Magic Poison.",
+    "htmlFile": "en/449-8c23cb4a65daf47f9574.html"
   },
   {
     "id": 449,
     "locale": "es",
     "sourceRevision": 51395,
     "title": "Cometa",
-    "description": "Abre el paso a un enorme cometa en la zona seleccionada. Inflige daño mágico de elemento Neutral. Los adversarios afectados serán afectados por Visión Mágica.",
-    "automatic": true,
-    "htmlFile": "es/449-29d2838e450d8576c922.html"
+    "description": "Invoca un gran cometa en el lugar elegido. Inflige daño mágico de elemento Neutral. Los enemigos alcanzados sufren Veneno mágico. Daño = [daño base × (nivel base ÷ 100)]%",
+    "htmlFile": "es/449-1a3380d38d4a881c0aaf.html"
   },
   {
     "id": 450,
     "locale": "en",
     "sourceRevision": 51391,
     "title": "Chain Lightning",
-    "description": "It creates a sequence of energy-strings. Deals magic damage of the element Wind on the target. The current reaches opponents around each sequence, one of each.",
-    "automatic": true,
-    "htmlFile": "en/450-99a8bd20db5bcf16d544.html"
+    "description": "Send a series of lightning strikes through your enemies. Deals magic damage of the following element: Wind to the target. Each subsequent strike hits one nearby enemy at a time.",
+    "htmlFile": "en/450-5f60e2ca208d3af45888.html"
   },
   {
     "id": 450,
     "locale": "es",
     "sourceRevision": 51391,
     "title": "Relámpago de Cadena",
-    "description": "Crea una secuencia de corrientes energizadas. Inflige daño mágico de elemento Viento al objetivo. El corriente alcanza a los oponentes alrededor de cada secuencia, uno de cada vez.",
-    "automatic": true,
-    "htmlFile": "es/450-b28a7e64439072a90a7b.html"
+    "description": "Lanza una serie de descargas eléctricas que saltan entre los enemigos. Inflige daño mágico de elemento Viento al objetivo.",
+    "htmlFile": "es/450-4dbadfc8b9dbf5007eaa.html"
   },
   {
     "id": 453,
     "locale": "en",
     "sourceRevision": 46487,
     "title": "Drain Life",
-    "description": "Absorbs the vital energy of the target. Deals magic damage of the element Neutral. There is a chance to convert a part of the damage to HP to heal.",
-    "automatic": true,
-    "htmlFile": "en/453-c73961ca7095a274c7cd.html"
+    "description": "Drain life energy from the target. Deals magic damage of the following element: Neutral. May convert part of the damage into HP to heal yourself.",
+    "htmlFile": "en/453-10f40a68930b1b8c8af7.html"
   },
   {
     "id": 453,
     "locale": "es",
     "sourceRevision": 46487,
     "title": "Drenaje de Vida",
-    "description": "Absorbe la energía vital del objetivo. Inflige daño mágico de elemento Neutral. Hay una posibilidad de convertir parte del daño en HP para curarse.",
-    "automatic": true,
-    "htmlFile": "es/453-e0a4920bbfafd1abad56.html"
+    "description": "Absorbe la energía vital del objetivo. Inflige daño mágico de elemento Neutral. Puedes convertir parte del daño en HP para curarte.",
+    "htmlFile": "es/453-b234660a8493d8fbc69a.html"
   },
   {
     "id": 454,
     "locale": "en",
     "sourceRevision": 51390,
     "title": "Jack Frost",
-    "description": "Heal the ice shells against a target. Deals magic damage of the element Water in the area around him. Opponents affected by Calafrio They will suffer more damage.",
-    "automatic": true,
-    "htmlFile": "en/454-4c71e0906b07ace17ebd.html"
+    "description": "Raise an ice coffin around the target. Deals magic damage of the following element: Water in the area around the target. Enemies affected by Frozen Status take more damage.",
+    "htmlFile": "en/454-a16c77557056ffb67020.html"
   },
   {
     "id": 454,
     "locale": "es",
     "sourceRevision": 51390,
     "title": "Jack Escarcha",
-    "description": "Levante los escudos de hielo contra un objetivo. Inflige daño mágico de elemento Agua en el área alrededor de él. Los oponentes afectados por Calafrio sufrirán más daños.",
-    "automatic": true,
-    "htmlFile": "es/454-c46c32fc2b2d6acd4ccc.html"
+    "description": "Levanta un ataúd de hielo alrededor del objetivo. Inflige daño mágico de elemento Agua en el área alrededor del objetivo. Los enemigos que sufran Estado Congelado reciben más daño.",
+    "htmlFile": "es/454-5aec13e06b89444be1d7.html"
   },
   {
     "id": 456,
     "locale": "en",
     "sourceRevision": 46489,
     "title": "Freezing Spell",
-    "description": "Improves the memory capacity. Increases the number of The Magic Points It is necessary to remember magic.",
-    "automatic": true,
-    "htmlFile": "en/456-af5f4deec2f90959e373.html"
+    "description": "Increase the number of spells you can store. Increases the number of Mind Slots available for memorizing spells.",
+    "htmlFile": "en/456-5990e2d3a4d9b903aeaa.html"
   },
   {
     "id": 456,
     "locale": "es",
     "sourceRevision": 46489,
     "title": "Hechizo Congelante",
-    "description": "Mejora la capacidad de memoria. Aumenta el número de Punto mágico necesarios para recordar magia. Todos los Brujo Comenzan con cero Punto mágico hasta que aprendan esa habilidad.",
-    "automatic": true,
-    "htmlFile": "es/456-c5b92bb1fa4bbf7eac04.html"
+    "description": "Aumenta la cantidad de hechizos que puedes memorizar. Aumenta las ranuras mentales disponibles para memorizar hechizos.",
+    "htmlFile": "es/456-8517bf6a9d96130249d8.html"
   },
   {
     "id": 457,
     "locale": "en",
     "sourceRevision": 46490,
     "title": "White Imprison",
-    "description": "Distorts the area around the target. There is a chance to temporaryly immobilize the target. As active, the opponent will only be able to receive magical property damage. ghost.",
-    "automatic": true,
-    "htmlFile": "en/457-a7e44655b3a5ac475cab.html"
+    "description": "Distorts the area around the target. Has a chance to immobilize the target temporarily. While imprisoned, the target normally takes only magic damage of the Ghost element.",
+    "htmlFile": "en/457-8c71da4445722e016e61.html"
   },
   {
     "id": 457,
     "locale": "es",
     "sourceRevision": 46490,
     "title": "Exilio",
-    "description": "Distorsiona el entorno que rodea al objetivo. Hay la posibilidad de imobilizar el objetivo temporalmente.",
-    "automatic": true,
-    "htmlFile": "es/457-a1a45b515ec013b6344f.html"
+    "description": "Distorsiona el entorno que rodea al objetivo. Puede inmovilizar al objetivo durante un tiempo.",
+    "htmlFile": "es/457-4be901b1d91b95f2b53a.html"
   },
   {
     "id": 459,
@@ -14475,7 +14425,7 @@
     "sourceRevision": 44370,
     "title": "Ranger",
     "description": "The Ranger job follows Sniper. Its skill tree includes Main Ranger and Warg Mastery.",
-    "htmlFile": "en/1762-ee3a868ad354b6aaa90f.html"
+    "htmlFile": "en/1762-d981106b7dba63ecd097.html"
   },
   {
     "id": 1762,
@@ -14483,7 +14433,7 @@
     "sourceRevision": 44370,
     "title": "Errante",
     "description": "Puedes pasar de Francotirador a Errante. Entre sus habilidades están Tácticas de Supervivencia y Dominio de Worg.",
-    "htmlFile": "es/1762-72174a99325f8c627964.html"
+    "htmlFile": "es/1762-0d5be251c97368f4c199.html"
   },
   {
     "id": 1763,
@@ -14491,7 +14441,7 @@
     "sourceRevision": 44371,
     "title": "Troubadour",
     "description": "The Troubadour job follows Minstrel. Its skill tree includes Severe Rainstorm and Harmonize.",
-    "htmlFile": "en/1763-24b74506829be3b18c48.html"
+    "htmlFile": "en/1763-ec985010902328043bc6.html"
   },
   {
     "id": 1763,
@@ -14499,7 +14449,7 @@
     "sourceRevision": 44371,
     "title": "Trovador",
     "description": "Puedes pasar de Ministril a Trovador. Entre sus habilidades están Gran Tormenta y Armonizar.",
-    "htmlFile": "es/1763-2dfcd8bccf1411b8fb82.html"
+    "htmlFile": "es/1763-b632c6f570e563469555.html"
   },
   {
     "id": 1764,
@@ -14539,7 +14489,7 @@
     "sourceRevision": 47933,
     "title": "Wanderer",
     "description": "The Wanderer job follows Destiny Dancer. Its skill tree includes Severe Rainstorm and Swing Dance.",
-    "htmlFile": "en/1766-0753c22042500b1ce92a.html"
+    "htmlFile": "en/1766-369d7afab20148f6bd4c.html"
   },
   {
     "id": 1766,
@@ -14547,7 +14497,7 @@
     "sourceRevision": 47933,
     "title": "Nómada",
     "description": "Puedes pasar de Gitana a Nómada. Entre sus habilidades están Gran Tormenta y Baile Swing.",
-    "htmlFile": "es/1766-889a8cab3e2bf409ffac.html"
+    "htmlFile": "es/1766-83f3705b1a0601667fbe.html"
   },
   {
     "id": 1767,
@@ -14603,7 +14553,7 @@
     "sourceRevision": 52073,
     "title": "Warlock",
     "description": "The Warlock job follows High Wizard. Its skill tree includes Recognized Spell and Frost Misty.",
-    "htmlFile": "en/1770-b777f17a61b204e03587.html"
+    "htmlFile": "en/1770-150cfbe4efa524a7d298.html"
   },
   {
     "id": 1770,
@@ -14611,7 +14561,7 @@
     "sourceRevision": 52073,
     "title": "Brujo",
     "description": "Puedes pasar de Gran Hechicero a Brujo. Entre sus habilidades están Hechizo Reconocido y Niebla Congelante.",
-    "htmlFile": "es/1770-c385b5159f231b54d0fb.html"
+    "htmlFile": "es/1770-35af78020cca29469030.html"
   },
   {
     "id": 1771,
@@ -14651,7 +14601,7 @@
     "sourceRevision": 49713,
     "title": "Sorcerer",
     "description": "The Sorcerer job follows Scholar. Its skill tree includes Psychic Wave and Call Agni.",
-    "htmlFile": "en/1773-e5cee9a1cab4f3b4bee1.html"
+    "htmlFile": "en/1773-d90c60fad15c5596497c.html"
   },
   {
     "id": 1773,
@@ -14659,7 +14609,7 @@
     "sourceRevision": 49713,
     "title": "Conjurador",
     "description": "Puedes pasar de Erudito a Conjurador. Entre sus habilidades están Onda Psíquica y Invocar a Agni.",
-    "htmlFile": "es/1773-a63f1524cdfc237cbba6.html"
+    "htmlFile": "es/1773-df0e552a4f3e8264641e.html"
   },
   {
     "id": 1774,
@@ -14763,8 +14713,7 @@
     "sourceRevision": 34217,
     "title": "Mastersmith",
     "description": "Mastersmiths build on the Blacksmith’s forging techniques and learn to refine weapons.",
-    "automatic": true,
-    "htmlFile": "en/1780-a20f30370d1bcd758366.html"
+    "htmlFile": "en/1780-a07f964b86fc048a1364.html"
   },
   {
     "id": 1780,
@@ -14772,8 +14721,7 @@
     "sourceRevision": 34217,
     "title": "Maestro Herrero",
     "description": "Los Maestros Herreros amplían las técnicas de forja del Herrero y aprenden a refinar armas.",
-    "automatic": true,
-    "htmlFile": "es/1780-cb99bd0a458fc2af0985.html"
+    "htmlFile": "es/1780-3d8b4449ed9eae0a3ce0.html"
   },
   {
     "id": 1781,
@@ -14781,8 +14729,7 @@
     "sourceRevision": 34204,
     "title": "High Priest",
     "description": "The High Priest job follows High Acolyte. Its skill tree includes Increase SP Recovery and Magnus Exorcismus.",
-    "automatic": true,
-    "htmlFile": "en/1781-5ce33823530e2fbbb961.html"
+    "htmlFile": "en/1781-8bf878cb8d523af09ee9.html"
   },
   {
     "id": 1781,
@@ -14790,8 +14737,7 @@
     "sourceRevision": 34204,
     "title": "Sumo Sacerdote",
     "description": "Puedes pasar de Acólito T. a Sumo Sacerdote. Entre sus habilidades están Aumentar Recuperación de SP y Magnus Exorcismus.",
-    "automatic": true,
-    "htmlFile": "es/1781-027a1e566e004a3d9115.html"
+    "htmlFile": "es/1781-37052b097f04bd8464a3.html"
   },
   {
     "id": 1782,
@@ -14799,8 +14745,7 @@
     "sourceRevision": 38771,
     "title": "Biochemist",
     "description": "The Biochemist job follows High Merchant. Its skill tree includes Prepare Potion and Potion Research.",
-    "automatic": true,
-    "htmlFile": "en/1782-6d486894598925ab6bcd.html"
+    "htmlFile": "en/1782-0096ee2e117d03082107.html"
   },
   {
     "id": 1782,
@@ -14808,8 +14753,7 @@
     "sourceRevision": 38771,
     "title": "Bioquímico",
     "description": "Puedes pasar de Comerciante T. a Bioquímico. Entre sus habilidades están Preparación de Pociones y Aprendizaje de Pociones.",
-    "automatic": true,
-    "htmlFile": "es/1782-bcc4911936e45ea602c3.html"
+    "htmlFile": "es/1782-38509c931e7a351c2da2.html"
   },
   {
     "id": 1783,
@@ -14817,8 +14761,7 @@
     "sourceRevision": 42117,
     "title": "Champion",
     "description": "The Champion job follows High Acolyte. Its skill tree includes Iron Fists and Flee.",
-    "automatic": true,
-    "htmlFile": "en/1783-ef73d7d09a5dac513297.html"
+    "htmlFile": "en/1783-201c6a4fcb47b93127e8.html"
   },
   {
     "id": 1783,
@@ -14826,8 +14769,7 @@
     "sourceRevision": 42117,
     "title": "Campeón",
     "description": "Puedes pasar de Acólito T. a Campeón. Entre sus habilidades están Puños de Hierro y Maestría en Esquivar.",
-    "automatic": true,
-    "htmlFile": "es/1783-5b4f6532baa3d6bb34fb.html"
+    "htmlFile": "es/1783-709e5508b9409186c071.html"
   },
   {
     "id": 1784,
@@ -14835,8 +14777,7 @@
     "sourceRevision": 44364,
     "title": "Mechanic",
     "description": "The Mechanic job follows Mastersmith. Its skill tree includes Axe Tornado and Arm Cannon.",
-    "automatic": true,
-    "htmlFile": "en/1784-99ca5ec5b4cdbca7a8e3.html"
+    "htmlFile": "en/1784-781adcc74065903f9b28.html"
   },
   {
     "id": 1784,
@@ -14844,8 +14785,7 @@
     "sourceRevision": 44364,
     "title": "Mecánico",
     "description": "Puedes pasar de Maestro Herrero a Mecánico. Entre sus habilidades están Tornado de Hacha y Cañón de Brazo.",
-    "automatic": true,
-    "htmlFile": "es/1784-f46c34f3175713ee2b3f.html"
+    "htmlFile": "es/1784-d88d575329134bbceadc.html"
   },
   {
     "id": 1785,
@@ -14853,8 +14793,7 @@
     "sourceRevision": 44366,
     "title": "Arch Bishop",
     "description": "The Arch Bishop job follows High Priest. Its skill tree includes Coluseo Heal and Adoramus.",
-    "automatic": true,
-    "htmlFile": "en/1785-4d73246e079742771343.html"
+    "htmlFile": "en/1785-eae8f633c246f96c1d99.html"
   },
   {
     "id": 1785,
@@ -14862,8 +14801,7 @@
     "sourceRevision": 44366,
     "title": "Arzobispo",
     "description": "Puedes pasar de Sumo Sacerdote a Arzobispo. Entre sus habilidades están Curación Masiva y Adoramus.",
-    "automatic": true,
-    "htmlFile": "es/1785-8d7778eee2628895a994.html"
+    "htmlFile": "es/1785-c783300222d3425b6293.html"
   },
   {
     "id": 1786,
@@ -14871,8 +14809,7 @@
     "sourceRevision": 51162,
     "title": "Geneticist",
     "description": "The Geneticist job follows Biochemist. Its skill tree includes Geneticist Cart Boost and Special Pharmacy.",
-    "automatic": true,
-    "htmlFile": "en/1786-caed5a7ce6a25af86149.html"
+    "htmlFile": "en/1786-89e0adfd49e50d2290a6.html"
   },
   {
     "id": 1786,
@@ -14880,8 +14817,7 @@
     "sourceRevision": 51162,
     "title": "Genetista",
     "description": "Puedes pasar de Bioquímico a Genetista. Entre sus habilidades están Propulsión de Carreta y Farmacia Especial.",
-    "automatic": true,
-    "htmlFile": "es/1786-dc0df9c013cf070e9c66.html"
+    "htmlFile": "es/1786-37536818d8c883412b32.html"
   },
   {
     "id": 1788,
@@ -14889,8 +14825,7 @@
     "sourceRevision": 44367,
     "title": "Sura",
     "description": "The Sura job follows Champion. Its skill tree includes Flash Combo and Knuckle Arrow.",
-    "automatic": true,
-    "htmlFile": "en/1788-2fd1e965039c2c915e1a.html"
+    "htmlFile": "en/1788-9310209432484b895e0e.html"
   },
   {
     "id": 1788,
@@ -14898,8 +14833,7 @@
     "sourceRevision": 44367,
     "title": "Sura",
     "description": "Puedes pasar de Campeón a Sura. Entre sus habilidades están Combo de Destello y Nudillos de Acero.",
-    "automatic": true,
-    "htmlFile": "es/1788-76bb49df05ecc09edfd9.html"
+    "htmlFile": "es/1788-857180883f8457f9f0f0.html"
   },
   {
     "id": 1789,
@@ -14923,8 +14857,7 @@
     "sourceRevision": 42035,
     "title": "Gunslinger",
     "description": "The Gunslinger job follows Novice. Its skill tree includes Coin Flip and Trigger Happy Shot.",
-    "automatic": true,
-    "htmlFile": "en/1790-9163e29fccfa151e07a3.html"
+    "htmlFile": "en/1790-358dcbb5bebeaa68ca49.html"
   },
   {
     "id": 1790,
@@ -14932,8 +14865,7 @@
     "sourceRevision": 42035,
     "title": "Pistolero",
     "description": "Puedes pasar de Principiante a Pistolero. Entre sus habilidades están Cara o Cruz y Secuencia Frenética.",
-    "automatic": true,
-    "htmlFile": "es/1790-a7cce3980e47787086ea.html"
+    "htmlFile": "es/1790-6d5515bb17f98e9c5003.html"
   },
   {
     "id": 1791,
@@ -14957,8 +14889,7 @@
     "sourceRevision": 42047,
     "title": "Taekwon Master",
     "description": "Taekwon Masters draw on the sun, moon and stars to strengthen their martial arts.",
-    "automatic": true,
-    "htmlFile": "en/1792-deddb04c0647481e2cfc.html"
+    "htmlFile": "en/1792-170371b30e25e5342ba4.html"
   },
   {
     "id": 1792,
@@ -14966,8 +14897,7 @@
     "sourceRevision": 42047,
     "title": "Maestro de Taekwon",
     "description": "Los Maestros de Taekwon aprovechan el poder del sol, la luna y las estrellas para reforzar sus técnicas de combate.",
-    "automatic": true,
-    "htmlFile": "es/1792-d2f04524db35bd475544.html"
+    "htmlFile": "es/1792-c28aac4aeda200454c4e.html"
   },
   {
     "id": 1793,
@@ -14975,8 +14905,7 @@
     "sourceRevision": 42048,
     "title": "Soul Linker",
     "description": "The Soul Linker job follows TaeKwon Boy. Its skill tree includes Alchemist Spirit and Esma.",
-    "automatic": true,
-    "htmlFile": "en/1793-6c35b367519c05f9eac1.html"
+    "htmlFile": "en/1793-08aa6607da49c6361109.html"
   },
   {
     "id": 1793,
@@ -14984,8 +14913,7 @@
     "sourceRevision": 42048,
     "title": "Vinculador de Almas",
     "description": "Puedes pasar de Taekwon a Vinculador de Almas. Entre sus habilidades están Espíritu de Alquimista y Esma.",
-    "automatic": true,
-    "htmlFile": "es/1793-a8e3ce4d664311d93ce4.html"
+    "htmlFile": "es/1793-eb99a8743ecfc7e5b1b8.html"
   },
   {
     "id": 1794,
@@ -15009,8 +14937,7 @@
     "sourceRevision": 44378,
     "title": "Super Novice",
     "description": "The Super Novice job follows Novice. Its skill tree includes Bash and Double Attack.",
-    "automatic": true,
-    "htmlFile": "en/1795-b72561c710f06672ca32.html"
+    "htmlFile": "en/1795-73154da1bacc6e0b8a32.html"
   },
   {
     "id": 1795,
@@ -15018,8 +14945,7 @@
     "sourceRevision": 44378,
     "title": "Superprincipiante",
     "description": "Puedes pasar de Principiante a Superprincipiante. Entre sus habilidades están Golpe Fulminante y Doble Ataque.",
-    "automatic": true,
-    "htmlFile": "es/1795-d70b3480ba80ba466d88.html"
+    "htmlFile": "es/1795-66cc03617efc82e87c12.html"
   },
   {
     "id": 1796,
@@ -15027,8 +14953,7 @@
     "sourceRevision": 44375,
     "title": "Kagerou",
     "description": "The Kagerou job follows Ninja. Its skill tree includes Kunai Explosion and Shadow Warrior.",
-    "automatic": true,
-    "htmlFile": "en/1796-f416540ba76b76919c34.html"
+    "htmlFile": "en/1796-77c2f3de49377d7f41cd.html"
   },
   {
     "id": 1796,
@@ -15036,8 +14961,7 @@
     "sourceRevision": 44375,
     "title": "Kagerou",
     "description": "Puedes pasar de Ninja a Kagerou. Entre sus habilidades están Explosión de Kunai y Guerrero de las Sombras.",
-    "automatic": true,
-    "htmlFile": "es/1796-528365ea427470db335a.html"
+    "htmlFile": "es/1796-670db7ffd3c2a3f8fa31.html"
   },
   {
     "id": 1797,
@@ -15045,8 +14969,7 @@
     "sourceRevision": 44376,
     "title": "Oboro",
     "description": "The Oboro job follows Ninja. Its skill tree includes Kunai Explosion and Ominous Moonlight.",
-    "automatic": true,
-    "htmlFile": "en/1797-234b59ba77e38814634d.html"
+    "htmlFile": "en/1797-fea39bb14cbc31581409.html"
   },
   {
     "id": 1797,
@@ -15054,26 +14977,23 @@
     "sourceRevision": 44376,
     "title": "Oboro",
     "description": "Puedes pasar de Ninja a Oboro. Entre sus habilidades están Explosión de Kunai y Luz de Luna Siniestra.",
-    "automatic": true,
-    "htmlFile": "es/1797-e63521055a4761736a82.html"
+    "htmlFile": "es/1797-0ba38d6d7fb7d1500031.html"
   },
   {
     "id": 1808,
     "locale": "en",
     "sourceRevision": 37520,
     "title": "bROWiki",
-    "description": "bROWiki and the alt. bROWiki, Brownies or by bw) is a fan site based on the MediaWiki platform and updated by Team BRO Wiki.",
-    "automatic": true,
-    "htmlFile": "en/1808-7f26bf27015cf0c4065b.html"
+    "description": "Learn how to contribute to bRO Wiki, edit guides and use its formatting and color references.",
+    "htmlFile": "en/1808-868fd6a36d1b8b0b07e6.html"
   },
   {
     "id": 1808,
     "locale": "es",
     "sourceRevision": 37520,
     "title": "bROWiki",
-    "description": "bROWiki ( El alto bROWiki, Browiki o bw) es un sitio de fan basado en la plataforma MediaWiki y actualizado por el equipo bRO Wiki.",
-    "automatic": true,
-    "htmlFile": "es/1808-648ed4670133c5e4c7d9.html"
+    "description": "Conoce las reglas de bRO Wiki, cómo colaborar en sus guías y cómo usar sus ejemplos de formato y color.",
+    "htmlFile": "es/1808-38d9925d415ccbde0fcc.html"
   },
   {
     "id": 1998,
@@ -21194,18 +21114,16 @@
     "locale": "en",
     "sourceRevision": 50453,
     "title": "Hide",
-    "description": "Hid in a cave to avoid attacks from any opponent. It has no duration, it should be used again to cancel the effect.",
-    "automatic": true,
-    "htmlFile": "en/7521-624750e357d6c86eaff7.html"
+    "description": "Hide in a bush until you use the skill again. Provoke or magic damage can end the effect.",
+    "htmlFile": "en/7521-00593e6e55a8ad40b3c7.html"
   },
   {
     "id": 7521,
     "locale": "es",
     "sourceRevision": 50453,
     "title": "Ocultar",
-    "description": "Esconde en un arbusto para evitar ataques de cualquier oponente. No tiene duración, debe ser utilizado de nuevo para cancelar el efecto.",
-    "automatic": true,
-    "htmlFile": "es/7521-fcd93251c9bbba0ee4f0.html"
+    "description": "Ocúltate en un arbusto hasta que vuelvas a usar la habilidad. Provocar o recibir daño mágico puede cancelar el efecto.",
+    "htmlFile": "es/7521-756363c7007524338ba1.html"
   },
   {
     "id": 7522,
@@ -23746,18 +23664,16 @@
     "locale": "en",
     "sourceRevision": 49890,
     "title": "Self-Destruction",
-    "description": "Deals melee physical damage that ignores DEF and a Flee Two nearby targets. The attack will kill you. The homunculus It will reduce the loyalty to 1 point. The Enemy).",
-    "automatic": true,
-    "htmlFile": "en/9028-15fe2c05ca16cacc3163.html"
+    "description": "Vanilmirth sacrifices itself to damage nearby enemies. Damage scales with its maximum HP, and its intimacy drops to 1.",
+    "htmlFile": "en/9028-4915a4f143030974c623.html"
   },
   {
     "id": 9028,
     "locale": "es",
     "sourceRevision": 49890,
     "title": "Autodestrucción",
-    "description": "Inflige daño físico cuerpo a cuerpo que ignora DEF y a Evasión dos objetivos cercanos. El ataque matará a su Homunculos y reducir la lealtad a 1 punto (en enemigo).",
-    "automatic": true,
-    "htmlFile": "es/9028-4c7c7ed15e7ec5b1e94e.html"
+    "description": "Vanilmirth se sacrifica para infligir daño a los enemigos cercanos. El daño depende de sus HP máximos y su lealtad baja a 1.",
+    "htmlFile": "es/9028-37ab6f2ce0ce7db4046b.html"
   },
   {
     "id": 9029,
@@ -23798,18 +23714,16 @@
     "locale": "en",
     "sourceRevision": 47103,
     "title": "Windmill",
-    "description": "Turn and turn your foot to reach opponents around. Deals melee physical damage. Make the characters sitting and monsters to suffer Stun for 1 to 4 seconds.",
-    "automatic": true,
-    "htmlFile": "en/9031-ef74d399d1a7a747fb17.html"
+    "description": "A leg sweep damages enemies within 5×5 cells. Players are forced to sit, and ordinary monsters are stunned for 1–4 seconds.",
+    "htmlFile": "en/9031-33159636a5a4373029b0.html"
   },
   {
     "id": 9031,
     "locale": "es",
     "sourceRevision": 47103,
     "title": "Molino de Viento",
-    "description": "Agarra y gira el pie para alcanzar a los oponentes alrededor. Inflige daño físico cuerpo a cuerpo.",
-    "automatic": true,
-    "htmlFile": "es/9031-eb6f08f41787dac167c2.html"
+    "description": "Un barrido golpea a los enemigos en un área de 5×5 celdas. Obliga a los jugadores a sentarse y aturde a los monstruos comunes durante 1 a 4 segundos.",
+    "htmlFile": "es/9031-b64e488e02732890e401.html"
   },
   {
     "id": 9032,
@@ -23834,18 +23748,16 @@
     "locale": "en",
     "sourceRevision": 49905,
     "title": "Light of Regeneration",
-    "description": "Activate a light that will resurrect the master when he dies. Increasing the skill level restores more HP upon revival.",
-    "automatic": true,
-    "htmlFile": "en/9033-1d1a33c3bb1c9a1cd000.html"
+    "description": "Eira revives its owner on death. The owner returns with 20–100% HP, depending on skill level.",
+    "htmlFile": "en/9033-3ac4dc832858c9a717f9.html"
   },
   {
     "id": 9033,
     "locale": "es",
     "sourceRevision": 49905,
     "title": "Luz de Regeneración",
-    "description": "Activar una luz que resucitará al maestro al morir. A mayor nivel de habilidad, más HP recuperas al revivir.",
-    "automatic": true,
-    "htmlFile": "es/9033-255e12579a042cb83d0d.html"
+    "description": "Eira revive a su dueño cuando muere. El dueño recupera entre un 20% y un 100% de sus HP, según el nivel de habilidad.",
+    "htmlFile": "es/9033-51e5f402fe4df1948fd8.html"
   },
   {
     "id": 9034,
@@ -23870,36 +23782,32 @@
     "locale": "en",
     "sourceRevision": 49879,
     "title": "Flitting",
-    "description": "Increases the ATK and a Attack speed of The homunculus.",
-    "automatic": true,
-    "htmlFile": "en/9038-e4611f92be95d250f9b3.html"
+    "description": "Filir gains ATK and attack speed. The effect lasts 60 seconds at level 1 and 40 seconds at level 5.",
+    "htmlFile": "en/9038-7ee7f0ebbea4492e6642.html"
   },
   {
     "id": 9038,
     "locale": "es",
     "sourceRevision": 49879,
     "title": "Revoloteo",
-    "description": "Aumenta el ATQ y a Velocidad de ataque de Homunculos.",
-    "automatic": true,
-    "htmlFile": "es/9038-afcf2ab4ea49242620d9.html"
+    "description": "Filir gana ATQ y velocidad de ataque. El efecto dura 60 segundos en el nivel 1 y 40 segundos en el nivel 5.",
+    "htmlFile": "es/9038-8682ce868ed350c47232.html"
   },
   {
     "id": 9039,
     "locale": "en",
     "sourceRevision": 49880,
     "title": "Accelerated Flight",
-    "description": "Increases Flee of The homunculus.",
-    "automatic": true,
-    "htmlFile": "en/9039-7cba902bcb6c58c66719.html"
+    "description": "Filir gains 20–60 Flee. The effect lasts 60 seconds at level 1 and 40 seconds at level 5.",
+    "htmlFile": "en/9039-dc3367045f4ef631c3f6.html"
   },
   {
     "id": 9039,
     "locale": "es",
     "sourceRevision": 49880,
     "title": "Vuelo Acelerado",
-    "description": "Aumenta la Evasión de Homunculos.",
-    "automatic": true,
-    "htmlFile": "es/9039-165eaee58a50cc5d91f4.html"
+    "description": "Filir gana entre 20 y 60 de evasión. El efecto dura 60 segundos en el nivel 1 y 40 segundos en el nivel 5.",
+    "htmlFile": "es/9039-87a32d81cb82a54c8e25.html"
   },
   {
     "id": 9050,
@@ -25024,18 +24932,16 @@
     "locale": "en",
     "sourceRevision": 46430,
     "title": "Reflect Damage",
-    "description": "Temporaryly increases the resistance to reflected damage.",
-    "automatic": true,
-    "htmlFile": "en/9687-6161a294c7ead318ff83.html"
+    "description": "Reduces incoming reflected damage for 180 seconds.",
+    "htmlFile": "en/9687-e3d53c5a009da66001f6.html"
   },
   {
     "id": 9687,
     "locale": "es",
     "sourceRevision": 46430,
     "title": "Reflejo de Daño",
-    "description": "Aumenta temporalmente la resistencia a los daños reflejados.",
-    "automatic": true,
-    "htmlFile": "es/9687-bd37f97af14e0309587f.html"
+    "description": "Durante 180 segundos, reduce el daño reflejado que recibes.",
+    "htmlFile": "es/9687-e3c98b51f13e0c562868.html"
   },
   {
     "id": 9805,
@@ -25094,18 +25000,16 @@
     "locale": "en",
     "sourceRevision": 46342,
     "title": "Call Homunculus",
-    "description": "Calling one Homunculus Vaporized From one Seed of Life. The Homunculus It will be active for 30 minutes.",
-    "automatic": true,
-    "htmlFile": "en/9812-5179e4cb9b5e101b8ad1.html"
+    "description": "Use a Seed of Life to recall a resting homunculus. If you have none, an Embryo creates a random homunculus instead.",
+    "htmlFile": "en/9812-f39d1acefe90d80b672a.html"
   },
   {
     "id": 9812,
     "locale": "es",
     "sourceRevision": 46342,
     "title": "Invocar Homúnculo",
-    "description": "Llame a uno Homúnculo Vaporizado A partir de una Semilla de vida. El Homúnculo Estará activo durante 30 minutos.",
-    "automatic": true,
-    "htmlFile": "es/9812-68dcc1e0754b4c838988.html"
+    "description": "Usa una Semilla de vida para invocar a tu homúnculo en reposo. Si aún no tienes uno, un Embrión permite crear un homúnculo al azar.",
+    "htmlFile": "es/9812-da25da159338e26b95e6.html"
   },
   {
     "id": 9835,
@@ -29552,18 +29456,16 @@
     "locale": "en",
     "sourceRevision": 49574,
     "title": "Goldene Tone",
-    "description": "It emana light through the skin, affecting your owner. Increases RES and MRES The Master is temporarily.",
-    "automatic": true,
-    "htmlFile": "en/10763-ea7e36e25388969cc66b.html"
+    "description": "Bayeri increases its owner’s physical and magic resistance by 3–30 for 30–120 seconds.",
+    "htmlFile": "en/10763-798d7e71e4c09c4af806.html"
   },
   {
     "id": 10763,
     "locale": "es",
     "sourceRevision": 49574,
     "title": "Cuero Dorado",
-    "description": "Emana luz a través de la piel, afectando a su dueño. Aumenta la TEN y TENM del maestro temporalmente.",
-    "automatic": true,
-    "htmlFile": "es/10763-4deb1dfdfdedf1366418.html"
+    "description": "Bayeri aumenta entre 3 y 30 puntos la resistencia física y mágica de su dueño durante 30 a 120 segundos.",
+    "htmlFile": "es/10763-27123f52396b219db9b2.html"
   },
   {
     "id": 10764,
@@ -29586,36 +29488,32 @@
     "locale": "en",
     "sourceRevision": 49561,
     "title": "Blast Forge",
-    "description": "He lifts a large oven from the ground. Deals melee physical damage once per second for 5 seconds. The damage bypasses DEF Two goals in the area around the oven.",
-    "automatic": true,
-    "htmlFile": "en/10765-f048de24f92ae24ab903.html"
+    "description": "Dieter places a furnace for 5 seconds. Each second it hits nearby enemies twice with Fire melee physical damage that ignores DEF.",
+    "htmlFile": "en/10765-034a92dd7f320b03158a.html"
   },
   {
     "id": 10765,
     "locale": "es",
     "sourceRevision": 49561,
     "title": "Gran Forja",
-    "description": "Levante una gran horna del suelo. Durante 5 segundos, inflige daño físico cuerpo a cuerpo una vez por segundo. El daño ignora la DEF dos objetivos en la zona alrededor del forno.",
-    "automatic": true,
-    "htmlFile": "es/10765-d0d740c8e117aad56ae4.html"
+    "description": "Dieter coloca un horno durante 5 segundos. Cada segundo inflige dos golpes físicos cuerpo a cuerpo de Fuego que ignoran la DEF de los enemigos cercanos.",
+    "htmlFile": "es/10765-6de18134a542bd552201.html"
   },
   {
     "id": 10766,
     "locale": "en",
     "sourceRevision": 49557,
     "title": "Tempering",
-    "description": "Increases the P.ATK The Master is temporarily.",
-    "automatic": true,
-    "htmlFile": "en/10766-882af9e5f1cce6d5e40a.html"
+    "description": "Dieter grants its owner +6 to +15 P.ATK for 45–180 seconds, depending on skill level.",
+    "htmlFile": "en/10766-d636ca2168ae12ada22d.html"
   },
   {
     "id": 10766,
     "locale": "es",
     "sourceRevision": 49557,
     "title": "Temple",
-    "description": "Aumenta el P.ATQ del maestro temporalmente.",
-    "automatic": true,
-    "htmlFile": "es/10766-200c3b4de1611ceb427f.html"
+    "description": "Dieter otorga a su dueño entre +6 y +15 de P.ATQ durante 45 a 180 segundos, según el nivel de habilidad.",
+    "htmlFile": "es/10766-6397dafe720438ab6acc.html"
   },
   {
     "id": 10767,
@@ -29760,18 +29658,16 @@
     "locale": "en",
     "sourceRevision": 49570,
     "title": "Needle Stinger",
-    "description": "Remove the iron to inflict a very painful attack. Deals ranged physical damage of the element Poison in 1 the only target. The attack ignores DEF of the opponent.",
-    "automatic": true,
-    "htmlFile": "en/10775-d65d6f423a501ba02283.html"
+    "description": "Sera fires a Poison stinger at one target. The ranged physical attack ignores the target’s DEF.",
+    "htmlFile": "en/10775-5eb986c77cb47bb3ce50.html"
   },
   {
     "id": 10775,
     "locale": "es",
     "sourceRevision": 49570,
     "title": "Aguijonazo",
-    "description": "Expulsar el ferrón para infligir un ataque muy doloroso. Inflige daño físico a distancia de elemento Veneno en 1 único objetivo. El ataque ignora a DEF del oponente.",
-    "automatic": true,
-    "htmlFile": "es/10775-87e55be10e07e3814caf.html"
+    "description": "Sera dispara un aguijón de Veneno contra un enemigo. El ataque físico a distancia ignora la DEF del objetivo.",
+    "htmlFile": "es/10775-68587c586301a9170d72.html"
   },
   {
     "id": 10939,
