@@ -20475,8 +20475,7 @@
     "sourceRevision": 27867,
     "title": "Family Conflict",
     "description": "Begin with the NPC “Wolf Lugenburg” at prt_cas_q (96, 186). The quest requires base level 100.",
-    "automatic": true,
-    "htmlFile": "en/7236-07427474adcb5f4c5e20.html"
+    "htmlFile": "en/7236-c54554f92255acec0880.html"
   },
   {
     "id": 7236,
@@ -20484,8 +20483,7 @@
     "sourceRevision": 27867,
     "title": "Conflicto familiar",
     "description": "Empieza con el personaje «Wolf Lugenburg» en prt_cas_q (96, 186). Necesitas nivel base 100.",
-    "automatic": true,
-    "htmlFile": "es/7236-bf2b7bc92927abb09328.html"
+    "htmlFile": "es/7236-dfa30bf885e1d34055c4.html"
   },
   {
     "id": 7237,
@@ -25259,8 +25257,7 @@
     "sourceRevision": 51788,
     "title": "Arch Mage",
     "description": "The Arch Mage advances from Warlock and specializes in elemental magic.",
-    "automatic": true,
-    "htmlFile": "en/10277-540b5a071804451d9b65.html"
+    "htmlFile": "en/10277-81f3d21f452f1d4be179.html"
   },
   {
     "id": 10277,
@@ -25268,8 +25265,7 @@
     "sourceRevision": 51788,
     "title": "Archimago",
     "description": "El Archimago es la evolución del Brujo y se especializa en magia elemental.",
-    "automatic": true,
-    "htmlFile": "es/10277-f60e64b27280bdd67495.html"
+    "htmlFile": "es/10277-22d389aa3845f8cd35a4.html"
   },
   {
     "id": 10281,
@@ -25673,8 +25669,7 @@
     "sourceRevision": 49672,
     "title": "Maestro Job Change",
     "description": "Advance from Troubadour to Maestro. You need base level 200 and job level 70 to take the job change quest.",
-    "automatic": true,
-    "htmlFile": "en/10381-f88fe16bf94970082d8f.html"
+    "htmlFile": "en/10381-585078f913d65195c184.html"
   },
   {
     "id": 10381,
@@ -25682,8 +25677,7 @@
     "sourceRevision": 49672,
     "title": "Cambio de clase a Maestro",
     "description": "Completa el cambio de Trovador a Maestro. Para aceptar la misión necesitas nivel base 200 y nivel de clase 70.",
-    "automatic": true,
-    "htmlFile": "es/10381-845f0b794a5670004e10.html"
+    "htmlFile": "es/10381-bb47d0b579688673bb5e.html"
   },
   {
     "id": 10382,
@@ -25691,8 +25685,7 @@
     "sourceRevision": 49673,
     "title": "Diva Job Change",
     "description": "Advance from Wanderer to Diva. You need base level 200 and job level 70 to take the job change quest.",
-    "automatic": true,
-    "htmlFile": "en/10382-7b152903de18cb4c991f.html"
+    "htmlFile": "en/10382-f5c3ceacc8cff855f73d.html"
   },
   {
     "id": 10382,
@@ -25700,8 +25693,7 @@
     "sourceRevision": 49673,
     "title": "Cambio de clase a Diva",
     "description": "Completa el cambio de Nómada a Diva. Para aceptar la misión necesitas nivel base 200 y nivel de clase 70.",
-    "automatic": true,
-    "htmlFile": "es/10382-4b3cba2189219eabf6f4.html"
+    "htmlFile": "es/10382-82ef860403500a19b6ee.html"
   },
   {
     "id": 10383,
@@ -29044,18 +29036,16 @@
     "locale": "en",
     "sourceRevision": 50602,
     "title": "Alitea",
-    "description": "The source labels this a future class. Its current introduction and skill list are taken from Maestro.",
-    "automatic": true,
-    "htmlFile": "en/11077-474621e08549764e185e.html"
+    "description": "In the Japanese edition, Alitea advances from Karnos and combines nature magic with werewolf and were-raptor forms.",
+    "htmlFile": "en/11077-bdd43be386109d01d9c4.html"
   },
   {
     "id": 11077,
     "locale": "es",
     "sourceRevision": 50602,
     "title": "Alitea",
-    "description": "La fuente presenta esta clase como contenido futuro. La introducción y la lista de habilidades actuales proceden de la ficha de Maestro.",
-    "automatic": true,
-    "htmlFile": "es/11077-7a4e2b94e1e410204275.html"
+    "description": "En la edición japonesa, Alitea evoluciona de Karnos y combina magia de la naturaleza con las formas de lobo y raptor.",
+    "htmlFile": "es/11077-789006a038b021af9929.html"
   },
   {
     "id": 11114,

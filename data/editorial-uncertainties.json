@@ -2351,6 +2351,21 @@
     }
   },
   {
+    "page": 7236,
+    "revision": 27867,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:kiddo": "Navi_Npc 23341–23343 places three children in a group. Both guide steps use Kiddo / Niño at prontera (269, 69), verified ID 23343.",
+      "npc:librarian": "Navi_Npc 23344 places Uptight Librarian / Bibliotecaria Seria at prt_cas (343, 67). Dialogue moN8Bw, n4N8Bw, pYN8Bw and qYN8Bw gives the exact quiz choices in three locales.",
+      "npc:maximilian": "Navi_Npc 23335 places Maximilian Lugenburg at prt_cas_q (90, 186).",
+      "dialogue:chest": "Client dialogue h4F8Bw confirms the chest code. Follow the instruction to speak to Helmut before using the teleport item."
+    },
+    "provisionalTerms": []
+  },
+  {
     "page": 7304,
     "revision": 47337,
     "locales": [
@@ -3671,6 +3686,43 @@
     }
   },
   {
+    "page": 10381,
+    "revision": 49672,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "map:job4_tro": "Navi_Npc 27320 at job4_tro (50, 50) and dialogue 3+yIDA and 0GWHDA identify Guardian’s Spring / El Resorte del Guardián / Guardião da Fonte. The Spanish menu label is retained verbatim. The site of the ritual is Kvasir Hall in English dialogue and Fonte de Kvasir in the Portuguese source.",
+      "job:eligibility": "Dialogue 02WHDA, 1GWHDA, 1mWHDA, 2GWHDA and 2WWHDA confirms levels 200/70, spent skill points, dismounting and clearing inventory space. The Spanish line about skill points points in the opposite direction from Portuguese and English. Revision mentions carried weight, and the client warning additionally mentions too many items.",
+      "instance:mechanic": "The source specifies raising the Guardian Stones at all twelve locations. Client lines wGWHDA, wWWHDA, zGWHDA and zmWHDA confirm clearing the Void and putting either type of piece on the altars. Spanish label Piedras de protección appears in the interaction line yWWHDA.",
+      "monster:20821": "The original links both Eco and Ecos to monster ID 20821. No name is available in the Navi_Mob export. The shared instance dialogue wmWHDA calls the enemies Void / El vacío / Ecos do Vazio.",
+      "map:abyss_03": "Client mapInfo identifies abyss_03 as the third floor. The source marker spells it abyss03, which is absent from mapInfo. The numeric point remains the source’s (107, 114).",
+      "npc:maestro-route": "Navi_Npc 27288, 27290, 27292 and 27294 verify Flyer Part-timer, Follower, Waiting Statue and Singer in all three locales."
+    },
+    "provisionalTerms": [
+      "monster:20821"
+    ]
+  },
+  {
+    "page": 10382,
+    "revision": 49673,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "map:job4_tro": "Navi_Npc 27320 at job4_tro (50, 50) and dialogue 3+yIDA and 0GWHDA identify Guardian’s Spring / El Resorte del Guardián / Guardião da Fonte. The Spanish menu label is retained verbatim. The site of the ritual is Kvasir Hall in English dialogue and Fonte de Kvasir in the Portuguese source.",
+      "job:eligibility": "Dialogue 02WHDA, 1GWHDA, 1mWHDA, 2GWHDA and 2WWHDA confirms levels 200/70, spent skill points, dismounting and clearing inventory space. The Spanish line about skill points points in the opposite direction from Portuguese and English. Revision mentions carried weight, and the client warning additionally mentions too many items.",
+      "instance:mechanic": "The source specifies raising the Guardian Stones at all twelve locations. Client lines wGWHDA, wWWHDA, zGWHDA and zmWHDA confirm clearing the Void and putting either type of piece on the altars. Spanish label Piedras de protección appears in the interaction line yWWHDA.",
+      "monster:20821": "The original links both Eco and Ecos to monster ID 20821. No name is available in the Navi_Mob export. The shared instance dialogue wmWHDA calls the enemies Void / El vacío / Ecos do Vazio.",
+      "npc:diva-route": "Navi_Npc 27295, 27306, 27301, 27303 and 27305 verify the opening NPCs and their locations. Dialogue IN+FDA and x9+FDA gives Golden Apple Suseok and Small Piece; the Spanish text calls them Suseok de Manzana Dorada and Fragmento Pequeño."
+    },
+    "provisionalTerms": [
+      "monster:20821"
+    ]
+  },
+  {
     "page": 10383,
     "revision": 49623,
     "locales": [
@@ -4736,8 +4788,13 @@
       "es"
     ],
     "notes": {
-      "class:source-description": "bROWiki oldid=50602 marks this class as future content and reuses the Maestro introduction from page 10358 (oldid=47853). The copied skill list and mechanics are not evidence about Alitea."
-    }
+      "class:source-description": "bROWiki oldid=50602 marks this class as future content and reuses the Maestro introduction from page 10358 (oldid=47853). The copied skill list and mechanics are not evidence about Alitea.",
+      "class:regional": "The official publisher’s Japanese class guide lists Alitea as an advance from Karnos and describes nature magic and werewolf and were-raptor forms (https://ragnarokonline.gungho.jp/gameguide/character/druid/alitea.html). The LATAM client job export does not yet attest the class or its localized skill names.",
+      "class:source-placeholder": "The pinned Portuguese revision includes Maestro lore, skill tree, stat bonuses and equipment. The EN and ES editions preserve that material in a labeled archive and identify regional evidence separately."
+    },
+    "provisionalTerms": [
+      "class:regional"
+    ]
   },
   {
     "page": 11114,

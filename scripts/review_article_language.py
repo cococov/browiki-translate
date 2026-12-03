@@ -268,6 +268,25 @@ def main():
                 title = metadata["title"][LANGUAGES.index(locale)]
             if "description" in metadata:
                 description = metadata["description"][LANGUAGES.index(locale)]
+            if metadata.get("archiveMaestroPlaceholder"):
+                index = LANGUAGES.index(locale)
+                wrapper, = translated
+                overview = html.Element("p")
+                overview.text = metadata["regionalOverview"][index]
+                reference = html.Element("p")
+                guide = html.Element("a", href=metadata["regionalGuide"])
+                guide.text = metadata["regionalGuideLabel"][index]
+                reference.append(guide)
+                archive = html.Element("details")
+                summary_node = html.Element("summary")
+                summary_node.text = metadata["archiveLabel"][index]
+                archive.append(summary_node)
+                wrapper.insert(0, overview)
+                wrapper.insert(1, reference)
+                for node in list(wrapper)[2:]:
+                    archive.append(node)
+                wrapper.append(archive)
+                dirty = True
         if summary := phrases.get("descriptions", {}).get(str(page)):
             description = summary[LANGUAGES.index(locale)]
         after_html = html.tostring(translated, encoding="unicode") if dirty else before_html

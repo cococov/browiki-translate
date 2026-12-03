@@ -6,6 +6,7 @@ import io
 import json
 import re
 import subprocess
+import tomllib
 from pathlib import Path
 
 from lxml import html
@@ -21,6 +22,9 @@ LOOP = re.compile(r"\b([^\W\d_]{2,})\b(?:[\s,;:!?.-]+\1\b){5,}", re.I)
 PHRASE_LOOP = re.compile(r"\b((?:[^\W_]+[ \t,.!?¿¡:;-]+){2,9}?)\1{3,}", re.I)
 DATABASE = re.compile(r"^https?://(?:www\.)?divine-pride\.net/database/(item|monster|skill)/([1-9]\d*)(?:[/?#]|$)")
 INTERNAL = re.compile(r"^/wiki/([1-9]\d*)(?:#|$)")
+with (PROJECT / "data/catalog-language.toml").open("rb") as stream:
+    CATALOG_LANGUAGE = tomllib.load(stream)
+
 
 
 def read_json(path):
@@ -138,6 +142,24 @@ class ReviewEvidence:
         return None
 
 
+def verify_regional_overview(target, metadata, locale):
+    wrapper, = target
+    overview, reference, archive = wrapper
+    guide, = reference
+    summary = archive[0]
+    language = LANGUAGES.index(locale)
+    if (overview.tag != "p" or len(overview) or overview.text != metadata["regionalOverview"][language]
+            or reference.tag != "p" or guide.tag != "a" or len(guide)
+            or guide.get("href") != metadata["regionalGuide"] or guide.text != metadata["regionalGuideLabel"][language]
+            or archive.tag != "details" or "open" in archive.attrib
+            or summary.tag != "summary" or len(summary) or summary.text != metadata["archiveLabel"][language]):
+        raise ValueError(f"Invalid regional overview or archive for {locale}/{metadata['source']}")
+    summary.drop_tree()
+    overview.drop_tree()
+    reference.drop_tree()
+    archive.drop_tag()
+
+
 def audit(edition, source, original, baseline, evidence, differences=None):
     page, locale = edition["id"], edition["locale"]
     if (source["id"], source["sourceRevision"]) != (page, edition["sourceRevision"]):
@@ -192,6 +214,9 @@ def audit(edition, source, original, baseline, evidence, differences=None):
         row.update(source_fields="", changed_text="", changed_tails="", changed_alt="", changed_links="", provisional_terms=",".join(sorted(pending)))
         return row
     target = html.fromstring(body)
+    metadata = CATALOG_LANGUAGE.get(str(page), {})
+    if metadata.get("archiveMaestroPlaceholder") and metadata["revision"] == source["sourceRevision"]:
+        verify_regional_overview(target, metadata, locale)
     comparison = same_revision and old.get("htmlFile")
     if comparison and old["htmlFile"] != edition["htmlFile"]:
         before = html.fromstring(baseline.blob("data/article-bodies/" + old["htmlFile"]).decode())

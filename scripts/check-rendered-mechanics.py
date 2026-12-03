@@ -145,6 +145,15 @@ CASES = (
      r"derrotas a 3 enemigos distintos del Objetivo Ordinario, tendrás que reiniciar"),
     (10534, 46103, "td", r"^2 Frasco de Terrário$",
      r"^2(?: ×)? Terrarium Bottle", r"^2(?: ×)? Frasco de Terrario"),
+    (7236, 27867, "li", r"não use o item agora",
+     r"Wait until you speak to Helmut before using it", r"Espera a hablar con Helmut para usarlo"),
+    (10381, 49672, "li", r"Você precisa remover sua Montaria",
+     r"Spend all your skill points, dismount", r"Asigna todos tus puntos de habilidad, desmonta"),
+    (10382, 49673, "li", r"repetir isso para os 12 lugares do mapa",
+     r"Approach the 12 altars and place the Emotion or Inspiration Pieces",
+     r"Acércate a los 12 altares y coloca los Fragmentos de Emoción o de Inspiración"),
+    (11077, 50602, "block", r"evoluindo para Maestro",
+     r"Alitea advances from Karnos", r"Alitea evoluciona de Karnos"),
 )
 
 
@@ -278,6 +287,12 @@ def main():
             check(stored, selector, pattern, f"{locale}/{page} imported")
             built = html.fromstring((args.build / locale / "wiki" / (slug + ".html")).read_text())
             check(built.xpath("//main//article")[0], selector, pattern, f"{locale}/{page} rendered")
+    alitea = article_slugs([11077])[0]
+    for locale, parent_job in (("en", "Troubadours"), ("es", "Trovadores")):
+        tree = html.fromstring((args.build / locale / "wiki" / (alitea + ".html")).read_text())
+        references = tree.xpath("//main//article//a[normalize-space(.)=$name]", name=parent_job)
+        if not references or not all(link.xpath("ancestor::details[not(@open)]") for link in references):
+            raise ValueError(f"Archived Maestro class facts escaped the Alitea archive: {locale}")
     check_coordinates(editions, args.source, args.build)
     print(f"{len(CASES)} mechanics verified in Portuguese and both stored and rendered translations.")
 

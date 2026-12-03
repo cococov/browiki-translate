@@ -480,7 +480,7 @@ export function layoutWikiContent(options: Options) {
         previous = node;
         if (node.tagName === "table") {
           const offset = tableOffset++;
-          const boxed = offsets.has(offset);
+          const boxed = offsets.has(offset) && !(parent.type === "element" && parent.tagName === "details");
           const episodes = !boxed ? episodeNavigation(node, options.locale) : undefined;
           const section = !boxed && sectionTables.has(offset) ? collapsedSectionTable(node) : undefined;
           const replacement = episodes ?? section;

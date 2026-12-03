@@ -268,6 +268,15 @@ def update_skill_prerequisite(document, page, revision):
 # Coordinates from client Navi_Npc, keyed by the bROWiki page, revision and source marker.
 # 17898 is the ruler of Moscovia. 21585 is Rachel's Madogear Manager.
 REVIEWED_COORDINATES = {
+    # Kiddo, Uptight Librarian, and Maximilian Lugenburg, Navi_Npc 23343, 23344, 23335.
+    (7236, 27867): {
+        ("prontera", "270", "69"): ("prontera", "269", "69"),
+        ("prt_cas", "343", "68"): ("prt_cas", "343", "67"),
+        ("prt_cas_q", "90", "187"): ("prt_cas_q", "90", "186"),
+        ("prontera", "267", "69"): ("prontera", "269", "69"),
+    },
+    # Client mapInfo names floor three of the Abyss Lake dungeon abyss_03.
+    (10381, 49672): {("abyss03", "107", "114"): ("abyss_03", "107", "114")},
     # Rune Devices, Ornate Statues and Ornate Decorative Sword, Navi_Npc 16869–16873.
     (10217, 44236): {
         ("tha_t03", "66", "74"): ("tha_t03", "67", "70"),

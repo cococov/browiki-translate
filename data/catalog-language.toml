@@ -2355,7 +2355,12 @@ description = ["The source labels this a future class. Its current introduction 
 ["11077"]
 revision = 50602
 source = "Alitea"
-description = ["The source labels this a future class. Its current introduction and skill list are taken from Maestro.", "La fuente presenta esta clase como contenido futuro. La introducción y la lista de habilidades actuales proceden de la ficha de Maestro."]
+description = ["In the Japanese edition, Alitea advances from Karnos and combines nature magic with werewolf and were-raptor forms.", "En la edición japonesa, Alitea evoluciona de Karnos y combina magia de la naturaleza con las formas de lobo y raptor."]
+archiveMaestroPlaceholder = true
+regionalOverview = ["In the Japanese edition, Alitea advances from Karnos. It uses nature magic and can fight in werewolf or were-raptor form. A LATAM release and localized skill names remain unconfirmed. The Portuguese revision copied the Maestro job details shown in the archive below.", "En la edición japonesa, Alitea evoluciona de Karnos. Usa magia de la naturaleza y puede combatir en forma de lobo o de raptor. La disponibilidad en LATAM y los nombres regionales de sus habilidades siguen pendientes de confirmación. La revisión portuguesa copió los datos de Maestro que aparecen en el archivo de esta página."]
+regionalGuide = "https://ragnarokonline.gungho.jp/gameguide/character/druid/alitea.html"
+regionalGuideLabel = ["Official Japanese Alitea guide", "Guía oficial japonesa de Alitea"]
+archiveLabel = ["Maestro material copied into the Portuguese revision", "Material de Maestro copiado en la revisión portuguesa"]
 
 ["11114"]
 revision = 49732

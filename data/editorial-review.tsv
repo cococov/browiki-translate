@@ -2528,8 +2528,8 @@ id	locale	source_revision	edition_sha256	source_fields	changed_text	changed_tail
 7234	es	47339	87db823ff258de92a96ad7ec5f1006e6289299993c19cdfd0c3b84747fcdea85	230	37	0	0	0	description		corrected=2			screened
 7235	en	41088	522945f78344d92275a6c7b524b70ed16f776cd5b0c5b9055f4a18def8d96849	123	7	0	0	0	description				guide:6752	screened
 7235	es	41088	6b27a86dda8c0a71e06e83d65d3ce21a7a6df58f2e72223e68cbb6dae93f0075	123	8	0	0	0	description				guide:6752	screened
-7236	en	27867	ac468a5970e77531a0eabd3fda30d919edf48936d14c46205b81ca077bf094ee	133	8	0	0	0	description					screened
-7236	es	27867	de30b53de48ada2e2ddc303b1349c6761e2b9c2059748bcadb2feb55b0bb1b0e	133	6	0	0	0	description					screened
+7236	en	27867	da67d25f2b75d520971519c70050bcaa023d1a1634289357366c0bd03f3382f5	133	49	6	0	0	description			dialogue:chest,npc:kiddo,npc:librarian,npc:maximilian		reviewed
+7236	es	27867	ea0a4fbf07c6def7c4f6c9ae5e31fe816ab4079a962cd3167ab288285862b1c3	133	45	4	0	0	description			dialogue:chest,npc:kiddo,npc:librarian,npc:maximilian		reviewed
 7237	en	34561	1913f77f9d0ffb16a0cc99f6be3ac78808462b42a41d50c80d4b6dee8a80ffad	138	12	2	0	0						screened
 7237	es	34561	c7fce7d099e49d957ec5c2807ebaa565c79264dc86c545815054882efbcb971a	138	12	2	0	0						screened
 7238	en	49944	8dd8b566c540a84ec099e9e1a7aca8ac2eb29928b4112a89474c4924eb258594	36	6	0	0	0	description					reviewed
@@ -3100,8 +3100,8 @@ id	locale	source_revision	edition_sha256	source_fields	changed_text	changed_tail
 10243	es	44338	6459b570a34b60afdbff9c1fbc31d5ef181807933a021a4fb8ee58c101742147	580	136	1	0	0	description					screened
 10275	en	50301	1088cb59f711b4eeaa1cf2a8e9c22e18bce764ffd1f4933cd7058603e9512eff	247	65	17	2	0	description	equivalent=1	already-corrected=1		guide:96	reviewed
 10275	es	50301	ad4ac5fa603c67a4b56eb1a0ed7d9732459ff919768abb2f5ab03876f1b604bb	247	68	17	2	0	description	equivalent=1	corrected=2		guide:96	reviewed
-10277	en	51788	995bcbc6eb6e16bd3525cb84c3ce1523be97d56ed3a6ea3f83615c3fd9eae023	123	24	1	1	0	description					screened
-10277	es	51788	2f338fef05d353b0fe3ae798234b7959ca2ef999d6422636d298acf41f91a1fc	123	17	1	1	0	description					screened
+10277	en	51788	381e1d29dfef763dd8b691ccdd5061fcddad61c5b59f5360dcf5d85f1132fe69	123	41	4	1	0	description					reviewed
+10277	es	51788	a65035900e0baa3589be5d693a72b080e92695cd4c73e861f9a1ce0bae27a4d7	123	36	3	1	0	description					reviewed
 10281	en	49167	c148786ee4ef14be7f62f3634180f51e2418ea58b0d0fcd02edbcc2a76b72f17	95	36	14	0	0	description			instance:job4_mag,npc:yoop,quest:11669	monster:20382,monster:20599	reviewed
 10281	es	49167	0764ddd3c424ea66d6b542c57ca933bb6f11498d6c65b5de4298a72607b0f035	95	36	14	0	0	description		corrected=1	instance:job4_mag,npc:yoop,quest:11669	monster:20382,monster:20599	reviewed
 10286	en	48870	51a7758e7cafb5aad273e9330f124345115dc8600c5f19b01da2b5f354279d96	471	1	0	0	0	description					screened
@@ -3150,10 +3150,10 @@ id	locale	source_revision	edition_sha256	source_fields	changed_text	changed_tail
 10379	es	49614	c5f814396809cdcb718a375505b61f4bc92132bb0220f6d406961817763e552e	128	43	5	0	0	description			quest:8604,quest:8613		reviewed
 10380	en	49631	0275cfc1683cb2f00436f2dcb36ee03aa291506614d1dc797440b4ac93d0e42a	84	37	8	0	0	description			dialogue:inquisitor,monster:primordial-baphomet,npc:27284	monster:20829	reviewed
 10380	es	49631	40fba9795da1d1468de830a1c8f8cf418d92e32f2cdcd10a0e5d87d631911c98	84	30	8	0	0	description			dialogue:inquisitor,monster:primordial-baphomet,npc:27284	monster:20829	reviewed
-10381	en	49672	933a91fd9f774b87f545c58d1f1cb1564af19fa20e7cb0f36cb3a417c9ccb42b	124	8	0	0	0	description				monster:20821	screened
-10381	es	49672	deffd494318a9fbd572c88d9e000afe4baa773e9746bf14178ea0b758c0b1959	124	7	0	0	0	description				monster:20821	screened
-10382	en	49673	949ea67bed6ac0353cbbb1c5ef6eb16f3c0b275027eadc5452eb62ea626ea50f	126	6	0	0	0	description				monster:20821	screened
-10382	es	49673	849a0201e6460ba9506c2e4b1c395f0e275c36fb27d2fd1dac8619dadcc17df4	126	5	0	0	0	description				monster:20821	screened
+10381	en	49672	d36eb90c798433bdab530a53dfb1820318307f271ae112b3c9177ffd787273fa	124	42	9	0	0	description			instance:mechanic,job:eligibility,map:abyss_03,map:job4_tro,monster:20821,npc:maestro-route	monster:20821	reviewed
+10381	es	49672	251eff4325d1a5b75b688a8d28e26cd74dfe763e5bc843bbe721775ea71cfbc6	124	40	9	0	0	description			instance:mechanic,job:eligibility,map:abyss_03,map:job4_tro,monster:20821,npc:maestro-route	monster:20821	reviewed
+10382	en	49673	383c3737863ce2f9543b2edbb61c703055fb11b694e0332ec58209811a72f941	126	38	9	0	0	description			instance:mechanic,job:eligibility,map:job4_tro,monster:20821,npc:diva-route	monster:20821	reviewed
+10382	es	49673	a86baf6a8fcf715d1508f896019d8c122cfdde9fb8c0a3c69da62e7464e5eaeb	126	37	9	0	0	description			instance:mechanic,job:eligibility,map:job4_tro,monster:20821,npc:diva-route	monster:20821	reviewed
 10383	en	49623	0a32afb5fbc0fa2cd2de608db0af88065103b30c5060d0d3361787f4fedc0432	75	30	8	0	0	description			dialogue:cardinal,npc:27217	monster:20822	reviewed
 10383	es	49623	d9c2e61f966074b02acfc9cc7e3d80b0e5f840e5986bd0a0ef7db111ceb88c2f	75	30	8	0	0	description			dialogue:cardinal,npc:27217	monster:20822	reviewed
 10405	en	51639	9d02cc6e76d16297e7f08af3993db2281c5ac06e743ffc3d57dd09774df677d4	118	35	2	0	0	description				guide:10939	reviewed
@@ -3564,8 +3564,8 @@ id	locale	source_revision	edition_sha256	source_fields	changed_text	changed_tail
 11075	es	48611	da4fb42ae18175c55639d288d1d81c4b9c97734e516a237da6f365f6f72af54d	178	17	1	1	0	description	equivalent=2		class:source-description	class:wiki-11075	screened
 11076	en	48621	ef28a381cee77af947772f9188b9eb4fc70a279ef1ee7c1ce5bab5e66e3417fc	166	26	1	1	0	description	equivalent=2		class:source-description	class:wiki-11076	screened
 11076	es	48621	204547e5de1a6388220185c324b20f406337596f3138745e92214fb19d290f88	166	17	1	1	0	description	equivalent=2		class:source-description	class:wiki-11076	screened
-11077	en	50602	be922d372558fbde08f43a6831da29f5f196d5472bff924b9d6cd9bdef13a54f	123	25	1	2	0	description	equivalent=2		class:source-description	class:wiki-11077	screened
-11077	es	50602	a724e2acf7e15c611dae71c33a524d89c0c879aaf53738794fa3a900c2cf925b	123	17	1	0	0	description	equivalent=2		class:source-description	class:wiki-11077	screened
+11077	en	50602	6ca9135db87121ce78a70b40fbb8fbe5d50b21e85f259d0643d3d0552c5686dd	123	25	1	2	0	description	equivalent=2		class:regional,class:source-description,class:source-placeholder	class:regional,class:wiki-11077	reviewed
+11077	es	50602	7c7e0c3a2f0eded4bfbe5621fff95e6f2bf8253c49179cd2b79588b606948f2b	123	17	1	0	0	description	equivalent=2		class:regional,class:source-description,class:source-placeholder	class:regional,class:wiki-11077	reviewed
 11114	en	49732	9f7f1056dc3ecd909fe90f30379f8100bf07e6b0574e41a3cee95e589f0833ec	128	44	8	0	0	description			monster:21445,quest:17538–17548		reviewed
 11114	es	49732	37b3fe5ebecb6340787d8fd55af5fd74189395ecfcef48de7ee2a6e4bca664a8	128	48	8	0	0	description			monster:21445,quest:17538–17548		reviewed
 11115	en	49743	d6f079743e488feecb8a296db96233ebe842655f1a19080403b468f0113bc494	116	13	0	0	0	description				monster:21446,monster:21447,monster:21448,monster:21449	screened
