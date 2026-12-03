@@ -285,6 +285,19 @@
     }
   },
   {
+    "page": 147,
+    "revision": 42655,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:18256": "The original marks the crew in Alberta at (237, 71). The client lists the return-side crew in Malaya at (276, 55), confirming the localized NPC name. The outbound tile and fare remain as documented by bROWiki.",
+      "npc:18260": "Navi_Npc and the dialogue at ma_fild01 (166, 214) identify Old Man in Dilemma / Anciano en apuros / Velho em Dilema. The Portuguese article calls him a woman.",
+      "npc:19263": "The source points to ma_in01 (67, 13), which Navi_Npc identifies as Armor Merchant (19006). The Ammunition Dealer / Comerciante de Munición / Vendedora de Projéteis is at (67, 21)."
+    }
+  },
+  {
     "page": 148,
     "revision": 49187,
     "locales": [
@@ -2003,6 +2016,28 @@
     }
   },
   {
+    "page": 6359,
+    "revision": 40627,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "quest:15002": "The quest log calls the instance Sarah’s Memory / Recuerdos de Sarah / Memórias de Sarah. Gravity notice 98 and QuestInfo 5494 use Sara’s Memory in English. The instance dialogue calls the character Sara Irene in English and Spanish.",
+      "instance:memorias_sarah": "Revision 40627 lists a 04:00 reset. Gravity notice 98 gives midnight. QuestInfo 15002 directs the player to wait for the cooldown and supplies no exact hour.",
+      "monster:2542": "QuestInfo 1021 and 5494 call the target Lord Irine. The final combat dialogue MNTTCA calls him Doyen Irene in EN and ES.",
+      "monster:2543": "Instance line BdTTCA shows Payon Town Guard in EN and ES. The global table L4wB uses Soldier / Soldado. The guide uses Guardias de Payon in ES for clarity.",
+      "monster:2545": "The instance strings use A Gentle Guard Dog and A Fierce Guard Dog in EN and ES. The guide preserves the distinction with Spanish descriptions. The general data table labels both Perro guardián.",
+      "monster:2546": "The instance string EdTTCA names the fierce variant A Fierce Guard Dog in both reading locales."
+    },
+    "provisionalTerms": [
+      "instance:memorias_sarah",
+      "monster:2543",
+      "monster:2545",
+      "monster:2546"
+    ]
+  },
+  {
     "page": 6503,
     "revision": 40640,
     "locales": [
@@ -3303,6 +3338,19 @@
     }
   },
   {
+    "page": 10281,
+    "revision": 49167,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "quest:11669": "QuestInfo 11669–11673 confirms 10 kills in Thor Volcano Dungeon Floor 3, 10 kills in Meditatio Bathhouse and 1 Shining Plant. The first two materials are returned after their individual hunts.",
+      "npc:yoop": "In the Arch Mage instance script, lines IkBhDA and OEBhDA call the fairies Yoop and Maggie in EN/PT and Yup and Magi in ES. The ES quest log uses Yoop and Maggie.",
+      "instance:job4_mag": "Client lines MkBhDA, SUBhDA and U0BhDA identify the rooms. Lines JEBhDA, UEBhDA, UUBhDA and WUBhDA record the restart if the fire is extinguished or the Mana Spring dries."
+    }
+  },
+  {
     "page": 10308,
     "revision": 50787,
     "locales": [
@@ -4164,6 +4212,17 @@
     ],
     "notes": {
       "skill:5359": "All three regional tooltips specify PvP, whereas bROWiki revision 46213 explicitly includes WoE maps. The article preserves both attestations. EN SkillDescript uses Misfortune; the general status glossary also uses Unlucky. The tooltip confirms the weapon requirement, one lozenge, 20 AP and enemy player target."
+    }
+  },
+  {
+    "page": 10549,
+    "revision": 46306,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:5360": "The three regional SkillDescript tooltips confirm nearby enemies as affected targets, with boss immunity, a 30-second Physical Resistance reduction and one Throat Lozenge. The caster is the center of the radius."
     }
   },
   {

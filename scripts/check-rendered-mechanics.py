@@ -109,6 +109,11 @@ CASES = (
      r"disappears once the other monsters are defeated", r"desaparece cuando derrotas a los demás monstruos"),
     (10202, 47162, "li", r"eliminar 5 Lula-explosiva e Galaring",
      r"defeat 5 of each monster type, Squid Bomb and Galaring", r"derrota a 5 monstruos de cada tipo, Calamar Explosivo y Galaring"),
+    (10549, 46306, "td", r"^Usuário$", r"^Enemies within range of the caster$",
+     r"^Enemigos dentro del alcance del lanzador$"),
+    (10281, 49167, "li", r"Na instância, converse com Yoop para iniciar",
+     r"If the attackers put out the fire or dry the spring, leave and restart",
+     r"Si los monstruos apagan el fuego o secan el manantial, sal y reinicia"),
 )
 
 

@@ -3216,3 +3216,13 @@ description = ["Raises the stats of a Biolo’s summoned plants.", "Aumenta los 
 revision = 46305
 source = "Recital de Geffenia"
 description = ["Has a chance to lower nearby enemies’ Magic Resistance for 30 seconds. A partner within range strengthens the effect.", "Puede reducir la resistencia mágica de los enemigos cercanos durante 30 segundos. Otro intérprete cercano aumenta el efecto."]
+
+["10549"]
+revision = 46306
+source = "Rapsódia do Minerador"
+description = ["Has a chance to lower nearby enemies’ Physical Resistance for 30 seconds. A partner within range strengthens the effect.", "Puede reducir la resistencia física de los enemigos cercanos durante 30 segundos. Otro intérprete cercano aumenta el efecto."]
+
+["147"]
+revision = 42655
+source = "Porto Malaya"
+description = ["Travel to Port Malaya from Alberta and find local quests, shops, and the Bayani equipment exchange.", "Viaja a Puerto Malaya desde Alberta y encuentra las misiones, las tiendas y el intercambio de equipo Bayani."]

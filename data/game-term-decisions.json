@@ -1924,6 +1924,36 @@
       "sourcePage": 10202,
       "dialogueKey": "DJEB",
       "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv"
+    },
+    "item:2491": {
+      "ptAliases": [
+        "Botas de Bangungot"
+      ]
+    },
+    "item:2492": {
+      "ptAliases": [
+        "Botas de Bayani"
+      ]
+    },
+    "item:2590": {
+      "ptAliases": [
+        "Roupa de Buwaya"
+      ]
+    },
+    "item:2591": {
+      "ptAliases": [
+        "Roupa de Bayani"
+      ]
+    },
+    "item:15051": {
+      "ptAliases": [
+        "Armadura de Bakonawa"
+      ]
+    },
+    "item:15052": {
+      "ptAliases": [
+        "Armadura de Bayani"
+      ]
     }
   },
   "linkedForms": {

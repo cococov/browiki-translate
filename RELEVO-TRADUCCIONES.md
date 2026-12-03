@@ -8,9 +8,9 @@ Retoma en `/Users/cococov/code/browiki-translate`, rama `fix/revision-trilingue-
 |---|---:|
 | Revisiones portuguesas cotejadas | 1.912 |
 | Ediciones ES/EN cotejadas con el original | 3.824 |
-| Lectura completa y firma válida para el contenido guardado | 3.214 |
-| Lectura pendiente | 610 |
-| Artículos pendientes | 305, en ambos idiomas |
+| Lectura completa y firma válida para el contenido guardado | 3.224 |
+| Lectura pendiente | 600 |
+| Artículos pendientes | 300, en ambos idiomas |
 
 El commit de relevo original, `deb215d7`, tenía 2.816 firmas. El registro durable de cobertura está en `data/editorial-review.tsv` y los hashes de cada lectura en `data/editorial-signoffs.json`. La cola vigente está en `.cache/editorial-audit/relevo/pendientes.tsv`, con ID, títulos, revisión e idioma. `.cache/editorial-audit/relevo/inventario.py` genera una vista ordenada por número de palabras en portugués.
 
@@ -18,17 +18,17 @@ El commit de relevo original, `deb215d7`, tenía 2.816 firmas. El registro durab
 
 Se verificaron en cada idioma los botones `/navi mosk_in 131/92`, del zar en la misión 2202 (bROWiki 43891, Navi_Npc 17898), y `/navi rachel 106/134`, del encargado de mecas en la ficha 132 (bROWiki 47468, Navi_Npc 21585). El script local `.cache/editorial-audit/relevo/check-navi.py` comprueba las páginas compiladas, incluida la ausencia de las coordenadas anteriores.
 
-La captura `.cache/editorial-audit/clean107b` corresponde a las 3.214 ediciones firmadas. Su registro `captured107.log` verifica 8.973 IDs de objetos con cero discrepancias. Para compilar y comprobar rutas, secciones, coordenadas y mecánicas:
+La captura `.cache/editorial-audit/clean108c` corresponde a las 3.224 ediciones firmadas. Su registro `captured108.log` verifica 8.973 IDs de objetos con cero discrepancias. Para compilar y comprobar rutas, secciones, coordenadas y mecánicas:
 
 ```sh
 audit=.cache/editorial-audit
 py=/tmp/browiki-mt/bin/python
 node scripts/article-paths.mjs update "$audit/relevo/rutas-publicadas.json"
-node scripts/article-paths.mjs snapshot "$audit/routes107.json"
+node scripts/article-paths.mjs snapshot "$audit/routes108.json"
 pnpm build
-"$py" -B scripts/section-aliases.py update .next/server/app "$audit/routes107.json" "$audit/previous-sections.json"
+"$py" -B scripts/section-aliases.py update .next/server/app "$audit/routes108.json" "$audit/previous-sections.json"
 pnpm build
-"$py" -B scripts/section-aliases.py check .next/server/app "$audit/routes107.json" "$audit/previous-sections.json"
+"$py" -B scripts/section-aliases.py check .next/server/app "$audit/routes108.json" "$audit/previous-sections.json"
 node scripts/article-paths.mjs check "$audit/relevo/rutas-publicadas.json"
 "$py" -B scripts/check-rendered-mechanics.py .cache/browiki-source
 "$py" -B "$audit/relevo/check-navi.py"
@@ -51,7 +51,8 @@ pnpm lint
 - Se firmaron 8581, 10527, 6835, 6784 y 10547. Se comprobó el modo Luna nueva de Patada de Luna Llena, el consumo de tres balas de Baile de Fuego y que el daño en área alcanza trampas. El ATQM adicional de Botánica se conserva según la revisión portuguesa y queda documentado como provisional.
 - Se firmaron Cardenal (10356), Meister (10308), Ejecutor (10300), Biólogo (10355) y Patrulla del Águila (11852). Se corrigieron las siglas de talentos, el nombre de los ABR, la penalización del hacha en la mano izquierda y los requisitos y opciones de la patrulla.
 - Se firmaron Espacio Infinito (9285) y Gatchaman (10202) y se revalidaron los enlaces de Pharos (81). Se comprobó `/navi cmd_fild07 58/278`, el alias `infinite-space` en los tres idiomas y las dos cacerías distintas de Gatchaman. Las identidades de monstruos por ID están en `.cache/editorial-audit/relevo/monstruos107.json`.
-- El siguiente lote incluye 10549, 147, 10281, 10359 y 6359 en `.cache/editorial-audit/relevo/cortos107`. El diario y las opciones localizadas están en `.cache/editorial-audit/quest-journal-all.json` y `.cache/editorial-audit/relevo/diario108.json`. Las reglas preparadas para Rapsodia del Minero y Diva están en `.cache/editorial-audit/cortos107-miner` y `.cache/editorial-audit/cortos107-diva`.
+- Se firmaron Rapsodia del Minero (10549), Puerto Malaya (147), la prueba de Archimago (10281), Diva (10359) y Recuerdos de Sarah (6359). Se comprobó la ubicación del comerciante de munición, los nombres del equipo Bayani y las condiciones para reiniciar la prueba de Archimago. El horario exacto de Recuerdos de Sarah queda pendiente por la discrepancia entre la noticia regional y la revisión de bROWiki.
+- El siguiente lote comprende 93, 6532, 6795, 10217 y 10379 en `.cache/editorial-audit/relevo/cortos108`. El diario y los diálogos localizados están en `.cache/editorial-audit/quest-journal-all.json` y `.cache/editorial-audit/relevo/diario109.json`. El borrador de Gran Cruz está en `.cache/editorial-audit/cortos108-cross`.
 - Sigue usando los nombres de navegación para localizar al personaje y los del diario al citar el texto del juego. Si difieren el cliente, la revisión portuguesa o los idiomas, registra el conflicto en `data/editorial-uncertainties.json`. Las correcciones persistentes se aplican durante la regeneración.
 
 ## Rutina para un modelo de menor coste

@@ -362,7 +362,7 @@
     "title": "Quests",
     "description": "Find quests and learn how to complete them to earn rewards.",
     "automatic": true,
-    "htmlFile": "en/87-44a49a2877568aceca7a.html"
+    "htmlFile": "en/87-cdeeba656450df2caaab.html"
   },
   {
     "id": 87,
@@ -371,7 +371,7 @@
     "title": "Misiones",
     "description": "Encuentra misiones y consulta cómo completarlas para obtener recompensas.",
     "automatic": true,
-    "htmlFile": "es/87-7bf3cd88878c32aaf6a8.html"
+    "htmlFile": "es/87-5ad528f65d2b3392b599.html"
   },
   {
     "id": 88,
@@ -398,7 +398,7 @@
     "title": "Instances",
     "description": "Instance entry, level requirements, rewards, and cooldowns.",
     "automatic": true,
-    "htmlFile": "en/89-1969fe6f23f7bc911902.html"
+    "htmlFile": "en/89-764d29b1e8391e8f3c4a.html"
   },
   {
     "id": 89,
@@ -407,7 +407,7 @@
     "title": "Instancias",
     "description": "Acceso a instancias, niveles requeridos, recompensas y tiempos de recarga.",
     "automatic": true,
-    "htmlFile": "es/89-24cd6a4532ff9acb128c.html"
+    "htmlFile": "es/89-b04fdade97040b21c8ec.html"
   },
   {
     "id": 90,
@@ -1184,18 +1184,16 @@
     "locale": "en",
     "sourceRevision": 42655,
     "title": "Port Malaya",
-    "description": "The name “Malaya” means “liberality” in the local language, making a mention of a “Free Country”.",
-    "automatic": true,
-    "htmlFile": "en/147-db4eda6262c65a6d4d94.html"
+    "description": "Travel to Port Malaya from Alberta and find local quests, shops, and the Bayani equipment exchange.",
+    "htmlFile": "en/147-0a8e2c22ee0ecc1526fc.html"
   },
   {
     "id": 147,
     "locale": "es",
     "sourceRevision": 42655,
     "title": "Puerto Malaya",
-    "description": "La ciudad inspirada en Filipinas, el nombre \"Malaya\" significa \"liberdade\" en la lengua local, haciendo una mención a un \"Puerto Libre\".",
-    "automatic": true,
-    "htmlFile": "es/147-768c8c8947379fc8e8b2.html"
+    "description": "Viaja a Puerto Malaya desde Alberta y encuentra las misiones, las tiendas y el intercambio de equipo Bayani.",
+    "htmlFile": "es/147-b86fefdc0d34114d7a30.html"
   },
   {
     "id": 148,
@@ -1203,7 +1201,7 @@
     "sourceRevision": 49187,
     "title": "Dimensional Gap",
     "description": "Learn how to reach the Dimensional Gap and the instances you can enter there.",
-    "htmlFile": "en/148-eae1266c8942644d7d3e.html"
+    "htmlFile": "en/148-4864d02901323e66e415.html"
   },
   {
     "id": 148,
@@ -1211,7 +1209,7 @@
     "sourceRevision": 49187,
     "title": "Grieta Dimensional",
     "description": "Descubre cómo entrar en la Grieta Dimensional y qué instancias puedes visitar desde allí.",
-    "htmlFile": "es/148-b8832699f953c632e954.html"
+    "htmlFile": "es/148-383a6af5bee410aebe1b.html"
   },
   {
     "id": 149,
@@ -17388,7 +17386,7 @@
     "title": "Rebuilding Morroc",
     "description": "Production missions cannot be performed simultaneously with delivery missions.",
     "automatic": true,
-    "htmlFile": "en/2307-afc20a023bdf04470d4e.html"
+    "htmlFile": "en/2307-fe6592c979c794af4825.html"
   },
   {
     "id": 2307,
@@ -17397,7 +17395,7 @@
     "title": "Reconstrucción de Morroc",
     "description": "Las misiones de producción no se pueden realizar simultáneamente con las misiones de entrega.",
     "automatic": true,
-    "htmlFile": "es/2307-1670c86623b9acbebe82.html"
+    "htmlFile": "es/2307-bd7327dc5a933637e05c.html"
   },
   {
     "id": 2308,
@@ -19005,19 +19003,17 @@
     "id": 6359,
     "locale": "en",
     "sourceRevision": 40627,
-    "title": "Sara's Memory",
+    "title": "Sarah's Memory",
     "description": "Travel to Payon’s past and witness the events that led the chief’s daughter to seek revenge.",
-    "automatic": true,
-    "htmlFile": "en/6359-78ac538e47c5133eb7b4.html"
+    "htmlFile": "en/6359-46f5621a384961494da3.html"
   },
   {
     "id": 6359,
     "locale": "es",
     "sourceRevision": 40627,
-    "title": "Memorias de Sarah",
+    "title": "Recuerdos de Sarah",
     "description": "Viaja al pasado de Payon y presencia los hechos que llevaron a la hija del jefe a buscar venganza.",
-    "automatic": true,
-    "htmlFile": "es/6359-dd77273443a6ae5a2b2b.html"
+    "htmlFile": "es/6359-8a67b8500bd80a71093a.html"
   },
   {
     "id": 6360,
@@ -24900,7 +24896,7 @@
     "title": "League of Explorers",
     "description": "A group of different dimensions are looking for experienced adventurers.",
     "automatic": true,
-    "htmlFile": "en/10055-deacc108bc440bbc1d42.html"
+    "htmlFile": "en/10055-ffad46ba2da9bcca962c.html"
   },
   {
     "id": 10055,
@@ -24909,7 +24905,7 @@
     "title": "Liga de los Exploradores",
     "description": "Un grupo de seres de otra dimensión están buscando aventureros experimentados.",
     "automatic": true,
-    "htmlFile": "es/10055-e68d4239e5e2f85214c9.html"
+    "htmlFile": "es/10055-e051a4e73f94e9f26a9e.html"
   },
   {
     "id": 10095,
@@ -25307,8 +25303,7 @@
     "sourceRevision": 49167,
     "title": "Arch Mage Job Change",
     "description": "Advance from Warlock to Arch Mage. You need base level 200 and job level 70 to take the job change quest.",
-    "automatic": true,
-    "htmlFile": "en/10281-fe17c64b8854f3788ba0.html"
+    "htmlFile": "en/10281-abf88d37e65ddae427f2.html"
   },
   {
     "id": 10281,
@@ -25316,8 +25311,7 @@
     "sourceRevision": 49167,
     "title": "Cambio de clase a Archimago",
     "description": "Completa el cambio de Brujo a Archimago. Para aceptar la misión necesitas nivel base 200 y nivel de clase 70.",
-    "automatic": true,
-    "htmlFile": "es/10281-3611977b87433ab11e9b.html"
+    "htmlFile": "es/10281-a3f180a912ea67f5e31a.html"
   },
   {
     "id": 10286,
@@ -25617,8 +25611,7 @@
     "sourceRevision": 47852,
     "title": "Diva",
     "description": "The Diva job follows Wanderer. Its skill tree includes Stage Etiquette and Mystic Symphony.",
-    "automatic": true,
-    "htmlFile": "en/10359-097bb4b783e186aa2453.html"
+    "htmlFile": "en/10359-7c77b26dd3271ac015b3.html"
   },
   {
     "id": 10359,
@@ -25626,8 +25619,7 @@
     "sourceRevision": 47852,
     "title": "Diva",
     "description": "Puedes pasar de Nómada a Diva. Entre sus habilidades están Presencia Escénica y Sinfonía Mística.",
-    "automatic": true,
-    "htmlFile": "es/10359-c1e1749c0cc755252e13.html"
+    "htmlFile": "es/10359-50517c522dbe8fcd5af8.html"
   },
   {
     "id": 10376,
@@ -28084,18 +28076,16 @@
     "locale": "en",
     "sourceRevision": 46306,
     "title": "Miner Rhapsody",
-    "description": "He makes a paul presentation. It gives you a chance to reduce a part of the RES of all the enemies around you. This music has a Special Participation.",
-    "automatic": true,
-    "htmlFile": "en/10549-8d00a1e0c21cdca45bb9.html"
+    "description": "Has a chance to lower nearby enemies’ Physical Resistance for 30 seconds. A partner within range strengthens the effect.",
+    "htmlFile": "en/10549-f0ebf5de8418913d6e2f.html"
   },
   {
     "id": 10549,
     "locale": "es",
     "sourceRevision": 46306,
     "title": "Rapsodia del Minero",
-    "description": "Hacen una presentación paulista. Se ofrece una oportunidad de reducir parte de TEN de todos los enemigos que te rodean. Esta música tiene una Participación Especial.",
-    "automatic": true,
-    "htmlFile": "es/10549-9891f5c9814ccec04e90.html"
+    "description": "Puede reducir la resistencia física de los enemigos cercanos durante 30 segundos. Otro intérprete cercano aumenta el efecto.",
+    "htmlFile": "es/10549-de1529b7f4cc8b931fbe.html"
   },
   {
     "id": 10550,

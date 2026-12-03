@@ -265,6 +265,8 @@ def update_skill_prerequisite(document, page, revision):
 # Coordinates from client Navi_Npc, keyed by the bROWiki page, revision and source marker.
 # 17898 is the ruler of Moscovia. 21585 is Rachel's Madogear Manager.
 REVIEWED_COORDINATES = {
+    # The Port Malaya ammunition dealer is Navi_Npc 19263.
+    (147, 42655): {("ma_in01", "67", "13"): ("ma_in01", "67", "21")},
     # Reckless Explorer / Exploradora Temeraria, client Navi_Npc 24858.
     (9285, 38629): {("cmd_fild07", "54", "277"): ("cmd_fild07", "58", "278")},
     # Royal Chef, Head Chef, Grilled Griffon, Dyu Rianne, Mark Ishar and Dishwasher.
