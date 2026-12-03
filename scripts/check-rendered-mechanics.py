@@ -9,7 +9,7 @@ from pathlib import Path
 from lxml import html
 
 from item_label import item_id, preceding_count
-from translate_articles import REVIEWED_COORDINATES
+from translate_articles import reviewed_coordinate
 
 ROOT = Path(__file__).resolve().parents[1]
 # Each expression belongs to one row or paragraph in the cited revision.
@@ -106,7 +106,7 @@ def check_coordinates(editions, originals, build):
             if len(parts) == 3 and re.fullmatch(r"[a-zA-Z0-9_@-]{1,32}", parts[0]) and all(
                     re.fullmatch(r"\d{1,4}", n) for n in parts[1:]):
                 point = tuple(parts)
-                location = REVIEWED_COORDINATES.get((page, source["sourceRevision"]), {}).get(point, point)
+                location = reviewed_coordinate(page, source["sourceRevision"], node, point)
                 expected[f"/navi {location[0]} {location[1]}/{location[2]}"] += 1
         for locale in ("en", "es"):
             edition = editions[page, locale]

@@ -153,3 +153,20 @@ header_row = 0
 source = ["30 segundos", "60 segundos", "90 segundos", "120 segundos", "150 segundos", "180 segundos", "180 segundos", "210 segundos", "240 segundos", "300 segundos"]
 en = ["30 s", "60 s", "90 s", "120 s", "150 s", "180 s", "210 s", "240 s", "270 s", "300 s"]
 es = ["30 s", "60 s", "90 s", "120 s", "150 s", "180 s", "210 s", "240 s", "270 s", "300 s"]
+
+# The source repeats the offensive category in the target field.
+[[10516]]
+revision = 52004
+skill = 5326
+infobox = "Alvo"
+source = "Ofensiva"
+en = "One enemy"
+es = "Un enemigo"
+
+[[10570]]
+revision = 46056
+skill = 5381
+infobox = "Alvo"
+source = "Usuário"
+en = "Your evolved elemental"
+es = "Tu elemental evolucionado"

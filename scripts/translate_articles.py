@@ -255,7 +255,27 @@ def update_skill_prerequisite(document, page, revision):
 REVIEWED_COORDINATES = {
     (2202, 43891): {("mosk_in", "131", "192"): ("mosk_in", "131", "92")},
     (132, 47468): {("rachel", "106", "13"): ("rachel", "106", "134")},
+    # 14208 is the Sapha who opens the Nightmare route.
+    (134, 42653): {("dic_dun01", "266", "113"): ("dic_dun01", "284", "102")},
+    (135, 32794): {
+        ("dic_fild01", "239", "198"): ("dic_fild01", "240", "198"),  # Jalapeno (14062)
+        ("dic_fild01", "232", "159"): ("dic_fild01", "228", "159"),  # Jahbong (14059)
+        ("dic_fild01", "246", "182", "Mancho"): ("dic_fild01", "251", "183"),  # 14063
+        ("dic_fild01", "246", "182", "Brare"): ("dic_fild01", "259", "172"),  # 14064
+    },
 }
+
+
+def reviewed_coordinate(page, revision, marker, point):
+    corrections = REVIEWED_COORDINATES.get((page, revision), {})
+    if not corrections:
+        return point
+    row = next(marker.iterancestors("tr"), None)
+    if row is not None and len(row):
+        label = normalize(row[0].text_content())
+        if location := corrections.get((*point, label)):
+            return location
+    return corrections.get(point, point)
 
 
 def prepare(source, *, mark_infoboxes=False, preserve_presentation=False):
@@ -265,11 +285,11 @@ def prepare(source, *, mark_infoboxes=False, preserve_presentation=False):
     excluded = " or ".join(chrome.format(name) for name in ("mw-editsection", "navbox", "toc"))
     for element in document.xpath(f".//*[{excluded}]"):
         element.drop_tree()
-    corrections = REVIEWED_COORDINATES.get((source.get("id"), source.get("sourceRevision")))
-    if corrections:
+    if (source.get("id"), source.get("sourceRevision")) in REVIEWED_COORDINATES:
         for marker in document.xpath('.//span[contains(concat(" ", normalize-space(@class), " "), " navi-copy ")]'):
             point = tuple((child.text or "").strip() for child in marker)
-            if location := corrections.get(point):
+            location = reviewed_coordinate(source["id"], source["sourceRevision"], marker, point)
+            if location != point:
                 for part, value in zip(marker, location, strict=True):
                     part.text = value
     localize_links(document, mark_infoboxes, preserve_presentation)

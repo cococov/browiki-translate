@@ -38,6 +38,28 @@
     }
   },
   {
+    "page": 134,
+    "revision": 42653,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:14208": "LATAM Navi_Npc places Dirty Vigilante / Sapha Curioso at dic_dun01 284/102. The source revision lists 266/113."
+    }
+  },
+  {
+    "page": 135,
+    "revision": 32794,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:14059": "LATAM Navi_Npc gives Jahbong 228/159, Jalapeno 240/198, Mancho 251/183 and Brare 259/172. Spanish navigation labels the latter three Mancho, Brare and Kareka respectively. The translations retain the names attested by the Portuguese source and show the Spanish navigation labels."
+    }
+  },
+  {
     "page": 153,
     "revision": 42587,
     "locales": [
@@ -60,6 +82,17 @@
     ],
     "notes": {
       "skill:35": "bROWiki oldid 46419 includes Leptospirose. The LATAM skill 35 tooltip in all three languages lists only Silence, Chaos and Blind. The editions distinguish the wiki claim from the client description."
+    }
+  },
+  {
+    "page": 425,
+    "revision": 46654,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:2301": "The Spanish skill tooltip calls the materials Pincel de maquillaje and Pinturas faciales. The criteria and links follow the source, the English and Portuguese tooltips and item IDs 6122 and 6123."
     }
   },
   {
@@ -2840,6 +2873,17 @@
     }
   },
   {
+    "page": 10517,
+    "revision": 46158,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:5327": "The item database calls item 1000311 Hawk Whistle / Flauta de Águia. The skill tooltip calls it Hawk Pipe / Flauta de Águila. Its Spanish tooltip and both bROWiki examples indicate one third of the usual Worg Strike chance."
+    }
+  },
+  {
     "page": 10552,
     "revision": 46211,
     "locales": [
@@ -2870,6 +2914,28 @@
     ],
     "notes": {
       "skill:5373": "bROWiki oldid=52036 gives EM_TERRA_DRIVE (5369) in the skill header. LATAM SkillInfoList maps the exact Portuguese page title to EM_TERRA_DRIVE (5373). The localized header uses that identity."
+    }
+  },
+  {
+    "page": 10563,
+    "revision": 46052,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:2463": "The source revision lists no prerequisite. All three regional tooltips require Spirit Sympathy / Afinidad Espiritual / Empatia Elemental at level 1."
+    }
+  },
+  {
+    "page": 10570,
+    "revision": 46056,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:5381": "The English and Spanish tooltips specify the summoned evolved elemental as the target. bROWiki labels the target as Self."
     }
   },
   {

@@ -985,7 +985,6 @@
     "sourceRevision": 47468,
     "title": "Rachel",
     "description": "Reach the capital of Arunafeltz by airship from Izlude for 1,200 zeny. Find the sanctuary of Freyja, local services and routes to the ice caves.",
-    "automatic": true,
     "htmlFile": "en/132-c2246867a668cd1e977c.html"
   },
   {
@@ -994,7 +993,6 @@
     "sourceRevision": 47468,
     "title": "Rachel",
     "description": "Viaja en aeroplano desde Izlude hasta la capital de Arunafeltz por 1.200 zeny. Encuentra el santuario de Freyja, los servicios de la ciudad y la ruta a las cuevas de hielo.",
-    "automatic": true,
     "htmlFile": "es/132-ba3f03beca607cdb6135.html"
   },
   {
@@ -1003,7 +1001,6 @@
     "sourceRevision": 42641,
     "title": "Veins",
     "description": "Veins is a mining town south of Rachel. Find local shops, the Guillotine Cross guild and maps of all three floors of Thor Volcano.",
-    "automatic": true,
     "htmlFile": "en/133-10b586998fd13644a34f.html"
   },
   {
@@ -1012,7 +1009,6 @@
     "sourceRevision": 42641,
     "title": "Veins",
     "description": "Veins es una ciudad minera al sur de Rachel. Encuentra sus tiendas, el gremio de Cortadores de Cruces y los mapas de los tres pisos del volcán Thor.",
-    "automatic": true,
     "htmlFile": "es/133-0c5dbaab3379fe62c8a7.html"
   },
   {
@@ -1020,54 +1016,48 @@
     "locale": "en",
     "sourceRevision": 42653,
     "title": "Manuk",
-    "description": "In the east of New World, In the ice mountains, there are the giants Sapha, a proud race of wooden creatures used to living under the earth by extracting their minerals.",
-    "automatic": true,
-    "htmlFile": "en/134-9f3733cdd5790c87fdbd.html"
+    "description": "Explore Manuk, trade Manuk Coins for consumables and find the route through Kamidal Tunnel to Scaraba Hole.",
+    "htmlFile": "en/134-39cf50cc213331dd5f4d.html"
   },
   {
     "id": 134,
     "locale": "es",
     "sourceRevision": 42653,
     "title": "Manuk",
-    "description": "En el este del Nuevo Mundo, En el interior de las montañas glaciadas, se encuentran los gigantes Sapha, una orgullosa raza de criaturas de madera acostumbradas a vivir bajo la…",
-    "automatic": true,
-    "htmlFile": "es/134-49a6047712ad7b0c9783.html"
+    "description": "Explora Manuk, cambia Monedas Manuk por consumibles y encuentra la ruta al Agujero de Scaraba por el túnel de Kamidal.",
+    "htmlFile": "es/134-2d059ba7848932ecf77a.html"
   },
   {
     "id": 135,
     "locale": "en",
     "sourceRevision": 32794,
     "title": "El Dicastes",
-    "description": "In this icy city built with Manuk technology, several kinds of tree people suffer from a serious illness that many believe is a curse. They need ore mined in Manuk to keep them…",
-    "automatic": true,
-    "htmlFile": "en/135-2ad1c8d82e93e6aeae4f.html"
+    "description": "Visit the Sapha capital, trade Sapha Certifications and find the three equipment enchanters outside El Dicastes.",
+    "htmlFile": "en/135-8466ef706660b57f0f5a.html"
   },
   {
     "id": 135,
     "locale": "es",
     "sourceRevision": 32794,
     "title": "El Dicastes",
-    "description": "Esta ciudad helada se construyó con tecnología de los manuk. En ella viven varios tipos de hombres árbol que padecen una enfermedad grave. Muchos creen que se trata de una…",
-    "automatic": true,
-    "htmlFile": "es/135-c21ba0472dd244504453.html"
+    "description": "Visita la capital de los sapha, canjea Certificaciones Sapha y encuentra a los tres encantadores de equipo a las afueras de El Dicastes.",
+    "htmlFile": "es/135-746b91f20da9ce8c9846.html"
   },
   {
     "id": 136,
     "locale": "en",
     "sourceRevision": 32774,
     "title": "Splendide",
-    "description": "In the exotic and green fields in the west of the Camp of the expedition, the Splendid are a fairy race that lives in harmony with nature, especially the plants, with whom they…",
-    "automatic": true,
-    "htmlFile": "en/136-623a605b284825ae5bde.html"
+    "description": "Visit the Laphine base, trade Splendide Coins for consumables and find the entrance to Nidhoggur’s Nest.",
+    "htmlFile": "en/136-65a0113cc54211d53cce.html"
   },
   {
     "id": 136,
     "locale": "es",
     "sourceRevision": 32774,
     "title": "Splendide",
-    "description": "En los campos exóticos y verdes al oeste de la Campamento de la expedición, se encuentran los Splendidos, una raza de fadas que vive en armonía con la naturaleza, especialmente…",
-    "automatic": true,
-    "htmlFile": "es/136-eafc5427061bcd71a2b5.html"
+    "description": "Visita la base de los laphines, cambia Monedas espléndidas por consumibles y encuentra la entrada al Nido de Nidhogg.",
+    "htmlFile": "es/136-e4e6e6411c0c24232665.html"
   },
   {
     "id": 138,
@@ -2070,18 +2060,16 @@
     "locale": "en",
     "sourceRevision": 46663,
     "title": "Encore",
-    "description": "Repeat the last presentation. Music, dance or duet will consume 50% less than the SP to be activated.",
-    "automatic": true,
-    "htmlFile": "en/203-5d18a44eb2056eeacf75.html"
+    "description": "Repeat your last performance. The song, dance or ensemble costs half its usual SP when you replay it.",
+    "htmlFile": "en/203-9378f091d6a71ca46551.html"
   },
   {
     "id": 203,
     "locale": "es",
     "sourceRevision": 46663,
     "title": "Una más",
-    "description": "Repita la última presentación. La música, el baile o el dueto consumirán un 50% menos de SP para ser activada.",
-    "automatic": true,
-    "htmlFile": "es/203-a555bca933d6b7d0eb22.html"
+    "description": "Repite tu última interpretación. La canción, el baile o el dueto cuesta la mitad de los SP que consumes normalmente al ejecutarlo.",
+    "htmlFile": "es/203-5f9652a32e11eb6f7fd8.html"
   },
   {
     "id": 204,
@@ -5448,18 +5436,16 @@
     "locale": "en",
     "sourceRevision": 46654,
     "title": "Chaos Panic",
-    "description": "Paint a symbol on the ground. Has a chance to inflict Confusion on enemies who step on it.",
-    "automatic": true,
-    "htmlFile": "en/425-6baaf0fa4dc0412f7309.html"
+    "description": "Paint a symbol on the ground. Players affected by Confusion move erratically, and affected monsters randomly switch targets.",
+    "htmlFile": "en/425-9002ce65a23b41220e7a.html"
   },
   {
     "id": 425,
     "locale": "es",
     "sourceRevision": 46654,
     "title": "Pánico Caótico",
-    "description": "Pinta un símbolo en el suelo. Puede causar Confusión a los enemigos que lo pisen.",
-    "automatic": true,
-    "htmlFile": "es/425-6544f62a8360e15159f2.html"
+    "description": "Pinta un símbolo en el suelo. Los jugadores afectados por Confusión se mueven de forma errática y los monstruos afectados cambian de objetivo al azar.",
+    "htmlFile": "es/425-d72382f5ae9e7a3a128d.html"
   },
   {
     "id": 426,
@@ -5483,7 +5469,6 @@
     "sourceRevision": 46472,
     "title": "Ice Wall",
     "description": "Summon a wall of ice that blocks movement. You can create multiple walls. The wall breaks when its duration expires or its HP reaches zero.",
-    "automatic": true,
     "htmlFile": "en/427-f29abcf6173ba4413324.html"
   },
   {
@@ -5492,7 +5477,6 @@
     "sourceRevision": 46472,
     "title": "Barrera de Hielo",
     "description": "Invoca una barrera de hielo que bloquea el paso. Puedes crear varias barreras. La barrera se rompe cuando termina su duración o sus HP llegan a cero.",
-    "automatic": true,
     "htmlFile": "es/427-93e8b37cec86c9813182.html"
   },
   {
@@ -6940,18 +6924,16 @@
     "locale": "en",
     "sourceRevision": 46569,
     "title": "Call Ventus",
-    "description": "Summons Vayu, the wind spirit. The spirit grants bonuses to its summoner. Keeping the spirit active costs SP every 10 seconds. When summoned, the spirit has the following stats:",
-    "automatic": true,
-    "htmlFile": "en/523-311bcffe875f44965304.html"
+    "description": "Summon Ventus, the spirit of wind. The spirit grants bonuses to its summoner. Keeping the spirit active costs SP every 10 seconds.",
+    "htmlFile": "en/523-f31128dc3873c69823df.html"
   },
   {
     "id": 523,
     "locale": "es",
     "sourceRevision": 46569,
     "title": "Invocar a Ventus",
-    "description": "Despierta a Vayu, el espíritu del viento. El espíritu otorga bonificaciones a quien lo invoca. Mantener activo al espíritu consume SP cada 10 segundos.",
-    "automatic": true,
-    "htmlFile": "es/523-93f97107304bc823bff3.html"
+    "description": "Invoca a Ventus, el espíritu del viento. El espíritu otorga bonificaciones a quien lo invoca. Mantener activo al espíritu consume SP cada 10 segundos.",
+    "htmlFile": "es/523-6b2582e9acf0f751ff64.html"
   },
   {
     "id": 524,
@@ -25777,7 +25759,7 @@
     "title": "Elementalista",
     "description": "Puedes pasar de Conjurador a Elementalista. Entre sus habilidades están Conflagración y Invocar Elemental: Ardor.",
     "automatic": true,
-    "htmlFile": "es/10353-14a5c771e57a0f32ed71.html"
+    "htmlFile": "es/10353-4eda48be52838995655a.html"
   },
   {
     "id": 10354,
@@ -27764,234 +27746,208 @@
     "locale": "en",
     "sourceRevision": 50903,
     "title": "Advanced Trap",
-    "description": "It improves the study of the traps. Increases damage, duration and regeneration AP The advanced traps.",
-    "automatic": true,
-    "htmlFile": "en/10513-54549e5376178448ef4c.html"
+    "description": "Learn to improve advanced traps. Increases the damage, duration and AP recovered when you set an advanced trap.",
+    "htmlFile": "en/10513-7dd7b04828f1e9818b38.html"
   },
   {
     "id": 10513,
     "locale": "es",
     "sourceRevision": 50903,
     "title": "Trampa Avanzada",
-    "description": "Mejora el estudio de las puertas. Aumenta el daño, la duración y la regeneración de AP de las pistas avanzadas.",
-    "automatic": true,
-    "htmlFile": "es/10513-ba16297b0333449e42b4.html"
+    "description": "Aprende a mejorar las trampas avanzadas. Aumenta el daño, la duración y los AP que recuperas al instalar una trampa avanzada.",
+    "htmlFile": "es/10513-47cadac3f88aca378309.html"
   },
   {
     "id": 10514,
     "locale": "en",
     "sourceRevision": 46161,
     "title": "Wind Sign",
-    "description": "Mark a target with the wind signal. At the distance of the target,There is a chance to regain 1 point of your AP.",
-    "automatic": true,
-    "htmlFile": "en/10514-c35c0187654fa76ba77a.html"
+    "description": "Mark one enemy with Wind Sign. Normal ranged attacks against the marked target can restore 1 AP.",
+    "htmlFile": "en/10514-6253eeb5f5d805e6685a.html"
   },
   {
     "id": 10514,
     "locale": "es",
     "sourceRevision": 46161,
     "title": "Marca del Viento",
-    "description": "Marca un objetivo con el signo del viento. Al realizar ataques básicos a distancia en el objetivo,Hay una oportunidad de regenerar 1 punto de su AP.",
-    "automatic": true,
-    "htmlFile": "es/10514-dfb81e5cd5fe74b935c1.html"
+    "description": "Marca a un enemigo con Marca del Viento. Al usar ataques básicos a distancia contra el objetivo marcado, puedes recuperar 1 AP.",
+    "htmlFile": "es/10514-a656fd40faee2c9d94a0.html"
   },
   {
     "id": 10515,
     "locale": "en",
     "sourceRevision": 46157,
     "title": "Nature's Friend",
-    "description": "Improve your training with the rabbit birds. When you do basic attacks, there will be a chance of autocasting. Hawk Rush. To each 3 points of CON, the chance increases by 1%.",
-    "automatic": true,
-    "htmlFile": "en/10515-f57e81876b8b192dc9f3.html"
+    "description": "Train your hawk to attack alongside you. Normal ranged attacks with a bow can trigger Hawk Rush. For every 3 points of CON, the base activation chance rises by 1 percentage point.",
+    "htmlFile": "en/10515-33552219337a65325621.html"
   },
   {
     "id": 10515,
     "locale": "es",
     "sourceRevision": 46157,
     "title": "Amigo de la Naturaleza",
-    "description": "Mejora su entrenamiento con aves de rapina. Al realizar ataques básicos, habrá una oportunidad de auto-conjurar Ofensiva Aérea.",
-    "automatic": true,
-    "htmlFile": "es/10515-c6328a4f541c4431d6c9.html"
+    "description": "Entrena a tu águila para que ataque a tu lado. Los ataques básicos a distancia con arco pueden activar Ofensiva Aérea.",
+    "htmlFile": "es/10515-76710ba7c0ed87a45d35.html"
   },
   {
     "id": 10516,
     "locale": "en",
     "sourceRevision": 52004,
     "title": "Hawk Rush",
-    "description": "The Bird of the Rape to Do 2 Attack on the target. Cause physical damage to distance with damages bonus by Nature's Friend. This skill can deal critical damage.Learn more",
-    "automatic": true,
-    "htmlFile": "en/10516-cd33328a93a0b250675d.html"
+    "description": "Command your hawk to hit one enemy twice. Requires a bow. Your level and CON affect damage, and ranged basic attacks can trigger the skill automatically.",
+    "htmlFile": "en/10516-26845268f4fb672fd7d1.html"
   },
   {
     "id": 10516,
     "locale": "es",
     "sourceRevision": 52004,
     "title": "Ofensiva Aérea",
-    "description": "Ordenar a la avia de rapa a realizar 2 ataques en el objetivo. Causa daño físico a distancia con bonos de daño por Amigo de la Naturaleza.",
-    "automatic": true,
-    "htmlFile": "es/10516-d0a8db659b7e3ba697ec.html"
+    "description": "Ordena a tu águila golpear dos veces a un enemigo. Requiere un arco. Tu nivel y CON influyen en el daño. Los ataques básicos a distancia pueden activarla.",
+    "htmlFile": "es/10516-4aae7f9dcdaf8f677490.html"
   },
   {
     "id": 10517,
     "locale": "en",
     "sourceRevision": 46158,
     "title": "Hawk Mastery",
-    "description": "Call a rape bird to fight next to him. To get rid of it, use the skill again. You can keep the Ave and the Worg at the same time.",
-    "automatic": true,
-    "htmlFile": "en/10517-b343d705d9b38e3130bc.html"
+    "description": "Summon a hawk to fight alongside you. Use the skill again to dismiss your hawk. You can have both a hawk and a warg at the same time.",
+    "htmlFile": "en/10517-7459da627738e9cd698d.html"
   },
   {
     "id": 10517,
     "locale": "es",
     "sourceRevision": 46158,
     "title": "Invocar Ave",
-    "description": "Invoca a un pájaro de rapina para luchar al lado de él. Para liberarla, use la habilidad de nuevo. Puedes mantener el Ave y el Worg al mismo tiempo.",
-    "automatic": true,
-    "htmlFile": "es/10517-1d2229c80f6d18e727c8.html"
+    "description": "Invoca un águila para que luche a tu lado. Vuelve a usar la habilidad para que el águila se retire. Puedes tener al águila y al worg contigo al mismo tiempo.",
+    "htmlFile": "es/10517-3c600d92155bd8dd32e6.html"
   },
   {
     "id": 10518,
     "locale": "en",
     "sourceRevision": 48028,
     "title": "Calamity Gale",
-    "description": "It shows the power of the wind through its body. As long as you are active, you will guarantee:",
-    "automatic": true,
-    "htmlFile": "en/10518-9b6a0ed3623b3ba3d748.html"
+    "description": "Activate No Limits at level 5 for 60 seconds. Crescive Bolt deals 20% more damage, Gale Storm can crit, and both deal 50% more damage to Brute and Fish monsters.",
+    "htmlFile": "en/10518-1f58ee80feac5f3d443d.html"
   },
   {
     "id": 10518,
     "locale": "es",
     "sourceRevision": 48028,
     "title": "Vendaval Catastrófico",
-    "description": "Manifiesta el poder del viento por su cuerpo. Siempre que esté activo, garantiza:",
-    "automatic": true,
-    "htmlFile": "es/10518-9df014417a842588727b.html"
+    "description": "Activa Sin Límites al nivel 5 durante 60 segundos. Rayo Creciente gana un 20 % de daño y Vendaval de Flechas puede dar críticos. Ambas infligen un 50 % más contra Bruto y Pez.",
+    "htmlFile": "es/10518-34a2a5b94b80cf49e860.html"
   },
   {
     "id": 10519,
     "locale": "en",
     "sourceRevision": 51631,
     "title": "Hawk Boomerang",
-    "description": "Order the rabbit bird to make a flight. Deals ranged physical damage of the element Neutral in one goal. In the opponents of races Animal and Fish, it causes 50% more damage.",
-    "automatic": true,
-    "htmlFile": "en/10519-b91f1f2c14c1733b417e.html"
+    "description": "Order your hawk to swoop down on one enemy. Deals ranged physical damage of the element Neutral to the target.",
+    "htmlFile": "en/10519-4cbc9799873b17c6de76.html"
   },
   {
     "id": 10519,
     "locale": "es",
     "sourceRevision": 51631,
     "title": "Aterrizaje",
-    "description": "Comanda a la avia de rapa para hacer un vuelo rasante. Inflige daño físico a distancia de elemento Neutral en un solo objetivo.",
-    "automatic": true,
-    "htmlFile": "es/10519-f34547b6fcb617c7ac20.html"
+    "description": "Ordena a tu águila que ataque en picada a un enemigo. Inflige daño físico a distancia de elemento Neutral al objetivo.",
+    "htmlFile": "es/10519-bcb4d7a1a54d3e8eb040.html"
   },
   {
     "id": 10520,
     "locale": "en",
     "sourceRevision": 52006,
     "title": "Gale Storm",
-    "description": "It creates a huge wind storm. Fires 5 arrows at the target, dealing ranged physical damage to nearby enemies. Hitting 3 or more enemies restores 10 AP. If Calamity Gale is active:",
-    "automatic": true,
-    "htmlFile": "en/10520-623ac528d442a6d71dfa.html"
+    "description": "Spend five arrows to hit an enemy and the targets around it. Hitting at least three enemies restores 10 AP once.",
+    "htmlFile": "en/10520-29d9c6b43544c8fbfb8b.html"
   },
   {
     "id": 10520,
     "locale": "es",
     "sourceRevision": 52006,
     "title": "Vendaval de Flechas",
-    "description": "Crea una enorme tormenta de viento. Dispara 5 flechas al objetivo e inflige daño físico a distancia a los enemigos cercanos. Si golpeas a 3 o más enemigos, recuperas 10 AP.",
-    "automatic": true,
-    "htmlFile": "es/10520-c3414c38638b745cdd95.html"
+    "description": "Consume cinco flechas para golpear a un enemigo y a los objetivos cercanos. Si golpeas al menos a tres enemigos, recuperas 10 AP una sola vez.",
+    "htmlFile": "es/10520-35945983bd358f00cb1b.html"
   },
   {
     "id": 10521,
     "locale": "en",
     "sourceRevision": 52002,
     "title": "Trap of Darkness",
-    "description": "Sets an advanced trap on the ground and recovers AP. Opponents near the trap will suffer physical damage body to body every 0.5 seconds.",
-    "automatic": true,
-    "htmlFile": "en/10521-ed38f3ac34049bf641e0.html"
+    "description": "Place a trap on one cell to recover AP. The trap deals melee physical damage to nearby enemies every 0.5 seconds.",
+    "htmlFile": "en/10521-3b2ae260cb7719e3b3cb.html"
   },
   {
     "id": 10521,
     "locale": "es",
     "sourceRevision": 52002,
     "title": "Trampa Sombría",
-    "description": "Instala una trampa avanzada en el suelo y recupera AP. Los oponentes cercanos a la trampa sufrirán daños físicos cuerpo a cuerpo cada 0,5 segundos.",
-    "automatic": true,
-    "htmlFile": "es/10521-9e989ba95d0d328a2f0a.html"
+    "description": "Coloca una trampa en una celda para recuperar AP. La trampa inflige daño físico cuerpo a cuerpo a los enemigos cercanos cada 0,5 segundos.",
+    "htmlFile": "es/10521-3ead84fa9110f86da975.html"
   },
   {
     "id": 10522,
     "locale": "en",
     "sourceRevision": 52000,
     "title": "Solid Trap",
-    "description": "Install a advanced trap on the ground and regenerate AP. Opponents near the trap will suffer physical damage body to body every 0.5 seconds.",
-    "automatic": true,
-    "htmlFile": "en/10522-6845533cde675ac20098.html"
+    "description": "Place a trap on one cell to recover AP. The trap deals melee physical damage to nearby enemies every 0.5 seconds.",
+    "htmlFile": "en/10522-5bfccbc8567d2048e502.html"
   },
   {
     "id": 10522,
     "locale": "es",
     "sourceRevision": 52000,
     "title": "Trampa Sólida",
-    "description": "Instalando una trampa avanzada en el suelo y regenera AP. Los oponentes cercanos a la trampa sufrirán daños físicos cuerpo a cuerpo cada 0,5 segundos.",
-    "automatic": true,
-    "htmlFile": "es/10522-ecc4e1cee73253957b7e.html"
+    "description": "Coloca una trampa en una celda para recuperar AP. La trampa inflige daño físico cuerpo a cuerpo a los enemigos cercanos cada 0,5 segundos.",
+    "htmlFile": "es/10522-8b92f9cb1057fc3e5865.html"
   },
   {
     "id": 10523,
     "locale": "en",
     "sourceRevision": 52003,
     "title": "Swift Trap",
-    "description": "Install a advanced trap on the ground and regenerate AP. Opponents near the trap will suffer physical damage body to body every 0.5 seconds.",
-    "automatic": true,
-    "htmlFile": "en/10523-e065a1c2c48cba9dcc37.html"
+    "description": "Place a trap on one cell to recover AP. The trap deals melee physical damage to nearby enemies every 0.5 seconds.",
+    "htmlFile": "en/10523-e3af3297efe189baadcb.html"
   },
   {
     "id": 10523,
     "locale": "es",
     "sourceRevision": 52003,
     "title": "Trampa Veloz",
-    "description": "Instalando una trampa avanzada en el suelo y regenera AP. Los oponentes cercanos a la trampa sufrirán daños físicos cuerpo a cuerpo cada 0,5 segundos.",
-    "automatic": true,
-    "htmlFile": "es/10523-abafce0f5694d479fa4a.html"
+    "description": "Coloca una trampa en una celda para recuperar AP. La trampa inflige daño físico cuerpo a cuerpo a los enemigos cercanos cada 0,5 segundos.",
+    "htmlFile": "es/10523-6a6535470cb55c93ae64.html"
   },
   {
     "id": 10524,
     "locale": "en",
     "sourceRevision": 52005,
     "title": "Crescive Bolt",
-    "description": "A flame that grows more powerful at each attack. Causes physical damage to a distance on one target. If it is reused in 10 seconds, the damage and the cost of SP They increase.",
-    "automatic": true,
-    "htmlFile": "en/10524-568f11890950a537dc50.html"
+    "description": "Fire an arrow that gains damage and costs more SP on consecutive casts. At three stacks, recover 3 AP per cast. Moving or waiting ten seconds resets the stacks.",
+    "htmlFile": "en/10524-6707cb298c3d43ed566a.html"
   },
   {
     "id": 10524,
     "locale": "es",
     "sourceRevision": 52005,
     "title": "Rayo Creciente",
-    "description": "Tira una flecha que crece más poderosa a cada ataque. Causa daño físico a distancia en un solo objetivo. Si se utiliza de nuevo en 10 segundos, el daño y el costo de SP aumentan .",
-    "automatic": true,
-    "htmlFile": "es/10524-928fe74bd66e5c19323b.html"
+    "description": "Dispara una flecha que gana daño y cuesta más SP con cada uso consecutivo. Con tres acumulaciones recuperas 3 AP por uso. Moverte o esperar diez segundos las elimina.",
+    "htmlFile": "es/10524-f95200e91b50c1b302ad.html"
   },
   {
     "id": 10525,
     "locale": "en",
     "sourceRevision": 52001,
     "title": "Flame Trap",
-    "description": "Sets an advanced trap on the ground and recovers AP. Opponents near the trap will suffer physical damage body to body every 0.5 seconds.",
-    "automatic": true,
-    "htmlFile": "en/10525-a74ec1ff00f5ee269e58.html"
+    "description": "Place a trap on one cell to recover AP. The trap deals melee physical damage to nearby enemies every 0.5 seconds.",
+    "htmlFile": "en/10525-1f4fda564d51eb6452ae.html"
   },
   {
     "id": 10525,
     "locale": "es",
     "sourceRevision": 52001,
     "title": "Trampa de Llamas",
-    "description": "Instala una trampa avanzada en el suelo y recupera AP. Los oponentes cercanos a la trampa sufrirán daños físicos cuerpo a cuerpo cada 0,5 segundos.",
-    "automatic": true,
-    "htmlFile": "es/10525-b2bca43cbc846f400cfd.html"
+    "description": "Coloca una trampa en una celda para recuperar AP. La trampa inflige daño físico cuerpo a cuerpo a los enemigos cercanos cada 0,5 segundos.",
+    "htmlFile": "es/10525-f9487abfb39776fc3883.html"
   },
   {
     "id": 10526,
@@ -28232,36 +28188,32 @@
     "locale": "en",
     "sourceRevision": 46170,
     "title": "Stage Etiquette",
-    "description": "Improve your position in presentations. By using Skills The regeneration of AP, the regaining +1 AP.",
-    "automatic": true,
-    "htmlFile": "en/10539-7c18f01972cdb8b32356.html"
+    "description": "Improve your stage technique. When you use skills that attack and restore AP, you recover 1 extra AP. Equipping a bow, whip or musical instrument increases P.ATK and S.MATK.",
+    "htmlFile": "en/10539-bf46a3d15abe029170af.html"
   },
   {
     "id": 10539,
     "locale": "es",
     "sourceRevision": 46170,
     "title": "Presencia Escénica",
-    "description": "Mejora su postura en presentaciones. Al usar Habilidades ofensivas de regeneración de AP, Regenerar + 1 de AP.",
-    "automatic": true,
-    "htmlFile": "es/10539-0f928b7bb23ab1fb9f7e.html"
+    "description": "Mejora tu técnica en el escenario. Cuando usas habilidades ofensivas que restauran AP, recuperas 1 punto adicional de AP.",
+    "htmlFile": "es/10539-65087a48b5d60a1e6f79.html"
   },
   {
     "id": 10540,
     "locale": "en",
     "sourceRevision": 46218,
     "title": "Retrospection",
-    "description": "Repeats your last performance for 30% less SP than its usual cost. Repeated presentation also regenerates 50% more AP.",
-    "automatic": true,
-    "htmlFile": "en/10540-4042d19f1e482135bbfb.html"
+    "description": "Repeats your last performance for 30% less SP than its usual cost. The repeated song also restores 50% more AP.",
+    "htmlFile": "en/10540-d5aa7eee28e2f605b7af.html"
   },
   {
     "id": 10540,
     "locale": "es",
     "sourceRevision": 46218,
     "title": "Retrospectiva",
-    "description": "Repite tu última actuación y consume un 30% menos de SP que de costumbre. La presentación repetida también regenera un 50% más de AP.",
-    "automatic": true,
-    "htmlFile": "es/10540-8da5614860f1b9d84d3f.html"
+    "description": "Repite tu última actuación y consume un 30% menos de SP que de costumbre. La canción repetida también recupera un 50 % más de AP.",
+    "htmlFile": "es/10540-dd4f70296363486c1d73.html"
   },
   {
     "id": 10541,
@@ -28518,54 +28470,48 @@
     "locale": "en",
     "sourceRevision": 46048,
     "title": "Spell Enchanting",
-    "description": "He inflicts a person. Increases the S.MATK temporarily.",
-    "automatic": true,
-    "htmlFile": "en/10555-22ed70cf7d8f10555175.html"
+    "description": "Buff yourself or one party member. Temporarily increases the target’s S.MATK for a limited time.",
+    "htmlFile": "en/10555-461306e3867ee26ac256.html"
   },
   {
     "id": 10555,
     "locale": "es",
     "sourceRevision": 46048,
     "title": "Encantamiento de Hechizos",
-    "description": "Enferme a una persona. Aumenta el S.ATQM temporalmente.",
-    "automatic": true,
-    "htmlFile": "es/10555-3b706966649eb25d3e2c.html"
+    "description": "Otorga una mejora a tu personaje o a un miembro de tu grupo. Aumenta de forma temporal el S.ATQM del objetivo.",
+    "htmlFile": "es/10555-50c820bacde9fb4ce441.html"
   },
   {
     "id": 10556,
     "locale": "en",
     "sourceRevision": 46050,
     "title": "AP Burn",
-    "description": "Try to consume the energy of an opponent. Give the opportunity to dren AP of a character.",
-    "automatic": true,
-    "htmlFile": "en/10556-54b3cd5ca7e4b673e339.html"
+    "description": "Target an enemy to drain their energy. Can drain AP from the target.",
+    "htmlFile": "en/10556-60cce8b961ed1ece43e0.html"
   },
   {
     "id": 10556,
     "locale": "es",
     "sourceRevision": 46050,
     "title": "Quema de AP",
-    "description": "Consume la energía de un adversario. Dale la oportunidad de drenar AP de un personaje.",
-    "automatic": true,
-    "htmlFile": "es/10556-079961dc3f60053bf3ba.html"
+    "description": "Selecciona a un enemigo para agotar su energía. Puede reducir los AP del objetivo.",
+    "htmlFile": "es/10556-d50fe5ada7cd838072b5.html"
   },
   {
     "id": 10557,
     "locale": "en",
     "sourceRevision": 46047,
     "title": "Increase AP",
-    "description": "Convert yours AP to regenerate the AP of someone. It works only with members of your party.",
-    "automatic": true,
-    "htmlFile": "en/10557-81ef34edfc7912cb40c3.html"
+    "description": "Spend 50 AP to restore AP to the target. You can target one member of your party.",
+    "htmlFile": "en/10557-3f14248db682d82a7005.html"
   },
   {
     "id": 10557,
     "locale": "es",
     "sourceRevision": 46047,
-    "title": "Canalizar EnergÍa",
-    "description": "Convertir su AP para regenerar el AP de alguien. Sólo con los miembros de su grupo.",
-    "automatic": true,
-    "htmlFile": "es/10557-aa649e4b2058d6cf7a4a.html"
+    "title": "Canalizar Energía",
+    "description": "Usa 50 AP para restaurar los AP del objetivo. Puedes seleccionar a un miembro de tu grupo.",
+    "htmlFile": "es/10557-977f9976f103b50d3a9d.html"
   },
   {
     "id": 10558,
@@ -28662,18 +28608,16 @@
     "locale": "en",
     "sourceRevision": 46052,
     "title": "Elemental Spirit Mastery",
-    "description": "They study and understand the elements of nature. It improves the attributes of the invoked elements.",
-    "automatic": true,
-    "htmlFile": "en/10563-b1541f6f81b6d9f31f83.html"
+    "description": "Study the forces of nature. Increases the stats of the evolved elementals you summon.",
+    "htmlFile": "en/10563-e5c95e798284d2776299.html"
   },
   {
     "id": 10563,
     "locale": "es",
     "sourceRevision": 46052,
     "title": "Maestría Elemental",
-    "description": "Estudiar y entender los elementos de la naturaleza. Mejora los atributos de los Elementales invocados.",
-    "automatic": true,
-    "htmlFile": "es/10563-8fd9115b9a41386655f3.html"
+    "description": "Estudia las fuerzas de la naturaleza. Aumenta los atributos de los elementales evolucionados que invocas.",
+    "htmlFile": "es/10563-7b52e6d0417053f1ebf4.html"
   },
   {
     "id": 10564,
@@ -28788,18 +28732,16 @@
     "locale": "en",
     "sourceRevision": 46056,
     "title": "Elemental Veil",
-    "description": "It creates a transparent magic mantle. Make your Elemental translucent, avoiding it from being attacked by monsters.",
-    "automatic": true,
-    "htmlFile": "en/10570-af1a7e12c58ff34aa464.html"
+    "description": "Shroud your evolved elemental in a transparent veil. Monsters cannot target the veiled elemental directly while the veil is active.",
+    "htmlFile": "en/10570-d242eebb824f2ff7300d.html"
   },
   {
     "id": 10570,
     "locale": "es",
     "sourceRevision": 46056,
     "title": "Velo Elemental",
-    "description": "Crea un manto mágico transparente. Deja su Elemental translucido, evitando que sea atacado por monstruos.",
-    "automatic": true,
-    "htmlFile": "es/10570-e8c385520b32ff882028.html"
+    "description": "Cubre a tu elemental evolucionado con un velo transparente. Los monstruos no pueden atacar directamente al elemental bajo el velo mientras el velo esté activo.",
+    "htmlFile": "es/10570-163196d8fed67945f64b.html"
   },
   {
     "id": 10760,

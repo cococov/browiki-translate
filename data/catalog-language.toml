@@ -3031,3 +3031,43 @@ description = ["Reach the capital of Arunafeltz by airship from Izlude for 1,200
 revision = 42641
 source = "Veins"
 description = ["Veins is a mining town south of Rachel. Find local shops, the Guillotine Cross guild and maps of all three floors of Thor Volcano.", "Veins es una ciudad minera al sur de Rachel. Encuentra sus tiendas, el gremio de Cortadores de Cruces y los mapas de los tres pisos del volcán Thor."]
+
+["134"]
+revision = 42653
+source = "Manuka"
+description = ["Explore Manuk, trade Manuk Coins for consumables and find the route through Kamidal Tunnel to Scaraba Hole.", "Explora Manuk, cambia Monedas Manuk por consumibles y encuentra la ruta al Agujero de Scaraba por el túnel de Kamidal."]
+
+["135"]
+revision = 32794
+source = "El Dicastes"
+description = ["Visit the Sapha capital, trade Sapha Certifications and find the three equipment enchanters outside El Dicastes.", "Visita la capital de los sapha, canjea Certificaciones Sapha y encuentra a los tres encantadores de equipo a las afueras de El Dicastes."]
+
+["136"]
+revision = 32774
+source = "Esplendor"
+description = ["Visit the Laphine base, trade Splendide Coins for consumables and find the entrance to Nidhoggur’s Nest.", "Visita la base de los laphines, cambia Monedas espléndidas por consumibles y encuentra la entrada al Nido de Nidhogg."]
+
+["10516"]
+revision = 52004
+source = "Mergulho Aéreo"
+description = ["Command your hawk to hit one enemy twice. Requires a bow. Your level and CON affect damage, and ranged basic attacks can trigger the skill automatically.", "Ordena a tu águila golpear dos veces a un enemigo. Requiere un arco. Tu nivel y CON influyen en el daño. Los ataques básicos a distancia pueden activarla."]
+
+["10518"]
+revision = 48028
+source = "Ventos Sinistros"
+description = ["Activate No Limits at level 5 for 60 seconds. Crescive Bolt deals 20% more damage, Gale Storm can crit, and both deal 50% more damage to Brute and Fish monsters.", "Activa Sin Límites al nivel 5 durante 60 segundos. Rayo Creciente gana un 20 % de daño y Vendaval de Flechas puede dar críticos. Ambas infligen un 50 % más contra Bruto y Pez."]
+
+["10520"]
+revision = 52006
+source = "Vendaval de Flechas"
+description = ["Spend five arrows to hit an enemy and the targets around it. Hitting at least three enemies restores 10 AP once.", "Consume cinco flechas para golpear a un enemigo y a los objetivos cercanos. Si golpeas al menos a tres enemigos, recuperas 10 AP una sola vez."]
+
+["10524"]
+revision = 52005
+source = "Tiro Crescente"
+description = ["Fire an arrow that gains damage and costs more SP on consecutive casts. At three stacks, recover 3 AP per cast. Moving or waiting ten seconds resets the stacks.", "Dispara una flecha que gana daño y cuesta más SP con cada uso consecutivo. Con tres acumulaciones recuperas 3 AP por uso. Moverte o esperar diez segundos las elimina."]
+
+["10557"]
+revision = 46047
+source = "Canalizar Energia"
+title = ["Increase AP", "Canalizar Energía"]
