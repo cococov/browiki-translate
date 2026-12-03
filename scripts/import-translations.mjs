@@ -71,15 +71,20 @@ for (const article of imported) {
     ...(automatic === true && { automatic: true }),
     ...(sourceImportedAt && { sourceImportedAt }),
   };
+  let edition;
   if (isHtml) {
     const content = html.trim() + "\n";
     const digest = createHash("sha256").update(content).digest("hex").slice(0, 20);
     const htmlFile = `${locale}/${id}-${digest}.html`;
     pendingBodies.set(htmlFile, content);
-    translations.set(key, { ...common, htmlFile });
+    edition = { ...common, htmlFile };
   } else {
-    translations.set(key, { ...common, markdown: markdown.trim() });
+    edition = { ...common, markdown: markdown.trim() };
   }
+  const unchanged = previous && Boolean(previous.automatic) === Boolean(edition.automatic)
+    && ["sourceRevision", "title", "description", "htmlFile", "markdown"].every(field => previous[field] === edition[field]);
+  const localModifiedAt = unchanged ? previous.localModifiedAt : importedAt;
+  translations.set(key, { ...(localModifiedAt && { localModifiedAt }), ...edition });
   written++;
 }
 

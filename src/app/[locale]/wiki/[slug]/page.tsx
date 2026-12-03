@@ -8,8 +8,8 @@ import { ArticleNavigation } from "@/components/article-navigation";
 import { WikiHeading } from "@/components/wiki-heading";
 import { getPresentation } from "@/lib/article-presentation";
 import { SourceLink, WikiShell } from "@/components/wiki-shell";
-import { articleLanguages, articlePath, articleSegment, editionKind, entries, entryPath, getEntry, getEntryBySegment, getPublishedArticles, getReference, getTitle, getTranslation, historyUrl, home, license, previousArticleSegments, revisionUrl } from "@/lib/catalog";
-import { copy, isLocale, readingLocales } from "@/lib/locales";
+import { articleLanguages, articlePath, articleSegment, editionKind, entries, entryPath, getEntry, getEntryBySegment, getLocalModification, getPublishedArticles, getReference, getTitle, getTranslation, historyUrl, home, license, previousArticleSegments, revisionUrl } from "@/lib/catalog";
+import { copy, isLocale, languages, readingLocales } from "@/lib/locales";
 import { getInfoboxes, getNewerRevision, getRevisionDate, revisionsCheckedAt } from "@/lib/article-revisions";
 import historicalSections from "../../../../../data/previous-section-paths.json";
 import { headingSlug } from "@/lib/heading-slug";
@@ -69,11 +69,17 @@ export default async function WikiArticle(props: Props) {
   const title = getTitle(entry, locale);
   const titleSlug = headingSlug(title);
   const titleId = !titleSlug || ["wiki-start", "wiki-details", "wiki-overview"].includes(titleSlug) ? "wiki-title" : titleSlug;
+  const dateFormat = new Intl.DateTimeFormat(languages[locale].tag, { dateStyle: "long", timeZone: "UTC" });
+  const localModified = getLocalModification(entry.id, locale);
+  const localDate = localModified && <span>{text.articleModified}{" "}
+    <time dateTime={localModified}>{dateFormat.format(new Date(localModified))}</time>
+  </span>;
   if (locale === "pt") return <WikiShell entry={entry} locale={locale}>
     <div className="article-heading simple">
       <WikiHeading as="h1" id={titleId} title={title} locale={locale} />
       <SourceLink entry={entry} locale={locale} />
     </div>
+    {localDate && <aside className="source-note">{localDate}</aside>}
   </WikiShell>;
 
   const previousHeadings = sectionAliases[`${entry.id}:${locale}`];
@@ -84,7 +90,6 @@ export default async function WikiArticle(props: Props) {
   const presentation = translation && getPresentation(translation.sourceRevision);
   const modified = translation && getRevisionDate(translation.sourceRevision);
   const newer = modified && getNewerRevision(entry.id, modified);
-  const dateFormat = new Intl.DateTimeFormat(locale, { dateStyle: "long", timeZone: "UTC" });
   const content = htmlFile
     ? await readFile(`${process.cwd()}/data/article-bodies/${htmlFile}`, "utf8")
     : guide?.markdown;
@@ -121,6 +126,7 @@ export default async function WikiArticle(props: Props) {
         <span>{text.credit} <a href={historyUrl(entry)} hrefLang="pt-BR">bROWiki · {reading.contributors}</a>. {text.role}</span>
         <a href={license} rel="license">CC BY 3.0</a>
         {translation && <a href={revisionUrl(translation.sourceRevision)} hrefLang="pt-BR">{reading.revision}</a>}
+        {localDate}
         {modified && <span>{reading.sourceChecked}{" "}
           <time dateTime={revisionsCheckedAt}>{dateFormat.format(new Date(revisionsCheckedAt))}</time>
         </span>}
