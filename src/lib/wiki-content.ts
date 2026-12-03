@@ -64,6 +64,7 @@ type Options = {
   overview: string;
   mount: string;
   titleId?: string;
+  previousHeadings?: Record<string, string[]>;
   alphabetical?: boolean;
   presentation?: Presentation;
 };
@@ -396,16 +397,18 @@ function isAttackSpeedTable(table: Element): boolean {
 function localizeItem(anchor: Element, locale: ReadingLocale, attackSpeed: boolean) {
   const item = linkedItemId(anchor.properties.href);
   if (!item) return;
-  const name = (attackSpeed ? equipmentTypes[item] : names[item])?.[locale];
+  const terms = attackSpeed ? equipmentTypes[item] : names[item];
+  const name = terms?.[locale];
   if (!name) return;
   const label = textNodes(anchor).filter(fragment => fragment.value.trim());
-  if (label.length !== 1 || !/\p{L}/u.test(label[0].value)) return;
+  if (label.length !== 1) return;
   const original = label[0].value;
-  if (isExampleItemLink(item, original)) return;
-  const slot = original.trimEnd().match(/\s*\[[0-4]\]$/)?.[0];
-  const leading = original.slice(0, original.length - original.trimStart().length);
-  const trailing = original.slice(original.trimEnd().length);
-  label[0].value = leading + name + (slot ?? "") + trailing;
+  const bare = original.trim();
+  if (!/\p{L}/u.test(bare) || isExampleItemLink(item, bare)) return;
+  // A database link can label a price, a group or a modified item. Only the
+  // source-aware importer can reconstruct those contexts from the Portuguese.
+  if (!attackSpeed && !Object.values(terms).some(term => term?.toLowerCase() === bare.toLowerCase())) return;
+  label[0].value = original.replace(bare, () => name);
 }
 
 function sectionList(sections: Section[]): Element {
@@ -560,10 +563,12 @@ export function layoutWikiContent(options: Options) {
       }
     }
     collectIds(tree);
+    for (const alias of Object.values(options.previousHeadings ?? {}).flat()) ids.add(alias);
     for (const { node, id, label } of headings) {
+      const previous = options.previousHeadings?.[id] ?? [];
       const base = headingSlug(label) || "wiki-section";
       let fragment = base;
-      for (let suffix = 2; (fragment !== id && ids.has(fragment)) || ids.has(`user-content-${fragment}`); suffix++) {
+      for (let suffix = 2; (fragment !== id && ids.has(fragment) && !previous.includes(fragment)) || ids.has(`user-content-${fragment}`); suffix++) {
         fragment = `${base}-${suffix}`;
       }
       if (fragment !== id) {
@@ -571,6 +576,9 @@ export function layoutWikiContent(options: Options) {
         else node.properties.id = fragment;
       }
       ids.add(fragment);
+      for (const alias of previous) {
+        if (alias !== fragment && alias !== id) node.children.push(element("span", { id: alias }));
+      }
       node.properties.dataHeading = fragment;
       node.children.push(element("button", { dataHeadingLink: fragment, dataHeadingTitle: label }));
     }

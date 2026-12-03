@@ -5,7 +5,7 @@ import { notFound, redirect } from "next/navigation";
 import { CatalogSearch } from "@/components/catalog-search";
 import { WikiHeading } from "@/components/wiki-heading";
 import { WikiShell } from "@/components/wiki-shell";
-import { entryPath, getReference, getTranslation, searchCatalog } from "@/lib/catalog";
+import { editionKind, entryPath, getReference, getTranslation, searchCatalog } from "@/lib/catalog";
 import { headingSlug } from "@/lib/heading-slug";
 import { copy, isLocale, type ReadingLocale } from "@/lib/locales";
 
@@ -58,12 +58,12 @@ export default async function WikiIndex({ params, searchParams }: Props) {
         <p>{text.count(startLabel, numbers.format(total))}</p>
       </div>
       {results.length ? <ul className="index-list">
-        {results.map(({ entry, title, linkEntry }) => {
+        {results.map(({ entry, title, linkEntry, fragment, section }) => {
           const translation = getTranslation(entry.id, locale);
-          const edition = translation ? text.translation : getReference(entry.id, locale) ? text.summary : text.sourceOnly;
-          return <li key={entry.id}><Link href={entryPath(locale, linkEntry)} prefetch={false}>
-            <span lang={title === entry.title && edition === text.sourceOnly ? "pt-BR" : undefined}>{title}</span>
-            <small>{edition}</small>
+          const kind = editionKind(translation, Boolean(getReference(entry.id, locale)));
+          return <li key={`${entry.id}/${fragment ?? ""}`}><Link href={entryPath(locale, linkEntry, fragment)} prefetch={false}>
+            <span lang={title === entry.title && kind === "sourceOnly" ? "pt-BR" : undefined}>{title}{section && ` › ${section}`}</span>
+            <small>{text[kind]}</small>
             <ArrowRight size={15} aria-hidden="true" />
           </Link></li>;
         })}

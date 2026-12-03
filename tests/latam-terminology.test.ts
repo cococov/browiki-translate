@@ -43,7 +43,7 @@ test("Episodes uses Gravity and links the localized socket update to Slot", () =
   const spanish = body(61, "es");
   assert.match(english, /<i>Gravity<\/i>, episodes released/u);
   assert.match(spanish, /<i>Gravity<\/i>, los episodios/u);
-  assert.match(spanish, /<a href="\/wiki\/72">items<\/a>/u);
+  assert.match(spanish, /<a href="\/wiki\/72">objetos<\/a>/u);
   assert.match(spanish, />Bazar<\/a> de Payon/u);
   assert.ok(english.includes('Renovation of <a href="/wiki/2619">Socket</a> Enchant'));
   assert.ok(spanish.includes('Renovación del sistema para agregar <a href="/wiki/2619">slots</a>'));
@@ -140,13 +140,14 @@ test("meteor skill pages keep local names, the original IDs and the correct mete
 test("random options use distinct local defense labels and exact source values", () => {
   for (const [locale, equipment, magic] of [
     ["en", "Shadow equipment", "MDEF"],
-    ["es", "Equipo shadow", "DEFM"],
+    ["es", "Equipo sombrío", "DEFM"],
   ] as const) {
     const article = body(6987, locale);
     assert.ok(article.includes(equipment));
     assert.ok(article.includes("DEF +10~25."));
     assert.ok(article.includes(`>${magic} +1~3.</td>`));
-    assert.ok(article.includes("<code>Clava Rubi [2] [1 BA]</code>"));
+    const mace = locale === "en" ? "Crimson Mace [2] [1 RO]" : "Maza Rubí [2] [1 BA]";
+    assert.ok(article.includes(`<code>${mace}</code>`));
     assert.doesNotMatch(article, /The DeF|The Dark Equipment/);
   }
   assert.match(body(66, "es"), /DEFM de atributos/);

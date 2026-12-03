@@ -23,12 +23,13 @@ function fragmentLink(fragment: string, html: boolean) {
   return `#user-content-${fragment.slice(1)}`;
 }
 
-export function ArticleBody({ content, locale, infoboxes = [], presentation, titleId, html = false, alphabetical = false }: {
+export function ArticleBody({ content, locale, infoboxes = [], presentation, titleId, previousHeadings, html = false, alphabetical = false }: {
   content: string;
   locale: ReadingLocale;
   infoboxes?: readonly number[];
   presentation?: Presentation;
   titleId: string;
+  previousHeadings?: Record<string, string[]>;
   html?: boolean;
   alphabetical?: boolean;
 }) {
@@ -36,7 +37,7 @@ export function ArticleBody({ content, locale, infoboxes = [], presentation, tit
 
   return <><ArticleAnchors /><Markdown remarkPlugins={[remarkGfm]} rehypePlugins={[
     ...(html ? [rehypeRaw, sanitizeArticle] : []),
-    [layoutWikiContent, { locale, infoboxes, index, start, details, overview, mount, presentation, alphabetical, titleId }],
+    [layoutWikiContent, { locale, infoboxes, index, start, details, overview, mount, presentation, alphabetical, titleId, previousHeadings }],
   ]} skipHtml={!html}
     urlTransform={(url, key) => {
       if (key === "src") return articleImageSource(url);

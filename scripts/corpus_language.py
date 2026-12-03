@@ -1,0 +1,139 @@
+"""Source-aligned terminology for monster classifications, skill measurements and formulas."""
+
+import re
+from urllib.parse import unquote, urlsplit
+
+from translate_articles import CATALOG, LANGUAGES, normalize, preserve_space
+
+
+# Gravity LATAM, Game Guide 1-33, sections 2–4 in /en, /es and /pt.
+MONSTER_TERMS = {
+    "Tamanho": {
+        "Pequeno": ("Small", "Pequeño"), "Médio": ("Medium", "Mediano"), "Grande": ("Large", "Grande"),
+    },
+    "Propriedade": {
+        "Neutro": ("Neutral", "Neutral"), "Fogo": ("Fire", "Fuego"), "Água": ("Water", "Agua"),
+        "Terra": ("Earth", "Tierra"), "Vento": ("Wind", "Viento"), "Sombrio": ("Dark", "Oscuro"),
+        "Sagrado": ("Holy", "Sagrado"), "Veneno": ("Poison", "Veneno"),
+        "Fantasma": ("Ghost", "Fantasma"), "Maldito": ("Undead", "Muerto viviente"),
+    },
+    "Raças": {
+        "Amorfo": ("Formless", "Amorfo"), "Anjo": ("Angel", "Ángel"), "Bruto": ("Animal", "Animal"),
+        "Demônio": ("Demon", "Demonio"), "Dragão": ("Dragon", "Dragón"), "Humanoide": ("Demi-Human", "Humano"),
+        "Inseto": ("Insect", "Insecto"), "Morto-Vivo": ("Undead", "Muerto viviente"),
+        "Peixe": ("Fish", "Pez"), "Planta": ("Plant", "Planta"),
+    },
+}
+SECTIONS = {f"/wiki/{page['id']}": page["fragment"] for page in CATALOG["pages"]
+            if page.get("target") == 77 and page.get("fragment") in MONSTER_TERMS}
+SECTIONS.update({"/wiki/77#" + name: name for name in MONSTER_TERMS})
+SECTION_LABELS = {section: {pt.casefold(): pair for pt, pair in labels.items()}
+                  for section, labels in MONSTER_TERMS.items()}
+LABELS = {pt: pair for labels in SECTION_LABELS.values() for pt, pair in labels.items()}
+
+# Match the *whole* expression. Unknown words (including commands, scripts and
+# named equipment) keep their existing translation.
+OPERANDS = {
+    "Nv. da habilidade": ("Skill Level", "nivel de habilidad"),
+    "Nv. da hab.": ("Skill Level", "nivel de habilidad"),
+    "Nv. de base": ("Base Level", "nivel base"), "Nv. base": ("Base Level", "nivel base"),
+    "Nv. de classe": ("Job Level", "nivel de clase"),
+    "HP máx.": ("max HP", "HP máx."), "SP máx.": ("max SP", "SP máx."),
+    "segundos": ("seconds", "segundos"), "minutos": ("minutes", "minutos"),
+    "células": ("cells", "celdas"),
+}
+WORDS = re.compile("|".join(re.escape(k) for k in sorted(OPERANDS, key=len, reverse=True)), re.I)
+OPERANDS_FOLDED = {key.casefold(): value for key, value in OPERANDS.items()}
+ARITHMETIC = re.compile(r"[\d.,+%×÷*/~−–(){}\[\]\s=-]+")
+AREA = re.compile(r"(\d+(?:x\d+)?)(?: a (\d+(?:x\d+)?))? células?", re.I)
+PERCENT = re.compile(r"([+−-]?(?:\d{1,3}(?:\.\d{3})+|\d+)(?:,\d+)?)(\s*%)")
+DURATION = re.compile(r"(\d+(?:,\d+)?) segundos?")
+LEVEL_RANGE = re.compile(r"\[Nv\.\s*(\d+)\s*~\s*(\d+)\]")
+BLOCK_TAGS = {"td", "th", "li", "span", "p", "b", "i", "code", "small", "font", "em", "strong"}
+
+
+def cast_time_component(context, value, locale):
+    # The two operands in a skill's casting row share a unit after their spans.
+    if not ("," in value or "Nv." in value):
+        return None
+    cell = context if context.tag == "td" else next(context.iterancestors("td"), None)
+    if cell is None:
+        return None
+    header = cell.getprevious()
+    if header is None or not header.xpath(".//a[@href='/wiki/1811']"):
+        return None
+    if normalize(header.text_content()) != "Conjuração":
+        return None
+    # In these rows a bare Nv. is the skill level. Other numeric fields and
+    # named entities retain their ordinary formatting.
+    scrubbed = value.replace("Nv.", "")
+    if not ARITHMETIC.fullmatch(scrubbed):
+        return None
+    if locale == "en":
+        return value.replace("Nv.", "Skill Level").replace(",", ".")
+    return value.replace("Nv.", "nivel de habilidad")
+
+
+def structured_term(page, node, field, source, locale):
+    if field == "alt":
+        return None
+    context = node.getparent() if field == "tail" else node
+    if context is None or context.tag not in BLOCK_TAGS | {"a"}:
+        return None
+    if any(part.tag in {"pre", "kbd", "samp"} for part in (context, *context.iterancestors())):
+        return None
+    value = normalize(source)
+    order = LANGUAGES.index(locale)
+    anchor = context if context.tag == "a" else next(context.iterancestors("a"), None)
+    if anchor is not None:
+        url = urlsplit(anchor.get("href", ""))
+        # The database link can label a map by its literal code or by a place name.
+        # Only the former must reproduce the identifier verbatim.
+        if (url.hostname in {"www.divine-pride.net", "divine-pride.net"}
+                and url.path.rstrip("/") == "/database/map/" + value
+                and re.fullmatch(r"[a-z0-9_@]+", value)):
+            return source
+        section = SECTIONS.get(unquote(anchor.get("href", "")))
+        pair = SECTION_LABELS.get(section, {}).get(value.casefold())
+        if pair:
+            label = pair[order]
+            return preserve_space(source, label.lower() if value.islower() else label)
+        return None
+    if page == 77 and value.casefold() in LABELS and (context.tag in {"th", "td"} or next(context.iterancestors("td", "th"), None) is not None):
+        return preserve_space(source, LABELS[value.casefold()][order])
+    if label := cast_time_component(context, value, locale):
+        return preserve_space(source, label)
+    if (locale == "en" and context.tag == "td" and not len(context)
+            and re.fullmatch(r"[+−-]?\d{1,3}(?:\.\d{3})+", value)):
+        return preserve_space(source, value.replace(".", ","))
+    if match := PERCENT.fullmatch(value):
+        number = match[1]
+        if locale == "en":
+            number = number.translate(str.maketrans(".,", ",."))
+        return preserve_space(source, number + match[2])
+    if match := AREA.fullmatch(value):
+        size = match[1]
+        if match[2]:
+            size += (" to " if locale == "en" else " a ") + match[2]
+        if locale == "en":
+            unit = "cell" if size == "1" else "cells"
+        else:
+            unit = "celda" if size == "1" else "celdas"
+        return preserve_space(source, f"{size} {unit}")
+    if match := DURATION.fullmatch(value):
+        n = match[1]
+        one = re.fullmatch(r"1(?:,0+)?", n)
+        if locale == "en":
+            label = n.replace(",", ".") + (" second" if one else " seconds")
+        else:
+            label = n + (" segundo" if one else " segundos")
+        return preserve_space(source, label)
+    if match := LEVEL_RANGE.fullmatch(value):
+        prefix = "Lv." if locale == "en" else "Nv."
+        return preserve_space(source, f"[{prefix} {match[1]} ~ {match[2]}]")
+    if "nv." in value.casefold() and re.search(r"[+×÷*/−-]", value) and ARITHMETIC.fullmatch(WORDS.sub("", value)):
+        label = WORDS.sub(lambda found: OPERANDS_FOLDED[found[0].casefold()][order], value)
+        if locale == "en":
+            label = re.sub(r"\d+(?:[.,]\d+)*", lambda n: n[0].translate(str.maketrans(".,", ",.")), label)
+        return preserve_space(source, label)
+    return None

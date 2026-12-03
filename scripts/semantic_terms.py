@@ -9,9 +9,9 @@ from translate_articles import normalize, preserve_space, TERMINOLOGY
 DATABASE_LINK = re.compile(r"/database/(item|monster|skill)/([1-9]\d*)(?:/|$)")
 SLOT = re.compile(r"\s*(\[[0-4]\])$")
 EXP_LINKS = {"/wiki/114", "/wiki/1831"}
-EXP_KIND = re.compile(r"^de (base(?: e (?:de )?classe)?|classe)(.*)$", re.I)
+EXP_KIND = re.compile(r"^(?:de )?(base(?: e (?:de )?classe)?|classe)\b(.*)$", re.I)
 NUMBER = r"\d+(?:\.\d{3})*"
-BONUS = re.compile(r"(FOR|AGI|VIT|INT|DES|SOR|POD|SAB|FEI|CRV|CON|STA)\s*([+−-]\d+%?\.?)")
+BONUS = re.compile(r"(FOR|AGI|VIT|INT|DES|SOR|POD|SAB|FEI|CRV|CON|STA|CRI|CRIT|C\.Mais|T\.CRIT)\s*([+−-]\d+(?:~\d+)?%?\.?)")
 
 
 def key(label):

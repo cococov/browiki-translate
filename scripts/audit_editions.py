@@ -1,0 +1,223 @@
+"""Compare every published edition to its Portuguese revision and record actual review coverage."""
+import argparse
+import csv
+import hashlib
+import io
+import json
+import re
+import subprocess
+from pathlib import Path
+
+from lxml import html
+
+from audit_translations import protected_attrs
+from item_label import item_id
+from translate_articles import ARTICLES, LANGUAGES, PROJECT, prepare
+
+LEDGER = PROJECT / "data/editorial-review.tsv"
+FIELDS = ("id", "locale", "source_revision", "edition_sha256", "source_fields",
+          "changed_text", "changed_tails", "changed_alt", "changed_links", "metadata_changes", "editorial_status", "decisions", "provisional_terms")
+LOOP = re.compile(r"\b([^\W\d_]{2,})\b(?:[\s,;:!?.-]+\1\b){5,}", re.I)
+PHRASE_LOOP = re.compile(r"\b((?:[^\W_]+[ \t,.!?¿¡:;-]+){2,9}?)\1{3,}", re.I)
+DATABASE = re.compile(r"^https?://(?:www\.)?divine-pride\.net/database/(item|monster|skill)/([1-9]\d*)(?:[/?#]|$)")
+INTERNAL = re.compile(r"^/wiki/([1-9]\d*)(?:#|$)")
+
+
+def read_json(path):
+    return json.loads(path.read_text())
+
+
+class Baseline:
+    """Read immutable published bodies from one Git revision using one process."""
+    def __init__(self, revision):
+        self.revision = subprocess.check_output(
+            ["git", "rev-parse", "--verify", revision + "^{commit}"], cwd=PROJECT, text=True).strip()
+        self.git = subprocess.Popen(["git", "cat-file", "--batch"], cwd=PROJECT, stdin=subprocess.PIPE, stdout=subprocess.PIPE)
+        self.editions = {(e["id"], e["locale"]): e for e in json.loads(self.blob("data/translations.json"))}
+
+    def blob(self, path):
+        self.git.stdin.write(f"{self.revision}:{path}\n".encode())
+        self.git.stdin.flush()
+        header = self.git.stdout.readline().split()
+        if len(header) != 3 or header[1] != b"blob":
+            raise ValueError(f"Missing file in baseline: {path}")
+        blob = self.git.stdout.read(int(header[2]))
+        if self.git.stdout.read(1) != b"\n":
+            raise ValueError(f"Incomplete Git object: {path}")
+        return blob
+
+    def close(self):
+        self.git.stdin.close()
+        self.git.wait()
+
+
+def edition_digest(edition, body):
+    values = [edition["id"], edition["locale"], edition["sourceRevision"], edition["title"], edition["description"], body]
+    return hashlib.sha256(json.dumps(values, ensure_ascii=False, separators=(",", ":")).encode()).hexdigest()
+
+
+def field_values(node):
+    return (node.text or "", node.tail or "", node.get("alt", ""))
+
+
+class ReviewEvidence:
+    def __init__(self):
+        catalog = read_json(PROJECT / "data/game-terms.json")
+        self.entities = catalog["entities"]
+        self.sources = catalog["provenance"]["sources"]
+        self.pages = {r["page"]: key for key, r in self.entities.items() if "page" in r}
+        self.uncertainties = read_json(PROJECT / "data/editorial-uncertainties.json")
+        signatures = PROJECT / "data/editorial-signoffs.json"
+        self.signoffs = read_json(signatures) if signatures.exists() else {}
+        self.decisions = {}
+        for decision in read_json(PROJECT / "data/semantic-review.json"):
+            for locale in decision["locales"]:
+                key = decision["page"], decision["revision"], locale
+                self.decisions.setdefault(key, []).append(decision)
+        self.pending = {}
+        for key, record in self.entities.items():
+            for locale in LANGUAGES:
+                entry = record.get("names", {}).get(locale)
+                status = self.sources.get(entry[1], {}).get("status") if entry else None
+                if not entry or locale in record.get("pending", []) or status in {"community", "provisional", "source"}:
+                    self.pending[key, locale] = True
+
+    def check_term(self, term, locale, pending):
+        if term and (term not in self.entities or (term, locale) in self.pending):
+            pending.add(term)
+
+    def linked(self, href):
+        if item := item_id(href):
+            return f"item:{item}"
+        if match := DATABASE.match(href):
+            return f"{match[1]}:{match[2]}"
+        if match := INTERNAL.match(href):
+            return self.pages.get(int(match[1]))
+        return None
+
+
+def audit(edition, source, original, baseline, evidence, differences=None):
+    page, locale = edition["id"], edition["locale"]
+    if (source["id"], source["sourceRevision"]) != (page, edition["sourceRevision"]):
+        raise ValueError(f"Source revision mismatch: {locale}/{page}")
+    if "htmlFile" in edition:
+        body = (PROJECT / "data/article-bodies" / edition["htmlFile"]).read_text()
+        digest = hashlib.sha256(body.encode()).hexdigest()[:20]
+        if edition["htmlFile"] != f"{locale}/{page}-{digest}.html":
+            raise ValueError(f"Body fingerprint mismatch: {locale}/{page}")
+    else:
+        body = edition["markdown"]
+    row = dict(id=page, locale=locale, source_revision=source["sourceRevision"], edition_sha256=edition_digest(edition, body))
+    signature = evidence.signoffs.get(f"{page}:{locale}")
+    if signature and signature["revision"] == edition["sourceRevision"]:
+        current = signature["sha256"] == row["edition_sha256"]
+        if current == bool(edition.get("automatic")):
+            raise ValueError(f"Inconsistent sign-off and review status: {locale}/{page}")
+    old = baseline.editions.get((page, locale))
+    same_revision = old and old["sourceRevision"] == edition["sourceRevision"]
+    meta = [k for k in ("title", "description") if not old or edition[k] != old[k]]
+    row["metadata_changes"] = ",".join(meta)
+    if differences is not None:
+        for key in meta:
+            differences.append({"field": key, "pt": source.get(key), "before": old.get(key) if old else None,
+                                "after": edition[key]})
+    row["editorial_status"] = "screened" if edition.get("automatic") else "reviewed"
+    decisions = evidence.decisions.get((page, edition["sourceRevision"], locale), [])
+    row["decisions"] = ",".join(f"{k}={sum(d['decision'] == k for d in decisions)}" for k in
+                                sorted({d["decision"] for d in decisions}))
+    pending = set()
+    evidence.check_term(evidence.pages.get(page), locale, pending)
+    pending.update(evidence.uncertainties.get(str(page), {}))
+    if "htmlFile" not in edition:
+        row.update(source_fields="", changed_text="", changed_tails="", changed_alt="", changed_links="", provisional_terms=",".join(sorted(pending)))
+        return row
+    target = html.fromstring(body)
+    comparison = same_revision and old.get("htmlFile")
+    if comparison and old["htmlFile"] != edition["htmlFile"]:
+        before = html.fromstring(baseline.blob("data/article-bodies/" + old["htmlFile"]).decode())
+    else:
+        before = target
+    fields = 0
+    changes = [0, 0, 0]
+    links = 0
+    for a, b, previous in zip(original.iter(), target.iter(), before.iter(), strict=True):
+        if a.tag != b.tag or protected_attrs(a) != protected_attrs(b):
+            raise ValueError(f"Changed markup, link or identifier in {locale}/{page}: {a.tag}")
+        if b.get("href") != previous.get("href"):
+            links += 1
+            if differences is not None:
+                differences.append({"node": original.getroottree().getpath(a), "field": "href",
+                                    "pt_label": a.text_content(), "before": previous.get("href"), "after": b.get("href")})
+        if a.tag == "a" and a.text_content().strip():
+            evidence.check_term(evidence.linked(a.get("href", "")), locale, pending)
+        for index, (pt, translated, prior) in enumerate(zip(field_values(a), field_values(b), field_values(previous))):
+            fields += bool(pt.strip())
+            changes[index] += translated != prior
+            if translated != prior and differences is not None:
+                differences.append({"node": original.getroottree().getpath(a), "field": ("text", "tail", "alt")[index],
+                                    "pt": pt, "before": prior, "after": translated})
+            if translated != pt and any(pattern.search(translated) and not pattern.search(pt)
+                                         for pattern in (LOOP, PHRASE_LOOP)):
+                raise ValueError(f"Introduced text repetition in {locale}/{page}: {pt[:100]}")
+    row.update(source_fields=fields, changed_links=links if comparison else "", changed_text=changes[0] if comparison else "",
+               changed_tails=changes[1] if comparison else "", changed_alt=changes[2] if comparison else "",
+               provisional_terms=",".join(sorted(pending)))
+    return row
+
+
+def main():
+    cli = argparse.ArgumentParser(description=__doc__)
+    cli.add_argument("source", type=Path)
+    cli.add_argument("--baseline", help="Git commit preceding the review. Defaults to the recorded baseline.")
+    output = cli.add_mutually_exclusive_group()
+    output.add_argument("--diff", metavar="ID:LOCALE", help="Show the original, before and after for one edition.")
+    output.add_argument("--write", action="store_true", help="Update the versioned review ledger after verification.")
+    args = cli.parse_args()
+    old_ledger = LEDGER.read_text() if LEDGER.exists() else ""
+    first_line = old_ledger.splitlines()[:1]
+    revision = args.baseline or (first_line[0].removeprefix("# baseline ") if first_line else None)
+    if not revision:
+        cli.error("Supply the Git baseline on the first run.")
+    baseline = Baseline(revision)
+    try:
+        editions = read_json(PROJECT / "data/translations.json")
+        keyed = {(e["id"], e["locale"]): e for e in editions}
+        expected = {(page, locale) for page in ARTICLES for locale in LANGUAGES}
+        if len(keyed) != len(editions) or keyed.keys() != expected:
+            raise ValueError(f"Duplicate, missing or unknown editions: {expected ^ keyed.keys()}")
+        evidence = ReviewEvidence()
+        if args.diff:
+            pid, _, language = args.diff.partition(":")
+            if not pid.isdecimal() or (int(pid), language) not in keyed:
+                cli.error("Expected an existing page ID and locale, for example 180:en")
+            page = int(pid)
+            source = read_json(args.source / f"{page}.json")
+            original = html.fromstring(html.tostring(prepare(source), encoding="unicode"))
+            changes = []
+            row = audit(keyed[page, language], source, original, baseline, evidence, changes)
+            print(json.dumps({"edition": row, "changes": changes}, ensure_ascii=False, indent=2))
+            return
+        buf = io.StringIO()
+        buf.write("# baseline " + baseline.revision + "\n")
+        writer = csv.DictWriter(buf, fieldnames=FIELDS, delimiter="\t", lineterminator="\n")
+        writer.writeheader()
+        for page in sorted(ARTICLES):
+            source = read_json(args.source / f"{page}.json")
+            original = html.fromstring(html.tostring(prepare(source), encoding="unicode"))
+            for locale in LANGUAGES:
+                row = audit(keyed[page, locale], source, original, baseline, evidence)
+                writer.writerow(row)
+        ledger = buf.getvalue()
+    finally:
+        baseline.close()
+    if args.write:
+        tmp = LEDGER.with_suffix(".tsv.tmp")
+        tmp.write_text(ledger)
+        tmp.replace(LEDGER)
+    elif ledger != old_ledger:
+        raise SystemExit("Editorial review ledger is out of date. Inspect the editions and regenerate it.")
+    print(f"{len(editions)} editions verified against {len(ARTICLES)} Portuguese revisions.")
+
+
+if __name__ == "__main__":
+    main()

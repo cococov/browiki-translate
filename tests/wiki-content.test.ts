@@ -180,7 +180,7 @@ test("the episode footer pairs its banner with an ordered navigation and highlig
 });
 
 test("item names come from linked LATAM IDs while illustrative equipment and unknown IDs retain their labels", () => {
-  const potion = link("http://www.divine-pride.net/database/item/501/", "Póción Rojiza");
+  const potion = link("http://www.divine-pride.net/database/item/501/", "Red Potion");
   const unknown = link("http://www.divine-pride.net/database/item/999999999/", "Sin traducción");
   const external = link("https://example.com/database/item/501/", "Otra base");
   const shield = link("http://www.divine-pride.net/database/item/2103/", "Cubierta");
@@ -197,7 +197,7 @@ test("item names come from linked LATAM IDs while illustrative equipment and unk
 test("weapon family labels retain their source icons and individual item links retain their item names", () => {
   const href = "https://www.divine-pride.net/database/item/100742";
   const family = link(href, "Armas Primordiales");
-  const box = link(href, "Caja de Armas Primordiais");
+  const box = link(href, "Primordial Weapon Box");
   const icon = el("img", [], { src: "https://static.divine-pride.net/images/items/item/620004.png" });
   const grid = table(row(cell(icon, family)), row(cell(box)));
   const nodes = arrange({ type: "root", children: [grid] }, []);
@@ -316,4 +316,31 @@ test("aligned quantity lists keep icons and nested details and leave mixed prose
   ]);
   assert.equal(prose.properties.className, undefined);
   assert.deepEqual(prose.children[0], el("li", [txt("2 "), link("/wiki/66", "atributos")]));
+});
+
+test("item links keep the authored quantity, refinements, slots, plurals and contextual labels", () => {
+  const labels = [
+    ["1000405", "8 Fragmentos de Amatista"],
+    ["6909", "3 Miaufrutos"],
+    ["100023", "Joyas Ancestrales de Poder"],
+    ["2354", "+9 Armadura de Goibne [1]"],
+    ["12202", "30 minutos"],
+    ["501", "Dale una de estas pociones"],
+  ];
+  const links = labels.map(([id, label]) => link(`https://www.divine-pride.net/database/item/${id}/`, label));
+  arrange({ type: "root", children: [el("p", [...links])] }, []);
+  assert.deepEqual(links.map(node => node.children.at(-1)), labels.map(([, label]) => txt(label)));
+});
+
+test("a corrected section keeps its old translated anchor when another heading takes its former name", () => {
+  const first = el("h2", [el("span", [txt("Etapas")], { id: "user-content-Fases" })]);
+  const corrected = el("h2", [el("span", [txt("Requisitos")], { id: "user-content-Requisitos" })]);
+  const tree: Root = { type: "root", children: [first, corrected] };
+  layoutWikiContent({
+    locale: "es", infoboxes: [], index: "Índice", start: "Inicio", details: "Ficha",
+    overview: "Resumen", mount: "Montura", previousHeadings: { "user-content-Requisitos": ["etapas"] },
+  })(tree);
+  assert.equal(first.properties.dataHeading, "etapas-2");
+  assert.equal(corrected.properties.dataHeading, "requisitos");
+  assert.equal(visit(corrected).filter(node => node.properties.id === "etapas").length, 1);
 });

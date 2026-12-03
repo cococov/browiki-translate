@@ -99,13 +99,50 @@ def localize_links(document, mark_infoboxes=False, preserve_presentation=False):
                 element.drop_tree()
 
 
-def knight_monster_href(page, label, href):
+NOVICE_REWARD_PAGES = {2324, 2325, *range(4875, 4882)}
+REVIEWED_DESTINATION_PAGES = {2133, 2326, 3021, 6358, 9902} | NOVICE_REWARD_PAGES
+
+
+def reviewed_article_href(page, label, href):
+    # The third-round thug is GEFFEN_MAGE_3_2 (2552). The source reuses the
+    # pre-tournament thief link (2914, E_GEFFEN_MAGE_3_1) in this one round.
+    if page == 6358 and label == "Valentão de Geffen" and href == "http://www.divine-pride.net/database/monster/2914/":
+        return "http://www.divine-pride.net/database/monster/2552/"
     # The source links six different species to Dustiness in the Knight exam.
     species = {"Andres": 1095, "Pieres": 1160, "Deniros": 1105, "Argos": 1100,
                "Frilldoras": 1119, "Drainliares": 1111}
     if page == 2326 and href == "http://www.divine-pride.net/database/monster/1114/" and label in species:
         return f"http://www.divine-pride.net/database/monster/{species[label]}/"
+    # This headgear recipe also links the two weapons to Jellopy.
+    if page == 2133 and href == "http://www.divine-pride.net/database/item/909/":
+        if item := {"Machado Orc": 1304, "Espada Orc": 1124}.get(label):
+            return f"http://www.divine-pride.net/database/item/{item}/"
+    if page == 9902:
+        # Slider's ingredient is Fluorescent Liquid (7326); the weekly target is Teddy Bear (1622).
+        if label == "Líquido Fluorescente" and href == "http://www.divine-pride.net/database/item/7317/":
+            return "http://www.divine-pride.net/database/item/7326/"
+        if label == "Ursinhos" and href == "http://www.divine-pride.net/database/monster/1002/":
+            return "http://www.divine-pride.net/database/monster/1622/"
+    if page in NOVICE_REWARD_PAGES and href == "http://www.divine-pride.net/database/item/7059/":
+        # Four reward labels share the storage ticket's link in the source.
+        rewards = {"Poção de Aprendiz": 569, "Asa de Borboleta de Iniciante": 12324, "Vale-Teleporte": 7060}
+        if item := rewards.get(label):
+            return f"http://www.divine-pride.net/database/item/{item}/"
+    if (page == 3021 and label == "Beijo do Inverno"
+            and href == "http://www.divine-pride.net/database/skill/664"):
+        # NPC_WIDEFREEZE2 (763), as identified in the skill's own infobox.
+        return "http://www.divine-pride.net/database/skill/763"
     return href
+
+
+def clan_ingredient_icon(node):
+    # The wiki also reuses the Rusty Screw icon beside one different ingredient.
+    if node.tag != "img" or node.get("src") != "https://static.divine-pride.net/images/items/item/7317.png":
+        return None
+    following = node.getnext()
+    if following is not None and following.xpath('descendant-or-self::a[normalize-space()="Líquido Fluorescente"]'):
+        return "https://static.divine-pride.net/images/items/item/7326.png"
+    return None
 
 
 def prepare(source, *, mark_infoboxes=False, preserve_presentation=False):
@@ -116,11 +153,15 @@ def prepare(source, *, mark_infoboxes=False, preserve_presentation=False):
     for element in document.xpath(f".//*[{excluded}]"):
         element.drop_tree()
     localize_links(document, mark_infoboxes, preserve_presentation)
-    if source.get("id") == 2326:
+    if source.get("id") in REVIEWED_DESTINATION_PAGES:
         for link in document.iter("a"):
             href = link.get("href")
             if href:
-                link.set("href", knight_monster_href(2326, link.text, href))
+                link.set("href", reviewed_article_href(source["id"], link.text, href))
+    if source.get("id") == 9902:
+        for image in document.iter("img"):
+            if url := clan_ingredient_icon(image):
+                image.set("src", url)
     return document
 
 

@@ -1,0 +1,111 @@
+import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
+import test from "node:test";
+import { createElement } from "react";
+import { renderToStaticMarkup } from "react-dom/server";
+import Markdown from "react-markdown";
+import rehypeRaw from "rehype-raw";
+import rehypeSanitize from "rehype-sanitize";
+import { getTranslation } from "../src/lib/catalog.ts";
+import { copy, type ReadingLocale } from "../src/lib/locales.ts";
+import { layoutWikiContent } from "../src/lib/wiki-content.ts";
+
+function renderArticle(id: number, locale: ReadingLocale) {
+  const file = getTranslation(id, locale)?.htmlFile;
+  assert.ok(file);
+  const html = readFileSync(new URL(`../data/article-bodies/${file}`, import.meta.url), "utf8");
+  const { contents: index, top: start, details, overview, mount } = copy[locale];
+  return renderToStaticMarkup(createElement(Markdown, {
+    children: html,
+    rehypePlugins: [rehypeRaw, rehypeSanitize, [layoutWikiContent,
+      { locale, infoboxes: [], index, start, details, overview, mount }]],
+  }));
+}
+
+function labels(html: string, id: number) {
+  const links = html.matchAll(/<a\b[^>]*\bhref="[^"]*\/database\/item\/(\d+)(?:\/[^"]*)?"[^>]*>([\s\S]*?)<\/a>/gu);
+  return new Set(Array.from(links).filter(match => Number(match[1]) === id)
+    .map(match => match[2].replace(/<[^>]+>/gu, "").replaceAll("&#x27;", "'").trim()));
+}
+
+test("the rendered item links in Sanctuary Purification keep the eight-fragment reward and both four-fragment quests", () => {
+  for (const locale of ["en", "es"] as const) {
+    const dom = renderArticle(10970, locale);
+    const noun = locale === "en" ? "Amethyst Fragments" : "Fragmentos de Amatista";
+    assert.ok(labels(dom, 1000405).has(`8 ${noun}`));
+    const text = dom.replace(/<[^>]*>/gu, " ").replace(/\s+/gu, " ");
+    assert.equal(text.split(`4 ${noun}`).length - 1, 2);
+  }
+});
+
+test("Random Options keeps distinct prices and plural names linked to the same item", () => {
+  for (const locale of ["en", "es"] as const) {
+    const html = renderArticle(6987, locale);
+    const price = labels(html, 6909);
+    for (const amount of [1, 2, 3]) {
+      const currency = locale === "en" ? "Nyangvine" : amount === 1 ? "Miaufruto" : "Miaufrutos";
+      assert.ok(price.has(`${amount} ${currency}`));
+    }
+    assert.ok(labels(html, 19118).has(locale === "en" ? "Poring Super Glasses (1)" : "Gafas de sol Poring (1)"));
+    assert.ok(labels(html, 410233).has(locale === "en" ? "Seal of Loki (1)" : "Sello de Loki (1)"));
+    const text = html.replace(/<[^>]+>/gu, " ").replace(/\s+/gu, " ");
+    assert.ok(text.includes(locale === "en" ? "SPL +1~5" : "HEC +1~5"));
+    assert.ok(text.includes(locale === "en" ? "H.PLUS +3~10" : "C.EXT +3~10"));
+    assert.ok(text.includes(locale === "en" ? "50.0489%" : "50,0489%"));
+    const power = labels(html, 100023);
+    assert.ok(power.has(locale === "en" ? "Ancestral Jewel of Power" : "Joya Ancestral de Poder"));
+    assert.ok(power.has(locale === "en" ? "Ancestral Jewels of Power" : "Joyas Ancestrales de Poder"));
+  }
+});
+
+test("the render preserves refine grades and exact LATAM item names imported from Portuguese aliases", () => {
+  for (const locale of ["en", "es"] as const) {
+    assert.ok(labels(renderArticle(9013, locale), 2354).has(locale === "en" ? "+9 Goibne's Armor" : "+9 Armadura de Goibne"));
+    assert.ok(labels(renderArticle(2208, locale), 6000).has(locale === "en" ? "Ashes of Darkness" : "Cenizas de oscuridad"));
+  }
+});
+
+test("both Orc weapons point to their own database records in the Orc Hero headgear quest", () => {
+  for (const locale of ["en", "es"] as const) {
+    const dom = renderArticle(2133, locale);
+    assert.ok(labels(dom, 1304).has(locale === "en" ? "Orcish Axe" : "Hacha orca"));
+    assert.ok(labels(dom, 1124).has(locale === "en" ? "Orcish Sword" : "Espada orca"));
+    assert.ok(!labels(dom, 909).has(locale === "en" ? "Orcish Axe" : "Hacha orca"));
+  }
+});
+
+test("academy rewards link to the transportation ticket, novice supplies and storage ticket separately", () => {
+  for (const locale of ["en", "es"] as const) {
+    const dom = renderArticle(4881, locale);
+    for (const [id, en, es] of [
+      [7059, "Free Ticket for Kafra Storage", "Boleto gratis para el Almacén de Kafra"],
+      [7060, "Free Ticket for Kafra Transportation", "Boleto gratis para transporte de Kafra."],
+      [569, "Novice Potion", "Poción para Principiantes"],
+      [12324, "Novice Butterfly Wing", "Ala de Mariposa de Principiante"],
+    ] as const) {
+      assert.ok(labels(dom, id).size);
+      if (id === 7059 || id === 7060) assert.ok(labels(dom, id).has(locale === "en" ? en : es));
+    }
+  }
+});
+
+test("enchantment links retain the client name and the source's verified percentage", () => {
+  for (const locale of ["en", "es"] as const) {
+    const stats = renderArticle(108, locale);
+    for (const [id, name, stat, rate] of [[310990, "MHP 1Lv", "HP", 3], [310991, "MHP 2Lv", "HP", 5],
+      [310992, "MSP 1Lv", "SP", 3], [310993, "MSP 2Lv", "SP", 5]] as const) {
+      const term = locale === "en" ? `Max ${stat}` : `${stat} máx.`;
+      assert.ok(labels(stats, id).has(`${name} (${term} +${rate}%)`));
+    }
+    assert.ok(labels(renderArticle(109, locale), 4760).has(locale === "en" ? "MATK +1 (magic damage +1%)" : "ATQM 1 (daño mágico +1%)"));
+    assert.ok(labels(renderArticle(8168, locale), 25015).has(locale === "en" ?
+      "EXP 1 Stone (Lower) (Monster EXP +2%)" : "Piedra de EXP 1 (Parte Inferior) (EXP de monstruos +2%)"));
+  }
+});
+
+test("the old weapon and the resulting scroll keep their distinct refine levels", () => {
+  const dom = renderArticle(8168, "es");
+  assert.ok([...labels(dom, 100381)].some(label => /\+9.*Pergamino de Arma \+7/u.test(label)));
+  assert.ok([...labels(dom, 100384)].some(label => /\+12.*Pergamino de Arma \+10/u.test(label)));
+  assert.match(renderArticle(2357, "en").replace(/<[^>]+>/gu, ""), /Butcher\s*\[0\] to F\. Harrison/u);
+});

@@ -1,0 +1,1508 @@
+{
+  "sources": {
+    "client": {
+      "status": "verified",
+      "version": "client",
+      "location": "LATAM iteminfo_new, Navi_Mob, Navi_Npc, mapInfo, OngoingQuestInfoList_True, pcjobnamegender or SkillInfoList by ID and language. Navigation, map and quest input hashes are recorded under navigation."
+    },
+    "tooltip": {
+      "status": "verified",
+      "version": "client",
+      "location": "LATAM SkillDescript, first heading by skill ID and language"
+    },
+    "client-items": {
+      "status": "verified",
+      "version": "clientItems",
+      "location": "LATAM iteminfo_new by ID and language (ragassets /raw/items[_{lang}].json)"
+    },
+    "gravity-stats": {
+      "status": "verified",
+      "url": "https://ro.gnjoyamericas.com/{lang}/intro/class/novice/novice"
+    },
+    "browiki": {
+      "status": "source",
+      "url": "https://browiki.org/index.php?oldid={revision}"
+    },
+    "editorial": {
+      "status": "provisional",
+      "location": "Wiki editorial name. Client confirmation pending."
+    },
+    "gravity-fenrir": {
+      "status": "verified",
+      "url": "https://ro.gnjoyamericas.com/{lang}/news/notice/98"
+    },
+    "gravity-393": {
+      "status": "verified",
+      "url": "https://ro.gnjoyamericas.com/{lang}/news/notice/393"
+    },
+    "database-monster": {
+      "status": "community",
+      "url": "https://ragnaplace.com/{lang}/laro-{lang}/mob/{id}"
+    },
+    "provisional": {
+      "status": "provisional",
+      "location": "Untranslated Portuguese source label. See witnesses for the cited bROWiki pages and revisions."
+    },
+    "gravity-cookie-kafra": {
+      "status": "verified",
+      "url": "https://ro.gnjoyamericas.com/{lang}/news/notice/374"
+    },
+    "gravity-expanded-classes": {
+      "status": "verified",
+      "url": "https://ro.gnjoyamericas.com/{lang}/news/notice/368"
+    },
+    "gravity-explorers": {
+      "status": "verified",
+      "url": "https://ro.gnjoyamericas.com/{lang}/news/notice/435"
+    },
+    "gravity-instances-16": {
+      "status": "verified",
+      "url": "https://ro.gnjoyamericas.com/{lang}/news/update/16"
+    },
+    "client-dialogue": {
+      "status": "verified",
+      "version": "navigation",
+      "location": "LATAM indexed dialogue row in data/i18n/sc. The entity key identifies the row and dialogueFile identifies the versioned archive member."
+    },
+    "client-interface": {
+      "status": "verified",
+      "version": "navigation",
+      "file": "data/msgstringtable_ml.csv",
+      "location": "LATAM data.grf multilingual interface messages, keyed by MSI identifier. Names come from the window title; clientAliases identify variants from the error message and menu icon."
+    }
+  },
+  "maps": {
+    "amatsu": 140,
+    "brasilis": 142,
+    "xmas": 150,
+    "malaya": 147,
+    "louyang": 145,
+    "alberta": 116,
+    "aldebaran": 117,
+    "comodo": 118,
+    "geffen": 119,
+    "izlude": 121,
+    "morocc": 122,
+    "payon": 123,
+    "prontera": 124,
+    "umbala": 125,
+    "einbech": 126,
+    "einbroch": 127,
+    "hugel": 128,
+    "yuno": 129,
+    "lighthalzen": 130,
+    "nameless_i": 131,
+    "rachel": 132,
+    "veins": 133,
+    "manuk": 134,
+    "dicastes01": 135,
+    "splendide": 136,
+    "mora": 138,
+    "eclage": 139,
+    "ayothaya": 141,
+    "dewata": 143,
+    "gonryun": 144,
+    "moscovia": 146,
+    "dali": 148,
+    "jawaii": 149,
+    "malangdo": 151,
+    "harboro1": 9134,
+    "glast_01": 9684,
+    "niflheim": 10340,
+    "wolfvill": 10963,
+    "lasagna": 7470,
+    "jupe_core": 2174,
+    "hu_fild05": 2176,
+    "kh_school": 2177,
+    "cmd_fild07": 153,
+    "paramk": 9133
+  },
+  "npcs": [
+    "25371"
+  ],
+  "entities": {
+    "skill:751": {
+      "page": 8214,
+      "code": "NPC_ALL_STAT_DOWN",
+      "names": {
+        "pt": [
+          "Perda Total",
+          "browiki"
+        ],
+        "es": [
+          "Reducción de atributos",
+          "editorial"
+        ],
+        "en": [
+          "All Stats Down",
+          "editorial"
+        ]
+      }
+    },
+    "skill:338": {
+      "page": 7781,
+      "code": "NPC_DARKCROSS",
+      "names": {
+        "pt": [
+          "Crux Malignum",
+          "browiki"
+        ],
+        "es": [
+          "Cruz sombría",
+          "editorial"
+        ],
+        "en": [
+          "Dark Cross",
+          "editorial"
+        ]
+      }
+    },
+    "skill:175": {
+      "page": 6749,
+      "code": "NPC_SUICIDE",
+      "names": {
+        "pt": [
+          "Suicídio",
+          "browiki"
+        ],
+        "es": [
+          "Suicidio",
+          "editorial"
+        ],
+        "en": [
+          "Suicide",
+          "editorial"
+        ]
+      }
+    },
+    "monster:2564": {
+      "names": {
+        "pt": [
+          "Fenris Fenrir",
+          "gravity-fenrir"
+        ],
+        "es": [
+          "Fenrir",
+          "gravity-fenrir"
+        ],
+        "en": [
+          "Fenrir",
+          "gravity-fenrir"
+        ]
+      },
+      "section": [
+        6358,
+        "Oponentes"
+      ]
+    },
+    "guide:58": {
+      "page": 58,
+      "names": {
+        "pt": [
+          "Ragnarök Online",
+          "browiki"
+        ],
+        "en": [
+          "Ragnarök Online",
+          "https://ro.gnjoyamericas.com/en"
+        ],
+        "es": [
+          "Ragnarök Online",
+          "https://ro.gnjoyamericas.com/es"
+        ]
+      }
+    },
+    "monster:3039": {
+      "names": {
+        "en": [
+          "Morroc Fire Vassal",
+          "database-monster"
+        ],
+        "es": [
+          "Vasallo de Fuego de Morocc",
+          "database-monster"
+        ],
+        "pt": [
+          "Lamento da Inveja",
+          "database-monster"
+        ]
+      }
+    },
+    "monster:3040": {
+      "names": {
+        "en": [
+          "Morroc Twisted Vassal",
+          "database-monster"
+        ],
+        "es": [
+          "Vasallo Retorcido de Morocc",
+          "database-monster"
+        ],
+        "pt": [
+          "Lamento da Gula",
+          "database-monster"
+        ]
+      }
+    },
+    "monster:3041": {
+      "names": {
+        "en": [
+          "Morroc Cold Vassal",
+          "database-monster"
+        ],
+        "es": [
+          "Vasallo Frío de Morocc",
+          "database-monster"
+        ],
+        "pt": [
+          "Lamento da Ira",
+          "database-monster"
+        ]
+      }
+    },
+    "monster:7581": {
+      "names": {
+        "en": [
+          "Eliminating Risks",
+          "database-monster"
+        ],
+        "es": [
+          "Eliminación de riesgos",
+          "database-monster"
+        ],
+        "pt": [
+          "Eliminando os Riscos",
+          "database-monster"
+        ]
+      }
+    },
+    "guide:2318": {
+      "page": 2318,
+      "names": {
+        "pt": [
+          "Novas habilidades: Espadachins e evoluções",
+          "browiki"
+        ],
+        "es": [
+          "Habilidades de misión de la rama de Espadachín",
+          "editorial"
+        ],
+        "en": [
+          "Swordman Branch Quest Skills",
+          "editorial"
+        ]
+      }
+    },
+    "guide:2320": {
+      "page": 2320,
+      "names": {
+        "pt": [
+          "Novas habilidades: Arqueiros e evoluções",
+          "browiki"
+        ],
+        "es": [
+          "Habilidades de misión de la rama de Arquero",
+          "editorial"
+        ],
+        "en": [
+          "Archer Branch Quest Skills",
+          "editorial"
+        ]
+      }
+    },
+    "guide:2321": {
+      "page": 2321,
+      "names": {
+        "pt": [
+          "Novas habilidades: Mercadores e evoluções",
+          "browiki"
+        ],
+        "es": [
+          "Habilidades de misión de la rama de Comerciante",
+          "editorial"
+        ],
+        "en": [
+          "Merchant Branch Quest Skills",
+          "editorial"
+        ]
+      }
+    },
+    "guide:2322": {
+      "page": 2322,
+      "names": {
+        "pt": [
+          "Novas habilidades: Gatunos e evoluções",
+          "browiki"
+        ],
+        "es": [
+          "Habilidades de misión de la rama de Ladrón",
+          "editorial"
+        ],
+        "en": [
+          "Thief Branch Quest Skills",
+          "editorial"
+        ]
+      }
+    },
+    "guide:2323": {
+      "page": 2323,
+      "names": {
+        "pt": [
+          "Novas habilidades: Noviços e evoluções",
+          "browiki"
+        ],
+        "es": [
+          "Habilidades de misión de la rama de Acólito",
+          "editorial"
+        ],
+        "en": [
+          "Acolyte Branch Quest Skills",
+          "editorial"
+        ]
+      }
+    },
+    "guide:2356": {
+      "page": 2356,
+      "names": {
+        "pt": [
+          "Novas habilidades: Magos e evoluções",
+          "browiki"
+        ],
+        "es": [
+          "Habilidades de misión de la rama de Mago",
+          "editorial"
+        ],
+        "en": [
+          "Mage Branch Quest Skills",
+          "editorial"
+        ]
+      }
+    },
+    "npc:geffen_in/82/62": {
+      "names": {
+        "pt": [
+          "Homem de Aparência Ameaçadora",
+          "gravity-393"
+        ],
+        "es": [
+          "Hombre de Aspecto Amenazante",
+          "gravity-393"
+        ],
+        "en": [
+          "Menacing-Looking Man",
+          "gravity-393"
+        ]
+      },
+      "at": [
+        "geffen_in",
+        82,
+        62
+      ],
+      "ptAliases": [
+        "Homem Carrancudo"
+      ]
+    },
+    "class:4190": {
+      "names": {
+        "pt": [
+          "Superaprendiz Ex.",
+          "client"
+        ],
+        "en": [
+          "Super Novice EX",
+          "client"
+        ],
+        "es": [
+          "Superprincipiante Ex.",
+          "client"
+        ]
+      },
+      "sourcePage": 1795,
+      "gameId": 4190
+    },
+    "npc:20173": {
+      "ptAliases": [
+        "Kyulnari"
+      ],
+      "names": {
+        "pt": [
+          "[Gyeolnari]",
+          "client"
+        ],
+        "en": [
+          "Gyeolnari",
+          "client"
+        ],
+        "es": [
+          "Gyeolnari",
+          "client"
+        ]
+      },
+      "at": [
+        "moc_ruins",
+        118,
+        99
+      ]
+    },
+    "instance:arena_noturna": {
+      "names": {
+        "pt": [
+          "Arena Noturna de Geffen",
+          "gravity-393"
+        ],
+        "en": [
+          "Geffen Night Arena",
+          "gravity-393"
+        ],
+        "es": [
+          "Arena Nocturna de Geffen",
+          "gravity-393"
+        ]
+      }
+    },
+    "npc:moc_para01-41-21": {
+      "at": [
+        "moc_para01",
+        41,
+        21
+      ],
+      "sourcePage": 58,
+      "names": {
+        "pt": [
+          "Kafra dos Biscoitos",
+          "gravity-cookie-kafra"
+        ],
+        "en": [
+          "Cookie Kafra",
+          "gravity-cookie-kafra"
+        ],
+        "es": [
+          "Kafra de Galleta",
+          "gravity-cookie-kafra"
+        ]
+      }
+    },
+    "class:JT_SHIRANUI": {
+      "page": 11073,
+      "gameId": 4305,
+      "names": {
+        "pt": [
+          "Shiranui",
+          "gravity-expanded-classes"
+        ],
+        "en": [
+          "Shiranui",
+          "gravity-expanded-classes"
+        ],
+        "es": [
+          "Shiranui",
+          "gravity-expanded-classes"
+        ]
+      }
+    },
+    "guide:10055": {
+      "page": 10055,
+      "names": {
+        "pt": [
+          "Liga dos Desbravadores",
+          "browiki"
+        ],
+        "en": [
+          "League of Explorers",
+          "gravity-explorers"
+        ],
+        "es": [
+          "Liga de los Exploradores",
+          "gravity-explorers"
+        ]
+      }
+    },
+    "class:wiki-11075": {
+      "page": 11075,
+      "names": {
+        "pt": [
+          "Druidas",
+          "browiki"
+        ],
+        "en": [
+          "Druids",
+          "editorial"
+        ],
+        "es": [
+          "Druidas",
+          "provisional"
+        ]
+      },
+      "witnesses": {
+        "Druidas": [
+          [
+            11075,
+            48611
+          ]
+        ]
+      }
+    },
+    "class:wiki-11076": {
+      "page": 11076,
+      "names": {
+        "pt": [
+          "Karnos",
+          "browiki"
+        ],
+        "en": [
+          "Karnos",
+          "provisional"
+        ],
+        "es": [
+          "Karnos",
+          "provisional"
+        ]
+      },
+      "witnesses": {
+        "Karnos": [
+          [
+            11076,
+            48621
+          ]
+        ]
+      }
+    },
+    "class:wiki-11077": {
+      "page": 11077,
+      "names": {
+        "pt": [
+          "Alitea",
+          "browiki"
+        ],
+        "en": [
+          "Alitea",
+          "provisional"
+        ],
+        "es": [
+          "Alitea",
+          "provisional"
+        ]
+      },
+      "witnesses": {
+        "Alitea": [
+          [
+            11077,
+            50602
+          ]
+        ]
+      }
+    },
+    "instance:8108": {
+      "names": {
+        "en": [
+          "Airplane Invasion",
+          "gravity-instances-16"
+        ],
+        "es": [
+          "Invasión al Aeroplano",
+          "gravity-instances-16"
+        ],
+        "pt": [
+          "Invasão ao Aeroplano",
+          "gravity-instances-16"
+        ]
+      }
+    },
+    "instance:queda_aeroplano": {
+      "names": {
+        "en": [
+          "Airplane Crash",
+          "gravity-instances-16"
+        ],
+        "es": [
+          "Caída del Aeronave",
+          "gravity-instances-16"
+        ],
+        "pt": [
+          "Queda do Aeroplano",
+          "gravity-instances-16"
+        ]
+      }
+    },
+    "instance:torneio_magia": {
+      "names": {
+        "en": [
+          "Geffen Magic Tournament",
+          "gravity-instances-16"
+        ],
+        "es": [
+          "Torneo de Magia de Geffen",
+          "gravity-instances-16"
+        ],
+        "pt": [
+          "Torneio de Magia de Geffen",
+          "gravity-instances-16"
+        ]
+      }
+    },
+    "guide:9153": {
+      "page": 9153,
+      "names": {
+        "pt": [
+          "Festival do Macarrão",
+          "gravity-expanded-classes"
+        ],
+        "en": [
+          "Noodle Festival",
+          "gravity-expanded-classes"
+        ],
+        "es": [
+          "Festival de Fideos",
+          "gravity-expanded-classes"
+        ]
+      }
+    },
+    "monster:2165": {
+      "ptAliases": [
+        "Rainha Scaraba Dourada"
+      ]
+    },
+    "monster:20648": {
+      "ptAliases": [
+        "Árvore de Pitaya"
+      ]
+    },
+    "monster:20601": {
+      "ptAliases": [
+        "Joialiant"
+      ]
+    },
+    "monster:20618": {
+      "ptAliases": [
+        "Detale Esqueleto"
+      ]
+    }
+  },
+  "linkedForms": {
+    "class:JT_LINKER": {
+      "Espiritualistas": [
+        "Soul Linkers",
+        "Vinculadores de Almas"
+      ]
+    },
+    "class:JT_SUPERNOVICE": {
+      "Superaprendizes": [
+        "Super Novices",
+        "Superprincipiantes"
+      ],
+      "Superaprendizes EX": [
+        "Super Novice EX",
+        "Superprincipiante Ex."
+      ],
+      "Superaprendiz EX": [
+        "Super Novice EX",
+        "Superprincipiante Ex."
+      ]
+    },
+    "monster:1041": {
+      "Múmias": [
+        "Mummies",
+        "Momias"
+      ]
+    },
+    "monster:1036": {
+      "Carniçais": [
+        "Ghouls",
+        "Necrófagos"
+      ]
+    },
+    "monster:1005": {
+      "Familiares": [
+        "Familiars",
+        "Familiares"
+      ]
+    },
+    "monster:3178": {
+      "Wyvern Dourado": [
+        "Acidus (golden wyvern)",
+        "Ácido (wyvern dorado)"
+      ]
+    },
+    "monster:3179": {
+      "Wyvern Azul": [
+        "Acidus (blue wyvern)",
+        "Ácido (wyvern azul)"
+      ]
+    },
+    "monster:3185": {
+      "Wyvern Dourado": [
+        "Acidus (golden wyvern)",
+        "Ácido (wyvern dorado)"
+      ]
+    },
+    "monster:3186": {
+      "Wyvern Azul": [
+        "Acidus (blue wyvern)",
+        "Ácido (wyvern azul)"
+      ]
+    }
+  },
+  "inPage": {
+    "88": {
+      "Inscreva-se com a Secretária Lenore e receba 1": [
+        "Register with Secretary Lime Evenor to receive 1",
+        "Regístrate con el Secretario Lime Evenor para recibir 1"
+      ]
+    },
+    "11589": {
+      "Homem Carrancudo": [
+        "Menacing-Looking Man",
+        "Hombre de Aspecto Amenazante"
+      ],
+      "Em Geffen, fale com Homem Carrancudo": [
+        "In Geffen, speak to the Menacing-Looking Man",
+        "En Geffen, habla con el Hombre de Aspecto Amenazante"
+      ]
+    },
+    "6752": {
+      "Clã Espada Escarlate": [
+        "Sword Clan",
+        "Clan de la Espada"
+      ],
+      "Clã do Espada Escarlate": [
+        "Sword Clan",
+        "Clan de la Espada"
+      ],
+      "Clã da Espada Escarlate": [
+        "Sword Clan",
+        "Clan de la Espada"
+      ],
+      "Espada Escarlate": [
+        "Sword Clan",
+        "Clan de la Espada"
+      ],
+      "Clã Balestra Esmeralda": [
+        "Crossbow Clan",
+        "Clan de la Ballesta"
+      ],
+      "Clã do Balestra Esmeralda": [
+        "Crossbow Clan",
+        "Clan de la Ballesta"
+      ],
+      "Clã da Balestra Esmeralda": [
+        "Crossbow Clan",
+        "Clan de la Ballesta"
+      ],
+      "Balestra Esmeralda": [
+        "Crossbow Clan",
+        "Clan de la Ballesta"
+      ],
+      "Clã Cajado Celeste": [
+        "Arc Wand Clan",
+        "Clan del Báculo"
+      ],
+      "Clã do Cajado Celeste": [
+        "Arc Wand Clan",
+        "Clan del Báculo"
+      ],
+      "Clã da Cajado Celeste": [
+        "Arc Wand Clan",
+        "Clan del Báculo"
+      ],
+      "Cajado Celeste": [
+        "Arc Wand Clan",
+        "Clan del Báculo"
+      ],
+      "Clã Maça Dourada": [
+        "Golden Mace Clan",
+        "Clan de la Maza Dorada"
+      ],
+      "Clã do Maça Dourada": [
+        "Golden Mace Clan",
+        "Clan de la Maza Dorada"
+      ],
+      "Clã da Maça Dourada": [
+        "Golden Mace Clan",
+        "Clan de la Maza Dorada"
+      ],
+      "Maça Dourada": [
+        "Golden Mace Clan",
+        "Clan de la Maza Dorada"
+      ]
+    },
+    "9901": {
+      "Clã Espada Escarlate": [
+        "Sword Clan",
+        "Clan de la Espada"
+      ],
+      "Clã do Espada Escarlate": [
+        "Sword Clan",
+        "Clan de la Espada"
+      ],
+      "Clã da Espada Escarlate": [
+        "Sword Clan",
+        "Clan de la Espada"
+      ]
+    },
+    "9902": {
+      "Clã Balestra Esmeralda": [
+        "Crossbow Clan",
+        "Clan de la Ballesta"
+      ],
+      "Clã do Balestra Esmeralda": [
+        "Crossbow Clan",
+        "Clan de la Ballesta"
+      ],
+      "Clã da Balestra Esmeralda": [
+        "Crossbow Clan",
+        "Clan de la Ballesta"
+      ]
+    },
+    "9903": {
+      "Clã Cajado Celeste": [
+        "Arc Wand Clan",
+        "Clan del Báculo"
+      ],
+      "Clã do Cajado Celeste": [
+        "Arc Wand Clan",
+        "Clan del Báculo"
+      ],
+      "Clã da Cajado Celeste": [
+        "Arc Wand Clan",
+        "Clan del Báculo"
+      ]
+    },
+    "9904": {
+      "Clã Maça Dourada": [
+        "Golden Mace Clan",
+        "Clan de la Maza Dorada"
+      ],
+      "Clã do Maça Dourada": [
+        "Golden Mace Clan",
+        "Clan de la Maza Dorada"
+      ],
+      "Clã da Maça Dourada": [
+        "Golden Mace Clan",
+        "Clan de la Maza Dorada"
+      ]
+    }
+  },
+  "mapShortNames": {
+    "splendide": {
+      "es": "Splendide",
+      "en": "Splendide"
+    },
+    "manuk": {
+      "es": "Manuk",
+      "en": "Manuk"
+    },
+    "malangdo": {
+      "es": "Malangdo",
+      "en": "Malangdo"
+    },
+    "umbala": {
+      "en": "Umbala",
+      "es": "Umbala"
+    },
+    "lasagna": {
+      "en": "Lasagna",
+      "es": "Lasagna"
+    },
+    "cmd_fild07": {
+      "pt": "Pharos",
+      "es": "Pharos",
+      "en": "Pharos"
+    }
+  },
+  "quests": {
+    "11077": [
+      2152,
+      "lou_in02"
+    ],
+    "7581": [
+      2310,
+      "Lamento da Inveja"
+    ],
+    "8044": [
+      2182,
+      "Euslan"
+    ],
+    "2208": [
+      2221,
+      "banheiro"
+    ],
+    "9028": [
+      2225,
+      "Esfera de Captura"
+    ],
+    "11182": [
+      2250,
+      "Theore"
+    ],
+    "7247": [
+      2262,
+      "Coisa Barulhenta"
+    ],
+    "7350": [
+      2272,
+      "Phong"
+    ],
+    "7565": [
+      6497,
+      "Rayan Moore"
+    ],
+    "4295": [
+      6531,
+      "Bardo Errante"
+    ],
+    "12452": [
+      8935,
+      "Esquadrão Anti-Bomba"
+    ],
+    "12370": [
+      9137,
+      "Moedas Sindicais"
+    ],
+    "291494": [
+      10052,
+      "Gerente de Eventos"
+    ]
+  },
+  "questWikiAliases": {
+    "11077": "Rei dos Venenos",
+    "7581": "Eliminando Riscos"
+  },
+  "additionalSkills": {
+    "203": {
+      "id": 305,
+      "sourceCode": "BD_ENCORE (305)",
+      "sourceHeader": "Encore / Una Más",
+      "revision": 46663
+    },
+    "885": {
+      "id": 42,
+      "sourceCode": "MC_MAMMONITE (42)",
+      "sourceHeader": "Mammonite",
+      "revision": 46731
+    },
+    "4420": {
+      "id": 2544,
+      "sourceCode": "MC_CARTDECORATE (2455)",
+      "sourceHeader": "Cart Decoration",
+      "revision": 40858
+    },
+    "9109": {
+      "id": 3044,
+      "sourceCode": "ALL_THANATOS_RECALL (3044)",
+      "sourceHeader": "Thanatos Recall",
+      "revision": 33236
+    },
+    "9374": {
+      "id": 3045,
+      "sourceCode": "ALL_LIGHTHALZEN_RECALL (3044)",
+      "sourceHeader": "Lighthalzen Recall",
+      "revision": 34179
+    },
+    "9805": {
+      "id": 2455,
+      "sourceCode": "SO_ARRULLO (2455)",
+      "sourceHeader": "Arrullo",
+      "revision": 46543
+    },
+    "10548": {
+      "id": 5359,
+      "sourceCode": "TR_ROKI_CAPRICCIO (5359)",
+      "sourceHeader": "Loki Capriccio / Capricho de Loki",
+      "revision": 46213
+    },
+    "10551": {
+      "id": 5362,
+      "sourceCode": "TR_JAWAII_SERENADE (5362)",
+      "sourceHeader": "Jawaii Serenade / Serenata de Jawaii",
+      "revision": 46219
+    },
+    "10552": {
+      "id": 5363,
+      "sourceCode": "TR_NIPELHEIM_REQUIEM (5359)",
+      "sourceHeader": "Niflheim Requiem / Réquiem de Niflheim",
+      "revision": 46211
+    },
+    "10553": {
+      "id": 5364,
+      "sourceCode": "TR_JAWAII_SERENADE (5362)",
+      "sourceHeader": "Jawaii Serenade / Serenata de Jawaii",
+      "revision": 46215
+    },
+    "10558": {
+      "id": 5369,
+      "sourceCode": "EM_DIAMOND_STORM (5369)",
+      "sourceHeader": "Diamond Storm / Tormenta de Diamantes",
+      "revision": 52035
+    },
+    "10562": {
+      "id": 5373,
+      "sourceCode": "EM_TERRA_DRIVE (5369)",
+      "sourceHeader": "Terra Drive / Impulso de Tierra",
+      "revision": 52036
+    },
+    "11219": {
+      "id": 5407,
+      "sourceCode": "NW_SPIRAL_SHOOTING (i5407)",
+      "sourceHeader": "Spiral Shooting / Tiro en Espiral",
+      "revision": 51633
+    },
+    "11338": {
+      "id": 5448,
+      "sourceCode": "SH_BLESSING_OF_MYSTICAL_CREATURES (5448)",
+      "sourceHeader": "Blessing of Mystical Creatures / Bendición de la Naturaleza",
+      "revision": 51091
+    }
+  },
+  "clanDialogue": {
+    "9iXkCw": 9901,
+    "FibkCw": 9902,
+    "hHKFAg": 9903,
+    "EibkCw": 9904
+  },
+  "interface": {
+    "MSI_ADVENTURER_AGENCY": {
+      "section": [
+        98,
+        "Agência_de_Aventuras"
+      ],
+      "variants": {
+        "en": {
+          "Adventurer's Brokerage": "MSI_MENU_ICON_ADVENTURER_AGENCY"
+        },
+        "es": {
+          "Agencia de Aventureros": "MSI_CANNOT_REGISTER_PARTY",
+          "Billetera del aventurero": "MSI_MENU_ICON_ADVENTURER_AGENCY"
+        },
+        "pt": {
+          "Adventurer's Brokerage": "MSI_MENU_ICON_ADVENTURER_AGENCY"
+        }
+      }
+    }
+  },
+  "monsterDialogue": {
+    "2549": {
+      "key": "98uWCA",
+      "code": "GEFFEN_MAGE_1",
+      "sourcePage": 6358,
+      "pt": "Alphard",
+      "section": [
+        6358,
+        "Oponentes"
+      ]
+    },
+    "2550": {
+      "key": "+8uWCA",
+      "code": "GEFFEN_MAGE_2",
+      "sourcePage": 6358,
+      "pt": "Sirius",
+      "section": [
+        6358,
+        "Oponentes"
+      ]
+    },
+    "2551": {
+      "key": "V9iZCA",
+      "code": "GEFFEN_MAGE_3_1",
+      "sourcePage": 6358,
+      "pt": "Lechenie",
+      "ptAliases": [
+        "Gatuna de Geffen",
+        "Lechenie, a Gatuna"
+      ],
+      "section": [
+        6358,
+        "Oponentes"
+      ]
+    },
+    "2552": {
+      "key": "RdiZCA",
+      "code": "GEFFEN_MAGE_3_2",
+      "sourcePage": 6358,
+      "pt": "Ordre",
+      "ptAliases": [
+        "Ordre, o Valentão"
+      ],
+      "section": [
+        6358,
+        "Oponentes"
+      ]
+    },
+    "2553": {
+      "key": "MNiZCA",
+      "code": "GEFFEN_MAGE_3_3",
+      "sourcePage": 6358,
+      "pt": "Pemont",
+      "ptAliases": [
+        "Bandido de Geffen",
+        "Pemont, o Bandido"
+      ],
+      "section": [
+        6358,
+        "Oponentes"
+      ]
+    },
+    "2554": {
+      "key": "AMyWCA",
+      "code": "GEFFEN_MAGE_4",
+      "sourcePage": 6358,
+      "pt": "Mirzam",
+      "section": [
+        6358,
+        "Oponentes"
+      ]
+    },
+    "2555": {
+      "key": "BMyWCA",
+      "code": "GEFFEN_MAGE_5",
+      "sourcePage": 6358,
+      "pt": "Muliephen",
+      "ptAliases": [
+        "Muliphen"
+      ],
+      "section": [
+        6358,
+        "Oponentes"
+      ]
+    },
+    "2556": {
+      "key": "CMyWCA",
+      "code": "GEFFEN_MAGE_6",
+      "sourcePage": 6358,
+      "pt": "Wezen",
+      "section": [
+        6358,
+        "Oponentes"
+      ]
+    },
+    "2557": {
+      "key": "DMyWCA",
+      "code": "GEFFEN_MAGE_7",
+      "sourcePage": 6358,
+      "pt": "Wei",
+      "regionalNotice98": {
+        "es": "Wei",
+        "en": "Kuro Akuma",
+        "pt": "Wei"
+      },
+      "section": [
+        6358,
+        "Oponentes"
+      ]
+    },
+    "2558": {
+      "key": "EcyWCA",
+      "code": "GEFFEN_MAGE_8",
+      "sourcePage": 6358,
+      "pt": "Sargas",
+      "section": [
+        6358,
+        "Oponentes"
+      ]
+    },
+    "2559": {
+      "key": "FcyWCA",
+      "code": "GEFFEN_MAGE_9",
+      "sourcePage": 6358,
+      "pt": "Shaula",
+      "section": [
+        6358,
+        "Oponentes"
+      ]
+    },
+    "2560": {
+      "key": "GcyWCA",
+      "code": "GEFFEN_MAGE_10",
+      "sourcePage": 6358,
+      "pt": "Ahdara",
+      "section": [
+        6358,
+        "Oponentes"
+      ]
+    },
+    "2561": {
+      "key": "HcyWCA",
+      "code": "GEFFEN_MAGE_11",
+      "sourcePage": 6358,
+      "pt": "Procyon",
+      "regionalNotice98": {
+        "en": "Juu",
+        "es": "Procyon",
+        "pt": "Procyon"
+      },
+      "section": [
+        6358,
+        "Oponentes"
+      ]
+    },
+    "2562": {
+      "key": "IcyWCA",
+      "code": "GEFFEN_MAGE_12",
+      "sourcePage": 6358,
+      "pt": "Atria",
+      "section": [
+        6358,
+        "Oponentes"
+      ]
+    },
+    "2563": {
+      "key": "JcyWCA",
+      "code": "FEI_KANABIAN",
+      "sourcePage": 6358,
+      "pt": "Fay Kanavion",
+      "regionalNotice98": {
+        "en": "Fay Kanabion",
+        "es": "Fei Canabian",
+        "pt": "Fay Kanavion"
+      },
+      "section": [
+        6358,
+        "Oponentes"
+      ]
+    },
+    "2565": {
+      "key": "G9mZCA",
+      "code": "ALPHONSE",
+      "sourcePage": 6358,
+      "pt": "Alphonse",
+      "ptAliases": [
+        "Alfonso"
+      ],
+      "section": [
+        6358,
+        "Oponentes"
+      ]
+    },
+    "2566": {
+      "key": "HNmZCA",
+      "code": "ALPHONSE_JR",
+      "sourcePage": 6358,
+      "pt": "Alphonse Jr.",
+      "ptAliases": [
+        "Alfonsos Jr."
+      ],
+      "section": [
+        6358,
+        "Oponentes"
+      ]
+    },
+    "2567": {
+      "key": "6sqWCA",
+      "code": "E_GEFFEN_MAGE_3_2",
+      "sourcePage": 6358,
+      "pt": "Valentão de Geffen",
+      "ptAliases": [
+        "Valentões de Geffen"
+      ]
+    },
+    "2568": {
+      "key": "58qWCA",
+      "code": "E_GEFFEN_MAGE_3_3",
+      "sourcePage": 6358,
+      "pt": "Bandido de Geffen",
+      "ptAliases": [
+        "Bandidos de Geffen"
+      ]
+    },
+    "2914": {
+      "key": "VMuWCA",
+      "code": "E_GEFFEN_MAGE_3_1",
+      "sourcePage": 6358,
+      "pt": "Gatuna de Geffen"
+    },
+    "3175": {
+      "key": "aY4B",
+      "code": "E1_ROTAR_ZAIRO",
+      "sourcePage": 8108,
+      "pt": "Giro-Goblin Invasor",
+      "databaseLabels": {
+        "es": "Invasores"
+      }
+    },
+    "3176": {
+      "key": "aI4B",
+      "code": "E1_GREMLIN",
+      "sourcePage": 8108,
+      "pt": "Gremlin Invasor",
+      "databaseLabels": {
+        "es": "Invasores"
+      }
+    },
+    "3177": {
+      "key": "ZY4B",
+      "code": "E1_BEHOLDER",
+      "sourcePage": 8108,
+      "pt": "Beholder Invasor",
+      "databaseLabels": {
+        "es": "Invasores"
+      }
+    },
+    "3178": {
+      "key": "ZI4B",
+      "code": "E1_ACIDUS",
+      "sourcePage": 8108,
+      "pt": "Wyvern Dourado",
+      "databaseLabels": {
+        "es": "Invasores",
+        "pt": "Wyvern Azul"
+      }
+    },
+    "3179": {
+      "key": "Y44B",
+      "code": "E1_ACIDUS_",
+      "sourcePage": 8108,
+      "pt": "Wyvern Azul",
+      "databaseLabels": {
+        "es": "Invasores",
+        "pt": "Wyvern Dourado"
+      }
+    },
+    "3180": {
+      "key": "Z44B",
+      "code": "E1_G_S_NYDHOG",
+      "sourcePage": 8108,
+      "pt": "Wyvern Gigante",
+      "databaseLabels": {
+        "es": "Invasores"
+      }
+    },
+    "3181": {
+      "key": "Zo4B",
+      "code": "E1_FELOCK",
+      "sourcePage": 8108,
+      "pt": "Capitão Ferlock",
+      "databaseLabels": {
+        "es": "Ferlock"
+      }
+    },
+    "3182": {
+      "key": "cI4B",
+      "code": "E2_ROTAR_ZAIRO",
+      "sourcePage": 8108,
+      "pt": "Giro-Goblin Invasor",
+      "databaseLabels": {
+        "es": "Invasores"
+      }
+    },
+    "3183": {
+      "key": "b44B",
+      "code": "E2_GREMLIN",
+      "sourcePage": 8108,
+      "pt": "Gremlin Invasor",
+      "databaseLabels": {
+        "es": "Invasores"
+      }
+    },
+    "3184": {
+      "key": "bI4B",
+      "code": "E2_BEHOLDER",
+      "sourcePage": 8108,
+      "pt": "Beholder Invasor",
+      "databaseLabels": {
+        "es": "Invasores"
+      }
+    },
+    "3185": {
+      "key": "a44B",
+      "code": "E2_ACIDUS",
+      "sourcePage": 8108,
+      "pt": "Wyvern Dourado",
+      "databaseLabels": {
+        "es": "Invasores",
+        "pt": "Wyvern Azul"
+      }
+    },
+    "3186": {
+      "key": "ao4B",
+      "code": "E2_ACIDUS_",
+      "sourcePage": 8108,
+      "pt": "Wyvern Azul",
+      "databaseLabels": {
+        "es": "Invasores",
+        "pt": "Wyvern Dourado"
+      }
+    },
+    "3187": {
+      "key": "bo4B",
+      "code": "E2_G_S_NYDHOG",
+      "sourcePage": 8108,
+      "pt": "Wyvern Gigante",
+      "databaseLabels": {
+        "es": "Invasores"
+      }
+    },
+    "3188": {
+      "key": "bY4B",
+      "code": "E2_FELOCK",
+      "sourcePage": 8108,
+      "pt": "Capitão Ferlock",
+      "databaseLabels": {
+        "es": "Ferlock"
+      }
+    }
+  },
+  "statTooltips": {
+    "POD": {
+      "items": [
+        311076,
+        311077
+      ]
+    },
+    "SAB": {
+      "items": [
+        311078,
+        311079
+      ]
+    },
+    "FEI": {
+      "items": [
+        311080,
+        311081
+      ]
+    },
+    "STA": {
+      "items": [
+        311082,
+        311083
+      ]
+    },
+    "CRV": {
+      "items": [
+        311084,
+        311085
+      ]
+    },
+    "CON": {
+      "items": [
+        311086,
+        311087
+      ]
+    },
+    "C.Mais": {
+      "items": [
+        24761
+      ],
+      "spelling": {
+        "en": "H.Plus"
+      }
+    },
+    "T.CRIT": {
+      "items": [
+        300366,
+        300368
+      ],
+      "spelling": {
+        "en": "C.Rate",
+        "pt": "T.CRÍT"
+      }
+    },
+    "CRIT": {
+      "items": [
+        300366,
+        300368
+      ],
+      "spelling": {
+        "pt": "CRÍT"
+      }
+    }
+  }
+}

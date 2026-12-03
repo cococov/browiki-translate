@@ -1,0 +1,286 @@
+"""Build the wiki's trilingual name index from versioned LATAM inputs and reviewed exceptions."""
+import argparse
+import hashlib
+import html
+import json
+import re
+import tomllib
+from collections import defaultdict
+from pathlib import Path
+
+DATA = Path(__file__).resolve().parents[1] / "data"
+LANGUAGES = ("pt", "es", "en")
+DATABASE = re.compile(r'/database/(item|monster)/(\d+)(?:[/#?"<]|$)')
+COORD = re.compile(r'<span>([\w@-]+)</span>\s*<span>(\d+)</span>\s*<span>(\d+)</span>')
+ANCHOR = re.compile(r'<a\b[^>]*\bhref="(?:https?:)?//(?:www\.)?divine-pride\.net/database/(item|monster)/(\d+)(?:[^"]*)"[^>]*>(.*?)</a>', re.I | re.S)
+NAME = re.compile(r"(?:\(Visual\) )?[\wÀ-ÿ][\wÀ-ÿ '\u2019./:+!?()-]{0,68}", re.UNICODE)
+COLOR = re.compile(r"\^[0-9A-Fa-f]{6}")
+
+
+def load(path):
+    return json.loads(path.read_bytes())
+
+
+def compact(value):
+    return json.dumps(value, ensure_ascii=False, separators=(",", ":"))
+
+
+def named(raw, evidence="client"):
+    return {lang: [raw[lang].strip(), evidence] for lang in LANGUAGES if raw.get(lang, "").strip()}
+
+
+def build(manifest, navigation, originals, item_dir):
+    wiki = load(DATA / "terminology.json")
+    catalog = {p["id"]: p for p in load(DATA / "catalog.json")["pages"]}
+    known = load(DATA / "latam-names.json")
+    decisions = load(DATA / "game-term-decisions.json")
+    client = {(r["kind"], r["id"]): r for r in manifest["records"]}
+    entities = {}
+    seen_in = defaultdict(set)
+    header_names = {}
+    witnesses = defaultdict(lambda: defaultdict(set))
+    points = set()
+    linked = defaultdict(set)
+    quest_witness = {page: clue for page, clue in decisions["quests"].values()}
+    revisions = {}
+    for edition in load(DATA / "translations.json"):
+        page, revision = edition["id"], edition["sourceRevision"]
+        if revisions.setdefault(page, revision) != revision:
+            raise ValueError(f"Published editions for {page} reference different Portuguese snapshots")
+    for page, revision in revisions.items():
+        original = load(originals / f"{page}.json")
+        if original["id"] != page or original["sourceRevision"] != revision:
+            raise ValueError(f"Source revision mismatch for {page}")
+        if page in quest_witness and quest_witness[page].casefold() not in html.unescape(original["html"]).casefold():
+            raise ValueError(f"Quest evidence absent from revision {revision}: {quest_witness[page]}")
+        for kind, id_ in DATABASE.findall(original["html"]):
+            linked[kind].add(int(id_))
+            seen_in[kind, int(id_)].add((page, revision))
+        if info := decisions["additionalSkills"].get(str(page)):
+            header_text = html.unescape(re.sub(r"<[^>]+>", "", original["html"].split("</table>", 1)[0]))
+            if info["revision"] != revision or info["sourceCode"] not in header_text or info["sourceHeader"] not in header_text:
+                raise ValueError(f"Skill-header witness changed on page {page}, revision {revision}")
+        if str(page) in wiki["skillTitles"] or str(page) in decisions["additionalSkills"]:
+            table = original["html"].split("</table>", 1)[0]
+            for row in table.split("</tr>")[:3]:
+                small = re.search(r"<small\b[^>]*>\s*<b\b[^>]*>([^<>]+)</b>\s*</small>", row, re.I)
+                if not small:
+                    continue
+                pair = html.unescape(small[1]).strip().split(" / ")
+                if len(pair) == 1 and page == 963 and pair[0] == "Return to Eclage":
+                    header_names[page] = {"en": pair[0]}
+                    break
+                if len(pair) == 2:
+                    header_names[page] = {"en": pair[0].strip(), "es": pair[1].strip()}
+                    break
+        for kind, id_, label in ANCHOR.findall(original["html"]):
+            text = " ".join(html.unescape(re.sub(r"<[^>]+>", " ", label)).split())
+            if text:
+                witnesses[kind, int(id_)][text].add((page, revision))
+        points.update((m, int(x), int(y)) for m, x, y in COORD.findall(original["html"]))
+
+    def from_wiki(page):
+        return {"page": page, "revision": revisions[page], "wikiTitle": catalog[page]["title"]}
+
+    item_tables = {l: {r["id"]: r for r in load(item_dir / f"{l}.json")} for l in LANGUAGES}
+    fallback_items = {l: {i: r["name"] for i, r in table.items() if r.get("name")}
+                      for l, table in item_tables.items()}
+    item_versions = {l: hashlib.sha256((item_dir / f"{l}.json").read_bytes()).hexdigest() for l in LANGUAGES}
+    published_items = load(DATA / "item-names.json")
+    for kind, ids in linked.items():
+        if kind == "item":
+            ids.update(map(int, published_items))
+        for id_ in ids:
+            record = client.get((kind, id_), {})
+            names = named(record.get("names", {}))
+            other_version = {}
+            if kind == "item":
+                for l in LANGUAGES:
+                    term = fallback_items[l].get(id_)
+                    current = published_items.get(str(id_), {}).get(l)
+                    if term and (l not in names or current == term and names[l][0] != term):
+                        if l in names:
+                            other_version[l] = [names[l][0]]
+                        names[l] = [term, "client-items"]
+                    elif term and names.get(l, [None])[0] != term:
+                        other_version[l] = [term]
+            row = {"names": names}
+            if other_version:
+                row["clientAliases"] = other_version
+            missing = [lang for lang in LANGUAGES if lang not in names]
+            if missing:
+                row["seenIn"] = sorted(seen_in[kind, id_])
+                evidence = witnesses[kind, id_]
+                row["witnesses"] = {label: sorted(locations) for label, locations in sorted(evidence.items())}
+                candidates = [label for label in evidence if NAME.fullmatch(label)
+                              and not label[0].isdigit() and len(label.split()) <= 8
+                              and label.casefold() not in {"aqui", "item", "monstro", "link", "imagem"}]
+                # Only a single, non-contextual source label can stand in for an unattested name.
+                if len(evidence) == len(candidates) == 1:
+                    for lang in missing:
+                        names[lang] = [candidates[0], "browiki" if lang == "pt" else "provisional"]
+                else:
+                    row["pending"] = missing
+            entities[f"{kind}:{id_}"] = row
+
+    for skill_id, page in wiki["skillPages"].items():
+        record = client.get(("skill", int(skill_id)), {})
+        client_names = record.get("names", {})
+        tooltips = record.get("descriptions", {})
+        labels = wiki["skillTitles"][str(page)]
+        names = {}
+        aliases = {}
+        for locale in LANGUAGES:
+            canonical = client_names.get(locale, "").strip()
+            tooltip = COLOR.sub("", (tooltips.get(locale) or [""])[0]).strip()
+            term = (canonical or catalog[page]["title"]) if locale == "pt" else labels[locale]
+            status = "browiki" if locale == "pt" else "editorial"
+            if canonical and term.casefold() == canonical.casefold():
+                status = "client"
+            elif tooltip and term.casefold() == tooltip.casefold():
+                status = "tooltip"
+            names[locale] = [term, status]
+            if canonical and canonical != term:
+                aliases[locale] = [canonical]
+        result = entities[f"skill:{skill_id}"] = {**from_wiki(page), "names": names}
+        if page in header_names:
+            result["browikiHeader"] = header_names[page]
+        if record.get("code"):
+            result["code"] = record["code"]
+        if aliases:
+            result["clientAliases"] = aliases
+
+    for page, info in decisions["additionalSkills"].items():
+        page, number = int(page), info["id"]
+        record = client["skill", number]
+        if record["names"]["pt"] != catalog[page]["title"] or f"skill:{number}" in entities:
+            raise ValueError(f"Ambiguous skill identity on page {page}")
+        row = {**from_wiki(page), "names": named(record["names"]), "code": record["code"],
+               "sourceCode": info["sourceCode"]}
+        pair = info["sourceHeader"].split(" / ")
+        row["browikiHeader"] = dict(zip(("en", "es"), pair))
+        entities[f"skill:{number}"] = row
+
+    for section, group in known.items():
+        for page_id, row in group.items():
+            page = int(page_id)
+            kind = {"classes": "class", "instances": "instance", "guides": "guide"}[section]
+            key = row.get("client") or row.get("tracker") or page_id
+            names = named(row, "editorial")
+            if section == "classes":
+                job_id = navigation["jobs"].get(key)
+                job_names = client.get(("job", job_id), {}).get("names", {})
+                for lang in LANGUAGES:
+                    if job_names.get(lang) == row[lang]:
+                        names[lang] = [row[lang], "client"]
+            elif row.get("source"):
+                # Existing citations attest the Spanish spelling; other locales require their own source.
+                names["es"] = [row["es"], row["source"]]
+            if names["pt"][1] == "editorial":
+                names["pt"][1] = "browiki"
+            entities[f"{kind}:{key}"] = {**from_wiki(page), "names": names}
+            if section == "classes" and job_id is not None:
+                entities[f"{kind}:{key}"]["gameId"] = job_id
+
+    stat_labels = tomllib.loads((DATA / "stat-terminology.toml").read_text())["labels"]
+    base_stats = {"FOR", "AGI", "VIT", "INT", "DES", "SOR"}
+    for pt, (en, es) in {**{s: [s, s] for s in base_stats}, **stat_labels}.items():
+        source = "gravity-stats" if pt in base_stats else "editorial"
+        entities["attribute:" + pt] = {"names": named({"pt": pt, "en": en, "es": es}, source)}
+
+    for label, info in decisions["statTooltips"].items():
+        row = entities["attribute:" + label]
+        for lang in LANGUAGES:
+            witness = info.get("spelling", {}).get(lang, row["names"][lang][0])
+            token = re.compile(r"(?<![\w.])" + re.escape(witness) + r"(?![\w.])", re.I)
+            for item in info["items"]:
+                description = COLOR.sub("", item_tables[lang][item]["description"])
+                if not token.search(description):
+                    raise ValueError(f"{lang} {label} absent from tooltip {item}")
+            if lang == "pt" and witness != row["names"][lang][0]:
+                row["ptAliases"] = [row["names"][lang][0]]
+            row["names"][lang] = [witness, "client-items"]
+        row["tooltipItems"] = info["items"]
+
+    map_ids = {m for m, _, _ in points} | set(decisions["maps"])
+    for code in map_ids:
+        if row := navigation["maps"].get(code):
+            entities["map:" + code] = {"names": named(row)}
+    for id_, row in navigation["npcs"].items():
+        point = (row["map"], row["x"], row["y"])
+        if point in points or str(id_) in decisions["npcs"]:
+            entities[f"npc:{id_}"] = {"at": list(point), "names": named(row["names"])}
+
+    for code, page in decisions["maps"].items():
+        row = entities["map:" + code]
+        row.update(from_wiki(page))
+        row["display"] = {lang: value[0].split(",", 1)[0] for lang, value in row["names"].items()}
+        for lang, label in decisions.get("mapShortNames", {}).get(code, {}).items():
+            if label.casefold() not in row["names"][lang][0].casefold():
+                raise ValueError(f"Map label {label} missing from {code}/{lang}")
+            row["display"][lang] = label
+
+    for quest_id, (page, witness) in decisions["quests"].items():
+        names = named(navigation["quests"][quest_id])
+        if catalog[page]["title"].casefold() not in {names["pt"][0].casefold(), decisions.get("questWikiAliases", {}).get(quest_id, "").casefold()}:
+            raise ValueError(f"Quest title differs from the attested bROWiki source on {page}")
+        entities[f"quest:{quest_id}"] = {**from_wiki(page), "names": names, "sourceWitness": witness}
+    for number, info in decisions["monsterDialogue"].items():
+        dialogue = navigation["dialogue"][info["key"]]
+        if client["monster", int(number)]["code"] != info["code"] or dialogue["names"]["pt"] != info["pt"]:
+            raise ValueError(f"Monster identity changed for {number}")
+        row = entities["monster:" + number]
+        row.update(names=named(dialogue["names"], "client-dialogue"), code=info["code"],
+                   sourcePage=info["sourcePage"], dialogueKey=info["key"], dialogueFile=dialogue["path"])
+        row.pop("pending", None)
+        for field in ("ptAliases", "databaseLabels", "section"):
+            if field in info:
+                row[field] = info[field]
+        if "regionalNotice98" in info:
+            row["regionalAliases"] = {lang: [[name, "gravity-fenrir"]] for lang, name in info["regionalNotice98"].items()
+                                      if name != row["names"][lang][0]}
+    for key, page in decisions["clanDialogue"].items():
+        dialogue = navigation["dialogue"][key]
+        entities["clan:" + key] = {"names": named(dialogue["names"], "client-dialogue"),
+                                  "sourcePage": page, "dialogueFile": dialogue["path"]}
+
+    ui_source = decisions["sources"]["client-interface"]
+    ui_source["sha256"] = navigation["hashes"][ui_source["file"]]
+    for key, config in decisions["interface"].items():
+        messages = navigation["interfaceMessages"]
+        record = {"names": named(messages[key], "client-interface"), "sourceFile": ui_source["file"],
+                  "section": config["section"], "clientAliases": {}, "aliasKeys": {}}
+        for lang, variants in config["variants"].items():
+            for alias, message_key in variants.items():
+                if alias not in messages[message_key][lang]:
+                    raise ValueError(f"Missing UI variant {alias} in {message_key}/{lang}")
+                record["clientAliases"].setdefault(lang, []).append(alias)
+                record["aliasKeys"].setdefault(lang, {})[alias] = message_key
+        entities["ui:" + key] = record
+
+    for key, decision in decisions["entities"].items():
+        row = entities.setdefault(key, {})
+        if "page" in decision:
+            row.update(from_wiki(decision["page"]))
+        row.update({k: v for k, v in decision.items() if k != "page"})
+        if row.get("pending"):
+            row["pending"] = [l for l in row["pending"] if l not in row["names"]]
+            if not row["pending"]:
+                del row["pending"]
+
+    meta = {"clientItems": item_versions, "client": manifest["sourceHash"], "navigation": hashlib.sha256(compact(navigation["hashes"]).encode()).hexdigest(),
+            "unreadableNavigationTables": navigation.get("unreadableLocaleFiles", []), "sources": decisions["sources"]}
+    return '{\n"provenance":' + compact(meta) + ',\n"entities":{\n' + ",\n".join(
+        compact(k) + ":" + compact(row) for k, row in sorted(entities.items())) + "\n}}\n"
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("manifest", type=Path)
+    parser.add_argument("navigation", type=Path)
+    parser.add_argument("originals", type=Path)
+    parser.add_argument("item_dir", type=Path)
+    parser.add_argument("--output", type=Path, default=DATA / "game-terms.json")
+    options = parser.parse_args()
+    content = build(load(options.manifest), load(options.navigation), options.originals, options.item_dir)
+    options.output.write_text(content)

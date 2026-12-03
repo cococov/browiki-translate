@@ -687,20 +687,20 @@
   },
   "http://www.divine-pride.net/database/monster/2562/": {
     "Atria": [
-      "Atria",
-      "Atria"
+      "Dy",
+      "Dy"
     ]
   },
   "http://www.divine-pride.net/database/monster/2565/": {
     "Alfonso": [
-      "Alfonso",
-      "Alfonso"
+      "Alphonse",
+      "Alphonse"
     ]
   },
   "http://www.divine-pride.net/database/monster/2566/": {
     "Alfonsos Jr.": [
-      "Alfonso Jr.",
-      "Alfonso Jr."
+      "Alphonse Junior",
+      "Alphonse Junior"
     ]
   },
   "http://www.divine-pride.net/database/monster/3028/": {
@@ -771,6 +771,30 @@
     "Sino de Mordomo": [
       "Butler's Bell",
       "Campana de mayordomo"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/1093/": {
+    "Muco Pegajoso": [
+      "Empty Potion Bottle",
+      "Botella para pociones vacía"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/6857/": {
+    "Pedra Rídiga": [
+      "Hard Stone",
+      "Piedra Dura"
+    ]
+  },
+  "/wiki/2044": {
+    "Precisão": [
+      "Hit",
+      "Precisión"
+    ]
+  },
+  "/wiki/9030": {
+    "Precisão": [
+      "Precisão",
+      "Precisão"
     ]
   }
 }
