@@ -779,6 +779,1151 @@
           "client"
         ]
       }
+    },
+    "monster:3384": {
+      "names": {
+        "pt": [
+          "Poring Espacial",
+          "client-dialogue"
+        ],
+        "es": [
+          "Poring Infinito",
+          "client-dialogue"
+        ],
+        "en": [
+          "Infinite Poring",
+          "client-dialogue"
+        ]
+      },
+      "code": "MIN_PORING",
+      "sourcePage": 9285,
+      "dialogueKey": "eo8B",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv",
+      "ptAliases": [
+        "Poring"
+      ]
+    },
+    "monster:3385": {
+      "names": {
+        "pt": [
+          "Lunatico Espacial",
+          "client-dialogue"
+        ],
+        "es": [
+          "Lunático Infinito",
+          "client-dialogue"
+        ],
+        "en": [
+          "Infinite Lunatic",
+          "client-dialogue"
+        ]
+      },
+      "code": "MIN_LUNATIC",
+      "sourcePage": 9285,
+      "dialogueKey": "e48B",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv",
+      "ptAliases": [
+        "Lunático"
+      ]
+    },
+    "monster:3386": {
+      "names": {
+        "pt": [
+          "Fabre Espacial",
+          "client-dialogue"
+        ],
+        "es": [
+          "Fabre Infinito",
+          "client-dialogue"
+        ],
+        "en": [
+          "Infinite Fabre",
+          "client-dialogue"
+        ]
+      },
+      "code": "MIN_FABRE",
+      "sourcePage": 9285,
+      "dialogueKey": "fI8B",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv",
+      "ptAliases": [
+        "Fabre"
+      ]
+    },
+    "monster:3387": {
+      "names": {
+        "pt": [
+          "Picky Espacial",
+          "client-dialogue"
+        ],
+        "es": [
+          "Picky Infinito",
+          "client-dialogue"
+        ],
+        "en": [
+          "Infinite Picky",
+          "client-dialogue"
+        ]
+      },
+      "code": "MIN_PICKY",
+      "sourcePage": 9285,
+      "dialogueKey": "fY8B",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv",
+      "ptAliases": [
+        "Picky"
+      ]
+    },
+    "monster:3388": {
+      "names": {
+        "pt": [
+          "Condor Espacial",
+          "client-dialogue"
+        ],
+        "es": [
+          "Cóndor Infinito",
+          "client-dialogue"
+        ],
+        "en": [
+          "Infinite Condor",
+          "client-dialogue"
+        ]
+      },
+      "code": "MIN_CONDOR",
+      "sourcePage": 9285,
+      "dialogueKey": "fo8B",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv",
+      "ptAliases": [
+        "Condor"
+      ]
+    },
+    "monster:3389": {
+      "names": {
+        "pt": [
+          "Salgueiro Espacial",
+          "client-dialogue"
+        ],
+        "es": [
+          "Sauce Infinito",
+          "client-dialogue"
+        ],
+        "en": [
+          "Infinite Willow",
+          "client-dialogue"
+        ]
+      },
+      "code": "MIN_WILOW",
+      "sourcePage": 9285,
+      "dialogueKey": "f48B",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv",
+      "ptAliases": [
+        "Salgueiro"
+      ]
+    },
+    "monster:3390": {
+      "names": {
+        "pt": [
+          "Esporo Espacial",
+          "client-dialogue"
+        ],
+        "es": [
+          "Espora infinita",
+          "client-dialogue"
+        ],
+        "en": [
+          "Infinite Spore",
+          "client-dialogue"
+        ]
+      },
+      "code": "MIN_SPORE",
+      "sourcePage": 9285,
+      "dialogueKey": "gI8B",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv",
+      "ptAliases": [
+        "Esporo"
+      ]
+    },
+    "monster:3391": {
+      "names": {
+        "pt": [
+          "Poporing Espacial",
+          "client-dialogue"
+        ],
+        "es": [
+          "Poporing Infinito",
+          "client-dialogue"
+        ],
+        "en": [
+          "Infinite Poporing",
+          "client-dialogue"
+        ]
+      },
+      "code": "MIN_POPORING",
+      "sourcePage": 9285,
+      "dialogueKey": "gY8B",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv",
+      "ptAliases": [
+        "Poporing"
+      ]
+    },
+    "monster:3392": {
+      "names": {
+        "pt": [
+          "Fumacento Espacial",
+          "client-dialogue"
+        ],
+        "es": [
+          "Smokie Infinito",
+          "client-dialogue"
+        ],
+        "en": [
+          "Infinite Smokie",
+          "client-dialogue"
+        ]
+      },
+      "code": "MIN_SMOKIE",
+      "sourcePage": 9285,
+      "dialogueKey": "go8B",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv",
+      "ptAliases": [
+        "Fumacento"
+      ]
+    },
+    "monster:3393": {
+      "names": {
+        "pt": [
+          "Dokebi Espacial",
+          "client-dialogue"
+        ],
+        "es": [
+          "Dokebi Infinito",
+          "client-dialogue"
+        ],
+        "en": [
+          "Infinite Dokebi",
+          "client-dialogue"
+        ]
+      },
+      "code": "MIN_DOKEBI",
+      "sourcePage": 9285,
+      "dialogueKey": "g48B",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv",
+      "ptAliases": [
+        "Dokebi"
+      ]
+    },
+    "monster:3394": {
+      "names": {
+        "pt": [
+          "Pé-Grande Espacial",
+          "client-dialogue"
+        ],
+        "es": [
+          "Pie Grande Infinito",
+          "client-dialogue"
+        ],
+        "en": [
+          "Infinite Bigfoot",
+          "client-dialogue"
+        ]
+      },
+      "code": "MIN_BIGFOOT",
+      "sourcePage": 9285,
+      "dialogueKey": "hI8B",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv",
+      "ptAliases": [
+        "Pé-Grande"
+      ]
+    },
+    "monster:3395": {
+      "names": {
+        "pt": [
+          "Rabo de Verme Espacial",
+          "client-dialogue"
+        ],
+        "es": [
+          "Colagusano Infinito",
+          "client-dialogue"
+        ],
+        "en": [
+          "Infinite Wormtail",
+          "client-dialogue"
+        ]
+      },
+      "code": "MIN_WORM_TAIL",
+      "sourcePage": 9285,
+      "dialogueKey": "hY8B",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv",
+      "ptAliases": [
+        "Verme"
+      ]
+    },
+    "monster:3396": {
+      "names": {
+        "pt": [
+          "Lobo Espacial",
+          "client-dialogue"
+        ],
+        "es": [
+          "Lobo Infinito",
+          "client-dialogue"
+        ],
+        "en": [
+          "Infinite Wolf",
+          "client-dialogue"
+        ]
+      },
+      "code": "MIN_WOLF",
+      "sourcePage": 9285,
+      "dialogueKey": "ho8B",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv"
+    },
+    "monster:3397": {
+      "names": {
+        "pt": [
+          "Jiboia Espacial",
+          "client-dialogue"
+        ],
+        "es": [
+          "Serpiente infinita",
+          "client-dialogue"
+        ],
+        "en": [
+          "Infinite Snake",
+          "client-dialogue"
+        ]
+      },
+      "code": "MIN_SNAKE",
+      "sourcePage": 9285,
+      "dialogueKey": "h48B",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv",
+      "ptAliases": [
+        "Jiboia"
+      ]
+    },
+    "monster:3398": {
+      "names": {
+        "pt": [
+          "Anaconda Espacial",
+          "client-dialogue"
+        ],
+        "es": [
+          "Anacondaq Infinito",
+          "client-dialogue"
+        ],
+        "en": [
+          "Infinite Anacondaq",
+          "client-dialogue"
+        ]
+      },
+      "code": "MIN_ANACONDAQ",
+      "sourcePage": 9285,
+      "dialogueKey": "iI8B",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv",
+      "ptAliases": [
+        "Anaconda"
+      ]
+    },
+    "monster:3399": {
+      "names": {
+        "pt": [
+          "Marin Espacial",
+          "client-dialogue"
+        ],
+        "es": [
+          "Marin Infinito",
+          "client-dialogue"
+        ],
+        "en": [
+          "Infinite Marin",
+          "client-dialogue"
+        ]
+      },
+      "code": "MIN_MARIN",
+      "sourcePage": 9285,
+      "dialogueKey": "iY8B",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv",
+      "ptAliases": [
+        "Marin"
+      ]
+    },
+    "monster:3400": {
+      "names": {
+        "pt": [
+          "Muka Espacial",
+          "client-dialogue"
+        ],
+        "es": [
+          "Muka Infinito",
+          "client-dialogue"
+        ],
+        "en": [
+          "Infinite Muka",
+          "client-dialogue"
+        ]
+      },
+      "code": "MIN_MUKA",
+      "sourcePage": 9285,
+      "dialogueKey": "io8B",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv",
+      "ptAliases": [
+        "Muka"
+      ]
+    },
+    "monster:3401": {
+      "names": {
+        "pt": [
+          "PecoPeco Espacial",
+          "client-dialogue"
+        ],
+        "es": [
+          "Peco Peco Infinito",
+          "client-dialogue"
+        ],
+        "en": [
+          "Infinite Peco Peco",
+          "client-dialogue"
+        ]
+      },
+      "code": "MIN_PECOPECO",
+      "sourcePage": 9285,
+      "dialogueKey": "i48B",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv",
+      "ptAliases": [
+        "PecoPeco"
+      ]
+    },
+    "monster:3402": {
+      "names": {
+        "pt": [
+          "Deniro Espacial",
+          "client-dialogue"
+        ],
+        "es": [
+          "Deniro Infinito",
+          "client-dialogue"
+        ],
+        "en": [
+          "Infinite Deniro",
+          "client-dialogue"
+        ]
+      },
+      "code": "MIN_DENIRO",
+      "sourcePage": 9285,
+      "dialogueKey": "jI8B",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv",
+      "ptAliases": [
+        "Deniro"
+      ]
+    },
+    "monster:3403": {
+      "names": {
+        "pt": [
+          "Pierre Espacial",
+          "client-dialogue"
+        ],
+        "es": [
+          "Piere Infinito",
+          "client-dialogue"
+        ],
+        "en": [
+          "Infinite Piere",
+          "client-dialogue"
+        ]
+      },
+      "code": "MIN_PIERE",
+      "sourcePage": 9285,
+      "dialogueKey": "jY8B",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv",
+      "ptAliases": [
+        "Piere"
+      ]
+    },
+    "monster:3404": {
+      "names": {
+        "pt": [
+          "Andre Espacial",
+          "client-dialogue"
+        ],
+        "es": [
+          "André Infinito",
+          "client-dialogue"
+        ],
+        "en": [
+          "Infinite Andre",
+          "client-dialogue"
+        ]
+      },
+      "code": "MIN_ANDRE",
+      "sourcePage": 9285,
+      "dialogueKey": "jo8B",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv",
+      "ptAliases": [
+        "Andre"
+      ]
+    },
+    "monster:3405": {
+      "names": {
+        "pt": [
+          "Golem Espacial",
+          "client-dialogue"
+        ],
+        "es": [
+          "Gólem Infinito",
+          "client-dialogue"
+        ],
+        "en": [
+          "Infinite Golem",
+          "client-dialogue"
+        ]
+      },
+      "code": "MIN_GOLEM",
+      "sourcePage": 9285,
+      "dialogueKey": "j48B",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv",
+      "ptAliases": [
+        "Golem"
+      ]
+    },
+    "monster:3406": {
+      "names": {
+        "pt": [
+          "Escorpiao Espacial",
+          "client-dialogue"
+        ],
+        "es": [
+          "Escorpión Infinito",
+          "client-dialogue"
+        ],
+        "en": [
+          "Infinite Scorpion",
+          "client-dialogue"
+        ]
+      },
+      "code": "MIN_SCORPION",
+      "sourcePage": 9285,
+      "dialogueKey": "kI8B",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv",
+      "ptAliases": [
+        "Escorpião"
+      ]
+    },
+    "monster:3407": {
+      "names": {
+        "pt": [
+          "Chon Chon Espacial",
+          "client-dialogue"
+        ],
+        "es": [
+          "Chonchon Infinito",
+          "client-dialogue"
+        ],
+        "en": [
+          "Infinite Chonchon",
+          "client-dialogue"
+        ]
+      },
+      "code": "MIN_CHONCHON",
+      "sourcePage": 9285,
+      "dialogueKey": "kY8B",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv",
+      "ptAliases": [
+        "ChonChon"
+      ]
+    },
+    "monster:3408": {
+      "names": {
+        "pt": [
+          "Metaller Espacial",
+          "client-dialogue"
+        ],
+        "es": [
+          "Metalero Infinito",
+          "client-dialogue"
+        ],
+        "en": [
+          "Infinite Metaller",
+          "client-dialogue"
+        ]
+      },
+      "code": "MIN_METALLER",
+      "sourcePage": 9285,
+      "dialogueKey": "ko8B",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv",
+      "ptAliases": [
+        "Metaller"
+      ]
+    },
+    "monster:3409": {
+      "names": {
+        "pt": [
+          "Arenoso Espacial",
+          "client-dialogue"
+        ],
+        "es": [
+          "Hombre de Arena Infinito",
+          "client-dialogue"
+        ],
+        "en": [
+          "Infinite Sandman",
+          "client-dialogue"
+        ]
+      },
+      "code": "MIN_SAND_MAN",
+      "sourcePage": 9285,
+      "dialogueKey": "k48B",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv",
+      "ptAliases": [
+        "Arenoso"
+      ]
+    },
+    "monster:3410": {
+      "names": {
+        "pt": [
+          "Raggler Espacial",
+          "client-dialogue"
+        ],
+        "es": [
+          "Raggler Infinito",
+          "client-dialogue"
+        ],
+        "en": [
+          "Infinite Raggler",
+          "client-dialogue"
+        ]
+      },
+      "code": "MIN_RAGGLER",
+      "sourcePage": 9285,
+      "dialogueKey": "lI8B",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv",
+      "ptAliases": [
+        "Raggler"
+      ]
+    },
+    "monster:3411": {
+      "names": {
+        "pt": [
+          "Lavadeira Espacial",
+          "client-dialogue"
+        ],
+        "es": [
+          "Cola de dragón infinita",
+          "client-dialogue"
+        ],
+        "en": [
+          "Infinite Dragon Tail",
+          "client-dialogue"
+        ]
+      },
+      "code": "MIN_DRAGON_TAIL",
+      "sourcePage": 9285,
+      "dialogueKey": "lY8B",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv",
+      "ptAliases": [
+        "Lavadeira"
+      ]
+    },
+    "monster:3412": {
+      "names": {
+        "pt": [
+          "Grove Espacial",
+          "client-dialogue"
+        ],
+        "es": [
+          "Arboleda infinita",
+          "client-dialogue"
+        ],
+        "en": [
+          "Infinite Grove",
+          "client-dialogue"
+        ]
+      },
+      "code": "MIN_GREEN_IGUANA",
+      "sourcePage": 9285,
+      "dialogueKey": "lo8B",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv",
+      "ptAliases": [
+        "Grove"
+      ]
+    },
+    "monster:3413": {
+      "names": {
+        "pt": [
+          "Lontra Espacial",
+          "client-dialogue"
+        ],
+        "es": [
+          "Nutria Marina infinita",
+          "client-dialogue"
+        ],
+        "en": [
+          "Infinite Sea Otter",
+          "client-dialogue"
+        ]
+      },
+      "code": "MIN_SEE_OTTER",
+      "sourcePage": 9285,
+      "dialogueKey": "l48B",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv",
+      "ptAliases": [
+        "Lontra"
+      ]
+    },
+    "monster:3414": {
+      "names": {
+        "pt": [
+          "Pingu Espacial",
+          "client-dialogue"
+        ],
+        "es": [
+          "Galápago Infinito",
+          "client-dialogue"
+        ],
+        "en": [
+          "Infinite Galapago",
+          "client-dialogue"
+        ]
+      },
+      "code": "MIN_GALAPAGO",
+      "sourcePage": 9285,
+      "dialogueKey": "mI8B",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv",
+      "ptAliases": [
+        "Pingu"
+      ]
+    },
+    "monster:3415": {
+      "names": {
+        "pt": [
+          "Foca Espacial",
+          "client-dialogue"
+        ],
+        "es": [
+          "Foca infinita",
+          "client-dialogue"
+        ],
+        "en": [
+          "Infinite Seal",
+          "client-dialogue"
+        ]
+      },
+      "code": "MIN_FUR_SEAL",
+      "sourcePage": 9285,
+      "dialogueKey": "mY8B",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv",
+      "ptAliases": [
+        "Foca"
+      ]
+    },
+    "monster:3416": {
+      "names": {
+        "pt": [
+          "Crocodilo Espacial",
+          "client-dialogue"
+        ],
+        "es": [
+          "Caimán Infinito",
+          "client-dialogue"
+        ],
+        "en": [
+          "Infinite Alligator",
+          "client-dialogue"
+        ]
+      },
+      "code": "MIN_ALLIGATOR",
+      "sourcePage": 9285,
+      "dialogueKey": "mo8B",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv",
+      "ptAliases": [
+        "Crocodilo"
+      ]
+    },
+    "monster:3417": {
+      "names": {
+        "pt": [
+          "Megalodon Espacial",
+          "client-dialogue"
+        ],
+        "es": [
+          "Megalodón Infinito",
+          "client-dialogue"
+        ],
+        "en": [
+          "Infinite Megalodon",
+          "client-dialogue"
+        ]
+      },
+      "code": "MIN_MEGALODON",
+      "sourcePage": 9285,
+      "dialogueKey": "m48B",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv",
+      "ptAliases": [
+        "Megalodon"
+      ]
+    },
+    "monster:3418": {
+      "names": {
+        "pt": [
+          "Trilobita Espacial",
+          "client-dialogue"
+        ],
+        "es": [
+          "Trilobita infinita",
+          "client-dialogue"
+        ],
+        "en": [
+          "Infinite Tri Joint",
+          "client-dialogue"
+        ]
+      },
+      "code": "MIN_TRI_JOINT",
+      "sourcePage": 9285,
+      "dialogueKey": "nI8B",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv",
+      "ptAliases": [
+        "Trilobita"
+      ]
+    },
+    "monster:3419": {
+      "names": {
+        "pt": [
+          "Megalith Espacial",
+          "client-dialogue"
+        ],
+        "es": [
+          "Megalito Infinito",
+          "client-dialogue"
+        ],
+        "en": [
+          "Infinite Megalith",
+          "client-dialogue"
+        ]
+      },
+      "code": "MIN_MEGALITH",
+      "sourcePage": 9285,
+      "dialogueKey": "nY8B",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv",
+      "ptAliases": [
+        "Megalith"
+      ]
+    },
+    "monster:3420": {
+      "names": {
+        "pt": [
+          "Driade Espacial",
+          "client-dialogue"
+        ],
+        "es": [
+          "Dríada infinita",
+          "client-dialogue"
+        ],
+        "en": [
+          "Infinite Dryad",
+          "client-dialogue"
+        ]
+      },
+      "code": "MIN_DRYAD",
+      "sourcePage": 9285,
+      "dialogueKey": "no8B",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv",
+      "ptAliases": [
+        "Dríade"
+      ]
+    },
+    "monster:3421": {
+      "names": {
+        "pt": [
+          "Sapo Espacial",
+          "client-dialogue"
+        ],
+        "es": [
+          "Sapo Infinito",
+          "client-dialogue"
+        ],
+        "en": [
+          "Infinite Toad",
+          "client-dialogue"
+        ]
+      },
+      "code": "MIN_TOAD",
+      "sourcePage": 9285,
+      "dialogueKey": "n48B",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv"
+    },
+    "monster:3422": {
+      "names": {
+        "pt": [
+          "Errante Espacial",
+          "client-dialogue"
+        ],
+        "es": [
+          "Lobo Vagabundo Infinito",
+          "client-dialogue"
+        ],
+        "en": [
+          "Infinite Vagabond Wolf",
+          "client-dialogue"
+        ]
+      },
+      "code": "MIN_VAGABOND_WOLF",
+      "sourcePage": 9285,
+      "dialogueKey": "oI8B",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv",
+      "ptAliases": [
+        "Lobo Espacial"
+      ]
+    },
+    "monster:3423": {
+      "names": {
+        "pt": [
+          "Vocal Espacial",
+          "client-dialogue"
+        ],
+        "es": [
+          "Vocal Infinito",
+          "client-dialogue"
+        ],
+        "en": [
+          "Infinite Vocal",
+          "client-dialogue"
+        ]
+      },
+      "code": "MIN_VOCAL",
+      "sourcePage": 9285,
+      "dialogueKey": "oY8B",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv"
+    },
+    "monster:3424": {
+      "names": {
+        "pt": [
+          "Eclipse Espacial",
+          "client-dialogue"
+        ],
+        "es": [
+          "Eclipse Infinito",
+          "client-dialogue"
+        ],
+        "en": [
+          "Infinite Eclipse",
+          "client-dialogue"
+        ]
+      },
+      "code": "MIN_ECLIPSE",
+      "sourcePage": 9285,
+      "dialogueKey": "oo8B",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv"
+    },
+    "monster:3425": {
+      "names": {
+        "pt": [
+          "Quimera Espacial",
+          "client-dialogue"
+        ],
+        "es": [
+          "Quimera Infinita",
+          "client-dialogue"
+        ],
+        "en": [
+          "Infinite Chimera",
+          "client-dialogue"
+        ]
+      },
+      "code": "MIN_CHIMERA",
+      "sourcePage": 9285,
+      "dialogueKey": "o48B",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv",
+      "ptAliases": [
+        "Quimera Infinita"
+      ]
+    },
+    "monster:3426": {
+      "names": {
+        "pt": [
+          "Eddga Espacial",
+          "client-dialogue"
+        ],
+        "es": [
+          "Eddga Infinito",
+          "client-dialogue"
+        ],
+        "en": [
+          "Infinite Eddga",
+          "client-dialogue"
+        ]
+      },
+      "code": "MIN_EDDGA",
+      "sourcePage": 9285,
+      "dialogueKey": "pI8B",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv"
+    },
+    "monster:3427": {
+      "names": {
+        "pt": [
+          "Osiris Espacial",
+          "client-dialogue"
+        ],
+        "es": [
+          "Osiris Infinito",
+          "client-dialogue"
+        ],
+        "en": [
+          "Infinite Osiris",
+          "client-dialogue"
+        ]
+      },
+      "code": "MIN_OSIRIS",
+      "sourcePage": 9285,
+      "dialogueKey": "pY8B",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv",
+      "ptAliases": [
+        "Osíris Espacial"
+      ]
+    },
+    "monster:3428": {
+      "names": {
+        "pt": [
+          "Freeoni Espacial",
+          "client-dialogue"
+        ],
+        "es": [
+          "Phreeoni Infinito",
+          "client-dialogue"
+        ],
+        "en": [
+          "Infinite Phreeoni",
+          "client-dialogue"
+        ]
+      },
+      "code": "MIN_PHREEONI",
+      "sourcePage": 9285,
+      "dialogueKey": "po8B",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv"
+    },
+    "monster:3429": {
+      "names": {
+        "pt": [
+          "Orc Heroi Espacial",
+          "client-dialogue"
+        ],
+        "es": [
+          "Héroe Orco Infinito",
+          "client-dialogue"
+        ],
+        "en": [
+          "Infinite Orc Hero",
+          "client-dialogue"
+        ]
+      },
+      "code": "MIN_ORK_HERO",
+      "sourcePage": 9285,
+      "dialogueKey": "p48B",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv",
+      "ptAliases": [
+        "Orc Herói Espacial"
+      ]
+    },
+    "monster:3430": {
+      "names": {
+        "pt": [
+          "Tao Gunka Espacial",
+          "client-dialogue"
+        ],
+        "es": [
+          "Tao Gunka Infinito",
+          "client-dialogue"
+        ],
+        "en": [
+          "Infinite Tao Gunka",
+          "client-dialogue"
+        ]
+      },
+      "code": "MIN_TAO_GUNKA",
+      "sourcePage": 9285,
+      "dialogueKey": "qI8B",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv"
+    },
+    "monster:3494": {
+      "names": {
+        "pt": [
+          "Poring de Ouro",
+          "client-dialogue"
+        ],
+        "es": [
+          "Poring Dorado",
+          "client-dialogue"
+        ],
+        "en": [
+          "Golden Poring",
+          "client-dialogue"
+        ]
+      },
+      "code": "IFN_POIRING",
+      "sourcePage": 9285,
+      "dialogueKey": "S4akCA",
+      "dialogueFile": "data/i18n/sc/136ffb04607d29650ddf8e4075111ba52f9698decef48ce0bd7c907f2b4b80f0.csv",
+      "clientAliases": {
+        "en": [
+          "Infinity Poring"
+        ]
+      }
+    },
+    "monster:22672": {
+      "names": {
+        "pt": [
+          "Galaring",
+          "client-dialogue"
+        ],
+        "es": [
+          "Galaring",
+          "client-dialogue"
+        ],
+        "en": [
+          "Galaring",
+          "client-dialogue"
+        ]
+      },
+      "code": "CLB_GAT_GALARING",
+      "sourcePage": 10202,
+      "dialogueKey": "CpEB",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv"
+    },
+    "monster:22673": {
+      "names": {
+        "pt": [
+          "Lula-explosiva",
+          "client-dialogue"
+        ],
+        "es": [
+          "Calamar Explosivo",
+          "client-dialogue"
+        ],
+        "en": [
+          "Squid Bomb",
+          "client-dialogue"
+        ]
+      },
+      "code": "CLB_GAT_SQUIDBOMB",
+      "sourcePage": 10202,
+      "dialogueKey": "BpEB",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv"
+    },
+    "monster:22677": {
+      "names": {
+        "pt": [
+          "Galaring Bestial",
+          "client-dialogue"
+        ],
+        "es": [
+          "Galaring Bestial",
+          "client-dialogue"
+        ],
+        "en": [
+          "Beast Galaring",
+          "client-dialogue"
+        ]
+      },
+      "code": "CLB_GAT_GALARING_EX",
+      "sourcePage": 10202,
+      "dialogueKey": "DJEB",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv"
     }
   },
   "linkedForms": {

@@ -104,6 +104,11 @@ CASES = (
      r"Al menos un integrante del grupo debe seguir a la patrulla por los 5 puntos de control"),
     (11852, 51952, "li", r"Informar número de membros",
      r"Report the patrol headcount", r"Informar el número de patrulleros"),
+    (9285, 38629, "td", r"^3 horas$", r"^3 hours$", r"^3 horas$"),
+    (9285, 38629, "li", r"desaparece assim que o andar for limpo",
+     r"disappears once the other monsters are defeated", r"desaparece cuando derrotas a los demás monstruos"),
+    (10202, 47162, "li", r"eliminar 5 Lula-explosiva e Galaring",
+     r"defeat 5 of each monster type, Squid Bomb and Galaring", r"derrota a 5 monstruos de cada tipo, Calamar Explosivo y Galaring"),
 )
 
 

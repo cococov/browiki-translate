@@ -40,7 +40,7 @@
     "title": "Episodes",
     "description": "Ragnarök Online receives regular updates called episodes, which add new maps, items, monsters, and more.",
     "automatic": true,
-    "htmlFile": "en/61-925043cee07fc72cc953.html"
+    "htmlFile": "en/61-bfb081ffc9ecb12b08da.html"
   },
   {
     "id": 61,
@@ -309,7 +309,7 @@
     "sourceRevision": 51945,
     "title": "MVP",
     "description": "How to recognize MVP monsters, who receives the MVP reward, and how its bonus EXP and item drops work.",
-    "htmlFile": "en/81-506af61ce22b866d4904.html"
+    "htmlFile": "en/81-c02437b4bcf452373159.html"
   },
   {
     "id": 81,
@@ -317,7 +317,7 @@
     "sourceRevision": 51945,
     "title": "MVP",
     "description": "Cómo reconocer a los monstruos MVP, quién recibe la recompensa y cómo se reparten los objetos y la EXP adicional.",
-    "htmlFile": "es/81-e09c8ee2915c001c4246.html"
+    "htmlFile": "es/81-8532676fe6f003eeb5d1.html"
   },
   {
     "id": 82,
@@ -398,7 +398,7 @@
     "title": "Instances",
     "description": "Instance entry, level requirements, rewards, and cooldowns.",
     "automatic": true,
-    "htmlFile": "en/89-1d85b458446124c544f3.html"
+    "htmlFile": "en/89-1969fe6f23f7bc911902.html"
   },
   {
     "id": 89,
@@ -1272,7 +1272,7 @@
     "title": "Pharos",
     "description": "The region between Morroc and Comodo is bounded by Sanderman Fortress. Its abandoned ruins make this area dangerous for beginners but ideal for explorers.",
     "automatic": true,
-    "htmlFile": "en/153-26487746db3dcb0338aa.html"
+    "htmlFile": "en/153-a39f0d52bed7e8d93e7a.html"
   },
   {
     "id": 153,
@@ -23711,10 +23711,9 @@
     "id": 9285,
     "locale": "en",
     "sourceRevision": 38629,
-    "title": "Infinite Space",
+    "title": "Infinity Space",
     "description": "Explore the rooms beneath the ruined lighthouse and uncover the secrets of Pharos.",
-    "automatic": true,
-    "htmlFile": "en/9285-3819eace09ebb171a246.html"
+    "htmlFile": "en/9285-4fd20e47eb25b1781f39.html"
   },
   {
     "id": 9285,
@@ -23722,8 +23721,7 @@
     "sourceRevision": 38629,
     "title": "Espacio Infinito",
     "description": "Explora las salas bajo el faro derrumbado y descubre los secretos de Pharos.",
-    "automatic": true,
-    "htmlFile": "es/9285-1fc1854a2c853d570f2e.html"
+    "htmlFile": "es/9285-0af61f11729f7db2fcc3.html"
   },
   {
     "id": 9327,
@@ -24902,7 +24900,7 @@
     "title": "League of Explorers",
     "description": "A group of different dimensions are looking for experienced adventurers.",
     "automatic": true,
-    "htmlFile": "en/10055-48200c002e60e7862c69.html"
+    "htmlFile": "en/10055-deacc108bc440bbc1d42.html"
   },
   {
     "id": 10055,
@@ -24911,7 +24909,7 @@
     "title": "Liga de los Exploradores",
     "description": "Un grupo de seres de otra dimensión están buscando aventureros experimentados.",
     "automatic": true,
-    "htmlFile": "es/10055-7ca3cd8dc25b661fa75d.html"
+    "htmlFile": "es/10055-e68d4239e5e2f85214c9.html"
   },
   {
     "id": 10095,
@@ -25186,18 +25184,16 @@
     "locale": "en",
     "sourceRevision": 47162,
     "title": "Gatchaman",
-    "description": "Find the guide in Morroc to enter the anomalous rift during the Gatchaman event.",
-    "automatic": true,
-    "htmlFile": "en/10202-0b60637864244e8f69c4.html"
+    "description": "Archived guide to the Gatchaman collaboration in Morroc, including the Anomaly Fissure, quests, and rewards.",
+    "htmlFile": "en/10202-839f1b42e9cfb582f9d8.html"
   },
   {
     "id": 10202,
     "locale": "es",
     "sourceRevision": 47162,
     "title": "Gatchaman",
-    "description": "Busca al guía en Morroc para entrar en la grieta anómala durante el evento Gatchaman.",
-    "automatic": true,
-    "htmlFile": "es/10202-c146811748dea869fafd.html"
+    "description": "Guía del evento de colaboración con Gatchaman en Morroc, con los pasos de la Grieta Anómala, las misiones y sus recompensas.",
+    "htmlFile": "es/10202-ebfc5dd11e38e20a6a29.html"
   },
   {
     "id": 10215,

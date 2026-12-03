@@ -2915,6 +2915,23 @@
     }
   },
   {
+    "page": 9285,
+    "revision": 38629,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "instance:espaco_infinito": "Gravity’s August 2025 developer notes in EN, ES and PT confirm Infinity Space / Espacio Infinito / Espaço Infinito, 50 rooms and reentry every three hours (https://ro.gnjoyamericas.com/en/news/update/3). QuestInfo 12365 uses the same title but tells players to wait another day. Use the regional update for the cooldown.",
+      "npc:24858": "The original marker is at cmd_fild07 (54, 277). LATAM Navi_Npc places Reckless Explorer / Exploradora Temeraria / Arqueóloga at (58, 278). Navi_Npc 24859 is the Temporary Entrance at (54, 280). Client lines 0GueCA, 3mueCA, qf+iCA and qv+iCA supply the menu labels.",
+      "monster:3494": "The instance script labels the monster Golden Poring / Poring Dorado / Poring de Ouro in line S4akCA. The global localization table calls it Infinity Poring in EN.",
+      "monster:1384": "Revision 38629 includes Flying Deleter / Deleter Volador / Exterminador among common enemies. The LATAM instance’s initial monster roster strings list the infinite variants without this entry. The guide preserves the source and the matching item link until its spawn can be checked in game."
+    },
+    "provisionalTerms": [
+      "monster:1384"
+    ]
+  },
+  {
     "page": 9331,
     "revision": 38642,
     "locales": [
@@ -3269,6 +3286,20 @@
     ],
     "notes": {
       "dialogue:automaton": "Client dialogue 720f1a9508c69a7cb4a84f15cd662bb1e19d4cedcf4c264727e17fafaf2d3817 rows lkPkBw, uUPkBw and v0PkBw specify the three selections. Rows 5UPkBw and E0TkBw identify CAROTA-88 and Blimp25 (EN) / Bimp25 (ES and PT), called Bimb25 in the source."
+    }
+  },
+  {
+    "page": 10202,
+    "revision": 47162,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "quest:24126": "LATAM QuestInfo 24126 requires 3 Galarings and 3 Squid Bombs / Calamares Explosivos / Lulas-explosivas. It precedes the Midga Missile hunt in QuestInfo 24134, which requires 5 of each and 5 Midga Powders. Daily names and quantities are drawn from 24135 and 24137–24139, and Joe’s task from 24144–24147.",
+      "event:Gatchaman": "The April 14 launch is documented in Gravity notice 313; patch notes 327 document extension through June 9. The retrospective guide gives the start and extension end as documented (https://ro.gnjoyamericas.com/en/news/notice/313 and https://ro.gnjoyamericas.com/en/news/notice/327).",
+      "npc:Anomaly Fissure Investigation Team": "QuestInfo 24128 confirms the team name at morocc (196, 261), with script line rKazDA. The separately named Anomaly Fissure Guide appears in script line 4KWzDA.",
+      "npc:Anomaly Fissure": "The original twice marks (23, 188) in Morroc. QuestInfo 24132 gives (22, 188) for the approach from the Captured Person; keep the adjacent marker as attested in the original."
     }
   },
   {
