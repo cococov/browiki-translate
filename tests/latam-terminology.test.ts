@@ -130,7 +130,10 @@ test("meteor skill pages keep local names, the original IDs and the correct mete
     assert.ok(article.includes(`rowspan="5">${one}`));
     assert.ok(article.includes(`rowspan="5">${eight}`));
     assert.doesNotMatch(article, /RAIN OF METEOR|Meteorists|Meteorology|Meteoristas|Meteorología/);
-    for (const id of [428, 7538, 10432, 11311]) {
+    const storm = body(428, locale);
+    assert.match(storm, locale === "en" ? /<th>Meteors<\/th>/u : /<th>Meteoros<\/th>/u);
+    assert.match(storm, locale === "en" ? /Hits per meteor/u : /Golpes por meteoro/u);
+    for (const id of [7538, 10432, 11311]) {
       assert.ok(body(id, locale).includes(column));
       assert.doesNotMatch(body(id, locale), /Meteorists|Meteoristas/);
     }

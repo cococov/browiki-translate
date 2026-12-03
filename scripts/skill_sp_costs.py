@@ -1,4 +1,5 @@
 """Apply reviewed regional SP costs to their source table cells by skill level."""
+import re
 
 
 def table_grid(table):
@@ -24,22 +25,33 @@ def label(cell):
 
 def cost_note(costs, historical, revision, locale):
     current = ", ".join(map(str, costs))
-    old = ", ".join(map(str, historical))
     last = len(costs)
-    flat = len(set(costs)) == 1
+    if last == 1:
+        regional = f"{costs[0]} SP"
+    elif len(set(costs)) == 1:
+        regional = (f"{costs[0]} SP en todos los niveles" if locale == "es"
+                    else f"{costs[0]} SP at every level")
+    else:
+        regional = (f"{current} SP para los niveles 1–{last}, respectivamente" if locale == "es"
+                    else f"{current} SP at levels 1–{last}, respectively")
+    if isinstance(historical, str):
+        level = "nivel de habilidad" if locale == "es" else "skill level"
+        old = re.sub(r"Nv\. da\s*habilidade", level, historical, flags=re.I)
+        if locale == "es":
+            return f"Coste de activación en LATAM: {regional}. La ficha de bROWiki (rev. {revision}) indica {old} SP."
+        return f"LATAM activation cost: {regional}. The bROWiki infobox (rev. {revision}) lists {old} SP."
+    old = ", ".join(map(str, historical))
     if locale == "es":
-        regional = (f"{costs[0]} SP en todos los niveles" if flat
-                    else f"{current} SP para los niveles 1–{last}, respectivamente")
         return f"El cliente LATAM indica {regional}. La tabla de bROWiki de la revisión {revision} indica {old} SP."
-    regional = (f"{costs[0]} SP at every level" if flat
-                else f"{current} SP at levels 1–{last}, respectively")
     return f"The LATAM client lists {regional}. The table in bROWiki revision {revision} lists {old} SP."
 
 
-def reviewed_cost_cells(root, rule, revision, locale, manifest_costs=None):
+def reviewed_cost_cells(root, rule, revision, locale, manifest_costs=None, source_code=None):
     skill = rule["skill"]
-    historical, costs = rule["browiki"], rule["latam"]
-    if rule["revision"] != revision or not costs or len(costs) != len(historical):
+    costs = rule["latam"]
+    historical = rule.get("browiki")
+    if (rule["revision"] != revision or not costs
+            or (historical is not None and len(costs) != len(historical))):
         raise ValueError(f"Invalid or stale SP cost review for skill {skill}, revision {revision}")
     if manifest_costs is not None:
         expected = dict(enumerate(costs, start=1))
@@ -53,10 +65,17 @@ def reviewed_cost_cells(root, rule, revision, locale, manifest_costs=None):
         cells = row.xpath("./td | ./th")
         if len(cells) == 2:
             values[label(cells[0])] = cells[1]
-    if "ID" not in values or not label(values["ID"]).endswith(f"({skill})"):
+    identifier = label(values["ID"]) if "ID" in values else ""
+    if not identifier or not (identifier.endswith(f"({skill})") or identifier == source_code):
         raise ValueError(f"SP cost review does not match the source skill ID {skill}")
     if "SP" not in values or len(values["SP"]):
         raise ValueError(f"Unrecognized SP infobox for skill {skill}")
+
+    if "infobox" in rule:
+        original = rule["infobox"]
+        if label(values["SP"]) != original or "table" in rule:
+            raise ValueError(f"Source infobox cost changed for skill {skill}")
+        return {values["SP"]: cost_note(costs, original, revision, locale)}
 
     grid, row_count = table_grid(tables[rule["table"]])
     # A grouped SP heading (e.g. SP drained vs. absorbed) does not name the cost.

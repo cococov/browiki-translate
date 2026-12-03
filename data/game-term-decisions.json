@@ -1623,6 +1623,169 @@
       "code": "B_TRENTINI",
       "sourcePage": 2270,
       "pt": "Cigana Trentini"
+    },
+    "1664": {
+      "key": "QYkB",
+      "code": "POTON_CANON",
+      "sourcePage": 2174,
+      "pt": "Canhão de Fóton",
+      "ptAliases": [
+        "Canhões de Fótons"
+      ]
+    },
+    "1669": {
+      "key": "RokB",
+      "code": "DIMIK",
+      "sourcePage": 2174,
+      "pt": "Dimik Roxo",
+      "ptAliases": [
+        "Seguranças",
+        "Guardas"
+      ]
+    },
+    "1674": {
+      "key": "S4kB",
+      "code": "MONEMUS",
+      "sourcePage": 2174,
+      "pt": "Monemus",
+      "ptAliases": [
+        "Interruptores"
+      ]
+    },
+    "1675": {
+      "key": "TIkB",
+      "code": "VENATU",
+      "sourcePage": 2174,
+      "pt": "Venatu Vermelho",
+      "ptAliases": [
+        "Guardas"
+      ]
+    },
+    "1956": {
+      "key": "R4oB",
+      "code": "NAGHT_SIEGER",
+      "sourcePage": 2208,
+      "pt": "Naght Sieger"
+    },
+    "1957": {
+      "key": "SIoB",
+      "code": "ENTWEIHEN",
+      "sourcePage": 2208,
+      "pt": "Entweihen Crothen"
+    },
+    "2450": {
+      "key": "wosB",
+      "code": "THIEF_PORING",
+      "sourcePage": 2303,
+      "pt": "Poring Suspeito",
+      "ptAliases": [
+        "Porings Suspeitos"
+      ]
+    },
+    "2451": {
+      "key": "w4sB",
+      "code": "BABY_STRANGE",
+      "sourcePage": 2303,
+      "pt": "Bebê Suspeito",
+      "ptAliases": [
+        "Bebê Suspeitos"
+      ]
+    },
+    "2244": {
+      "key": "NYsB",
+      "code": "QUEST_CHEN",
+      "sourcePage": 2270,
+      "pt": "Mestre",
+      "ptAliases": [
+        "Cobaias Humanas"
+      ]
+    },
+    "3029": {
+      "key": "E4wB",
+      "code": "GRIM_REAPER_ANKOU",
+      "sourcePage": 2313,
+      "pt": "Ceifador Ankou"
+    },
+    "3010": {
+      "key": "FYwB",
+      "code": "EP14_3_DEATH_A_MOB1",
+      "sourcePage": 2313,
+      "pt": "Bebê Orc Caído",
+      "ptAliases": [
+        "Filhotes de Orc Caído"
+      ]
+    },
+    "3011": {
+      "key": "FowB",
+      "code": "EP14_3_DEATH_A_MOB2",
+      "sourcePage": 2313,
+      "pt": "Filhote de Lobo Caído",
+      "ptAliases": [
+        "Filhotes de Lobo Caído"
+      ]
+    },
+    "3012": {
+      "key": "F4wB",
+      "code": "EP14_3_DEATH_A_MOB3",
+      "sourcePage": 2313,
+      "pt": "Farmiliar Caído",
+      "ptAliases": [
+        "Familiar Caídos"
+      ]
+    },
+    "3013": {
+      "key": "GIwB",
+      "code": "EP14_3_DEATH_B_MOB1",
+      "sourcePage": 2313,
+      "pt": "Orc Caído",
+      "ptAliases": [
+        "Orcs Caídos"
+      ]
+    },
+    "3014": {
+      "key": "GYwB",
+      "code": "EP14_3_DEATH_B_MOB2",
+      "sourcePage": 2313,
+      "pt": "Lobo Caído",
+      "ptAliases": [
+        "Lobos Caídos"
+      ]
+    },
+    "3015": {
+      "key": "GowB",
+      "code": "EP14_3_DEATH_B_MOB3",
+      "sourcePage": 2313,
+      "pt": "Fen Caído",
+      "ptAliases": [
+        "Fens Caídos"
+      ]
+    },
+    "3016": {
+      "key": "HYwB",
+      "code": "EP14_3_DEATH_C_MOB1",
+      "sourcePage": 2313,
+      "pt": "Orc Zumbi Caído",
+      "ptAliases": [
+        "Zumbis Caídos"
+      ]
+    },
+    "3017": {
+      "key": "G4wB",
+      "code": "EP14_3_DEATH_C_MOB2",
+      "sourcePage": 2313,
+      "pt": "Verit Caído",
+      "ptAliases": [
+        "Verits Caídos"
+      ]
+    },
+    "3018": {
+      "key": "HIwB",
+      "code": "EP14_3_DEATH_C_MOB3",
+      "sourcePage": 2313,
+      "pt": "Megalodon Caído",
+      "ptAliases": [
+        "Megalodons Caídos"
+      ]
     }
   },
   "statTooltips": {
@@ -2644,6 +2807,30 @@
       "esActor": "Comerciante errante",
       "quest": 9233,
       "field": "Description"
+    },
+    "17247": {
+      "at": [
+        "veins",
+        181,
+        166
+      ],
+      "pt": "Lockenlock",
+      "esNavigation": "Rizar",
+      "esActor": "Lockenlock",
+      "quest": 3063,
+      "field": "Title"
+    },
+    "17248": {
+      "at": [
+        "veins",
+        227,
+        127
+      ],
+      "pt": "Ivory",
+      "esNavigation": "Marfil",
+      "esActor": "Ivory",
+      "quest": 3077,
+      "field": "Title"
     }
   },
   "statusEffects": {

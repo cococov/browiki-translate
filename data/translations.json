@@ -309,7 +309,7 @@
     "sourceRevision": 51945,
     "title": "MVP",
     "description": "How to recognize MVP monsters, who receives the MVP reward, and how its bonus EXP and item drops work.",
-    "htmlFile": "en/81-8760bffc6a6101f34b73.html"
+    "htmlFile": "en/81-a6ed2d2754ba4e2825c8.html"
   },
   {
     "id": 81,
@@ -317,7 +317,7 @@
     "sourceRevision": 51945,
     "title": "MVP",
     "description": "Cómo reconocer a los monstruos MVP, quién recibe la recompensa y cómo se reparten los objetos y la EXP adicional.",
-    "htmlFile": "es/81-3b73e9c9ed299a15cd0b.html"
+    "htmlFile": "es/81-bac81f3fb561a3342d01.html"
   },
   {
     "id": 82,
@@ -362,7 +362,7 @@
     "title": "Quests",
     "description": "Find quests and learn how to complete them to earn rewards.",
     "automatic": true,
-    "htmlFile": "en/87-29cc15eaf5c21a20fac6.html"
+    "htmlFile": "en/87-edb1d67a4665ceab9ebb.html"
   },
   {
     "id": 87,
@@ -371,7 +371,7 @@
     "title": "Misiones",
     "description": "Encuentra misiones y consulta cómo completarlas para obtener recompensas.",
     "automatic": true,
-    "htmlFile": "es/87-010428f61b28baba8074.html"
+    "htmlFile": "es/87-c3a7b638291295adc50a.html"
   },
   {
     "id": 88,
@@ -664,7 +664,7 @@
     "title": "Malangdo Enchants",
     "description": "Spend coins earned from quests on Malangdo to enchant level 3 and 4 weapons.",
     "automatic": true,
-    "htmlFile": "en/109-2e1d0d96ef599c94b8f0.html"
+    "htmlFile": "en/109-58d503053bc378b29c98.html"
   },
   {
     "id": 109,
@@ -673,7 +673,7 @@
     "title": "Encantamientos de Malangdo",
     "description": "Usa las monedas que obtienes en las misiones de Malangdo para encantar armas de nivel 3 y 4.",
     "automatic": true,
-    "htmlFile": "es/109-f762883cfc4fd86b33b7.html"
+    "htmlFile": "es/109-27f722041ca6bc16388e.html"
   },
   {
     "id": 110,
@@ -1004,7 +1004,7 @@
     "title": "Veins",
     "description": "Venus is a mining city in the south of Rachel, quite away from the common shopping centers, lost in the center of a slope.",
     "automatic": true,
-    "htmlFile": "en/133-30473d6c61f57b995b93.html"
+    "htmlFile": "en/133-6efbe867c282ab654311.html"
   },
   {
     "id": 133,
@@ -1013,7 +1013,7 @@
     "title": "Veins",
     "description": "Venes es una ciudad minera al sur de Rachel, bastante lejos de los centros comerciales comunes, perdida en el centro de un desfile.",
     "automatic": true,
-    "htmlFile": "es/133-54f8d016881721e672cf.html"
+    "htmlFile": "es/133-8140e70d04275b8d0a9c.html"
   },
   {
     "id": 134,
@@ -1094,7 +1094,7 @@
     "title": "Eclage",
     "description": "The recent disturbance of the Bifröst Guardian led Midgard’s greatest adventurers to overcome the mysterious cloud that covered the passage between Jötunheimr and Alfheim,…",
     "automatic": true,
-    "htmlFile": "en/139-cd770c9e235ebbf1f6a7.html"
+    "htmlFile": "en/139-e0ae6682a8b6a658e915.html"
   },
   {
     "id": 139,
@@ -1103,7 +1103,7 @@
     "title": "Eclage",
     "description": "La reciente perturbación de la Guardia de Bifröst hizo que los mayores aventureros de Midgard vencieran la misteriosa neblina que cubría el paso entre Jötunheimr y Álfheim,…",
     "automatic": true,
-    "htmlFile": "es/139-e1f314867390902d06e2.html"
+    "htmlFile": "es/139-7386d2bdbafae5c3e559.html"
   },
   {
     "id": 140,
@@ -1937,7 +1937,7 @@
     "sourceRevision": 51413,
     "title": "Warg Strike",
     "description": "Orders your Warg to attack the target, dealing ranged physical damage.",
-    "htmlFile": "en/194-91e3048bfea62f4b8d98.html"
+    "htmlFile": "en/194-6e1d702158907ee162bf.html"
   },
   {
     "id": 194,
@@ -1945,7 +1945,7 @@
     "sourceRevision": 51413,
     "title": "Golpe de Worg",
     "description": "Ordena a tu worg que ataque al objetivo e inflija daño físico a distancia.",
-    "htmlFile": "es/194-76880180d52cb1d4d20d.html"
+    "htmlFile": "es/194-b82414d5908f4d2c404c.html"
   },
   {
     "id": 195,
@@ -1969,7 +1969,7 @@
     "sourceRevision": 47151,
     "title": "Warg Ride",
     "description": "Lets you ride a Warg. Increases movement speed.",
-    "htmlFile": "en/196-39f655e16aa8c521492c.html"
+    "htmlFile": "en/196-9a77c5e27e3a7ba78b4f.html"
   },
   {
     "id": 196,
@@ -1977,7 +1977,7 @@
     "sourceRevision": 47151,
     "title": "Cabalgada de Worg",
     "description": "Te permite montar un worg. Aumenta la velocidad de movimiento.",
-    "htmlFile": "es/196-60da1998b9dc121013c1.html"
+    "htmlFile": "es/196-49eeb3eb10583c2585e1.html"
   },
   {
     "id": 197,
@@ -2227,7 +2227,7 @@
     "sourceRevision": 46678,
     "title": "Mental Sensing",
     "description": "Performs an ensemble inspired by greed. You and the members of your party gain additional experience for both Base Level and Job Level when defeating monsters.",
-    "htmlFile": "en/214-98e31adbb7ef5bb59bc6.html"
+    "htmlFile": "en/214-0f2c206f07f6bb0c836e.html"
   },
   {
     "id": 214,
@@ -2235,7 +2235,7 @@
     "sourceRevision": 46678,
     "title": "Percepción Mental",
     "description": "Interpreta un dueto inspirado en la codicia. Tú y los miembros de tu grupo ganan más experiencia de base y de clase al derrotar monstruos.",
-    "htmlFile": "es/214-e9e7211d65c02b388d5c.html"
+    "htmlFile": "es/214-b13144894135f1d85c20.html"
   },
   {
     "id": 215,
@@ -2435,7 +2435,7 @@
     "sourceRevision": 46690,
     "title": "Lover Symphony",
     "description": "Performs a lively dance. Increases MDEF and resistance to the Ghost and Holy elements for members of your party.",
-    "htmlFile": "en/228-7a4d6d97d28450793194.html"
+    "htmlFile": "en/228-4c00d36707405250827a.html"
   },
   {
     "id": 228,
@@ -2443,7 +2443,7 @@
     "sourceRevision": 46690,
     "title": "Sinfonía del Amante",
     "description": "Interpreta una danza animada. Aumenta la DEFM y la resistencia a los elementos Fantasma y Sagrado para los miembros de tu grupo.",
-    "htmlFile": "es/228-55f9859b8f648626fb54.html"
+    "htmlFile": "es/228-2292786fe356a39e5fc5.html"
   },
   {
     "id": 229,
@@ -2547,7 +2547,7 @@
     "sourceRevision": 46699,
     "title": "Song of Despair",
     "description": "Creates a trap from a mournful sound. Temporarily immobilizes an enemy that enters the 3×3 area.",
-    "htmlFile": "en/235-90bc5b2629949df620d4.html"
+    "htmlFile": "en/235-2bc352790a0f37a678f5.html"
   },
   {
     "id": 235,
@@ -2555,7 +2555,7 @@
     "sourceRevision": 46699,
     "title": "Canción de la Desesperación",
     "description": "Crea una trampa con un sonido fúnebre. Inmoviliza temporalmente al enemigo que entra en el área de 3×3 celdas.",
-    "htmlFile": "es/235-8f4738f8df42d57c039c.html"
+    "htmlFile": "es/235-162277356bdde6c66b3e.html"
   },
   {
     "id": 236,
@@ -2579,7 +2579,7 @@
     "sourceRevision": 51416,
     "title": "Reverberation",
     "description": "Sends a sound wave through the target and nearby enemies. Deals magic damage based on the element of the equipped arrow.",
-    "htmlFile": "en/237-d3469eb1a2e653f02334.html"
+    "htmlFile": "en/237-ab979118c406dd183147.html"
   },
   {
     "id": 237,
@@ -2587,7 +2587,7 @@
     "sourceRevision": 51416,
     "title": "Reverberación",
     "description": "Envía una onda sonora que alcanza al objetivo y a los enemigos cercanos. Inflige daño mágico según el elemento de la flecha equipada.",
-    "htmlFile": "es/237-6bb42dfed157547db458.html"
+    "htmlFile": "es/237-180dfaeeadc19e362f6f.html"
   },
   {
     "id": 238,
@@ -2627,7 +2627,7 @@
     "sourceRevision": 46692,
     "title": "Moonlight Serenade",
     "description": "Performs a mystical dance. Increases the MATK of all members of your party.",
-    "htmlFile": "en/240-0dfa58a826872b037409.html"
+    "htmlFile": "en/240-01d0b501b486a7f882b4.html"
   },
   {
     "id": 240,
@@ -2635,7 +2635,7 @@
     "sourceRevision": 46692,
     "title": "Serenata de Luz de Luna",
     "description": "Interpreta una danza mística. Aumenta el ATQM de los miembros de tu grupo.",
-    "htmlFile": "es/240-979138c594aabdee45b4.html"
+    "htmlFile": "es/240-808a9da6fe5f181d1a34.html"
   },
   {
     "id": 241,
@@ -3075,7 +3075,7 @@
     "sourceRevision": 46376,
     "title": "Spear Boomerang",
     "description": "Throws the spear at the target. At level 1, it deals melee physical damage.",
-    "htmlFile": "en/269-6eb077765285abdb00a2.html"
+    "htmlFile": "en/269-6d9a87a47c51fde8d84c.html"
   },
   {
     "id": 269,
@@ -3083,7 +3083,7 @@
     "sourceRevision": 46376,
     "title": "Lanza Bumerán",
     "description": "Lanza la lanza al objetivo. En el nivel 1 inflige daño físico cuerpo a cuerpo.",
-    "htmlFile": "es/269-f883f87b0b1ad3a278dc.html"
+    "htmlFile": "es/269-c689db360f92b894dbb5.html"
   },
   {
     "id": 270,
@@ -4099,7 +4099,7 @@
     "sourceRevision": 46434,
     "title": "Banding",
     "description": "Increases DEF based on the number of party members within an 11×11 area around you. The bonus is capped at 360 DEF.",
-    "htmlFile": "en/335-c5a4e4a19ed00e306595.html"
+    "htmlFile": "en/335-bf0961b7ab4ac79cebe6.html"
   },
   {
     "id": 335,
@@ -4107,7 +4107,7 @@
     "sourceRevision": 46434,
     "title": "Formación Real",
     "description": "Aumenta la DEF según cuántos miembros de tu grupo estén en un área de 11×11 celdas a tu alrededor. La bonificación máxima es 360 DEF.",
-    "htmlFile": "es/335-af4a14bdd44aaef1614d.html"
+    "htmlFile": "es/335-ac0755b5863d6d6b47fb.html"
   },
   {
     "id": 336,
@@ -4227,7 +4227,7 @@
     "sourceRevision": 51791,
     "title": "Hesperus Lit",
     "description": "Deals melee physical damage to the target. Damage depends on the caster’s VIT and Base Level. If Inspiration is active, the skill deals additional damage.",
-    "htmlFile": "en/345-56ed1dbd76ccebd33117.html"
+    "htmlFile": "en/345-bbdef026918545f0b09e.html"
   },
   {
     "id": 345,
@@ -4235,7 +4235,7 @@
     "sourceRevision": 51791,
     "title": "Hesperus Lit",
     "description": "Inflige daño físico cuerpo a cuerpo al objetivo. El daño depende de la VIT y del nivel base del usuario. Si Inspiración está activa, la habilidad inflige daño adicional.",
-    "htmlFile": "es/345-7e9ce45fcc9a85df5bde.html"
+    "htmlFile": "es/345-2bff1b9ccbd9125d639b.html"
   },
   {
     "id": 346,
@@ -4771,7 +4771,7 @@
     "sourceRevision": 51382,
     "title": "Counter Slash",
     "description": "Requires the following stance: Counter Stance. Retaliate against an enemy attack. Deals melee physical damage and ignores the DEF of nearby opponents.",
-    "htmlFile": "en/380-231a3c908f721a5952a9.html"
+    "htmlFile": "en/380-a12795f470f1663c55d9.html"
   },
   {
     "id": 380,
@@ -4779,7 +4779,7 @@
     "sourceRevision": 51382,
     "title": "Contragolpe",
     "description": "Requiere la siguiente postura: Postura contraria. Contraataca tras un ataque enemigo. Inflige daño físico cuerpo a cuerpo e ignora la DEF de los enemigos cercanos.",
-    "htmlFile": "es/380-5a70fbf081b87b919003.html"
+    "htmlFile": "es/380-d5f5188f02cd1b63fb77.html"
   },
   {
     "id": 381,
@@ -4835,7 +4835,7 @@
     "sourceRevision": 42945,
     "title": "Close Confine",
     "description": "Restrain one target, immobilizing both of you for 10 seconds. While holding the target, you gain Flee +50. While restrained, you can use skills, use items and attack.",
-    "htmlFile": "en/384-b58a8fe9e31267c8f6bd.html"
+    "htmlFile": "en/384-38ad295980efc5067459.html"
   },
   {
     "id": 384,
@@ -4843,7 +4843,7 @@
     "sourceRevision": 42945,
     "title": "Confinamiento",
     "description": "Sujeta a un objetivo. Ambos quedan inmovilizados durante 10 segundos. Mientras sujetas al objetivo, obtienes Evasión +50.",
-    "htmlFile": "es/384-f3e6eef2f677f4e3d7de.html"
+    "htmlFile": "es/384-6fe74a9d89db3ab830ef.html"
   },
   {
     "id": 385,
@@ -5027,7 +5027,7 @@
     "sourceRevision": 46622,
     "title": "Divest Weapon",
     "description": "Try to strip the target’s weapon and temporarily prevent them from equipping another. Against monsters, reduces their ATK by 25%.",
-    "htmlFile": "en/396-b690c15bd0fb57b2b2de.html"
+    "htmlFile": "en/396-11e7c6ac90a6472fc73a.html"
   },
   {
     "id": 396,
@@ -5035,7 +5035,7 @@
     "sourceRevision": 46622,
     "title": "Quitar Arma",
     "description": "Intenta desequipar el arma del objetivo e impedirle equipar otra durante un tiempo. Contra monstruos, reduce su ATQ un 25%.",
-    "htmlFile": "es/396-d1777dca8ff7e77c1f19.html"
+    "htmlFile": "es/396-5b85bb581feb7a70a1d7.html"
   },
   {
     "id": 397,
@@ -5043,7 +5043,7 @@
     "sourceRevision": 46624,
     "title": "Divest Armor",
     "description": "Try to strip the target’s armor and temporarily prevent them from equipping another suit of armor. Against monsters, reduces their VIT by 40%.",
-    "htmlFile": "en/397-e8071259a8df321c0b77.html"
+    "htmlFile": "en/397-adc4759943ee5bcb11e7.html"
   },
   {
     "id": 397,
@@ -5051,7 +5051,7 @@
     "sourceRevision": 46624,
     "title": "Quitar Armadura",
     "description": "Intenta desequipar la armadura del objetivo e impedirle equipar otra durante un tiempo. Contra monstruos, reduce su VIT un 40%.",
-    "htmlFile": "es/397-e1fc07172d0cbb716eae.html"
+    "htmlFile": "es/397-936e6829dbe309a08ac3.html"
   },
   {
     "id": 398,
@@ -5059,7 +5059,7 @@
     "sourceRevision": 51973,
     "title": "Divest Helm",
     "description": "Try to strip the target’s upper headgear and temporarily prevent them from equipping another piece. Against monsters, reduces their INT by 40%.",
-    "htmlFile": "en/398-50b13b0e4f9cbc05bd5f.html"
+    "htmlFile": "en/398-0a3e1bdb49e213fc9610.html"
   },
   {
     "id": 398,
@@ -5067,7 +5067,7 @@
     "sourceRevision": 51973,
     "title": "Quitar Yelmo",
     "description": "Intenta desequipar el accesorio de cabeza superior del objetivo e impedirle equipar otro durante un tiempo. Contra monstruos, reduce su INT un 40%.",
-    "htmlFile": "es/398-c9554d8af3d277a8282c.html"
+    "htmlFile": "es/398-1cef788dad5c3e21130f.html"
   },
   {
     "id": 399,
@@ -5075,7 +5075,7 @@
     "sourceRevision": 46626,
     "title": "Divest Shield",
     "description": "Try to strip the target’s shield and temporarily prevent them from equipping another. Against monsters, reduces their DEF by 15%.",
-    "htmlFile": "en/399-95fd1a83a9adebdd263f.html"
+    "htmlFile": "en/399-831ffab8af157939ab43.html"
   },
   {
     "id": 399,
@@ -5083,7 +5083,7 @@
     "sourceRevision": 46626,
     "title": "Quitar Escudo",
     "description": "Intenta desequipar el escudo del objetivo e impedirle equipar otro durante un tiempo. Contra monstruos, reduce su DEF un 15%.",
-    "htmlFile": "es/399-c0e3b7be0ba090a18214.html"
+    "htmlFile": "es/399-e10ba22943aa7d704b89.html"
   },
   {
     "id": 400,
@@ -5122,18 +5122,16 @@
     "locale": "en",
     "sourceRevision": 46629,
     "title": "Counter Instinct",
-    "description": "He has his instincts. Grants a chance to reduce damage from an enemy attacking with a dagger or sword by 50%. The other half of the damage will be reflected back to the attacker.",
-    "automatic": true,
-    "htmlFile": "en/402-4264cac40894d43a18b1.html"
+    "description": "Prepare to deflect incoming attacks. Grants a chance to reduce damage from an enemy attacking with a dagger or sword by 50%. The other 50% is reflected back to the attacker.",
+    "htmlFile": "en/402-404352dda903a4a756ab.html"
   },
   {
     "id": 402,
     "locale": "es",
     "sourceRevision": 46629,
     "title": "Contrainstinto",
-    "description": "Apaga sus instintos. Otorga una probabilidad de reducir en un 50% el daño de los enemigos que te ataquen con dagas o espadas.",
-    "automatic": true,
-    "htmlFile": "es/402-637ced01376c64e89f5e.html"
+    "description": "Prepárate para desviar los ataques que recibas. Otorga una probabilidad de reducir en un 50% el daño de los enemigos que te ataquen con dagas o espadas.",
+    "htmlFile": "es/402-a15a1262358acb598505.html"
   },
   {
     "id": 403,
@@ -5156,432 +5154,388 @@
     "locale": "en",
     "sourceRevision": 46631,
     "title": "Full Divestment",
-    "description": "Preparing to shrink the target.",
-    "automatic": true,
-    "htmlFile": "en/404-04bd1167961e00461a3d.html"
+    "description": "Leave the target vulnerable by stripping their equipment. May strip the target’s armor, weapon, headgear and shield and temporarily prevent them from equipping those slots again.",
+    "htmlFile": "en/404-7ade67ac45e4abfa484e.html"
   },
   {
     "id": 404,
     "locale": "es",
     "sourceRevision": 46631,
     "title": "Despojo Total",
-    "description": "Prepararse para fragilizar el objetivo.",
-    "automatic": true,
-    "htmlFile": "es/404-f102dcd2588ad33a3f48.html"
+    "description": "Deja vulnerable al objetivo al desequiparle el equipo.",
+    "htmlFile": "es/404-451e9eaacabddfa8125a.html"
   },
   {
     "id": 406,
     "locale": "en",
     "sourceRevision": 46632,
     "title": "Body Painting",
-    "description": "Spray paint around you. Discovering opponents in Hiding or Cloaking. There is a chance to reduce the Attack speed and inflict Blindness to hidden targets.",
-    "automatic": true,
-    "htmlFile": "en/406-389622e5dd8804122760.html"
+    "description": "Splash paint around you. Reveals enemies using Hiding or Cloaking. May reduce their attack speed and inflict Blindness on hidden targets.",
+    "htmlFile": "en/406-2b4a325b6b466b9a66ef.html"
   },
   {
     "id": 406,
     "locale": "es",
     "sourceRevision": 46632,
     "title": "Pintura Corporal",
-    "description": "Escribe tinta alrededor de ti. Descubre a los oponentes en Ocultarse o Ocultamiento.",
-    "automatic": true,
-    "htmlFile": "es/406-2734641e7934f9ebede2.html"
+    "description": "Salpica pintura a tu alrededor. Revela a los enemigos que usen Ocultarse o Ocultamiento. Puede reducir su velocidad de ataque y causar Ceguera a los objetivos ocultos.",
+    "htmlFile": "es/406-4a2663c9f9cd4720dddf.html"
   },
   {
     "id": 407,
     "locale": "en",
     "sourceRevision": 51993,
     "title": "Feint Bomb",
-    "description": "Draw your own image. Get back immediately and enter. Hiding immediately afterwards. The copy explodes after 1 second, dealing melee physical damage in the area.",
-    "automatic": true,
-    "htmlFile": "en/407-42e97356436eb1101af7.html"
+    "description": "Paint a decoy of yourself. Step back instantly and enter Hiding as soon as you leave the decoy. The decoy explodes after 1 second, dealing melee physical damage in the area.",
+    "htmlFile": "en/407-3f5197cf04005345fa50.html"
   },
   {
     "id": 407,
     "locale": "es",
     "sourceRevision": 51993,
     "title": "Bomba Finta",
-    "description": "Diseña su propia imagen. Recuerda inmediatamente y entra en Ocultarse inmediatamente después.",
-    "automatic": true,
-    "htmlFile": "es/407-54fa2ff97131f9e6232a.html"
+    "description": "Pinta una copia de ti. Retrocede al instante y entra en Ocultarse en cuanto dejas la copia. La copia explota al cabo de 1 segundo e inflige daño físico cuerpo a cuerpo en el área.",
+    "htmlFile": "es/407-48b4b4c0f46df1e08862.html"
   },
   {
     "id": 408,
     "locale": "en",
     "sourceRevision": 46634,
     "title": "Shadow Spell",
-    "description": "It keeps a desire coming from the dark. Increases the MATK You have the chance to make magical. Autocast occurs when performing physical attacks body to body or at a distance.",
-    "automatic": true,
-    "htmlFile": "en/408-3296ee5c00c934b3a3c0.html"
+    "description": "Use shadow magic to turn your attacks into opportunities to cast a copied spell. Increases your MATK and grants a chance to autocast spells.",
+    "htmlFile": "en/408-8f0ff5a25c5782b0e8a7.html"
   },
   {
     "id": 408,
     "locale": "es",
     "sourceRevision": 46634,
     "title": "Hechizo de Sombra",
-    "description": "El deseo viene de las oscuras. Aumenta el ATQM Y tiene la oportunidad de autofonjar mágicas. La autoonjuración ocurre al realizar ataques físicos cuerpo a cuerpo o a distancia.",
-    "automatic": true,
-    "htmlFile": "es/408-b55a364a216c9f6c2ba8.html"
+    "description": "Usa magia de sombras para lanzar un hechizo copiado al atacar. Aumenta tu ATQM y te da una probabilidad de lanzar hechizos automáticamente.",
+    "htmlFile": "es/408-df3b2612640b802ab123.html"
   },
   {
     "id": 409,
     "locale": "en",
     "sourceRevision": 51385,
     "title": "Triangle Shot",
-    "description": "Draws a triangle with 3 arrows. Deals ranged physical damage to one target. Damage = {[Base damage + (AGI × 3)] × (Base Level ÷ 100)}%",
-    "automatic": true,
-    "htmlFile": "en/409-3dfdeb7c2ec86b5b88d1.html"
+    "description": "Draws a triangle with 3 arrows. Deals ranged physical damage to one target. Damage = {[base damage + (AGI × 3)] × (Base Level ÷ 100)}%",
+    "htmlFile": "en/409-53d62ec5828fb464d5af.html"
   },
   {
     "id": 409,
     "locale": "es",
     "sourceRevision": 51385,
     "title": "Tiro Triangular",
-    "description": "Dibuja un triángulo con 3 flechas. Inflige daño físico a distancia a un solo objetivo. Daño = {[Daño base + (AGI × 3)] × (nivel base ÷ 100)}%",
-    "automatic": true,
-    "htmlFile": "es/409-ae04dbc03a394b2e6cbc.html"
+    "description": "Dibuja un triángulo con 3 flechas. Inflige daño físico a distancia a un solo objetivo. Daño = {[daño base + (AGI × 3)] × (nivel base ÷ 100)}%",
+    "htmlFile": "es/409-1400b4c92e532d8725f2.html"
   },
   {
     "id": 410,
     "locale": "en",
     "sourceRevision": 51992,
     "title": "Urgent Escape",
-    "description": "Fug in emergency situations. It recovers immediately after installing a trap that lasts 50 seconds on the ground.",
-    "automatic": true,
-    "htmlFile": "en/410-4b7aba49a536dee6406d.html"
+    "description": "Escape an enemy by leaving a trap behind. Place a trap that lasts 50 seconds, then immediately step back.",
+    "htmlFile": "en/410-4cf262defbf34d391473.html"
   },
   {
     "id": 410,
     "locale": "es",
     "sourceRevision": 51992,
     "title": "Escape Urgente",
-    "description": "Fuga en situaciones de emergencia. Recueva inmediatamente después de instalar una trampa que dura 50 segundos en el suelo.",
-    "automatic": true,
-    "htmlFile": "es/410-24357ba341eb57498bea.html"
+    "description": "Escapa de un enemigo dejando una trampa atrás. Coloca una trampa que dura 50 segundos y retrocede al instante.",
+    "htmlFile": "es/410-9c2ab0c0c830e8df6999.html"
   },
   {
     "id": 411,
     "locale": "en",
     "sourceRevision": 46638,
     "title": "Invisibility",
-    "description": "It becomes invisible. In a special state of Hiding. In this state, it is possible to move and carry out physical attacks.",
-    "automatic": true,
-    "htmlFile": "en/411-3077eff85a1b1064f0e0.html"
+    "description": "Become invisible. Enter a special form of Hiding. While invisible, you can move and make physical attacks. Consumes SP per second. All your physical attacks gain the Ghost element.",
+    "htmlFile": "en/411-25f0fdbddd8d1999836f.html"
   },
   {
     "id": 411,
     "locale": "es",
     "sourceRevision": 46638,
     "title": "Invisibilidad",
-    "description": "Se vuelve invisible. Entra en un estado especial de Ocultarse. En este estado, es posible moverse y realizar ataques físicos.",
-    "automatic": true,
-    "htmlFile": "es/411-3497303ff844881f4e31.html"
+    "description": "Vuélvete invisible. Entra en una forma especial de Ocultarse. Mientras estés invisible, puedes moverte y realizar ataques físicos.",
+    "htmlFile": "es/411-adc3005f6b3fcebe0c1a.html"
   },
   {
     "id": 412,
     "locale": "en",
     "sourceRevision": 46639,
     "title": "Masquerade-Enervation",
-    "description": "Paints a weakening mask on the target. It gives you the opportunity to reduce the ATK and remove all the spiritual spheres. Chance = (Influence - Resistance)%",
-    "automatic": true,
-    "htmlFile": "en/412-6fa147c289a5d46fb39d.html"
+    "description": "Paints a weakening mask on the target. Has a chance to reduce the target’s ATK and remove all their Spirit Spheres. Chance = (Infliction - Resistance)%",
+    "htmlFile": "en/412-5bb0aea8795475f6500f.html"
   },
   {
     "id": 412,
     "locale": "es",
     "sourceRevision": 46639,
     "title": "Mascarada: Enervación",
-    "description": "Pinta sobre el objetivo una máscara que lo debilita. Se ofrece la oportunidad de reducir el ATQ y retirar todas las esferas espirituales. Chance = (Inflación - Resistencia)%",
-    "automatic": true,
-    "htmlFile": "es/412-bca94b5cd9c8545aaa73.html"
+    "description": "Pinta sobre el objetivo una máscara que lo debilita. Puede reducir el ATQ del objetivo y quitarle todas sus Esferas espirituales. Probabilidad = (Aplicación - Resistencia)%",
+    "htmlFile": "es/412-bec1bd8ad8b0eec4613e.html"
   },
   {
     "id": 413,
     "locale": "en",
     "sourceRevision": 46640,
     "title": "Masquerade-Gloomy",
-    "description": "Take a sad mask on the target. It gives you the opportunity to reduce the Attack speed and a Hit.",
-    "automatic": true,
-    "htmlFile": "en/413-daa3b5f83cf257925896.html"
+    "description": "Paint a gloomy mask on the target. Has a chance to reduce the target’s attack speed and accuracy.",
+    "htmlFile": "en/413-c8acb39ecd7fdb2aa4eb.html"
   },
   {
     "id": 413,
     "locale": "es",
     "sourceRevision": 46640,
     "title": "Mascarada: Melancólico",
-    "description": "Ponga una máscara triste en el objetivo. Se ofrece la oportunidad de reducir la Velocidad de ataque y a Precisión.",
-    "automatic": true,
-    "htmlFile": "es/413-0577bc7f15f70df86a9e.html"
+    "description": "Pinta una máscara triste en el objetivo. Puede reducir la velocidad de ataque y la precisión.",
+    "htmlFile": "es/413-ac4f272337e72fb41b14.html"
   },
   {
     "id": 414,
     "locale": "en",
     "sourceRevision": 46641,
     "title": "Masquerade-Laziness",
-    "description": "Paints a mask of laziness on the target. It gives you the opportunity to reduce the Flee and the Movement on the target.",
-    "automatic": true,
-    "htmlFile": "en/414-3f16770a196f13ab94f2.html"
+    "description": "Paints a mask of laziness on the target. May reduce the target’s Flee and movement speed while the effect is active.",
+    "htmlFile": "en/414-d9736c1f067adec07b8f.html"
   },
   {
     "id": 414,
     "locale": "es",
     "sourceRevision": 46641,
     "title": "Mascarada: Pereza",
-    "description": "Pinta una máscara de pereza sobre el objetivo. Se ofrece la oportunidad de reducir la Evasión y el movimiento al objetivo.",
-    "automatic": true,
-    "htmlFile": "es/414-13ab5064f1d910fe9f5b.html"
+    "description": "Pinta una máscara de pereza sobre el objetivo. Puede reducir la evasión y la velocidad de movimiento del objetivo mientras dure el efecto.",
+    "htmlFile": "es/414-9d3298238eec800d7d16.html"
   },
   {
     "id": 415,
     "locale": "en",
     "sourceRevision": 46644,
     "title": "Masquerade-Ignorance",
-    "description": "Take an unknown mask on the target. It gives the opportunity to prevent the conjunction of Skills. When the target is set, the target will be SP and drenated.",
-    "automatic": true,
-    "htmlFile": "en/415-6aea137fccf4fc39f494.html"
+    "description": "Paint a mask of ignorance on the target. Can prevent the target from using skills. When cast, it drains the target’s SP immediately.",
+    "htmlFile": "en/415-1600f1d66ec9fdee99f6.html"
   },
   {
     "id": 415,
     "locale": "es",
     "sourceRevision": 46644,
     "title": "Mascarada: Ignorancia",
-    "description": "Pica una máscara ignorante en el objetivo. Desea evitar la conjuración de Habilidades. Cuando se convierte, el objetivo tendrá SP de drenaje.",
-    "automatic": true,
-    "htmlFile": "es/415-e7290a8f3e55e52f10d9.html"
+    "description": "Pinta una máscara de ignorancia en el objetivo. Puede impedir que el objetivo use habilidades. Al usarla, drenas los SP del objetivo.",
+    "htmlFile": "es/415-550583f9b1180b6d199d.html"
   },
   {
     "id": 416,
     "locale": "en",
     "sourceRevision": 46643,
     "title": "Masquerade-Weakness",
-    "description": "Take a weakening mask on the target. It gives you the opportunity to reduce the HP Remove the shield and the weapon from the target.",
-    "automatic": true,
-    "htmlFile": "en/416-590dc09ce82ac324e3d8.html"
+    "description": "Paint a debilitating mask on the target. Has a chance to reduce maximum HP and strip the target’s shield and weapon.",
+    "htmlFile": "en/416-352c0c1797fb8eb1dd4f.html"
   },
   {
     "id": 416,
     "locale": "es",
     "sourceRevision": 46643,
     "title": "Mascarada: Debilidad",
-    "description": "Pica una máscara debilitadora en el objetivo. Se ofrece la oportunidad de reducir el HP y eliminar el escudo y el arma del objetivo.",
-    "automatic": true,
-    "htmlFile": "es/416-d6c6df4533d4a0cf83f0.html"
+    "description": "Pinta una máscara debilitante en el objetivo. Puede reducir los HP máximos del objetivo y desequiparle el escudo y el arma.",
+    "htmlFile": "es/416-4b0a7707a8c3e189b111.html"
   },
   {
     "id": 417,
     "locale": "en",
     "sourceRevision": 46645,
     "title": "Masquerade-Unlucky",
-    "description": "Take a weakening mask on the target. Reduce the CRIT and a Perfect Dodge of the enemy. Give the opportunity to inflict The poisoning, Blindness or Silence.",
-    "automatic": true,
-    "htmlFile": "en/417-015423ee95230c039df4.html"
+    "description": "Paint a weakening mask on the target. Reduces the CRIT and Perfect Dodge of the target. Has a chance to inflict Poison, Blindness or Silence.",
+    "htmlFile": "en/417-696243c5615cda22a9a3.html"
   },
   {
     "id": 417,
     "locale": "es",
     "sourceRevision": 46645,
     "title": "Mascarada: Mala Suerte",
-    "description": "Pica una máscara debilitadora en el objetivo. Reducir el CRIT y a Evasión perfecta del enemigo. Dale la oportunidad de infligir Envenenamiento, Ceguera o silencio.",
-    "automatic": true,
-    "htmlFile": "es/417-22d392c9da27bd8f8b5a.html"
+    "description": "Pinta una máscara debilitadora en el objetivo. Reduce el CRIT y la evasión perfecta del objetivo. Puede causar Veneno, Ceguera o silencio.",
+    "htmlFile": "es/417-774301c917f3b48b8009.html"
   },
   {
     "id": 418,
     "locale": "en",
     "sourceRevision": 51994,
     "title": "Reproduce",
-    "description": "You can imitate your opponent. It allows you to copy an offensive skill conjured in you. Drink a little of SP per second.",
-    "automatic": true,
-    "htmlFile": "en/418-e3d5b703db5b47c26baf.html"
+    "description": "Imitate an opponent’s skill. While active, you can copy an offensive skill cast on you. Consumes SP per second. Your Reproduce level determines the copied skill’s level.",
+    "htmlFile": "en/418-9c0a85a65b5518c19363.html"
   },
   {
     "id": 418,
     "locale": "es",
     "sourceRevision": 51994,
     "title": "Reproducir",
-    "description": "Puede imitar a su oponente. Permite copiar una habilidad ofensiva conjunta en usted. Drena un poco de SP por segundo.",
-    "automatic": true,
-    "htmlFile": "es/418-eba742e2ae8fa82566f1.html"
+    "description": "Imita una habilidad del adversario. Mientras está activa, puedes copiar una habilidad ofensiva que se lance contra ti. Consume SP por segundo.",
+    "htmlFile": "es/418-721b4c6ae2cfc4c4c292.html"
   },
   {
     "id": 419,
     "locale": "en",
     "sourceRevision": 46648,
     "title": "Deadly Infection",
-    "description": "It spreads the disease to other characters.",
-    "automatic": true,
-    "htmlFile": "en/419-8d555afcb7eb17c273f1.html"
+    "description": "Spread your status ailments to other characters.",
+    "htmlFile": "en/419-7d3a736459f5ad3328d7.html"
   },
   {
     "id": 419,
     "locale": "es",
     "sourceRevision": 46648,
     "title": "Infección Mortal",
-    "description": "Escribe la enfermedad a otros personajes.",
-    "automatic": true,
-    "htmlFile": "es/419-886527ded52b26a1630c.html"
+    "description": "Propaga tus estados alterados a otros personajes.",
+    "htmlFile": "es/419-56ac32d0f512e045eccb.html"
   },
   {
     "id": 420,
     "locale": "en",
     "sourceRevision": 46649,
     "title": "Manhole",
-    "description": "Draw a hole on the ground. It immobilizes the character that approaches the area.",
-    "automatic": true,
-    "htmlFile": "en/420-9845571bb110952076cd.html"
+    "description": "Draw a hole on the ground. Immobilizes a character who approaches the trap.",
+    "htmlFile": "en/420-b25035168c1cbabd6ab9.html"
   },
   {
     "id": 420,
     "locale": "es",
     "sourceRevision": 46649,
     "title": "Boca de Acceso",
-    "description": "Diseña un agujero en el suelo. Imobiliza al personaje que se acerca a la zona.",
-    "automatic": true,
-    "htmlFile": "es/420-5d5cc367795348a191a4.html"
+    "description": "Dibuja un agujero en el suelo. Inmoviliza al personaje que se acerque a la trampa.",
+    "htmlFile": "es/420-1cc645087a1786b499b7.html"
   },
   {
     "id": 421,
     "locale": "en",
     "sourceRevision": 46650,
     "title": "Dimensional Door",
-    "description": "Draw a door on the ground. Teleporta any character that step in the drawing to a random area.",
-    "automatic": true,
-    "htmlFile": "en/421-092ef0c58b859f1f7820.html"
+    "description": "Draw a door on the ground. Teleports any character who steps on the drawing to a random location.",
+    "htmlFile": "en/421-87d5e79f15b7bd314eb8.html"
   },
   {
     "id": 421,
     "locale": "es",
     "sourceRevision": 46650,
     "title": "Puerta Dimensional",
-    "description": "Diseña una puerta en el suelo. Teleporta cualquier personaje que salga en el dibujo a una zona aleatoria.",
-    "automatic": true,
-    "htmlFile": "es/421-cae6f4d33091aa5fa3fa.html"
+    "description": "Dibuja una puerta en el suelo. Teletransporta al personaje que pise el dibujo a un lugar aleatorio.",
+    "htmlFile": "es/421-add7f7c73cacb4aa17bb.html"
   },
   {
     "id": 422,
     "locale": "en",
     "sourceRevision": 46651,
     "title": "Maelstrom",
-    "description": "Paints a whirlpool on the ground. The whirlpool absorbs area spells and converts them into SP for the caster. SP absorbed = [(skill level × spell level) + (Job Level ÷ 5)] ÷ 2",
-    "automatic": true,
-    "htmlFile": "en/422-ce63f0931658cf84e2a3.html"
+    "description": "Paint a vortex on the ground. The vortex absorbs area spells and converts them into SP for the caster. SP absorbed = [(skill level × absorbed spell level) + (Job Level ÷ 5)] ÷ 2",
+    "htmlFile": "en/422-7d50b2435a373aa5b2be.html"
   },
   {
     "id": 422,
     "locale": "es",
     "sourceRevision": 46651,
     "title": "Redentor",
-    "description": "Dibuja un remolino en el suelo. El remolino absorbe los hechizos de área y los convierte en SP para quien lo dibujó.",
-    "automatic": true,
-    "htmlFile": "es/422-4135a9477bf6a1fb4629.html"
+    "description": "Pinta un remolino en el suelo. El remolino absorbe hechizos de área y los convierte en SP para el usuario.",
+    "htmlFile": "es/422-160b491920c34f2aafa2.html"
   },
   {
     "id": 423,
     "locale": "en",
     "sourceRevision": 46652,
     "title": "Divest Accessory",
-    "description": "Try to remove the opponent’s accessory, preventing him from temporarily equipping it. In the monsters, it is reduced to INT, LUK and DEX in 20 percent.",
-    "automatic": true,
-    "htmlFile": "en/423-fe17faae6463cb7f0929.html"
+    "description": "Try to strip the target’s accessories and temporarily prevent them from equipping them again. The English and Spanish LATAM tooltips specify two accessories. The Portuguese…",
+    "htmlFile": "en/423-d527513d901d2197431f.html"
   },
   {
     "id": 423,
     "locale": "es",
     "sourceRevision": 46652,
     "title": "Descartar Accesorio",
-    "description": "Trate de eliminar el accesorio del oponente, impidiéndole equiparlo temporalmente. En los monstruos, se reduce la INT, SUE y DES en el 20%.",
-    "automatic": true,
-    "htmlFile": "es/423-bf3862801b4fac5d4726.html"
+    "description": "Intenta desequipar los accesorios del objetivo e impedirle volver a equiparlos durante un tiempo. Las descripciones del cliente LATAM en español e inglés especifican dos…",
+    "htmlFile": "es/423-696ec420a91a1d9ca43e.html"
   },
   {
     "id": 425,
     "locale": "en",
     "sourceRevision": 46654,
     "title": "Chaos Panic",
-    "description": "Make a symbol on the ground. Give the opportunity to inflict Confusion The opponents are going.",
+    "description": "Paint a symbol on the ground. Has a chance to inflict Confusion on enemies who step on it.",
     "automatic": true,
-    "htmlFile": "en/425-636ae84b03ff0177c1c7.html"
+    "htmlFile": "en/425-6baaf0fa4dc0412f7309.html"
   },
   {
     "id": 425,
     "locale": "es",
     "sourceRevision": 46654,
     "title": "Pánico Caótico",
-    "description": "Pica un símbolo en el suelo. Dale la oportunidad de infligir Confusión Los oponentes que salen.",
+    "description": "Pinta un símbolo en el suelo. Puede causar Confusión a los enemigos que lo pisen.",
     "automatic": true,
-    "htmlFile": "es/425-6718ad88a604fbd808b6.html"
+    "htmlFile": "es/425-6544f62a8360e15159f2.html"
   },
   {
     "id": 426,
     "locale": "en",
     "sourceRevision": 51991,
     "title": "Shadow Formation",
-    "description": "It is hidden in the shadow of a character. It directs a number of attacks received to the target. As long as you are in this state, drain or SP User per second.",
-    "automatic": true,
-    "htmlFile": "en/426-3db26a1d140bbdb19b88.html"
+    "description": "Hide in another character’s shadow. Redirects a limited number of incoming attacks to that character. While active, the effect drains your SP each second.",
+    "htmlFile": "en/426-e77a469c845569fe52a8.html"
   },
   {
     "id": 426,
     "locale": "es",
     "sourceRevision": 51991,
     "title": "Formación de Sombras",
-    "description": "Se esconde en la sombra de un personaje. Dirige un número de ataques recibidos hacia el objetivo. Mientras esté en este estado, drena el SP de los usuarios por segundo.",
-    "automatic": true,
-    "htmlFile": "es/426-e3f51e20ac311f1c8a8c.html"
+    "description": "Ocúltate en la sombra de otro personaje. Redirige un número limitado de los ataques que recibas hacia ese personaje. Mientras está activa, la habilidad consume tus SP cada segundo.",
+    "htmlFile": "es/426-df91a8f2f2e27435161c.html"
   },
   {
     "id": 427,
     "locale": "en",
     "sourceRevision": 46472,
     "title": "Ice Wall",
-    "description": "It unlimitedly congloses a wall with crystal ice, preventing the passage. The barrier is destroyed if the duration ends or if the HP reaches zero.",
+    "description": "Summon a wall of ice that blocks movement. You can create multiple walls. The wall breaks when its duration expires or its HP reaches zero.",
     "automatic": true,
-    "htmlFile": "en/427-1553c8d6c9a5f37ca4ca.html"
+    "htmlFile": "en/427-f29abcf6173ba4413324.html"
   },
   {
     "id": 427,
     "locale": "es",
     "sourceRevision": 46472,
     "title": "Barrera de Hielo",
-    "description": "Conjuga ilimitadamente una pared con hielo cristalino, impidiendo el paso. La barrera se destruye si la duración termina o si el HP llega a cero.",
+    "description": "Invoca una barrera de hielo que bloquea el paso. Puedes crear varias barreras. La barrera se rompe cuando termina su duración o sus HP llegan a cero.",
     "automatic": true,
-    "htmlFile": "es/427-836cdb5279df478cfeeb.html"
+    "htmlFile": "es/427-93e8b37cec86c9813182.html"
   },
   {
     "id": 428,
     "locale": "en",
     "sourceRevision": 51456,
     "title": "Meteor Storm",
-    "description": "Calls down meteorites in the selected 7x7-cell area. Each meteorite covers 7x7 cells and deals 125% of MATK. Each meteorite can hit the same target more than once.",
-    "automatic": true,
-    "htmlFile": "en/428-f3213a86629b7091b02b.html"
+    "description": "Summon meteors in a targeted 7×7-cell area. Each meteor hits a 7×7-cell area and deals 125% of your MATK. A meteor can hit the same target more than once.",
+    "htmlFile": "en/428-a78970037ede0695d16a.html"
   },
   {
     "id": 428,
     "locale": "es",
     "sourceRevision": 51456,
     "title": "Tormenta de Meteoros",
-    "description": "Invoca una lluvia de meteoritos en el área seleccionada de 7x7 celdas. Cada meteorito abarca 7x7 celdas e inflige el 125% del ATQM.",
-    "automatic": true,
-    "htmlFile": "es/428-6c1e56168691fa8fdf0f.html"
+    "description": "Invoca meteoros en un área de 7×7 celdas alrededor del punto elegido. Cada meteoro cubre un área de 7×7 celdas e inflige un 125% de tu ATQM.",
+    "htmlFile": "es/428-6e34f61576e5c9a94680.html"
   },
   {
     "id": 429,
     "locale": "en",
     "sourceRevision": 46477,
     "title": "Fire Pillar",
-    "description": "Heated up to 5 fire piles of 3x3 cells on the ground. Opponents who approach will make the column explode in flames.",
-    "automatic": true,
-    "htmlFile": "en/429-290c23021e83ce58a471.html"
+    "description": "Place up to 5 fire pillars on the ground. Each covers a 3×3-cell area. A pillar erupts when an enemy approaches it.",
+    "htmlFile": "en/429-8c0bf88450a492d5fe27.html"
   },
   {
     "id": 429,
     "locale": "es",
     "sourceRevision": 46477,
     "title": "Pilar de Fuego",
-    "description": "Levante hasta 5 pilares de fuego de 3x3 células en el suelo. Los opositores que se acercan harán que la columna explotara en fuego.",
-    "automatic": true,
-    "htmlFile": "es/429-53488acc7e58831a04f7.html"
+    "description": "Coloca hasta 5 pilares de fuego en el suelo. Cada uno abarca un área de 3×3 celdas. El pilar estalla en llamas cuando se acerca un enemigo.",
+    "htmlFile": "es/429-eac5c0a6730a3f7c9d6d.html"
   },
   {
     "id": 430,
@@ -5590,7 +5544,7 @@
     "title": "Earth Spike",
     "description": "Heal sharp columns from the ground to reach a single target. Each column causes 200% of the MATK of the element Earth.",
     "automatic": true,
-    "htmlFile": "en/430-c5f975d8735ce58ab7a7.html"
+    "htmlFile": "en/430-de5abb66a3f5ff9fd2e1.html"
   },
   {
     "id": 430,
@@ -5599,7 +5553,7 @@
     "title": "Pico de Tierra",
     "description": "Levanta columnas afiadas del suelo para alcanzar un único objetivo. Cada columna causa el 200% del ATQM de elemento Tierra.",
     "automatic": true,
-    "htmlFile": "es/430-15c0d3055176006250c1.html"
+    "htmlFile": "es/430-7c43fb9a06667fac01b5.html"
   },
   {
     "id": 431,
@@ -5662,7 +5616,7 @@
     "title": "Heaven's Drive",
     "description": "Control the ground to raise spots in the area of 5x5 cells. Each specimens cause 125% of the MATK of the element Earth. Discovering opponents in Hiding.",
     "automatic": true,
-    "htmlFile": "en/434-7f3549c6d9cb0c7f6b0c.html"
+    "htmlFile": "en/434-7cfd1e128ca1b5b83baf.html"
   },
   {
     "id": 434,
@@ -5671,7 +5625,7 @@
     "title": "Furia Terrenal",
     "description": "Controlar el suelo para levantar espetos en la zona de 5x5 células. Cada especie causa el 125% del ATQM de elemento Tierra. Descubre a los oponentes en Ocultarse.",
     "automatic": true,
-    "htmlFile": "es/434-b0a01988fc6db1010f66.html"
+    "htmlFile": "es/434-7c7355c233a86a3f9dc9.html"
   },
   {
     "id": 435,
@@ -6850,7 +6804,7 @@
     "title": "Killing Cloud",
     "description": "It spreads a large poison cloud in the area for 5 seconds. Deals magic damage of the element Poison every 0.5 seconds. In the cloud, opponents will suffer from Infection.",
     "automatic": true,
-    "htmlFile": "en/504-4f2d8f57a42ca73c8880.html"
+    "htmlFile": "en/504-62c2f96fa15ecc66a71f.html"
   },
   {
     "id": 504,
@@ -6859,7 +6813,7 @@
     "title": "Nube Asesina",
     "description": "Esparga una gran nube venenosa en la zona durante 5 segundos. Inflige daño mágico de elemento Veneno cada 0,5 segundos. En la nube, los oponentes sufrirán Infección.",
     "automatic": true,
-    "htmlFile": "es/504-13ea3b91828d2f2e7aa1.html"
+    "htmlFile": "es/504-0e50a39ab63da267336c.html"
   },
   {
     "id": 506,
@@ -6868,7 +6822,7 @@
     "title": "Psychic Wave",
     "description": "It releases psychic energy to create waves every 0.5 seconds. Deals magic damage of the element Neutral in the selected area.",
     "automatic": true,
-    "htmlFile": "en/506-175addcee8326206ee0b.html"
+    "htmlFile": "en/506-b577c690133910c1eea4.html"
   },
   {
     "id": 506,
@@ -6877,7 +6831,7 @@
     "title": "Onda Psíquica",
     "description": "Libera energía psíquica para crear ondas cada 0,5 segundos. Inflige daño mágico de elemento Neutral en el área seleccionada.",
     "automatic": true,
-    "htmlFile": "es/506-c03827df26bfe9bc6142.html"
+    "htmlFile": "es/506-3e46e56724272474c68a.html"
   },
   {
     "id": 507,
@@ -6922,7 +6876,7 @@
     "title": "Diamond Dust",
     "description": "The ice is sprayed in the selected area. Deals magic damage of the element Water. Has a chance to inflict Crystallization. Damage depends on the level of Endow Tsunami.",
     "automatic": true,
-    "htmlFile": "en/509-cf050e707fffa3f6548f.html"
+    "htmlFile": "en/509-67584ab16f4dea8b9609.html"
   },
   {
     "id": 509,
@@ -6931,7 +6885,7 @@
     "title": "Polvo Diamantino",
     "description": "Pulverizar el hielo en la zona seleccionada. Inflige daño mágico de elemento Agua. Tiene una probabilidad de causar Cristalización. El daño depende del nivel de Dotar Tsunami.",
     "automatic": true,
-    "htmlFile": "es/509-89656175882e68183c93.html"
+    "htmlFile": "es/509-796ff2545c6689d7d44f.html"
   },
   {
     "id": 510,
@@ -8148,7 +8102,7 @@
     "title": "Repair",
     "description": "It is a liquid in the metal structure. Recovered HP The personage is a M.E.C.H.A. including the user.",
     "automatic": true,
-    "htmlFile": "en/581-fd47c0eb29d28056e2cd.html"
+    "htmlFile": "en/581-5e048bbe65ac24e53635.html"
   },
   {
     "id": 581,
@@ -8157,7 +8111,7 @@
     "title": "Reparar",
     "description": "Derrama un líquido en la estructura metálica. Recupera HP de personajes pilotando un M.E.C.H.A., incluido el usuario.",
     "automatic": true,
-    "htmlFile": "es/581-20ad45655d031206bc08.html"
+    "htmlFile": "es/581-5304cfce3bcc197adce3.html"
   },
   {
     "id": 582,
@@ -8434,7 +8388,7 @@
     "title": "Synthetic Armor",
     "description": "Coats the target's armor in special wax to prevent it from being stripped or broken in combat.",
     "automatic": true,
-    "htmlFile": "en/597-b700a2d24c8d3afa40f2.html"
+    "htmlFile": "en/597-be8cec64d990ecd9bf2c.html"
   },
   {
     "id": 597,
@@ -8443,7 +8397,7 @@
     "title": "Protección Química (Armadura)",
     "description": "Recubre la armadura del objetivo con una cera especial para impedir que se la quiten o se rompa en combate.",
     "automatic": true,
-    "htmlFile": "es/597-4a1eac7beaca16cfaed9.html"
+    "htmlFile": "es/597-540f02e953f3bb2b0bfd.html"
   },
   {
     "id": 598,
@@ -8452,7 +8406,7 @@
     "title": "Biochemical Helm",
     "description": "Coats the target's headgear in special wax to prevent it from being stripped or broken in combat.",
     "automatic": true,
-    "htmlFile": "en/598-e710d48607399a1de641.html"
+    "htmlFile": "en/598-b8ee835ecfcc89c17e8c.html"
   },
   {
     "id": 598,
@@ -8461,7 +8415,7 @@
     "title": "Protección Química (Yelmo)",
     "description": "Recubre el equipo de cabeza del objetivo con una cera especial para impedir que se lo quiten o se rompa en combate.",
     "automatic": true,
-    "htmlFile": "es/598-6ee04d5461f78b13fcd5.html"
+    "htmlFile": "es/598-7f00cd2810c262c6180a.html"
   },
   {
     "id": 599,
@@ -8470,7 +8424,7 @@
     "title": "Synthesized Shield",
     "description": "Cover the target shield with a special wax, preventing it from being removed or broken in battle.",
     "automatic": true,
-    "htmlFile": "en/599-b7a92cc280822b5be9ee.html"
+    "htmlFile": "en/599-2a889254fc21ddcde8c3.html"
   },
   {
     "id": 599,
@@ -8479,7 +8433,7 @@
     "title": "Protección Química (Escudo)",
     "description": "Revestimiendo el escudo del objetivo con una cera especial, impidiendo que sea Removido o rompido en combate.",
     "automatic": true,
-    "htmlFile": "es/599-fb445f89962635ab0945.html"
+    "htmlFile": "es/599-0a35b4b529e2d539cda6.html"
   },
   {
     "id": 600,
@@ -8935,7 +8889,7 @@
     "sourceRevision": 46841,
     "title": "Aspersio",
     "description": "Temporarily endows the weapon with the Holy element.",
-    "htmlFile": "en/629-8d38a852e1ea9cd8f5ba.html"
+    "htmlFile": "en/629-cfa1fa7c2b84d6e29ba6.html"
   },
   {
     "id": 629,
@@ -8943,7 +8897,7 @@
     "sourceRevision": 46841,
     "title": "Aspersio",
     "description": "Otorga al arma de forma temporal el elemento Sagrado.",
-    "htmlFile": "es/629-14eead37011ede57cd47.html"
+    "htmlFile": "es/629-a50be5b5804630808a2f.html"
   },
   {
     "id": 630,
@@ -8967,7 +8921,7 @@
     "sourceRevision": 46842,
     "title": "B.S Sacramenti",
     "description": "Stand next to two other Acolytes, then bless the area to enchant the armor of members of your party with the following element: holy.",
-    "htmlFile": "en/631-c767df01df633237330f.html"
+    "htmlFile": "en/631-ac0b55cc15140494aa21.html"
   },
   {
     "id": 631,
@@ -8975,7 +8929,7 @@
     "sourceRevision": 46842,
     "title": "Benedictio Sanctissimi Sacramenti",
     "description": "Colócate junto a otros dos Acólitos, luego bendice el área para encantar la armadura de los miembros de tu grupo con el siguiente elemento: sagrado.",
-    "htmlFile": "es/631-fbc2c1e4834919eeb879.html"
+    "htmlFile": "es/631-e7cbae6830b4c98c2b8d.html"
   },
   {
     "id": 632,
@@ -9319,7 +9273,7 @@
     "sourceRevision": 46863,
     "title": "Cantocandidus",
     "description": "Casts Increase Agility at the highest level you have learned on every member of your party within range. Grants 1 extra point of AGI and 1% attack speed for every 10 Job Levels.",
-    "htmlFile": "en/653-bca4ce802ef0be7bf553.html"
+    "htmlFile": "en/653-4948364fb1d9cc946e2d.html"
   },
   {
     "id": 653,
@@ -9327,7 +9281,7 @@
     "sourceRevision": 46863,
     "title": "Cantocandidus",
     "description": "Lanza Aumentar AGI al mayor nivel que hayas aprendido sobre los miembros de tu grupo que estén a tu alcance.",
-    "htmlFile": "es/653-dad4a1c143b5e27fc7ff.html"
+    "htmlFile": "es/653-f370f15adc4a17ccded0.html"
   },
   {
     "id": 654,
@@ -9415,7 +9369,7 @@
     "sourceRevision": 51981,
     "title": "Expiatio",
     "description": "A spell celebrating the Lamb of God. Lets the target bypass part of the DEF and MDEF of its opponents.",
-    "htmlFile": "en/659-0e88b4c0d1a1d9274e10.html"
+    "htmlFile": "en/659-d6e4a804052111278990.html"
   },
   {
     "id": 659,
@@ -9423,7 +9377,7 @@
     "sourceRevision": 51981,
     "title": "Expiación",
     "description": "Hechizo que celebra al Cordero de Dios. Permite al objetivo ignorar parte de la DEF y DEFM de sus enemigos.",
-    "htmlFile": "es/659-a45a745cf5ad794e4540.html"
+    "htmlFile": "es/659-678216cc26fafc813f06.html"
   },
   {
     "id": 660,
@@ -9463,7 +9417,7 @@
     "sourceRevision": 51978,
     "title": "Judex",
     "description": "Calls down the light of judgment on a target. Deals magic damage of the element Holy on nearby enemies. Damage = [Base damage × (Base Level ÷ 100)]%",
-    "htmlFile": "en/662-80982222377a46c96b18.html"
+    "htmlFile": "en/662-65691571f51a0bfbd082.html"
   },
   {
     "id": 662,
@@ -9471,7 +9425,7 @@
     "sourceRevision": 51978,
     "title": "Judex",
     "description": "Invoca la luz del juicio sobre un objetivo. Inflige daño mágico de elemento Sagrado a los enemigos cercanos. Daño = [Daño base × (nivel base ÷ 100)]%",
-    "htmlFile": "es/662-2578be67399976064f30.html"
+    "htmlFile": "es/662-0c38d16801b2570c05a1.html"
   },
   {
     "id": 663,
@@ -9527,7 +9481,7 @@
     "sourceRevision": 46876,
     "title": "Oratio",
     "description": "Marks targets with a divine seal. Marked targets are less resistant to the following element: Holy. The seal lasts 30 seconds.",
-    "htmlFile": "en/666-2bb99585e22d7e950a26.html"
+    "htmlFile": "en/666-c2626e0fcbf03e7fcf3f.html"
   },
   {
     "id": 666,
@@ -9535,7 +9489,7 @@
     "sourceRevision": 46876,
     "title": "Oratio",
     "description": "Marca a los objetivos con un sello divino. Los objetivos marcados pierden resistencia al siguiente elemento: Sagrado. El sello dura 30 segundos.",
-    "htmlFile": "es/666-5189e582777239b33ca3.html"
+    "htmlFile": "es/666-ab7e35b59bbee11e53bb.html"
   },
   {
     "id": 667,
@@ -9559,7 +9513,7 @@
     "sourceRevision": 46878,
     "title": "Renovatio",
     "description": "Summons a divine light. Restores HP every 5 seconds for every member of the party visible on the caster's screen.",
-    "htmlFile": "en/668-6ce40721ca70e7c78f4d.html"
+    "htmlFile": "en/668-e6a8bb80c02df3ffa4ec.html"
   },
   {
     "id": 668,
@@ -9567,7 +9521,7 @@
     "sourceRevision": 46878,
     "title": "Renovatio",
     "description": "Invoca una luz divina. Restaura HP cada 5 segundos a todos los integrantes del grupo visibles en la pantalla del usuario.",
-    "htmlFile": "es/668-d866e627b285a457567a.html"
+    "htmlFile": "es/668-922f5a0dcd39e06a0af3.html"
   },
   {
     "id": 669,
@@ -10311,7 +10265,7 @@
     "sourceRevision": 47188,
     "title": "Lunar Heat",
     "description": "Creates lunar heat on a lunar map. Creates a powerful heat wave around you. Deals melee physical damage equal to 100% of ATK. Knocks back monsters that come close.",
-    "htmlFile": "en/717-21b247573e127114331b.html"
+    "htmlFile": "en/717-e2fad97ea7d99543795d.html"
   },
   {
     "id": 717,
@@ -10319,7 +10273,7 @@
     "sourceRevision": 47188,
     "title": "Calor Lunar",
     "description": "Genera calor lunar en un mapa lunar. Crea una potente onda de calor a tu alrededor. Inflige daño físico cuerpo a cuerpo equivalente al 100% del ATQ.",
-    "htmlFile": "es/717-9bcfc97fe4ca478cb6be.html"
+    "htmlFile": "es/717-12e47cc7a0dfa35d18dd.html"
   },
   {
     "id": 718,
@@ -10375,7 +10329,7 @@
     "sourceRevision": 47186,
     "title": "Solar Heat",
     "description": "Creates solar heat on a solar map. Creates a powerful heat wave around you. Deals melee physical damage equal to 100% of ATK. Knocks back monsters that come close.",
-    "htmlFile": "en/721-4ac731ddd37d039daf2f.html"
+    "htmlFile": "en/721-83bd193769b142becbec.html"
   },
   {
     "id": 721,
@@ -10383,7 +10337,7 @@
     "sourceRevision": 47186,
     "title": "Calor Solar",
     "description": "Genera calor solar en un mapa solar. Crea una potente onda de calor a tu alrededor. Inflige daño físico cuerpo a cuerpo equivalente al 100% del ATQ.",
-    "htmlFile": "es/721-bf76bd9661ee59609f10.html"
+    "htmlFile": "es/721-81b23566fd430c15e687.html"
   },
   {
     "id": 722,
@@ -10439,7 +10393,7 @@
     "sourceRevision": 47195,
     "title": "Stellar Heat",
     "description": "Creates stellar heat on a stellar map. Creates a powerful heat wave around you. Deals melee physical damage equal to 100% of ATK. Knocks back monsters that come close.",
-    "htmlFile": "en/725-df7d71a0459b92f38e2c.html"
+    "htmlFile": "en/725-8263f6a2a83989b3f6d4.html"
   },
   {
     "id": 725,
@@ -10447,7 +10401,7 @@
     "sourceRevision": 47195,
     "title": "Calor Estelar",
     "description": "Genera calor estelar en un mapa estelar. Crea una potente onda de calor a tu alrededor. Inflige daño físico cuerpo a cuerpo equivalente al 100% del ATQ.",
-    "htmlFile": "es/725-660bca60d9636586f0e2.html"
+    "htmlFile": "es/725-d1da9b6835e3a638b1dc.html"
   },
   {
     "id": 726,
@@ -12553,7 +12507,7 @@
     "sourceRevision": 49268,
     "title": "Frost Diver",
     "description": "Fires an ice spell at the target. Deals magic damage of the following element: Water. Has a chance to inflict Freezing.",
-    "htmlFile": "en/876-e01a6a459e67123be41b.html"
+    "htmlFile": "en/876-2c10e789183af19474ab.html"
   },
   {
     "id": 876,
@@ -12561,7 +12515,7 @@
     "sourceRevision": 49268,
     "title": "Congelación",
     "description": "Dispara un hechizo de hielo al objetivo. Inflige daño mágico del siguiente elemento: Agua. Tiene una probabilidad de causar Congelación.",
-    "htmlFile": "es/876-97f5397ee2d5cd042050.html"
+    "htmlFile": "es/876-bb525299a25eac12acac.html"
   },
   {
     "id": 877,
@@ -13625,7 +13579,7 @@
     "sourceRevision": 49904,
     "title": "Xeno Slasher",
     "description": "Moves air rapidly to create a wave of wind. Deals magic damage of the Wind element and ignores MDEF of targets in the area.",
-    "htmlFile": "en/951-001d17e00ff2f9d9d5e3.html"
+    "htmlFile": "en/951-259fac790b369895355d.html"
   },
   {
     "id": 951,
@@ -13633,7 +13587,7 @@
     "sourceRevision": 49904,
     "title": "Xenotajo",
     "description": "Mueve el aire a gran velocidad para crear una onda de viento. Inflige daño mágico de elemento Viento que ignora la DEFM de los objetivos del área.",
-    "htmlFile": "es/951-c11452ec07bbbb065e8e.html"
+    "htmlFile": "es/951-9be0478257afb38b14ea.html"
   },
   {
     "id": 952,
@@ -13657,7 +13611,7 @@
     "sourceRevision": 49910,
     "title": "C.B.C : Continual Break Combo",
     "description": "Can only be used two seconds after Tinder Breaker, in the following style: Grappler. Deals fixed damage that increases with the Base Level of the Homunculus.",
-    "htmlFile": "en/953-5fc42c8cc86f0686d6ee.html"
+    "htmlFile": "en/953-b4717e2d947fdee2f72b.html"
   },
   {
     "id": 953,
@@ -13665,7 +13619,7 @@
     "sourceRevision": 49910,
     "title": "Combo de Pausa Continua",
     "description": "Solo puede usarse dos segundos después de Rompepiernas, en el estilo Contendiente. Inflige daño fijo que aumenta con el nivel base del Homúnculo.",
-    "htmlFile": "es/953-f860e57fba35575fcf0b.html"
+    "htmlFile": "es/953-0ee804a93ea518494f7f.html"
   },
   {
     "id": 954,
@@ -13817,7 +13771,7 @@
     "sourceRevision": 33232,
     "title": "To Eclage",
     "description": "Teleports the user to Eclage, the capital of the Laphine.",
-    "htmlFile": "en/963-329efbad077474703f55.html"
+    "htmlFile": "en/963-0277d10c1ff371f6f086.html"
   },
   {
     "id": 963,
@@ -13825,7 +13779,7 @@
     "sourceRevision": 33232,
     "title": "Ir a Eclage",
     "description": "Teletransporta al usuario a Eclage, la capital de los laphine.",
-    "htmlFile": "es/963-76f563c1e79abeff109c.html"
+    "htmlFile": "es/963-97699731b4d4f5875317.html"
   },
   {
     "id": 964,
@@ -13833,7 +13787,7 @@
     "sourceRevision": 33233,
     "title": "To El Dicastes",
     "description": "Teleports the user to El Dicastes, the capital of the Sapha.",
-    "htmlFile": "en/964-d04778ed4be72e436122.html"
+    "htmlFile": "en/964-6ccf96e547322bdd82cf.html"
   },
   {
     "id": 964,
@@ -13841,7 +13795,7 @@
     "sourceRevision": 33233,
     "title": "A El Dicastes",
     "description": "Teletransporta al usuario a El Dicastes, la capital de los sapha.",
-    "htmlFile": "es/964-703b3fddc653e2619d67.html"
+    "htmlFile": "es/964-e148d3e9cd733cc38c10.html"
   },
   {
     "id": 965,
@@ -13881,7 +13835,7 @@
     "sourceRevision": 33237,
     "title": "Slapping Herb",
     "description": "The LATAM tooltip calls this pungent herb Sadagui. It cures the selected target of Stun, Fear, Confusion and Hallucination.",
-    "htmlFile": "en/967-024825d60804106fb6bb.html"
+    "htmlFile": "en/967-88f3fbd6b260f1b0afea.html"
   },
   {
     "id": 967,
@@ -13889,7 +13843,7 @@
     "sourceRevision": 33237,
     "title": "Hierba Intensa",
     "description": "La descripción del cliente LATAM llama Sadagui a esta hierba de olor intenso. Cura al objetivo seleccionado de Aturdimiento, Miedo, Confusión y Alucinación.",
-    "htmlFile": "es/967-45d4fab03aaba19be00e.html"
+    "htmlFile": "es/967-7e01be4a9c46face26bd.html"
   },
   {
     "id": 968,
@@ -13897,7 +13851,7 @@
     "sourceRevision": 33238,
     "title": "Snow Flip",
     "description": "This ice-cold petal cures four conditions on the selected target: Burning, Bleeding, Sleep and Deep Sleep.",
-    "htmlFile": "en/968-ae1eaa6fbbe3303951cf.html"
+    "htmlFile": "en/968-621119744f6c359ca039.html"
   },
   {
     "id": 968,
@@ -13905,7 +13859,7 @@
     "sourceRevision": 33238,
     "title": "Giro Nevado",
     "description": "Este pétalo helado cura al objetivo seleccionado de Ignición, Sangrado, Sueño y Sueño profundo.",
-    "htmlFile": "es/968-5a6c221c3500428b4190.html"
+    "htmlFile": "es/968-7e65d6cdf2d97e97ecc7.html"
   },
   {
     "id": 969,
@@ -13913,7 +13867,7 @@
     "sourceRevision": 33229,
     "title": "Ray of Protection",
     "description": "Divine light removes the following status effects and grants immunity to them for the duration of the skill.",
-    "htmlFile": "en/969-1d2cb2977becc3c80afc.html"
+    "htmlFile": "en/969-eac42b88d5b184d00b45.html"
   },
   {
     "id": 969,
@@ -13921,7 +13875,7 @@
     "sourceRevision": 33229,
     "title": "Luz protectora",
     "description": "La luz divina elimina los siguientes estados alterados y te hace inmune a ellos mientras dure la habilidad.",
-    "htmlFile": "es/969-ed3ef0571cc582b296f6.html"
+    "htmlFile": "es/969-41343db5bd8bba11f4f5.html"
   },
   {
     "id": 970,
@@ -13945,7 +13899,7 @@
     "sourceRevision": 33235,
     "title": "Peony Mommy",
     "description": "This unusually warm petal cures three conditions on the selected target. The English tooltip calls them Frost, Frozen and Freezing. In bROWiki they are Freezing,…",
-    "htmlFile": "en/971-978a7565baed9aa87157.html"
+    "htmlFile": "en/971-932d947e16648f77348d.html"
   },
   {
     "id": 971,
@@ -13953,7 +13907,7 @@
     "sourceRevision": 33235,
     "title": "Madre Peonía",
     "description": "Este pétalo cálido cura tres estados del objetivo seleccionado. La descripción del cliente lo llama Peonía Materna y enumera Escarcha, Congelado y Congelación. En bROWiki los…",
-    "htmlFile": "es/971-45a7d7eddb046ab786b9.html"
+    "htmlFile": "es/971-95e47af46873929d7c80.html"
   },
   {
     "id": 972,
@@ -13961,7 +13915,7 @@
     "sourceRevision": 38645,
     "title": "Power of Odin",
     "description": "Blesses the target with Odin's power, increasing its attack at the cost of defense.",
-    "htmlFile": "en/972-a343ff89d490d3c69b90.html"
+    "htmlFile": "en/972-10fa787307d95d9982c7.html"
   },
   {
     "id": 972,
@@ -13969,7 +13923,7 @@
     "sourceRevision": 38645,
     "title": "El Poder de Odín",
     "description": "Bendice al objetivo con el poder de Odín. Aumenta su ataque a costa de su defensa.",
-    "htmlFile": "es/972-ad9b5a856465f574e0e5.html"
+    "htmlFile": "es/972-d058744d3f3a87f1e0d2.html"
   },
   {
     "id": 974,
@@ -13977,7 +13931,7 @@
     "sourceRevision": 33240,
     "title": "Yggdrasil Dust",
     "description": "Dust from the sacred tree that removes Petrification, Blindness, Curse, Poison, Decrease Agility and Grampus Morph.",
-    "htmlFile": "en/974-3799000950b5caa2ecc5.html"
+    "htmlFile": "en/974-b8868017db125c249b9e.html"
   },
   {
     "id": 974,
@@ -13985,7 +13939,7 @@
     "sourceRevision": 33240,
     "title": "Polvo de Yggdrasil",
     "description": "Polvo del árbol sagrado que elimina Petrificación, Ceguera, Maldición, Veneno, Disminuir AGI y Transformación de Orco.",
-    "htmlFile": "es/974-d3fcbd78edb6a4eb1ff1.html"
+    "htmlFile": "es/974-7aad5c5e565d24516b51.html"
   },
   {
     "id": 975,
@@ -14521,8 +14475,7 @@
     "sourceRevision": 44370,
     "title": "Ranger",
     "description": "The Ranger job follows Sniper. Its skill tree includes Main Ranger and Warg Mastery.",
-    "automatic": true,
-    "htmlFile": "en/1762-e17ed54bb045c906bbcf.html"
+    "htmlFile": "en/1762-ee3a868ad354b6aaa90f.html"
   },
   {
     "id": 1762,
@@ -14530,8 +14483,7 @@
     "sourceRevision": 44370,
     "title": "Errante",
     "description": "Puedes pasar de Francotirador a Errante. Entre sus habilidades están Tácticas de Supervivencia y Dominio de Worg.",
-    "automatic": true,
-    "htmlFile": "es/1762-3e4f2c8d6586ccb47542.html"
+    "htmlFile": "es/1762-72174a99325f8c627964.html"
   },
   {
     "id": 1763,
@@ -14539,8 +14491,7 @@
     "sourceRevision": 44371,
     "title": "Troubadour",
     "description": "The Troubadour job follows Minstrel. Its skill tree includes Severe Rainstorm and Harmonize.",
-    "automatic": true,
-    "htmlFile": "en/1763-46fff713ef72cdf64302.html"
+    "htmlFile": "en/1763-24b74506829be3b18c48.html"
   },
   {
     "id": 1763,
@@ -14548,8 +14499,7 @@
     "sourceRevision": 44371,
     "title": "Trovador",
     "description": "Puedes pasar de Ministril a Trovador. Entre sus habilidades están Gran Tormenta y Armonizar.",
-    "automatic": true,
-    "htmlFile": "es/1763-edeeeef1c5af52059150.html"
+    "htmlFile": "es/1763-2dfcd8bccf1411b8fb82.html"
   },
   {
     "id": 1764,
@@ -14557,8 +14507,7 @@
     "sourceRevision": 39080,
     "title": "Bard",
     "description": "The Bard job follows Archer. Its skill tree includes Music Lessons and Acoustic Rhythm.",
-    "automatic": true,
-    "htmlFile": "en/1764-3a0fe026f3d1394eb68c.html"
+    "htmlFile": "en/1764-4299d4bca2f5254b2f12.html"
   },
   {
     "id": 1764,
@@ -14566,8 +14515,7 @@
     "sourceRevision": 39080,
     "title": "Bardo",
     "description": "Puedes pasar de Arquero a Bardo. Entre sus habilidades están Lecciones de Música y Ritmo Acústico.",
-    "automatic": true,
-    "htmlFile": "es/1764-8e92a57dd021bd945fd1.html"
+    "htmlFile": "es/1764-237dbd81b6902eb497d3.html"
   },
   {
     "id": 1765,
@@ -14575,8 +14523,7 @@
     "sourceRevision": 39078,
     "title": "Dancer",
     "description": "Dancers use their performances to support allies. This job branches from Archer and uses a whip in combat.",
-    "automatic": true,
-    "htmlFile": "en/1765-d1ff3cce0d71e8b6d4d4.html"
+    "htmlFile": "en/1765-e64245ec91df0386837f.html"
   },
   {
     "id": 1765,
@@ -14584,8 +14531,7 @@
     "sourceRevision": 39078,
     "title": "Bailarina",
     "description": "Las Bailarinas apoyan a sus aliados con sus danzas. Esta clase deriva de Arquero y combate con látigo.",
-    "automatic": true,
-    "htmlFile": "es/1765-34e53a27d845027823c3.html"
+    "htmlFile": "es/1765-1c6a3846812f19284ef9.html"
   },
   {
     "id": 1766,
@@ -14593,8 +14539,7 @@
     "sourceRevision": 47933,
     "title": "Wanderer",
     "description": "The Wanderer job follows Destiny Dancer. Its skill tree includes Severe Rainstorm and Swing Dance.",
-    "automatic": true,
-    "htmlFile": "en/1766-f9c586cde7dfdcebdb9a.html"
+    "htmlFile": "en/1766-0753c22042500b1ce92a.html"
   },
   {
     "id": 1766,
@@ -14602,8 +14547,7 @@
     "sourceRevision": 47933,
     "title": "Nómada",
     "description": "Puedes pasar de Gitana a Nómada. Entre sus habilidades están Gran Tormenta y Baile Swing.",
-    "automatic": true,
-    "htmlFile": "es/1766-8e1e97eddfe344b3ad89.html"
+    "htmlFile": "es/1766-889a8cab3e2bf409ffac.html"
   },
   {
     "id": 1767,
@@ -14643,8 +14587,7 @@
     "sourceRevision": 34208,
     "title": "High Wizard",
     "description": "The High Wizard job follows High Mage. Its skill tree includes Earth Spike and Meteor Storm.",
-    "automatic": true,
-    "htmlFile": "en/1769-ae631093764d7ddf68fc.html"
+    "htmlFile": "en/1769-bdf377c67a21ae694f72.html"
   },
   {
     "id": 1769,
@@ -14652,8 +14595,7 @@
     "sourceRevision": 34208,
     "title": "Gran Hechicero",
     "description": "Puedes pasar de Mago T. a Gran Hechicero. Entre sus habilidades están Pico de Tierra y Tormenta de Meteoros.",
-    "automatic": true,
-    "htmlFile": "es/1769-63666f82d9eb14f5ac8e.html"
+    "htmlFile": "es/1769-ae64bb844c2b8b3ebdfb.html"
   },
   {
     "id": 1770,
@@ -14661,8 +14603,7 @@
     "sourceRevision": 52073,
     "title": "Warlock",
     "description": "The Warlock job follows High Wizard. Its skill tree includes Recognized Spell and Frost Misty.",
-    "automatic": true,
-    "htmlFile": "en/1770-fbd649931843c346285e.html"
+    "htmlFile": "en/1770-b777f17a61b204e03587.html"
   },
   {
     "id": 1770,
@@ -14670,8 +14611,7 @@
     "sourceRevision": 52073,
     "title": "Brujo",
     "description": "Puedes pasar de Gran Hechicero a Brujo. Entre sus habilidades están Hechizo Reconocido y Niebla Congelante.",
-    "automatic": true,
-    "htmlFile": "es/1770-fb615c4943a59ed785cd.html"
+    "htmlFile": "es/1770-c385b5159f231b54d0fb.html"
   },
   {
     "id": 1771,
@@ -14679,8 +14619,7 @@
     "sourceRevision": 42211,
     "title": "Sage",
     "description": "The Sage job follows Mage. Its skill tree includes Hindsight and Free Cast.",
-    "automatic": true,
-    "htmlFile": "en/1771-88675d90c39732d9121d.html"
+    "htmlFile": "en/1771-78dd6e43f28b9ed1490d.html"
   },
   {
     "id": 1771,
@@ -14688,8 +14627,7 @@
     "sourceRevision": 42211,
     "title": "Sabio",
     "description": "Puedes pasar de Mago a Sabio. Entre sus habilidades están Auto Hechizo y Lanzamiento Libre.",
-    "automatic": true,
-    "htmlFile": "es/1771-ab8c11f874384a2fe2d6.html"
+    "htmlFile": "es/1771-c196c81e7d624bc13ad7.html"
   },
   {
     "id": 1772,
@@ -14697,8 +14635,7 @@
     "sourceRevision": 42097,
     "title": "Scholar",
     "description": "The Scholar job follows High Mage. Its skill tree includes Hindsight and Free Cast.",
-    "automatic": true,
-    "htmlFile": "en/1772-07f9ce6d33b68f61d0a4.html"
+    "htmlFile": "en/1772-b808432ea69ca79d0bee.html"
   },
   {
     "id": 1772,
@@ -14706,8 +14643,7 @@
     "sourceRevision": 42097,
     "title": "Erudito",
     "description": "Puedes pasar de Mago T. a Erudito. Entre sus habilidades están Auto Hechizo y Lanzamiento Libre.",
-    "automatic": true,
-    "htmlFile": "es/1772-c2601ed3a8c6b19ec516.html"
+    "htmlFile": "es/1772-a5d1a264bd9f19f543d7.html"
   },
   {
     "id": 1773,
@@ -14715,8 +14651,7 @@
     "sourceRevision": 49713,
     "title": "Sorcerer",
     "description": "The Sorcerer job follows Scholar. Its skill tree includes Psychic Wave and Call Agni.",
-    "automatic": true,
-    "htmlFile": "en/1773-17c7f56ad9c2cbcefb62.html"
+    "htmlFile": "en/1773-e5cee9a1cab4f3b4bee1.html"
   },
   {
     "id": 1773,
@@ -14724,8 +14659,7 @@
     "sourceRevision": 49713,
     "title": "Conjurador",
     "description": "Puedes pasar de Erudito a Conjurador. Entre sus habilidades están Onda Psíquica y Invocar a Agni.",
-    "automatic": true,
-    "htmlFile": "es/1773-57a5a3aa1d26825fb5cc.html"
+    "htmlFile": "es/1773-a63f1524cdfc237cbba6.html"
   },
   {
     "id": 1774,
@@ -14765,8 +14699,7 @@
     "sourceRevision": 42245,
     "title": "Blacksmith",
     "description": "Blacksmiths can specialize in forging weapons or use their combat skills and cart to fight.",
-    "automatic": true,
-    "htmlFile": "en/1776-80b35d51ae0282be38bd.html"
+    "htmlFile": "en/1776-047d0a143b1f0adb7e30.html"
   },
   {
     "id": 1776,
@@ -14774,26 +14707,23 @@
     "sourceRevision": 42245,
     "title": "Herrero",
     "description": "Los Herreros pueden especializarse en forjar armas o combatir con sus habilidades y su carreta.",
-    "automatic": true,
-    "htmlFile": "es/1776-b45950331dbc8594be51.html"
+    "htmlFile": "es/1776-d2929951c9f27cf02a00.html"
   },
   {
     "id": 1777,
     "locale": "en",
     "sourceRevision": 42254,
     "title": "Priest",
-    "description": "Thanks to their great faith and dedication to Odin, priests possess great divine powers.",
-    "automatic": true,
-    "htmlFile": "en/1777-9aff611169607829a892.html"
+    "description": "Priests draw divine power from their faith in Odin.",
+    "htmlFile": "en/1777-2ee1211922a37fc169d6.html"
   },
   {
     "id": 1777,
     "locale": "es",
     "sourceRevision": 42254,
     "title": "Sacerdote",
-    "description": "Gracias a su gran fe y dedicación a Odin, los sacerdotes poseen grandes poderes divinos.",
-    "automatic": true,
-    "htmlFile": "es/1777-0737cc8f570635cbb9c9.html"
+    "description": "Los Sacerdotes reciben poder divino de su fe en Odín.",
+    "htmlFile": "es/1777-63ce61b3dc5b63a3c464.html"
   },
   {
     "id": 1778,
@@ -14817,8 +14747,7 @@
     "sourceRevision": 42268,
     "title": "Monk",
     "description": "The Monk job follows Acolyte. Its skill tree includes Iron Fists and Occult Impaction.",
-    "automatic": true,
-    "htmlFile": "en/1779-91d64d0eb5bed9c257fb.html"
+    "htmlFile": "en/1779-afc790b170ba91e9f237.html"
   },
   {
     "id": 1779,
@@ -14826,8 +14755,7 @@
     "sourceRevision": 42268,
     "title": "Monje",
     "description": "Puedes pasar de Acólito a Monje. Entre sus habilidades están Puños de Hierro y Impacto Oculto.",
-    "automatic": true,
-    "htmlFile": "es/1779-7a0f365350fdaab6c0fb.html"
+    "htmlFile": "es/1779-e562adae56601c9b71e6.html"
   },
   {
     "id": 1780,
@@ -15446,18 +15374,16 @@
     "locale": "en",
     "sourceRevision": 34341,
     "title": "Dyes",
-    "description": "Find Louitz in Alberta and Molgenstein in Geffen to learn how to make the solutions used to produce dyes.",
-    "automatic": true,
-    "htmlFile": "en/2135-458cc615b88c90c0c5d4.html"
+    "description": "Find Louitz in Alberta and Morgenstein in Geffen to make Counteragent and Mixture. Java Dullihan uses these solutions to make dyes.",
+    "htmlFile": "en/2135-b49ea4a40dc438b6b3a3.html"
   },
   {
     "id": 2135,
     "locale": "es",
     "sourceRevision": 34341,
     "title": "Tintes",
-    "description": "Busca a Louitz en Alberta y a Molgenstein en Geffen para aprender a preparar las soluciones que se usan para fabricar tintes.",
-    "automatic": true,
-    "htmlFile": "es/2135-13d4599164b94de1a7c3.html"
+    "description": "Busca a Louitz en Alberta y a Morgenstein en Geffen para preparar Contraagente y Mezcla. Java Dullihan usa estas soluciones para fabricar tintes.",
+    "htmlFile": "es/2135-0bedfaf02ae999db1379.html"
   },
   {
     "id": 2136,
@@ -15776,18 +15702,16 @@
     "locale": "en",
     "sourceRevision": 44634,
     "title": "The Lonely Father",
-    "description": "1 Illusion Flower 2 Hammers of Blacksmith 1 Emperium Anvil 90 Minerais aleatórios",
-    "automatic": true,
-    "htmlFile": "en/2155-3ffbccffacd0f3f86487.html"
+    "description": "Help Bill Thayer speak to his four sons, gather 90 minerals and play rock-paper-scissors for a level 4 weapon.",
+    "htmlFile": "en/2155-c97c62d6c67b521f88eb.html"
   },
   {
     "id": 2155,
     "locale": "es",
     "sourceRevision": 44634,
     "title": "El padre solitario",
-    "description": "1 Flor de ilusión 2 Martillos de Herrero 1 Yunque de emperium 90 Minerais aleatórios",
-    "automatic": true,
-    "htmlFile": "es/2155-a346de7847006cff3f8e.html"
+    "description": "Ayuda a Bill Thayer a hablar con sus cuatro hijos, reúne 90 minerales y juega piedra, papel o tijera para conseguir un arma de nivel 4.",
+    "htmlFile": "es/2155-1948ae4d7b7d377d4322.html"
   },
   {
     "id": 2156,
@@ -15932,7 +15856,7 @@
     "title": "The Secret of the Royal Family",
     "description": "Investigate a poem that may hold the truth about a curse on the royal family of Rune-Midgard.",
     "automatic": true,
-    "htmlFile": "en/2165-d39215c472c72d28fcb3.html"
+    "htmlFile": "en/2165-ab32a935ae5fb23aa62c.html"
   },
   {
     "id": 2165,
@@ -15941,7 +15865,7 @@
     "title": "El secreto de la familia real",
     "description": "Investiga un poema que podría revelar la verdad sobre la maldición de la familia real de Rune-Midgard.",
     "automatic": true,
-    "htmlFile": "es/2165-667582647e948520e9dd.html"
+    "htmlFile": "es/2165-de3eea5880d402a91611.html"
   },
   {
     "id": 2166,
@@ -16086,18 +16010,16 @@
     "locale": "en",
     "sourceRevision": 52111,
     "title": "Juperos Core",
-    "description": "1 Crest Piece (Blue) 1 Crest Piece (Blue) 1 Crest Piece (Blue)",
-    "automatic": true,
-    "htmlFile": "en/2174-7c213a83c9cc91c59d63.html"
+    "description": "Open the portal and ride the elevator to reach Juperos Core. You need four different Crest Pieces for each run.",
+    "htmlFile": "en/2174-0f3203faca629f50fd7d.html"
   },
   {
     "id": 2174,
     "locale": "es",
     "sourceRevision": 52111,
     "title": "Núcleo de Juperos",
-    "description": "1 Trozo de emblema (verde) 1 Trozo de emblema (naranja) 1 Trozo de emblema (morado)",
-    "automatic": true,
-    "htmlFile": "es/2174-9a73feefd80987a19a3d.html"
+    "description": "Abre el portal y sube al ascensor para llegar al Núcleo de Juperos. Necesitas cuatro trozos de emblema distintos para cada recorrido.",
+    "htmlFile": "es/2174-eeab011a1995acc24b58.html"
   },
   {
     "id": 2175,
@@ -16257,8 +16179,7 @@
     "sourceRevision": 41520,
     "title": "The Rebellion",
     "description": "Begin with the NPC “Shede” at hugel (70, 137). The quest requires base level 60.",
-    "automatic": true,
-    "htmlFile": "en/2184-6c8565f4ea2d5b53f81c.html"
+    "htmlFile": "en/2184-e80cac64da0ca60e8f1d.html"
   },
   {
     "id": 2184,
@@ -16266,8 +16187,7 @@
     "sourceRevision": 41520,
     "title": "La rebelión",
     "description": "Empieza con el personaje «Shede» en hugel (70, 137). Necesitas nivel base 60.",
-    "automatic": true,
-    "htmlFile": "es/2184-b100b32419f959edbed1.html"
+    "htmlFile": "es/2184-2a0390e1edc18d2be187.html"
   },
   {
     "id": 2185,
@@ -16309,7 +16229,7 @@
     "sourceRevision": 41635,
     "title": "The Missing Child",
     "description": "Help Vincent in Rachel investigate a disappearance linked to a secret relationship.",
-    "htmlFile": "en/2187-8bc203c0bb1236987e69.html"
+    "htmlFile": "en/2187-9743c01305de0a2f9b7e.html"
   },
   {
     "id": 2187,
@@ -16317,7 +16237,7 @@
     "sourceRevision": 41635,
     "title": "El niño desaparecido",
     "description": "Ayuda a Vincent, en Rachel, a investigar una desaparición relacionada con un romance secreto.",
-    "htmlFile": "es/2187-d16f7bbe0cd423770837.html"
+    "htmlFile": "es/2187-08dad07b09bd528ae863.html"
   },
   {
     "id": 2188,
@@ -16326,7 +16246,7 @@
     "title": "Rachel Sanctuary",
     "description": "Find Nemma and investigate why the doors of Rachel Sanctuary will not open.",
     "automatic": true,
-    "htmlFile": "en/2188-60f950ddd6d90491ec2f.html"
+    "htmlFile": "en/2188-83365fa862ab599f98b5.html"
   },
   {
     "id": 2188,
@@ -16335,7 +16255,7 @@
     "title": "Santuario de Rachel",
     "description": "Busca a Nemma e investiga por qué no se abren las puertas del Santuario de Rachel.",
     "automatic": true,
-    "htmlFile": "es/2188-6757bcdbf4d80ba93fd7.html"
+    "htmlFile": "es/2188-b20a40ae18140cd8d9da.html"
   },
   {
     "id": 2189,
@@ -16375,8 +16295,7 @@
     "sourceRevision": 40863,
     "title": "Bard’s Tale",
     "description": "Clear a bard’s name before Rune-Midgard’s intelligence service arrests him for spying.",
-    "automatic": true,
-    "htmlFile": "en/2191-68aac607b28bdaa1f16d.html"
+    "htmlFile": "en/2191-4d2f67aded2a92253fca.html"
   },
   {
     "id": 2191,
@@ -16384,8 +16303,7 @@
     "sourceRevision": 40863,
     "title": "Relato del bardo",
     "description": "Ayuda a un bardo a demostrar su inocencia antes de que los servicios secretos de Rune-Midgard lo arresten por espionaje.",
-    "automatic": true,
-    "htmlFile": "es/2191-3451fe4a28106b23656c.html"
+    "htmlFile": "es/2191-91eed3bd03f6a44e4f59.html"
   },
   {
     "id": 2192,
@@ -16407,19 +16325,17 @@
     "id": 2193,
     "locale": "en",
     "sourceRevision": 40122,
-    "title": "Brothers in Veins",
-    "description": "12 Milk 60 Jellopys 7 Empty Bottles 5 Monster's Feed 1 Unripe Apple 2 Yellow Potions 1 Steel",
-    "automatic": true,
-    "htmlFile": "en/2193-972683f7a67f362b5743.html"
+    "title": "Kids in Veins",
+    "description": "Help Karyn find his sister Curdie and free her from the kidnappers' hideout in Thor Volcano.",
+    "htmlFile": "en/2193-8cfa401a7ceb840b75e8.html"
   },
   {
     "id": 2193,
     "locale": "es",
     "sourceRevision": 40122,
-    "title": "Hermanos en Veins",
-    "description": "12 Leche 60 Jellopys 7 Botellas Vacías 5 Comida para Monstruos 1 Manzana Verde 2 Pociones Amarillas 1 Acero",
-    "automatic": true,
-    "htmlFile": "es/2193-a6ec564b26684078d20f.html"
+    "title": "Niños de Veins",
+    "description": "Ayuda a Karyn a encontrar a su hermana Curdie y a liberarla del escondite de los secuestradores en el volcán Thor.",
+    "htmlFile": "es/2193-2722e30aa810fd5c94ef.html"
   },
   {
     "id": 2194,
@@ -16428,7 +16344,7 @@
     "title": "The base of the volcano",
     "description": "1 Bloody Branch or 1 Soft Apron or Steel quiver or Random Quiver",
     "automatic": true,
-    "htmlFile": "en/2194-90a534ad8fdc66c272bf.html"
+    "htmlFile": "en/2194-5c20bd13e106acc574e5.html"
   },
   {
     "id": 2194,
@@ -16437,7 +16353,7 @@
     "title": "Base en el volcán",
     "description": "1 Rama Sangrienta o 1 Delantal Suave o Carcaj de Acero o Carcaj aleatorio",
     "automatic": true,
-    "htmlFile": "es/2194-cddef980b9ca711095fa.html"
+    "htmlFile": "es/2194-6fcbeaf49dd05c24f6fb.html"
   },
   {
     "id": 2195,
@@ -16446,7 +16362,7 @@
     "title": "Cursed Monastery",
     "description": "Investigate the disappearance of King Tristan Gaebolg III after a voyage to Nameless Island.",
     "automatic": true,
-    "htmlFile": "en/2195-35f8eeaafdb712f5b026.html"
+    "htmlFile": "en/2195-b5580bfb145d9ac16df8.html"
   },
   {
     "id": 2195,
@@ -16455,7 +16371,7 @@
     "title": "Monasterio maldito",
     "description": "Investiga la desaparición del rey Tristan Gaebolg III tras su viaje a la isla sin nombre.",
     "automatic": true,
-    "htmlFile": "es/2195-6a93f6045904113235b0.html"
+    "htmlFile": "es/2195-d22858e2f0bc0b6fd56a.html"
   },
   {
     "id": 2196,
@@ -16463,7 +16379,7 @@
     "sourceRevision": 40602,
     "title": "For Arunafeltz",
     "description": "Begin with the NPC “Foreign Merchant” at moc_ruins (77, 167). The quest requires base level 60.",
-    "htmlFile": "en/2196-d94c094f4e6fe51e2ba8.html"
+    "htmlFile": "en/2196-863a8204e37ac10929c2.html"
   },
   {
     "id": 2196,
@@ -16471,7 +16387,7 @@
     "sourceRevision": 40602,
     "title": "Por Arunafeltz",
     "description": "Empieza con el personaje «Comerciante extranjero» en moc_ruins (77, 167). Necesitas nivel base 60.",
-    "htmlFile": "es/2196-7661be157437ba0302d8.html"
+    "htmlFile": "es/2196-f327add8a0edd90a8e5d.html"
   },
   {
     "id": 2197,
@@ -16641,8 +16557,7 @@
     "sourceRevision": 27946,
     "title": "Crow of Destiny",
     "description": "Help a reader find his favorite author and discover why the stories he thought were fiction seem familiar.",
-    "automatic": true,
-    "htmlFile": "en/2207-a14d37b79131b8664fef.html"
+    "htmlFile": "en/2207-2eaef9ddad6a840970fd.html"
   },
   {
     "id": 2207,
@@ -16650,8 +16565,7 @@
     "sourceRevision": 27946,
     "title": "El cuervo del destino",
     "description": "Ayuda a un lector a buscar a su autor favorito y descubre por qué le resultan familiares unas historias que creía ficticias.",
-    "automatic": true,
-    "htmlFile": "es/2207-2fd6f0ef262071ce836c.html"
+    "htmlFile": "es/2207-cead811d3d3b7995d705.html"
   },
   {
     "id": 2208,
@@ -16659,8 +16573,7 @@
     "sourceRevision": 48329,
     "title": "Endless Tower",
     "description": "Sail from Alberta to a mysterious island and climb the tower that rises above the clouds.",
-    "automatic": true,
-    "htmlFile": "en/2208-38eb45c38ea8e6be7e2b.html"
+    "htmlFile": "en/2208-9bef54aeca3871b809d7.html"
   },
   {
     "id": 2208,
@@ -16668,8 +16581,7 @@
     "sourceRevision": 48329,
     "title": "Torre sin fin",
     "description": "Zarpa de Alberta hacia una isla misteriosa y sube a la torre que se alza sobre las nubes.",
-    "automatic": true,
-    "htmlFile": "es/2208-cd104559fcb9490fa6a0.html"
+    "htmlFile": "es/2208-0def0a377f7f51c2e9c8.html"
   },
   {
     "id": 2209,
@@ -16763,8 +16675,7 @@
     "sourceRevision": 39749,
     "title": "Discovering a New Environment",
     "description": "Begin with the NPC “Marian” at mid_camp (222, 283). The quest requires base level 70.",
-    "automatic": true,
-    "htmlFile": "en/2214-42088e73dfbea23e405a.html"
+    "htmlFile": "en/2214-ba5613d45c1fc9cd41ca.html"
   },
   {
     "id": 2214,
@@ -16772,8 +16683,7 @@
     "sourceRevision": 39749,
     "title": "Descubriendo un nuevo entorno",
     "description": "Empieza con el personaje «Marian» en mid_camp (222, 283). Necesitas nivel base 70.",
-    "automatic": true,
-    "htmlFile": "es/2214-8cc527fbdcf09b373c65.html"
+    "htmlFile": "es/2214-b30d79eb3019c01f6806.html"
   },
   {
     "id": 2215,
@@ -16865,8 +16775,7 @@
     "sourceRevision": 27978,
     "title": "Bathroom Ghost",
     "description": "Speak to the children in Brasilis and investigate the ghost said to haunt the restroom at a local attraction.",
-    "automatic": true,
-    "htmlFile": "en/2221-048cf64176ca55d2de9c.html"
+    "htmlFile": "en/2221-cd748d5bc6ffbbcd86a3.html"
   },
   {
     "id": 2221,
@@ -16874,8 +16783,7 @@
     "sourceRevision": 27978,
     "title": "El fantasma del baño",
     "description": "Habla con los niños de Brasilis e investiga la aparición que, según la leyenda local, ronda el baño de un lugar turístico.",
-    "automatic": true,
-    "htmlFile": "es/2221-4e32684d036cfa87cfd0.html"
+    "htmlFile": "es/2221-ef9491fd15d947cea95f.html"
   },
   {
     "id": 2222,
@@ -16981,8 +16889,7 @@
     "sourceRevision": 40660,
     "title": "The Ring of the Wise King",
     "description": "Help build a device that translates the languages of the two peoples in Splendide and Manuk.",
-    "automatic": true,
-    "htmlFile": "en/2228-b0549f67d288eb1e5aa8.html"
+    "htmlFile": "en/2228-1a1448536737daf66cca.html"
   },
   {
     "id": 2228,
@@ -16990,8 +16897,7 @@
     "sourceRevision": 40660,
     "title": "El anillo del rey sabio",
     "description": "Ayuda a fabricar un dispositivo que traduzca los idiomas de los pueblos de Splendide y Manuk.",
-    "automatic": true,
-    "htmlFile": "es/2228-5018f7cc4a6225db4aeb.html"
+    "htmlFile": "es/2228-541b897e6ca490505158.html"
   },
   {
     "id": 2229,
@@ -17234,7 +17140,7 @@
     "title": "Department of Explorers",
     "description": "The trade in El Dicastes The certificate is obtained by the completion of the assignments given by NPCs.",
     "automatic": true,
-    "htmlFile": "en/2249-9ef150f12f7ca43f9e8a.html"
+    "htmlFile": "en/2249-8a2c2aecd1ac839e8dfd.html"
   },
   {
     "id": 2249,
@@ -17243,7 +17149,7 @@
     "title": "Departamento de Exploradores",
     "description": "El comercio en El Dicastes se realiza a través de los certificados adquiridos al completar las misiones NPCs.",
     "automatic": true,
-    "htmlFile": "es/2249-1e2ac72598c78523f308.html"
+    "htmlFile": "es/2249-15593191ac5e01a36dd0.html"
   },
   {
     "id": 2250,
@@ -17520,18 +17426,16 @@
     "locale": "en",
     "sourceRevision": 27839,
     "title": "Troubling Rumors",
-    "description": "Find Giacomo Girolamo in Lighthalzen and investigate the troubling rumors.",
-    "automatic": true,
-    "htmlFile": "en/2270-10095549c8ad3f7e4ce7.html"
+    "description": "Find Giacomo Girolamo in Lighthalzen, investigate Wolfchev and defeat the thirteen laboratory MVPs.",
+    "htmlFile": "en/2270-5b3202b7adffef620641.html"
   },
   {
     "id": 2270,
     "locale": "es",
     "sourceRevision": 27839,
     "title": "Rumores preocupantes",
-    "description": "Busca a Giacomo Girolamo en Lighthalzen e investiga los rumores que circulan.",
-    "automatic": true,
-    "htmlFile": "es/2270-d1252bf49885dfa7e32c.html"
+    "description": "Busca a James Jerome en Lighthalzen, investiga a Wolfchev y derrota a los trece MVP del laboratorio.",
+    "htmlFile": "es/2270-1140f74052993d94a86a.html"
   },
   {
     "id": 2271,
@@ -17853,19 +17757,17 @@
     "id": 2302,
     "locale": "en",
     "sourceRevision": 27893,
-    "title": "The Mysterious Theft",
-    "description": "2 Yggdrasil Berries 2 Yggdrasil Seeds 2 Concentration Potions 20 Piles Of Acorn",
-    "automatic": true,
-    "htmlFile": "en/2302-ee4f3fdbda5f4a90b632.html"
+    "title": "Mystery Robbery Incident",
+    "description": "Search the family's yai for clues, question the witnesses and tell Luen who stole from her home.",
+    "htmlFile": "en/2302-dd249dd1a3f8a360689b.html"
   },
   {
     "id": 2302,
     "locale": "es",
     "sourceRevision": 27893,
-    "title": "El robo misterioso",
-    "description": "2 Bayas de Yggdrasil 2 Semillas de Yggdrasil 2 Pociones de Concentración 20 Pilas de bellotas",
-    "automatic": true,
-    "htmlFile": "es/2302-e208eff9f6be5cf4a48f.html"
+    "title": "El incidente del robo misterioso",
+    "description": "Busca pistas en el yai de la familia, interroga a los testigos y dile a Luen quién robó en su casa.",
+    "htmlFile": "es/2302-0718a546822960426618.html"
   },
   {
     "id": 2303,
@@ -17873,8 +17775,7 @@
     "sourceRevision": 27892,
     "title": "Training Instructors",
     "description": "Take the instructor’s missions during the Training Edition of the War of Emperium.",
-    "automatic": true,
-    "htmlFile": "en/2303-1e1ec08d0cd5038dabd2.html"
+    "htmlFile": "en/2303-75978ef131844f742fe1.html"
   },
   {
     "id": 2303,
@@ -17882,8 +17783,7 @@
     "sourceRevision": 27892,
     "title": "Instructores de entrenamiento",
     "description": "Acepta las misiones del instructor durante la edición de entrenamiento de la Guerra del Emperium.",
-    "automatic": true,
-    "htmlFile": "es/2303-aa01555f5d91952bc171.html"
+    "htmlFile": "es/2303-b9373d025ebc864a175f.html"
   },
   {
     "id": 2304,
@@ -17961,8 +17861,7 @@
     "sourceRevision": 37398,
     "title": "Dimension Traveller",
     "description": "Investigate a pile of rags in Morroc and discover a passage through space and time.",
-    "automatic": true,
-    "htmlFile": "en/2308-8fbb6987a6905e7d40bc.html"
+    "htmlFile": "en/2308-4fb89bbe5bf3aa3671c0.html"
   },
   {
     "id": 2308,
@@ -17970,8 +17869,7 @@
     "sourceRevision": 37398,
     "title": "Viajero dimensional",
     "description": "Investiga un montón de trapos en Morroc y descubre un pasaje a través del espacio y el tiempo.",
-    "automatic": true,
-    "htmlFile": "es/2308-c0d9cf22cc8754e71b52.html"
+    "htmlFile": "es/2308-23424e502fafd2ec074d.html"
   },
   {
     "id": 2309,
@@ -18027,8 +17925,7 @@
     "sourceRevision": 42677,
     "title": "Bios Island",
     "description": "Travel to Bios Island in pursuit of Morroc’s followers. The instance requires base level 160.",
-    "automatic": true,
-    "htmlFile": "en/2313-2b96b3ed95132beac6a8.html"
+    "htmlFile": "en/2313-a14728014b11ffbd6046.html"
   },
   {
     "id": 2313,
@@ -18036,8 +17933,7 @@
     "sourceRevision": 42677,
     "title": "Isla Bios",
     "description": "Viaja a la Isla Bios tras los seguidores de Morroc. La instancia requiere nivel base 160.",
-    "automatic": true,
-    "htmlFile": "es/2313-f0062a00b2e08defd106.html"
+    "htmlFile": "es/2313-a1b7b38966c53de9058b.html"
   },
   {
     "id": 2314,
@@ -18625,8 +18521,7 @@
     "sourceRevision": 41359,
     "title": "Geneticist Job Change",
     "description": "Advance from Biochemist to Geneticist. You need base level 99 and job level 70 to take the job change quest.",
-    "automatic": true,
-    "htmlFile": "en/2349-48545c72a9b40c26799c.html"
+    "htmlFile": "en/2349-2dfc8d54692b63669649.html"
   },
   {
     "id": 2349,
@@ -18634,8 +18529,7 @@
     "sourceRevision": 41359,
     "title": "Cambio de clase a Genetista",
     "description": "Completa el cambio de Bioquímico a Genetista. Para aceptar la misión necesitas nivel base 99 y nivel de clase 70.",
-    "automatic": true,
-    "htmlFile": "es/2349-4fa93b5b47808db51127.html"
+    "htmlFile": "es/2349-6749d35001d480c94c3c.html"
   },
   {
     "id": 2350,
@@ -18767,8 +18661,7 @@
     "sourceRevision": 30485,
     "title": "Crafting Firearms",
     "description": "Visit the Gunslinger guild in Einbroch to craft firearms for Gunslingers and their later jobs.",
-    "automatic": true,
-    "htmlFile": "en/2357-b683bcdcd90122838754.html"
+    "htmlFile": "en/2357-d051006aafe3bdb61e2c.html"
   },
   {
     "id": 2357,
@@ -18776,8 +18669,7 @@
     "sourceRevision": 30485,
     "title": "Fabricación de armas de fuego",
     "description": "Visita el gremio de Pistoleros en Einbroch para fabricar armas de fuego para los Pistoleros y sus evoluciones.",
-    "automatic": true,
-    "htmlFile": "es/2357-273b9b444e4e24a57278.html"
+    "htmlFile": "es/2357-86048df08aa66f466005.html"
   },
   {
     "id": 2361,
@@ -18874,7 +18766,7 @@
     "title": "Play Dead",
     "description": "The user lies on the ground to avoid all attacks from monsters, MVPs or other players. Using the skill again ends the effect.",
     "automatic": true,
-    "htmlFile": "en/2570-cf8091fe3e682f260f31.html"
+    "htmlFile": "en/2570-c684aadc9f7ca076ef6d.html"
   },
   {
     "id": 2570,
@@ -18883,7 +18775,7 @@
     "title": "Hacerse el Muerto",
     "description": "El usuario se tumba en el suelo para evitar cualquier ataque de monstruos, MVP u otros jugadores. Volver a usar la habilidad cancela el efecto.",
     "automatic": true,
-    "htmlFile": "es/2570-011f26b1ff66509be7f0.html"
+    "htmlFile": "es/2570-cbbb76de3ca76bb0a9a2.html"
   },
   {
     "id": 2619,
@@ -18909,7 +18801,7 @@
     "sourceRevision": 33231,
     "title": "Call of Guardian",
     "description": "Teleports the user to Mora, the village of Rafflen.",
-    "htmlFile": "en/2705-14f7ce63b09cb66514c0.html"
+    "htmlFile": "en/2705-7fa5b43656391945b22c.html"
   },
   {
     "id": 2705,
@@ -18917,7 +18809,7 @@
     "sourceRevision": 33231,
     "title": "Llamada del Guardián",
     "description": "Teletransporta al usuario a Mora, el pueblo de los Rafflen.",
-    "htmlFile": "es/2705-36cea139b1788511a42e.html"
+    "htmlFile": "es/2705-a2133624db37b8475993.html"
   },
   {
     "id": 3011,
@@ -19312,7 +19204,7 @@
     "title": "Suicidal Destruction",
     "description": "He is pulling out of M.E.C.H.A. and it explodes. Consume all of the SP to cause physical damage to the body The explosion ignores the Flee The enemy around.",
     "automatic": true,
-    "htmlFile": "en/3331-c9ba1686ba831d468e65.html"
+    "htmlFile": "en/3331-348695a12a503452ac35.html"
   },
   {
     "id": 3331,
@@ -19321,7 +19213,7 @@
     "title": "Destrucción Suicida",
     "description": "Se expulsa del M.E.C.H.A. y lo explota. Consume todo el SP para causar daño físico cuerpo a cuerpo La explosión ignora la Evasión de los enemigos alrededor.",
     "automatic": true,
-    "htmlFile": "es/3331-bea5e217b0a873f76f5b.html"
+    "htmlFile": "es/3331-e4ffcef120145c28bedb.html"
   },
   {
     "id": 4420,
@@ -20986,7 +20878,7 @@
     "title": "Achievements",
     "description": "Different from Quests, the Conquistas system brings tasks so that a player can explore a little more of the Ragnarök Online.",
     "automatic": true,
-    "htmlFile": "en/7224-8ac091e998ad10b6510f.html"
+    "htmlFile": "en/7224-f131a9d13b80567bd3e9.html"
   },
   {
     "id": 7224,
@@ -20995,7 +20887,7 @@
     "title": "Logros",
     "description": "Diferencias de las Misiones, el sistema de Conquistas trae tareas para que un jugador pueda explorar más un poco de Ragnarök Online.",
     "automatic": true,
-    "htmlFile": "es/7224-0483a48a6ee397a0cffe.html"
+    "htmlFile": "es/7224-c4e8a38acb771d0c3faf.html"
   },
   {
     "id": 7226,
@@ -21304,7 +21196,7 @@
     "title": "Hide",
     "description": "Hid in a cave to avoid attacks from any opponent. It has no duration, it should be used again to cancel the effect.",
     "automatic": true,
-    "htmlFile": "en/7521-4081010fc1b567746867.html"
+    "htmlFile": "en/7521-624750e357d6c86eaff7.html"
   },
   {
     "id": 7521,
@@ -21313,7 +21205,7 @@
     "title": "Ocultar",
     "description": "Esconde en un arbusto para evitar ataques de cualquier oponente. No tiene duración, debe ser utilizado de nuevo para cancelar el efecto.",
     "automatic": true,
-    "htmlFile": "es/7521-38d8e1ff1a43e289ddcc.html"
+    "htmlFile": "es/7521-fcd93251c9bbba0ee4f0.html"
   },
   {
     "id": 7522,
@@ -21748,7 +21640,7 @@
     "title": "Scar of Tarou",
     "description": "He calls the spirit of the Tarou mouse. Deals ranged physical damage to one target. You have a 10% chance of inflicting. Leptospirosis.",
     "automatic": true,
-    "htmlFile": "en/7547-414af7400deffc7c5a7f.html"
+    "htmlFile": "en/7547-3bc7d4241093b04fb134.html"
   },
   {
     "id": 7547,
@@ -21757,7 +21649,7 @@
     "title": "Cicatriz de Tarou",
     "description": "Invoca el espíritu del ratón Tarou. Inflige daño físico a distancia a un solo objetivo. Tiene un 10% de probabilidad de infligir Leptospirosis.",
     "automatic": true,
-    "htmlFile": "es/7547-64710af1aac99bb05089.html"
+    "htmlFile": "es/7547-9792dfa866d89cf77f25.html"
   },
   {
     "id": 7549,
@@ -24051,7 +23943,7 @@
     "sourceRevision": 33236,
     "title": "To Thanatos",
     "description": "Teleports you to the outskirts of Hugel, at the entrance to Thanatos Tower.",
-    "htmlFile": "en/9109-77424a20ee70bc69a92c.html"
+    "htmlFile": "en/9109-1306f2daab83c7191a80.html"
   },
   {
     "id": 9109,
@@ -24059,7 +23951,7 @@
     "sourceRevision": 33236,
     "title": "Regreso a Thanatos",
     "description": "Te teletransporta a las afueras de Hugel, a la entrada de la Torre de Thanatos.",
-    "htmlFile": "es/9109-b1bc29f7d6095de3981c.html"
+    "htmlFile": "es/9109-f36f60646c225d4dde73.html"
   },
   {
     "id": 9115,
@@ -24086,7 +23978,7 @@
     "title": "Vituperatum",
     "description": "He calls the divine laws. It applies the effect of Lex Aeterna The target and the nearby opponents. Consumes 1 Blue Gemstone.",
     "automatic": true,
-    "htmlFile": "en/9116-b71bfc5d7430de657974.html"
+    "htmlFile": "en/9116-e3321d49b2a505690bcd.html"
   },
   {
     "id": 9116,
@@ -24095,7 +23987,7 @@
     "title": "Vituperatum",
     "description": "Convocar las leyes divinas. Aplica el efecto de Lex Aeterna en el objetivo y en los oponentes cercanos. Consume 1 Gema Azul.",
     "automatic": true,
-    "htmlFile": "es/9116-7e060ea7c59845547d65.html"
+    "htmlFile": "es/9116-3731064b2011aeb29578.html"
   },
   {
     "id": 9133,
@@ -24104,7 +23996,7 @@
     "title": "Para Market",
     "description": "Visit the Eden Group’s market to barter for supplies. The guide lists the merchants, prices and stock.",
     "automatic": true,
-    "htmlFile": "en/9133-bd7f79f7ae6d7a936a2b.html"
+    "htmlFile": "en/9133-b3df94d97db0d040223a.html"
   },
   {
     "id": 9133,
@@ -24113,7 +24005,7 @@
     "title": "Mercado de Edén",
     "description": "Visita el mercado del Grupo del Edén para conseguir suministros mediante trueque. La guía reúne comerciantes, precios y existencias.",
     "automatic": true,
-    "htmlFile": "es/9133-a734aee37d3af6838b59.html"
+    "htmlFile": "es/9133-0ca45f57050dad7e26e5.html"
   },
   {
     "id": 9134,
@@ -24677,7 +24569,7 @@
     "sourceRevision": 34179,
     "title": "To Lighthalzen",
     "description": "Teleports you to Lighthalzen.",
-    "htmlFile": "en/9374-ee4c77a51c760c9fa439.html"
+    "htmlFile": "en/9374-1b7f0cb2b9abb2050519.html"
   },
   {
     "id": 9374,
@@ -24685,7 +24577,7 @@
     "sourceRevision": 34179,
     "title": "Regreso a Lighthalzen",
     "description": "Te teletransporta a Lighthalzen.",
-    "htmlFile": "es/9374-fba7413d953f075e3223.html"
+    "htmlFile": "es/9374-a9f7dac7b375b118e0c4.html"
   },
   {
     "id": 9393,
@@ -24729,7 +24621,7 @@
     "sourceRevision": 36853,
     "title": "Call of Glastheim",
     "description": "Teleports the user to Glast Heim, the kingdom’s former capital.",
-    "htmlFile": "en/9400-f4e429face671dbed6fe.html"
+    "htmlFile": "en/9400-b8a9e6fd8db26197b1b2.html"
   },
   {
     "id": 9400,
@@ -24737,7 +24629,7 @@
     "sourceRevision": 36853,
     "title": "Regreso a Glastheim",
     "description": "Teletransporta al usuario a Glast Heim, la antigua capital del reino.",
-    "htmlFile": "es/9400-843157e77a2595211f05.html"
+    "htmlFile": "es/9400-b642b5928a143474cca6.html"
   },
   {
     "id": 9409,
@@ -25134,7 +25026,7 @@
     "title": "Reflect Damage",
     "description": "Temporaryly increases the resistance to reflected damage.",
     "automatic": true,
-    "htmlFile": "en/9687-b3302236ae59742ec461.html"
+    "htmlFile": "en/9687-6161a294c7ead318ff83.html"
   },
   {
     "id": 9687,
@@ -25143,7 +25035,7 @@
     "title": "Reflejo de Daño",
     "description": "Aumenta temporalmente la resistencia a los daños reflejados.",
     "automatic": true,
-    "htmlFile": "es/9687-54b801025951480cee34.html"
+    "htmlFile": "es/9687-bd37f97af14e0309587f.html"
   },
   {
     "id": 9805,
@@ -25170,7 +25062,7 @@
     "title": "Pyroclastic",
     "description": "Increases your ATK and the dieter. The bonus to ATK It is set at the level of The homunculus.",
     "automatic": true,
-    "htmlFile": "en/9806-c732edaa987ea5ea2232.html"
+    "htmlFile": "en/9806-a1c482ce4e14370402db.html"
   },
   {
     "id": 9806,
@@ -25179,7 +25071,7 @@
     "title": "Piroclástico",
     "description": "Aumentar su ATQ y de Dieter. La bonificación de ATQ Se suman al nivel de Homunculos.",
     "automatic": true,
-    "htmlFile": "es/9806-e237a6003658e24b0fbe.html"
+    "htmlFile": "es/9806-16d1b46b774ffd82ce15.html"
   },
   {
     "id": 9808,
@@ -25790,7 +25682,7 @@
     "title": "League of Explorers",
     "description": "A group of different dimensions are looking for experienced adventurers.",
     "automatic": true,
-    "htmlFile": "en/10055-30d3d065d2523e10ef40.html"
+    "htmlFile": "en/10055-437620a2239114905097.html"
   },
   {
     "id": 10055,
@@ -25799,7 +25691,7 @@
     "title": "Liga de los Exploradores",
     "description": "Un grupo de seres de otra dimensión están buscando aventureros experimentados.",
     "automatic": true,
-    "htmlFile": "es/10055-d662796175418532e15a.html"
+    "htmlFile": "es/10055-5c6f7d21884b7909bf94.html"
   },
   {
     "id": 10095,
@@ -27278,7 +27170,7 @@
     "title": "Oleum Sanctum",
     "description": "It throws Blessed Water into opponents around it, causing physical damage to the distance. The enemy will be given the status of [Oil of the] for a few seconds.",
     "automatic": true,
-    "htmlFile": "en/10441-5092f4854576afff1b48.html"
+    "htmlFile": "en/10441-787e4e504273ae2addb5.html"
   },
   {
     "id": 10441,
@@ -27287,7 +27179,7 @@
     "title": "Oleum Sanctum",
     "description": "Derrama agua benigna en oponentes alrededor de ella, causando daño físico a distancia. Los enemigos afectados recibirán el estado de [Aceite de Agujero] por unos segundos.",
     "automatic": true,
-    "htmlFile": "es/10441-9c739cdd8e5e92650768.html"
+    "htmlFile": "es/10441-37ad7f639bfba27bf32b.html"
   },
   {
     "id": 10442,
@@ -27618,7 +27510,7 @@
     "title": "Judgement Cross",
     "description": "The Cross of the Great Judgment. Deals magic damage of the element Holy with a single target. Opponents of the races Insect and Plant They get a greater bonus damage.",
     "automatic": true,
-    "htmlFile": "en/10460-58d9a3e64a9c0c8c69d7.html"
+    "htmlFile": "en/10460-f2b52ff9bafb25096aa4.html"
   },
   {
     "id": 10460,
@@ -27627,7 +27519,7 @@
     "title": "Crux Judicium",
     "description": "La cruz del gran juicio. Inflige daño mágico de elemento Sagrado en un único objetivo. Los oponentes de las razas Insecto y Planta Reciben un mayor daño de bonos.",
     "automatic": true,
-    "htmlFile": "es/10460-c360a6d76f977074df4c.html"
+    "htmlFile": "es/10460-c898e2dbea883569f3fe.html"
   },
   {
     "id": 10461,
@@ -27636,7 +27528,7 @@
     "title": "Shield Shooting",
     "description": "Throws the shield like a boomerang, striking the target 7 times. Deals ranged physical damage to one target. When the shield returns, activate the state of [Strengthening Shield]",
     "automatic": true,
-    "htmlFile": "en/10461-d70066d33fc697e4e573.html"
+    "htmlFile": "en/10461-bce63b7a9e1180f918ec.html"
   },
   {
     "id": 10461,
@@ -27645,7 +27537,7 @@
     "title": "Lanzamiento de Escudo",
     "description": "Lanza el escudo como un búmeran y golpea al objetivo 7 veces. Inflige daño físico a distancia a un solo objetivo. Cuando el escudo vuelve, activa el estado de [Escudo reforzado]",
     "automatic": true,
-    "htmlFile": "es/10461-53687aafd9188c4201ae.html"
+    "htmlFile": "es/10461-aa6a65bd2cbe0bf433e2.html"
   },
   {
     "id": 10462,
@@ -27654,7 +27546,7 @@
     "title": "Cross Rain",
     "description": "It creates a strong rain on the ground for 4.5 seconds. Every 0.3 seconds, it inflicts magical property damage Holy in the area.",
     "automatic": true,
-    "htmlFile": "en/10462-f452d5af75752f09b58d.html"
+    "htmlFile": "en/10462-62da5e96fdd22a9e3554.html"
   },
   {
     "id": 10462,
@@ -27663,7 +27555,7 @@
     "title": "Crux Tempestas",
     "description": "Crea una lluvia intensa en el suelo durante 4,5 segundos. Cada 0,3 segundos, infunde daño mágico de propiedad Sagrado en la zona.",
     "automatic": true,
-    "htmlFile": "es/10462-c173d3f2f573b2884081.html"
+    "htmlFile": "es/10462-d38bff6e3382e2d15e52.html"
   },
   {
     "id": 10463,
@@ -27992,7 +27884,7 @@
     "title": "Dancing Knife",
     "description": "Throw the arms into the air, which are turning around you. Causes physical body-to-body damage every 0.3 seconds in 5x5 cells around.",
     "automatic": true,
-    "htmlFile": "en/10481-a66334e8704dc9346fcb.html"
+    "htmlFile": "en/10481-4084b4d2cd00350d2700.html"
   },
   {
     "id": 10481,
@@ -28001,7 +27893,7 @@
     "title": "Cuchillo Danzante",
     "description": "Lanzan las manchas en el aire, que se vuelven alrededor de usted. Causa daño físico cuerpo a cuerpo cada 0,3 segundos en 5x5 células alrededor.",
     "automatic": true,
-    "htmlFile": "es/10481-34ff953ab7490f23a662.html"
+    "htmlFile": "es/10481-f4e6c4fd9e8f39776beb.html"
   },
   {
     "id": 10482,
@@ -28388,7 +28280,7 @@
     "title": "Divest Shadow",
     "description": "Remove all of them Shadow equipment The selected target. As long as the state is active, avoid re-equipment. If the target is a monster, reduce RES and MRES in 50%.",
     "automatic": true,
-    "htmlFile": "en/10503-ab9aea2a0db9027f6b5a.html"
+    "htmlFile": "en/10503-2884568744e773fee6a2.html"
   },
   {
     "id": 10503,
@@ -28397,7 +28289,7 @@
     "title": "Descarte Sombrío",
     "description": "Elimina todos los Equipo shadow del objetivo seleccionado. Mientras el estado esté activo, evita que se reequipen. Si el objetivo es un monstruo, reduce TEN y TENM en el 50%.",
     "automatic": true,
-    "htmlFile": "es/10503-5cba909ff5cdcf191416.html"
+    "htmlFile": "es/10503-0174d89c5dc942c3c055.html"
   },
   {
     "id": 10504,
@@ -28514,7 +28406,7 @@
     "title": "Deft Stab",
     "description": "Strikes the enemy 5 times. Deals melee physical damage to the target and nearby enemies. There is a chance to break a second time shortly after the attack.",
     "automatic": true,
-    "htmlFile": "en/10510-5ad3de3e49c526283000.html"
+    "htmlFile": "en/10510-d6ac62b4008ae7e67796.html"
   },
   {
     "id": 10510,
@@ -28523,7 +28415,7 @@
     "title": "Puñalada Hábil",
     "description": "Golpea al enemigo 5 veces. Inflige daño físico cuerpo a cuerpo al objetivo y a los enemigos cercanos.",
     "automatic": true,
-    "htmlFile": "es/10510-10c4807ff1d55510d3cb.html"
+    "htmlFile": "es/10510-89f16748c586adb0bad8.html"
   },
   {
     "id": 10511,
@@ -28622,7 +28514,7 @@
     "title": "Hawk Rush",
     "description": "The Bird of the Rape to Do 2 Attack on the target. Cause physical damage to distance with damages bonus by Nature's Friend. This skill can deal critical damage.Learn more",
     "automatic": true,
-    "htmlFile": "en/10516-519e49cbc114a2bb23ee.html"
+    "htmlFile": "en/10516-cd33328a93a0b250675d.html"
   },
   {
     "id": 10516,
@@ -28631,7 +28523,7 @@
     "title": "Ofensiva Aérea",
     "description": "Ordenar a la avia de rapa a realizar 2 ataques en el objetivo. Causa daño físico a distancia con bonos de daño por Amigo de la Naturaleza.",
     "automatic": true,
-    "htmlFile": "es/10516-d4b04c4da83ef97f8015.html"
+    "htmlFile": "es/10516-d0a8db659b7e3ba697ec.html"
   },
   {
     "id": 10517,
@@ -28856,7 +28748,7 @@
     "title": "Full Shadow Protection",
     "description": "Coats all of the selected target’s shadow equipment. It prevents the dark equipment from being removed or broken by Skills.",
     "automatic": true,
-    "htmlFile": "en/10529-050d3f7e0a5b2bd89bee.html"
+    "htmlFile": "en/10529-90c736b6ce7af6eb204c.html"
   },
   {
     "id": 10529,
@@ -28865,7 +28757,7 @@
     "title": "Protección Sombría Total",
     "description": "Recubre todo el equipo sombrío del objetivo seleccionado. Evita que los equipos oscuros sean eliminados o rotos por Habilidades.",
     "automatic": true,
-    "htmlFile": "es/10529-828ddd09435a7e6cdc8e.html"
+    "htmlFile": "es/10529-6e5fad6869a3d5b2ab05.html"
   },
   {
     "id": 10530,
@@ -28874,7 +28766,7 @@
     "title": "Acidified Zone (Water)",
     "description": "It puts a bottle of acid on the opponent, and reaches it 7 times. Deals ranged physical damage of the element Water. The damage is greater. Research Report is activated.",
     "automatic": true,
-    "htmlFile": "en/10530-9374b5fde4c67c57af86.html"
+    "htmlFile": "en/10530-d04ed255d57d66927a54.html"
   },
   {
     "id": 10530,
@@ -28883,7 +28775,7 @@
     "title": "Zona Acidificada (Agua)",
     "description": "Enrole una botella de ácido en el oponente, alcanzando 7 veces. Inflige daño físico a distancia de elemento Agua. El daño es mayor si Eureka Está activado .",
     "automatic": true,
-    "htmlFile": "es/10530-ee9eb24eccbcc82fc99f.html"
+    "htmlFile": "es/10530-f96357e9290fa1a5a47a.html"
   },
   {
     "id": 10531,
@@ -28892,7 +28784,7 @@
     "title": "Acidified Zone (Earth)",
     "description": "It puts a bottle of acid on the opponent, and reaches it 7 times. Deals ranged physical damage of the element Earth. The damage is greater. Research Report is activated.",
     "automatic": true,
-    "htmlFile": "en/10531-ba64ac71085f2bbdae5a.html"
+    "htmlFile": "en/10531-5357d677b2e760e2f565.html"
   },
   {
     "id": 10531,
@@ -28901,7 +28793,7 @@
     "title": "Zona Acidificada (Tierra)",
     "description": "Enrole una botella de ácido en el oponente, alcanzando 7 veces. Inflige daño físico a distancia de elemento Tierra. El daño es mayor si Eureka Está activado .",
     "automatic": true,
-    "htmlFile": "es/10531-56a3f87c9f06f6a64cd2.html"
+    "htmlFile": "es/10531-5c79632ebf2d93e7d5da.html"
   },
   {
     "id": 10532,
@@ -28910,7 +28802,7 @@
     "title": "Acidified Zone (Wind)",
     "description": "It puts a bottle of acid on the opponent, and reaches it 7 times. Deals ranged physical damage of the element Wind. The damage is greater. Research Report is activated.",
     "automatic": true,
-    "htmlFile": "en/10532-1f503ab952166e0debb6.html"
+    "htmlFile": "en/10532-036a9d224b8f5842cd74.html"
   },
   {
     "id": 10532,
@@ -28919,7 +28811,7 @@
     "title": "Zona Acidificada (Viento)",
     "description": "Enrole una botella de ácido en el oponente, alcanzando 7 veces. Inflige daño físico a distancia de elemento Viento. El daño es mayor si Eureka Está activado .",
     "automatic": true,
-    "htmlFile": "es/10532-1a8956dca74b99dd92b5.html"
+    "htmlFile": "es/10532-300e322f9309ad54c765.html"
   },
   {
     "id": 10533,
@@ -28928,7 +28820,7 @@
     "title": "Acidified Zone (Fire)",
     "description": "It puts a bottle of acid on the opponent, and reaches it 7 times. Deals ranged physical damage of the element Fire. The damage is greater. Research Report is activated.",
     "automatic": true,
-    "htmlFile": "en/10533-1be4728786b31c380ffa.html"
+    "htmlFile": "en/10533-89f32995943e94a40761.html"
   },
   {
     "id": 10533,
@@ -28937,7 +28829,7 @@
     "title": "Zona Acidificada (Fuego)",
     "description": "Enrole una botella de ácido en el oponente, alcanzando 7 veces. Inflige daño físico a distancia de elemento Fuego. El daño es mayor si Eureka Está activado .",
     "automatic": true,
-    "htmlFile": "es/10533-f76972ab72562f5c9578.html"
+    "htmlFile": "es/10533-4011768021d36811b0d8.html"
   },
   {
     "id": 10534,
@@ -28964,7 +28856,7 @@
     "title": "Create Wooden Fairy",
     "description": "A cultivated Fada is ready for battle. As long as it is invoked, it guarantees additional effects.",
     "automatic": true,
-    "htmlFile": "en/10535-97630c5f0d6ef69942cc.html"
+    "htmlFile": "en/10535-cdaf99637e0fec7de300.html"
   },
   {
     "id": 10535,
@@ -28973,7 +28865,7 @@
     "title": "Crear Hada de Madera",
     "description": "Despertar una Fada cultivada listo para la batalla. Mientras se invoca, garantiza efectos adicionales.",
     "automatic": true,
-    "htmlFile": "es/10535-822b1921d2bfa4e67f90.html"
+    "htmlFile": "es/10535-0828c2368d9a78ba7d08.html"
   },
   {
     "id": 10536,
@@ -29696,7 +29588,7 @@
     "title": "Blast Forge",
     "description": "He lifts a large oven from the ground. Deals melee physical damage once per second for 5 seconds. The damage bypasses DEF Two goals in the area around the oven.",
     "automatic": true,
-    "htmlFile": "en/10765-81db85be002a8771c61d.html"
+    "htmlFile": "en/10765-f048de24f92ae24ab903.html"
   },
   {
     "id": 10765,
@@ -29705,7 +29597,7 @@
     "title": "Gran Forja",
     "description": "Levante una gran horna del suelo. Durante 5 segundos, inflige daño físico cuerpo a cuerpo una vez por segundo. El daño ignora la DEF dos objetivos en la zona alrededor del forno.",
     "automatic": true,
-    "htmlFile": "es/10765-5a8b32acfb742bff4aa9.html"
+    "htmlFile": "es/10765-d0d740c8e117aad56ae4.html"
   },
   {
     "id": 10766,
@@ -29714,7 +29606,7 @@
     "title": "Tempering",
     "description": "Increases the P.ATK The Master is temporarily.",
     "automatic": true,
-    "htmlFile": "en/10766-f3b0d8140b2cae804769.html"
+    "htmlFile": "en/10766-882af9e5f1cce6d5e40a.html"
   },
   {
     "id": 10766,
@@ -29723,7 +29615,7 @@
     "title": "Temple",
     "description": "Aumenta el P.ATQ del maestro temporalmente.",
     "automatic": true,
-    "htmlFile": "es/10766-5240ab107679f6097ca4.html"
+    "htmlFile": "es/10766-200c3b4de1611ceb427f.html"
   },
   {
     "id": 10767,
@@ -30866,7 +30758,7 @@
     "title": "Talisman of Blue Dragon",
     "description": "The Blue Dragon Talismans are set to one target. Deals magic damage of the element Neutral Or according to Mild Wind.",
     "automatic": true,
-    "htmlFile": "en/11257-ff69b492c7b5cab89c98.html"
+    "htmlFile": "en/11257-4d82650437b159700219.html"
   },
   {
     "id": 11257,
@@ -30875,7 +30767,7 @@
     "title": "Talismán del Dragón Azul",
     "description": "Arranca el talismán del Dragón Azul en un solo objetivo. Inflige daño mágico de elemento Neutral o de acuerdo con Viento Suave.",
     "automatic": true,
-    "htmlFile": "es/11257-b63a68b51aeaa3817d7b.html"
+    "htmlFile": "es/11257-88018ce3805f928424f2.html"
   },
   {
     "id": 11258,
@@ -30884,7 +30776,7 @@
     "title": "Talisman of White Tiger",
     "description": "Throws White Tiger talismans around you. Deals magic damage of the element Neutral Or according to Mild Wind.",
     "automatic": true,
-    "htmlFile": "en/11258-90d9c0d15a734f0b8dfe.html"
+    "htmlFile": "en/11258-bc5860654f7d08e15def.html"
   },
   {
     "id": 11258,
@@ -30893,7 +30785,7 @@
     "title": "Talismán del Tigre",
     "description": "Lanza talismanes del Tigre Blanco a tu alrededor. Inflige daño mágico de elemento Neutral o de acuerdo con Viento Suave.",
     "automatic": true,
-    "htmlFile": "es/11258-c313307098af040d0eb2.html"
+    "htmlFile": "es/11258-28d133ecb4d9ed0e59c8.html"
   },
   {
     "id": 11259,
@@ -30902,7 +30794,7 @@
     "title": "Talisman of Red Phoenix",
     "description": "A red Phoenix talismans are targeted, affecting opponents around it. Deals magic damage of the element Neutral Or according to Mild Wind.",
     "automatic": true,
-    "htmlFile": "en/11259-54e17a4447140562e885.html"
+    "htmlFile": "en/11259-7614d96c4e1aaa36b031.html"
   },
   {
     "id": 11259,
@@ -30911,7 +30803,7 @@
     "title": "Talismán del Fénix Rojo",
     "description": "Atraer un talismán de la Fénico Roja en el objetivo, afectando a los oponentes alrededor de él. Inflige daño mágico de elemento Neutral o de acuerdo con Viento Suave.",
     "automatic": true,
-    "htmlFile": "es/11259-1d4de8ba28f0884c446e.html"
+    "htmlFile": "es/11259-0560606f5df8709e5cec.html"
   },
   {
     "id": 11260,
@@ -30920,7 +30812,7 @@
     "title": "Talisman of Black Tortoise",
     "description": "Play a black Jabuti talismans on the ground, hit enemies that are in the area. Deals magic damage of the element Neutral Or according to Mild Wind.",
     "automatic": true,
-    "htmlFile": "en/11260-b86153bd230787d0c89b.html"
+    "htmlFile": "en/11260-ffb89c8da3d4f201b9cc.html"
   },
   {
     "id": 11260,
@@ -30929,7 +30821,7 @@
     "title": "Talismán de la Tortuga Negra",
     "description": "Juega un talismán del Jabuti Negro en el suelo, golpeando a los enemigos que están en la zona. Inflige daño mágico de elemento Neutral o de acuerdo con Viento Suave.",
     "automatic": true,
-    "htmlFile": "es/11260-cc4f3ca689445edac304.html"
+    "htmlFile": "es/11260-a1f74a0465b7596c187a.html"
   },
   {
     "id": 11261,
@@ -30938,7 +30830,7 @@
     "title": "Talisman of Four Bearing God",
     "description": "A thalisman of the Four Divine Waves is targeted, touching opponents around. Deals magic damage of the element Neutral Or according to Mild Wind.",
     "automatic": true,
-    "htmlFile": "en/11261-6670fc4991c9124eced6.html"
+    "htmlFile": "en/11261-3cf7ba706c661328377d.html"
   },
   {
     "id": 11261,
@@ -30947,7 +30839,7 @@
     "title": "Talismán de los Cuatro Dioses Portadores",
     "description": "Atraer un talismán de las Cuatro Feras Divinas en el objetivo, alcanzando a los oponentes alrededor. Inflige daño mágico de elemento Neutral o de acuerdo con Viento Suave.",
     "automatic": true,
-    "htmlFile": "es/11261-4baea1e80c54348fab16.html"
+    "htmlFile": "es/11261-0d25ca4719a686f49e7c.html"
   },
   {
     "id": 11262,
@@ -31278,7 +31170,7 @@
     "title": "Chulho Sonic Claw",
     "description": "It uses the sharp garras of Cheol-ho, the Mysterious Tiger. Deals ranged physical damage to one target. Damage depends on the level of Mystical Creature Mastery learned.",
     "automatic": true,
-    "htmlFile": "en/11325-2f004123cb9770306f7b.html"
+    "htmlFile": "en/11325-3cb3755f910a42affed4.html"
   },
   {
     "id": 11325,
@@ -31287,7 +31179,7 @@
     "title": "Garras del Tigre",
     "description": "Usa las garras afiadas de Cheol-ho, el Tigre Místico. Inflige daño físico a distancia a un solo objetivo. El daño depende del nivel de Maestría Mística aprendido.",
     "automatic": true,
-    "htmlFile": "es/11325-9c320a423f73729bfb8c.html"
+    "htmlFile": "es/11325-98c1f6605629903f857b.html"
   },
   {
     "id": 11326,
@@ -31494,7 +31386,7 @@
     "title": "Temporary Communion",
     "description": "It builds an alliance with the Spirit of Gwisul, Cheol-ho and Hyunrok. Increased P.ATK, S.MATK and H.PLUS.",
     "automatic": true,
-    "htmlFile": "en/11337-ddfbc3e8a0db6273488b.html"
+    "htmlFile": "en/11337-b993af4538e46291087a.html"
   },
   {
     "id": 11337,
@@ -31503,7 +31395,7 @@
     "title": "Comunión Temporal",
     "description": "Construye una alianza con los Espíritus de Gwisul, Cheol-ho y Hyunrok. Aumentan P.ATQ, S.ATQM y C.Mais.",
     "automatic": true,
-    "htmlFile": "es/11337-dcc1cdf7c89909ba99e8.html"
+    "htmlFile": "es/11337-7c6b300dc4642176fea8.html"
   },
   {
     "id": 11338,
@@ -31906,7 +31798,7 @@
     "title": "Darkening Cannon",
     "description": "Use Eastern magic to pince black paint around you. Deals magic damage of the element Dark the nearest opponents. Inflicts The nightmare The enemy for 5 seconds.",
     "automatic": true,
-    "htmlFile": "en/11393-1d4da036c34af217e607.html"
+    "htmlFile": "en/11393-8cfb23ef7009b33fb2be.html"
   },
   {
     "id": 11393,
@@ -31915,7 +31807,7 @@
     "title": "Cañón de la Oscuridad",
     "description": "Utilice la magia oriental para pincelar tinta negra alrededor de ella. Inflige daño mágico de elemento Oscuro en los oponentes cercanos.",
     "automatic": true,
-    "htmlFile": "es/11393-632fd1b63a8c17ec586e.html"
+    "htmlFile": "es/11393-898a94e0cbcd5d5458ea.html"
   },
   {
     "id": 11394,
@@ -31960,7 +31852,7 @@
     "title": "Shadow Flash",
     "description": "Displays a flash of darkness energy on a straight line. Deals melee physical damage in a 3x10-cell area. Damage depends on the level of Shadow Dance.",
     "automatic": true,
-    "htmlFile": "en/11396-4140091cb89e0dc3985b.html"
+    "htmlFile": "en/11396-1b6b7e643e339d213dbc.html"
   },
   {
     "id": 11396,
@@ -31969,7 +31861,7 @@
     "title": "Destello de Sombras",
     "description": "Dispone un fío de energía de las tinieblas en una línea recta. Inflige daño físico cuerpo a cuerpo en un área de 3x10 celdas. El daño depende del nivel de Baile de Sombras.",
     "automatic": true,
-    "htmlFile": "es/11396-a14fc0cd032b4839df3a.html"
+    "htmlFile": "es/11396-6d9818cc58a5827535b4.html"
   },
   {
     "id": 11397,
@@ -32368,7 +32260,7 @@
     "title": "Mayhemic Thorns",
     "description": "Throw out of the ground a spinous plant that attacks 3 times opponents. Causing physical damage to the distance in the area around the target.",
     "automatic": true,
-    "htmlFile": "en/11862-af5b49e556dbc14d0491.html"
+    "htmlFile": "en/11862-4d9e4b4df34600c163c6.html"
   },
   {
     "id": 11862,
@@ -32377,7 +32269,7 @@
     "title": "Espinas Frenéticas",
     "description": "Puede sacar del suelo una planta espinosa que ataca 3 a veces opuestos. Causan daños físicos a distancia en la zona alrededor del objetivo.",
     "automatic": true,
-    "htmlFile": "es/11862-f8cf358ec03029b0ef96.html"
+    "htmlFile": "es/11862-68c02ba16a69e00e76ac.html"
   },
   {
     "id": 11863,
@@ -32386,7 +32278,7 @@
     "title": "Mighty Smash",
     "description": "He puts the shell with all his power. It touches opponents around you 3 times, causing a physical damage body to body.",
     "automatic": true,
-    "htmlFile": "en/11863-10a5a6811fdffa8607e2.html"
+    "htmlFile": "en/11863-5791a7d731eea0a92430.html"
   },
   {
     "id": 11863,
@@ -32395,7 +32287,7 @@
     "title": "Poder Aplastante",
     "description": "Rodea el machado con todo su poder. Atinge a los oponentes alrededor de usted 3 veces, causando un daño físico cuerpo a cuerpo.",
     "automatic": true,
-    "htmlFile": "es/11863-34a191c2dd5e192450e0.html"
+    "htmlFile": "es/11863-904e267bdffef78f395c.html"
   },
   {
     "id": 11864,

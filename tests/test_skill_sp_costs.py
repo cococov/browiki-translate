@@ -47,6 +47,15 @@ class SkillSPCostsTest(unittest.TestCase):
         b = reviewed_cost_cells(self.original, self.rule, 20, "en", self.manifest)
         self.assertEqual(a, b)
 
+    def test_infobox_only_preserves_other_numeric_rows(self):
+        rule = {"revision": 20, "skill": 123, "infobox": "10 + level", "latam": [12, 14]}
+        result = reviewed_cost_cells(self.original, rule, 20, "es", self.manifest)
+        self.assertEqual(len(result), 1)
+        self.assertIn("12, 14 SP", result[self.original.xpath(".//table[1]/tr[2]/td[2]")[0]])
+        self.assertIn("10 + level", next(iter(result.values())))
+        with self.assertRaisesRegex(ValueError, "Source infobox"):
+            reviewed_cost_cells(self.original, dict(rule, infobox="12"), 20, "es", self.manifest)
+
     def test_grouped_sp_heading_is_not_a_cost_column(self):
         table = self.original.xpath(".//table")[1]
         header = table.xpath("./thead/tr[1]/th[last()]")[0]

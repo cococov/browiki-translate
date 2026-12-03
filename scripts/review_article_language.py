@@ -151,8 +151,10 @@ def main():
         original = html.fromstring(html.tostring(prepare(source), encoding="unicode"))
         cost_cells = {}
         if str(page) in reviewed_sp:
-            cost_cells = reviewed_cost_cells(original, reviewed_sp[str(page)], source["sourceRevision"],
-                                             locale, client.skill_sp_costs if client else None)
+            rule = reviewed_sp[str(page)]
+            skill = glossary.entities[f"skill:{rule['skill']}"]
+            cost_cells = reviewed_cost_cells(original, rule, source["sourceRevision"], locale,
+                                             client.skill_sp_costs if client else None, skill.get("sourceCode"))
         body = (PROJECT / "data/article-bodies" / entry["htmlFile"]).read_text()
         translated = html.fromstring(body)
         before_html = html.tostring(translated, encoding="unicode")

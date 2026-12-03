@@ -860,6 +860,39 @@
     }
   },
   {
+    "page": 1763,
+    "revision": 44371,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:maestro-song": "The Troubadour job quest (bROWiki oldid 41014) identifies the musician by his picture. LATAM item 6270 is Foto de Mello Dias in PT, A Picture Of Maestro Song in EN and Una foto del Maestro Song in ES."
+    }
+  },
+  {
+    "page": 1769,
+    "revision": 34208,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "job-change:2343": "The class overview gives base level 99 and job level 60. The corresponding job change quest (Mudança de Classe: Arcanos, bROWiki oldid 43204) gives base level 99 and job level 70 for this transcendent class. Both editions distinguish the two sources."
+    }
+  },
+  {
+    "page": 1772,
+    "revision": 42097,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "job-change:2344": "The class overview gives base level 99 and job level 60. The corresponding job change quest (Mudança de Classe: Feiticeiros, bROWiki oldid 43971) gives base level 99 and job level 70 for this transcendent class. Both editions distinguish the two sources."
+    }
+  },
+  {
     "page": 1998,
     "revision": 43933,
     "locales": [
@@ -1806,6 +1839,52 @@
     ],
     "notes": {
       "skill:5407": "bROWiki oldid=51633 gives NW_SPIRAL_SHOOTING (i5407) in the skill header. LATAM SkillInfoList maps the exact Portuguese page title to NW_SPIRAL_SHOOTING (5407). The localized header uses that identity."
+    }
+  },
+  {
+    "page": 2174,
+    "revision": 52111,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "item:7357-7359": "The English client gives items 7356–7359 the same display name, Crest Piece (Blue). The Spanish client identifies the four IDs as blue, green, orange and purple respectively. The English guide keeps the tooltip name and identifies each variant."
+    }
+  },
+  {
+    "page": 2135,
+    "revision": 34341,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "recipe:mixture": "Morgenstein lists Alcohol, Karvodailnirol and an Empty Bottle for Mixture, plus 4,000 Zeny (regional dialogue W+CyAQ). Counteragent uses Detrimindexta instead (UuCyAQ). The Portuguese article also lists Detrimindexta under Mixture. Its required quantity there is zero.",
+      "recipe:green-dye": "Java Dullihan lists 5 Blue Herbs, 20 Green Herbs and 20 Yellow Herbs, plus a Counteragent, a Mixture and an Empty Bottle (tOCyAQ). The Portuguese article adds 20 Red Herbs. Their required quantity for green dye is zero.",
+      "recipe:blue-dye": "The Portuguese table gives a fee of 3,600 Zeny. Java Dullihan explicitly requests 3,500 Zeny in EN and ES regional dialogue s+CyAQ."
+    }
+  },
+  {
+    "page": 2357,
+    "revision": 30485,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:20338": "The Portuguese guide calls this Garrison quest recipient Raabe. Garrison explicitly sends the player to Lavet (XTjQAg). ZDfQAg names the NPC Lavet in PT and EN and Lava in the ES navigation label, while the ES dialogue also says Lavet. Navi places the NPC at lighthalzen 322,247, one cell from the guide."
+    }
+  },
+  {
+    "page": 2155,
+    "revision": 44634,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "quest:spoken-phrases": "The four inputs differ between regional versions. For Waltboughst, Hein, Reyghema and Kayron, the regional script gives the standalone responses n/ijAg, cfijAg, QPijAg and CvijAg. The subsequent dialogue accepts each response."
     }
   }
 ]

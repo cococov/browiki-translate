@@ -35,6 +35,9 @@ LABELS = {pt: pair for labels in SECTION_LABELS.values() for pt, pair in labels.
 # named equipment) keep their existing translation.
 OPERANDS = {
     "Nv. da habilidade": ("Skill Level", "nivel de habilidad"),
+    "Nv. de habilidade": ("Skill Level", "nivel de habilidad"),
+    "Nv. de habilidades": ("Skill Level", "nivel de habilidad"),
+    "Nv. habilidade": ("Skill Level", "nivel de habilidad"),
     "Nv. da hab.": ("Skill Level", "nivel de habilidad"),
     "Nv. de base": ("Base Level", "nivel base"), "Nv. base": ("Base Level", "nivel base"),
     "Nv. de classe": ("Job Level", "nivel de clase"),
@@ -121,6 +124,17 @@ def structured_term(page, node, field, source, locale):
         return None
     value = normalize(source)
     order = LANGUAGES.index(locale)
+    # The regional NPC recipes (W+CyAQ and tOCyAQ) omit these two source ingredients.
+    # Keep the source links while showing their actual required quantity.
+    if page == 2135 and field == "text" and (
+        (context.tag == "li" and value == "1" and context.xpath(
+            "./span/a[contains(@href, '/item/971/')]"
+            " and ../../span/a[contains(@href, '/item/974/')]"))
+        or (context.tag == "td" and value == "20" and context.xpath(
+            "./span/a[contains(@href, '/item/507/')]"
+            " and ancestor::table[1]/parent::td/preceding-sibling::td[1]/span/a[contains(@href, '/item/979/')]"))
+    ):
+        return preserve_space(source, "0 ×")
     anchor = context if context.tag == "a" else next(context.iterancestors("a"), None)
     if anchor is not None:
         url = urlsplit(anchor.get("href", ""))
@@ -177,8 +191,9 @@ def structured_term(page, node, field, source, locale):
     if match := LEVEL_RANGE.fullmatch(value):
         prefix = "Lv." if locale == "en" else "Nv."
         return preserve_space(source, f"[{prefix} {match[1]} ~ {match[2]}]")
-    if "nv." in value.casefold() and re.search(r"[+×÷*/−-]", value) and ARITHMETIC.fullmatch(WORDS.sub("", value)):
-        label = WORDS.sub(lambda found: OPERANDS_FOLDED[found[0].casefold()][order], value)
+    formula = re.sub(r"(?<=\s)x(?=\s*\d)", "×", value)
+    if "nv." in formula.casefold() and re.search(r"[+×÷*/−-]", formula) and ARITHMETIC.fullmatch(WORDS.sub("", formula)):
+        label = WORDS.sub(lambda found: OPERANDS_FOLDED[found[0].casefold()][order], formula)
         if locale == "en":
             label = re.sub(r"\d+(?:[.,]\d+)*", lambda n: n[0].translate(str.maketrans(".,", ",.")), label)
         return preserve_space(source, label)

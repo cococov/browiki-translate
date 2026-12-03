@@ -144,3 +144,23 @@ test("quest passwords preserve the strings displayed by the regional client", ()
     assert.ok(piano.includes(locale === "en" ? "Where the purple dusk falls" : "Donde cae el crepúsculo púrpura"));
   }
 });
+
+test("Morgenstein and Java Dullihan show the regional mixture and dye requirements", () => {
+  for (const locale of ["en", "es"] as const) {
+    const html = renderArticle(2135, locale);
+    const text = html.replace(/<[^>]+>/gu, " ").replace(/\s+/gu, " ");
+    assert.match(text, /1\s+Detrimindexta/u);
+    assert.match(text, /0\s*×\s*Detrimindexta/u);
+    assert.match(text, locale === "en" ? /0\s*×\s*Red Herbs/u : /0\s*×\s*Hierbas Rojas/u);
+    assert.ok(text.includes(locale === "en" ? "3,500 Zeny" : "3.500 Zeny"));
+  }
+});
+
+test("the bathroom and library quests preserve the exact regional input strings", () => {
+  for (const locale of ["en", "es"] as const) {
+    const bathroom = renderArticle(2221, locale);
+    assert.ok(bathroom.includes(locale === "en" ? "Mother the water is flooding!" : "¡Madre, el agua se está desbordando!"));
+    const library = renderArticle(2207, locale);
+    assert.ok(library.includes(locale === "en" ? "The Crow of the Fate" : "El cuervo del destino"));
+  }
+});

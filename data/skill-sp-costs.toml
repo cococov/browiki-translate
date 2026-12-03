@@ -125,3 +125,413 @@ revision = 49916
 table = 1
 browiki = [48, 52, 56, 60, 64, 48, 52, 56, 60, 64]
 latam = [48, 52, 56, 60, 64, 68, 72, 76, 80, 84]
+
+# Infobox costs verified against SpAmount in skillinfoz/skillinfolist_data.lub.
+
+[194]
+skill = 2243
+revision = 51413
+infobox = "20 + (Nv. da habilidade × 2)"
+latam = [20, 22, 24, 26, 28]
+
+[196]
+skill = 2241
+revision = 47151
+infobox = "20"
+latam = [2, 2, 2]
+
+[214]
+skill = 307
+revision = 46678
+infobox = "56 - (Nv. da habilidade × 6)"
+latam = [62, 68, 74, 80, 86]
+
+[228]
+skill = 2351
+revision = 46690
+infobox = "60 + (Nv. da habilidade × 9)"
+latam = [60, 69, 78, 87, 96]
+
+[235]
+skill = 2419
+revision = 46699
+infobox = "4 + (Nv. da habilidade × 4)"
+latam = [12, 16, 20, 24, 28]
+
+[237]
+skill = 2414
+revision = 51416
+infobox = "56 + (Nv. da habilidade × 4)"
+latam = [56, 62, 68, 74, 80]
+
+[240]
+skill = 2352
+revision = 46692
+infobox = "72 + (Nv. da habilidade × 12)"
+latam = [84, 96, 108, 120, 134]
+
+[269]
+skill = 59
+revision = 46376
+infobox = "12"
+latam = [10, 10, 10, 10, 10]
+
+[335]
+skill = 2319
+revision = 46434
+infobox = "30 + (Nv. da habilidade × 6)"
+latam = [30, 36, 42, 48, 54]
+
+[345]
+skill = 2324
+revision = 51791
+infobox = "20 + (Nv. da habilidade × 17)"
+latam = [37, 44, 51, 58, 65]
+
+[380]
+skill = 2029
+revision = 51382
+infobox = "2 + (Nv. da habilidade × 3)"
+latam = [5, 8, 11, 14, 17, 19, 21, 23, 25, 27]
+
+[384]
+skill = 1005
+revision = 42945
+infobox = "35"
+latam = [40]
+
+[418]
+skill = 2285
+revision = 51994
+infobox = "60"
+latam = [40, 45, 50, 55, 60, 65, 70, 75, 80, 85]
+
+[428]
+skill = 83
+revision = 51456
+infobox = "16 + (Nv. da habilidade × 4)"
+latam = [20, 24, 30, 34, 40, 44, 50, 54, 60, 64]
+
+[430]
+skill = 90
+revision = 50327
+infobox = "12 + (Nv. da habilidade × 2)"
+latam = [14, 18, 22, 26, 30]
+
+[434]
+skill = 91
+revision = 50328
+infobox = "26 + (Nv. da habilidade × 2)"
+latam = [28, 32, 36, 40, 44]
+
+[504]
+skill = 2450
+revision = 51244
+infobox = "40 + (Nv. da habilidade × 8)"
+latam = [48, 56, 64, 70, 78]
+
+[506]
+skill = 2449
+revision = 51396
+infobox = "40 + (Nv. da habilidade × 8)"
+latam = [48, 56, 64, 70, 78]
+
+[509]
+skill = 2447
+revision = 51398
+infobox = "50"
+latam = [50, 56, 62, 68, 74]
+
+[597]
+skill = 236
+revision = 46816
+infobox = "30"
+latam = [25, 25, 25, 25, 25]
+
+[598]
+skill = 237
+revision = 46817
+infobox = "30"
+latam = [20, 20, 20, 20, 20]
+
+[599]
+skill = 235
+revision = 46818
+infobox = "30"
+latam = [25, 25, 25, 25, 25]
+
+[629]
+skill = 68
+revision = 46841
+infobox = "10 + (Nv. da habilidade × 2)"
+latam = [14, 18, 22, 26, 30]
+
+[631]
+skill = 69
+revision = 46842
+infobox = "40"
+latam = [20, 20, 20, 20, 20]
+
+[653]
+skill = 2042
+revision = 46863
+infobox = "130 + (Nv. da habilidade × 15)"
+latam = [200, 220, 240]
+
+[659]
+skill = 2053
+revision = 51981
+infobox = "120 + (Nv. da habilidade × 30)"
+latam = [35, 40, 45, 50, 55]
+
+[662]
+skill = 2038
+revision = 51978
+infobox = "17 + (Nv. da habilidade × 3)"
+latam = [20, 23, 26, 29, 32, 34, 36, 38, 40, 42]
+
+[666]
+skill = 2046
+revision = 46876
+infobox = "33 + (Nv. da habilidade × 3)"
+latam = [35, 38, 41, 44, 47, 50, 53, 56, 59, 62]
+
+[668]
+skill = 2050
+revision = 46878
+infobox = "70"
+latam = [240, 280, 320, 360]
+
+[717]
+skill = 429
+revision = 47188
+infobox = "100"
+latam = [20, 20, 20]
+
+[721]
+skill = 428
+revision = 47186
+infobox = "100"
+latam = [20, 20, 20]
+
+[725]
+skill = 430
+revision = 47195
+infobox = "100"
+latam = [10, 10, 10]
+
+[951]
+skill = 8025
+revision = 49904
+infobox = "80 + (Nv. da habilidade ×10)"
+latam = [85, 90, 95, 100, 105, 110, 115, 120, 125, 130]
+
+[953]
+skill = 8037
+revision = 49910
+infobox = "10 + (Nv. da habilidade × 50)"
+latam = [10, 20, 30, 40, 50]
+
+[963]
+skill = 3035
+revision = 33232
+infobox = "1"
+latam = [0]
+
+[964]
+skill = 2534
+revision = 33233
+infobox = "1"
+latam = [10]
+
+[967]
+skill = 3033
+revision = 33237
+infobox = "1"
+latam = [0]
+
+[968]
+skill = 3031
+revision = 33238
+infobox = "1"
+latam = [0]
+
+[969]
+skill = 2543
+revision = 33229
+infobox = "1"
+latam = [0]
+
+[971]
+skill = 3032
+revision = 33235
+infobox = "1"
+latam = [0]
+
+[972]
+skill = 2537
+revision = 38645
+infobox = "1"
+latam = [70, 100]
+
+[974]
+skill = 3034
+revision = 33240
+infobox = "1"
+latam = [0]
+
+[2570]
+skill = 143
+revision = 39329
+infobox = "1"
+latam = [5]
+
+[2705]
+skill = 2536
+revision = 33231
+infobox = "1"
+latam = [10]
+
+[3331]
+skill = 2267
+revision = 46777
+infobox = "1"
+latam = [200, 200, 200]
+
+[7521]
+skill = 5020
+revision = 50453
+infobox = "10"
+latam = [30]
+
+[7547]
+skill = 5032
+revision = 50459
+infobox = "10 + (Nv. da habilidade × 2)"
+latam = [10, 12, 14, 16, 18]
+
+[9109]
+skill = 3044
+revision = 33236
+infobox = "1"
+latam = [0]
+
+[9116]
+skill = 5072
+revision = 46882
+infobox = "158 - (Nv. da habilidade × 14)"
+latam = [144, 120, 106, 92, 78]
+
+[9374]
+skill = 3045
+revision = 34179
+infobox = "1"
+latam = [0]
+
+[9400]
+skill = 3043
+revision = 36853
+infobox = "1"
+latam = [0]
+
+[9687]
+skill = 2311
+revision = 46430
+infobox = "60 + (Nv. da habilidade × 10)"
+latam = [60, 70, 80, 90, 100]
+
+[9806]
+skill = 8042
+revision = 49901
+infobox = "12 + (Nv. da habilidade × 8)"
+latam = [20, 28, 36, 44, 52, 56, 60, 64, 66, 70]
+
+[10460]
+skill = 5264
+revision = 50945
+infobox = "50 + (Nv. da habilidade × 5)"
+latam = [60, 65, 70, 75, 80, 85, 90, 95, 100, 105]
+
+[10461]
+skill = 5265
+revision = 51463
+infobox = "40 + (Nv. da habilidade × 5)"
+latam = [40, 45, 50, 55, 60]
+
+[10516]
+skill = 5326
+revision = 52004
+infobox = "40 + (Nv. da habilidade × 4)"
+latam = [40, 44, 48, 52, 56]
+
+[10530]
+skill = 5340
+revision = 51562
+infobox = "49 + (Nv. da habilidade × 3)"
+latam = [51, 54, 57, 60, 63]
+
+[10531]
+skill = 5341
+revision = 51576
+infobox = "49 + (Nv. da habilidade × 3)"
+latam = [51, 54, 57, 60, 63]
+
+[10532]
+skill = 5342
+revision = 51563
+infobox = "49 + (Nv. da habilidade × 3)"
+latam = [51, 54, 57, 60, 63]
+
+[10533]
+skill = 5343
+revision = 51575
+infobox = "49 + (Nv. da habilidade × 3)"
+latam = [51, 54, 57, 60, 63]
+
+[10535]
+skill = 5345
+revision = 46102
+infobox = "130 + (Nv. da habilidade × 25)"
+latam = [120, 155, 180, 205, 230]
+
+[10765]
+skill = 8044
+revision = 49561
+infobox = "52 + (Nv. da habilidade + 7)"
+latam = [52, 59, 66, 73, 80, 87, 94, 101, 108, 115]
+
+[10766]
+skill = 8045
+revision = 49557
+infobox = "83 + (Nv. da habilidade + 8)"
+latam = [83, 91, 99, 107, 115, 123, 131, 139, 147, 155]
+
+[11393]
+skill = 5492
+revision = 52034
+infobox = "36 + (Nv. da habilidade × 6)"
+latam = [40, 46, 52, 58, 64, 70, 76, 82, 88, 94]
+
+[11862]
+skill = 6006
+revision = 51737
+infobox = "64 + (Nv. da habilidade × 2)"
+latam = [68, 70, 72, 74, 76, 78, 80, 82, 84, 86]
+
+[11863]
+skill = 6004
+revision = 51750
+infobox = "49 + (Nv. da habilidade × 3)"
+latam = [51, 54, 57, 60, 63, 66, 69, 72, 75, 78]
+
+[425]
+skill = 2301
+revision = 46654
+infobox = "24 + (Nv. dahabilidade)"
+latam = [30, 36, 42]
+
+[11261]
+skill = 5430
+revision = 51032
+infobox = "82 + (Nv. da habilidade x 4)"
+latam = [86, 88, 90, 92, 94]
