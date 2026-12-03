@@ -104,9 +104,9 @@ class GameTermsTest(unittest.TestCase):
             self.assertTrue("title" in row or "description" in row)
             fields = {"title", "description"}
             technical = {"source", "revision"}
-            if row.get("archiveMaestroPlaceholder"):
+            if row.get("regionalOverview"):
                 fields.update(("regionalOverview", "regionalGuideLabel", "archiveLabel"))
-                technical.update(("archiveMaestroPlaceholder", "regionalGuide"))
+                technical.add("regionalGuide")
                 self.assertTrue(row["regionalGuide"].startswith("https://ragnarokonline.gungho.jp/"))
                 self.assertTrue(fields - {"title", "description"} <= set(row), page)
             for key in set(row) - technical:

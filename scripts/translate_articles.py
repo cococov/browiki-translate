@@ -101,7 +101,7 @@ def localize_links(document, mark_infoboxes=False, preserve_presentation=False):
 
 NOVICE_REWARD_PAGES = {2324, 2325, *range(4875, 4882)}
 FORGING_REVISIONS = {539: 46755, 541: 46757, 542: 46758, 543: 46756, 544: 46759, 545: 46754, 546: 46760}
-REVIEWED_DESTINATION_PAGES = FORGING_REVISIONS.keys() | {93, 119, 123, 124, 1998, 2127, 2133, 2247, 2293, 2300, 2326, 3021, 4874, 6358, 7549, 9902, 10102, 10506, 10512, 10517, 11068, 11069, 11071, 11072, 11073, 11898} | NOVICE_REWARD_PAGES
+REVIEWED_DESTINATION_PAGES = FORGING_REVISIONS.keys() | {93, 119, 123, 124, 1998, 2127, 2133, 2247, 2293, 2300, 2326, 3021, 4874, 6358, 7549, 9902, 10102, 10506, 10512, 10517, 11068, 11069, 11070, 11071, 11072, 11073, 11898} | NOVICE_REWARD_PAGES
 
 
 def reviewed_article_href(page, label, href, revision=None):
@@ -109,6 +109,8 @@ def reviewed_article_href(page, label, href, revision=None):
         return "/wiki/8556"
     if (page, revision, label, href) == (11069, 48925, "Espiritualistas", "/wiki/1793"):
         return "/wiki/8557"
+    if (page, revision, label, href) == (11070, 48929, "Aprendizes", "/wiki/1794"):
+        return "/wiki/1795"
     if (page, revision, label, href) == (11071, 48928, "Justiceiros", "/wiki/1790"):
         return "/wiki/6804"
     if label == "Ninjas" and href == "/wiki/1791":
@@ -279,6 +281,11 @@ def update_skill_prerequisite(document, page, revision):
 # Coordinates from client Navi_Npc, keyed by the bROWiki page, revision and source marker.
 # 17898 is the ruler of Moscovia. 21585 is Rachel's Madogear Manager.
 REVIEWED_COORDINATES = {
+    # Server and Landscape Painting, LATAM Navi_Npc 27807 and 27812.
+    (11115, 49743): {
+        ("payon", "195", "119"): ("payon", "197", "119"),
+        ("payon_in01", "188", "93"): ("payon_in01", "189", "93"),
+    },
     # QuestInfo 16029–16031 and Navi_Npc 23774, 23762 and 23743.
     (8388, 40822): {
         ("rebel_in", "70", "77"): ("rebel_in", "70", "78"),

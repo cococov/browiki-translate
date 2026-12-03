@@ -190,6 +190,13 @@ CASES = (
     (9415, 39832, "li", r"^2 Anel$", r"^2 Rings?$", r"^2 Anillos?$"),
     (9415, 39832, "li", r"^6 Anel$", r"^6 Rings?$", r"^6 Anillos?$"),
     (11069, 48925, "tr", r"Anterior\s+Espiritualistas", r"Previous\s+Soul Reaper", r"Anterior\s+Segador de Almas"),
+    (11070, 48929, "tr", r"Anterior\s+Aprendizes", r"Previous\s+Super Novice", r"Anterior\s+Superprincipiante"),
+    (11074, 48931, "block", r"raça Doram.*tamanho Pequeno",
+     r"Doram race.*Small size category", r"raza Doram.*tamaño Pequeño"),
+    (11115, 49743, "li", r"Você precisa remover sua Montaria",
+     r"Spend all your skill points, dismount", r"Asigna todos tus puntos de habilidad, baja de tu montura"),
+    (11115, 49743, "li", r"Existem 2 Poeiras e uma Fornalha",
+     r"two «Dust» spots.*«Fire Pit»", r"dos puntos «Polvo».*«Hogar»"),
     (11071, 48928, "tr", r"Anterior\s+Justiceiros", r"Previous\s+Rebellion", r"Anterior\s+Rebelde"),
     (8596, 43205, "li", r"mesmo que já as tenha no inventário, você ainda precisará seguir",
      r"still need to visit the location the cat shows you",
@@ -327,12 +334,17 @@ def main():
             check(stored, selector, pattern, f"{locale}/{page} imported")
             built = html.fromstring((args.build / locale / "wiki" / (slug + ".html")).read_text())
             check(built.xpath("//main//article")[0], selector, pattern, f"{locale}/{page} rendered")
-    alitea = article_slugs([11077])[0]
-    for locale, parent_job in (("en", "Troubadours"), ("es", "Trovadores")):
-        tree = html.fromstring((args.build / locale / "wiki" / (alitea + ".html")).read_text())
-        references = tree.xpath("//main//article//a[normalize-space(.)=$name]", name=parent_job)
-        if not references or not all(link.xpath("ancestor::details[not(@open)]") for link in references):
-            raise ValueError(f"Archived Maestro class facts escaped the Alitea archive: {locale}")
+    archive_checks = {
+        11075: ("Throw Kunai", "Arrojar Kunai"),
+        11076: ("Gunslinger", "Pistolero"),
+        11077: ("Troubadours", "Trovadores"),
+    }
+    for slug, labels in zip(article_slugs(archive_checks), archive_checks.values(), strict=True):
+        for locale, archived_term in zip(("en", "es"), labels, strict=True):
+            tree = html.fromstring((args.build / locale / "wiki" / (slug + ".html")).read_text())
+            references = tree.xpath("//main//article//a[normalize-space(.)=$name]", name=archived_term)
+            if not references or not all(link.xpath("ancestor::details[not(@open)]") for link in references):
+                raise ValueError(f"Copied class facts escaped the archive: {locale}/{slug}")
     check_coordinates(editions, args.source, args.build)
     print(f"{len(CASES)} mechanics verified in Portuguese and both stored and rendered translations.")
 

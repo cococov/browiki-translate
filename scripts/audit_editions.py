@@ -215,7 +215,7 @@ def audit(edition, source, original, baseline, evidence, differences=None):
         return row
     target = html.fromstring(body)
     metadata = CATALOG_LANGUAGE.get(str(page), {})
-    if metadata.get("archiveMaestroPlaceholder") and metadata["revision"] == source["sourceRevision"]:
+    if metadata.get("regionalOverview") and metadata["revision"] == source["sourceRevision"]:
         verify_regional_overview(target, metadata, locale)
     comparison = same_revision and old.get("htmlFile")
     if comparison and old["htmlFile"] != edition["htmlFile"]:

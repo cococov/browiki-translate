@@ -11,6 +11,7 @@ export type Presentation = {
   inks?: [number, string][];
   coordinates?: [number, [string, string, string]][];
   nav?: string[];
+  archivedNavigation?: boolean;
 };
 
 type NavigationHeading = { label: string; id?: number; icon?: string };

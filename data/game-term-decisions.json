@@ -165,7 +165,12 @@
     22392,
     23743,
     23762,
-    23774
+    23774,
+    27807,
+    27809,
+    27810,
+    27811,
+    27812
   ],
   "entities": {
     "skill:751": {
@@ -2628,6 +2633,89 @@
       },
       "dialogueKey": "wI8B",
       "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv"
+    },
+    "monster:21446": {
+      "code": "MD_MR_SEO",
+      "sourcePage": 11115,
+      "names": {
+        "pt": [
+          "Senhor Seo",
+          "client-dialogue"
+        ],
+        "en": [
+          "Teacher Seo",
+          "client-dialogue"
+        ],
+        "es": [
+          "Señor Seo",
+          "client-dialogue"
+        ]
+      },
+      "dialogueKey": "z/hZDQ",
+      "dialogueFile": "data/i18n/sc/af341e3753d095731ed9dddbc7a7040a1329759f760e985f568a38cca46be60f.csv",
+      "ptAliases": [
+        "Seo"
+      ]
+    },
+    "monster:21447": {
+      "code": "MD_SOL",
+      "sourcePage": 11115,
+      "names": {
+        "pt": [
+          "Suol",
+          "client-dialogue"
+        ],
+        "en": [
+          "Sol",
+          "client-dialogue"
+        ],
+        "es": [
+          "Sol",
+          "client-dialogue"
+        ]
+      },
+      "dialogueKey": "mPhZDQ",
+      "dialogueFile": "data/i18n/sc/af341e3753d095731ed9dddbc7a7040a1329759f760e985f568a38cca46be60f.csv"
+    },
+    "monster:21448": {
+      "code": "MD_HO",
+      "sourcePage": 11115,
+      "names": {
+        "pt": [
+          "Ho",
+          "client-dialogue"
+        ],
+        "en": [
+          "Ho",
+          "client-dialogue"
+        ],
+        "es": [
+          "Ho",
+          "client-dialogue"
+        ]
+      },
+      "dialogueKey": "zfhZDQ",
+      "dialogueFile": "data/i18n/sc/af341e3753d095731ed9dddbc7a7040a1329759f760e985f568a38cca46be60f.csv"
+    },
+    "monster:21449": {
+      "code": "MD_SANGOON",
+      "sourcePage": 11115,
+      "names": {
+        "pt": [
+          "Senhor da Montanha",
+          "client-dialogue"
+        ],
+        "en": [
+          "Mountain Lord",
+          "client-dialogue"
+        ],
+        "es": [
+          "Señor de la montaña",
+          "client-dialogue"
+        ]
+      },
+      "dialogueKey": "yvhZDQ",
+      "dialogueFile": "data/i18n/sc/af341e3753d095731ed9dddbc7a7040a1329759f760e985f568a38cca46be60f.csv"
     }
   },
   "linkedForms": {

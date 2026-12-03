@@ -3550,26 +3550,26 @@ id	locale	source_revision	edition_sha256	source_fields	changed_text	changed_tail
 11068	es	48923	774a37593733ea27a9911e2a1d57ab4bc7640bb818ec1015c14cf561b8c6c4f4	114	35	3	0	1	description			class:previous		reviewed
 11069	en	48925	8bd1236590d454f72c2058edf511bd59981b7da0f1c5932dbce0df2c63c0f053	123	43	4	1	1	description			class:previous,skill:5422		reviewed
 11069	es	48925	abb117676886387e35c2c57f1824eade65261d52f52f927729491b97c5b98e81	123	44	3	1	1	description			class:previous,skill:5422		reviewed
-11070	en	48929	9f51416ccfdc486393f4c08f8d4513d632791b6684c09b9b80fa15cbe2472310	128	24	1	3	0	description					screened
-11070	es	48929	55831da001a2e75837afa57753b228f0f7f09d0d25b793bae8dfd9063144e053	128	17	1	2	0	description					screened
+11070	en	48929	e7730eefdc493fa11fb2b7a4450ea5d301b8adb9c7ef84761fc8e836a25fb55a	128	45	4	3	1	description			class:previous,skill:5449–5462		reviewed
+11070	es	48929	60acdf832cd8c9333f353675a8b79c4fddb27ad3ac5de240e4c9f3a3ca761935	128	40	3	2	1	description			class:previous,skill:5449–5462		reviewed
 11071	en	48928	8675a6dfb2083cbe3cdafe8b4765f47aa15214d52a51bd980b8e1ce820a9d2ea	125	47	4	1	1	description			class:previous,skills:weapon		reviewed
 11071	es	48928	83aa943ab4e5392d1c9ae8a94aa56a86bd9b78d4abc1dbc4b7f6a7059c01eae1	125	40	3	1	1	description			class:previous,skills:weapon		reviewed
 11072	en	52016	6cbbceffffba6b92651807fd78681007bc2d679ce89f4b5a1911960ff7bf8082	127	42	5	1	1	description			class:predecessor,class:previous		reviewed
 11072	es	52016	64348f4310db75303680046eefdb681351119c2f8fdb87fb3c70215017f82e7b	127	37	4	1	1	description		corrected=1	class:predecessor,class:previous		reviewed
 11073	en	49751	b1527291d44523c927eecf468d15f9fb344a9995fa4dc80a6bb44b7c3cf0c2bd	127	44	5	1	1	description			class:predecessor,class:previous		reviewed
 11073	es	49751	908600306385b3b44d658069a178d693b44e2ba4e62dd8fbc4c1938a0417b2ca	127	37	4	1	1	description			class:predecessor,class:previous		reviewed
-11074	en	48931	9d28bfa176179406e0b5f7f8d156ac6cc1cb4e8dbbc62277e60542a4c6674c5c	124	26	1	1	0	description					screened
-11074	es	48931	54db4a61cdfd2fe098f0e12d578fbde61ab9d83f71823fd2ac8107f5b34409d1	124	19	1	1	0	description					screened
-11075	en	48611	8e317099fcb53a955b9ce8b234a70bf4a9e55ca6080e86889c982e648864c1bf	178	24	1	1	0	description	equivalent=2		class:source-description	class:wiki-11075	screened
-11075	es	48611	da4fb42ae18175c55639d288d1d81c4b9c97734e516a237da6f365f6f72af54d	178	17	1	1	0	description	equivalent=2		class:source-description	class:wiki-11075	screened
-11076	en	48621	ef28a381cee77af947772f9188b9eb4fc70a279ef1ee7c1ce5bab5e66e3417fc	166	26	1	1	0	description	equivalent=2		class:source-description	class:wiki-11076	screened
-11076	es	48621	204547e5de1a6388220185c324b20f406337596f3138745e92214fb19d290f88	166	17	1	1	0	description	equivalent=2		class:source-description	class:wiki-11076	screened
+11074	en	48931	cab887858d84b8b893adfa3e7273d1d9e1428f275a662f62206ca1e6a1e1faab	124	47	8	1	0	description			class:previous,race:doram,spirits:english		reviewed
+11074	es	48931	20031e2e10464e61830e897cdd3dfdccc2e0d079c5961267a9b52797067339ab	124	42	7	1	0	description			class:previous,race:doram,spirits:english		reviewed
+11075	en	48611	c94ea07dc05e5d58db4fb660ff0926e0bfa61a8f5072bff9c6d59de443683d74	178	41	5	1	0	description	equivalent=2		class:jp,class:source-description	class:jp,class:wiki-11075	reviewed
+11075	es	48611	183fd4447b38f62cdf60e763c4eb02b042087ea6362f2c7b402c12dd164894b0	178	31	4	1	0	description	equivalent=2		class:jp,class:source-description	class:jp,class:wiki-11075	reviewed
+11076	en	48621	4f93cd62094a3b9e95a9a60d4194e81bc8a9663a16e1765b060faf5e9433d4cd	166	64	7	1	0	description	equivalent=2		class:jp,class:source-description,items:placeholder	class:jp,class:wiki-11076,items:placeholder	reviewed
+11076	es	48621	8098706592cb745846cf4a2298673145a6053749213a4132f0b8227c213e39b2	166	54	6	1	0	description	equivalent=2		class:jp,class:source-description,items:placeholder	class:jp,class:wiki-11076,items:placeholder	reviewed
 11077	en	50602	6ca9135db87121ce78a70b40fbb8fbe5d50b21e85f259d0643d3d0552c5686dd	123	25	1	2	0	description	equivalent=2		class:regional,class:source-description,class:source-placeholder	class:regional,class:wiki-11077	reviewed
 11077	es	50602	7c7e0c3a2f0eded4bfbe5621fff95e6f2bf8253c49179cd2b79588b606948f2b	123	17	1	0	0	description	equivalent=2		class:regional,class:source-description,class:source-placeholder	class:regional,class:wiki-11077	reviewed
 11114	en	49732	9f7f1056dc3ecd909fe90f30379f8100bf07e6b0574e41a3cee95e589f0833ec	128	44	8	0	0	description			monster:21445,quest:17538–17548		reviewed
 11114	es	49732	37b3fe5ebecb6340787d8fd55af5fd74189395ecfcef48de7ee2a6e4bca664a8	128	48	8	0	0	description			monster:21445,quest:17538–17548		reviewed
-11115	en	49743	d6f079743e488feecb8a296db96233ebe842655f1a19080403b468f0113bc494	116	13	0	0	0	description				monster:21446,monster:21447,monster:21448,monster:21449	screened
-11115	es	49743	109814621f113f0aadba3a24aadb6958a452af66dd66ea8fe9a5692d17474145	116	12	0	0	0	description				monster:21446,monster:21447,monster:21448,monster:21449	screened
+11115	en	49743	fc204e3bc9ca27ae24a6c1c5e7e226f8246d90892385cca50222b07f78bc1ec4	116	66	11	0	0	description			dialogue:menus,monster:21447,navigation:payon,requirements:finish	requirements:finish	reviewed
+11115	es	49743	7a427bc7ce074243a2ab940eb7628938f389a41315309e1694c19a922ea34235	116	60	11	0	0	description			dialogue:menus,monster:21447,navigation:payon,requirements:finish	requirements:finish	reviewed
 11116	en	49774	c1218fdad7781dae1d1a11f1fcbe806a6bb89839a84cb9524be4870432aaf4f7	120	6	0	0	0	description					screened
 11116	es	49774	befefc427afc681df7087d93e9167f8b0a1a7b88f9961601cf1a6e13d30bfcc9	120	7	0	0	0	description					screened
 11117	en	49750	9a33c2f393d5e8b8855f0383fe8130b41c469133402f1f3d72cc34ff9d72e1bd	93	46	6	0	0	description			monster:21441–21443,quest:16601–16604	monster:21439,monster:21440,monster:21441,monster:21441–21443,monster:21442,monster:21443	reviewed

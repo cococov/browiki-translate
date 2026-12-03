@@ -270,7 +270,7 @@ def main():
                 title = metadata["title"][LANGUAGES.index(locale)]
             if "description" in metadata:
                 description = metadata["description"][LANGUAGES.index(locale)]
-            if metadata.get("archiveMaestroPlaceholder"):
+            if metadata.get("regionalOverview"):
                 index = LANGUAGES.index(locale)
                 wrapper, = translated
                 overview = html.Element("p")

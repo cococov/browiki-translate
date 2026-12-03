@@ -2363,18 +2363,25 @@ description = ["Spirit Handlers draw physical, magical and protective powers fro
 ["11075"]
 revision = 48611
 source = "Druidas"
-description = ["The source labels this a future class. Its current skill list and introduction describe the Ninja job.", "La fuente presenta esta clase como contenido futuro. La introducción y la lista de habilidades actuales corresponden a la clase Ninja."]
+description = ["In the Japanese edition, Druid advances from Novice and uses nature magic and animal forms.", "En la edición japonesa, Druida evoluciona de Principiante y usa magia de la naturaleza y formas animales."]
+regionalOverview = ["In the Japanese edition, Druid is an expanded job that advances from Novice at job level 10. It uses nature magic in human form and physical attacks in werewolf or were-raptor form. It equips daggers, axes, and maces. LATAM availability and localized skill names remain unconfirmed. The Portuguese revision includes Ninja material, preserved in the archive below.", "En la edición japonesa, Druida es una clase expandida que evoluciona de Principiante a nivel de clase 10. Usa magia de la naturaleza en su forma humana y ataques físicos en sus formas de lobo y raptor. Puede equipar dagas, hachas y mazas. La disponibilidad en LATAM y los nombres regionales de sus habilidades siguen pendientes de confirmación. La revisión portuguesa incluye material de Ninja que se conserva en el archivo de esta página."]
+regionalGuide = "https://ragnarokonline.gungho.jp/gameguide/character/druid/druid.html"
+regionalGuideLabel = ["Official Japanese Druid guide", "Guía oficial japonesa de Druida"]
+archiveLabel = ["Ninja material copied into the Portuguese revision", "Material de Ninja copiado en la revisión portuguesa"]
 
 ["11076"]
 revision = 48621
 source = "Karnos"
-description = ["The source labels this a future class. Its current introduction and skill list are taken from Rebellion.", "La fuente presenta esta clase como contenido futuro. La introducción y la lista de habilidades actuales proceden de la ficha de Rebelde."]
+description = ["In the Japanese edition, Karnos advances from Druid and can take the shape of a small World Tree for defense.", "En la edición japonesa, Karnos evoluciona de Druida y puede tomar la forma de un pequeño Árbol del Mundo para defenderse."]
+regionalOverview = ["In the Japanese edition, Karnos advances from Druid at base level 99 and job level 70. It builds on the Druid's nature magic and animal forms and can become a small World Tree for defense. It equips daggers, axes, and maces. LATAM availability and localized skill names remain unconfirmed. The Portuguese revision includes Rebellion material, preserved in the archive below.", "En la edición japonesa, Karnos evoluciona de Druida a nivel base 99 y nivel de clase 70. Desarrolla la magia de la naturaleza y las formas animales de Druida y puede tomar la forma de un pequeño Árbol del Mundo para defenderse. Puede equipar dagas, hachas y mazas. La disponibilidad en LATAM y los nombres regionales de sus habilidades siguen pendientes de confirmación. La revisión portuguesa incluye material de Rebelde que se conserva en el archivo de esta página."]
+regionalGuide = "https://ragnarokonline.gungho.jp/gameguide/character/druid/karnos.html"
+regionalGuideLabel = ["Official Japanese Karnos guide", "Guía oficial japonesa de Karnos"]
+archiveLabel = ["Rebellion material copied into the Portuguese revision", "Material de Rebelde copiado en la revisión portuguesa"]
 
 ["11077"]
 revision = 50602
 source = "Alitea"
 description = ["In the Japanese edition, Alitea advances from Karnos and combines nature magic with werewolf and were-raptor forms.", "En la edición japonesa, Alitea evoluciona de Karnos y combina magia de la naturaleza con las formas de lobo y raptor."]
-archiveMaestroPlaceholder = true
 regionalOverview = ["In the Japanese edition, Alitea advances from Karnos. It uses nature magic and can fight in werewolf or were-raptor form. A LATAM release and localized skill names remain unconfirmed. The Portuguese revision copied the Maestro job details shown in the archive below.", "En la edición japonesa, Alitea evoluciona de Karnos. Usa magia de la naturaleza y puede combatir en forma de lobo o de raptor. La disponibilidad en LATAM y los nombres regionales de sus habilidades siguen pendientes de confirmación. La revisión portuguesa copió los datos de Maestro que aparecen en el archivo de esta página."]
 regionalGuide = "https://ragnarokonline.gungho.jp/gameguide/character/druid/alitea.html"
 regionalGuideLabel = ["Official Japanese Alitea guide", "Guía oficial japonesa de Alitea"]

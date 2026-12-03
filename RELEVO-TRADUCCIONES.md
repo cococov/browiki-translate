@@ -8,9 +8,9 @@ Retoma en `/Users/cococov/code/browiki-translate`, rama `fix/revision-trilingue-
 |---|---:|
 | Revisiones portuguesas cotejadas | 1.912 |
 | Ediciones ES/EN cotejadas con el original | 3.824 |
-| Lectura completa y firma válida para el contenido guardado | 3.314 |
-| Lectura pendiente | 510 |
-| Artículos pendientes | 255, en ambos idiomas |
+| Lectura completa y firma válida para el contenido guardado | 3.324 |
+| Lectura pendiente | 500 |
+| Artículos pendientes | 250, en ambos idiomas |
 
 El commit de relevo original, `deb215d7`, tenía 2.816 firmas. El registro durable de cobertura está en `data/editorial-review.tsv` y los hashes de cada lectura en `data/editorial-signoffs.json`. La cola vigente está en `.cache/editorial-audit/relevo/pendientes.tsv`, con ID, títulos, revisión e idioma. `.cache/editorial-audit/relevo/inventario.py` genera una vista ordenada por número de palabras en portugués.
 
@@ -18,17 +18,17 @@ El commit de relevo original, `deb215d7`, tenía 2.816 firmas. El registro durab
 
 Se verificaron en cada idioma los botones `/navi mosk_in 131/92`, del zar en la misión 2202 (bROWiki 43891, Navi_Npc 17898), y `/navi rachel 106/134`, del encargado de mecas en la ficha 132 (bROWiki 47468, Navi_Npc 21585). El script local `.cache/editorial-audit/relevo/check-navi.py` comprueba las páginas compiladas, incluida la ausencia de las coordenadas anteriores.
 
-La captura `.cache/editorial-audit/clean117c` corresponde a las 3.314 ediciones firmadas. Su registro `captured117.log` verifica 8.973 IDs de objetos con cero discrepancias. Para compilar y comprobar rutas, secciones, coordenadas y mecánicas:
+La captura `.cache/editorial-audit/clean118c` corresponde a las 3.324 ediciones firmadas. Su registro `captured118.log` verifica 8.973 IDs de objetos con cero discrepancias. Para compilar y comprobar rutas, secciones, coordenadas y mecánicas:
 
 ```sh
 audit=.cache/editorial-audit
 py=/tmp/browiki-mt/bin/python
 node scripts/article-paths.mjs update "$audit/relevo/rutas-publicadas.json"
-node scripts/article-paths.mjs snapshot "$audit/routes117.json"
+node scripts/article-paths.mjs snapshot "$audit/routes118.json"
 pnpm build
-"$py" -B scripts/section-aliases.py update .next/server/app "$audit/routes117.json" "$audit/previous-sections.json"
+"$py" -B scripts/section-aliases.py update .next/server/app "$audit/routes118.json" "$audit/previous-sections.json"
 pnpm build
-"$py" -B scripts/section-aliases.py check .next/server/app "$audit/routes117.json" "$audit/previous-sections.json"
+"$py" -B scripts/section-aliases.py check .next/server/app "$audit/routes118.json" "$audit/previous-sections.json"
 node scripts/article-paths.mjs check "$audit/relevo/rutas-publicadas.json"
 "$py" -B scripts/check-rendered-mechanics.py .cache/browiki-source
 "$py" -B "$audit/relevo/check-navi.py"
@@ -61,7 +61,8 @@ pnpm lint
 - Se firmaron Ritual de coronación (7230), Misión OS (8936), Invocar Elemental: Diluvio (10565), Misión regional de Morroc (9147) y Laboratorio Central (6502). Se comprobaron los interruptores, las 04:00 de reinicio según la revisión original, el coste de una Piedra del Agua y los nombres de nueve monstruos por ID. El total de EXP de Morroc queda provisional por la diferencia entre la ficha y los pasos.
 - Se firmaron 11897, 8591, 10566, 10567 y 8596. La Santa de la Purificación distingue la sala de la misión principal de la visita diaria de Friederike. Se verificó la redirección desde la URL anterior en los tres idiomas y los botones de cada ruta en español e inglés.
 - Se firmaron 84, 8388, 11069, 9415 y 11071. Se cotejaron los nombres de los NPC de Ash Vacuum, tres destinos y los títulos de los libros de Gemelos Levedev, la clase previa de dos evoluciones y las recompensas de 2 o 6 anillos del evento de Sonic. Las dos URLs que cambiaron redirigen en los tres idiomas. Cada nombre oficial devuelve primero su ficha en los índices ES y EN.
-- El siguiente lote comprende 11070, 11074, 11075, 11076 y 11115. Consulta las vistas paralelas en `.cache/editorial-audit/relevo/cortos118-inicio` y el diálogo en `.cache/editorial-audit/relevo/diario118.json`.
+- Se firmaron 11070, 11074, 11075, 11076 y 11115. Se comprobó la evolución desde Superprincipiante y se recuperaron dos destinos y los requisitos del cambio a Asceta de Almas. Las fichas de Druida y Karnos distinguen la información japonesa confirmada del material copiado. Los menús relacionados de Druida, Karnos y Alitea también quedan marcados como archivos cerrados.
+- El siguiente lote comprende 2253, 9148, 6534, 2152 y 2295. Consulta las vistas paralelas en `.cache/editorial-audit/relevo/cortos119-inicio` y el diálogo en `.cache/editorial-audit/relevo/diario119.json`.
 - Sigue usando los nombres de navegación para localizar al personaje y los del diario al citar el texto del juego. Si difieren el cliente, la revisión portuguesa o los idiomas, registra el conflicto en `data/editorial-uncertainties.json`. Las correcciones persistentes se aplican durante la regeneración.
 
 ## Rutina para un modelo de menor coste

@@ -4966,6 +4966,19 @@
     "provisionalTerms": []
   },
   {
+    "page": 11070,
+    "revision": 48929,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "class:previous": "Gravity LATAM notice 368 attests Super Novice as the prior class. Job table IDs 23 and 4190 distinguish Super Novice and Super Novice EX, both represented in the linked lineage page. https://ro.gnjoyamericas.com/en/news/notice/368",
+      "skill:5449–5462": "LATAM SkillInfo and tooltips identify the physical and magical paths. Skill pages 11317 and 11318 document the respective physical and magic skills empowered."
+    },
+    "provisionalTerms": []
+  },
+  {
     "page": 11071,
     "revision": 48928,
     "locales": [
@@ -5005,6 +5018,20 @@
     "provisionalTerms": []
   },
   {
+    "page": 11074,
+    "revision": 48931,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "class:previous": "Gravity LATAM notice 368 attests Summoner as the prior class. https://ro.gnjoyamericas.com/en/news/notice/368",
+      "spirits:english": "SkillInfo and tooltips distinguish the proper names Cheol-ho, Hyunrok and Gwisul. Some English tooltips use Chulho in skill names, preserved where that is the visible name.",
+      "race:doram": "The Portuguese source gives the Doram race and Small size. The official LATAM database lists Human, Demi-Human, Brute and Doram separately. https://ro.gnjoyamericas.com/en/intro/database/costume/detail/5498"
+    },
+    "provisionalTerms": []
+  },
+  {
     "page": 11075,
     "revision": 48611,
     "locales": [
@@ -5012,8 +5039,12 @@
       "es"
     ],
     "notes": {
-      "class:source-description": "bROWiki oldid=48611 marks this class as future content and reuses the Ninja introduction from page 1791 (oldid=42021). The copied skill list and mechanics are not evidence about Druidas."
-    }
+      "class:source-description": "The pinned Portuguese source uses Ninja page 1791 (revision 42021) for skills, stats and builds. The translated pages preserve those in a closed archive beneath the regional overview.",
+      "class:jp": "The official Japanese class guide confirms Novice progression, weapons and animal forms (https://ragnarokonline.gungho.jp/gameguide/character/druid/druid.html). The Japanese release page confirms job level 10 (https://ragnarokonline.gungho.jp/special/druid/). Availability and skill names in LATAM remain provisional."
+    },
+    "provisionalTerms": [
+      "class:jp"
+    ]
   },
   {
     "page": 11076,
@@ -5023,8 +5054,14 @@
       "es"
     ],
     "notes": {
-      "class:source-description": "bROWiki oldid=48621 marks this class as future content and reuses the Rebellion introduction from page 6804 (oldid=50014). The copied skill list and mechanics are not evidence about Karnos."
-    }
+      "class:source-description": "The pinned Portuguese source uses Rebellion page 6804 (revision 50014) for lore, skills and equipment. The translated pages preserve those in a closed archive beneath the regional overview.",
+      "class:jp": "The official Japanese class guide confirms Druid progression at base 99 and job 70, axes, daggers, maces and the small World Tree form (https://ragnarokonline.gungho.jp/gameguide/character/druid/karnos.html). Availability and skill names in LATAM remain provisional.",
+      "items:placeholder": "Any unverified gear in the archive retains its source label. The archival infobox and item tables belong to the copied material."
+    },
+    "provisionalTerms": [
+      "class:jp",
+      "items:placeholder"
+    ]
   },
   {
     "page": 11077,
@@ -5053,6 +5090,23 @@
       "quest:17538–17548": "Quest 17544 provides all five marked coordinates, while 17538–17543 define the location of Eunha, Veil, the Einbech person and M. Navi_Npc 27837 locates the sign in Payon, 27839 identifies the nearby Tired Person and 27840 confirms Eunha / Cosmos.",
       "monster:21445": "The dialogue 2578a447333a421ba0cf3617b2c013a1da87dcbe3107a42fc475ef2cd3b87a25, row eAVdDQ, confirms Huiun / Heeun / Heeun. Row VAVdDQ requires spending all skill points before changing class."
     }
+  },
+  {
+    "page": 11115,
+    "revision": 49743,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "navigation:payon": "Navi_Npc 27807 places the Server at payon (197, 119), 27809 places Banyak at (197, 122), and 27812 places Landscape Painting at payon_in01 (189, 93). QuestInfo 17550 gives a nearby destination (187, 90) without the NPC identifier. Buttons follow the NPC coordinates.",
+      "dialogue:menus": "Keys WsNNDQ and W8NNDQ attest reserve and enter choices. Choice IfhZDQ is I will train / Haré el entrenamiento. The menus allow direct sparring, while the guide follows the training route in the pinned source. Names on objects and in the sparring sequence follow the dialogue.",
+      "requirements:finish": "Dialogue dvhZDQ and ePhZDQ require all skill points spent and no mount. The pinned source requires a character below the weight limit without a numerical threshold.",
+      "monster:21447": "The Spanish opening NPC is Suol (Navi_Npc 27811 and dialogue a8NNDQ), while the sparring dialogue mPhZDQ and nPhZDQ uses Sol. The guide uses Sol for the fight."
+    },
+    "provisionalTerms": [
+      "requirements:finish"
+    ]
   },
   {
     "page": 11117,
