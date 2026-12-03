@@ -1811,7 +1811,7 @@ description = ["Join the delivery service linking nine cities. Sign up at Eden G
 revision = 40592
 source = "Cripta"
 title = ["Crypt", "Cripta"]
-description = ["Speak to Mariaju outside Payon Cave to create a private instance where your party can gain levels together.", "Habla con Mariaju a las afueras de la cueva de Payon para crear una instancia privada donde tu grupo pueda subir de nivel."]
+description = ["Speak to Mariage near Payon Cave on weekends to reserve a private map for your party.", "Habla con Mariage cerca de la cueva de Payon durante el fin de semana para reservar un mapa para tu grupo."]
 
 ["9142"]
 revision = 32945
@@ -3232,3 +3232,14 @@ description = ["Travel to Port Malaya from Alberta and find local quests, shops,
 revision = 50293
 source = "Crux Magnum"
 description = ["Deal one to three hits of Holy damage in a cross. Each cast costs 20% of your maximum HP.", "Inflige de uno a tres golpes de daño sagrado en forma de cruz. Cada lanzamiento consume el 20% de tus HP máximos."]
+
+["6838"]
+revision = 51429
+source = "Execução"
+description = ["A rifle attack that consumes all active Coins and deals additional damage if the target has Crimson Marker.", "Ataque de rifle que consume todas las Monedas activas y hace más daño si el objetivo tiene Marcador Carmesí."]
+
+["11845"]
+revision = 50915
+source = "Festival Gastronômico"
+title = ["Prontera Gastronomic Festival", "Festival Gastronómico de Prontera"]
+description = ["Archived guide to Prontera’s festival tastings, rewards, and Silver Gourmet Coin packages.", "Guía del Festival Gastronómico de Prontera, con las degustaciones, recompensas y paquetes de monedas de plata."]

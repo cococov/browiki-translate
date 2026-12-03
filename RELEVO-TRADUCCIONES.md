@@ -8,9 +8,9 @@ Retoma en `/Users/cococov/code/browiki-translate`, rama `fix/revision-trilingue-
 |---|---:|
 | Revisiones portuguesas cotejadas | 1.912 |
 | Ediciones ES/EN cotejadas con el original | 3.824 |
-| Lectura completa y firma válida para el contenido guardado | 3.234 |
-| Lectura pendiente | 590 |
-| Artículos pendientes | 295, en ambos idiomas |
+| Lectura completa y firma válida para el contenido guardado | 3.244 |
+| Lectura pendiente | 580 |
+| Artículos pendientes | 290, en ambos idiomas |
 
 El commit de relevo original, `deb215d7`, tenía 2.816 firmas. El registro durable de cobertura está en `data/editorial-review.tsv` y los hashes de cada lectura en `data/editorial-signoffs.json`. La cola vigente está en `.cache/editorial-audit/relevo/pendientes.tsv`, con ID, títulos, revisión e idioma. `.cache/editorial-audit/relevo/inventario.py` genera una vista ordenada por número de palabras en portugués.
 
@@ -18,17 +18,17 @@ El commit de relevo original, `deb215d7`, tenía 2.816 firmas. El registro durab
 
 Se verificaron en cada idioma los botones `/navi mosk_in 131/92`, del zar en la misión 2202 (bROWiki 43891, Navi_Npc 17898), y `/navi rachel 106/134`, del encargado de mecas en la ficha 132 (bROWiki 47468, Navi_Npc 21585). El script local `.cache/editorial-audit/relevo/check-navi.py` comprueba las páginas compiladas, incluida la ausencia de las coordenadas anteriores.
 
-La captura `.cache/editorial-audit/clean109a` corresponde a las 3.234 ediciones firmadas. Su registro `captured109.log` verifica 8.973 IDs de objetos con cero discrepancias. Para compilar y comprobar rutas, secciones, coordenadas y mecánicas:
+La captura `.cache/editorial-audit/clean110b` corresponde a las 3.244 ediciones firmadas. Su registro `captured110.log` verifica 8.973 IDs de objetos con cero discrepancias. Para compilar y comprobar rutas, secciones, coordenadas y mecánicas:
 
 ```sh
 audit=.cache/editorial-audit
 py=/tmp/browiki-mt/bin/python
 node scripts/article-paths.mjs update "$audit/relevo/rutas-publicadas.json"
-node scripts/article-paths.mjs snapshot "$audit/routes109.json"
+node scripts/article-paths.mjs snapshot "$audit/routes110.json"
 pnpm build
-"$py" -B scripts/section-aliases.py update .next/server/app "$audit/routes109.json" "$audit/previous-sections.json"
+"$py" -B scripts/section-aliases.py update .next/server/app "$audit/routes110.json" "$audit/previous-sections.json"
 pnpm build
-"$py" -B scripts/section-aliases.py check .next/server/app "$audit/routes109.json" "$audit/previous-sections.json"
+"$py" -B scripts/section-aliases.py check .next/server/app "$audit/routes110.json" "$audit/previous-sections.json"
 node scripts/article-paths.mjs check "$audit/relevo/rutas-publicadas.json"
 "$py" -B scripts/check-rendered-mechanics.py .cache/browiki-source
 "$py" -B "$audit/relevo/check-navi.py"
@@ -53,7 +53,8 @@ pnpm lint
 - Se firmaron Espacio Infinito (9285) y Gatchaman (10202) y se revalidaron los enlaces de Pharos (81). Se comprobó `/navi cmd_fild07 58/278`, el alias `infinite-space` en los tres idiomas y las dos cacerías distintas de Gatchaman. Las identidades de monstruos por ID están en `.cache/editorial-audit/relevo/monstruos107.json`.
 - Se firmaron Rapsodia del Minero (10549), Puerto Malaya (147), la prueba de Archimago (10281), Diva (10359) y Recuerdos de Sarah (6359). Se comprobó la ubicación del comerciante de munición, los nombres del equipo Bayani y las condiciones para reiniciar la prueba de Archimago. El horario exacto de Recuerdos de Sarah queda pendiente por la discrepancia entre la noticia regional y la revisión de bROWiki.
 - Se firmaron Coliseo de monstruos (93), Comisaría (6532), Gran Cruz (6795), El secreto de Torre de Thanatos (10217) y la prueba de Biólogo (10379). Se corrigieron el coste de HP de Gran Cruz, el enlace al Arquero Raydric, los cinco botones de la Torre de Thanatos y los pasos de la mandrágora.
-- El siguiente lote comprende 6838, 9140, 10353, 10358 y 11845 en `.cache/editorial-audit/relevo/cortos109`. Las reglas preparadas para Elementalista y Maestro están en `.cache/editorial-audit/cortos109-classes`. Los diálogos de Cripta y Festival Gastronómico están en `.cache/editorial-audit/relevo/diario110.json`.
+- Se firmaron Martillo de Dios (6838), Cripta (9140), Elementalista (10353), Maestro (10358) y Festival Gastronómico de Prontera (11845). Se comprobó el consumo de monedas de la habilidad, el precio de la tienda de la Cripta y el uso de la Moneda Gourmet de Plata para degustaciones y compras.
+- El siguiente lote comprende 10103, 6970, 10357, 6844 y 8372. Las vistas paralelas están en `.cache/editorial-audit/relevo/cortos110` y el texto del buzón y de las misiones en `.cache/editorial-audit/relevo/rodex111.json` y `.cache/editorial-audit/relevo/diario111.json`.
 - Sigue usando los nombres de navegación para localizar al personaje y los del diario al citar el texto del juego. Si difieren el cliente, la revisión portuguesa o los idiomas, registra el conflicto en `data/editorial-uncertainties.json`. Las correcciones persistentes se aplican durante la regeneración.
 
 ## Rutina para un modelo de menor coste
@@ -63,7 +64,7 @@ pnpm lint
    /tmp/browiki-mt/bin/python -B .cache/editorial-audit/monster-pack.py 132 133
    ```
 2. Resuelve nombres por ID del juego, código de mapa, coordenada o diario. `data/game-terms.json` conserva nombres y procedencia por idioma. El manifiesto del cliente está en `.cache/editorial-audit/relevo/manifest.json`. Los originales están en `.cache/browiki-source`, los catálogos de objetos en `.cache/client-items` y los nombres de navegación en `.cache/navigation-terms.json`. Para `data/context-missions.toml`, el generador de trabajo `context-regenerate.py` lee `extra-siblings` y las decisiones previas. Añade allí las correcciones si vuelves a usar ese generador.
-3. Regenera en un directorio nuevo con `/tmp/browiki-mt/bin/python -B scripts/check-regeneration.py .cachebrowiki-source --client-manifest .cache/editorial-audit/relevo/manifest.json --keep .cache/editorial-audit/clean55`. Un informe de diferencias antes de importar es esperable. Compara los cambios de ediciones ya firmadas con `signed-delta.py` en la caché. Las correcciones y firmas exactas de los lotes anteriores están en los archivos `*complete.json`.
+3. Regenera en un directorio nuevo con `/tmp/browiki-mt/bin/python -B scripts/check-regeneration.py .cache/browiki-source --client-manifest .cache/editorial-audit/relevo/manifest.json --keep .cache/editorial-audit/clean55`. Un informe de diferencias antes de importar es esperable. Compara los cambios de ediciones ya firmadas con `signed-delta.py` en la caché. Las correcciones y firmas exactas de los lotes anteriores están en los archivos `*complete.json`.
 4. Importa mediante `pnpm content:import`. `import-approved.py` comprueba los cambios de ediciones que ya tenían firma. `collect-signatures.py --write` solo recoge firmas que coincidan con las ediciones importadas. Para aprobar una lectura nueva usa `scripts/sign_editions.py --record ID:en ID:es` tras comprobar el contenido completo. Actualiza el registro con `/tmp/browiki-mt/bin/python -B scripts/audit_editions.py .cache/browiki-source --write`.
 5. Antes de actualizar el borrador, contrasta la página compilada, ejecuta las pruebas y repite la regeneración desde la base histórica en un árbol limpio. `/tmp/browiki-mt/bin/python -B scripts/audit_editions.py .cache/browiki-source --require-reviewed` controla el cierre editorial. Su resultado debe seguir siendo negativo mientras falte una sola edición.
 

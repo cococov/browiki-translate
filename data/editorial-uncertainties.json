@@ -2189,6 +2189,21 @@
     }
   },
   {
+    "page": 6838,
+    "revision": 51429,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:2571": "SkillDescript confirms use with a rifle, consumption of all Coins, base-level scaling and a larger hit on a target with Crimson Marker. It labels the progression table ATK (per coin), while the formula in revision 51429 adds a separate coin term. The guide retains the two formulas as bROWiki documents them.",
+      "skill:2569": "The ES prerequisite tooltip on 2571 says Ráfaga antimaterial, while the skill entry 2569 says Explosión Antimaterial. The link uses the active skill name."
+    },
+    "provisionalTerms": [
+      "skill:2571"
+    ]
+  },
+  {
     "page": 6839,
     "revision": 50534,
     "locales": [
@@ -2934,6 +2949,58 @@
       "npc:21564–21570": "Navi_Npc resolves the five nearby trainer identities on the second floor of moc_para01. Text distinguishes the two event instructors. The exact catalogue vendor appears in abdee9fc547ce8b466a5078a3a6e6a6584c793b2f32ad75f9ece4af01ad1e2f1 row 4Ae8AQ, with speaker label Catálogo de Mago in ES.",
       "item:909,12580,15033": "The literal answer Jellopy is preserved. It is also the client name for 909. Client iteminfo confirms the catalogue and tutorial mantle names."
     }
+  },
+  {
+    "page": 9140,
+    "revision": 40592,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:24882": "Client Navi_Npc calls the entrance NPC Mariage in EN and ES, and Mariaju in PT, at pay_arche (44, 124). Script nZzkCA gives the weekend hours and qZzkCA gives the minimum base level 60.",
+      "npc:24881": "Navi_Npc and script g5zkCA identify Gift Shop Clerk / Encargada de Regalos / Empacotadora at pay_arche (44, 121). Script i5zkCA and j5zkCA specify five of the same type and 200,000 zeny. Items 23144 and 23145 confirm the two box contents.",
+      "monster:crypt-roster": "Revision 40592 links separate monster IDs for each level 60–160. The client names of the standard Skeleton, Familiar and Zombie are used as readable labels for the variants. The exact variant strings are unconfirmed.",
+      "instance:crypt": "Gravity’s preview update 6 mentioned 100–160. The launch notice documents the private hunting map and chests (https://ro.gnjoyamericas.com/en/news/notice/181). The guide keeps the six difficulties reported by bROWiki and the minimum admitted by the client.",
+      "monster:3637": "The linked Crypt variant uses the family label from revision 40592. The reading locales use the corresponding standard client monster name while the exact Crypt variant label is unconfirmed.",
+      "monster:3638": "The linked Crypt variant uses the family label from revision 40592. The reading locales use the corresponding standard client monster name while the exact Crypt variant label is unconfirmed.",
+      "monster:3639": "The linked Crypt variant uses the family label from revision 40592. The reading locales use the corresponding standard client monster name while the exact Crypt variant label is unconfirmed.",
+      "monster:3640": "The linked Crypt variant uses the family label from revision 40592. The reading locales use the corresponding standard client monster name while the exact Crypt variant label is unconfirmed.",
+      "monster:3641": "The linked Crypt variant uses the family label from revision 40592. The reading locales use the corresponding standard client monster name while the exact Crypt variant label is unconfirmed.",
+      "monster:3642": "The linked Crypt variant uses the family label from revision 40592. The reading locales use the corresponding standard client monster name while the exact Crypt variant label is unconfirmed.",
+      "monster:3643": "The linked Crypt variant uses the family label from revision 40592. The reading locales use the corresponding standard client monster name while the exact Crypt variant label is unconfirmed.",
+      "monster:3644": "The linked Crypt variant uses the family label from revision 40592. The reading locales use the corresponding standard client monster name while the exact Crypt variant label is unconfirmed.",
+      "monster:3645": "The linked Crypt variant uses the family label from revision 40592. The reading locales use the corresponding standard client monster name while the exact Crypt variant label is unconfirmed.",
+      "monster:3646": "The linked Crypt variant uses the family label from revision 40592. The reading locales use the corresponding standard client monster name while the exact Crypt variant label is unconfirmed.",
+      "monster:3647": "The linked Crypt variant uses the family label from revision 40592. The reading locales use the corresponding standard client monster name while the exact Crypt variant label is unconfirmed.",
+      "monster:3648": "The linked Crypt variant uses the family label from revision 40592. The reading locales use the corresponding standard client monster name while the exact Crypt variant label is unconfirmed.",
+      "monster:3649": "The linked Crypt variant uses the family label from revision 40592. The reading locales use the corresponding standard client monster name while the exact Crypt variant label is unconfirmed.",
+      "monster:3650": "The linked Crypt variant uses the family label from revision 40592. The reading locales use the corresponding standard client monster name while the exact Crypt variant label is unconfirmed.",
+      "monster:3651": "The linked Crypt variant uses the family label from revision 40592. The reading locales use the corresponding standard client monster name while the exact Crypt variant label is unconfirmed.",
+      "monster:3652": "The linked Crypt variant uses the family label from revision 40592. The reading locales use the corresponding standard client monster name while the exact Crypt variant label is unconfirmed.",
+      "monster:3653": "The linked Crypt variant uses the family label from revision 40592. The reading locales use the corresponding standard client monster name while the exact Crypt variant label is unconfirmed.",
+      "monster:3654": "The linked Crypt variant uses the family label from revision 40592. The reading locales use the corresponding standard client monster name while the exact Crypt variant label is unconfirmed."
+    },
+    "provisionalTerms": [
+      "monster:3637",
+      "monster:3638",
+      "monster:3639",
+      "monster:3640",
+      "monster:3641",
+      "monster:3642",
+      "monster:3643",
+      "monster:3644",
+      "monster:3645",
+      "monster:3646",
+      "monster:3647",
+      "monster:3648",
+      "monster:3649",
+      "monster:3650",
+      "monster:3651",
+      "monster:3652",
+      "monster:3653",
+      "monster:3654"
+    ]
   },
   {
     "page": 9142,
@@ -4665,6 +4732,22 @@
     },
     "provisionalTerms": [
       "monster:22755–22758"
+    ]
+  },
+  {
+    "page": 11845,
+    "revision": 50915,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "event:gourmet": "Gravity’s maintenance notices 439 and 448 confirm the regional name, temporary package sales and the deletion of coins during the October 28 maintenance. The final day ranges in ES/PT and EN differ; the retrospective guide uses the coin deletion date (https://ro.gnjoyamericas.com/en/news/notice/448).",
+      "item:1002368": "Revision 50915 and the three LATAM client item tables identify the consumed currency as Silver Gourmet Coin / Moneda Gastronómica de Plata / Moeda Gastronômica de Prata. Gold item 1002369 is a reward, not a tasting ingredient.",
+      "menu:participar-degustacao": "The bROWiki revision supplies the Portuguese tasting action. No active ES or EN menu label was found in the local client. The translated guide describes the action."
+    },
+    "provisionalTerms": [
+      "menu:participar-degustacao"
     ]
   },
   {

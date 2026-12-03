@@ -121,6 +121,12 @@ CASES = (
     (10379, 49614, "li", r"Selecione qualquer opção até uma mandrágora",
      r"I place it in the box", r"La meto en la caja"),
     (93, 27814, "tr", r"Raydric, Raydric Arqueiro,", r"Raydric, Raydric Archer,", r"Raydric, Arquero Raydric,"),
+    (6838, 51429, "block", r"Consome todas as suas moedas ativas",
+     r"Consumes all of your active Coins", r"Consume todas tus Monedas activas"),
+    (9140, 40592, "li", r"As Poções Menores podem ser convertidas",
+     r"five potions of the same type and 200,000 zeny", r"cinco pociones del mismo tipo y 200.000 zenys"),
+    (11845, 50915, "li", r"1 Moeda Gastronômica de Prata é consumida",
+     r"Each tasting consumed 1 Silver Gourmet Coin", r"Cada degustación consumía 1 Moneda Gastronómica de Plata"),
 )
 
 

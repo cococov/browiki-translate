@@ -362,7 +362,7 @@
     "title": "Quests",
     "description": "Find quests and learn how to complete them to earn rewards.",
     "automatic": true,
-    "htmlFile": "en/87-89f2a4f6f676b1abff28.html"
+    "htmlFile": "en/87-4da71b652119ae9c420d.html"
   },
   {
     "id": 87,
@@ -371,7 +371,7 @@
     "title": "Misiones",
     "description": "Encuentra misiones y consulta cómo completarlas para obtener recompensas.",
     "automatic": true,
-    "htmlFile": "es/87-30c53a80ca84ed08da7b.html"
+    "htmlFile": "es/87-6e49ad73106ff7b2255c.html"
   },
   {
     "id": 88,
@@ -19976,18 +19976,16 @@
     "locale": "en",
     "sourceRevision": 51429,
     "title": "God's Hammer",
-    "description": "Brings the heavy Hammer of God down on an opponent. You can use all of your active currencies. Causes physical damage to a distance on a target and its surroundings.",
-    "automatic": true,
-    "htmlFile": "en/6838-08c3e8698d4768ac4783.html"
+    "description": "A rifle attack that consumes all active Coins and deals additional damage if the target has Crimson Marker.",
+    "htmlFile": "en/6838-579ea2dcdb408c7e3e60.html"
   },
   {
     "id": 6838,
     "locale": "es",
     "sourceRevision": 51429,
     "title": "Martillo de los Dioses",
-    "description": "Descarga el pesado Martillo de Dios sobre un oponente. Consume todas sus monedas activas. Causa daño físico a distancia en un objetivo y sus alrededores.",
-    "automatic": true,
-    "htmlFile": "es/6838-08720916b12bb0a4a712.html"
+    "description": "Ataque de rifle que consume todas las Monedas activas y hace más daño si el objetivo tiene Marcador Carmesí.",
+    "htmlFile": "es/6838-666796f1568279d6caac.html"
   },
   {
     "id": 6839,
@@ -23356,18 +23354,16 @@
     "locale": "en",
     "sourceRevision": 40592,
     "title": "Crypt",
-    "description": "Speak to Mariaju outside Payon Cave to create a private instance where your party can gain levels together.",
-    "automatic": true,
-    "htmlFile": "en/9140-b03a65cf40ff9a9c8c6b.html"
+    "description": "Speak to Mariage near Payon Cave on weekends to reserve a private map for your party.",
+    "htmlFile": "en/9140-912a801ef325f6a62762.html"
   },
   {
     "id": 9140,
     "locale": "es",
     "sourceRevision": 40592,
     "title": "Cripta",
-    "description": "Habla con Mariaju a las afueras de la cueva de Payon para crear una instancia privada donde tu grupo pueda subir de nivel.",
-    "automatic": true,
-    "htmlFile": "es/9140-c354ae7f4a40f29c2436.html"
+    "description": "Habla con Mariage cerca de la cueva de Payon durante el fin de semana para reservar un mapa para tu grupo.",
+    "htmlFile": "es/9140-f76a7ffb24fd287dffdc.html"
   },
   {
     "id": 9142,
@@ -25499,8 +25495,7 @@
     "sourceRevision": 47839,
     "title": "Elemental Master",
     "description": "The Elemental Master job follows Sorcerer. Its skill tree includes Conflagration and Summon Elemental: Ador.",
-    "automatic": true,
-    "htmlFile": "en/10353-ece478e26f5d918c2859.html"
+    "htmlFile": "en/10353-726e34104e43e85e2b1f.html"
   },
   {
     "id": 10353,
@@ -25508,8 +25503,7 @@
     "sourceRevision": 47839,
     "title": "Elementalista",
     "description": "Puedes pasar de Conjurador a Elementalista. Entre sus habilidades están Conflagración y Invocar Elemental: Ardor.",
-    "automatic": true,
-    "htmlFile": "es/10353-4eda48be52838995655a.html"
+    "htmlFile": "es/10353-c521d1d99c92d967e7da.html"
   },
   {
     "id": 10354,
@@ -25585,8 +25579,7 @@
     "sourceRevision": 47853,
     "title": "Maestro",
     "description": "The Maestro job follows Troubadour. Its skill tree includes Stage Etiquette and Mystic Symphony.",
-    "automatic": true,
-    "htmlFile": "en/10358-34c5da99d060d31ae7ec.html"
+    "htmlFile": "en/10358-89c73f4addd0ae307c7b.html"
   },
   {
     "id": 10358,
@@ -25594,8 +25587,7 @@
     "sourceRevision": 47853,
     "title": "Maestro",
     "description": "Puedes pasar de Trovador a Maestro. Entre sus habilidades están Presencia Escénica y Sinfonía Mística.",
-    "automatic": true,
-    "htmlFile": "es/10358-0bc296c23f689a4f2b30.html"
+    "htmlFile": "es/10358-69383480e931026311ca.html"
   },
   {
     "id": 10359,
@@ -30845,19 +30837,17 @@
     "id": 11845,
     "locale": "en",
     "sourceRevision": 50915,
-    "title": "The Gastronomic Festival",
-    "description": "Gold Gastronomic Coins can also be purchased at JCoin Store, through the packages below.",
-    "automatic": true,
-    "htmlFile": "en/11845-56ca466a99a098654963.html"
+    "title": "Prontera Gastronomic Festival",
+    "description": "Archived guide to Prontera’s festival tastings, rewards, and Silver Gourmet Coin packages.",
+    "htmlFile": "en/11845-e573a128fb979b525ec1.html"
   },
   {
     "id": 11845,
     "locale": "es",
     "sourceRevision": 50915,
-    "title": "Festival Gastronómico",
-    "description": "Las monedas de Gastronomía de Oro también se pueden comprar en la tienda de JCoin a través de los paquetes que se encuentran a continuación.",
-    "automatic": true,
-    "htmlFile": "es/11845-62c7860b54c9018a4c98.html"
+    "title": "Festival Gastronómico de Prontera",
+    "description": "Guía del Festival Gastronómico de Prontera, con las degustaciones, recompensas y paquetes de monedas de plata.",
+    "htmlFile": "es/11845-63e89bd949438b39b258.html"
   },
   {
     "id": 11849,
