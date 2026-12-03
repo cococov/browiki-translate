@@ -716,126 +716,112 @@
     "locale": "en",
     "sourceRevision": 49188,
     "title": "Alberta",
-    "description": "The Port City of Alberta is the bridge of trade and pioneerism in navigation, being the point of landing and departure of ships from the Nations Islands and of commercial…",
-    "automatic": true,
-    "htmlFile": "en/116-77e96621b060469cb7a2.html"
+    "description": "Alberta is a trading port with a long seafaring history. Ships arrive from the island nations and follow routes to other ports such as Izlude.",
+    "htmlFile": "en/116-7dc4d25e49a76e2e54d3.html"
   },
   {
     "id": 116,
     "locale": "es",
     "sourceRevision": 49188,
     "title": "Alberta",
-    "description": "La Ciudad Portuaria de Alberta es el berce del comercio y del pioneerismo en las navegaciones, siendo punto de embarque y desembarque de buques procedentes de las Islas…",
-    "automatic": true,
-    "htmlFile": "es/116-e192b0ef5fa643ff813a.html"
+    "description": "Alberta es un puerto comercial de larga tradición marítima. Recibe barcos de las islas y conecta con otros puertos como Izlude.",
+    "htmlFile": "es/116-d4bcb9f854e6a8e34c31.html"
   },
   {
     "id": 117,
     "locale": "en",
     "sourceRevision": 51933,
     "title": "Al De Baran",
-    "description": "The border between the The Kingdom of Rune-Midgard and a The Republic of Schwartzwald It is controlled by Al De Baran, a visually rich and environmentally pleasant city thanks…",
-    "automatic": true,
-    "htmlFile": "en/117-f3f09482137935a55fc9.html"
+    "description": "The border between the Kingdom of Rune-Midgard and the Republic of Schwartzwald runs through Al De Baran, a city known for its canals and windmills.",
+    "htmlFile": "en/117-7e5ff7d7e1d663ce0808.html"
   },
   {
     "id": 117,
     "locale": "es",
     "sourceRevision": 51933,
     "title": "Aldebaran",
-    "description": "La frontera entre el El Reino de Rune-Midgard y a República de Schwartzwald Está controlada por Al De Baran, una ciudad visualmente rica y ambientalmente agradable gracias a…",
-    "automatic": true,
-    "htmlFile": "es/117-51f1a2d2c5f93b5dd76d.html"
+    "description": "La frontera entre el Reino de Rune-Midgard y la República de Schwartzwald pasa por Aldebaran, una ciudad conocida por sus canales y molinos de viento.",
+    "htmlFile": "es/117-ea7ebcfe2268f9721fd6.html"
   },
   {
     "id": 118,
     "locale": "en",
     "sourceRevision": 42688,
     "title": "Comodo",
-    "description": "The coastal city of Comodo is located in the epicenter of a cave chain, in which the sunlight emission is blocked by the rocky wall that covers the city.",
-    "automatic": true,
-    "htmlFile": "en/118-5494657d611cd2a30552.html"
+    "description": "The coastal city of Comodo sits at the center of a cave system. A rock ceiling keeps sunlight from reaching the city.",
+    "htmlFile": "en/118-645942ba9b6bd6586d81.html"
   },
   {
     "id": 118,
     "locale": "es",
     "sourceRevision": 42688,
     "title": "Comodo",
-    "description": "La ciudad costera de Comodo se encuentra en el epicentro de una cadena de cuevas, en la que la emisión de rayos solares se bloquean por la pared rocosa que cubre la ciudad.",
-    "automatic": true,
-    "htmlFile": "es/118-9c47167a265b5348ab74.html"
+    "description": "La ciudad costera de Comodo se encuentra en el centro de un sistema de cuevas. El techo rocoso impide que entre la luz del sol.",
+    "htmlFile": "es/118-4f6d3230132d861ada01.html"
   },
   {
     "id": 119,
     "locale": "en",
     "sourceRevision": 42666,
     "title": "Geffen",
-    "description": "If there is a mythical place where magic is the foundation of a society, that place is Geffen: the berce of aspirants to magic and mysticism.",
-    "automatic": true,
-    "htmlFile": "en/119-40338296881f0a65f015.html"
+    "description": "Magic is central to life in Geffen. The city draws aspiring spellcasters and students of mysticism.",
+    "htmlFile": "en/119-80941a55b16167fe5b60.html"
   },
   {
     "id": 119,
     "locale": "es",
     "sourceRevision": 42666,
     "title": "Geffen",
-    "description": "Si hay un lugar mítico donde los magos son la base de una sociedad, ese lugar es Geffen: el berce de los aspirantes a la magia y el misticismo.",
-    "automatic": true,
-    "htmlFile": "es/119-ee1cea9b74cbd10a8a28.html"
+    "description": "La magia es parte de la vida en Geffen. La ciudad atrae a quienes quieren aprender hechicería y estudiar el misticismo.",
+    "htmlFile": "es/119-109ccccf3f1959264b92.html"
   },
   {
     "id": 121,
     "locale": "en",
     "sourceRevision": 49013,
     "title": "Izlude",
-    "description": "The first city that players have contacted after giving their First Steps.",
-    "automatic": true,
-    "htmlFile": "en/121-b521c0fd1e151b0250c8.html"
+    "description": "Izlude is the first city many adventurers visit after finishing the First Steps.",
+    "htmlFile": "en/121-88449fad62174ad8491a.html"
   },
   {
     "id": 121,
     "locale": "es",
     "sourceRevision": 49013,
     "title": "Izlude",
-    "description": "La primera ciudad que los jugadores tienen contacto después de dar sus Primeros pasos.",
-    "automatic": true,
-    "htmlFile": "es/121-a03a0deffe203aaa76cd.html"
+    "description": "Izlude es la primera ciudad que visitan muchos aventureros al terminar los Primeros pasos.",
+    "htmlFile": "es/121-f7b7c3d29964cf7310fb.html"
   },
   {
     "id": 122,
     "locale": "en",
     "sourceRevision": 50027,
     "title": "Morroc",
-    "description": "Morroc stands in the vast Sograt Desert. It was founded by greedy, corrupt people seeking to evade the laws of the Crown of Prontera, turning it into a haven for society's…",
-    "automatic": true,
-    "htmlFile": "en/122-fc8cb8c82be401eed0bd.html"
+    "description": "Morroc stands in the Sograt Desert. It grew into a haven for people fleeing the laws of Prontera.",
+    "htmlFile": "en/122-d737b6738f5078e12a17.html"
   },
   {
     "id": 122,
     "locale": "es",
     "sourceRevision": 50027,
     "title": "Morroc",
-    "description": "En el vasto desierto de Sograt se alza Morroc, fundada por personas codiciosas y corruptas que se ocultaron para eludir las leyes de la Corona de Prontera, convirtiéndola en…",
-    "automatic": true,
-    "htmlFile": "es/122-bee07ffdf65ef3f38ab8.html"
+    "description": "Morroc se alza en el desierto de Sograt. Creció como refugio para quienes huían de las leyes de la corona de Prontera.",
+    "htmlFile": "es/122-1e9d9ccc9d8939d81573.html"
   },
   {
     "id": 123,
     "locale": "en",
     "sourceRevision": 42647,
     "title": "Payon",
-    "description": "Inspired by South Korea, Payon is located in a mountain region surrounded by a vast forest from which the inhabitants remove raw material for the manufacture of arcs and sheets.",
-    "automatic": true,
-    "htmlFile": "en/123-9cc90584b21e5290ebbd.html"
+    "description": "Payon draws inspiration from South Korea. The city sits in the mountains, surrounded by a forest that supplies materials for bows and arrows.",
+    "htmlFile": "en/123-9dba3800b83e66f953c2.html"
   },
   {
     "id": 123,
     "locale": "es",
     "sourceRevision": 42647,
     "title": "Payon",
-    "description": "Inspirada en Corea del Sur, Payon se encuentra en una región montañosa rodeada por una vasta selva de donde los habitantes extraen materia prima para fabricar arcos y hojas.",
-    "automatic": true,
-    "htmlFile": "es/123-90b92d51205acf90982e.html"
+    "description": "Payon se inspira en Corea del Sur. Se alza entre montañas, rodeada de un bosque del que se obtienen materiales para fabricar arcos y flechas.",
+    "htmlFile": "es/123-a858157ee2842b3b8312.html"
   },
   {
     "id": 124,

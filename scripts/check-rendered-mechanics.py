@@ -14,6 +14,10 @@ from translate_articles import reviewed_coordinate
 ROOT = Path(__file__).resolve().parents[1]
 # Each expression belongs to one row or paragraph in the cited revision.
 CASES = (
+    (116, 49188, "link:treasure02", r"Navio Fantasma - 1º andar",
+     r"Alberta Sunken Ship Floor 2", r"Barco hundido de Alberta, piso 2"),
+    (117, 51933, "block", r"10 Pedaço de Chumbo\s*\+ 50\.000 zeny",
+     r"10 Clock Lead\s*\+ 50,000 zeny", r"10 Trozo de Plomo\s*\+ 50\.000 zenys"),
     (10970, 50773, "link:1000405", r"8 Fragmentos de Ametistas", r"8 Amethyst Fragments", r"8 Fragmentos de Amatista"),
     (6987, 51770, "link:6909", r"^2 MiauMiau$", r"^2 Nyangvine$", r"^2 Miaufrutos$"),
     (6987, 51770, "link:6909", r"^3 MiauMiau$", r"^3 Nyangvine$", r"^3 Miaufrutos$"),

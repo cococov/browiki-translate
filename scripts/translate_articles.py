@@ -101,10 +101,16 @@ def localize_links(document, mark_infoboxes=False, preserve_presentation=False):
 
 NOVICE_REWARD_PAGES = {2324, 2325, *range(4875, 4882)}
 FORGING_REVISIONS = {539: 46755, 541: 46757, 542: 46758, 543: 46756, 544: 46759, 545: 46754, 546: 46760}
-REVIEWED_DESTINATION_PAGES = FORGING_REVISIONS.keys() | {1998, 2127, 2133, 2247, 2293, 2300, 2326, 3021, 4874, 6358, 7549, 9902, 10102, 10506, 10512, 10517} | NOVICE_REWARD_PAGES
+REVIEWED_DESTINATION_PAGES = FORGING_REVISIONS.keys() | {119, 123, 1998, 2127, 2133, 2247, 2293, 2300, 2326, 3021, 4874, 6358, 7549, 9902, 10102, 10506, 10512, 10517} | NOVICE_REWARD_PAGES
 
 
 def reviewed_article_href(page, label, href, revision=None):
+    if (page == 119 and revision == 42666 and label == "Geffenia - 4º andar"
+            and href == "http://www.divine-pride.net/database/map/gefenia03/"):
+        return "http://www.divine-pride.net/database/map/gefenia04/"
+    if (page == 123 and revision == 42647 and label == "Ventos Ancestrais"
+            and href == "http://www.divine-pride.net/database/map/gld2_gef/"):
+        return "http://www.divine-pride.net/database/map/gld2_pay/"
     if (page == 10517 and revision == 46158 and label == "Flauta de Águia"
             and href == "http://www.divine-pride.net/database/item/6124/"):
         # Hawk Mastery requires the hawk whistle. The source links to the wolf flute.
@@ -266,6 +272,11 @@ REVIEWED_COORDINATES = {
     # Regional navigation markers for the quest actors Arorong, Knight of Armament, Rensiz and Nid.
     (11853, 51950): {("jor_nest", "65", "259"): ("jor_nest", "66", "260")},
     (10376, 49146): {("prontera", "277", "354"): ("prontera", "276", "355")},
+    (116, 49188): {
+        ("alberta", "26", "228"): ("alberta", "26", "229"),  # Kafra Employee (18782)
+        ("alberta", "244", "118"): ("alberta", "247", "119"),  # Sailor (15731)
+    },
+    (118, 42688): {("comodo", "1206", "213"): ("comodo", "106", "213")},  # Tropical Fruit Merchant (18988)
     (7233, 41637): {("prt_pri00", "51", "117"): ("prt_pri00", "51", "116")},  # Ellond Lawrence (23358)
     (7304, 47337): {
         ("prt_cas", "308", "200"): ("prt_cas", "309", "200"),  # Royal Head Chef (23683)

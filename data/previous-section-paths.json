@@ -4573,6 +4573,18 @@
   "117:en": {
     "user-content-Encantamento": [
       "the-enchantment"
+    ],
+    "user-content-Torre_do_Rel.C3.B3gio": [
+      "the-tower-of-the-clock"
+    ],
+    "user-content-Miss.C3.B5es_Di.C3.A1rias": [
+      "daily-missions"
+    ],
+    "user-content-Armas_do_Rel.C3.B3gio": [
+      "arms-of-the-clock"
+    ],
+    "user-content-Encantos_Slot_2": [
+      "slot-2"
     ]
   },
   "571:en": {
@@ -5048,6 +5060,14 @@
   "8940:es": {
     "wiki-start": [
       "en-busca-de-patrick"
+    ]
+  },
+  "117:es": {
+    "user-content-Armas_do_Rel.C3.B3gio": [
+      "armas-del-reloj"
+    ],
+    "user-content-Encantos_Slot_2": [
+      "encanto-de-slot-2"
     ]
   }
 }

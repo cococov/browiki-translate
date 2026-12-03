@@ -80,20 +80,20 @@ id	locale	source_revision	edition_sha256	source_fields	changed_text	changed_tail
 110	es	51783	c3187847b1b3d878806abe50c59ae4efd6f3dbe9605c662b8a015bb8a53331fe	1276	15	0	0	0	description		equivalent=1	item:4761,item:4766,item:4767,item:4869		screened
 111	en	50394	b41e943e3f8c15fad3030ad338da9fae69ec4bda5982f051f0aa26eded4e8ad7	410	7	5	0	0	title,description					screened
 111	es	50394	a0acaed56e2223be2f311db2158843dfed532972256ce2bc548a8219a3986a91	410	9	5	0	0	title,description		corrected=1			screened
-116	en	49188	6f1ea510195b281f7a6e55ab39d5c9c7581b99228d594034a2dc3278de3744ca	330	46	0	0	0					instance:constellation_tower	screened
-116	es	49188	c991effd46cb049629ea05c20f678304ffaacc256d3a4a52f04ff9a64819b17c	330	38	0	0	0					instance:constellation_tower	screened
-117	en	51933	4de6c6e87d8a3c4033f880b37df80fc087d92294cedc5c8f2ab810821446f71d	540	74	19	0	0					guide:96	screened
-117	es	51933	4904d0f7d26974111cee1ffcc845f31317a557fae5ea0cbe6bf434e0e642ff86	540	52	19	0	0					guide:96	screened
-118	en	42688	7c1c67572f8bf7bf93408de337f2199681526227a4641e784dd6fe5b99981869	146	21	0	0	0						screened
-118	es	42688	e9b1bc400db0ea47ff563a60be979c35af806ecdbabedc3364a80ec7a164c75d	146	16	0	0	0						screened
-119	en	42666	592b245e716c42fa6e2d49702584cafdc76b1e56753a846669017326d007bfb7	213	48	0	0	0					guide:96,instance:batalha_orcs,instance:tumulo_monarca	screened
-119	es	42666	2ee42f74a72138a334928f43cbd9863ec9b4f88d6b3cb3964fff8caf12ea8a24	213	33	0	0	0					guide:96,instance:batalha_orcs,instance:tumulo_monarca	screened
-121	en	49013	7c09d22456cf6895594edc6d46b9514f4dfc7808ffa6261ef3cd232e57fe7f65	192	24	1	0	0	description				instance:vila_porings	screened
-121	es	49013	d9b31833c41550946e8c40a8a0e6c0671574ba5ac9d8de3f0d4b162468e02fa3	192	14	1	0	0	description		corrected=1		instance:vila_porings	screened
-122	en	50027	b74c9ddb73155c923b42698dd7d3a75026ad832f44c2568a968515631c672850	196	41	1	0	0	description					screened
-122	es	50027	e805e6452e0d2b03d874d99c25ebcca0dceb90b5f802e2f05ac47d0ff619b2cc	196	25	1	0	0	description		corrected=1			screened
-123	en	42647	a4273635b65360ce32fdc507c244f62e2c11b046465e055bc8f1ec2024d5ff3c	205	38	0	0	0					guide:96,instance:covil_vermes	screened
-123	es	42647	10115a8c87c8bab1443e1f79110dc888b24e6951b31924760109c5705d91d8bc	205	29	0	0	0					guide:96,instance:covil_vermes	screened
+116	en	49188	53718b3cb3e7450d5607b6838d2b9601733cb34e4c809421316795ad653bddc3	330	89	7	0	0	description			map:treasure02,npc:15731,npc:Mercador Estiloso,npc:Vovô	instance:constellation_tower,npc:Mercador Estiloso,npc:Vovô	reviewed
+116	es	49188	8177641a5d9ac22378c87a980f820ce5c32375c72afd28f5d64bb0cd2122de2d	330	79	7	0	0	description			map:treasure02,npc:15731,npc:Mercador Estiloso,npc:Vovô	instance:constellation_tower,npc:Mercador Estiloso,npc:Vovô	reviewed
+117	en	51933	fd343884f264e857804a611c5458aa1089a0ff502740f033138d0030dfaa6596	540	245	38	0	0	description			enchants:slot3,map:c_tower2_,map:c_tower3_,npc:Kafra Recepcionista	guide:96,npc:Kafra Recepcionista	reviewed
+117	es	51933	c9fe434d8e6b15e98d218d9b839faabd718f32f71e195aedaac97903a853149f	540	217	35	0	0	description			enchants:slot3,map:c_tower2_,map:c_tower3_,npc:Kafra Recepcionista	guide:96,npc:Kafra Recepcionista	reviewed
+118	en	42688	ce9efdbfe2d9a81f6a916d5a3a310a2038160adb90679903e109fbd0b989648a	146	52	1	0	0	description			npc:18988,npc:Loja de Gemas	npc:Loja de Gemas	reviewed
+118	es	42688	891cec0d1f604153ca2e25549c0ac8f949458c31ca1f9f786e4203ab226578e1	146	46	1	0	0	description			npc:18988,npc:Loja de Gemas	npc:Loja de Gemas	reviewed
+119	en	42666	792fcb7df563a097eb347c9b86d3d1b49eff0ec7d53eab0d6f1fee41e3521352	213	94	2	0	0	description			map:gef_d01_i,map:gefenia04,npc:18655	guide:96,instance:batalha_orcs,instance:tumulo_monarca	reviewed
+119	es	42666	c2bab28158896e7653037e7ff3db434c5393f6c2abe6effe37c68b5400c3dbef	213	78	2	0	0	description			map:gef_d01_i,map:gefenia04,npc:18655	guide:96,instance:batalha_orcs,instance:tumulo_monarca	reviewed
+121	en	49013	c31dc7428392255197b3d0918dadf6e99fd7ac035457d35b8875982609d11552	192	70	6	0	0	description			map:iz_dun00,npc:Edgar	instance:vila_porings,npc:Edgar	reviewed
+121	es	49013	25c1794f0be4cef58ba012899bf8b24f4a52a9e6fabbac7223afdc04ba3f8c51	192	54	6	0	0	description		corrected=1	map:iz_dun00,npc:Edgar	instance:vila_porings,npc:Edgar	reviewed
+122	en	50027	be3b146f46cbc8153edabc06ed0d122bac49710f64449913eb55d1660a3f8631	196	85	3	0	0	description			map:moc_prydn1,map:moc_prydn2		reviewed
+122	es	50027	33377030f5332845b0b51969a9b74f2160bdb4a4776f443de83b97bc72f01f07	196	67	3	0	0	description		corrected=1	map:moc_prydn1,map:moc_prydn2		reviewed
+123	en	42647	5fddd697002524a87ed44522eee26dbbb8189059a128b0beaf9e5586de4f3e0a	205	84	2	0	0	description			map:gld2_pay,npc:Lorde Irine	guide:96,instance:covil_vermes,npc:Lorde Irine	reviewed
+123	es	42647	1a0ebd81a6c1852c50e4066ea5104739f8b2012f13e52f5061bc9f9132850ee9	205	73	1	0	0	description			map:gld2_pay,npc:Lorde Irine	guide:96,instance:covil_vermes,npc:Lorde Irine	reviewed
 124	en	48039	6f7e4bdb9f1349472f39d897dbc042472865e29f2dff77046bbf2ae83b1ec78c	418	54	0	0	0					guide:6752,guide:96,instance:fortaleza_voadora,instance:salao_ymir	screened
 124	es	48039	cd307fc511bb1a8dcf967263aafa9ab8b747330c41a4ebdaaf963c8f171e34d5	418	33	0	0	0					guide:6752,guide:96,instance:fortaleza_voadora,instance:salao_ymir	screened
 125	en	44641	a96a918626d8083688e25f1123a90a8a0ab8c3ee20774229d1bee4c412dd165f	74	11	1	0	0	description					screened

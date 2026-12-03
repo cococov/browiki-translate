@@ -28,6 +28,111 @@
     }
   },
   {
+    "page": 116,
+    "revision": 49188,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "map:treasure02": "Both floors are called Navio Fantasma - 1º andar in the source. The second link is treasure02, which the client calls Alberta Sunken Ship Floor 2 / Barco hundido de Alberta, piso 2 / Navio Fantasma (2).",
+      "npc:15731": "The Turtle Island boat uses the source approach tile (244, 118). The client marker for Sailor / Marinero / Barqueiro is alberta (247, 119).",
+      "npc:Mercador Estiloso": "The source places the merchant at alberta (119, 54). No matching Navi_Npc entry was found, so the regional names are descriptive.",
+      "npc:Vovô": "The cap crafter at alberta_in (29, 139) has no matching Navi_Npc entry. The regional editions use descriptive labels."
+    },
+    "provisionalTerms": [
+      "npc:Mercador Estiloso",
+      "npc:Vovô"
+    ]
+  },
+  {
+    "page": 117,
+    "revision": 51933,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "map:c_tower2_": "The source introduces this as the first Nightmare floor. The client map list labels c_tower2_ as Clock Tower of Twisted Time Floor 2 / Torre del Reloj Distorsionada, piso 2 / Torre Distorcida (2).",
+      "map:c_tower3_": "The second Nightmare floor in the source corresponds to the client’s Clock Tower of Twisted Time Floor 3 / Torre del Reloj Distorsionada, piso 3 / Torre Distorcida (3).",
+      "enchants:slot3": "The source gives 7.69% per random enchantment but lists twelve slot-3 possibilities. The current complete pool and probability are unverified.",
+      "npc:Kafra Recepcionista": "The source marks the receptionist at aldeba_in (84, 160). Nearby client markers point to different generic Kafra employees. The guide preserves the source location and uses a descriptive label."
+    },
+    "provisionalTerms": [
+      "npc:Kafra Recepcionista"
+    ]
+  },
+  {
+    "page": 118,
+    "revision": 42688,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:18988": "The source marker has an out-of-range X coordinate of 1206. Navi_Npc places Tropical Fruit Merchant / Comerciante de Frutas Tropicales / Vendedora de Frutas Tropicais at comodo (106, 213).",
+      "npc:Loja de Gemas": "No unique client Navi_Npc label was found at cmd_in01 (84, 78). The guide retains the source coordinate and descriptive label."
+    },
+    "provisionalTerms": [
+      "npc:Loja de Gemas"
+    ]
+  },
+  {
+    "page": 119,
+    "revision": 42666,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "map:gefenia04": "The bROWiki row for the fourth floor links to gefenia03. All three client map tables confirm there is a separate fourth map ID, gefenia04.",
+      "map:gef_d01_i": "The EN client map label is Page 250. The ES and PT-BR clients call the map Ilusión vampírica / Ilusão do Vampiro.",
+      "npc:18655": "Navi_Npc 18655 displays Morgenstein / Piedra de la mañana / Molgenstein in Geffen, at the source coordinates."
+    }
+  },
+  {
+    "page": 121,
+    "revision": 49013,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "map:iz_dun00": "The bROWiki starting floor is floor 0. The EN and ES map lists call the same map Izlude Underwater Cave Dungeon Floor 1 / Mazmorra de la cueva submarina de Izlude, piso 1. All other floor labels follow their map IDs.",
+      "npc:Edgar": "The NPC with the 250-zeny Alberta route has no matching Navi_Npc entry at the bROWiki coordinates. The guide retains its proper name and coordinate as attested in bROWiki."
+    },
+    "provisionalTerms": [
+      "npc:Edgar"
+    ]
+  },
+  {
+    "page": 122,
+    "revision": 50027,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "map:moc_prydn1": "The first Nightmare floor is moc_prydn1 (not normal moc_pryd05). The localizations use the explicit Nightmare name for its map ID.",
+      "map:moc_prydn2": "The second Nightmare floor is moc_prydn2 (not normal moc_pryd06). The localizations use its separate Nightmare name."
+    }
+  },
+  {
+    "page": 123,
+    "revision": 42647,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "map:gld2_pay": "The Payon guide labels Ventos Ancestrais but links to gld2_gef (Britoniah). The client lists gld2_pay as Hall of Abyss: Ancient Wind / Salón del abismo: Viento antiguo / Ventos Ancestrais.",
+      "npc:Lorde Irine": "Payon’s lore in bROWiki uses Lorde Irine. The English and Spanish translations retain Irine while translating the honorific."
+    },
+    "provisionalTerms": [
+      "npc:Lorde Irine"
+    ]
+  },
+  {
     "page": 128,
     "revision": 50041,
     "locales": [

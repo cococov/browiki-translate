@@ -8,9 +8,9 @@ Retoma en `/Users/cococov/code/browiki-translate`, rama `fix/revision-trilingue-
 |---|---:|
 | Revisiones portuguesas cotejadas | 1.912 |
 | Ediciones ES/EN cotejadas con el original | 3.824 |
-| Lectura completa y firma válida para el contenido guardado | 3.018 |
-| Lectura pendiente | 806 |
-| Artículos pendientes | 403, en ambos idiomas |
+| Lectura completa y firma válida para el contenido guardado | 3.032 |
+| Lectura pendiente | 792 |
+| Artículos pendientes | 396, en ambos idiomas |
 
 El commit de relevo original, `deb215d7`, tenía 2.816 firmas. El registro durable de cobertura está en `data/editorial-review.tsv` y los hashes de cada lectura en `data/editorial-signoffs.json`. La cola vigente está en `.cache/editorial-audit/relevo/pendientes.tsv`, con ID, títulos, revisión e idioma. `.cache/editorial-audit/relevo/inventario.py` genera una vista ordenada por número de palabras en portugués.
 
@@ -18,17 +18,17 @@ El commit de relevo original, `deb215d7`, tenía 2.816 firmas. El registro durab
 
 Se verificaron en cada idioma los botones `/navi mosk_in 131/92`, del zar en la misión 2202 (bROWiki 43891, Navi_Npc 17898), y `/navi rachel 106/134`, del encargado de mecas en la ficha 132 (bROWiki 47468, Navi_Npc 21585). El script local `.cache/editorial-audit/relevo/check-navi.py` comprueba las páginas compiladas, incluida la ausencia de las coordenadas anteriores.
 
-La captura `.cache/editorial-audit/clean79` corresponde a las 3.018 ediciones firmadas. Su registro `captured79.log` verifica 8.973 IDs de objetos con cero discrepancias. Para compilar y comprobar rutas, secciones, coordenadas y mecánicas:
+La captura `.cache/editorial-audit/clean83` corresponde a las 3.032 ediciones firmadas. Su registro `captured83.log` verifica 8.973 IDs de objetos con cero discrepancias. Para compilar y comprobar rutas, secciones, coordenadas y mecánicas:
 
 ```sh
 audit=.cache/editorial-audit
 py=/tmp/browiki-mt/bin/python
 node scripts/article-paths.mjs update "$audit/relevo/rutas-publicadas.json"
-node scripts/article-paths.mjs snapshot "$audit/routes80.json"
+node scripts/article-paths.mjs snapshot "$audit/routes84.json"
 pnpm build
-"$py" -B scripts/section-aliases.py update .next/server/app "$audit/routes80.json" "$audit/previous-sections.json"
+"$py" -B scripts/section-aliases.py update .next/server/app "$audit/routes84.json" "$audit/previous-sections.json"
 pnpm build
-"$py" -B scripts/section-aliases.py check .next/server/app "$audit/routes80.json" "$audit/previous-sections.json"
+"$py" -B scripts/section-aliases.py check .next/server/app "$audit/routes84.json" "$audit/previous-sections.json"
 node scripts/article-paths.mjs check "$audit/relevo/rutas-publicadas.json"
 "$py" -B scripts/check-rendered-mechanics.py .cache/browiki-source
 "$py" -B "$audit/relevo/check-navi.py"
@@ -41,8 +41,8 @@ pnpm lint
 
 ## Siguiente lote
 
-- `.cache/editorial-audit/relevo/ciudades78` contiene las vistas completas PT/EN/ES de Alberta, Al De Baran y Comodo (116–118). `ciudades79-fields.json` reúne sus fragmentos y `citya-ref-choices.json` los candidatos cotejados con Navi_Npc, códigos de mapa e IDs de objetos. En Al De Baran, comprueba también las misiones, costes de transformación y encantamientos por tipo y ranura.
-- Las fichas 116–130 de ciudades siguen en la cola. Los archivos `citya-ids` a `cityd-ids` contienen los grupos y `city*-ref-choices` las variantes atestiguadas. Hay evidencias de Manuk, El Dicastes y Splendide en `sapha-rows`.
+- `.cache/editorial-audit/relevo/ciudades82` contiene las vistas completas PT/EN/ES de Prontera, Umbala, Einbech, Einbroch, Hugel, Juno y Lighthalzen (124–130). Los fragmentos están en `ciudades84-fields.json` y los candidatos cotejados en `cityc-ref-choices.json` y `cityd-ref-choices.json`. Revisa en especial costes, tasas y efectos de reiniciar encantamientos en Prontera, Hugel y Lighthalzen.
+- En 116–123 están firmadas Alberta, Al De Baran, Comodo, Geffen, Izlude, Morroc y Payon. Se corrigieron los destinos del cuarto piso de Geffenia y de Vientos Ancestrales. Las lecturas pendientes figuran en la cola vigente. Hay evidencias de Manuk, El Dicastes y Splendide en `sapha-rows`.
 - Sigue usando los nombres de navegación para localizar al personaje y los del diario al citar el texto del juego. Si difieren el cliente, la revisión portuguesa o los idiomas, registra el conflicto en `data/editorial-uncertainties.json`. Las correcciones persistentes se aplican durante la regeneración.
 
 ## Rutina para un modelo de menor coste

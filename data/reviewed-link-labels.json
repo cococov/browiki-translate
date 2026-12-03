@@ -914,5 +914,335 @@
       "Unknown Relics",
       "Reliquias desconocidas"
     ]
+  },
+  "http://www.divine-pride.net/database/map/treasure01/": {
+    "Navio Fantasma - 1º andar": [
+      "Alberta Sunken Ship Floor 1",
+      "Barco hundido de Alberta, piso 1"
+    ]
+  },
+  "http://www.divine-pride.net/database/map/treasure02/": {
+    "Navio Fantasma - 1º andar": [
+      "Alberta Sunken Ship Floor 2",
+      "Barco hundido de Alberta, piso 2"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/600013/": {
+    "Florete": [
+      "Fortified Claymore",
+      "Florete Fortificada"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/21063/": {
+    "Florete": [
+      "Solid Claymore",
+      "Florete Solidificado"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/640013/": {
+    "Báculo": [
+      "Fortified Staff",
+      "Báculo Fortificado"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/640031/": {
+    "Báculo": [
+      "Solid Staff",
+      "Báculo Solidificado"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/540013/": {
+    "Grimório": [
+      "Fortified Manual",
+      "Grimorio Fortificado"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/540041/": {
+    "Grimório": [
+      "Solid Manual",
+      "Grimorio Solidificado"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/550059/": {
+    "Cajado": [
+      "Fortified Wand",
+      "Cayado Fortificado"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/550054/": {
+    "Cajado": [
+      "Solid Wand",
+      "Cayado Solidificado"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/510053/": {
+    "Punhal": [
+      "Fortified Dagger",
+      "Puñal Fortificado"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/510050/": {
+    "Punhal": [
+      "Solid Dagger",
+      "Puñal Solidificado"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/510054/": {
+    "Gume": [
+      "Fortified Edge",
+      "Filo Fortificado"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/500044/": {
+    "Gume": [
+      "Solid Edge",
+      "Filo Solidificado"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/550057/": {
+    "Bastão": [
+      "Fortified Rod",
+      "Bastón Fortificado"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/550055/": {
+    "Bastão": [
+      "Solid Rod",
+      "Bastón Solidificado"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/610015/": {
+    "Katar": [
+      "Relapse Katar",
+      "Katar Decadente"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/610035/": {
+    "Katar": [
+      "Wicked Katar",
+      "Katar Malevolente"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/590015/": {
+    "Cruz": [
+      "Relapse Cross",
+      "Cruz Decadente"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/590036/": {
+    "Cruz": [
+      "Wicked Cross",
+      "Cruz Malevolente"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/510026/": {
+    "Adaga": [
+      "Relapse Dagger",
+      "Daga Decadente"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/510051/": {
+    "Adaga": [
+      "Wicked Dagger",
+      "Daga Malevolente"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/500018/": {
+    "Espada": [
+      "Relapse Blade",
+      "Espada Decadente"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/500045/": {
+    "Espada": [
+      "Wicked Blade",
+      "Espada Malevolente"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/620005/": {
+    "Machado": [
+      "Relapse Axe",
+      "Hacha Decadente"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/620016/": {
+    "Machado": [
+      "Wicked Axe",
+      "Hacha Malevolente"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/540043/": {
+    "Livro": [
+      "Relapse Book",
+      "Libro Decadente"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/540042/": {
+    "Livro": [
+      "Wicked Book",
+      "Libro Malevolente"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/550058/": {
+    "Planta": [
+      "Relapse Plant",
+      "Planta Decadente"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/550056/": {
+    "Planta": [
+      "Wicked Plant",
+      "Planta Malevolente"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/570012/": {
+    "Violino": [
+      "Scrap Lute",
+      "Laúd Descartado"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/570028/": {
+    "Violino": [
+      "Precision Lute",
+      "Laúd Reajustado"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/580012/": {
+    "Chicote": [
+      "Scrap Whip",
+      "Látigo Descartado"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/580028/": {
+    "Chicote": [
+      "Precision Whip",
+      "Látigo Reajustado"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/560011/": {
+    "Punho": [
+      "Scrap Fist",
+      "Puño Descartado"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/560030/": {
+    "Punho": [
+      "Precision Fist",
+      "Puño Reajustado"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/700021/": {
+    "Arco": [
+      "Scrap Bow",
+      "Arco Descartado"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/700050/": {
+    "Arco": [
+      "Precision Bow",
+      "Arco Reajustado"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/800010/": {
+    "Revólver": [
+      "Scrap Pistol",
+      "Revólver Descartado"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/800009/": {
+    "Revólver": [
+      "Precision Pistol",
+      "Revólver Reajustado"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/810006/": {
+    "Atirador": [
+      "Scrap Piercer",
+      "Perforador Descartado"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/810005/": {
+    "Atirador": [
+      "Precision Piercer",
+      "Perforador Reajustado"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/820005/": {
+    "Retalhador": [
+      "Scrap Shatter",
+      "Fragmentador Descartado"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/820004/": {
+    "Retalhador": [
+      "Precision Shatter",
+      "Fragmentador Reajustado"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/830009/": {
+    "Aspersor": [
+      "Scrap Splatter",
+      "Salpicador Descartado"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/830008/": {
+    "Aspersor": [
+      "Precision Splatter",
+      "Salpicador Reajustado"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/840005/": {
+    "Bombardeador": [
+      "Scrap Bomber",
+      "Bombardero Descartado"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/840004/": {
+    "Bombardeador": [
+      "Precision Bomber",
+      "Bombardero Reajustado"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/650020/": {
+    "Triturador": [
+      "Scrap Slasher",
+      "Triturador Descartado"
+    ]
+  },
+  "http://www.divine-pride.net/database/item/650019/": {
+    "Triturador": [
+      "Precision Slasher",
+      "Triturador Reajustado"
+    ]
+  },
+  "http://www.divine-pride.net/database/map/moc_pryd05/": {
+    "Subsolo da Pirâmide - 1º andar": [
+      "Morroc Pyramid Underground Floor 1",
+      "Pirámide subterránea de Morroc, piso 1"
+    ]
+  },
+  "http://www.divine-pride.net/database/map/moc_pryd06/": {
+    "Subsolo da Pirâmide - 2º andar": [
+      "Morroc Pyramid Underground Floor 2",
+      "Pirámide subterránea de Morroc, piso 2"
+    ]
+  },
+  "http://www.divine-pride.net/database/map/moc_prydn1/": {
+    "Subsolo da Pirâmide - 1º andar": [
+      "Morroc Pyramid Underground Floor 1 - Nightmare",
+      "Pirámide subterránea de Morroc, piso 1: Pesadilla"
+    ]
+  },
+  "http://www.divine-pride.net/database/map/moc_prydn2/": {
+    "Subsolo da Pirâmide - 2º andar": [
+      "Morroc Pyramid Underground Floor 2 - Nightmare",
+      "Pirámide subterránea de Morroc, piso 2: Pesadilla"
+    ]
+  },
+  "http://www.divine-pride.net/database/map/gef_d01_i/": {
+    "Torre de Geffen": [
+      "Vampire Illusion (Page 250)",
+      "Ilusión vampírica"
+    ]
   }
 }
