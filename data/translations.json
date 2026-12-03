@@ -309,7 +309,7 @@
     "sourceRevision": 51945,
     "title": "MVP",
     "description": "How to recognize MVP monsters, who receives the MVP reward, and how its bonus EXP and item drops work.",
-    "htmlFile": "en/81-c02437b4bcf452373159.html"
+    "htmlFile": "en/81-0cc93b6641a85d9efc38.html"
   },
   {
     "id": 81,
@@ -317,7 +317,7 @@
     "sourceRevision": 51945,
     "title": "MVP",
     "description": "Cómo reconocer a los monstruos MVP, quién recibe la recompensa y cómo se reparten los objetos y la EXP adicional.",
-    "htmlFile": "es/81-8532676fe6f003eeb5d1.html"
+    "htmlFile": "es/81-5fa067cf7cf564f3805b.html"
   },
   {
     "id": 82,
@@ -362,7 +362,7 @@
     "title": "Quests",
     "description": "Find quests and learn how to complete them to earn rewards.",
     "automatic": true,
-    "htmlFile": "en/87-4da71b652119ae9c420d.html"
+    "htmlFile": "en/87-528486c92ec446dd4b4b.html"
   },
   {
     "id": 87,
@@ -371,7 +371,7 @@
     "title": "Misiones",
     "description": "Encuentra misiones y consulta cómo completarlas para obtener recompensas.",
     "automatic": true,
-    "htmlFile": "es/87-6e49ad73106ff7b2255c.html"
+    "htmlFile": "es/87-15230c741575c9fde9b4.html"
   },
   {
     "id": 88,
@@ -398,7 +398,7 @@
     "title": "Instances",
     "description": "Instance entry, level requirements, rewards, and cooldowns.",
     "automatic": true,
-    "htmlFile": "en/89-764d29b1e8391e8f3c4a.html"
+    "htmlFile": "en/89-f51e8c23ba5d900dd036.html"
   },
   {
     "id": 89,
@@ -407,7 +407,7 @@
     "title": "Instancias",
     "description": "Acceso a instancias, niveles requeridos, recompensas y tiempos de recarga.",
     "automatic": true,
-    "htmlFile": "es/89-b04fdade97040b21c8ec.html"
+    "htmlFile": "es/89-6c7917137ca0e979f243.html"
   },
   {
     "id": 90,
@@ -20074,18 +20074,16 @@
     "locale": "en",
     "sourceRevision": 51430,
     "title": "Dragon Tail",
-    "description": "The missile is designed to be similar to the Dragon's Cave. Deals ranged physical damage to the target and surrounding enemies.",
-    "automatic": true,
-    "htmlFile": "en/6844-c0a3c8a4f5653bd49264.html"
+    "description": "Fires a missile shaped like a dragon’s tail. Deals ranged physical damage to the target and surrounding enemies.",
+    "htmlFile": "en/6844-103259aa5d9f19e77b25.html"
   },
   {
     "id": 6844,
     "locale": "es",
     "sourceRevision": 51430,
     "title": "Cola de Dragón",
-    "description": "Lanza un míssil con un dibujo similar a la Cauda de un Dragón. Inflige daño físico a distancia al objetivo y a los enemigos que lo rodean.",
-    "automatic": true,
-    "htmlFile": "es/6844-d27ac5a84a210a58e976.html"
+    "description": "Dispara un misil con forma de cola de dragón. Inflige daño físico a distancia al objetivo y a los enemigos que lo rodean.",
+    "htmlFile": "es/6844-b1d7781436fbdb09681d.html"
   },
   {
     "id": 6845,
@@ -20220,18 +20218,16 @@
     "locale": "en",
     "sourceRevision": 34298,
     "title": "RODEX",
-    "description": "RODEX or Ragnarök Online Delivery Express, it is the Postal Service of Ragnarök Online.",
-    "automatic": true,
-    "htmlFile": "en/6970-377a0c8936c271217b1f.html"
+    "description": "Use the in-game RODEX mailbox to send zeny, items, or messages to other characters.",
+    "htmlFile": "en/6970-917743752f615532c4e8.html"
   },
   {
     "id": 6970,
     "locale": "es",
     "sourceRevision": 34298,
     "title": "RODEX",
-    "description": "RODEX o El servicio de entrega en línea Ragnarök Express, es el servicio de correo de Ragnarök Online.",
-    "automatic": true,
-    "htmlFile": "es/6970-0d3255cfabc994588907.html"
+    "description": "Usa el buzón RODEX del juego para enviar zeny, objetos o mensajes a otros personajes.",
+    "htmlFile": "es/6970-4b10b2df0186b3fe4ad2.html"
   },
   {
     "id": 6987,
@@ -21861,8 +21857,7 @@
     "sourceRevision": 40811,
     "title": "Werner Laboratory",
     "description": "Discover how Werner continued Wolfchev’s experiments to replicate test subjects and create homunculi.",
-    "automatic": true,
-    "htmlFile": "en/8372-5f3ef1bd4011d7122e1c.html"
+    "htmlFile": "en/8372-4c1e78f0ee60e4b56fa9.html"
   },
   {
     "id": 8372,
@@ -21870,8 +21865,7 @@
     "sourceRevision": 40811,
     "title": "Laboratorio Werner",
     "description": "Descubre cómo Werner continuó los experimentos de Wolfchev para replicar sujetos de prueba y crear homúnculos.",
-    "automatic": true,
-    "htmlFile": "es/8372-2c6026d0b8358de24d6e.html"
+    "htmlFile": "es/8372-af17d8f969fcaee9c568.html"
   },
   {
     "id": 8380,
@@ -21939,7 +21933,7 @@
     "title": "Clana Nemieri",
     "description": "Clana Nemieri es una tienda de armas secreta en el Einbech.",
     "automatic": true,
-    "htmlFile": "es/8386-34542364e8df224d553c.html"
+    "htmlFile": "es/8386-365a38025e4d9a1270ef.html"
   },
   {
     "id": 8388,
@@ -24712,7 +24706,7 @@
     "title": "Battle Pass",
     "description": "Open the News tab in RODEX to claim the invitation and begin the Battle Pass missions.",
     "automatic": true,
-    "htmlFile": "en/10005-2692a3a968f4ee763b1b.html"
+    "htmlFile": "en/10005-a6eb96ac0b0020acfafa.html"
   },
   {
     "id": 10005,
@@ -24721,7 +24715,7 @@
     "title": "Pase de batalla",
     "description": "Abre la pestaña de noticias de RODEX para recibir la invitación y empezar las misiones del Pase de Batalla.",
     "automatic": true,
-    "htmlFile": "es/10005-907f8956d6171d2d19d0.html"
+    "htmlFile": "es/10005-8873d72bd001ccd19ccf.html"
   },
   {
     "id": 10008,
@@ -24850,7 +24844,7 @@
     "title": "Varmunt’s Mansion",
     "description": "Savi Varmunt was born in a small rural village in the Republic of Schwartzwald, in 667 AD (After the War).",
     "automatic": true,
-    "htmlFile": "en/10053-8b271e8011d5887954d5.html"
+    "htmlFile": "en/10053-863ed450d39d0ac29124.html"
   },
   {
     "id": 10053,
@@ -24859,7 +24853,7 @@
     "title": "Mansión de Varmunt",
     "description": "El Sábio Varmunt nació en un pequeño pueblo rural en la República de Schwartzwald, en 667 d.C. (Después de la Guerra).",
     "automatic": true,
-    "htmlFile": "es/10053-c8728762d8286d4a8416.html"
+    "htmlFile": "es/10053-82857212e4ce7bac60e2.html"
   },
   {
     "id": 10054,
@@ -24886,7 +24880,7 @@
     "title": "League of Explorers",
     "description": "A group of different dimensions are looking for experienced adventurers.",
     "automatic": true,
-    "htmlFile": "en/10055-ffad46ba2da9bcca962c.html"
+    "htmlFile": "en/10055-63b488820f1ccff754a8.html"
   },
   {
     "id": 10055,
@@ -24895,7 +24889,7 @@
     "title": "Liga de los Exploradores",
     "description": "Un grupo de seres de otra dimensión están buscando aventureros experimentados.",
     "automatic": true,
-    "htmlFile": "es/10055-e051a4e73f94e9f26a9e.html"
+    "htmlFile": "es/10055-f23412d2de4787c96b48.html"
   },
   {
     "id": 10095,
@@ -25005,19 +24999,17 @@
     "id": 10103,
     "locale": "en",
     "sourceRevision": 51673,
-    "title": "Hidden Flower Garden",
+    "title": "Secret Garden",
     "description": "Help Sigma persuade Kappa and Lambda to spare their creator’s legacy in Varmunt’s mansion.",
-    "automatic": true,
-    "htmlFile": "en/10103-c4f44ede6d253f244311.html"
+    "htmlFile": "en/10103-5fdf0ea51c60dadb67c8.html"
   },
   {
     "id": 10103,
     "locale": "es",
     "sourceRevision": 51673,
-    "title": "Jardín Secreto",
+    "title": "Jardín Oculto",
     "description": "Ayuda a Sigma a convencer a Kappa y Lambda de que preserven el legado de su creador en la mansión de Varmunt.",
-    "automatic": true,
-    "htmlFile": "es/10103-a12d7472db132a8dd3b6.html"
+    "htmlFile": "es/10103-87a2a6b6066fc6d31d42.html"
   },
   {
     "id": 10104,
@@ -25091,7 +25083,7 @@
     "sourceRevision": 44307,
     "title": "Restricted Area",
     "description": "Investigate the restricted area of Varmunt’s mansion and the magic your character absorbed while traveling with the sage.",
-    "htmlFile": "en/10109-568394f9fc730bf40eff.html"
+    "htmlFile": "en/10109-55f4adc7f32fd64f64dc.html"
   },
   {
     "id": 10109,
@@ -25099,7 +25091,7 @@
     "sourceRevision": 44307,
     "title": "Zona restringida",
     "description": "Investiga la zona restringida de la mansión de Varmunt y la magia que absorbió tu personaje durante sus viajes con el sabio.",
-    "htmlFile": "es/10109-1eb84604aa83a52a1741.html"
+    "htmlFile": "es/10109-781d603a9c822a3dbbe1.html"
   },
   {
     "id": 10110,
@@ -25561,8 +25553,7 @@
     "sourceRevision": 47848,
     "title": "Inquisitor",
     "description": "The Inquisitor job follows Sura. Its skill tree includes Will of Faith and First Brand.",
-    "automatic": true,
-    "htmlFile": "en/10357-9cfca2e6ad516f284eeb.html"
+    "htmlFile": "en/10357-2bba0a24f4796da1d30f.html"
   },
   {
     "id": 10357,
@@ -25570,8 +25561,7 @@
     "sourceRevision": 47848,
     "title": "Inquisidor",
     "description": "Puedes pasar de Sura a Inquisidor. Entre sus habilidades están Voluntad de Fe y Estigma.",
-    "automatic": true,
-    "htmlFile": "es/10357-fbddbdec0988d4b6b7d3.html"
+    "htmlFile": "es/10357-1ca56572237f1162aa33.html"
   },
   {
     "id": 10358,
@@ -31160,7 +31150,7 @@
     "title": "Battle Pass 2",
     "description": "Claim the invitation from the News tab in RODEX to begin the second Battle Pass season.",
     "automatic": true,
-    "htmlFile": "en/12007-be904113f4820b98bef4.html"
+    "htmlFile": "en/12007-c8b3e0cdbc8ef2982486.html"
   },
   {
     "id": 12007,
@@ -31169,6 +31159,6 @@
     "title": "Pase de batalla 2",
     "description": "Recoge la invitación en la pestaña de noticias de RODEX para empezar la segunda temporada del Pase de Batalla.",
     "automatic": true,
-    "htmlFile": "es/12007-c9915c5d92e0db5644df.html"
+    "htmlFile": "es/12007-110340f4e79a505d0989.html"
   }
 ]

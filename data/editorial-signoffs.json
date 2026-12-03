@@ -9,11 +9,11 @@
   },
   "81:en": {
     "revision": 51945,
-    "sha256": "09c30369c2335601e1955300022013285b7782ec6be740f0c5611378fd569419"
+    "sha256": "60bd8d726cf4bbc1a9f6bc7721aa79504d99d712f0c0419f31ed009533b821a1"
   },
   "81:es": {
     "revision": 51945,
-    "sha256": "56e046723fa039e0e6f5c44f856fdb469ba1e8ed525e0213031f27479705cd49"
+    "sha256": "438db7e13d7a327c68dda62cc78ae54333a5343b505821c7546eb492cc24908e"
   },
   "95:en": {
     "revision": 38646,
@@ -12225,11 +12225,11 @@
   },
   "10109:en": {
     "revision": 44307,
-    "sha256": "5a77c729f986e317d4e6f5786c51463be0085e61bed4d6e48fa96b6ce8e0652b"
+    "sha256": "7f6bd94a9714a940524cd95342ff8c4b77fce0e2f426cff2f7fc8d79fc8e2fb4"
   },
   "10109:es": {
     "revision": 44307,
-    "sha256": "2afbd4684584829505b53a35f6d95ea91168284453f86846ac3bab893a9efd8f"
+    "sha256": "cc0664cb38b99ef3c76c1bef99a2526eef2356c18baa9fd8c85ec08ff793454f"
   },
   "10377:en": {
     "revision": 49173,
@@ -12974,5 +12974,45 @@
   "11845:es": {
     "revision": 50915,
     "sha256": "afd397ecd7ff0331873a02c5bed22f7bdf348f3a93eb47ba42a4373934cc18bf"
+  },
+  "6844:en": {
+    "revision": 51430,
+    "sha256": "1f52743072bcce3edf9a907eaf6644c71e48851ebe061312daa997668c13b1ad"
+  },
+  "6844:es": {
+    "revision": 51430,
+    "sha256": "c7b4a91c0489adb7b99343fabf5e1358725ea0e659c440c0aa6f4cbfbdda2f8e"
+  },
+  "6970:en": {
+    "revision": 34298,
+    "sha256": "374b09d2b9a06f25ba733655a0dc81525320e1f4593f3156032ed1e1b7e5cb3d"
+  },
+  "6970:es": {
+    "revision": 34298,
+    "sha256": "cae8d02145f76fd1aedce9a5d68e9afd73f350ee04811c8b961265ba06931f88"
+  },
+  "8372:en": {
+    "revision": 40811,
+    "sha256": "bc5a42d2b848671c0122c3c09f007972d164cdcf6383966ba233dcde5b2dcd9b"
+  },
+  "8372:es": {
+    "revision": 40811,
+    "sha256": "c18cb442a06ef5b05a80b27f1f0448126f5993061714fbc25a4f5b484df2cc17"
+  },
+  "10103:en": {
+    "revision": 51673,
+    "sha256": "ed745b11337d0b663889fe1c32a1e5c24785e6f808f903ba46767049854b1307"
+  },
+  "10103:es": {
+    "revision": 51673,
+    "sha256": "6534bea043516e32f513cfb7502f29cab62505635309619551a9e8f037248e6e"
+  },
+  "10357:en": {
+    "revision": 47848,
+    "sha256": "632416d02e2a9b0be1bf17626b87daa9a7931602db8f1400117bdd7c9967d659"
+  },
+  "10357:es": {
+    "revision": 47848,
+    "sha256": "3c172643731a525678483c236f4c6c07ddeeeabf136b8a958d1c790f0d383b06"
   }
 }

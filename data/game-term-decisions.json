@@ -90,6 +90,20 @@
       "status": "verified",
       "version": "client",
       "location": "LATAM stateicon/efstids.lub and stateiconinfo_{enus,eses,ptbr}.lub. The first visible description line names the status icon. Hashes are recorded under navigation."
+    },
+    "gravity-308": {
+      "status": "verified",
+      "url": "https://ro.gnjoyamericas.com/{lang}/news/notice/308"
+    },
+    "client-quest-12499": {
+      "status": "verified",
+      "version": "navigation",
+      "location": "LATAM OngoingQuestInfoList_True, Title by language, quest 12499."
+    },
+    "client-quest-12500": {
+      "status": "verified",
+      "version": "navigation",
+      "location": "LATAM OngoingQuestInfoList_True, Title by language, quest 12500."
     }
   },
   "maps": {
@@ -1954,6 +1968,294 @@
       "ptAliases": [
         "Armadura de Bayani"
       ]
+    },
+    "monster:20622": {
+      "code": "MD_ASSISTANT",
+      "sourcePage": 10103,
+      "names": {
+        "pt": [
+          "Assistente",
+          "client-dialogue"
+        ],
+        "en": [
+          "Bot Assistant",
+          "client-dialogue"
+        ],
+        "es": [
+          "Asistente bot",
+          "client-dialogue"
+        ]
+      },
+      "dialogueKey": "k5AB",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv"
+    },
+    "monster:20623": {
+      "code": "MD_ASSISTANT_H",
+      "sourcePage": 10103,
+      "names": {
+        "pt": [
+          "Assistente Superior",
+          "client-dialogue"
+        ],
+        "en": [
+          "Bot Assistant",
+          "client-dialogue"
+        ],
+        "es": [
+          "Asistente Superior",
+          "client-dialogue"
+        ]
+      },
+      "dialogueKey": "lJAB",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv",
+      "ptAliases": [
+        "Assistente"
+      ]
+    },
+    "monster:20624": {
+      "code": "MD_DRY_RAFFLESIA",
+      "sourcePage": 10103,
+      "names": {
+        "pt": [
+          "Raflésia Seca",
+          "client-dialogue"
+        ],
+        "en": [
+          "Dry Rafflesia",
+          "client-dialogue"
+        ],
+        "es": [
+          "Rafflesia seca",
+          "client-dialogue"
+        ]
+      },
+      "dialogueKey": "l5AB",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv"
+    },
+    "monster:20625": {
+      "code": "MD_DRY_RAFFLESIA_H",
+      "sourcePage": 10103,
+      "names": {
+        "pt": [
+          "Raflésia Superior",
+          "client-dialogue"
+        ],
+        "en": [
+          "Dry Rafflesia",
+          "client-dialogue"
+        ],
+        "es": [
+          "Rafflesia Seca Superior",
+          "client-dialogue"
+        ]
+      },
+      "dialogueKey": "mJAB",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv"
+    },
+    "monster:20626": {
+      "code": "MD_ALNOLDI_EX",
+      "sourcePage": 10103,
+      "names": {
+        "pt": [
+          "Alnoldi Comum",
+          "client-dialogue"
+        ],
+        "en": [
+          "Alnoldi",
+          "client-dialogue"
+        ],
+        "es": [
+          "Alnoldi",
+          "client-dialogue"
+        ]
+      },
+      "dialogueKey": "j5AB",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv"
+    },
+    "monster:20627": {
+      "code": "MD_ALNOLDI_EX_H",
+      "sourcePage": 10103,
+      "names": {
+        "pt": [
+          "Alnoldi Superior",
+          "client-dialogue"
+        ],
+        "en": [
+          "Alnoldi",
+          "client-dialogue"
+        ],
+        "es": [
+          "Alnoldi Superior",
+          "client-dialogue"
+        ]
+      },
+      "dialogueKey": "kJAB",
+      "dialogueFile": "data/i18n/sc/268db71f4b5777632f6216fe3f54ec713eeb6705d55d0166869c3507019e5ea3.csv"
+    },
+    "monster:3622": {
+      "code": "EP16_2_MM_S_GUARDS",
+      "sourcePage": 8372,
+      "names": {
+        "pt": [
+          "Caça-Coração Guarda",
+          "client-dialogue"
+        ],
+        "en": [
+          "Special Guard",
+          "client-dialogue"
+        ],
+        "es": [
+          "Guardia Cazacorazones",
+          "client-dialogue"
+        ]
+      },
+      "dialogueKey": "sUiqBw",
+      "dialogueFile": "data/i18n/sc/b6ab14955ad510496651bc7de88b3fb51f6b0d86b70da622874d9c2987dff330.csv",
+      "ptAliases": [
+        "Caça-Corações"
+      ]
+    },
+    "monster:3621": {
+      "code": "EP16_2_MM_CUTIE",
+      "sourcePage": 8372,
+      "names": {
+        "pt": [
+          "Fofinho",
+          "client-dialogue"
+        ],
+        "en": [
+          "Cutie",
+          "client-dialogue"
+        ],
+        "es": [
+          "Bonitito",
+          "client-dialogue"
+        ]
+      },
+      "dialogueKey": "uEiqBw",
+      "dialogueFile": "data/i18n/sc/b6ab14955ad510496651bc7de88b3fb51f6b0d86b70da622874d9c2987dff330.csv"
+    },
+    "monster:20620": {
+      "code": "MD_REDPEPPER",
+      "sourcePage": 10103,
+      "names": {
+        "pt": [
+          "Pimentinha Kappa",
+          "browiki"
+        ],
+        "en": [
+          "Red Pepper-Kappa",
+          "client-quest-12499"
+        ],
+        "es": [
+          "Pimiento rojo-Kappa",
+          "client-quest-12499"
+        ]
+      },
+      "regionalAliases": {
+        "pt": [
+          [
+            "Pimentinha",
+            "client-dialogue"
+          ]
+        ],
+        "en": [
+          [
+            "Red Pepper",
+            "client-dialogue"
+          ]
+        ],
+        "es": [
+          [
+            "Pimiento rojo",
+            "client-dialogue"
+          ]
+        ]
+      },
+      "ptAliases": [
+        "Kappa"
+      ],
+      "journal": {
+        "quest": 12499,
+        "field": "Title"
+      }
+    },
+    "monster:20621": {
+      "code": "MD_REDPEPPER_H",
+      "sourcePage": 10103,
+      "names": {
+        "pt": [
+          "Pimentão Lambda",
+          "browiki"
+        ],
+        "en": [
+          "Red Pepper-Lambda",
+          "client-quest-12500"
+        ],
+        "es": [
+          "Pimiento rojo-Lambda",
+          "client-quest-12500"
+        ]
+      },
+      "regionalAliases": {
+        "pt": [
+          [
+            "Pimentão",
+            "client-dialogue"
+          ]
+        ],
+        "en": [
+          [
+            "Senior Red Pepper",
+            "client-dialogue"
+          ]
+        ],
+        "es": [
+          [
+            "Gran Pimiento Rojo",
+            "client-dialogue"
+          ]
+        ]
+      },
+      "ptAliases": [
+        "Lambda"
+      ],
+      "journal": {
+        "quest": 12500,
+        "field": "Title"
+      }
+    },
+    "instance:jardim_secreto": {
+      "names": {
+        "pt": [
+          "Jardim Secreto",
+          "browiki"
+        ],
+        "en": [
+          "Secret Garden",
+          "client-dialogue"
+        ],
+        "es": [
+          "Jardín Oculto",
+          "gravity-308"
+        ]
+      },
+      "dialogueKey": "6LziBw",
+      "dialogueFile": "data/i18n/sc/970f19275025b965261e8f910b23c9ffa5f18e3039deeb809a072c9b4653cfe0.csv",
+      "regionalAliases": {
+        "en": [
+          [
+            "Hidden Flower Garden",
+            "editorial"
+          ]
+        ],
+        "es": [
+          [
+            "Jardín Secreto",
+            "editorial"
+          ]
+        ]
+      }
     }
   },
   "linkedForms": {

@@ -127,6 +127,19 @@ CASES = (
      r"five potions of the same type and 200,000 zeny", r"cinco pociones del mismo tipo y 200.000 zenys"),
     (11845, 50915, "li", r"1 Moeda Gastronômica de Prata é consumida",
      r"Each tasting consumed 1 Silver Gourmet Coin", r"Cada degustación consumía 1 Moneda Gastronómica de Plata"),
+    (6970, 34298, "block", r"Não há um limite diário para enviar cartas",
+     r"daily limit of 300 outgoing messages", r"límite diario de 300 envíos"),
+    (6970, 34298, "li", r"até 5 itens por carta, eles não podem ultrapassar 4\.000 de peso",
+     r"five different items with a combined weight of 4,000 or less",
+     r"cinco tipos de objetos con un peso combinado de 4\.000 o menos"),
+    (6844, 51430, "td", r"^1 Míssil Cauda de Dragão$",
+     r"^1 Dragon Tail Missile$", r"^1 Misil Cola de Dragón$"),
+    (10103, 51673, "li", r"não acontecer no seu campo de visão, você não receberá a premiação",
+     r"dies outside your field of vision, you get no reward",
+     r"muere fuera de tu campo de visión, no recibes la recompensa"),
+    (8372, 40811, "li", r"a primeira opção é sempre de cor vermelha e a segunda é azul",
+     r"The first option is always red\. The second is blue",
+     r"La primera opción siempre es roja\. La segunda es azul"),
 )
 
 

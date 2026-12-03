@@ -5334,5 +5334,31 @@
     "user-content-Venda_limitada_na_Loja_de_JCoin": [
       "venta-limitada-en-la-tienda-de-jcoin"
     ]
+  },
+  "6970:en": {
+    "user-content-Enviando": [
+      "by-sending"
+    ],
+    "user-content-Recebendo": [
+      "receiving"
+    ]
+  },
+  "6970:es": {
+    "user-content-Enviando": [
+      "enviando"
+    ],
+    "user-content-Recebendo": [
+      "recibiendo"
+    ]
+  },
+  "10103:en": {
+    "wiki-start": [
+      "hidden-flower-garden"
+    ]
+  },
+  "10103:es": {
+    "wiki-start": [
+      "jardin-secreto"
+    ]
   }
 }

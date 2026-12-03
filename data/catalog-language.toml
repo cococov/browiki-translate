@@ -1446,6 +1446,11 @@ revision = 41020
 source = "Mudança de Classe: Insurgentes"
 description = ["Take the job change quest for Rebellion once you reach base level 99 and job level 70.", "Puedes empezar la misión de cambio a Rebelde al alcanzar nivel base 99 y nivel de clase 70."]
 
+["6970"]
+revision = 34298
+source = "RODEX"
+description = ["Use the in-game RODEX mailbox to send zeny, items, or messages to other characters.", "Usa el buzón RODEX del juego para enviar zeny, objetos o mensajes a otros personajes."]
+
 ["6987"]
 revision = 51770
 source = "Bônus Aleatórios"

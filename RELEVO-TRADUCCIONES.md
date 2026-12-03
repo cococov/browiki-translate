@@ -8,9 +8,9 @@ Retoma en `/Users/cococov/code/browiki-translate`, rama `fix/revision-trilingue-
 |---|---:|
 | Revisiones portuguesas cotejadas | 1.912 |
 | Ediciones ES/EN cotejadas con el original | 3.824 |
-| Lectura completa y firma válida para el contenido guardado | 3.244 |
-| Lectura pendiente | 580 |
-| Artículos pendientes | 290, en ambos idiomas |
+| Lectura completa y firma válida para el contenido guardado | 3.254 |
+| Lectura pendiente | 570 |
+| Artículos pendientes | 285, en ambos idiomas |
 
 El commit de relevo original, `deb215d7`, tenía 2.816 firmas. El registro durable de cobertura está en `data/editorial-review.tsv` y los hashes de cada lectura en `data/editorial-signoffs.json`. La cola vigente está en `.cache/editorial-audit/relevo/pendientes.tsv`, con ID, títulos, revisión e idioma. `.cache/editorial-audit/relevo/inventario.py` genera una vista ordenada por número de palabras en portugués.
 
@@ -18,17 +18,17 @@ El commit de relevo original, `deb215d7`, tenía 2.816 firmas. El registro durab
 
 Se verificaron en cada idioma los botones `/navi mosk_in 131/92`, del zar en la misión 2202 (bROWiki 43891, Navi_Npc 17898), y `/navi rachel 106/134`, del encargado de mecas en la ficha 132 (bROWiki 47468, Navi_Npc 21585). El script local `.cache/editorial-audit/relevo/check-navi.py` comprueba las páginas compiladas, incluida la ausencia de las coordenadas anteriores.
 
-La captura `.cache/editorial-audit/clean110b` corresponde a las 3.244 ediciones firmadas. Su registro `captured110.log` verifica 8.973 IDs de objetos con cero discrepancias. Para compilar y comprobar rutas, secciones, coordenadas y mecánicas:
+La captura `.cache/editorial-audit/clean111b` corresponde a las 3.254 ediciones firmadas. Su registro `captured111.log` verifica 8.973 IDs de objetos con cero discrepancias. Para compilar y comprobar rutas, secciones, coordenadas y mecánicas:
 
 ```sh
 audit=.cache/editorial-audit
 py=/tmp/browiki-mt/bin/python
 node scripts/article-paths.mjs update "$audit/relevo/rutas-publicadas.json"
-node scripts/article-paths.mjs snapshot "$audit/routes110.json"
+node scripts/article-paths.mjs snapshot "$audit/routes111.json"
 pnpm build
-"$py" -B scripts/section-aliases.py update .next/server/app "$audit/routes110.json" "$audit/previous-sections.json"
+"$py" -B scripts/section-aliases.py update .next/server/app "$audit/routes111.json" "$audit/previous-sections.json"
 pnpm build
-"$py" -B scripts/section-aliases.py check .next/server/app "$audit/routes110.json" "$audit/previous-sections.json"
+"$py" -B scripts/section-aliases.py check .next/server/app "$audit/routes111.json" "$audit/previous-sections.json"
 node scripts/article-paths.mjs check "$audit/relevo/rutas-publicadas.json"
 "$py" -B scripts/check-rendered-mechanics.py .cache/browiki-source
 "$py" -B "$audit/relevo/check-navi.py"
@@ -54,7 +54,8 @@ pnpm lint
 - Se firmaron Rapsodia del Minero (10549), Puerto Malaya (147), la prueba de Archimago (10281), Diva (10359) y Recuerdos de Sarah (6359). Se comprobó la ubicación del comerciante de munición, los nombres del equipo Bayani y las condiciones para reiniciar la prueba de Archimago. El horario exacto de Recuerdos de Sarah queda pendiente por la discrepancia entre la noticia regional y la revisión de bROWiki.
 - Se firmaron Coliseo de monstruos (93), Comisaría (6532), Gran Cruz (6795), El secreto de Torre de Thanatos (10217) y la prueba de Biólogo (10379). Se corrigieron el coste de HP de Gran Cruz, el enlace al Arquero Raydric, los cinco botones de la Torre de Thanatos y los pasos de la mandrágora.
 - Se firmaron Martillo de Dios (6838), Cripta (9140), Elementalista (10353), Maestro (10358) y Festival Gastronómico de Prontera (11845). Se comprobó el consumo de monedas de la habilidad, el precio de la tienda de la Cripta y el uso de la Moneda Gourmet de Plata para degustaciones y compras.
-- El siguiente lote comprende 10103, 6970, 10357, 6844 y 8372. Las vistas paralelas están en `.cache/editorial-audit/relevo/cortos110` y el texto del buzón y de las misiones en `.cache/editorial-audit/relevo/rodex111.json` y `.cache/editorial-audit/relevo/diario111.json`.
+- Se firmaron Jardín Oculto (10103), RODEX (6970), Inquisidor (10357), Cola de Dragón (6844) y Laboratorio Werner (8372). Se comprobaron los nombres de los especímenes, el orden rojo y azul, el límite del buzón y el consumo de un misil. La URL anterior `hidden-flower-garden` redirige en los tres idiomas.
+- El siguiente lote comprende 7703, 8764, 6808, 10534 y 10354. Las vistas paralelas están en `.cache/editorial-audit/relevo/cortos111`. El texto del cliente se extrajo en `.cache/editorial-audit/relevo/diario112.json` y `.cache/editorial-audit/relevo/login112.json`.
 - Sigue usando los nombres de navegación para localizar al personaje y los del diario al citar el texto del juego. Si difieren el cliente, la revisión portuguesa o los idiomas, registra el conflicto en `data/editorial-uncertainties.json`. Las correcciones persistentes se aplican durante la regeneración.
 
 ## Rutina para un modelo de menor coste

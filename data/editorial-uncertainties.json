@@ -2270,6 +2270,21 @@
     }
   },
   {
+    "page": 6970,
+    "revision": 34298,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "mail:cap": "The client message MSI_DAILYSENDRODEXCNT_LIMIT shows /300 in all locales. The Portuguese source says no daily or level restriction. The guide reports the visible counter and makes no level eligibility claim.",
+      "mail:fees-expiry": "The Portuguese revision gives the 2% zeny fee, 2,500 zeny per distinct item, 30-day deletion, and the 15-day return times. The client verifies button names, daily count and the /4000 weight limit. Server fee and expiry values are retained from the Portuguese revision."
+    },
+    "provisionalTerms": [
+      "mail:fees-expiry"
+    ]
+  },
+  {
     "page": 6987,
     "revision": 51770,
     "locales": [
@@ -2568,6 +2583,23 @@
       "monster:3626–3628": "The regional name index identifies Upgraded Heart Hunter / Cazacorazones Gigante, Heart Hunter Guard / Guardia Cazacorazones and Heart Hunter Ebel / Cazacorazones Ebel. Instance dialogue uses Ebel for her speaker name, and quest 1067 uses Evil / Malicia. The kill targets and boss use the in-game monster names.",
       "npc:23965,24489": "Navi_Npc places Julian at ein_fild04 (281, 337) and Court Magician Nillem at pub_cat (86, 105)."
     }
+  },
+  {
+    "page": 8372,
+    "revision": 40811,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "boss:3826": "Client central room records identify subject YSF01 as Seyren in both English and Spanish. The exact monster label is unavailable in Navi_Mob. The page uses YSF01 Seyren as the identifier and preserves the Portuguese witness Cobaia YSF01.",
+      "instance:daily": "Gravity notice 196 confirms level 100, the Military Base prerequisite and a daily cooldown. The pinned source also requires an active daily from Rookie / Lukie. The guide preserves the daily step while its server-side enforcement remains unverified.",
+      "device:colors": "Client dialog keys 2EeqBw through 4keqBw identify the specimen names, 5keqBw and 50eqBw give the red/blue choice order, and 7keqBw through +UeqBw show the displayed specimen colors. The choices listed by bROWiki are the opposing colors. The script splits Girl’s Dream by word, making Girl / chica the red-answer counterpart to Dream / Sueño."
+    },
+    "provisionalTerms": [
+      "boss:3826",
+      "instance:daily"
+    ]
   },
   {
     "page": 8383,
@@ -3386,6 +3418,26 @@
       "npc:24505": "LATAM quest journal 17352 and Navi_Npc locate the object that yields the legs at ba_2whs02 (239, 124). The prior guide repeated the upper-floor ventilation duct cell, (222, 257), on the lower floor.",
       "monster:20637": "The Portuguese revision links Almoxarife, which the client calls Beta Itemkeeper / Almacenista. The journal uses Broken Beta / Guardia Beta Roto / Guarda Quebrada. Keep the source target ID. The regional quest target table at https://ragnaplace.com/en/laro-en/quest/17361/organize-the-underground-storage also associates the objective with 20637."
     }
+  },
+  {
+    "page": 10103,
+    "revision": 51673,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "instance:title": "The Episode 17.2 access dialogue 6LziBw identifies Secret Garden / Jardín Oculto / Jardim Secreto and release notice 308 confirms Jardín Oculto. The distinct episode dialogue VSCyDA uses Jardín Secreto for a later quest.",
+      "npc:ba_maison:120:321": "The source names an automaton at this coordinate. The garden entrance conversation identifies the Garden Access Officer / Encargado de acceso al Jardín / Gerente do Jardim, but Navi_Npc does not identify the actor at this exact coordinate.",
+      "boss:20620-20621": "QuestInfo 12499–12500 give the full boss names. The client name rows qJAB and qZAB also display Red Pepper / Pimiento rojo / Pimentinha and Senior Red Pepper / Gran Pimiento Rojo / Pimentão, respectively.",
+      "skill:771": "Relieve / Aliviar is the existing localized name for the monster-only skill. No LATAM player tooltip was found.",
+      "skill:773": "Tracking Laser / Láser rastreador is the existing localized name for this monster-only skill. No LATAM player tooltip was found."
+    },
+    "provisionalTerms": [
+      "npc:ba_maison:120:321",
+      "skill:771",
+      "skill:773"
+    ]
   },
   {
     "page": 10105,
