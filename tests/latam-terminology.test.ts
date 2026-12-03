@@ -65,7 +65,7 @@ test("localized wiki blocks start with capitals and keep inline skill links inta
     assert.match(article, new RegExp(`<th colspan="6">${difficulty}\\s*</th>`, "u"));
     assert.ok(article.includes(` ${locale === "en" ? "the" : "el"} ${label.toLowerCase()} ${skillLink}`));
   }
-  assert.ok(body(2147, "es").includes('de la misión. Su objetivo'));
+  assert.ok(body(2147, "es").includes('son mortales. Si caes en uno, morirás.'));
   assert.ok(body(2147, "es").includes('>ayo_fild02</span>'));
   assert.match(body(87, "es"), /<th[^>]*>Recompensa/u);
 });
