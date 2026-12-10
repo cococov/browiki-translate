@@ -6,7 +6,7 @@ export async function POST(request: Request) {
   if (request.headers.get("Origin") !== wikiOrigin.origin) return umamiResponse(403);
   if (request.headers.get("Content-Type")?.split(";")[0].trim() !== "application/json") return umamiResponse(415);
 
-  const payload = wikiVisit(await readEvent(request), wikiOrigin, config.websiteId);
+  const payload = wikiVisit(await readEvent(request), wikiOrigin, config);
   if (!payload) return umamiResponse(400);
 
   try {
