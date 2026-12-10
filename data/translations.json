@@ -31086,84 +31086,76 @@
     "htmlFile": "es/10529-618de1fabd05f23da1d0.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:09:56.000Z",
+    "localModifiedAt": "2026-12-10T14:14:22.358Z",
     "id": 10530,
     "locale": "en",
     "sourceRevision": 51562,
     "title": "Acidified Zone (Water)",
-    "description": "It puts a bottle of acid on the opponent, and reaches it 7 times. Deals ranged physical damage of the element Water. The damage is greater. Research Report is activated.",
-    "automatic": true,
-    "htmlFile": "en/10530-d04ed255d57d66927a54.html"
+    "description": "Throw acid to hit the target and nearby enemies 7 times. Deals ranged physical damage with the element Water. Damage increases while Research Report is active.",
+    "htmlFile": "en/10530-b581f320e7fca492c642.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:09:56.000Z",
+    "localModifiedAt": "2026-12-10T14:14:22.358Z",
     "id": 10530,
     "locale": "es",
     "sourceRevision": 51562,
     "title": "Zona Acidificada (Agua)",
-    "description": "Enrole una botella de ácido en el oponente, alcanzando 7 veces. Inflige daño físico a distancia de elemento Agua. El daño es mayor si Eureka Está activado .",
-    "automatic": true,
-    "htmlFile": "es/10530-f96357e9290fa1a5a47a.html"
+    "description": "Lanza ácido para golpear 7 veces al objetivo y a los enemigos cercanos. Inflige daño físico a distancia de elemento Agua. El daño aumenta mientras Eureka está activa.",
+    "htmlFile": "es/10530-894a26bbe4d3a8791910.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:09:56.000Z",
+    "localModifiedAt": "2026-12-10T14:14:22.358Z",
     "id": 10531,
     "locale": "en",
     "sourceRevision": 51576,
     "title": "Acidified Zone (Earth)",
-    "description": "It puts a bottle of acid on the opponent, and reaches it 7 times. Deals ranged physical damage of the element Earth. The damage is greater. Research Report is activated.",
-    "automatic": true,
-    "htmlFile": "en/10531-5357d677b2e760e2f565.html"
+    "description": "Throw acid to hit the target and nearby enemies 7 times. Deals ranged physical damage with the element Earth. Damage increases while Research Report is active.",
+    "htmlFile": "en/10531-a038655c96aae0a85ef4.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:09:56.000Z",
+    "localModifiedAt": "2026-12-10T14:14:22.358Z",
     "id": 10531,
     "locale": "es",
     "sourceRevision": 51576,
     "title": "Zona Acidificada (Tierra)",
-    "description": "Enrole una botella de ácido en el oponente, alcanzando 7 veces. Inflige daño físico a distancia de elemento Tierra. El daño es mayor si Eureka Está activado .",
-    "automatic": true,
-    "htmlFile": "es/10531-5c79632ebf2d93e7d5da.html"
+    "description": "Lanza ácido para golpear 7 veces al objetivo y a los enemigos cercanos. Inflige daño físico a distancia de elemento Tierra. El daño aumenta mientras Eureka está activa.",
+    "htmlFile": "es/10531-2bd4adda1d809069cd79.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:09:56.000Z",
+    "localModifiedAt": "2026-12-10T14:14:22.358Z",
     "id": 10532,
     "locale": "en",
     "sourceRevision": 51563,
     "title": "Acidified Zone (Wind)",
-    "description": "It puts a bottle of acid on the opponent, and reaches it 7 times. Deals ranged physical damage of the element Wind. The damage is greater. Research Report is activated.",
-    "automatic": true,
-    "htmlFile": "en/10532-036a9d224b8f5842cd74.html"
+    "description": "Throw acid to hit the target and nearby enemies 7 times. Deals ranged physical damage with the element Wind. Damage increases while Research Report is active.",
+    "htmlFile": "en/10532-e6ce95179fd21d2eeeae.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:09:56.000Z",
+    "localModifiedAt": "2026-12-10T14:14:22.358Z",
     "id": 10532,
     "locale": "es",
     "sourceRevision": 51563,
     "title": "Zona Acidificada (Viento)",
-    "description": "Enrole una botella de ácido en el oponente, alcanzando 7 veces. Inflige daño físico a distancia de elemento Viento. El daño es mayor si Eureka Está activado .",
-    "automatic": true,
-    "htmlFile": "es/10532-300e322f9309ad54c765.html"
+    "description": "Lanza ácido para golpear 7 veces al objetivo y a los enemigos cercanos. Inflige daño físico a distancia de elemento Viento. El daño aumenta mientras Eureka está activa.",
+    "htmlFile": "es/10532-0040e6e29924041e5472.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:09:56.000Z",
+    "localModifiedAt": "2026-12-10T14:14:22.358Z",
     "id": 10533,
     "locale": "en",
     "sourceRevision": 51575,
     "title": "Acidified Zone (Fire)",
-    "description": "It puts a bottle of acid on the opponent, and reaches it 7 times. Deals ranged physical damage of the element Fire. The damage is greater. Research Report is activated.",
-    "automatic": true,
-    "htmlFile": "en/10533-89f32995943e94a40761.html"
+    "description": "Throw acid to hit the target and nearby enemies 7 times. Deals ranged physical damage with the element Fire. Damage increases while Research Report is active.",
+    "htmlFile": "en/10533-9382ac8aba234fdb19e1.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:09:56.000Z",
+    "localModifiedAt": "2026-12-10T14:14:22.358Z",
     "id": 10533,
     "locale": "es",
     "sourceRevision": 51575,
     "title": "Zona Acidificada (Fuego)",
-    "description": "Enrole una botella de ácido en el oponente, alcanzando 7 veces. Inflige daño físico a distancia de elemento Fuego. El daño es mayor si Eureka Está activado .",
-    "automatic": true,
-    "htmlFile": "es/10533-4011768021d36811b0d8.html"
+    "description": "Lanza ácido para golpear 7 veces al objetivo y a los enemigos cercanos. Inflige daño físico a distancia de elemento Fuego. El daño aumenta mientras Eureka está activa.",
+    "htmlFile": "es/10533-954bd89bb4f8510a7acc.html"
   },
   {
     "localModifiedAt": "2026-12-03T20:25:47.000Z",

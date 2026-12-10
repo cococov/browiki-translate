@@ -3406,14 +3406,14 @@ id	locale	source_revision	edition_sha256	source_fields	changed_text	changed_tail
 10528	es	46112	dfaa94eed3616a5e0e8b33818f72a81c901a1215cf0e65adfc4ec74767c84a21	80	20	5	0	0	description		corrected=1			reviewed
 10529	en	50838	45e21f63e9747c32f4ba7e571d37dc2c788b2f6763ef61ff999d18793df622a8	70	14	2	0	0	description			skill:5339		reviewed
 10529	es	50838	1d2a002c44a56a6c576c998a66a9ade4222e4971313984057446577e2d782025	70	16	2	0	0	description		corrected=1	skill:5339		reviewed
-10530	en	51562	96669e4b325ed36c1d3ea4255a653399c19aab13c0477ff3fd6233fdbffe70f9	187	21	3	0	0	description				guide:10939,instance:mausoleu_magoas	screened
-10530	es	51562	d6350abc02acff98f7d6051e5496059f58d86ffeb2a054c7332614a9a03df31b	187	21	3	0	0	description				guide:10939,instance:mausoleu_magoas	screened
-10531	en	51576	4337c8b57a51e2ad181d0de6c0601b161daebe1f20ef653a30af25e3702b53d6	189	25	4	0	0	description				guide:10939,instance:mausoleu_magoas	screened
-10531	es	51576	d8fb677b20a84619db905158307abffa5e744d958f6f17c7f686d3566192eadb	189	22	4	0	0	description		corrected=1		guide:10939,instance:mausoleu_magoas	screened
-10532	en	51563	282ff3356a7aa3041449064a3d656e8246074440375aa9488775d759932f8d76	197	24	3	0	0	description				guide:10939,instance:mausoleu_magoas	screened
-10532	es	51563	3fec43fe0cf779faa2b7c2dd432eecd2f5034611fb2d52b6326a8afea4d25fa4	197	19	3	0	0	description				guide:10939,instance:mausoleu_magoas	screened
-10533	en	51575	762f724ab0c17d15ae6e144a6f030568e5a076dbb36fd0bc41428f8bd84211a0	195	21	3	0	0	description				guide:10939,instance:mausoleu_magoas	screened
-10533	es	51575	fb11541a74709971433a03ad7f6ac9b9a233f305ed08cdd1247a1917309d520e	195	19	3	0	0	description				guide:10939,instance:mausoleu_magoas	screened
+10530	en	51562	fef5b24a0f16e15b70780aeb3a7a4522ebb1dd50974c3be66437e1c42d71edd9	187	44	9	0	0	description			item:311370,skill:zone	guide:10939,instance:mausoleu_magoas,skill:zone	reviewed
+10530	es	51562	2b44417e1bfed88aaabe1e1e8a54a121b28830c12dc38e3808c1e4c24090dd75	187	42	9	0	0	description			item:311370,skill:zone	guide:10939,instance:mausoleu_magoas,skill:zone	reviewed
+10531	en	51576	eabd7d8d2e58164052ee9a99e92bc0aa33400818f53886da50708f4325de5c3e	189	47	9	0	0	description			item:311370,skill:zone	guide:10939,instance:mausoleu_magoas,skill:zone	reviewed
+10531	es	51576	25850625c9af8cd8e1dd28cf5a8a76f0d49838033694572d35cb4e189a54a646	189	42	9	0	0	description		corrected=1	item:311370,skill:zone	guide:10939,instance:mausoleu_magoas,skill:zone	reviewed
+10532	en	51563	0f2bc978247e67721ba7e5bf6a3d94e99aeeda6ddd2423ed3566fbe21233ca7d	197	48	9	0	0	description			item:311370,skill:zone	guide:10939,instance:mausoleu_magoas,skill:zone	reviewed
+10532	es	51563	9c2631da10e2cb3a14236ab54234a0528349d77de308414a0075524da3ef61f9	197	41	9	0	0	description			item:311370,skill:zone	guide:10939,instance:mausoleu_magoas,skill:zone	reviewed
+10533	en	51575	0c6c80eb193f306130b6b6ff964dfef775369f88920adce6c662cdac00003d54	195	45	9	0	0	description			item:311370,skill:zone	guide:10939,instance:mausoleu_magoas,skill:zone	reviewed
+10533	es	51575	849eedd92cb3b5dcc4f7ad96f26916707b3111af53bee6b7ca0f4177dff8cb53	195	41	9	0	0	description			item:311370,skill:zone	guide:10939,instance:mausoleu_magoas,skill:zone	reviewed
 10534	en	46103	0636d7687914a48885f1ed5088c1c31703f8b4c07df88128c76630c57aea48a6	128	36	10	0	0	description			item:1000281,summon:mechanics	summon:mechanics	reviewed
 10534	es	46103	9534186e62a43609b994aa3256835e52d2e3d3fcb575f3d231adf054164121b1	128	35	14	0	0	description			item:1000281,summon:mechanics	summon:mechanics	reviewed
 10535	en	46102	a7437d541b110d311734d15ba5701499762c408edec0baf2d7acb8fd5bf2dc0e	109	22	3	0	0	description			skill:5345,item:1000281,summoned-skill:Pó de Fada	summoned-skill:Pó de Fada	reviewed
