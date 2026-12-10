@@ -466,11 +466,11 @@ REVIEWED_COORDINATES = {
         ("ein_fild09", "255", "282"): ("ein_fild09", "256", "282"),
         ("ein_fild09", "71", "106"): ("ein_fild09", "71", "109"),
     },
-    # Fantasy Books 001–004. iRO update 414 lists the reading spots inside the library.
-    (12012, 52186): {("prt_fild05", "145", "235"): ("prt_elib", "54", "61")},
-    (12013, 52156): {("prt_fild05", "145", "235"): ("prt_elib", "59", "61")},
-    (12014, 52157): {("prt_fild05", "145", "235"): ("prt_elib", "54", "53")},
-    (12015, 52158): {("prt_fild05", "145", "235"): ("prt_elib", "59", "53")},
+    # Fantasy Books 001–004: official LATAM launch locations (notice 462).
+    (12012, 52186): {("prt_fild05", "145", "235"): ("prt_elib", "52", "62")},
+    (12013, 52156): {("prt_fild05", "145", "235"): ("prt_elib", "58", "62")},
+    (12014, 52157): {("prt_fild05", "145", "235"): ("prt_elib", "52", "54")},
+    (12015, 52158): {("prt_fild05", "145", "235"): ("prt_elib", "58", "54")},
     (11901, 52343): {
         ("jor_nest", "34", "79", "Aceite ajudar Alleigand"): ("jor_nest", "74", "100"),
         ("jor_nest", "34", "79", "Entregue 10"): ("jor_nest", "74", "100"),
