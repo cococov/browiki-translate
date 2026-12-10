@@ -3524,7 +3524,7 @@ id	locale	source_revision	edition_sha256	source_fields	changed_text	changed_tail
 10939	es	50140	4c3037a4c23fa52495bb9c217dfc13ddc9a7298b6b1541e19320fd2eb44bd6d1	754	12	3	0	0					guide:10939	screened
 10940	en	52068	5da873a7ba9a02e446694b2fc8966b8e5f950c69d6dbb0cb7d6f42019b41fee9	217	60	30	0	0	description			quest:21262		reviewed
 10940	es	52068	8e7156755bd944223fd4cc1250d2742b4396bd8e4c82e3452b7d3235e2084ae4	217	67	30	0	0	description			quest:21262		reviewed
-10957	en	52140	3710f1ca97ad5fddb628cac18e5f24f1abbe5d724ad6dffb4f6b9f2b31481fd3	887					title,description			quest:18085	instance:mansion_desilusion,instance:purificacion_santuario,monster:21308,monster:21309,monster:21314,monster:21315	reviewed
+10957	en	52140	191c633ad5a9b48d1c4277ec1ac3214c12d96b7cacc0f8feb3fc82e018568d1a	887					title,description			quest:18085	instance:mansion_desilusion,instance:purificacion_santuario,monster:21308,monster:21309,monster:21314,monster:21315	reviewed
 10957	es	52140	64d4ab2934ea24d1513cf9d7a168fac01b1cb3df28d5e4a4925aa8cd63a22186	887					title,description		corrected=1	quest:18085	instance:mansion_desilusion,instance:purificacion_santuario,monster:21308,monster:21309,monster:21314,monster:21315	reviewed
 10963	en	52360	d84960856be2a03b16d756d54eec202a27e3b4659f7708b61e90ebd15ac66e32	458					title				guide:10939,instance:mansion_desilusion,instance:purificacion_santuario	screened
 10963	es	52360	15e8e28cd10892187463bab6d413025d5f8cf885a472e35f96ed370c725e9af9	458					title		corrected=1		guide:10939,instance:mansion_desilusion,instance:purificacion_santuario	screened
