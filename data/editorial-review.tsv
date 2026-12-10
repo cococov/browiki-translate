@@ -2500,8 +2500,8 @@ id	locale	source_revision	edition_sha256	source_fields	changed_text	changed_tail
 6892	es	44056	0651b04517c8168f1d936f82fcbc3ddcff7cadce5d21af08141c325032fd23a0	79	18	6	0	0	description				skill:749	reviewed
 6970	en	34298	374b09d2b9a06f25ba733655a0dc81525320e1f4593f3156032ed1e1b7e5cb3d	54	34	7	0	0	description			mail:cap,mail:fees-expiry	mail:fees-expiry	reviewed
 6970	es	34298	cae8d02145f76fd1aedce9a5d68e9afd73f350ee04811c8b961265ba06931f88	54	35	6	0	0	description			mail:cap,mail:fees-expiry	mail:fees-expiry	reviewed
-6987	en	51770	a040fa008bd060a3f58a8ec600c5e6d948b6e5e2d80bf9b9126a1b2f9083080c	2519	912	4	0	0	description	equivalent=4		item:6417,npc:combiner-merchant	npc:combiner-merchant	reviewed
-6987	es	51770	667fc7dc87aaac17ad4bb81e90753cdeed73cb4a1c63d01018e057f44f40dba0	2519	166	4	0	0	description	equivalent=4		item:6417,npc:combiner-merchant	npc:combiner-merchant	reviewed
+6987	en	52363	6ef8f96a5c8c0abed3d4ec9b32f7e188dce9239e80388a38a7aed82eccc22929	2520					description	equivalent=4		item:6417,npc:combiner-merchant	npc:combiner-merchant	reviewed
+6987	es	52363	89dedb6b5b3dccadfc538f931b4f4f5e733af03b95e37269292e660eb9bd2fd2	2520					description	equivalent=4		item:6417,npc:combiner-merchant	npc:combiner-merchant	reviewed
 6997	en	33911	55ec927b5d15ef6329a1d705f3b5d4477341a906229ecad82eba1e20e91b513e	53	13	5	0	0	description					reviewed
 6997	es	33911	517f97f1ff045ef8c40e078986340459118609209a49710215e641e91b69c88d	53	15	4	0	0	description		already-corrected=3			reviewed
 7075	en	47345	612b05d47b3e7f0f49b201dabf406a4fca145dcfa1a133e80107652368df2281	396	136	14	0	0	description			npc:18301,quest:7395		reviewed
