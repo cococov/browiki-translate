@@ -14,6 +14,12 @@ from translate_articles import reviewed_coordinate
 ROOT = Path(__file__).resolve().parents[1]
 # Each expression belongs to one row or paragraph in the cited revision.
 CASES = (
+    (2253, 41360, "li", r"Aguarde 23 horas", r"Wait about 24 hours", r"Espera unas 24 horas"),
+    (2253, 41360, "li", r"Continuar incomodando", r"Bully anyway.*30 wins", r"Continúa atormentando.*30 veces"),
+    (9148, 41634, "li", r"Elimine 10 Nove-Caudas", r"Defeat 10 Nine Tail", r"Derrota a 10 Nueve Colas"),
+    (6534, 39902, "li", r"NÃO utilize este item", r"Do not use this item yet", r"Todavía no uses este objeto"),
+    (2152, 27827, "td", r"O maior criador de venenos", r"Song Zhi Du.*in bed.*frost", r"Song Zhi Du.*En la cama.*Escarcha"),
+    (2295, 31013, "li", r"Digite 31425", r"Enter 31425", r"Escribe 31425"),
     (116, 49188, "link:treasure02", r"Navio Fantasma - 1º andar",
      r"Alberta Sunken Ship Floor 2", r"Barco hundido de Alberta, piso 2"),
     (117, 51933, "block", r"10 Pedaço de Chumbo\s*\+ 50\.000 zeny",
@@ -166,6 +172,10 @@ CASES = (
      r"turn on switches 2 and 4", r"enciende los interruptores 2 y 4"),
     (8936, 41365, "li", r"20 vezes o valor de CP do monstro",
      r"ATK is 20 times Miguel’s CP", r"ATQ de los discos es 20 veces el CP de Miguel"),
+    (10564, 45996, "block", r"Usa uma Pedra para evoluir", r"1 Flame Stone to evolve Agni into Ador",
+     r"1 Piedra de Llamas para que Agni evolucione a Ardor"),
+    (10568, 45990, "block", r"Aumenta o dano base de Poço Venenoso",
+     r"Increases damage by 30% for Venom Swamp", r"Aumenta un 30 % el daño de Pantano Venenoso"),
     (10565, 45986, "block", r"Usa uma Pedra para evoluir",
      r"Consume 1 Ice Stone to upgrade Aqua", r"Consume 1 Piedra del Agua para evolucionar a Aqua"),
     (8591, 51426, "block", r"A partir do nível 10, consome apenas 1 Alma",

@@ -5489,5 +5489,47 @@
     "user-content-Promo.C3.A7.C3.A3o_especial": [
       "promocion-especial"
     ]
+  },
+  "6534:en": {
+    "wiki-start": [
+      "registration-of-memories"
+    ]
+  },
+  "6534:es": {
+    "wiki-start": [
+      "registro-de-memorias"
+    ]
+  },
+  "10564:en": {
+    "user-content-Status_do_Elemental": [
+      "the-elemental-status"
+    ],
+    "user-content-Ardor": [
+      "summon-elemental-ador-2"
+    ]
+  },
+  "10564:es": {
+    "user-content-Status_do_Elemental": [
+      "el-estado-del-elemental"
+    ],
+    "user-content-Ardor": [
+      "invocar-elemental-ardor-2"
+    ]
+  },
+  "10568:en": {
+    "user-content-Status_do_Elemental": [
+      "the-elemental-status"
+    ],
+    "user-content-Serpens": [
+      "summon-elemental-serpens-2"
+    ]
+  },
+  "10568:es": {
+    "user-content-Status_do_Elemental": [
+      "el-estado-del-elemental"
+    ],
+    "user-content-Serpens": [
+      "invocar-elemental-serpens-2"
+    ]
   }
 }

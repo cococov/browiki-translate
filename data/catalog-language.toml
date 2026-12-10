@@ -1066,7 +1066,7 @@ title = ["Rumors About the King", "Rumores sobre el rey"]
 revision = 31013
 source = "Pesquisador Avant"
 title = ["Researcher Avant", "El investigador Avant"]
-description = ["Speak to King Jun Kardui and investigate who is funding research into Eclage’s central orb.", "Habla con el rey Jun Kardui e investiga quién financia los estudios sobre la esfera central de Eclage."]
+description = ["Speak to Mayor Jun Kardui and investigate who is funding research into Eclage’s central orb.", "Habla con «Mayor Jun Kardui» e investiga quién financia los estudios sobre la esfera central de Eclage."]
 
 ["2299"]
 revision = 34268
@@ -1427,6 +1427,7 @@ description = ["Begin with the NPC “Krotzel” at verus02 (79, 31). The quest 
 ["6534"]
 revision = 39902
 source = "Registro de Memórias"
+title = ["Memory Records", "Registros de Recuerdos"]
 description = ["Begin with the NPC “Ian Atnad” at verus04 (144, 193). The quest requires base level 140.", "Empieza con el personaje «Ian Atnad» en verus04 (144, 193). Necesitas nivel base 140."]
 
 ["6636"]
@@ -3285,3 +3286,8 @@ revision = 50915
 source = "Festival Gastronômico"
 title = ["Prontera Gastronomic Festival", "Festival Gastronómico de Prontera"]
 description = ["Archived guide to Prontera’s festival tastings, rewards, and Silver Gourmet Coin packages.", "Guía del Festival Gastronómico de Prontera, con las degustaciones, recompensas y paquetes de monedas de plata."]
+
+["10568"]
+revision = 45990
+source = "Invocar Serpens"
+description = ["Use 1 Poison Stone to evolve a level 3 Agni, Aqua, Ventus or Tera into Serpens. Serpens increases Poison magic damage by 10% and Venom Swamp damage by 30%.", "Usa 1 Piedra del Veneno para que Agni, Aqua, Ventus o Tera de nivel 3 evolucione a Serpens. Aumenta un 10 % el daño mágico de Veneno y un 30 % el de Pantano Venenoso."]

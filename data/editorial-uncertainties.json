@@ -1419,6 +1419,21 @@
     ]
   },
   {
+    "page": 2152,
+    "revision": 27827,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "quest:11070": "QuestInfo 11070–11083 starts at the doctor’s office with Song Zhi Du. The older librarian route, materials and rewards are archived from this Portuguese revision. Its exact equivalence to the LATAM route is unverified.",
+      "dialogue:poem": "Nagash Arses recites lines 5QUtCw and 5gUtCw. Choices 8gUtCw and 9QUtCw give in bed / En la cama and frost / Escarcha. Navi_Npc 17783 places Lady at lou_fild01 (224, 348)."
+    },
+    "provisionalTerms": [
+      "quest:11070"
+    ]
+  },
+  {
     "page": 2155,
     "revision": 44634,
     "locales": [
@@ -1695,6 +1710,20 @@
     }
   },
   {
+    "page": 2253,
+    "revision": 41360,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:14280": "Navi_Npc names the researcher Raffle Researcher / Sombra negra / Pesquisador de Mora. Spanish dialogue uses Investigador Rafflesia. The creature appears as ??? in Spanish. Fishee is the name to type.",
+      "quest:5020": "QuestInfo 5020 and dialogue KdJN indicate approximately 24 hours for the first analysis. The Portuguese guide gives 23. The later waits of 6 and 12 hours are separate.",
+      "dialogue:reset": "Bully anyway. / Continúa atormentando. resets the 30 wins. The later family search requires Fishee."
+    },
+    "provisionalTerms": []
+  },
+  {
     "page": 2261,
     "revision": 39020,
     "locales": [
@@ -1820,6 +1849,21 @@
     "notes": {
       "quest:rank": "In navigation Jun Kardui is Mayor Jun Kardui and his dialogue and journal 7417 also use Mayor. Journal 7425 calls him the current king; the two titles refer to the same character. Spanish journal 7422 identifies Chief of Staff Shenime as Shinaim."
     }
+  },
+  {
+    "page": 2295,
+    "revision": 31013,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:kardui": "Dialogue BDBj names Mayor Jun Kardui in both locales. Hisie, Shenime / Shinaim and the desk choices follow the Eclage script. Navi_Npc 14496 locates Dead Laphine at bif_fild02 (311, 91).",
+      "monster:1198": "Event dialogue WjJj gives the encounter name Avant’s Summon / Invocación de Avant. The general monster remains Dark Priest / Sacerdote Oscuro. The desk allows 5 minutes and the instance 20. The intermediate EXP depends on the fight outcome.",
+      "monster:2375": "Eclage dialogue ADtYCA gives Suspicious Creature / Criatura sospechosa. This encounter label does not apply to the Experiment in article 2177.",
+      "monster:2376": "Eclage dialogue DTtYCA gives Subordinate / Subordinado. Article 2177 uses a different encounter name for this ID."
+    },
+    "provisionalTerms": []
   },
   {
     "page": 2300,
@@ -2142,6 +2186,22 @@
       "quest:5314": "QuestInfo 5314–5317 call the group Doom Prayers / Misioneros de la Perdición / Adoradores do Infortúnio. The Doom Token item description uses Worshippers of Misfortune in English.",
       "item:22611": "The EN, ES and PT client tooltips agree that the envelope grants a random effect and lasts 30 seconds. The outcome table reproduces the effect entries in revision 27100."
     }
+  },
+  {
+    "page": 6534,
+    "revision": 39902,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "quest:7648": "QuestInfo 7645–7655 identifies the two types of Memory Records. The dialogue requests Record Player / Tocadiscos. The Spanish interaction is labeled Reprodutor.",
+      "npc:22864": "Navi_Npc 22863 and 22864 identify Commander Arquien in Eden and at verus04 (172, 149). Captain Arquien 22669 shares the Eden position. Rekenber Guard 22881 is at lhz_in01 (277, 234).",
+      "instance:sala_final": "The related navigation uses the reviewed page title of article 6503, revision 40640. Last Room and Sala Final are editorial labels for this link."
+    },
+    "provisionalTerms": [
+      "instance:sala_final"
+    ]
   },
   {
     "page": 6677,
@@ -3269,6 +3329,21 @@
     },
     "provisionalTerms": [
       "reward:total"
+    ]
+  },
+  {
+    "page": 9148,
+    "revision": 41634,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:21487": "Public Notice is at pay_dun03 (121, 65). The source points to Payon Guard Garam 21484 at (121, 62). Monster 1180 is Nine Tail / Nueve Colas / Nove Caudas.",
+      "reward:base": "The infobox lists 133,700 Base EXP. Individual rewards total 113,700 Base EXP and 93,700 Job EXP. Follow the step amounts pending server confirmation."
+    },
+    "provisionalTerms": [
+      "reward:base"
     ]
   },
   {
@@ -4795,6 +4870,21 @@
     }
   },
   {
+    "page": 10564,
+    "revision": 45996,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "item:1000293": "SkillDescript 5375 requires a level 3 Agni and one Flame Stone / Piedra de Llamas / Pedra da Chama. SkillInfo spells the elemental Ador in English and Ardor in Spanish and Portuguese. The latter two tooltips give +30% Conflagration damage.",
+      "skill:modes": "The regional tooltip confirms a 1,500-second summon and a 10% magic damage bonus for the corresponding element. Mode names, costs and formulas follow this Portuguese revision. Localized mode names remain provisional."
+    },
+    "provisionalTerms": [
+      "skill:modes"
+    ]
+  },
+  {
     "page": 10565,
     "revision": 45986,
     "locales": [
@@ -4837,6 +4927,21 @@
     },
     "provisionalTerms": [
       "skill:sp"
+    ]
+  },
+  {
+    "page": 10568,
+    "revision": 45990,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "item:1000294": "SkillDescript 5379 requires one Poison Stone / Piedra del Veneno / Pedra do Veneno and one of the four level 3 elementals. The English tooltip uses Terra. SkillInfo 2460 calls the skill Call Tera. The Spanish and Portuguese descriptions confirm +30% Venom Swamp damage.",
+      "skill:modes": "The regional tooltip confirms a 1,500-second summon and a 10% magic damage bonus for the corresponding element. Mode names, costs and formulas follow this Portuguese revision. Localized mode names remain provisional."
+    },
+    "provisionalTerms": [
+      "skill:modes"
     ]
   },
   {

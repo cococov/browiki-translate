@@ -369,6 +369,12 @@ REVIEWED_COORDINATES = {
         ("payon", "252", "197"): ("payon", "252", "297"),  # Carpentry Shop Employee (27864)
         ("payon", "232", "158"): ("payon", "233", "159"),  # Pile of Food (27884)
     },
+    (9148, 41634): {("pay_dun03", "121", "62"): ("pay_dun03", "121", "65")},  # Public Notice, not Garam
+    (6534, 39902): {
+        ("verus04", "170", "148"): ("verus04", "172", "149"),  # Commander Arquien
+        ("lhz_in01", "276", "234"): ("lhz_in01", "277", "234"),  # Rekenber Guard
+    },
+    (2152, 27827): {("lou_fild01", "225", "348"): ("lou_fild01", "224", "348")},  # Lady (17783)
     (2202, 43891): {("mosk_in", "131", "192"): ("mosk_in", "131", "92")},
     (132, 47468): {("rachel", "106", "13"): ("rachel", "106", "134")},
     # 14208 is the Sapha who opens the Nightmare route.

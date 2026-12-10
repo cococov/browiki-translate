@@ -392,24 +392,24 @@
     "htmlFile": "es/84-b5d079afd93911076614.html"
   },
   {
-    "localModifiedAt": "2026-12-03T21:01:33.000Z",
+    "localModifiedAt": "2026-12-10T14:04:42.823Z",
     "id": 87,
     "locale": "en",
     "sourceRevision": 52102,
     "title": "Quests",
     "description": "Find quests and learn how to complete them to earn rewards.",
     "automatic": true,
-    "htmlFile": "en/87-ea561bbc61ff5764451d.html"
+    "htmlFile": "en/87-4e318ac49ca838488e38.html"
   },
   {
-    "localModifiedAt": "2026-12-03T20:51:55.000Z",
+    "localModifiedAt": "2026-12-10T14:04:42.823Z",
     "id": 87,
     "locale": "es",
     "sourceRevision": 52102,
     "title": "Misiones",
     "description": "Encuentra misiones y consulta cómo completarlas para obtener recompensas.",
     "automatic": true,
-    "htmlFile": "es/87-ccccaf217cf76b3512cc.html"
+    "htmlFile": "es/87-d5183049d86776968c57.html"
   },
   {
     "localModifiedAt": "2026-12-03T18:06:59.000Z",
@@ -17124,24 +17124,22 @@
     "htmlFile": "es/2151-e3539cafea035c978bec.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:52:42.000Z",
+    "localModifiedAt": "2026-12-10T14:04:43.498Z",
     "id": 2152,
     "locale": "en",
     "sourceRevision": 27827,
     "title": "Poison King",
-    "description": "Help the librarian in Louyang, interpret the Poison King’s poem and deliver his message to the governor.",
-    "automatic": true,
-    "htmlFile": "en/2152-9db9d9aa73d0910dc54c.html"
+    "description": "Compare the LATAM quest journal with the older Louyang route and complete the Poison King’s poem.",
+    "htmlFile": "en/2152-94d7ee2fa5c985fa0c3a.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:52:42.000Z",
+    "localModifiedAt": "2026-12-10T14:04:43.498Z",
     "id": 2152,
     "locale": "es",
     "sourceRevision": 27827,
     "title": "El Rey del veneno",
-    "description": "Ayuda al bibliotecario de Louyang, interpreta el poema del Rey del veneno y lleva su mensaje al gobernador.",
-    "automatic": true,
-    "htmlFile": "es/2152-58aa3e50e2522c7696c6.html"
+    "description": "Compara el diario de LATAM con la ruta antigua de Louyang y completa el poema del Rey del veneno.",
+    "htmlFile": "es/2152-dbc262315da0f35be796.html"
   },
   {
     "localModifiedAt": "2026-12-03T14:08:21.000Z",
@@ -18826,24 +18824,22 @@
     "htmlFile": "es/2252-f9a1e5b93f62411def8d.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:52:42.000Z",
+    "localModifiedAt": "2026-12-10T14:04:43.498Z",
     "id": 2253,
     "locale": "en",
     "sourceRevision": 41360,
     "title": "Mora Researcher",
     "description": "Help a researcher in Mora identify the creature that robbed him at the hot springs.",
-    "automatic": true,
-    "htmlFile": "en/2253-29f4a118ebd85b471dd7.html"
+    "htmlFile": "en/2253-b27ceb6d29113c2cc156.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:52:42.000Z",
+    "localModifiedAt": "2026-12-10T14:04:43.498Z",
     "id": 2253,
     "locale": "es",
     "sourceRevision": 41360,
     "title": "Investigador de Mora",
     "description": "Ayuda a un investigador de Mora a identificar a la criatura que le robó en las aguas termales.",
-    "automatic": true,
-    "htmlFile": "es/2253-93b53b1171c1b6635d28.html"
+    "htmlFile": "es/2253-7ccf2185aa0a02433c18.html"
   },
   {
     "localModifiedAt": "2026-12-03T14:52:42.000Z",
@@ -19358,24 +19354,22 @@
     "htmlFile": "es/2294-b8c02d3cbf5616cb64ad.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T14:04:43.498Z",
     "id": 2295,
     "locale": "en",
     "sourceRevision": 31013,
     "title": "Researcher Avant",
-    "description": "Speak to King Jun Kardui and investigate who is funding research into Eclage’s central orb.",
-    "automatic": true,
-    "htmlFile": "en/2295-d0acf964ef76f823d2ce.html"
+    "description": "Speak to Mayor Jun Kardui and investigate who is funding research into Eclage’s central orb.",
+    "htmlFile": "en/2295-4ec22bc2a9227fdd08b0.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T14:04:43.498Z",
     "id": 2295,
     "locale": "es",
     "sourceRevision": 31013,
     "title": "El investigador Avant",
-    "description": "Habla con el rey Jun Kardui e investiga quién financia los estudios sobre la esfera central de Eclage.",
-    "automatic": true,
-    "htmlFile": "es/2295-60e1d4b8fd99254e1ab2.html"
+    "description": "Habla con «Mayor Jun Kardui» e investiga quién financia los estudios sobre la esfera central de Eclage.",
+    "htmlFile": "es/2295-d4707e80772e2751a44b.html"
   },
   {
     "localModifiedAt": "2026-12-03T15:25:33.000Z",
@@ -21512,84 +21506,84 @@
     "htmlFile": "es/6503-e222fa2203af5aac3d50.html"
   },
   {
-    "localModifiedAt": "2026-12-03T17:11:20.000Z",
+    "localModifiedAt": "2026-12-10T14:04:42.823Z",
     "id": 6504,
     "locale": "en",
     "sourceRevision": 42637,
     "title": "Verus",
     "description": "For years, the ruins of Juperos represented one of the greatest mysteries of the world. The Republic of Schwartzwald.",
     "automatic": true,
-    "htmlFile": "en/6504-c18e1e336a3daeb8dd8a.html"
+    "htmlFile": "en/6504-5c8a545f4abcc0bfcc1b.html"
   },
   {
-    "localModifiedAt": "2026-12-03T17:11:20.000Z",
+    "localModifiedAt": "2026-12-10T14:04:42.823Z",
     "id": 6504,
     "locale": "es",
     "sourceRevision": 42637,
     "title": "Verus",
     "description": "Durante años, las ruinas de Juperos representaron uno de los mayores misterios de la República de Schwartzwald.",
     "automatic": true,
-    "htmlFile": "es/6504-63acaefae5452496c6ed.html"
+    "htmlFile": "es/6504-e2decb17e0d025e72b1f.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T14:04:42.823Z",
     "id": 6528,
     "locale": "en",
     "sourceRevision": 47340,
     "title": "Adventures in Verus",
     "description": "Take requests in Verus, including a hunt for ten reconnaissance robots.",
     "automatic": true,
-    "htmlFile": "en/6528-2c28a2a75c2497d11a6f.html"
+    "htmlFile": "en/6528-706c35c278b374ce25e3.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T14:04:42.823Z",
     "id": 6528,
     "locale": "es",
     "sourceRevision": 47340,
     "title": "Aventuras en Verus",
     "description": "Acepta encargos en Verus, entre ellos una misión para eliminar a diez robots de reconocimiento.",
     "automatic": true,
-    "htmlFile": "es/6528-6173383923dec394eefe.html"
+    "htmlFile": "es/6528-1928981dc853dcbf5464.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T14:04:42.823Z",
     "id": 6529,
     "locale": "en",
     "sourceRevision": 41642,
     "title": "Surviving in the Shelter",
     "description": "Use the survivors’ records to relive events inside the underground shelter.",
     "automatic": true,
-    "htmlFile": "en/6529-8bcdc571e6e731e0d8f2.html"
+    "htmlFile": "en/6529-42aa8fbf7769d38857d1.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T14:04:42.823Z",
     "id": 6529,
     "locale": "es",
     "sourceRevision": 41642,
     "title": "Sobrevivir en el refugio",
     "description": "Usa los registros de los supervivientes para revivir lo que ocurrió en el refugio subterráneo.",
     "automatic": true,
-    "htmlFile": "es/6529-ceb2b44246f693e32bed.html"
+    "htmlFile": "es/6529-1f7a5faf7344be864fc5.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T14:04:42.823Z",
     "id": 6530,
     "locale": "en",
     "sourceRevision": 39901,
     "title": "Exploring the past",
     "description": "Join Du Lian’s team as they investigate the buildings left by the inhabitants of Verus.",
     "automatic": true,
-    "htmlFile": "en/6530-abf50f7b6a4b98400885.html"
+    "htmlFile": "en/6530-01736b99a4787d33a747.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T14:04:42.823Z",
     "id": 6530,
     "locale": "es",
     "sourceRevision": 39901,
     "title": "Investigar el pasado",
     "description": "Acompaña al equipo de Du Lian en la investigación de los edificios que dejaron los habitantes de Verus.",
     "automatic": true,
-    "htmlFile": "es/6530-94cd432a532366133318.html"
+    "htmlFile": "es/6530-2e312ef31bb86ebfbba0.html"
   },
   {
     "localModifiedAt": "2026-12-03T17:52:45.000Z",
@@ -21646,24 +21640,22 @@
     "htmlFile": "es/6533-c1edc2e3da4098dd40fc.html"
   },
   {
-    "localModifiedAt": "2026-12-03T17:11:20.000Z",
+    "localModifiedAt": "2026-12-10T14:04:43.498Z",
     "id": 6534,
     "locale": "en",
     "sourceRevision": 39902,
-    "title": "Registration of Memories",
+    "title": "Memory Records",
     "description": "Begin with the NPC “Ian Atnad” at verus04 (144, 193). The quest requires base level 140.",
-    "automatic": true,
-    "htmlFile": "en/6534-b2e4e0b91d11d4b003cc.html"
+    "htmlFile": "en/6534-09727625ee7eae236a86.html"
   },
   {
-    "localModifiedAt": "2026-12-03T17:11:20.000Z",
+    "localModifiedAt": "2026-12-10T14:04:43.498Z",
     "id": 6534,
     "locale": "es",
     "sourceRevision": 39902,
-    "title": "Registro de Memorias",
+    "title": "Registros de Recuerdos",
     "description": "Empieza con el personaje «Ian Atnad» en verus04 (144, 193). Necesitas nivel base 140.",
-    "automatic": true,
-    "htmlFile": "es/6534-8ab59b1690108e0592db.html"
+    "htmlFile": "es/6534-c8e0dfdb57ad2003dce0.html"
   },
   {
     "localModifiedAt": "2026-12-03T17:11:20.000Z",
@@ -26324,24 +26316,22 @@
     "htmlFile": "es/9147-c2cc03996b024666b158.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T14:04:43.498Z",
     "id": 9148,
     "locale": "en",
     "sourceRevision": 41634,
     "title": "Regional Mission of Payon",
     "description": "Begin with the NPC “Grandpa” at payon (192, 109). The quest requires base level 15.",
-    "automatic": true,
-    "htmlFile": "en/9148-ae2419b1444fee5eb012.html"
+    "htmlFile": "en/9148-5d673b2c09e499222e01.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T14:04:43.498Z",
     "id": 9148,
     "locale": "es",
     "sourceRevision": 41634,
     "title": "Misión Regional de Payon",
     "description": "Empieza con el personaje «Abuelo» en payon (192, 109). Necesitas nivel base 15.",
-    "automatic": true,
-    "htmlFile": "es/9148-df27ae06a8fbc5e676b0.html"
+    "htmlFile": "es/9148-6eb496728ae1d4dda497.html"
   },
   {
     "localModifiedAt": "2026-12-03T18:06:59.000Z",
@@ -27342,24 +27332,24 @@
     "htmlFile": "es/9863-3ee749c142e776417ef1.html"
   },
   {
-    "localModifiedAt": "2026-12-03T17:11:20.000Z",
+    "localModifiedAt": "2026-12-10T14:04:42.823Z",
     "id": 9886,
     "locale": "en",
     "sourceRevision": 44312,
     "title": "Phantasmagorika",
     "description": "Investigate the discovery of a futuristic city. Your first lead comes from a message at Eden Group headquarters.",
     "automatic": true,
-    "htmlFile": "en/9886-f9d3b6f82a2044f2db2e.html"
+    "htmlFile": "en/9886-8e44a826080bfd100c1b.html"
   },
   {
-    "localModifiedAt": "2026-12-03T17:11:20.000Z",
+    "localModifiedAt": "2026-12-10T14:04:42.823Z",
     "id": 9886,
     "locale": "es",
     "sourceRevision": 44312,
     "title": "Fantasmagórica",
     "description": "Investiga el descubrimiento de una ciudad futurista. La primera pista llega en un mensaje en la sede del Grupo del Edén.",
     "automatic": true,
-    "htmlFile": "es/9886-7f0fbc8f34ce1579b011.html"
+    "htmlFile": "es/9886-848feb63cf2a5937810c.html"
   },
   {
     "localModifiedAt": "2026-12-03T19:10:48.000Z",
@@ -31718,24 +31708,22 @@
     "htmlFile": "es/10563-7b52e6d0417053f1ebf4.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T14:08:37.390Z",
     "id": 10564,
     "locale": "en",
     "sourceRevision": 45996,
     "title": "Summon Elemental: Ador",
-    "description": "You must have one Call Agni Level 3 is invoked. Use a Stone to evolve your Elementary Spirit. The new elemental is called Ardor, the spirit of the volcano.",
-    "automatic": true,
-    "htmlFile": "en/10564-bce7929d350760f620fa.html"
+    "description": "You must have a level 3 Agni summoned. Use 1 Flame Stone to evolve Agni into Ador. Ador is the spirit of the volcano.",
+    "htmlFile": "en/10564-f829fa61a6d1212341c6.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T14:08:37.390Z",
     "id": 10564,
     "locale": "es",
     "sourceRevision": 45996,
     "title": "Invocar Elemental: Ardor",
-    "description": "Debe tener un Invocar a Agni nivel 3 invocado. Utiliza una piedra para evolucionar tu Espíritu Elemental. El nuevo elemental se llama Ardor, el espíritu del volcán.",
-    "automatic": true,
-    "htmlFile": "es/10564-f6d6c8bbcd4c6d2fc3f3.html"
+    "description": "Debes tener a Agni de nivel 3 invocado. Usa 1 Piedra de Llamas para que Agni evolucione a Ardor. Ardor es el espíritu del volcán.",
+    "htmlFile": "es/10564-a31cca8ca9a216d1aa29.html"
   },
   {
     "localModifiedAt": "2026-12-03T20:44:05.000Z",
@@ -31792,24 +31780,22 @@
     "htmlFile": "es/10567-dfac8c0a526a8c8a8c6f.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T14:08:37.390Z",
     "id": 10568,
     "locale": "en",
     "sourceRevision": 45990,
     "title": "Summon Elemental: Serpens",
-    "description": "You should have any level 3 elemental invoked. Use a Stone to evolve your Elementary Spirit. The new elemental is called Serpens, the spirit of the pantanus.",
-    "automatic": true,
-    "htmlFile": "en/10568-acf68d390e9b75237cfb.html"
+    "description": "Use 1 Poison Stone to evolve a level 3 Agni, Aqua, Ventus or Tera into Serpens. Serpens increases Poison magic damage by 10% and Venom Swamp damage by 30%.",
+    "htmlFile": "en/10568-c80f647f8b26f71a9968.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T14:08:37.390Z",
     "id": 10568,
     "locale": "es",
     "sourceRevision": 45990,
     "title": "Invocar Elemental: Serpens",
-    "description": "Debe tener cualquier elemento de nivel 3 invocado. Utiliza una piedra para evolucionar tu Espíritu Elemental. El nuevo elemental se llama Serpens, el espíritu del pântano.",
-    "automatic": true,
-    "htmlFile": "es/10568-8046fff9f92ccef16d46.html"
+    "description": "Usa 1 Piedra del Veneno para que Agni, Aqua, Ventus o Tera de nivel 3 evolucione a Serpens. Aumenta un 10 % el daño mágico de Veneno y un 30 % el de Pantano Venenoso.",
+    "htmlFile": "es/10568-5ab6891bb5dbd9de50ee.html"
   },
   {
     "localModifiedAt": "2026-12-03T18:01:14.000Z",

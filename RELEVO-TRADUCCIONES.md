@@ -1,6 +1,6 @@
 # Relevo de la revisión trilingüe de Ragnarok Online LATAM
 
-El PR de `fix/revision-trilingue-avance` entrega el corte confirmado de **3.324 ediciones firmadas**. Quedan 500 lecturas para el siguiente tramo. Retoma desde la versión que se integre en `main`. El borrador [#4](https://github.com/cococov/browiki-translate/pull/4) conserva el corte anterior.
+El PR de `fix/revision-trilingue-avance` entrega el corte confirmado de **3.324 ediciones firmadas**. Los lotes locales 119 y 120 parten de `a71dd742` y suman 14 lecturas. Quedan 486. El borrador [#4](https://github.com/cococov/browiki-translate/pull/4) conserva el corte anterior.
 
 ## Estado comprobado
 
@@ -8,8 +8,8 @@ El PR de `fix/revision-trilingue-avance` entrega el corte confirmado de **3.324 
 |---|---:|
 | Revisiones portuguesas cotejadas | 1.912 |
 | Ediciones ES/EN cotejadas con el original | 3.824 |
-| Lectura completa y firma válida para el contenido guardado | 3.324 |
-| Lectura pendiente | 500 |
+| Lectura completa y firma válida para el contenido guardado | 3.338 |
+| Lectura pendiente | 486 |
 | Artículos pendientes | 250, en ambos idiomas |
 
 El commit de relevo original, `deb215d7`, tenía 2.816 firmas. El registro durable de cobertura está en `data/editorial-review.tsv` y los hashes de cada lectura en `data/editorial-signoffs.json`. La cola vigente está en `.cache/editorial-audit/relevo/pendientes.tsv`, con ID, títulos, revisión e idioma. `.cache/editorial-audit/relevo/inventario.py` genera una vista ordenada por número de palabras en portugués.
@@ -18,17 +18,17 @@ El commit de relevo original, `deb215d7`, tenía 2.816 firmas. El registro durab
 
 Se verificaron en cada idioma los botones `/navi mosk_in 131/92`, del zar en la misión 2202 (bROWiki 43891, Navi_Npc 17898), y `/navi rachel 106/134`, del encargado de mecas en la ficha 132 (bROWiki 47468, Navi_Npc 21585). El script local `.cache/editorial-audit/relevo/check-navi.py` comprueba las páginas compiladas, incluida la ausencia de las coordenadas anteriores.
 
-La captura `.cache/editorial-audit/clean118c` corresponde a las 3.324 ediciones firmadas. Su registro `captured118.log` verifica 8.973 IDs de objetos con cero discrepancias. Para compilar y comprobar rutas, secciones, coordenadas y mecánicas:
+La captura `.cache/editorial-audit/clean120verify` reproduce las 3.824 ediciones, incluidas las 3.338 firmadas. Al corregir coordenadas, sincroniza también `data/article-presentation.json` con los marcadores de `prepare(payload, preserve_presentation=True)` para que se genere el botón. Para compilar y comprobar rutas, secciones, coordenadas y mecánicas:
 
 ```sh
 audit=.cache/editorial-audit
-py=/tmp/browiki-mt/bin/python
+py=.cache/review-env/bin/python
 node scripts/article-paths.mjs update "$audit/relevo/rutas-publicadas.json"
-node scripts/article-paths.mjs snapshot "$audit/routes118.json"
+node scripts/article-paths.mjs snapshot "$audit/routes121.json"
 pnpm build
-"$py" -B scripts/section-aliases.py update .next/server/app "$audit/routes118.json" "$audit/previous-sections.json"
+"$py" -B scripts/section-aliases.py update .next/server/app "$audit/routes121.json" "$audit/previous-sections.json"
 pnpm build
-"$py" -B scripts/section-aliases.py check .next/server/app "$audit/routes118.json" "$audit/previous-sections.json"
+"$py" -B scripts/section-aliases.py check .next/server/app "$audit/routes121.json" "$audit/previous-sections.json"
 node scripts/article-paths.mjs check "$audit/relevo/rutas-publicadas.json"
 "$py" -B scripts/check-rendered-mechanics.py .cache/browiki-source
 "$py" -B "$audit/relevo/check-navi.py"
@@ -62,18 +62,20 @@ pnpm lint
 - Se firmaron 11897, 8591, 10566, 10567 y 8596. La Santa de la Purificación distingue la sala de la misión principal de la visita diaria de Friederike. Se verificó la redirección desde la URL anterior en los tres idiomas y los botones de cada ruta en español e inglés.
 - Se firmaron 84, 8388, 11069, 9415 y 11071. Se cotejaron los nombres de los NPC de Ash Vacuum, tres destinos y los títulos de los libros de Gemelos Levedev, la clase previa de dos evoluciones y las recompensas de 2 o 6 anillos del evento de Sonic. Las dos URLs que cambiaron redirigen en los tres idiomas. Cada nombre oficial devuelve primero su ficha en los índices ES y EN.
 - Se firmaron 11070, 11074, 11075, 11076 y 11115. Se comprobó la evolución desde Superprincipiante y se recuperaron dos destinos y los requisitos del cambio a Asceta de Almas. Las fichas de Druida y Karnos distinguen la información japonesa confirmada del material copiado. Los menús relacionados de Druida, Karnos y Alitea también quedan marcados como archivos cerrados.
-- El siguiente lote comprende 2253, 9148, 6534, 2152 y 2295. Consulta las vistas paralelas en `.cache/editorial-audit/relevo/cortos119-inicio` y el diálogo en `.cache/editorial-audit/relevo/diario119.json`. Los borradores locales `prepare119.py` y `prepare119-poison.py`, en `.cache/editorial-audit`, aún requieren regenerar, cotejar el resultado y firmar. El diálogo adicional de Avant está en `diario119e.json`. En 2152, coteja la ruta antigua de la wiki con la del diario LATAM antes de cerrar la ficha. En 2253, el diálogo y el diario indican unas 24 horas para analizar las primeras muestras, frente a 23 en la revisión portuguesa.
+- Se firmaron 2253, 9148, 6534, 2152 y 2295. La ruta histórica del Rey del veneno se distingue de los pasos del diario LATAM. En Payon sigue pendiente verificar la EXP base total en el servidor. Se conserva la ruta `registration-of-memories` y los dos encabezados anteriores.
+- Se firmaron 10564 y 10568. Las descripciones de cliente 5375 y 5379 confirman los objetos y bonos. Los nombres de los modos siguen siendo provisionales. Se guardaron las anclas anteriores.
+- El siguiente lote puede empezar por 10305, 7237, 9016, 7895 y 8594. Regenera las vistas desde el contenido actual. Los enlaces actualizados a 6534 en 87, 6504, 6528, 6529, 6530 y 9886 no cuentan como lectura de esas guías.
 - Sigue usando los nombres de navegación para localizar al personaje y los del diario al citar el texto del juego. Si difieren el cliente, la revisión portuguesa o los idiomas, registra el conflicto en `data/editorial-uncertainties.json`. Las correcciones persistentes se aplican durante la regeneración.
 
 ## Rutina para un modelo de menor coste
 
 1. Trabaja con un lote corto, por ejemplo 3–5 artículos. Genera una vista con el original y ambas ediciones en paralelo. Cada tripleta repetida remite a su primera aparición. Lee también los títulos, los resúmenes y los atributos de imagen.
    ```sh
-   /tmp/browiki-mt/bin/python -B .cache/editorial-audit/monster-pack.py 132 133
+   .cache/review-env/bin/python -B .cache/editorial-audit/monster-pack.py 132 133
    ```
 2. Resuelve nombres por ID del juego, código de mapa, coordenada o diario. `data/game-terms.json` conserva nombres y procedencia por idioma. El manifiesto del cliente está en `.cache/editorial-audit/relevo/manifest.json`. Los originales están en `.cache/browiki-source`, los catálogos de objetos en `.cache/client-items` y los nombres de navegación en `.cache/navigation-terms.json`. Para `data/context-missions.toml`, el generador de trabajo `context-regenerate.py` lee `extra-siblings` y las decisiones previas. Añade allí las correcciones si vuelves a usar ese generador.
-3. Regenera en un directorio nuevo con `/tmp/browiki-mt/bin/python -B scripts/check-regeneration.py .cache/browiki-source --client-manifest .cache/editorial-audit/relevo/manifest.json --keep .cache/editorial-audit/clean55`. Un informe de diferencias antes de importar es esperable. Compara los cambios de ediciones ya firmadas con `signed-delta.py` en la caché. Las correcciones y firmas exactas de los lotes anteriores están en los archivos `*complete.json`.
-4. Importa mediante `pnpm content:import`. `import-approved.py` comprueba los cambios de ediciones que ya tenían firma. `collect-signatures.py --write` solo recoge firmas que coincidan con las ediciones importadas. Para aprobar una lectura nueva usa `scripts/sign_editions.py --record ID:en ID:es` tras comprobar el contenido completo. Actualiza el registro con `/tmp/browiki-mt/bin/python -B scripts/audit_editions.py .cache/browiki-source --write`.
-5. Antes de publicar otro corte, contrasta la página compilada, ejecuta las pruebas y repite la regeneración desde la base histórica en un árbol limpio. `/tmp/browiki-mt/bin/python -B scripts/audit_editions.py .cache/browiki-source --require-reviewed` controla el cierre editorial. Su resultado debe seguir siendo negativo mientras falte una sola edición.
+3. Regenera en un directorio nuevo con `.cache/review-env/bin/python -B scripts/check-regeneration.py .cache/browiki-source --client-manifest .cache/editorial-audit/relevo/manifest.json --keep .cache/editorial-audit/clean55`. Un informe de diferencias antes de importar es esperable. Compara los cambios de ediciones ya firmadas con `signed-delta.py` en la caché. Las correcciones y firmas exactas de los lotes anteriores están en los archivos `*complete.json`.
+4. Importa mediante `pnpm content:import`. `import-approved.py` comprueba los cambios de ediciones que ya tenían firma. `collect-signatures.py --write` solo recoge firmas que coincidan con las ediciones importadas. Para aprobar una lectura nueva usa `scripts/sign_editions.py --record ID:en ID:es` tras comprobar el contenido completo. Actualiza el registro con `.cache/review-env/bin/python -B scripts/audit_editions.py .cache/browiki-source --write`.
+5. Antes de publicar otro corte, contrasta la página compilada, ejecuta las pruebas y repite la regeneración desde la base histórica en un árbol limpio. `.cache/review-env/bin/python -B scripts/audit_editions.py .cache/browiki-source --require-reviewed` controla el cierre editorial. Su resultado debe seguir siendo negativo mientras falte una sola edición.
 
-Si desaparece el entorno temporal `/tmp/browiki-mt`, crea un entorno Python 3.12 o superior e instala `ctranslate2`, `sentencepiece` y `lxml`. La copia local del manifiesto y la lista histórica de rutas se guardaron junto a la cola para que sobrevivan a la limpieza de los directorios temporales.
+Si desaparece el entorno temporal `.cache/review-env`, crea un entorno Python 3.12 o superior e instala `ctranslate2`, `sentencepiece` y `lxml`. La copia local del manifiesto y la lista histórica de rutas se guardaron junto a la cola para que sobrevivan a la limpieza de los directorios temporales.
