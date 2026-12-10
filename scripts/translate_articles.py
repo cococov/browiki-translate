@@ -291,6 +291,29 @@ def update_skill_prerequisite(document, page, revision):
 # Coordinates from client Navi_Npc, keyed by the bROWiki page, revision and source marker.
 # 17898 is the ruler of Moscovia. 21585 is Rachel's Madogear Manager.
 REVIEWED_COORDINATES = {
+    (2324, 38861): {
+        ("payon", "191", "67"): ("payon", "191", "66"),
+        ("que_ng", "179", "31"): ("que_ng", "182", "30"),
+    },
+    (2227, 47714): {
+        ("mid_camp", "61", "125"): ("mid_camp", "62", "125"),
+        ("mid_camp", "71", "94"): ("mid_camp", "72", "94"),
+    },
+    (9906, 42590): {
+        ("verus04", "164", "219"): ("verus04", "165", "217"),
+        ("verus04", "165", "217"): ("verus04", "163", "219"),
+    },
+    (139, 42675): {
+        ("ecl_in01", "47", "105"): ("ecl_in01", "47", "106"),
+    },
+    (10104, 47762): {
+        ("ba_maison", "237", "47"): ("ba_maison", "239", "47"),
+        ("ba_in01", "28", "255"): ("ba_maison", "239", "47"),
+    },
+    (6528, 47340): {
+        ("ver_eju", "113", "39"): ("ver_eju", "114", "40"),
+        ("verus04", "170", "148"): ("verus04", "172", "149"),
+    },
     (6530, 39901): {("lhz_in01", "76", "207"): ("lhz_in01", "75", "209")},
     (9986, 47342): {
         ("harboro1", "335", "135"): ("harboro1", "334", "135"),
@@ -434,6 +457,41 @@ REVIEWED_COORDINATES = {
         ("rockmi2", "97", "119"): ("rockmi2", "97", "120"),  # Navi_Npc 26603
         ("rockrdg1", "264", "90"): ("rockrdg1", "262", "90"),  # Navi_Npc 26609
         ("rockrdg2", "297", "328"): ("rockrdg2", "295", "328"),  # Navi_Npc 26650
+    },
+    (2139, 27813): {
+        ("gon_in", "18", "90"): ("gon_in", "17", "93"),  # Navi_Npc 17667
+        ("gonryun", "100", "238"): ("gonryun", "100", "241"),  # Navi_Npc 17672
+        ("prontera", "277", "86"): ("prontera", "275", "86"),  # Navi_Npc 17678
+    },
+    (64, 52106): {
+        ("prt_cas", "181", "10"): ("prt_cas", "177", "31"),  # Navi_Npc 27178
+        ("rachel", "181", "116"): ("s_atelier", "118", "59"),  # Navi_Npc 27179
+        ("prt_church", "185", "98"): ("prt_church", "186", "98"),  # Navi_Npc 27174
+        ("prt_in", "249", "132"): ("prt_in", "249", "133"),  # Navi_Npc 27180
+        ("payon", "100", "177"): ("payon", "100", "183"),  # Navi_Npc 27177
+        ("lighthalzen", "186", "124"): ("lighthalzen", "183", "123"),  # Navi_Npc 27184
+        ("comodo", "142", "165"): ("comodo", "141", "162"),  # Navi_Npc 27183
+        ("juno", "112", "208"): ("yuno", "108", "207"),  # Navi_Npc 27176
+        ("verus04", "157", "165"): ("verus04", "160", "161"),  # Navi_Npc 27182
+        ("ba_maison", "200", "266"): ("ba_maison", "203", "254"),  # Navi_Npc 27175
+        ("geffen_in", "118", "29"): ("gef_tower", "121", "26"),  # Navi_Npc 27181
+    },
+    (2331, 39038): {
+        ("xmas_in", "165", "173"): ("xmas_in", "167", "173"),  # Navi_Npc 20156
+        ("xmas", "117", "303"): ("xmas", "117", "304"),  # Navi_Npc 20157
+        ("xmas_in", "27", "102"): ("xmas_in", "27", "103"),  # Navi_Npc 20159
+    },
+    (153, 42587): {
+        ("cmd_fild07", "375", "164"): ("cmd_fild07", "375", "167"),  # Navi_Npc 24860
+    },
+    (2245, 39925): {
+        ("dic_fild01", "232", "175"): ("dic_fild01", "231", "174"),  # Navi_Npc 14132
+        ("dic_in01", "39", "261"): ("dic_in01", "42", "264"),  # Navi_Npc 14114
+        ("dic_in01", "138", "226"): ("dic_in01", "138", "225"),  # Navi_Npc 14119
+        ("dic_in01", "265", "194"): ("dic_in01", "263", "193"),  # Navi_Npc 14122
+    },
+    (2351, 44630): {
+        ("s_atelier", "26", "67"): ("s_atelier", "26", "68"),  # Navi_Npc 20553
     },
     (2202, 43891): {("mosk_in", "131", "192"): ("mosk_in", "131", "92")},
     (132, 47468): {("rachel", "106", "13"): ("rachel", "106", "134")},

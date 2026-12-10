@@ -1256,5 +1256,35 @@
       "+9 Survivor's Rod (INT)",
       "+9 Báculo del Sobreviviente (INT)"
     ]
+  },
+  "http://www.divine-pride.net/database/item/1232/": {
+    "+4 arma de nível 4": [
+      "+4 level 4 weapon",
+      "arma de nivel 4 +4"
+    ]
+  },
+  "http://www.divine-pride.net/database/monster/21318/": {
+    "Guardiã da Deusa": [
+      "Goddess Guardian",
+      "Protectora de la Diosa"
+    ]
+  },
+  "http://www.divine-pride.net/database/monster/21319/": {
+    "Zelador da Mansão": [
+      "Villa Keeper",
+      "Cazacorazones Vigía"
+    ]
+  },
+  "http://www.divine-pride.net/database/monster/21377/": {
+    "Guardiã da Deusa": [
+      "Superior Goddess Guardian",
+      "Guardiana de la Diosa"
+    ]
+  },
+  "http://www.divine-pride.net/database/monster/21378/": {
+    "Zelador da Mansão": [
+      "Superior Villa Keeper",
+      "Cazacorazones Guardián"
+    ]
   }
 }

@@ -208,6 +208,11 @@ def build(manifest, navigation, originals, item_dir):
                 for lang in LANGUAGES:
                     if job_names.get(lang) == row[lang]:
                         names[lang] = [row[lang], "client"]
+            elif section == "instances" and (quest := decisions["instanceQuestNames"].get(page_id)):
+                client_names = navigation["quests"][str(quest)]
+                if any(client_names[lang] != row[lang] for lang in LANGUAGES):
+                    raise ValueError(f"Instance name differs from QuestInfo {quest} on {page}")
+                names = named(client_names)
             elif row.get("source"):
                 # Existing citations attest the Spanish spelling; other locales require their own source.
                 names["es"] = [row["es"], row["source"]]

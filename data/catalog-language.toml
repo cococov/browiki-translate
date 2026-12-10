@@ -357,7 +357,9 @@ description = ["Learn how the four seal quests allow guilds to forge divine item
 ["2126"]
 revision = 44229
 source = "Desafio das Desilusões"
-description = ["The Portuguese guide describes a challenge reached through a sunflower in the guild castle. The source marks it as future content.", "La guía portuguesa describe un desafío al que se accede por un girasol en el castillo del gremio. La fuente lo identifica como contenido futuro."]
+description = ["Explore the trials of Okolnir and the materials for Asprika and Brynhild. This guide predates the update.", "Consulta las pruebas de Okolnir y los materiales para crear Asprika y Brunilda. Esta guía es anterior a la actualización."]
+title = ["The Okolnir Challenge", "El desafío de Okolnir"]
+
 
 ["2127"]
 revision = 21469
@@ -408,6 +410,8 @@ title = ["The Lost Knife", "El cuchillo perdido"]
 revision = 27813
 source = "Espada do Chefe"
 title = ["The Chief’s Sword", "La espada del jefe"]
+description = ["Investigate the theft of the Chief’s sword in Kunlun. A bug in the dungeon search currently prevents quest completion.", "Investiga el robo de la espada del jefe de Kunlun. Un error en la búsqueda en la mazmorra impide completar la misión."]
+
 
 ["2140"]
 revision = 27809
@@ -524,6 +528,8 @@ description = ["Protect Rekenber’s mysterious shipment from its attackers. The
 revision = 50006
 source = "A Empresa"
 description = ["Enter Rekenber’s laboratory through the sewers in Lighthalzen and investigate what happened to its test subjects.", "Entra en el laboratorio de Rekenber por las alcantarillas de Lighthalzen e investiga qué les ocurrió a los sujetos de sus experimentos."]
+title = ["The Company", "La empresa"]
+
 
 ["2168"]
 revision = 41310
@@ -808,6 +814,8 @@ description = ["Investigate the local legend of Iara, a mermaid said to enchant 
 revision = 47714
 source = "Serviço Felino"
 description = ["Contact the agency at the expedition camp to unlock services such as storage and teleportation in the New World.", "Contacta con la agencia en el campamento de la expedición para desbloquear servicios de almacén y teletransporte en el Nuevo Mundo."]
+title = ["Cat Hand Services", "Servicios de la Pata de Gato"]
+
 
 ["2228"]
 revision = 40660
@@ -867,7 +875,9 @@ description = ["Start at Eden Group headquarters to reach the New World with hel
 ["2245"]
 revision = 39925
 source = "A Ordem Secreta de Doha"
-description = ["Begin with the NPC “Inspector Doha” at mid_campin (168, 170). The quest requires base level 70.", "Empieza con el personaje «Capitán de la Guardia Avalanche» en mid_campin (168, 170). Necesitas nivel base 70."]
+description = ["Help Inspector Doha investigate the thief in El Dicastes and unlock Scaraba Hole.", "Ayuda al inspector Doha a investigar al ladrón de El Dicastes y desbloquea el Agujero de Scaraba."]
+title = ["Secret Order from Doha", "Orden secreta de Doha"]
+
 
 ["2246"]
 revision = 27999
@@ -930,6 +940,8 @@ description = ["Cross the maze in Bifröst, where adventurers lose their way in 
 revision = 39008
 source = "Reunião Regular dos Gatos"
 description = ["Begin with the NPC “Dolangmal” at prontera (114, 77). The quest requires base level 60.", "Empieza con el personaje «Dolangmal» en prontera (114, 77). Necesitas nivel base 60."]
+title = ["Malangdo regular meeting", "Reunión ordinaria de Malangdo"]
+
 
 ["2261"]
 revision = 39020
@@ -1072,6 +1084,8 @@ description = ["Speak to Mayor Jun Kardui and investigate who is funding researc
 revision = 34268
 source = "Prisioneiro Suspeito"
 title = ["The Suspicious Prisoner", "El prisionero sospechoso"]
+description = ["Find Clever in Eclage Prison and help Hiel unlock enchantments for the Ettlang Keepsake.", "Busca a Inteligente en la prisión de Eclage y ayuda a Hiel a desbloquear los encantamientos de Recuerdos de Ettlang."]
+
 
 ["2300"]
 revision = 28018
@@ -2155,7 +2169,9 @@ description = ["Help Sigma persuade Kappa and Lambda to spare their creator’s 
 ["10104"]
 revision = 47762
 source = "Ortus Aqua"
-description = ["Meet the automaton Seiyu in Varmunt’s mansion and choose from daily requests, with hunting tasks at base levels 130 and 180.", "Busca al autómata Seiyu en la mansión de Varmunt y elige entre sus encargos diarios, con misiones de caza de nivel base 130 y 180."]
+description = ["Talk to Seiyu in Varmunt’s mansion to take daily Floating Garden quests. Normal mode requires level 130 and Hard mode requires level 180.", "Habla con Seiyu en la mansión de Varmunt para aceptar misiones diarias del Jardín Suspendido. El modo normal requiere nivel 130 y el difícil, nivel 180."]
+title = ["Floating Garden", "Jardín Suspendido"]
+
 
 ["10105"]
 revision = 43722
@@ -2446,6 +2462,8 @@ description = ["Enter the illegal magic tournament held late at night in Geffen 
 revision = 49703
 source = "Queda do Aeroplano"
 description = ["After Captain Ferlock’s airship crashes, help the expedition explore the island and investigate the monsters affected by the shattered Stone of Ymir.", "Tras la caída de la aeronave del capitán Ferlock, ayuda a la expedición a explorar la isla e investigar a los monstruos afectados por los fragmentos de la Piedra de Ymir."]
+title = ["Airship Crash", "Caída de la Aeronave"]
+
 
 ["11824"]
 revision = 49962
@@ -3358,3 +3376,36 @@ description = ["Deal ranged Water damage with your dragon’s breath. Learn how 
 revision = 39129
 source = "Mora"
 description = ["Find your way to Mora beneath Bifröst, meet the villagers and spend Mora Coins on equipment and enchants.", "Descubre cómo llegar a Mora bajo Bifröst, conoce a sus habitantes y usa las monedas de Mora para comprar y encantar equipo."]
+
+["10049"]
+revision = 52070
+source = "Roleta"
+description = ["Learn how to earn roulette spins on the GnJoy Americas website and track your progress toward Ymir’s Blessing.", "Descubre cómo conseguir giros de la ruleta en el sitio de GnJoy Americas y consultar el progreso de la Bendición de Ymir."]
+
+
+["10526"]
+revision = 51617
+source = "Manipular Poção"
+description = ["Create medicines with Bionic Pharmacy. Each use consumes 1 Beaker and yields up to 15 items at level 5.", "Crea medicamentos con Manipular Poción. Cada uso consume 1 Vaso de Precipitados y permite producir hasta 15 objetos en el nivel 5."]
+
+["139"]
+revision = 42675
+source = "Eclage"
+description = ["Find Eclage’s shops, buff schedule, quests and costume recipes, along with the route to Bifröst Tower.", "Consulta las tiendas, los horarios de las bonificaciones, las misiones y las recetas de disfraces de Eclage."]
+
+["10940"]
+revision = 52068
+source = "Reputação"
+description = ["Check your reputation with each community, earn points and unlock discounts, services and items.", "Consulta tu reputación en cada comunidad, gana puntos y desbloquea beneficios, servicios y objetos."]
+
+
+["2351"]
+revision = 44630
+source = "Mudança de Classe: Renegados"
+description = ["Advance from Stalker to Shadow Chaser by solving the Shadow Workshop puzzles and collecting three keys.", "Resuelve los acertijos del Taller de sombras y reúne tres llaves para pasar de Perseguidor a Perseguidor de Sombras."]
+
+
+["10969"]
+revision = 47825
+source = "Mansão da Desilusão"
+description = ["Reserve the Villa of Deception with Aira in Gray Wolf Village. Bring at least two players and a key for each member on Hard mode.", "Reserva la Mansión de la Desilusión con Aira en el Pueblo del Lobo Gris. Necesitas al menos dos jugadores y, en modo difícil, una llave por integrante."]

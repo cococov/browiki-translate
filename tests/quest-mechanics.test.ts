@@ -153,3 +153,15 @@ test("Soul buffs, Call Homunculus and Convenio link their regional prerequisites
   assert.match(articleText(8572, "en"), /restore the target’s SP at the cost of your own HP/);
   assert.match(articleText(8572, "es"), /tus familiares/);
 });
+
+test("Shadow Chaser lists all eight shifts for each localized keyword", () => {
+  for (const locale of ["en", "es"] as const) {
+    const article = articleText(2351, locale);
+    for (let shift = 1; shift <= 8; shift++) {
+      const row = ["HONESTY", "HONESTIDAD", "HONESTIDADE"].map(word =>
+        Array.from(word, c => String.fromCharCode(65 + (c.charCodeAt(0) - 65 + shift) % 26)).join("")
+      ).join(" / ");
+      assert.ok(article.includes(row), `Missing shift ${shift} in ${locale}`);
+    }
+  }
+});

@@ -217,7 +217,8 @@ def localized_item_label(node, source, current, locale, client=None, glossary=No
             body = re.sub(r"^(?:\+\d+|" + re.escape(refine[1][1:]) + r")\s+", "", current.strip())
             if suffix and body.endswith(suffix.strip()):
                 body = body[:-len(suffix.strip())].rstrip()
-            label = f"{refine[1]} {body}"
+            # Spanish descriptions can put the refinement after the equipment.
+            label = body if body.endswith(" " + refine[1]) else f"{refine[1]} {body}"
     elif (qty := QUANTITY.fullmatch(bare)):
         amount, noun = qty.groups()
         plural = FORMS.get((item, noun.casefold()), {}).get(locale)

@@ -14,6 +14,20 @@ from translate_articles import reviewed_coordinate
 ROOT = Path(__file__).resolve().parents[1]
 # Each expression belongs to one row or paragraph in the cited revision.
 CASES = (
+    (10969, 47825, "block", r"Dois jogadores.*até 3 segundos",
+     r"Two players must talk to the same NPC within 3 seconds", r"Dos jugadores.*diferencia máxima de 3 segundos"),
+    (2351, 44630, "li", r"FRIO digite 30",
+     r"COLD \(EN\) → 20, FRÍO \(ES\) → 32, FRIO \(PT-BR\) → 30",
+     r"COLD \(EN\) → 20, FRÍO \(ES\) → 32, FRIO \(PT-BR\) → 30"),
+    (10104, 47762, "li", r"não poderá fazer o modo Normal e o Difícil no mesmo dia",
+     r"cannot complete both Normal and Hard modes on the same day", r"No puedes hacer el modo normal y el difícil el mismo día"),
+    (2126, 44229, "li", r"65 de Economia e 30 de Defesa",
+     r"more than 65 Economy and more than 30 Defense", r"más de 65 de Economía y más de 30 de Defensa"),
+    (153, 42587, "li", r"30% de chance de falha e custa 30",
+     r"30% chance of failure and costs 30", r"30 % de probabilidad de fallar y cuesta 30"),
+    (2129, 27801, "tr", r"\+4 arma de nível 4", r"\+4 level 4 weapon", r"arma de nivel 4 \+4"),
+    (9970, 40939, "li", r"Celine Falsificada com 10%.*diferença de 30%",
+     r"Fake Celine appears with 10% HP.*30% difference", r"Celine falsa aparece con un 10 % de HP.*diferencia del 30 %"),
     (9012, 41315, "li", r"3\.500\.000 de EXP de base, 2\.500\.000 de classe e 5",
      r"3,500,000 Base EXP, 2,500,000 Job EXP and 5", r"3\.500\.000 de EXP base, 2\.500\.000 de EXP de clase y 5"),
     (9012, 41315, "tr", r"\+9 Bastão do Sobrevivente .*125 Pedra Ilusional",

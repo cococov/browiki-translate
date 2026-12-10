@@ -2748,22 +2748,6 @@
           "client"
         ]
       }
-    },
-    "instance:sonho_sombrio": {
-      "names": {
-        "pt": [
-          "Sonho Sombrio",
-          "browiki"
-        ],
-        "es": [
-          "El Sueño Sombrío",
-          "client"
-        ],
-        "en": [
-          "The Shadowed Dream",
-          "client"
-        ]
-      }
     }
   },
   "linkedForms": {
@@ -4194,6 +4178,42 @@
       "code": "MG_M_UNDEAD_KNIGHT",
       "sourcePage": 9969,
       "pt": "Cavaleiro Desmorto"
+    },
+    "1929": {
+      "key": "RooB",
+      "code": "BAPHOMET_I",
+      "sourcePage": 2209,
+      "pt": "Bafomé Selado"
+    },
+    "21318": {
+      "key": "oJEB",
+      "code": "EP18_MD_SANARE_R",
+      "sourcePage": 10969,
+      "pt": "Protetora da Deusa"
+    },
+    "21319": {
+      "key": "npEB",
+      "code": "EP18_MD_HEARTHUNTER_R2",
+      "sourcePage": 10969,
+      "pt": "Caça-Coração Vigia"
+    },
+    "21377": {
+      "key": "n5EB",
+      "code": "EP18_MD_SANARE_L",
+      "sourcePage": 10969,
+      "pt": "Guardiã da Deusa"
+    },
+    "21378": {
+      "key": "nJEB",
+      "code": "EP18_MD_HEARTHUNTER_L",
+      "sourcePage": 10969,
+      "pt": "Caça-Coração Guardião"
+    },
+    "2036": {
+      "key": "nIoB",
+      "code": "VALKYRIE_N",
+      "sourcePage": 2352,
+      "pt": "Pesadelo da Valquíria"
     }
   },
   "statTooltips": {
@@ -5741,5 +5761,9 @@
       "revision": 32774,
       "pt": "A Grande Ferida"
     }
+  },
+  "instanceQuestNames": {
+    "9355": 16215,
+    "10104": 16437
   }
 }

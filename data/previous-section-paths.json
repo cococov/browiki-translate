@@ -2289,11 +2289,26 @@
   "2355:en": {
     "wiki-start": [
       "the-ninja-equipment"
+    ],
+    "user-content-Cria.C3.A7.C3.A3o": [
+      "creation"
+    ],
+    "user-content-Encantamento": [
+      "the-enchantment"
+    ],
+    "user-content-Encantos": [
+      "the-charm"
     ]
   },
   "2355:es": {
     "wiki-start": [
       "equipos-ninja"
+    ],
+    "user-content-Cria.C3.A7.C3.A3o": [
+      "creacion"
+    ],
+    "user-content-Encantos": [
+      "encanto"
     ]
   },
   "2356:en": {
@@ -2575,11 +2590,17 @@
   "8557:en": {
     "user-content-Constru.C3.A7.C3.A3o_do_Personagem": [
       "construction-of-the-character"
+    ],
+    "user-content-Encantos_e_Sombrios": [
+      "famous-and-shadow"
     ]
   },
   "8557:es": {
     "user-content-Constru.C3.A7.C3.A3o_do_Personagem": [
       "construccion-del-personaje"
+    ],
+    "user-content-Encantos_e_Sombrios": [
+      "encantos-y-sombras"
     ]
   },
   "8694:en": {
@@ -2730,6 +2751,9 @@
   "9983:en": {
     "wiki-start": [
       "the-bandit-bubbles"
+    ],
+    "user-content-Miss.C3.B5es_di.C3.A1rias": [
+      "daily-missions"
     ]
   },
   "9983:es": {
@@ -5828,6 +5852,252 @@
     ],
     "user-content-Miss.C3.B5es_de_Surr": [
       "mision-de-surr"
+    ]
+  },
+  "139:en": {
+    "user-content-Visuais": [
+      "the-visual"
+    ]
+  },
+  "139:es": {
+    "user-content-Visuais": [
+      "visualidad"
+    ]
+  },
+  "153:en": {
+    "user-content-O_Farol": [
+      "the-farol"
+    ]
+  },
+  "153:es": {
+    "user-content-O_Farol": [
+      "el-farol"
+    ]
+  },
+  "2126:en": {
+    "wiki-start": [
+      "the-challenge-of-disappointments"
+    ],
+    "user-content-O_Presente_da_Valqu.C3.ADria": [
+      "the-gift-of-valkyria"
+    ]
+  },
+  "2126:es": {
+    "wiki-start": [
+      "el-desafio-de-las-decepciones"
+    ],
+    "user-content-O_Presente_da_Valqu.C3.ADria": [
+      "el-regalo-de-la-valqueria"
+    ]
+  },
+  "2257:en": {
+    "wiki-start": [
+      "regular-cats-meeting"
+    ]
+  },
+  "2257:es": {
+    "wiki-start": [
+      "reunion-regular-de-gatos"
+    ]
+  },
+  "6528:en": {
+    "user-content-Limpando_o_Caminho": [
+      "cleaning-the-road"
+    ],
+    "user-content-Registro_de_Mem.C3.B3rias": [
+      "registration-of-memories"
+    ]
+  },
+  "6528:es": {
+    "user-content-Limpando_o_Caminho": [
+      "limpiando-el-camino"
+    ],
+    "user-content-Registro_de_Mem.C3.B3rias": [
+      "registro-de-memorias"
+    ],
+    "user-content-Relat.C3.B3rio_Di.C3.A1rio_de_N.C3.BAcleos": [
+      "el-informe-diario-de-los-nucleos"
+    ],
+    "user-content-Relat.C3.B3rio_Di.C3.A1rio_de_Energia": [
+      "el-informe-diario-de-energia"
+    ],
+    "user-content-Relat.C3.B3rio_Di.C3.A1rio": [
+      "el-informe-diario"
+    ]
+  },
+  "7234:en": {
+    "user-content-Velho_Amigo": [
+      "old-friend"
+    ],
+    "user-content-Favor_Vampiresco": [
+      "please-vampire"
+    ],
+    "user-content-Melhorando_o_Ambiente": [
+      "improving-the-environment"
+    ],
+    "user-content-Coleta_de_Luz": [
+      "the-collection-of-light"
+    ],
+    "user-content-Umidade_em_Excesso": [
+      "excess-humidity"
+    ],
+    "user-content-Controlando_a_Escurid.C3.A3o": [
+      "control-of-the-darkness"
+    ],
+    "user-content-Ei_Chifrudo": [
+      "the-chifrudo"
+    ]
+  },
+  "7234:es": {
+    "user-content-Velho_Amigo": [
+      "viejo-amigo"
+    ],
+    "user-content-Favor_Vampiresco": [
+      "por-favor-vampiresco"
+    ],
+    "user-content-Melhorando_o_Ambiente": [
+      "mejorar-el-medio-ambiente"
+    ],
+    "user-content-Coleta_de_Luz": [
+      "recogida-de-luz"
+    ],
+    "user-content-Umidade_em_Excesso": [
+      "humedad-en-exceso"
+    ],
+    "user-content-Controlando_a_Escurid.C3.A3o": [
+      "controlando-la-oscuridad"
+    ],
+    "user-content-Ei_Chifrudo": [
+      "wiki-section"
+    ]
+  },
+  "10049:en": {
+    "user-content-Visuais_anteriores": [
+      "previous-visual"
+    ],
+    "user-content-B.C3.AAn.C3.A7.C3.A3o_de_Ymir": [
+      "blessings-of-ymir"
+    ]
+  },
+  "10049:es": {
+    "user-content-Visuais_anteriores": [
+      "vistas-anteriores"
+    ],
+    "user-content-B.C3.AAn.C3.A7.C3.A3o_de_Ymir": [
+      "la-bendicion-de-ymir"
+    ]
+  },
+  "10104:es": {
+    "wiki-start": [
+      "jardin-flotante"
+    ]
+  },
+  "10526:en": {
+    "user-content-F.C3.A1rmacos": [
+      "drugs"
+    ]
+  },
+  "2227:en": {
+    "wiki-start": [
+      "the-felino-service"
+    ]
+  },
+  "2227:es": {
+    "wiki-start": [
+      "servicio-felino"
+    ]
+  },
+  "2245:en": {
+    "wiki-start": [
+      "the-secret-order-of-doha"
+    ]
+  },
+  "2245:es": {
+    "wiki-start": [
+      "la-orden-secreta-de-doha"
+    ]
+  },
+  "7864:en": {
+    "user-content-Coleta_de_Frutas": [
+      "the-collection-of-fruits"
+    ],
+    "user-content-Reparando_a_Rachadura": [
+      "repair-the-rack"
+    ],
+    "user-content-Chef_Nyas": [
+      "the-chef-nyas"
+    ],
+    "user-content-Gatos_em_Perigo": [
+      "cats-in-danger"
+    ],
+    "user-content-Doce_Estelar": [
+      "sweet-star"
+    ]
+  },
+  "7864:es": {
+    "user-content-Coleta_de_Frutas": [
+      "recogida-de-frutas"
+    ],
+    "user-content-Reparando_a_Rachadura": [
+      "reparacion-de-la-racha"
+    ],
+    "user-content-Chef_Nyas": [
+      "el-jefe-nyas"
+    ],
+    "user-content-Gatos_em_Perigo": [
+      "los-gatos-en-peligro"
+    ],
+    "user-content-Doce_Estelar": [
+      "dulce-estrella"
+    ]
+  },
+  "9906:en": {
+    "user-content-Equipamentos_Excelion": [
+      "the-excelion-equipment"
+    ]
+  },
+  "9906:es": {
+    "user-content-Equipamentos_Excelion": [
+      "equipos-excelion"
+    ]
+  },
+  "9977:en": {
+    "user-content-Miss.C3.A3o_de_acesso": [
+      "mission-of-access"
+    ],
+    "user-content-Fabrica.C3.A7.C3.A3o": [
+      "manufacture"
+    ]
+  },
+  "10940:es": {
+    "user-content-Locais": [
+      "local"
+    ]
+  },
+  "10969:en": {
+    "user-content-Mec.C3.A2nicas_da_batalha": [
+      "mechanics-of-battle"
+    ]
+  },
+  "10969:es": {
+    "user-content-Mec.C3.A2nicas_da_batalha": [
+      "mecanicas-de-la-batalla"
+    ]
+  },
+  "11590:en": {
+    "wiki-start": [
+      "airplane-crash"
+    ],
+    "user-content-Miss.C3.B5es_de_Ca.C3.A7a": [
+      "the-hunting-missions"
+    ],
+    "user-content-B.C3.B4nus_aleat.C3.B3rios": [
+      "random-bonus"
+    ]
+  },
+  "11590:es": {
+    "wiki-start": [
+      "caida-del-aeronave"
     ]
   }
 }

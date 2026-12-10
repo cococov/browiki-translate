@@ -1,5 +1,20 @@
 [
   {
+    "page": 64,
+    "revision": 52106,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:27179": "Checked all 26 Valkyrie’s Whisper locations against Navi_Npc 25609–25621 and 27172–27184, including Shadow Workshop and Geffen Tower. Restored job and base level thresholds and retained restrictions on paid changes.",
+      "class:wiki-11075": "Druids, Karnos and Alitea follow bROWiki until client class names are available."
+    },
+    "provisionalTerms": [
+      "class:wiki-11075"
+    ]
+  },
+  {
     "page": 73,
     "revision": 19413,
     "locales": [
@@ -328,6 +343,18 @@
     ]
   },
   {
+    "page": 139,
+    "revision": 42675,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npcs": "Navigation 14383, 22436 and 14509–14512 confirm the cat, Mayor Jun Kardui, Naphara, Nattuer, Plafina and Paltu. Item 6081 is Splendide Coin."
+    },
+    "provisionalTerms": []
+  },
+  {
     "page": 140,
     "revision": 44200,
     "locales": [
@@ -401,7 +428,9 @@
       "es"
     ],
     "notes": {
-      "item:47960": "The linked text is +200 in an HP enchantment range (+100, +200, +300). Revision 42587 supplies no item name. Neither LATAM item table includes this ID; retain the numeric label."
+      "item:47960": "The linked text is +200 in an HP enchantment range (+100, +200, +300). Revision 42587 supplies no item name. Neither LATAM item table includes this ID; retain the numeric label.",
+      "npc:24862": "Client tPKfCA shows 20 for enchanting, y/KfCA requires 30 for reset, x/KfCA warns of equipment loss. Revision 42587 also says 20 after a successful reset. Both figures are distinguished without assuming a refund.",
+      "map:anthell01": "Client anthell01/02 confirms Morroc Ant Hell. Matched all four Rift items to 15141, 22075, 20779 and 19033."
     },
     "provisionalTerms": [
       "item:47960"
@@ -1363,6 +1392,21 @@
     }
   },
   {
+    "page": 2126,
+    "revision": 44229,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "okolnir": "Y55UAg names Okolnir. Dialogue ap5UAg explicitly says over 65 and over 30, so the source and the client thresholds are both shown. /4kB, AIoB and AYoB identify the Wish Maiden and garden monsters.",
+      "crystals": "The Ravies sisters and crystal colors follow the revision. The similarly named Pink Crystal entry is not specifically tied to ID 1397."
+    },
+    "provisionalTerms": [
+      "crystals"
+    ]
+  },
+  {
     "page": 2127,
     "revision": 21469,
     "locales": [
@@ -1373,6 +1417,32 @@
       "monster:1251": "Cavaleiro da Tempestade is 1251 in all three client navigation tables. Revision 21469 links both Stormy Knight and Hatii to 1252. The other two labels Leão de Vinhas and Leão da Montanha are attached to each other’s IDs: the client establishes 1991 TENDRILRION and 1989 HILLSRION respectively.",
       "monster:1949": "The source identifies consecutive guardian IDs 1949 and 1950. Adjacent native monster text keys VYoB and VooB name Sword Guardian and Bow Guardian; these two IDs have no entry in the local navigation manifest. Both original IDs and contextual names have been retained."
     }
+  },
+  {
+    "page": 2128,
+    "revision": 27800,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "dialogue": "Client script cc8984e2 contains the choices and all three poems. The menus are rows 725, 733, 738, 742, 744 and 829, 837, 844, 847, 849. Berling recites rows 910–914. DgMwAg confirms Grer instead of Greg.",
+      "npc:19857": "Navi_Npc 19856–19858 and dialogue 5/8vAg confirm Bard, Studying Scholar and Praying Man. Spanish preserves Estudiar becario as the exact client label."
+    },
+    "provisionalTerms": []
+  },
+  {
+    "page": 2129,
+    "revision": 27801,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:19822": "Roskva gives a random route between the four Dwarf Blacksmiths 19823–19826. Dialogue BW0rAg and CW0rAg give High House and False Sun. 4GwrAg displays Blaze in both languages. H2wrAg and NGwrAg preserve the Spanish menu choices Strike Head and Dodge.",
+      "quest:reward": "iWsrAg and imsrAg distinguish class-specific and random rewards. The table follows the client class names, including Crusader, Dancer, Assassin and Rogue. Tialfi needs 50 of each ore. Preserve the +4 minimum and possible equipment loss."
+    },
+    "provisionalTerms": []
   },
   {
     "page": 2130,
@@ -1389,6 +1459,18 @@
     ]
   },
   {
+    "page": 2134,
+    "revision": 21496,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "item:7234": "Checked spirit handoffs, class-specific tasks, active falcon, both 100-minute waits, and group of 6 to 10 online. Client gC5EAw, 4y5EAw, Cy9EAw, Oy9EAw confirm Hermod, Atila, Cecil and Diligo."
+    },
+    "provisionalTerms": []
+  },
+  {
     "page": 2135,
     "revision": 34341,
     "locales": [
@@ -1400,6 +1482,18 @@
       "recipe:green-dye": "Java Dullihan lists 5 Blue Herbs, 20 Green Herbs and 20 Yellow Herbs, plus a Counteragent, a Mixture and an Empty Bottle (tOCyAQ). The Portuguese article adds 20 Red Herbs. Their required quantity for green dye is zero.",
       "recipe:blue-dye": "The Portuguese table gives a fee of 3,600 Zeny. Java Dullihan explicitly requests 3,500 Zeny in EN and ES regional dialogue s+CyAQ."
     }
+  },
+  {
+    "page": 2139,
+    "revision": 27813,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:17680": "Compared Kunlun, Geffen and Doctor steps with client 22274b, including the no-sweating choice pM84AQ rather than the source no-fever paraphrase. Fixed missing parenthesis at 191,159, kept all 15 search points and inability to finish."
+    },
+    "provisionalTerms": []
   },
   {
     "page": 2142,
@@ -1538,6 +1632,19 @@
     ]
   },
   {
+    "page": 2167,
+    "revision": 50006,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:16525": "The house entrance is in Lighthalzen. The client lists Setsu inside at lhz_in03 (32,162). Dialogue uybX, wybX and 0ibX give the pendant, gentle reply and comfort choices, including the client spelling Ofrercerle.",
+      "npc:16533": "Slierre dialogue KSfX through USfX identifies both research options and the interrupted response PifX. Navi_Npc 19007 identifies the shop as Toy Merchant and 16532 identifies the Mad Scientist. Keep the more-than-50% gate and 24-hour retry."
+    },
+    "provisionalTerms": []
+  },
+  {
     "page": 2168,
     "revision": 41310,
     "locales": [
@@ -1547,6 +1654,19 @@
     "notes": {
       "quest:experience": "Revision 41310 repeats levels 50–75 for all three payouts. The 76–90 and 91+ boundaries match the conditional checks (>75 and >90) in https://github.com/rathena/rathena/blob/master/npc/quests/quests_lighthalzen.txt. The edition retains the amounts 19,800, 40,000 and 70,000 from bROWiki; the LATAM server payout at each boundary has not been independently measured."
     }
+  },
+  {
+    "page": 2169,
+    "revision": 33561,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:16396": "vZLS and wZLS confirm the Red Tonic and Oh, right replies. CZPS identifies the gentleman. mpPS, n5PS, o5PS and vpPS confirm Benith’s dialogue and the exact Kafra Corporation password. Keep both Brasília time windows.",
+      "npc:16419": "AJTS, A5TS, B5TS and DpTS identify the archive options and search engine. Preserve 738495, lowercase shinokas, area 1-5 and the separate three-minute wait and archive limit."
+    },
+    "provisionalTerms": []
   },
   {
     "page": 2170,
@@ -1672,6 +1792,18 @@
     }
   },
   {
+    "page": 2209,
+    "revision": 40121,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "monster:1929": "RooB and xYxNCA identify Unsealed Baphomet / Baphomet Sellado. Client toxNCA, sySlAQ, Navi 18625–18626 identify the soul, entrance, Friar Patrick and Rust Blackhand. Checked all five seal positions, 30-second petrification, three-minute lockout, one-hour limit and materials."
+    },
+    "provisionalTerms": []
+  },
+  {
     "page": 2210,
     "revision": 39872,
     "locales": [
@@ -1692,6 +1824,21 @@
     "notes": {
       "quest:rayan-moore": "The Portuguese guide abbreviates the name as Ryan in one step and option. The dialogue key AlIS is Rayan?! in PT and EN and ¡¿Rayan?! in ES, consistent with the linked sequel."
     }
+  },
+  {
+    "page": 2227,
+    "revision": 47714,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npcs": "Navi_Npc 13568, 13631–13634 and 18419 confirm the advisors. The 15-second cast in the fishing section refers to fishing, as the fishing gear and rewards show.",
+      "item:2443": "Descriptive name based on Botas de Pescador at revision 47714. No matching client label."
+    },
+    "provisionalTerms": [
+      "item:2443"
+    ]
   },
   {
     "page": 2231,
@@ -1741,6 +1888,21 @@
     }
   },
   {
+    "page": 2245,
+    "revision": 39925,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "quest:7186": "Client 4910f7 confirms Doha, Shay, three informants, guards and the six HesLanta answers. Preserved localized nameplate mismatches with roles, exact English LATAM passphrase, two sets of three certificates and three stacks of 11.",
+      "npc:14132": "BK at dic_fild01 231 174 is identified in dialogue despite broken nameplates. Bal El Borracho follows revision 39925 pending confirmation of elevator label."
+    },
+    "provisionalTerms": [
+      "npc:14132"
+    ]
+  },
+  {
     "page": 2247,
     "revision": 47706,
     "locales": [
@@ -1762,6 +1924,19 @@
       "npc:14280": "Navi_Npc names the researcher Raffle Researcher / Sombra negra / Pesquisador de Mora. Spanish dialogue uses Investigador Rafflesia. The creature appears as ??? in Spanish. Fishee is the name to type.",
       "quest:5020": "QuestInfo 5020 and dialogue KdJN indicate approximately 24 hours for the first analysis. The Portuguese guide gives 23. The later waits of 6 and 12 hours are separate.",
       "dialogue:reset": "Bully anyway. / Continúa atormentando. resets the 30 wins. The later family search requires Fishee."
+    },
+    "provisionalTerms": []
+  },
+  {
+    "page": 2257,
+    "revision": 39008,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "quest:11210": "QuestInfo 11210–11215 identifies the meeting. ReKVAQ and UOKVAQ confirm the travel options. JTSLAQ identifies Scottfold. Navi_Npc 18463 and 24832 identify Biscuit and Pipielle. Recover the five-cat order and the 30-second pile respawn.",
+      "npc:18464": "jTWLAQ confirms the water choice. ozWLAQ, sTWLAQ, tjWLAQ and uzWLAQ identify all four skin patches, including Piel de naranja in the Spanish label. Carry full buckets weighing 300 each while keeping some empty to prevent the dialogue from closing."
     },
     "provisionalTerms": []
   },
@@ -1924,6 +2099,19 @@
     "provisionalTerms": []
   },
   {
+    "page": 2299,
+    "revision": 34268,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:14502": "Navi_Npc and /Ttm name the prisoner Clever and Inteligente. qTxm uses Clever in both languages for the typed answer. Azxm, EDxm, FTxm, KTxm and zzxm supply dialogue choices. qT1m and Wj5m identify Monthly Eclage and Hiel’s Workshop.",
+      "item:2915": "The character Etran appears as Etran in dialogue TT1m, but the item is Ettlang Keepsake. Item 6539 displays Old Left Lapine and Vieja izquierda Lapine. Preserve two gems of each color, 10 coins per enchant or reset and the guaranteed pair of stones."
+    },
+    "provisionalTerms": []
+  },
+  {
     "page": 2300,
     "revision": 28018,
     "locales": [
@@ -1958,6 +2146,21 @@
     }
   },
   {
+    "page": 2324,
+    "revision": 38861,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npcs": "Navi_Npc 20830, 20332, 20335, 25574–25575 and 21000–21001 identify all contacts. RnPIBg and 6HPIBg confirm the Academy prompt and desk.",
+      "return": "The return to Miller follows the source menu. XzfQAg confirms the offer of transport but not the exact choice."
+    },
+    "provisionalTerms": [
+      "return"
+    ]
+  },
+  {
     "page": 2330,
     "revision": 43967,
     "locales": [
@@ -1967,6 +2170,19 @@
     "notes": {
       "quest:hunter-test": "The regional prompt jq2aBg gives the target name as Job Change Monster / Monstruos de cambio de clase. fK2aBg confirms at least four targets and the switch. The ten interview choices and escape option are transcribed from the same dialogue archive."
     }
+  },
+  {
+    "page": 2331,
+    "revision": 39038,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:22150": "Copied 30 individual highlighted lines from client script 66f403, rows 91–120, preserving all punctuation and client spellings. Verified initial choices and /+GmBg, AOKmBg for the reward branches.",
+      "npc:20155": "d6eRAg confirms Snowysnow? / ¿Nieve-nevín? and DqiRAg confirms the clown topic. Navi_Npc 20152 and 20155–20162 supply the names and coordinates in Lutie."
+    },
+    "provisionalTerms": []
   },
   {
     "page": 2337,
@@ -2004,6 +2220,49 @@
       "monster:2035": "The bROWiki link calls 2035 Pedra Oca on this quest. The regional job-change journal 11111 calls the object hollow stone / Piedra de la futilidad. Other pages use this ID for manifestations of elemental energy, so the quest label is kept local.",
       "quest:blue-aura": "The orb carriers in Splendide are W_NAGA (2047) and W_BRADIUM_GOLEM (2049), both called Magic Monster by the client. The timed trial instead links NAGA (1993) and BRADIUM_GOLEM (2024). Journal 11107 identifies the equipment requirement and the two targets."
     }
+  },
+  {
+    "page": 2351,
+    "revision": 44630,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:20546": "Script 2e8462 keys 8ZPlAg, iZXlAg, p5XlAg and mpTlAg confirm localized clues. Kept eight original HONESTIDADE codes alongside derived shifts for HONESTY and HONESTIDAD. Success rows 537/546/548 give 24/25/20 EN, 27/22/32 ES, 34/12/30 PT-BR.",
+      "npc:20561": "No live server test. Spanish note +pXlAg is malformed, so the Spanish interpretation of turn and shake follows the next client line /ZXlAg. Treat acceptance of localized inputs as provisional."
+    },
+    "provisionalTerms": [
+      "npc:20561"
+    ]
+  },
+  {
+    "page": 2352,
+    "revision": 50765,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:20392": "Navi_Npc 20390–20394 distinguish the Praying Priest, Priest Dayan, Praying Nun and Valkyrie's Illusion. PtjXAg supplies the exact pilgrimage phrases in three languages. l9jXAg and 69jXAg confirm Meditation and Touch her.",
+      "monster:2036": "The monster list nIoB displays The Knightmare of Valkyrie and Pesadilla de Valkiria. Dialogue I9nXAg uses Valkyrie's Nightmare. Keep both horn collections, the instruction to dismiss only after the first hunt and the wait for the test timeout on death.",
+      "item:12797": "EdnXAg and GtnXAg describe the scroll that summons Valkyrie Anghilde’s avatar and Alt + click. Use a descriptive label pending the inventory name. Item 6154 is Broken Horn Pipe and 23585 identifies the level 100 box."
+    },
+    "provisionalTerms": [
+      "item:12797"
+    ]
+  },
+  {
+    "page": 2355,
+    "revision": 41311,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npcs": "Navigation 20373–20379, 20383, 20388 and 20389 confirm the crafting contacts. Items 13301 and 7098 confirm the localized names. Crafting failure and guaranteed enchanting are distinct."
+    },
+    "provisionalTerms": []
   },
   {
     "page": 2357,
@@ -2220,6 +2479,19 @@
       "monster:3253": "The LATAM client identity JT_SYS_MSG and i18n entry k4wB show System Message / Mensaje del Sistema / Glitch do Sistema. The instance dialogue file 7652d098cab0551ac517ba175b3b9d1eb8cb99a202168f561500e4619aff3d79 row hvp6Bw matches the source label Mensagem do Sistema.",
       "quest:1038,11379": "The author of revision 40640 gives a reset at 4 a.m. LATAM journal entry 1038 simply says to return tomorrow. Entry 11379 specifies 23 hours in EN and ES. Both timings appear in the guide and a live cooldown check remains open."
     }
+  },
+  {
+    "page": 6528,
+    "revision": 47340,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "verus": "IDs 3154–3156 identify the robots. Navi_Npc 22677, 22686, 22864, 22689, 22691 and 22688 confirm the quest contacts. Dialogue Z/raCw names the Record Player.",
+      "records": "22691 is the first-day variant. Five possible days are preserved in the instructions."
+    },
+    "provisionalTerms": []
   },
   {
     "page": 6530,
@@ -2601,6 +2873,18 @@
     }
   },
   {
+    "page": 7234,
+    "revision": 47339,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "quest:5425": "QuestInfo 5425, 5428, 5431, 5436, 5439, 5442 and 5445 supply the seven headings. Keep the prisoner numbers separate from map coordinates. Navi_Npc 23362–23366 confirms the five Dark Shape locations. The four flower tiers are 100, 50, 30 and 10 percent and failed flowers are consumed."
+    },
+    "provisionalTerms": []
+  },
+  {
     "page": 7235,
     "revision": 41088,
     "locales": [
@@ -2873,6 +3157,19 @@
     ]
   },
   {
+    "page": 7864,
+    "revision": 47346,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "quest:11216": "QuestInfo 11216, 11221, 7260, 1145 and 11229 identify the fruit, repair, biscuit, patrol and Star Candy entries. The repair quest has the unusual client name The most soft jelly in the world. The 11 piles include two biscuit locations.",
+      "npc:18480": "Navi_Npc 18480 identifies Gobonge, 18491 the Patrol Leader and 18616 Chef Nyas. Monster 2197 is Red Eruma. Preserve the 23-hour interval and dish rewards through level 20."
+    },
+    "provisionalTerms": []
+  },
+  {
     "page": 7890,
     "revision": 40625,
     "locales": [
@@ -3003,6 +3300,18 @@
     ],
     "notes": {
       "class:Star Emperor": "Dialogue kb4UBw and lr4UBw confirm Meteor Forest and Bosque Meteoro near Mount Mjolnir. Skills 2578 and 2591 identify the stellar and solar stances. Keep the displayed item variants and the unarmed 156, shield −3 and book −5 values."
+    },
+    "provisionalTerms": []
+  },
+  {
+    "page": 8557,
+    "revision": 44374,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "class": "Client costume enchants 29651–29654 identify Soul Linker and Soul Reaper. Shadow entries 24414–24415 and 24658–24660 are distinguished from unreleased slots."
     },
     "provisionalTerms": []
   },
@@ -3628,6 +3937,19 @@
     }
   },
   {
+    "page": 9143,
+    "revision": 41636,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npcs": "Navigation IDs 21413–21421 confirm Kale, the Zonda Agency Promoter, Shipwreck Researcher, Knight Thibault and Leader of the Knights. Dialogue iUlnAw gives the exact choice. 7khnAw and /EhnAw identify the box and Mysterious Item.",
+      "rewards": "Both routes sum to the XP totals in the source. 1071, 1315, 1321 and 1322 identify the hunt targets."
+    },
+    "provisionalTerms": []
+  },
+  {
     "page": 9144,
     "revision": 38853,
     "locales": [
@@ -3991,6 +4313,21 @@
     }
   },
   {
+    "page": 9862,
+    "revision": 44227,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:Feynman": "The source identifies Feynman at te_prt_gld (232,190), unavailable in local navigation. Keep that spelling and the two Tuesday paths separate. Client maps alde_gld, pay_gld, prt_gld and gef_fild13 identify the four guild areas.",
+      "item:7833": "El héroe permanece and Giant Honet are the client spellings of item 7833 and monster 1303. Preserve the 150 medals and final extra medal versus 150 Dwarf’s Sweat on the other path."
+    },
+    "provisionalTerms": [
+      "npc:Feynman"
+    ]
+  },
+  {
     "page": 9863,
     "revision": 39830,
     "locales": [
@@ -4081,6 +4418,19 @@
     }
   },
   {
+    "page": 9906,
+    "revision": 42590,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:23182": "bVlzBw confirms MARS_01 activates both robots. UVlzBw and UllzBw identify PLUTO_09 as the equipment and diagram vendor. Navi_Npc 23182 and 23181 place them at (165,217) and (163,219) respectively, contrary to the guide.",
+      "item:6962": "Keep the 5-tank diagram exchange at 30% distinct from guaranteed irreversible enchantment. E-series diagrams go first. The four armor elements, +5 per 10 stats, resistance pairs, five-second recovery and item limits follow the source table."
+    },
+    "provisionalTerms": []
+  },
+  {
     "page": 9969,
     "revision": 46223,
     "locales": [
@@ -4092,6 +4442,21 @@
       "monster:2473": "Client Z4wB identifies Cavaleiro Desmorto as Royal knight in Pain / Caballero Real Sufriente."
     },
     "provisionalTerms": []
+  },
+  {
+    "page": 9970,
+    "revision": 40939,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:26426": "The Strange Clown opens the beginner variant. GRF BfUUDA uses Horror Toy Factory for the entrance. 2IsB and 2osB identify Corrupt Cruiser and Creepy Demon. The disguise lasts 3 minutes then 5. The second stage features one appearance, not a daily limit.",
+      "monster:2994": "Source 40939 links both Celine Falsificada and Fantasma to 2994. The client 3IsB actually calls that ID Dancing Marionette. Keep both descriptive roles without identifying them as that monster or replacing them with the main instance boss. Preserve 10% starting HP and the 30% difference."
+    },
+    "provisionalTerms": [
+      "monster:2994"
+    ]
   },
   {
     "page": 9973,
@@ -4123,6 +4488,32 @@
     "notes": {
       "dialogue:rebeginner": "The speaker script ac6a67b8c8b8cfe2d8ff784ae653b568d45d3d3de12032a332365b5c6c8c9e44 gives Rebeginner Weapon Manager / Gerente de Armas. Row FSg+DA requires equipping the weapon to refine it to +7, and ECg+DA confirms that using the ticket on a weapon already at +7 or higher does not increase the refine. Item names and regional class identities come from the client by ID."
     }
+  },
+  {
+    "page": 9977,
+    "revision": 41316,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "monster:21395": "Client M5AB confirms Silent Maya / Maya silenciosa. Restored server-wide count of 2,500 per species and reset on death. Matched daily quests 8731–8737 and checked +9 crafting rows and loss of cards and options.",
+      "npc:21622": "Ruelle, Kahris and Briashen confirmed via Navi_Npc 21615–21634 in Garden of Perception."
+    },
+    "provisionalTerms": []
+  },
+  {
+    "page": 9983,
+    "revision": 43602,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "monster:3736": "Corrected the duplicated 3738 destination to 3736 for Búfalo Bandido and checked all three targets plus 3742. Client Q1MqDA confirms the knock sequence.",
+      "npc:26573": "Verified Karam Puchi, Johnny James, Indented Rock, Broken Elevator, Crouching Horse and Weak Gast via Navi_Npc. Preserved exterior office access and interior Wyatt Warp coordinates."
+    },
+    "provisionalTerms": []
   },
   {
     "page": 9986,
@@ -4180,6 +4571,22 @@
     },
     "provisionalTerms": [
       "monster:20389,20391,20392,20394,1960"
+    ]
+  },
+  {
+    "page": 10049,
+    "revision": 52070,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "item:410099": "Verified Possessed Bandage in the client. Preserved unofficial odds from 1,000 trials, Brasília cutoffs, check-ins, RODEX delivery and reset conditions.",
+      "event:10049": "Web event aliases follow revision 52070. Martele-o-Poring is retained as an attested Portuguese alias.",
+      "item:480335": "The client item label omits the opening bracket in ES and EN. Keep the display name aligned with client item 480335."
+    },
+    "provisionalTerms": [
+      "event:10049"
     ]
   },
   {
@@ -4284,6 +4691,19 @@
       "skill:771",
       "skill:773"
     ]
+  },
+  {
+    "page": 10104,
+    "revision": 47762,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "quests": "Client quests 16431, 16433, 16435 and 16437–16439 identify the targets, difficulty and localized title. Seiyu is 24370 at ba_maison 239 47. The source return marker leads to Beta Almond 24472.",
+      "monsters": "BF7qBw, IV7qBw, Wl7qBw and W17qBw identify the gardener and colored Papilas in this instance. kZAB, kpAB, lpAB, npAB, oZAB and nZAB supply other monster labels."
+    },
+    "provisionalTerms": []
   },
   {
     "page": 10105,
@@ -5186,6 +5606,19 @@
     }
   },
   {
+    "page": 10526,
+    "revision": 51617,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:5336": "BO_BIONIC_PHARMACY and skill 227 confirm the names. Items 450172, 6210 and 6211 attest CRE and both seed names. TTF7DA identifies the Guild Seller.",
+      "formula": "The revision specifies 550 points and a negative result. It does not specify zero or values over 550, so no new thresholds are inferred."
+    },
+    "provisionalTerms": []
+  },
+  {
     "page": 10527,
     "revision": 46109,
     "locales": [
@@ -5656,6 +6089,31 @@
     }
   },
   {
+    "page": 10940,
+    "revision": 52068,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "quest:21262": "Verified six Eden quests via 21256–21269, the opposing +10/−5 changes, item 931 daily trade for +30, discount exclusion and zeny prices. Matched Asad and Hoyoyo and retained 1,050/2,250 costs and +1 bonuses."
+    },
+    "provisionalTerms": []
+  },
+  {
+    "page": 10969,
+    "revision": 47825,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:27790": "Aira opens the instance in wolfvill. Keep normal and hard monster pairs distinct using oJEB and npEB versus n5EB and nJEB. The source calls two rooms Area 4, so identify the chapel as the final area.",
+      "mechanic:chapel": "Keep the optional first clear, 3-second interaction window, 50% contact penalty, boss HP by difficulty, chandelier positioning, light recovery every 3 seconds, 30% drain, 50-second return and 8/10 versus 10/13 fragment rewards."
+    },
+    "provisionalTerms": []
+  },
+  {
     "page": 11031,
     "revision": 49118,
     "locales": [
@@ -5976,6 +6434,22 @@
     "notes": {
       "skill:5448": "The English tooltip and bROWiki list skill 5438 (Commune with Gwisul / Pacto de la Tortuga / Pacto com Tartaruga). The ES and PT-BR tooltips list skill 5443 (Commune with Hyunrok / Pacto del Ciervo / Pacto com Cervo). The English tooltip says AP is set to 200. The ES and PT-BR tooltips and bROWiki say 200 AP is restored. bROWiki excludes Doram, the English tooltip mentions the Doram tribe, and ES and PT-BR describe a party member without a race restriction. The actual server prerequisite, AP behavior and race restriction are unverified."
     }
+  },
+  {
+    "page": 11590,
+    "revision": 49703,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "instance": "Quest 100110 confirms Airship Crash. Navigation 27930 and 27932 locate Serafit and Marco Gherita. Dialogue g314DQ and jX14DQ–kX14DQ identify the boss and five monsters.",
+      "monster:22378": "The alternate boss at 22378 follows the Portuguese source. The identical English name is attested for the separate 20891.",
+      "exchange": "The two identical com Serafit fragments refer to different locations. Client dialogue bm91DQ–cm91DQ confirms that Marco Gherita at dali02 134 87 exchanges the rewards."
+    },
+    "provisionalTerms": [
+      "monster:22378"
+    ]
   },
   {
     "page": 11824,
