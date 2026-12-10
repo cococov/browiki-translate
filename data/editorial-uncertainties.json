@@ -109,7 +109,7 @@
   },
   {
     "page": 108,
-    "revision": 51759,
+    "revision": 52283,
     "locales": [
       "en",
       "es"
@@ -242,7 +242,7 @@
   },
   {
     "page": 124,
-    "revision": 48039,
+    "revision": 52166,
     "locales": [
       "en",
       "es"
@@ -873,7 +873,7 @@
   },
   {
     "page": 801,
-    "revision": 51439,
+    "revision": 52263,
     "locales": [
       "en",
       "es"
@@ -884,7 +884,7 @@
   },
   {
     "page": 803,
-    "revision": 51438,
+    "revision": 52264,
     "locales": [
       "en",
       "es"
@@ -917,7 +917,7 @@
   },
   {
     "page": 816,
-    "revision": 51434,
+    "revision": 52261,
     "locales": [
       "en",
       "es"
@@ -1095,7 +1095,7 @@
   },
   {
     "page": 914,
-    "revision": 50441,
+    "revision": 52219,
     "locales": [
       "en",
       "es"
@@ -1407,7 +1407,7 @@
   },
   {
     "page": 2000,
-    "revision": 33302,
+    "revision": 52168,
     "locales": [
       "en",
       "es"
@@ -2797,7 +2797,7 @@
   },
   {
     "page": 6835,
-    "revision": 51428,
+    "revision": 52259,
     "locales": [
       "en",
       "es"
@@ -2808,7 +2808,7 @@
   },
   {
     "page": 6836,
-    "revision": 51312,
+    "revision": 52258,
     "locales": [
       "en",
       "es"
@@ -2846,7 +2846,7 @@
   },
   {
     "page": 6840,
-    "revision": 51433,
+    "revision": 52257,
     "locales": [
       "en",
       "es"
@@ -2858,7 +2858,7 @@
   },
   {
     "page": 6842,
-    "revision": 50536,
+    "revision": 52260,
     "locales": [
       "en",
       "es"
@@ -3274,7 +3274,7 @@
   },
   {
     "page": 7703,
-    "revision": 52109,
+    "revision": 52285,
     "locales": [
       "en",
       "es"
@@ -3522,7 +3522,7 @@
   },
   {
     "page": 8566,
-    "revision": 50675,
+    "revision": 52255,
     "locales": [
       "en",
       "es"
@@ -3633,7 +3633,7 @@
   },
   {
     "page": 8580,
-    "revision": 51422,
+    "revision": 52250,
     "locales": [
       "en",
       "es"
@@ -3644,7 +3644,7 @@
   },
   {
     "page": 8581,
-    "revision": 51421,
+    "revision": 52249,
     "locales": [
       "en",
       "es"
@@ -3655,7 +3655,7 @@
   },
   {
     "page": 8582,
-    "revision": 51417,
+    "revision": 52246,
     "locales": [
       "en",
       "es"
@@ -3666,7 +3666,7 @@
   },
   {
     "page": 8583,
-    "revision": 51418,
+    "revision": 52247,
     "locales": [
       "en",
       "es"
@@ -3710,7 +3710,7 @@
   },
   {
     "page": 8590,
-    "revision": 51425,
+    "revision": 52252,
     "locales": [
       "en",
       "es"
@@ -3721,7 +3721,7 @@
   },
   {
     "page": 8591,
-    "revision": 51426,
+    "revision": 52253,
     "locales": [
       "en",
       "es"
@@ -3736,7 +3736,7 @@
   },
   {
     "page": 8592,
-    "revision": 51427,
+    "revision": 52254,
     "locales": [
       "en",
       "es"
@@ -3747,7 +3747,7 @@
   },
   {
     "page": 8594,
-    "revision": 51424,
+    "revision": 52248,
     "locales": [
       "en",
       "es"
@@ -3875,7 +3875,7 @@
   },
   {
     "page": 8934,
-    "revision": 47335,
+    "revision": 52353,
     "locales": [
       "en",
       "es"
@@ -4254,7 +4254,7 @@
   },
   {
     "page": 9156,
-    "revision": 51989,
+    "revision": 52244,
     "locales": [
       "en",
       "es"
@@ -4288,7 +4288,7 @@
   },
   {
     "page": 9160,
-    "revision": 51414,
+    "revision": 52213,
     "locales": [
       "en",
       "es"
@@ -4388,7 +4388,7 @@
   },
   {
     "page": 9395,
-    "revision": 50518,
+    "revision": 52233,
     "locales": [
       "en",
       "es"
@@ -4713,7 +4713,7 @@
   },
   {
     "page": 9973,
-    "revision": 51970,
+    "revision": 52278,
     "locales": [
       "en",
       "es"
@@ -4856,7 +4856,7 @@
   },
   {
     "page": 10049,
-    "revision": 52070,
+    "revision": 52126,
     "locales": [
       "en",
       "es"
@@ -4868,6 +4868,112 @@
     },
     "provisionalTerms": [
       "event:10049"
+    ]
+  },
+  {
+    "page": 10050,
+    "revision": 52362,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "item:101473": "bROWiki: Sino de Apoio Premium. Provisional translation pending LATAM client evidence.",
+      "item:108830": "bROWiki: Pacote Mega Evolução. Provisional translation pending LATAM client evidence.",
+      "item:108841": "bROWiki: Caixa Evolutiva (nv.100). Provisional translation pending LATAM client evidence.",
+      "item:101423": "bROWiki: Caixa de Armaduras de Apoio. Provisional translation pending LATAM client evidence.",
+      "item:1000984": "bROWiki: Certificado de Missão. Provisional translation pending LATAM client evidence.",
+      "item:1000994": "bROWiki: Ticket de Ilusión. Provisional translation pending LATAM client evidence.",
+      "item:1000985": "bROWiki: Ticket de Automatron. Provisional translation pending LATAM client evidence.",
+      "item:101476": "bROWiki: Recompensa de Apoio. Provisional translation pending LATAM client evidence.",
+      "item:101460": "bROWiki: Recompensa de Apoio Premium. Provisional translation pending LATAM client evidence.",
+      "item:101454": "bROWiki: Arma Metálica Selecionável. Provisional translation pending LATAM client evidence.",
+      "item:25924": "bROWiki: Encantador de Visual. Provisional translation pending LATAM client evidence.",
+      "item:101453": "bROWiki: Recursos Selecionáveis. Provisional translation pending LATAM client evidence.",
+      "item:1000989": "bROWiki: Cupom de Nível 80. Provisional translation pending LATAM client evidence.",
+      "item:1000990": "bROWiki: Cupom de Nível 90. Provisional translation pending LATAM client evidence.",
+      "item:1000991": "bROWiki: Cupom de Nível 150. Provisional translation pending LATAM client evidence.",
+      "item:1000992": "bROWiki: Cupom de Nível 170. Provisional translation pending LATAM client evidence.",
+      "item:1000993": "bROWiki: Cupom de Nível 230. Provisional translation pending LATAM client evidence.",
+      "item:420151": "bROWiki: (Visual) Aura da Luz e Escuridão. Provisional translation pending LATAM client evidence.",
+      "item:570024": "bROWiki: Violino de Apoio Temporal. Provisional translation pending LATAM client evidence.",
+      "item:580024": "bROWiki: Chicote de Apoio Temporal. Provisional translation pending LATAM client evidence.",
+      "item:540039": "bROWiki: Grimório de Apoio Lunar. Provisional translation pending LATAM client evidence.",
+      "item:540040": "bROWiki: Grimório de Apoio Solar. Provisional translation pending LATAM client evidence.",
+      "item:24740": "bROWiki: Manopla Sombria de Apoio Estelar. Provisional translation pending LATAM client evidence.",
+      "item:550052": "bROWiki: Bastão de Apoio Ceifeiro. Provisional translation pending LATAM client evidence.",
+      "item:550053": "bROWiki: Bastão de Apoio Necromante. Provisional translation pending LATAM client evidence.",
+      "item:24743": "bROWiki: Manopla Sombria de Apoio Xamânico. Provisional translation pending LATAM client evidence.",
+      "item:800008": "bROWiki: Revólver de Apoio. Provisional translation pending LATAM client evidence.",
+      "item:830007": "bROWiki: Gatling de Apoio. Provisional translation pending LATAM client evidence.",
+      "item:24742": "bROWiki: Manopla Sombria de Apoio Rebelde. Provisional translation pending LATAM client evidence.",
+      "item:650017": "bROWiki: Huuma de Apoio Ninpou. Provisional translation pending LATAM client evidence.",
+      "item:650018": "bROWiki: Huuma de Apoio Togatana. Provisional translation pending LATAM client evidence.",
+      "item:24741": "bROWiki: Manopla Sombria de Apoio Ninja. Provisional translation pending LATAM client evidence.",
+      "item:550079": "bROWiki: Varinha de Apoio. Provisional translation pending LATAM client evidence.",
+      "item:510069": "bROWiki: Espadim de Apoio. Provisional translation pending LATAM client evidence.",
+      "item:24684": "bROWiki: Manopla Sombria de Apoio Aprendiz. Provisional translation pending LATAM client evidence.",
+      "item:1000995": "bROWiki: Encantador de Visual Premium. Provisional translation pending LATAM client evidence.",
+      "item:450218": "bROWiki: (Apoio) Colete Automatron A. Provisional translation pending LATAM client evidence.",
+      "item:450219": "bROWiki: (Apoio) Colete Automatron B. Provisional translation pending LATAM client evidence.",
+      "item:480185": "bROWiki: (Apoio) Motor Automatron A. Provisional translation pending LATAM client evidence.",
+      "item:480186": "bROWiki: (Apoio) Motor Automatron B. Provisional translation pending LATAM client evidence.",
+      "item:470125": "bROWiki: (Apoio) Perna Automatron A. Provisional translation pending LATAM client evidence.",
+      "item:470126": "bROWiki: (Apoio) Perna Automatron B. Provisional translation pending LATAM client evidence.",
+      "item:490214": "bROWiki: (Apoio) Turbina Automatron A. Provisional translation pending LATAM client evidence.",
+      "item:490216": "bROWiki: (Apoio) Soquete Automatron A. Provisional translation pending LATAM client evidence.",
+      "item:490215": "bROWiki: (Apoio) Turbina Automatron B. Provisional translation pending LATAM client evidence.",
+      "item:490217": "bROWiki: (Apoio) Soquete Automatron B. Provisional translation pending LATAM client evidence.",
+      "item:101455": "bROWiki: Refinador Automatron +11. Provisional translation pending LATAM client evidence."
+    },
+    "provisionalTerms": [
+      "item:101473",
+      "item:108830",
+      "item:108841",
+      "item:101423",
+      "item:1000984",
+      "item:1000994",
+      "item:1000985",
+      "item:101476",
+      "item:101460",
+      "item:101454",
+      "item:25924",
+      "item:101453",
+      "item:1000989",
+      "item:1000990",
+      "item:1000991",
+      "item:1000992",
+      "item:1000993",
+      "item:420151",
+      "item:570024",
+      "item:580024",
+      "item:540039",
+      "item:540040",
+      "item:24740",
+      "item:550052",
+      "item:550053",
+      "item:24743",
+      "item:800008",
+      "item:830007",
+      "item:24742",
+      "item:650017",
+      "item:650018",
+      "item:24741",
+      "item:550079",
+      "item:510069",
+      "item:24684",
+      "item:1000995",
+      "item:450218",
+      "item:450219",
+      "item:480185",
+      "item:480186",
+      "item:470125",
+      "item:470126",
+      "item:490214",
+      "item:490216",
+      "item:490215",
+      "item:490217",
+      "item:101455"
     ]
   },
   {
@@ -4886,7 +4992,7 @@
   },
   {
     "page": 10095,
-    "revision": 50822,
+    "revision": 52162,
     "locales": [
       "en",
       "es"
@@ -4913,7 +5019,7 @@
   },
   {
     "page": 10100,
-    "revision": 47334,
+    "revision": 52352,
     "locales": [
       "en",
       "es"
@@ -5324,14 +5430,18 @@
   },
   {
     "page": 10419,
-    "revision": 51753,
+    "revision": 52286,
     "locales": [
       "en",
       "es"
     ],
     "notes": {
-      "skill:5266": "The source formula uses a flat ×10 mastery multiplier. All three LATAM tooltips give ×10 at level 1 through ×100 at level 10. The localized formula includes the Overslash level."
-    }
+      "skill:5266": "The source formula uses a flat ×10 mastery multiplier. All three LATAM tooltips give ×10 at level 1 through ×100 at level 10. The localized formula includes the Overslash level.",
+      "item:312204": "bROWiki: Alma do Destino. Provisional translation pending LATAM client evidence."
+    },
+    "provisionalTerms": [
+      "item:312204"
+    ]
   },
   {
     "page": 10427,
@@ -5437,14 +5547,20 @@
   },
   {
     "page": 10441,
-    "revision": 50916,
+    "revision": 52338,
     "locales": [
       "en",
       "es"
     ],
     "notes": {
-      "status:1190": "EFST_HOLY_OIL is called Oleum Sanctum in both LATAM English and Spanish status icons; the Portuguese icon is Óleo Ungido. The guide attributes the source formula to bROWiki; the client confirms scaling with base level and POW without specifying the exact equation."
-    }
+      "status:1190": "EFST_HOLY_OIL is called Oleum Sanctum in both LATAM English and Spanish status icons; the Portuguese icon is Óleo Ungido. The guide attributes the source formula to bROWiki; the client confirms scaling with base level and POW without specifying the exact equation.",
+      "item:400379": "bROWiki: Coroa Ambivalente Inquisidora. Provisional translation pending LATAM client evidence.",
+      "item:312426": "bROWiki: Essência Infernal Inquisidora. Provisional translation pending LATAM client evidence."
+    },
+    "provisionalTerms": [
+      "item:400379",
+      "item:312426"
+    ]
   },
   {
     "page": 10442,
@@ -5470,25 +5586,37 @@
   },
   {
     "page": 10444,
-    "revision": 51661,
+    "revision": 52339,
     "locales": [
       "en",
       "es"
     ],
     "notes": {
-      "status:1190": "The bonus hit applies to enemies affected by EFST_HOLY_OIL (Oleum Sanctum), and the regional skill tooltip lists critical damage at half the total bonus."
-    }
+      "status:1190": "The bonus hit applies to enemies affected by EFST_HOLY_OIL (Oleum Sanctum), and the regional skill tooltip lists critical damage at half the total bonus.",
+      "item:400379": "bROWiki: Coroa Ambivalente Inquisidora. Provisional translation pending LATAM client evidence.",
+      "item:312426": "bROWiki: Essência Infernal Inquisidora. Provisional translation pending LATAM client evidence."
+    },
+    "provisionalTerms": [
+      "item:400379",
+      "item:312426"
+    ]
   },
   {
     "page": 10445,
-    "revision": 50918,
+    "revision": 52331,
     "locales": [
       "en",
       "es"
     ],
     "notes": {
-      "skill:5245": "The English and Spanish regional tooltips apply the mark for 5 seconds at all levels. The PT source table increases from 1 to 5 seconds. The level column shows the regional duration and the prose records bROWiki’s values."
-    }
+      "skill:5245": "The English and Spanish regional tooltips apply the mark for 5 seconds at all levels. The PT source table increases from 1 to 5 seconds. The level column shows the regional duration and the prose records bROWiki’s values.",
+      "item:400379": "bROWiki: Coroa Ambivalente Inquisidora. Provisional translation pending LATAM client evidence.",
+      "item:312423": "bROWiki: Essência Celestial Inquisidora. Provisional translation pending LATAM client evidence."
+    },
+    "provisionalTerms": [
+      "item:400379",
+      "item:312423"
+    ]
   },
   {
     "page": 10447,
@@ -5536,14 +5664,20 @@
   },
   {
     "page": 10451,
-    "revision": 51657,
+    "revision": 52332,
     "locales": [
       "en",
       "es"
     ],
     "notes": {
-      "skill:5251": "The Portuguese source lists two hits. IQ_THIRD_PUNISH regional tooltips specify three melee hits to marked targets within 7×7 and per-hit ATK 1850/3350/4850/6350/7850%. Half of total bonus critical damage applies."
-    }
+      "skill:5251": "The Portuguese source lists two hits. IQ_THIRD_PUNISH regional tooltips specify three melee hits to marked targets within 7×7 and per-hit ATK 1850/3350/4850/6350/7850%. Half of total bonus critical damage applies.",
+      "item:400379": "bROWiki: Coroa Ambivalente Inquisidora. Provisional translation pending LATAM client evidence.",
+      "item:312423": "bROWiki: Essência Celestial Inquisidora. Provisional translation pending LATAM client evidence."
+    },
+    "provisionalTerms": [
+      "item:400379",
+      "item:312423"
+    ]
   },
   {
     "page": 10454,
@@ -5580,25 +5714,33 @@
   },
   {
     "page": 10461,
-    "revision": 51463,
+    "revision": 52287,
     "locales": [
       "en",
       "es"
     ],
     "notes": {
-      "skill:5265-mastery": "Both regional skill tooltips scale the Shield Mastery coefficient by Shield Shooting level (15/30/45/60/75). The Portuguese equation only gives 15. The status icon EFST_SHIELD_POWER (1223) is Shield Shooting / Tiro de Escudo."
-    }
+      "skill:5265-mastery": "Both regional skill tooltips scale the Shield Mastery coefficient by Shield Shooting level (15/30/45/60/75). The Portuguese equation only gives 15. The status icon EFST_SHIELD_POWER (1223) is Shield Shooting / Tiro de Escudo.",
+      "item:312205": "bROWiki: Alma do Escudo. Provisional translation pending LATAM client evidence."
+    },
+    "provisionalTerms": [
+      "item:312205"
+    ]
   },
   {
     "page": 10462,
-    "revision": 51754,
+    "revision": 52288,
     "locales": [
       "en",
       "es"
     ],
     "notes": {
-      "skill:5267": "At skill levels 1–10, both EN and ES client tooltips give a Spear Sword Mastery coefficient of 5 × skill level, rising to 10 × skill level with Holy Shield. The original formula uses only the level-10 values of 50 and 100. The PT tooltip diverges at level 2 under Holy Shield."
-    }
+      "skill:5267": "At skill levels 1–10, both EN and ES client tooltips give a Spear Sword Mastery coefficient of 5 × skill level, rising to 10 × skill level with Holy Shield. The original formula uses only the level-10 values of 50 and 100. The PT tooltip diverges at level 2 under Holy Shield.",
+      "item:312206": "bROWiki: Alma de Tempestas. Provisional translation pending LATAM client evidence."
+    },
+    "provisionalTerms": [
+      "item:312206"
+    ]
   },
   {
     "page": 10465,
@@ -6100,25 +6242,37 @@
   },
   {
     "page": 10545,
-    "revision": 51509,
+    "revision": 52340,
     "locales": [
       "en",
       "es"
     ],
     "notes": {
-      "skill:5356": "SkillDescript resolves one equipped arrow, whip or instrument, and the arrow element at the explosion. The damage scales by the number of affected marks up to five, as shown by the damage table. The blast consumes the marks. The term Sound Stigma / Marca Sonora is distinct from the skill Sound Blend / Mezcla de Sonidos."
-    }
+      "skill:5356": "SkillDescript resolves one equipped arrow, whip or instrument, and the arrow element at the explosion. The damage scales by the number of affected marks up to five, as shown by the damage table. The blast consumes the marks. The term Sound Stigma / Marca Sonora is distinct from the skill Sound Blend / Mezcla de Sonidos.",
+      "item:580037": "bROWiki: Azorrague Infernal. Provisional translation pending LATAM client evidence.",
+      "item:570036": "bROWiki: Violino Infernal. Provisional translation pending LATAM client evidence."
+    },
+    "provisionalTerms": [
+      "item:580037",
+      "item:570036"
+    ]
   },
   {
     "page": 10546,
-    "revision": 50959,
+    "revision": 52341,
     "locales": [
       "en",
       "es"
     ],
     "notes": {
-      "skill:5357": "SkillDescript names Sound Stigma / Marca Sonora / Desarranjo Musical. It identifies the projectile as an arrow and confirms the equipped arrow at the time damage is dealt. The PT tooltip explicitly consumes one equipped arrow. The guide preserves the timing and dispel rules from the source and uses the client SPL/HEC/FEI abbreviation."
-    }
+      "skill:5357": "SkillDescript names Sound Stigma / Marca Sonora / Desarranjo Musical. It identifies the projectile as an arrow and confirms the equipped arrow at the time damage is dealt. The PT tooltip explicitly consumes one equipped arrow. The guide preserves the timing and dispel rules from the source and uses the client SPL/HEC/FEI abbreviation.",
+      "item:580037": "bROWiki: Azorrague Infernal. Provisional translation pending LATAM client evidence.",
+      "item:570036": "bROWiki: Violino Infernal. Provisional translation pending LATAM client evidence."
+    },
+    "provisionalTerms": [
+      "item:580037",
+      "item:570036"
+    ]
   },
   {
     "page": 10547,
@@ -6199,14 +6353,20 @@
   },
   {
     "page": 10558,
-    "revision": 52035,
+    "revision": 52333,
     "locales": [
       "en",
       "es"
     ],
     "notes": {
-      "skill:5369": "SkillDescript confirms 9×9 cells, Water, Rapid Cooling / Congelación súbita / Esfriamento, and the increased damage while the water elemental Diluvio / Diluvium is summoned."
-    }
+      "skill:5369": "SkillDescript confirms 9×9 cells, Water, Rapid Cooling / Congelación súbita / Esfriamento, and the increased damage while the water elemental Diluvio / Diluvium is summoned.",
+      "item:400377": "bROWiki: Coroa Ambivalente Elemental. Provisional translation pending LATAM client evidence.",
+      "item:312639": "bROWiki: Essência Celestial Elemental. Provisional translation pending LATAM client evidence."
+    },
+    "provisionalTerms": [
+      "item:400377",
+      "item:312639"
+    ]
   },
   {
     "page": 10559,
@@ -6221,36 +6381,54 @@
   },
   {
     "page": 10560,
-    "revision": 51492,
+    "revision": 52335,
     "locales": [
       "en",
       "es"
     ],
     "notes": {
-      "skill:5371": "The ES SkillDescript text for Venom Swamp displays Veneno intenso. The general status entry also renders Intoxicación. Use the skill tooltip name in this ability. The 3-second duration, 0.3-second damage interval and Serpens bonus agree across client locales."
-    }
+      "skill:5371": "The ES SkillDescript text for Venom Swamp displays Veneno intenso. The general status entry also renders Intoxicación. Use the skill tooltip name in this ability. The 3-second duration, 0.3-second damage interval and Serpens bonus agree across client locales.",
+      "item:400377": "bROWiki: Coroa Ambivalente Elemental. Provisional translation pending LATAM client evidence.",
+      "item:312642": "bROWiki: Essência Infernal Elemental. Provisional translation pending LATAM client evidence."
+    },
+    "provisionalTerms": [
+      "item:400377",
+      "item:312642"
+    ]
   },
   {
     "page": 10561,
-    "revision": 51489,
+    "revision": 52336,
     "locales": [
       "en",
       "es"
     ],
     "notes": {
-      "skill:5372": "SkillDescript confirms the 9×9 ground area, three-second duration, damage every 0.3 seconds, Fire and Ardor. EN calls the status Fire in this tooltip, while the wiki’s linked status entry uses Blaze. ES uses Incendio and PT Ardência."
-    }
+      "skill:5372": "SkillDescript confirms the 9×9 ground area, three-second duration, damage every 0.3 seconds, Fire and Ardor. EN calls the status Fire in this tooltip, while the wiki’s linked status entry uses Blaze. ES uses Incendio and PT Ardência.",
+      "item:400377": "bROWiki: Coroa Ambivalente Elemental. Provisional translation pending LATAM client evidence.",
+      "item:312642": "bROWiki: Essência Infernal Elemental. Provisional translation pending LATAM client evidence."
+    },
+    "provisionalTerms": [
+      "item:400377",
+      "item:312642"
+    ]
   },
   {
     "page": 10562,
-    "revision": 52036,
+    "revision": 52334,
     "locales": [
       "en",
       "es"
     ],
     "notes": {
-      "skill:5373": "bROWiki oldid=52036 gives EM_TERRA_DRIVE (5369) in the skill header. LATAM SkillInfoList maps the exact Portuguese page title to EM_TERRA_DRIVE (5373). The localized header uses that identity. SkillInfoList and SkillDescript identify Terra Drive / Impulso de Tierra / Tremor de Terra. The original infobox gives 5369, the ID of Diamond Storm. The client confirms the 9×9 area, Crystallization / Cristalización / Concretação and bonus while Terremotus is summoned."
-    }
+      "skill:5373": "bROWiki oldid=52334 gives EM_TERRA_DRIVE (5369) in the skill header. LATAM SkillInfoList maps the exact Portuguese page title to EM_TERRA_DRIVE (5373). The localized header uses that identity. SkillInfoList and SkillDescript identify Terra Drive / Impulso de Tierra / Tremor de Terra. The original infobox gives 5369, the ID of Diamond Storm. The client confirms the 9×9 area, Crystallization / Cristalización / Concretação and bonus while Terremotus is summoned.",
+      "item:400377": "bROWiki: Coroa Ambivalente Elemental. Provisional translation pending LATAM client evidence.",
+      "item:312639": "bROWiki: Essência Celestial Elemental. Provisional translation pending LATAM client evidence."
+    },
+    "provisionalTerms": [
+      "item:400377",
+      "item:312639"
+    ]
   },
   {
     "page": 10563,
@@ -6396,7 +6574,7 @@
   },
   {
     "page": 10966,
-    "revision": 49717,
+    "revision": 52356,
     "locales": [
       "en",
       "es"
@@ -6721,6 +6899,20 @@
     }
   },
   {
+    "page": 11221,
+    "revision": 52327,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "item:840021": "bROWiki: Bombardeiro Celestial. Provisional translation pending LATAM client evidence."
+    },
+    "provisionalTerms": [
+      "item:840021"
+    ]
+  },
+  {
     "page": 11252,
     "revision": 51017,
     "locales": [
@@ -6730,6 +6922,132 @@
     "notes": {
       "skill:5421": "SOA_SOUL_GATHERING: both the original level table and the client specify cooldowns of 5, 4, 3, 2, 1 seconds. The sidebar formula is 6 minus skill level."
     }
+  },
+  {
+    "page": 11255,
+    "revision": 52296,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "item:312288": "bROWiki: Alma do Ceifeiro. Provisional translation pending LATAM client evidence."
+    },
+    "provisionalTerms": [
+      "item:312288"
+    ]
+  },
+  {
+    "page": 11256,
+    "revision": 52295,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "item:312287": "bROWiki: Alma da Necropurificação. Provisional translation pending LATAM client evidence."
+    },
+    "provisionalTerms": [
+      "item:312287"
+    ]
+  },
+  {
+    "page": 11257,
+    "revision": 52289,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "item:312283": "bROWiki: Alma do Dragão Azul. Provisional translation pending LATAM client evidence."
+    },
+    "provisionalTerms": [
+      "item:312283"
+    ]
+  },
+  {
+    "page": 11258,
+    "revision": 52290,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "item:312284": "bROWiki: Alma do Tigre Branco. Provisional translation pending LATAM client evidence."
+    },
+    "provisionalTerms": [
+      "item:312284"
+    ]
+  },
+  {
+    "page": 11259,
+    "revision": 52291,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "item:312285": "bROWiki: Alma da Fênix Vermelha. Provisional translation pending LATAM client evidence."
+    },
+    "provisionalTerms": [
+      "item:312285"
+    ]
+  },
+  {
+    "page": 11260,
+    "revision": 52293,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "item:312286": "bROWiki: Alma do Jabuti Negro. Provisional translation pending LATAM client evidence."
+    },
+    "provisionalTerms": [
+      "item:312286"
+    ]
+  },
+  {
+    "page": 11261,
+    "revision": 52297,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "item:312289": "bROWiki: Alma das Divindades. Provisional translation pending LATAM client evidence."
+    },
+    "provisionalTerms": [
+      "item:312289"
+    ]
+  },
+  {
+    "page": 11325,
+    "revision": 52329,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "item:550116": "bROWiki: Cauda de Gato Celestial. Provisional translation pending LATAM client evidence."
+    },
+    "provisionalTerms": [
+      "item:550116"
+    ]
+  },
+  {
+    "page": 11327,
+    "revision": 52330,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "item:550116": "bROWiki: Cauda de Gato Celestial. Provisional translation pending LATAM client evidence."
+    },
+    "provisionalTerms": [
+      "item:550116"
+    ]
   },
   {
     "page": 11338,
@@ -6803,7 +7121,7 @@
   },
   {
     "page": 11853,
-    "revision": 51950,
+    "revision": 52347,
     "locales": [
       "en",
       "es"
@@ -6814,8 +7132,40 @@
     "provisionalTerms": []
   },
   {
+    "page": 11861,
+    "revision": 52326,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "item:400381": "bROWiki: Coroa Ambivalente Cientista. Provisional translation pending LATAM client evidence.",
+      "item:312447": "bROWiki: Essência Celestial Cientista. Provisional translation pending LATAM client evidence."
+    },
+    "provisionalTerms": [
+      "item:400381",
+      "item:312447"
+    ]
+  },
+  {
+    "page": 11862,
+    "revision": 52337,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "item:400381": "bROWiki: Coroa Ambivalente Cientista. Provisional translation pending LATAM client evidence.",
+      "item:312448": "bROWiki: Essência Infernal Cientista. Provisional translation pending LATAM client evidence."
+    },
+    "provisionalTerms": [
+      "item:400381",
+      "item:312448"
+    ]
+  },
+  {
     "page": 11897,
-    "revision": 51923,
+    "revision": 52344,
     "locales": [
       "en",
       "es"
@@ -6832,7 +7182,7 @@
   },
   {
     "page": 11898,
-    "revision": 51921,
+    "revision": 52345,
     "locales": [
       "en",
       "es"
@@ -6868,7 +7218,7 @@
   },
   {
     "page": 11901,
-    "revision": 51928,
+    "revision": 52343,
     "locales": [
       "en",
       "es"
@@ -6878,5 +7228,61 @@
       "npc:28664": "Navi_Npc 28664 gives Sidrgand and Sirgad. Quest titles follow 18143, 8792, 18139, 18141 and 8798."
     },
     "provisionalTerms": []
+  },
+  {
+    "page": 12012,
+    "revision": 52186,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "map:prt_elib": "The four bROWiki pages repeat the same NPC location. Distinct coordinates follow https://iro.ragnarokonline.com/news/updatedetail.aspx?id=414&p=1 pending LATAM confirmation. Titles follow LATAM items 101522–101525."
+    },
+    "provisionalTerms": [
+      "map:prt_elib"
+    ]
+  },
+  {
+    "page": 12013,
+    "revision": 52156,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "map:prt_elib": "The four bROWiki pages repeat the same NPC location. Distinct coordinates follow https://iro.ragnarokonline.com/news/updatedetail.aspx?id=414&p=1 pending LATAM confirmation. Titles follow LATAM items 101522–101525."
+    },
+    "provisionalTerms": [
+      "map:prt_elib"
+    ]
+  },
+  {
+    "page": 12014,
+    "revision": 52157,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "map:prt_elib": "The four bROWiki pages repeat the same NPC location. Distinct coordinates follow https://iro.ragnarokonline.com/news/updatedetail.aspx?id=414&p=1 pending LATAM confirmation. Titles follow LATAM items 101522–101525."
+    },
+    "provisionalTerms": [
+      "map:prt_elib"
+    ]
+  },
+  {
+    "page": 12015,
+    "revision": 52158,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "map:prt_elib": "The four bROWiki pages repeat the same NPC location. Distinct coordinates follow https://iro.ragnarokonline.com/news/updatedetail.aspx?id=414&p=1 pending LATAM confirmation. Titles follow LATAM items 101522–101525."
+    },
+    "provisionalTerms": [
+      "map:prt_elib"
+    ]
   }
 ]

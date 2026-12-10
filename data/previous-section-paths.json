@@ -2632,6 +2632,41 @@
   "8386:en": {
     "wiki-start": [
       "the-nemieri-clane"
+    ],
+    "user-content-Miss.C3.B5es_di.C3.A1rias": [
+      "user-content-Armeira_da_Rebeli.C3.A3o",
+      "user-content-Armeira_da_Rebelião",
+      "arms-of-rebellion",
+      "user-content-Dia_de_Panfletagem",
+      "day-of-panfletage",
+      "user-content-Gesto_de_Carinho",
+      "gesto-of-love",
+      "user-content-Pedidos_de_Lukie",
+      "requests-of-luki",
+      "user-content-Pedidos_de_Milo",
+      "requests-of-milo",
+      "user-content-Recuperando_Armas",
+      "recovering-weapons",
+      "user-content-Desafio_de_Elena",
+      "the-challenge-of-elena",
+      "user-content-Festa_das_Idosas",
+      "the-oldest-party",
+      "user-content-Base_Militar",
+      "military-base",
+      "user-content-Miss.C3.B5es_de_Lukie",
+      "user-content-Missões_de_Lukie",
+      "the-missions-of-luki",
+      "user-content-Pesquisadores_Escondidos",
+      "the-hidden-researchers",
+      "user-content-Pesquisa_de_Quimeras",
+      "research-of-chemistry",
+      "daily-missions"
+    ],
+    "user-content-Bras.C3.A3o_de_Honra": [
+      "the-brace-of-honor"
+    ],
+    "user-content-Encantamentos": [
+      "the-enchantment"
     ]
   },
   "8556:en": {
@@ -2856,12 +2891,68 @@
   },
   "10050:en": {
     "wiki-start": [
-      "events-of-evolution"
+      "events-of-evolution",
+      "leveling-event"
+    ],
+    "user-content-Sino_de_Apoio": [
+      "user-content-Caixas",
+      "the-box",
+      "but-support"
+    ],
+    "user-content-Encantamento": [
+      "user-content-Encantamento_de_Visual",
+      "costume-enchantment"
+    ],
+    "user-content-Loja": [
+      "user-content-Troca_de_Moedas",
+      "exchange-of-coins",
+      "user-content-Loja_de_Apoio",
+      "support-shop"
+    ],
+    "user-content-Equipamentos_de_Apoio": [
+      "user-content-Espec.C3.ADficos_de_Classe",
+      "user-content-Específicos_de_Classe",
+      "specificity-of-class",
+      "user-content-Apoio_da_Ilusi.C3.B3n",
+      "user-content-Apoio_da_Ilusión",
+      "support-of-illusion"
+    ],
+    "user-content-Centro_de_Apoio": [
+      "user-content-Reset",
+      "reset"
     ]
   },
   "10050:es": {
     "wiki-start": [
-      "evento-de-evolucion"
+      "evento-de-evolucion",
+      "evento-de-subida-de-nivel"
+    ],
+    "user-content-Sino_de_Apoio": [
+      "user-content-Caixas",
+      "cajas",
+      "sin-apoyo"
+    ],
+    "user-content-Encantamento": [
+      "user-content-Encantamento_de_Visual",
+      "encantamiento-de-disfraces"
+    ],
+    "user-content-Loja": [
+      "user-content-Troca_de_Moedas",
+      "intercambio-de-monedas",
+      "user-content-Loja_de_Apoio",
+      "tienda-de-apoyo"
+    ],
+    "user-content-Equipamentos_de_Apoio": [
+      "user-content-Espec.C3.ADficos_de_Classe",
+      "user-content-Específicos_de_Classe",
+      "especificaciones-de-clase",
+      "user-content-Apoio_da_Ilusi.C3.B3n",
+      "user-content-Apoio_da_Ilusión",
+      "apoyo-de-la-ilusion"
+    ],
+    "user-content-Centro_de_Apoio": [
+      "user-content-Reset",
+      "reset"
     ]
   },
   "10052:en": {
@@ -6237,22 +6328,34 @@
     ]
   },
   "8934:en": {
-    "user-content-Trabalhando_na_Fazenda": [
-      "working-in-the-farm"
-    ],
-    "user-content-Ca.C3.A7a_aos_Ca.C3.A7adores": [
-      "hunting-to-the-hunters"
-    ],
-    "user-content-Descanse_em_Paz": [
-      "rest-in-peace"
+    "wiki-overview": [
+      "user-content-Trabalhando_na_Fazenda",
+      "working-in-the-farm",
+      "user-content-Ca.C3.A7a_aos_Ca.C3.A7adores",
+      "user-content-Caça_aos_Caçadores",
+      "hunting-to-the-hunters",
+      "user-content-Morning",
+      "morning",
+      "user-content-Descanse_em_Paz",
+      "rest-in-peace",
+      "working-on-the-farm",
+      "merc-vs-merc",
+      "to-rudus"
     ]
   },
   "8934:es": {
-    "user-content-Trabalhando_na_Fazenda": [
-      "trabajando-en-la-granja"
-    ],
-    "user-content-Morning": [
-      "por-la-manana"
+    "wiki-overview": [
+      "user-content-Trabalhando_na_Fazenda",
+      "trabajando-en-la-granja",
+      "user-content-Ca.C3.A7a_aos_Ca.C3.A7adores",
+      "user-content-Caça_aos_Caçadores",
+      "caza-a-los-cazadores",
+      "user-content-Morning",
+      "por-la-manana",
+      "user-content-Descanse_em_Paz",
+      "descanse-en-paz",
+      "trabajo-en-la-granja",
+      "morning"
     ]
   },
   "9013:en": {
@@ -6377,6 +6480,61 @@
   "11901:es": {
     "user-content-Um_Estranho_no_Ninho": [
       "un-extrano-en-el-nicho"
+    ]
+  },
+  "8167:en": {
+    "user-content-Propriedades": [
+      "user-content-Propriedade",
+      "element"
+    ]
+  },
+  "8167:es": {
+    "user-content-Propriedades": [
+      "user-content-Propriedade",
+      "elemento"
+    ]
+  },
+  "8386:es": {
+    "user-content-Miss.C3.B5es_di.C3.A1rias": [
+      "user-content-Armeira_da_Rebeli.C3.A3o",
+      "user-content-Armeira_da_Rebelião",
+      "armas-de-la-rebelion",
+      "user-content-Dia_de_Panfletagem",
+      "dia-de-panfletas",
+      "user-content-Gesto_de_Carinho",
+      "gesto-de-carino",
+      "user-content-Pedidos_de_Lukie",
+      "pedidos-de-luki",
+      "user-content-Pedidos_de_Milo",
+      "pedidos-de-milo",
+      "user-content-Recuperando_Armas",
+      "recuperar-armas",
+      "user-content-Desafio_de_Elena",
+      "el-desafio-de-elena",
+      "user-content-Festa_das_Idosas",
+      "fiesta-de-las-ancianas",
+      "user-content-Base_Militar",
+      "base-militar",
+      "user-content-Miss.C3.B5es_de_Lukie",
+      "user-content-Missões_de_Lukie",
+      "mision-de-luki",
+      "user-content-Pesquisadores_Escondidos",
+      "investigadores-ocultos",
+      "user-content-Pesquisa_de_Quimeras",
+      "investigacion-de-quimeras"
+    ],
+    "user-content-Bras.C3.A3o_de_Honra": [
+      "brazo-de-honor"
+    ]
+  },
+  "9409:en": {
+    "wiki-start": [
+      "fantastic-books"
+    ]
+  },
+  "9409:es": {
+    "wiki-start": [
+      "libros-fantasticos"
     ]
   }
 }

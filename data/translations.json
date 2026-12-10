@@ -334,22 +334,24 @@
     "htmlFile": "es/77-5001d120730520a7fb7e.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:55:48.904Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 81,
     "locale": "en",
-    "sourceRevision": 51945,
+    "sourceRevision": 52279,
     "title": "MVP",
     "description": "How to recognize MVP monsters, who receives the MVP reward, and how its bonus EXP and item drops work.",
-    "htmlFile": "en/81-320e25029176cc8a96e7.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "en/81-98a0ea8691b58955f924.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:55:48.904Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 81,
     "locale": "es",
-    "sourceRevision": 51945,
+    "sourceRevision": 52279,
     "title": "MVP",
     "description": "Cómo reconocer a los monstruos MVP, quién recibe la recompensa y cómo se reparten los objetos y la EXP adicional.",
-    "htmlFile": "es/81-b2eb7ff0cd9edf50aeb5.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "es/81-a7c9c6fc3fb6042ff271.html"
   },
   {
     "localModifiedAt": "2026-12-03T17:11:20.000Z",
@@ -698,24 +700,26 @@
     "htmlFile": "es/103-e8d5e63bc8f5bf1bd8c5.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 108,
     "locale": "en",
-    "sourceRevision": 51759,
+    "sourceRevision": 52283,
     "title": "Enchanting",
     "description": "Find the NPCs and materials needed to enchant equipment.",
     "automatic": true,
-    "htmlFile": "en/108-26c3a7668edb6da1f5bb.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "en/108-b60def411a114ac1d20c.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 108,
     "locale": "es",
-    "sourceRevision": 51759,
+    "sourceRevision": 52283,
     "title": "Encantamiento",
     "description": "Consulta qué NPC y materiales necesitas para encantar el equipo.",
     "automatic": true,
-    "htmlFile": "es/108-bc87fdeb0a5dbca2a6c1.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "es/108-4e2484be13e40a7b0f02.html"
   },
   {
     "localModifiedAt": "2026-12-03T16:09:56.000Z",
@@ -904,22 +908,24 @@
     "htmlFile": "es/123-a858157ee2842b3b8312.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:19:38.726Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 124,
     "locale": "en",
-    "sourceRevision": 48039,
+    "sourceRevision": 52166,
     "title": "Prontera",
     "description": "Prontera is the capital of the Kingdom of Rune-Midgard and home to seven royal families: Gaebolg, Nerius, Wigner, Walther, Lugenburg, Richard and Heine.",
-    "htmlFile": "en/124-6007f60fe8fc4746283d.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "en/124-495cd5a0efeb7ab32526.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:19:38.726Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 124,
     "locale": "es",
-    "sourceRevision": 48039,
+    "sourceRevision": 52166,
     "title": "Prontera",
     "description": "Prontera es la capital del Reino de Rune-Midgard y hogar de siete familias reales: Gaebolg, Nerius, Wigner, Walther, Lugenburg, Richard y Heine.",
-    "htmlFile": "es/124-344d8f48120af389f0a0.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "es/124-ce5a64c38e4896895217.html"
   },
   {
     "localModifiedAt": "2026-12-03T18:29:00.000Z",
@@ -2330,22 +2336,24 @@
     "htmlFile": "es/208-bdbc74f504cadc92d3ac.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:52:42.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 209,
     "locale": "en",
-    "sourceRevision": 50247,
+    "sourceRevision": 52209,
     "title": "Dance Lessons",
     "description": "Improves your sense of rhythm, increasing your SP max. When wielding a whip, you gain ATK and CRIT.",
-    "htmlFile": "en/209-827cc92ad3b911ba9eab.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "en/209-47a7d166e886e48d8ec7.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:52:42.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 209,
     "locale": "es",
-    "sourceRevision": 50247,
+    "sourceRevision": 52209,
     "title": "Lecciones de Baile",
     "description": "Mejora tu sentido del ritmo y aumenta tus SP máx. Cuando equipas un látigo, aumentan tu ATQ y tu CRIT.",
-    "htmlFile": "es/209-9f390a0602f36bbbe785.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "es/209-3301b91be0ff968baefd.html"
   },
   {
     "localModifiedAt": "2026-12-03T15:05:22.000Z",
@@ -3122,22 +3130,24 @@
     "htmlFile": "es/255-02ccd65f3841b81fe579.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:25:33.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 256,
     "locale": "en",
-    "sourceRevision": 50246,
+    "sourceRevision": 52206,
     "title": "Music Lessons",
     "description": "Improves your sense of rhythm, increasing your SP max. When wielding a musical instrument, you gain ATK and attack speed.",
-    "htmlFile": "en/256-6a9a17dc5b1c70600add.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "en/256-5cea89232f6430c74d4f.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:25:33.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 256,
     "locale": "es",
-    "sourceRevision": 50246,
+    "sourceRevision": 52206,
     "title": "Lecciones de Música",
     "description": "Mejora tu sentido del ritmo y aumenta tus SP máx. Cuando equipas un instrumento musical, aumentan tu ATQ y velocidad de ataque.",
-    "htmlFile": "es/256-5a336538056120e0a34f.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "es/256-c5f72cfd8885224e6675.html"
   },
   {
     "localModifiedAt": "2026-12-03T15:25:33.000Z",
@@ -4094,22 +4104,24 @@
     "htmlFile": "es/311-e93cf14ccc05dc5538ae.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:49:29.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 312,
     "locale": "en",
-    "sourceRevision": 51452,
+    "sourceRevision": 52272,
     "title": "Shield Boomerang",
     "description": "Throws your shield to deal Neutral ranged physical damage. Its weight and refine level affect the damage.",
-    "htmlFile": "en/312-982caa30bc27e371b6d3.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "en/312-099af3b885ec7745e277.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:49:29.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 312,
     "locale": "es",
-    "sourceRevision": 51452,
+    "sourceRevision": 52272,
     "title": "Escudo Bumerán",
     "description": "Lanza tu escudo e inflige daño físico a distancia de elemento Neutral. El daño depende del peso del escudo y de su nivel de refinamiento.",
-    "htmlFile": "es/312-7f7a6ee9c97043a56d33.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "es/312-b0343a36afc2ccf68795.html"
   },
   {
     "localModifiedAt": "2026-12-03T15:49:29.000Z",
@@ -4292,22 +4304,24 @@
     "htmlFile": "es/322-91e17b469f387db479b0.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:49:29.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 323,
     "locale": "en",
-    "sourceRevision": 48388,
+    "sourceRevision": 52273,
     "title": "Rapid Smiting",
     "description": "Deals ranged physical damage with a shield. Strikes up to 5 times based on Hit. Shield weight, refine level and Base Level affect damage.",
-    "htmlFile": "en/323-bdee99c67f02140a766e.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "en/323-7f6fb337ab1c626f7fc6.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:49:29.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 323,
     "locale": "es",
-    "sourceRevision": 48388,
+    "sourceRevision": 52273,
     "title": "Impacto Rápido",
     "description": "Inflige daño físico a distancia con el escudo. Puede golpear hasta 5 veces según tu Precisión. El daño depende del peso y refinamiento del escudo y de tu nivel base.",
-    "htmlFile": "es/323-a4d3c5f234b8801d5dfc.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "es/323-a4ea96d653fa8327fde0.html"
   },
   {
     "localModifiedAt": "2026-12-03T15:49:29.000Z",
@@ -5030,22 +5044,24 @@
     "htmlFile": "es/366-3b071c28974bc5d2f7c7.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:03:13.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 367,
     "locale": "en",
-    "sourceRevision": 49712,
+    "sourceRevision": 52127,
     "title": "New Poison Creation",
     "description": "Create poisons from the ingredients listed below. Your level of New Poison Research determines which poisons you can create.",
-    "htmlFile": "en/367-32449cdc29d8aaa3af56.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "en/367-e464c7d2175b1ee97019.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:03:13.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 367,
     "locale": "es",
-    "sourceRevision": 49712,
+    "sourceRevision": 52127,
     "title": "Creación de Veneno Nuevo",
     "description": "Crea toxinas con los ingredientes de la tabla. Tu nivel de Investigación de Veneno Nuevo determina qué toxinas puedes crear.",
-    "htmlFile": "es/367-139b27f1e10b6ac706bc.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "es/367-d04162af74a3f86fbcfc.html"
   },
   {
     "localModifiedAt": "2026-12-03T16:03:13.000Z",
@@ -5300,40 +5316,44 @@
     "htmlFile": "es/381-058a2705e74ebb8e4e56.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:03:13.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 382,
     "locale": "en",
-    "sourceRevision": 51450,
+    "sourceRevision": 52266,
     "title": "Back Stab",
     "description": "Move behind the target instantly and deal melee physical damage. Usable with any weapon. A dagger hits the target twice. A bow deals half damage. This attack grants a bonus to Hit.",
-    "htmlFile": "en/382-91c0ebc56ae3f1073626.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "en/382-4d7eed431303e2077cdd.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:03:13.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 382,
     "locale": "es",
-    "sourceRevision": 51450,
+    "sourceRevision": 52266,
     "title": "Puñalada por la Espalda",
     "description": "Colócate al instante detrás del objetivo e inflige daño físico cuerpo a cuerpo. Puedes usar cualquier arma. Si usas una daga, golpeas dos veces al objetivo.",
-    "htmlFile": "es/382-91debe2d68ee77ebe69c.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "es/382-464e66846d501c4d5182.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:03:13.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 383,
     "locale": "en",
-    "sourceRevision": 51219,
+    "sourceRevision": 52267,
     "title": "Sightless Mind",
     "description": "Emerge from Hiding, surprising opponents in the area. Deals melee physical damage with a chance to cause Blindness or Stun. Targets hit become vulnerable for 10 seconds.",
-    "htmlFile": "en/383-2075cc7bf44f4b3ec890.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "en/383-0d8d3104696262f0cb8d.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:03:13.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 383,
     "locale": "es",
-    "sourceRevision": 51219,
+    "sourceRevision": 52267,
     "title": "Asalto",
     "description": "Sal de Ocultarse, sorprendiendo a los enemigos del área. Inflige daño físico cuerpo a cuerpo y puede causar Ceguera o Aturdimiento.",
-    "htmlFile": "es/383-d77fa7302f9d55d7a5e3.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "es/383-9e0a4ae419922cc69172.html"
   },
   {
     "localModifiedAt": "2026-12-03T16:09:56.000Z",
@@ -5462,22 +5482,24 @@
     "htmlFile": "es/390-f92a80cb8593752fbba0.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:03:13.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 391,
     "locale": "en",
-    "sourceRevision": 50446,
+    "sourceRevision": 52241,
     "title": "Sword Mastery",
     "description": "Increases your ATK when using one-handed swords or daggers.",
-    "htmlFile": "en/391-06e864022204472125e8.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "en/391-d929d003c5de71528f79.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:03:13.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 391,
     "locale": "es",
-    "sourceRevision": 50446,
+    "sourceRevision": 52241,
     "title": "Maestría de Espada",
     "description": "Aumenta tu ATQ al usar espadas de una mano o dagas.",
-    "htmlFile": "es/391-47a9c38bc9cf37febd69.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "es/391-304297c160f0fe0c5d0b.html"
   },
   {
     "localModifiedAt": "2026-12-03T16:03:13.000Z",
@@ -7208,22 +7230,24 @@
     "htmlFile": "es/493-efb45f1291abca061a22.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:34:28.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 494,
     "locale": "en",
-    "sourceRevision": 46537,
+    "sourceRevision": 52271,
     "title": "Double Bolt",
     "description": "Activate Double Bolt. Grants a chance to cast the same spell a second time at the same level when using Cold Bolt, Fire Bolt and Lightning Bolt.",
-    "htmlFile": "en/494-b70f7f43ab6d722108ae.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "en/494-504d54bdac55325a600b.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:34:28.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 494,
     "locale": "es",
-    "sourceRevision": 46537,
+    "sourceRevision": 52271,
     "title": "Duplicar Lanza",
     "description": "Activa el efecto de Duplicar Lanza. Puedes repetir el hechizo al mismo nivel al usar Lanzas de Hielo, Lanzas de Fuego y Relámpago.",
-    "htmlFile": "es/494-0eeb6626711ac090f577.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "es/494-15ea2fb8c562d8e85df7.html"
   },
   {
     "localModifiedAt": "2026-12-03T16:34:28.000Z",
@@ -7406,22 +7430,24 @@
     "htmlFile": "es/504-595044e3009af723a1b3.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:34:28.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 506,
     "locale": "en",
-    "sourceRevision": 51396,
+    "sourceRevision": 52245,
     "title": "Psychic Wave",
     "description": "Release a wave of psychic energy every 0.5 seconds. Deals magic damage of the element Neutral in the selected area. The element of the spell depends on your elemental spirit.",
-    "htmlFile": "en/506-bf8d82f2c6ead3a10fe5.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "en/506-c12ebc08aed1784638a5.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:34:28.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 506,
     "locale": "es",
-    "sourceRevision": 51396,
+    "sourceRevision": 52245,
     "title": "Onda Psíquica",
     "description": "Libera una onda de energía psíquica cada 0,5 segundos. Inflige daño mágico de elemento Neutral en la zona seleccionada. El elemento del hechizo depende de tu espíritu elemental.",
-    "htmlFile": "es/506-56d1e227e75464ba3674.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "es/506-f8ae5c06c994e996e835.html"
   },
   {
     "localModifiedAt": "2026-12-03T16:34:28.000Z",
@@ -9566,22 +9592,24 @@
     "htmlFile": "es/629-a50be5b5804630808a2f.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:25:33.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 630,
     "locale": "en",
-    "sourceRevision": 51968,
+    "sourceRevision": 52239,
     "title": "Increase SP Recovery",
     "description": "While standing still, you recover SP every 10 seconds. The recovery amount depends on your maximum SP pool.",
-    "htmlFile": "en/630-c5e8c29f0c578d2d3b60.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "en/630-ec07d4838313a3d6c94c.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:25:33.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 630,
     "locale": "es",
-    "sourceRevision": 51968,
+    "sourceRevision": 52239,
     "title": "Aumentar Recuperación de SP",
     "description": "Mientras permaneces inmóvil, recuperas SP cada 10 segundos. La cantidad recuperada aumenta según tus SP máximos.",
-    "htmlFile": "es/630-747fb54ad8a54982891a.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "es/630-988cf54247c6b439c2c9.html"
   },
   {
     "localModifiedAt": "2026-12-03T16:09:56.000Z",
@@ -11906,22 +11934,24 @@
     "htmlFile": "es/763-25e32cb944da1c7a4559.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:52:42.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 764,
     "locale": "en",
-    "sourceRevision": 50409,
+    "sourceRevision": 52226,
     "title": "Single Action",
     "description": "Increases Hit and attack speed when using any firearm.",
-    "htmlFile": "en/764-f9a2569c90a6653a3634.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "en/764-d127ed063f685e1318bc.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:52:42.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 764,
     "locale": "es",
-    "sourceRevision": 50409,
+    "sourceRevision": 52226,
     "title": "Acción Simple",
     "description": "Aumenta la Precisión y la velocidad de ataque al usar cualquier arma de fuego.",
-    "htmlFile": "es/764-6323542ef66f624cd887.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "es/764-bc44f5064e3ff2992d09.html"
   },
   {
     "localModifiedAt": "2026-12-03T14:52:42.000Z",
@@ -12086,22 +12116,24 @@
     "htmlFile": "es/773-9d1e784116f02211e9e4.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:52:42.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 774,
     "locale": "en",
-    "sourceRevision": 51308,
+    "sourceRevision": 52223,
     "title": "Desperado",
     "description": "Spin with your pistols drawn and fire up to 10 times. Deals ranged physical damage to nearby targets. The number of shots increases when your HP falls below 25%.",
-    "htmlFile": "en/774-af41c139cd74632e6333.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "en/774-03814bbabd7588cfb519.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:52:42.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 774,
     "locale": "es",
-    "sourceRevision": 51308,
+    "sourceRevision": 52223,
     "title": "Desperado",
     "description": "Gira con las pistolas en la mano y dispara hasta 10 veces. Inflige daño físico a distancia a los objetivos cercanos. El número de disparos aumenta si tu HP baja del 25%.",
-    "htmlFile": "es/774-6951f1b585676a508c43.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "es/774-ef3af51805adb1822f33.html"
   },
   {
     "localModifiedAt": "2026-12-03T14:52:42.000Z",
@@ -12212,22 +12244,24 @@
     "htmlFile": "es/780-e55b659e3af4deac9fa5.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:52:42.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 782,
     "locale": "en",
-    "sourceRevision": 50408,
+    "sourceRevision": 52225,
     "title": "Chain Action",
     "description": "Works only with pistols. Normal attacks have a chance to fire an extra round. Consumes one extra round.",
-    "htmlFile": "en/782-a6b21d94077a2af5616f.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "en/782-2bf318598f4626d40e2f.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:52:42.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 782,
     "locale": "es",
-    "sourceRevision": 50408,
+    "sourceRevision": 52225,
     "title": "Acción en Cadena",
     "description": "Solo funciona con pistolas. Los ataques normales tienen una probabilidad de efectuar un disparo adicional. Consume un proyectil adicional.",
-    "htmlFile": "es/782-cb41c109b7c1141723d0.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "es/782-15f3dfbac1966b2f34d2.html"
   },
   {
     "localModifiedAt": "2026-12-03T14:52:42.000Z",
@@ -12518,76 +12552,84 @@
     "htmlFile": "es/799-dcf7e967401c3066eb2d.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:49:29.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 800,
     "locale": "en",
-    "sourceRevision": 51440,
+    "sourceRevision": 52262,
     "title": "Wind Blade",
     "description": "Compresses air into cutting blades of wind. Deals magic damage of the element Wind equivalent to 150% of MATK. Higher skill levels fire more wind blades.",
-    "htmlFile": "en/800-cd8d2e0c824b304f0db4.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "en/800-969127ebd533546447f6.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:49:29.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 800,
     "locale": "es",
-    "sourceRevision": 51440,
+    "sourceRevision": 52262,
     "title": "Espada de Viento",
     "description": "Comprime el aire para formar cuchillas de viento. Inflige daño mágico de elemento Viento equivalente al 150% del ATQM. A mayor nivel de habilidad, lanzas más cuchillas de viento.",
-    "htmlFile": "es/800-e5f0fa340d0010719f0f.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "es/800-2b608ed2da85e0c0ff91.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:49:29.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 801,
     "locale": "en",
-    "sourceRevision": 51439,
+    "sourceRevision": 52263,
     "title": "Freezing Spear",
     "description": "Summons spears of ice. Deals magic damage of the element Water equivalent to 70% of MATK. Higher skill levels add more spears to the attack.",
-    "htmlFile": "en/801-f579dc6910913dedc00a.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "en/801-b9ca928ad2b3f0e09d1d.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:49:29.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 801,
     "locale": "es",
-    "sourceRevision": 51439,
+    "sourceRevision": 52263,
     "title": "Lanza Gélida",
     "description": "Invoca lanzas de hielo. Inflige daño mágico de elemento Agua equivalente al 70% del ATQM. Al subir el nivel de la habilidad, el ataque lanza más proyectiles.",
-    "htmlFile": "es/801-4b27e10be98decee71e6.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "es/801-be9f00f269ce98d50a5d.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:25:33.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 802,
     "locale": "en",
-    "sourceRevision": 50501,
+    "sourceRevision": 52229,
     "title": "Ninja Mastery",
     "description": "While standing still, you recover SP every 10 seconds. The recovery amount depends on your maximum SP pool.",
-    "htmlFile": "en/802-94068fd5ba1a7d78a801.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "en/802-9ff55e500c0d57cf6a5f.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:25:33.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 802,
     "locale": "es",
-    "sourceRevision": 50501,
+    "sourceRevision": 52229,
     "title": "Maestría de Ninja",
     "description": "Mientras permaneces inmóvil, recuperas SP cada 10 segundos. La cantidad recuperada aumenta según tus SP máximos.",
-    "htmlFile": "es/802-c94642f665ea499552c9.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "es/802-285f464635a59518c87f.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:49:29.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 803,
     "locale": "en",
-    "sourceRevision": 51438,
+    "sourceRevision": 52264,
     "title": "Flaming Petals",
     "description": "Fires burning cherry blossom petals. Deals magic damage of the element Fire equivalent to 90% of MATK. Higher skill levels add more petals to the attack.",
-    "htmlFile": "en/803-733a99e4530738c4e88d.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "en/803-b0c3907b26570a538146.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:49:29.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 803,
     "locale": "es",
-    "sourceRevision": 51438,
+    "sourceRevision": 52264,
     "title": "Pétalos de Fuego",
     "description": "Lanza pétalos de cerezo en llamas. Inflige daño mágico de elemento Fuego equivalente al 90% del ATQM. Al subir el nivel de la habilidad, el ataque lanza más pétalos.",
-    "htmlFile": "es/803-4cb7e605f59d1713b843.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "es/803-6f375d2f71fe17bfc210.html"
   },
   {
     "localModifiedAt": "2026-12-03T14:52:42.000Z",
@@ -12770,22 +12812,24 @@
     "htmlFile": "es/815-317fd6e27130a6fbb0a4.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:49:29.000Z",
+    "localModifiedAt": "2026-12-10T15:18:58.244Z",
     "id": 816,
     "locale": "en",
-    "sourceRevision": 51434,
+    "sourceRevision": 52261,
     "title": "Cross Slash",
     "description": "With both hands occupied, leaps toward the opponent. Deals ranged physical damage and inflicts Cross Wound for 3 seconds.",
-    "htmlFile": "en/816-2d7e842c07fd37f077c9.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "en/816-1c6b1f825b9bfd65c1bc.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:49:29.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 816,
     "locale": "es",
-    "sourceRevision": 51434,
+    "sourceRevision": 52261,
     "title": "Tajo Cruzado",
     "description": "Con ambas manos ocupadas, salta hacia el oponente. Inflige daño físico a distancia y deja una herida cruzada durante 3 segundos.",
-    "htmlFile": "es/816-b18408b7429547b380ea.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "es/816-fada98a33676949a3523.html"
   },
   {
     "localModifiedAt": "2026-12-03T15:25:33.000Z",
@@ -12914,22 +12958,24 @@
     "htmlFile": "es/823-4b97e0fb310e41c57039.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:49:29.000Z",
+    "localModifiedAt": "2026-12-10T15:18:58.244Z",
     "id": 824,
     "locale": "en",
-    "sourceRevision": 51443,
+    "sourceRevision": 52265,
     "title": "Swirling Petal",
     "description": "Throws a Huuma Shuriken with cherry blossom petals. Deals ranged physical damage to the target and all enemies in a 7×7 area around it.",
-    "htmlFile": "en/824-512c10c8c5f6e4c4a4c6.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "en/824-0f3806f09f80e850ab3d.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:49:29.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 824,
     "locale": "es",
-    "sourceRevision": 51443,
+    "sourceRevision": 52265,
     "title": "Pétalo Arremolinado",
     "description": "Arroja un shuriken Huuma con pétalos de cerezo. Inflige daño físico a distancia al objetivo y a todos los enemigos en un área de 7 × 7 celdas a su alrededor.",
-    "htmlFile": "es/824-4c0d09ca3c1812c67c97.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "es/824-2beae475d0b5756b7995.html"
   },
   {
     "localModifiedAt": "2026-12-03T15:25:33.000Z",
@@ -13400,22 +13446,24 @@
     "htmlFile": "es/863-9fa5ac1610caee923783.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:25:33.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 864,
     "locale": "en",
-    "sourceRevision": 46577,
+    "sourceRevision": 52190,
     "title": "Improve Dodge",
     "description": "Increases Flee. For Assassins and their advanced classes, it also increases movement speed.",
-    "htmlFile": "en/864-c2a4f827aa659dc3384c.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "en/864-c95e6a37c4bbd35a6f8d.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:25:33.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 864,
     "locale": "es",
-    "sourceRevision": 46577,
+    "sourceRevision": 52190,
     "title": "Evasión Mejorada",
     "description": "Aumenta la Evasión. Para Asesinos y sus clases avanzadas, también aumenta la velocidad de movimiento.",
-    "htmlFile": "es/864-7be124c895a8d8a73dea.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "es/864-857c66522d6dd3613be7.html"
   },
   {
     "localModifiedAt": "2026-12-03T14:17:57.000Z",
@@ -13544,40 +13592,44 @@
     "htmlFile": "es/871-b01674f6a323f2958ae6.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:49:29.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 872,
     "locale": "en",
-    "sourceRevision": 50323,
+    "sourceRevision": 52268,
     "title": "Fire Bolt",
     "description": "Calls down bolts of fire on one enemy. Deals magic damage of the element Fire equal to 100% of MATK per bolt. Higher skill levels increase the number of bolts.",
-    "htmlFile": "en/872-e9fbbcd0867ff4b6f9f3.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "en/872-e1d4fb5513f56bb33225.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:49:29.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 872,
     "locale": "es",
-    "sourceRevision": 50323,
+    "sourceRevision": 52268,
     "title": "Lanzas de Fuego",
     "description": "Hace caer lanzas de fuego sobre un enemigo. Inflige daño mágico de elemento Fuego equivalente al 100% del ATQM por proyectil.",
-    "htmlFile": "es/872-f497dae68b402ffcf8dd.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "es/872-ea281d16097cf2cf17ca.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 873,
     "locale": "en",
-    "sourceRevision": 50325,
+    "sourceRevision": 52269,
     "title": "Cold Bolt",
     "description": "Calls down bolts of ice on one enemy. Each bolt deals magic damage of the element Water equal to 100% of MATK per hit. Higher skill levels increase the number of bolts.",
-    "htmlFile": "en/873-c628b1f73971c5fbcb68.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "en/873-d694906f44b679156c89.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 873,
     "locale": "es",
-    "sourceRevision": 50325,
+    "sourceRevision": 52269,
     "title": "Lanzas de Hielo",
     "description": "Hace caer lanzas de hielo sobre un enemigo. Cada lanza inflige daño mágico de elemento Agua equivalente al 100% del ATQM por impacto.",
-    "htmlFile": "es/873-4c55a846714b294a193c.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "es/873-d2b54e2c87a80685e36c.html"
   },
   {
     "localModifiedAt": "2026-12-03T14:08:21.000Z",
@@ -13634,22 +13686,24 @@
     "htmlFile": "es/876-bb525299a25eac12acac.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:49:29.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 877,
     "locale": "en",
-    "sourceRevision": 50326,
+    "sourceRevision": 52270,
     "title": "Lightning Bolt",
     "description": "Calls down lightning bolts on one enemy. Deals magic damage of the element Wind equal to 100% of MATK per bolt. Higher skill levels increase the number of bolts.",
-    "htmlFile": "en/877-23400bca2b4c286e33a6.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "en/877-ab922bce64c0ab714b93.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:49:29.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 877,
     "locale": "es",
-    "sourceRevision": 50326,
+    "sourceRevision": 52270,
     "title": "Relámpago",
     "description": "Hace caer rayos sobre un enemigo. Inflige daño mágico de elemento Viento equivalente al 100% del ATQM por proyectil. El número de proyectiles aumenta con el nivel de la habilidad.",
-    "htmlFile": "es/877-e9f7ff1ee6a7ec4d01e9.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "es/877-992e38999fcab2ba296d.html"
   },
   {
     "localModifiedAt": "2026-12-03T15:25:33.000Z",
@@ -14138,22 +14192,24 @@
     "htmlFile": "es/904-ed0d4449bea72ad9d1e1.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 905,
     "locale": "en",
-    "sourceRevision": 48952,
+    "sourceRevision": 52214,
     "title": "Kihop",
     "description": "Increases physical attack.",
-    "htmlFile": "en/905-7dd5238537dd751ce0cc.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "en/905-bc7fa4270d53a18f3f59.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 905,
     "locale": "es",
-    "sourceRevision": 48952,
+    "sourceRevision": 52214,
     "title": "Kihop",
     "description": "Aumenta el ataque físico.",
-    "htmlFile": "es/905-00b3f8ec28c9a2447aa3.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "es/905-9f797fd1fe52ad9f645f.html"
   },
   {
     "localModifiedAt": "2026-12-03T14:08:21.000Z",
@@ -14300,22 +14356,24 @@
     "htmlFile": "es/913-c2126d365b313ff7e036.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 914,
     "locale": "en",
-    "sourceRevision": 50441,
+    "sourceRevision": 52219,
     "title": "Happy Break",
     "description": "Sit beside a Taekwon or one of its advanced jobs to recover SP every 10 seconds.",
-    "htmlFile": "en/914-86b6dcd111b1a3be9742.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "en/914-93295690fa6836cec939.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 914,
     "locale": "es",
-    "sourceRevision": 50441,
+    "sourceRevision": 52219,
     "title": "Feliz Descanso",
     "description": "Siéntate junto a un Taekwon o a una de sus evoluciones para recuperar SP cada 10 segundos.",
-    "htmlFile": "es/914-24f555cd67bb5a005525.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "es/914-16b68bd50ef03c713f25.html"
   },
   {
     "localModifiedAt": "2026-12-03T14:08:21.000Z",
@@ -16514,22 +16572,24 @@
     "htmlFile": "es/1999-5e5ae8c5b122bc7906de.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:52:42.643Z",
+    "localModifiedAt": "2026-12-10T15:19:57.392Z",
     "id": 2000,
     "locale": "en",
-    "sourceRevision": 33302,
+    "sourceRevision": 52168,
     "title": "The Legend of Comodo",
     "description": "Talk to the residents of Comodo to piece together the legend of the witch Melopsum.",
-    "htmlFile": "en/2000-fc94b95f1e7b26ba8a64.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "en/2000-b4d76dbe36ca93d240a5.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:52:42.643Z",
+    "localModifiedAt": "2026-12-10T15:19:57.392Z",
     "id": 2000,
     "locale": "es",
-    "sourceRevision": 33302,
+    "sourceRevision": 52168,
     "title": "La leyenda de Comodo",
     "description": "Habla con los habitantes de Comodo para reconstruir la leyenda de la bruja Melopsum.",
-    "htmlFile": "es/2000-b75b2050376751683401.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "es/2000-573fc90e557cd6cf503e.html"
   },
   {
     "localModifiedAt": "2026-12-03T15:05:22.000Z",
@@ -18440,22 +18500,24 @@
     "htmlFile": "es/2227-dbe9da35f189b0fa8907.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:46:41.493Z",
+    "localModifiedAt": "2026-12-10T15:18:58.244Z",
     "id": 2228,
     "locale": "en",
-    "sourceRevision": 40660,
+    "sourceRevision": 52150,
     "title": "The Ring of the Wise King",
     "description": "Help build a device that translates the languages of the two peoples in Splendide and Manuk.",
-    "htmlFile": "en/2228-711e75ad192c76667ddc.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "en/2228-9612676f8578c38dc969.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:46:41.493Z",
+    "localModifiedAt": "2026-12-10T15:18:58.244Z",
     "id": 2228,
     "locale": "es",
-    "sourceRevision": 40660,
+    "sourceRevision": 52150,
     "title": "El anillo del rey sabio",
     "description": "Ayuda a fabricar un dispositivo que traduzca los idiomas de los pueblos de Splendide y Manuk.",
-    "htmlFile": "es/2228-9a583eeb8ca55c5c5bab.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "es/2228-5a363841bbfb5500e1b6.html"
   },
   {
     "localModifiedAt": "2026-12-10T14:46:41.493Z",
@@ -19474,24 +19536,26 @@
     "htmlFile": "es/2306-4a3090c5f9083508ee4f.html"
   },
   {
-    "localModifiedAt": "2026-12-03T19:55:36.000Z",
+    "localModifiedAt": "2026-12-10T15:20:12.404Z",
     "id": 2307,
     "locale": "en",
-    "sourceRevision": 28021,
+    "sourceRevision": 52170,
     "title": "Rebuilding Morroc",
-    "description": "Production missions cannot be performed simultaneously with delivery missions.",
+    "description": "This retired quest line let players rebuild Morroc, transport supplies and earn Morocc Merits.",
     "automatic": true,
-    "htmlFile": "en/2307-fe6592c979c794af4825.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "en/2307-4ad024fc099a6870bb1f.html"
   },
   {
-    "localModifiedAt": "2026-12-03T19:55:36.000Z",
+    "localModifiedAt": "2026-12-10T15:20:12.404Z",
     "id": 2307,
     "locale": "es",
-    "sourceRevision": 28021,
+    "sourceRevision": 52170,
     "title": "Reconstrucción de Morroc",
-    "description": "Las misiones de producción no se pueden realizar simultáneamente con las misiones de entrega.",
+    "description": "Estas misiones, ya retiradas del juego, permitían reconstruir Morroc, transportar suministros y obtener Méritos marroquíes.",
     "automatic": true,
-    "htmlFile": "es/2307-bd7327dc5a933637e05c.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "es/2307-0ea839a5e9a8f46b00aa.html"
   },
   {
     "localModifiedAt": "2026-12-10T14:46:41.493Z",
@@ -20824,22 +20888,24 @@
     "htmlFile": "es/3039-9fe22b2ff3fe284d3fe1.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 3042,
     "locale": "en",
-    "sourceRevision": 42341,
+    "sourceRevision": 52119,
     "title": "Hell's Judgement",
     "description": "Hits everyone in a 29×29-cell area around the user. Deals melee physical damage with a 100% chance to inflict Curse.",
-    "htmlFile": "en/3042-0b431d070753f07bd13f.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "en/3042-07ef922efed745792cdc.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 3042,
     "locale": "es",
-    "sourceRevision": 42341,
+    "sourceRevision": 52119,
     "title": "Juicio del Infierno",
     "description": "Golpea a todos los que estén en un área de 29×29 celdas alrededor del usuario. Inflige daño físico cuerpo a cuerpo con un 100% de probabilidad de causar Maldición.",
-    "htmlFile": "es/3042-95a5faf3de623ba8e7d0.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "es/3042-1eea03f6bd80fd3530aa.html"
   },
   {
     "localModifiedAt": "2026-12-03T14:52:42.000Z",
@@ -21698,22 +21764,24 @@
     "htmlFile": "es/6707-ba62c3eb6a698442ad8c.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:52:42.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 6709,
     "locale": "en",
-    "sourceRevision": 21177,
+    "sourceRevision": 52118,
     "title": "Blood Drain",
     "description": "Hits the target with a physical attack and converts the damage dealt into HP. This skill also has a magic version called Drenar Energia.",
-    "htmlFile": "en/6709-e6f85a8fc26d5b5bce55.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "en/6709-be9e665c59da57fa5b03.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:52:42.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 6709,
     "locale": "es",
-    "sourceRevision": 21177,
+    "sourceRevision": 52118,
     "title": "Drenar sangre",
     "description": "Golpea al objetivo con un ataque físico y convierte el daño infligido en HP. La versión mágica de esta habilidad se llama Drenar Energia.",
-    "htmlFile": "es/6709-ed3a62f295e2399a5cea.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "es/6709-ceb1b0be5e4c7b3ab707.html"
   },
   {
     "localModifiedAt": "2026-12-03T14:52:42.000Z",
@@ -22294,40 +22362,44 @@
     "htmlFile": "es/6834-d81471c24c75064c519c.html"
   },
   {
-    "localModifiedAt": "2026-12-03T19:36:18.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 6835,
     "locale": "en",
-    "sourceRevision": 51428,
+    "sourceRevision": 52259,
     "title": "Fire Dance",
     "description": "Consumes 3 bullets to deal ranged physical damage to enemies in a 7×7 area around you.",
-    "htmlFile": "en/6835-2d30a5f3bf617bc44567.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "en/6835-b5b7349c1a764cd8d913.html"
   },
   {
-    "localModifiedAt": "2026-12-03T19:36:18.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 6835,
     "locale": "es",
-    "sourceRevision": 51428,
+    "sourceRevision": 52259,
     "title": "Baile de Fuego",
     "description": "Consume 3 balas para infligir daño físico a distancia a los enemigos en un área de 7×7 celdas a tu alrededor.",
-    "htmlFile": "es/6835-e6bfef5d74f663c80084.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "es/6835-b0409aa58002ee6aef6c.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:33:18.805Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 6836,
     "locale": "en",
-    "sourceRevision": 51312,
+    "sourceRevision": 52258,
     "title": "Fire Rain",
     "description": "The skill covers a straight 3 × 10 strip in front of you. Deals ranged physical damage and may remove skills cast on the ground.",
-    "htmlFile": "en/6836-f9e63b4957f3c40b17ca.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "en/6836-23a05fe31a654ce08d87.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:33:18.805Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 6836,
     "locale": "es",
-    "sourceRevision": 51312,
+    "sourceRevision": 52258,
     "title": "Lluvia de Fuego",
     "description": "La habilidad cubre una franja de 3 × 10 celdas frente a ti. Inflige daño físico a distancia y puede eliminar habilidades de terreno.",
-    "htmlFile": "es/6836-c1bb313c446792a34ee4.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "es/6836-ad6de80fb22bbcf026f9.html"
   },
   {
     "localModifiedAt": "2026-12-03T17:11:20.000Z",
@@ -22384,22 +22456,24 @@
     "htmlFile": "es/6839-24bd60a88b4528d823a3.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:24:15.820Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 6840,
     "locale": "en",
-    "sourceRevision": 51433,
+    "sourceRevision": 52257,
     "title": "Round Trip",
     "description": "Spin to hit all nearby enemies. Deals ranged physical damage and knocks enemies back 3 cells. Targets take extra damage if they collide with an obstacle.",
-    "htmlFile": "en/6840-6745d9649ae621411014.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "en/6840-f0581d697fe0e35f30e5.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:24:15.820Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 6840,
     "locale": "es",
-    "sourceRevision": 51433,
+    "sourceRevision": 52257,
     "title": "Expurgar",
     "description": "Gira para golpear a todos los enemigos cercanos. Inflige daño físico a distancia y hace retroceder 3 celdas a los enemigos.",
-    "htmlFile": "es/6840-7740d76bcc2613e3951e.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "es/6840-3d7e600861378ba370b4.html"
   },
   {
     "localModifiedAt": "2026-12-03T15:49:29.000Z",
@@ -22420,22 +22494,24 @@
     "htmlFile": "es/6841-d214a42ea036ba800519.html"
   },
   {
-    "localModifiedAt": "2026-12-03T18:06:59.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 6842,
     "locale": "en",
-    "sourceRevision": 50536,
+    "sourceRevision": 52260,
     "title": "Hit Barrel",
     "description": "Heats your weapon’s barrel. Consumes every active coin charge and grants these effects for 60 seconds: Fixed cast time reduction = (Coins consumed × 5)%",
-    "htmlFile": "en/6842-232d2fa01e6e90531858.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "en/6842-f6a2fbe68dc652c0647e.html"
   },
   {
-    "localModifiedAt": "2026-12-03T18:06:59.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 6842,
     "locale": "es",
-    "sourceRevision": 50536,
+    "sourceRevision": 52260,
     "title": "Golpear el Barril",
     "description": "Calienta el cañón de tu arma. Consume todas las monedas activas y aplica estos efectos durante 60 segundos: Reducción de conjuración fija = (monedas consumidas × 5) %",
-    "htmlFile": "es/6842-b223579ce83c83a69d47.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "es/6842-e93b003f426613c6996e.html"
   },
   {
     "localModifiedAt": "2026-12-03T17:11:20.000Z",
@@ -23808,22 +23884,24 @@
     "htmlFile": "es/7698-d307e0705b3a5283aa8d.html"
   },
   {
-    "localModifiedAt": "2026-12-03T20:25:47.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 7703,
     "locale": "en",
-    "sourceRevision": 52109,
+    "sourceRevision": 52285,
     "title": "Daily Login",
     "description": "Check in daily to receive a Daily Login Card by RODEX and exchange it for rewards.",
-    "htmlFile": "en/7703-5ce7dd4dfdaa69544b1e.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "en/7703-132e88d75b2f22175c33.html"
   },
   {
-    "localModifiedAt": "2026-12-03T20:25:47.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 7703,
     "locale": "es",
-    "sourceRevision": 52109,
+    "sourceRevision": 52285,
     "title": "Inicio de sesión diario",
     "description": "Registra tu asistencia diaria para recibir por RODEX una Tarjeta de Login Diario y canjearla por recompensas.",
-    "htmlFile": "es/7703-c87e5ddbbd6abb6499d0.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "es/7703-769095d7eb9fa8b25905.html"
   },
   {
     "localModifiedAt": "2026-12-10T14:52:42.643Z",
@@ -24210,22 +24288,24 @@
     "htmlFile": "es/8166-52d4630f1f18961a7487.html"
   },
   {
-    "localModifiedAt": "2026-12-03T17:33:12.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 8167,
     "locale": "en",
-    "sourceRevision": 51610,
+    "sourceRevision": 52120,
     "title": "Breath Attack",
     "description": "The monster deals ranged physical damage in a straight line covering a 3 × 14 area.",
-    "htmlFile": "en/8167-6637168e4ef28b6fa3ff.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "en/8167-816d6c533c2c19656af6.html"
   },
   {
-    "localModifiedAt": "2026-12-03T17:33:12.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 8167,
     "locale": "es",
-    "sourceRevision": 51610,
+    "sourceRevision": 52120,
     "title": "Ataque de aliento",
     "description": "El monstruo inflige daño físico a distancia en línea recta, en un área de 3 × 14 celdas.",
-    "htmlFile": "es/8167-d563a81e6a2fad2feb24.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "es/8167-af965dbe3da3bbb1f42c.html"
   },
   {
     "localModifiedAt": "2026-12-03T14:52:42.000Z",
@@ -24504,24 +24584,24 @@
     "htmlFile": "es/8383-7ddc974b070052ae39a0.html"
   },
   {
-    "localModifiedAt": "2026-12-03T19:18:12.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 8386,
     "locale": "en",
-    "sourceRevision": 47336,
+    "sourceRevision": 52361,
     "title": "Clana Nemieri",
-    "description": "Clana Nemieri is a secret weapons store in the Einbech.",
-    "automatic": true,
-    "htmlFile": "en/8386-037729d1d133cad02ca3.html"
+    "description": "Unlock daily quests in Einbech and at the Heart Hunter Military Base, then trade Schwartz’s Honor Tokens for equipment and enchantments.",
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "en/8386-f04f9ff56e04b525c1bb.html"
   },
   {
-    "localModifiedAt": "2026-12-03T20:19:17.000Z",
+    "localModifiedAt": "2026-12-10T15:19:57.392Z",
     "id": 8386,
     "locale": "es",
-    "sourceRevision": 47336,
+    "sourceRevision": 52361,
     "title": "Clana Nemieri",
-    "description": "Clana Nemieri es una tienda de armas secreta en el Einbech.",
-    "automatic": true,
-    "htmlFile": "es/8386-365a38025e4d9a1270ef.html"
+    "description": "Desbloquea misiones diarias en Einbech y en la Base militar de Cazador de corazones. Cambia Marcas de Honor de Schwartz por equipo y encantamientos.",
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "es/8386-3b3385ee02a192b33323.html"
   },
   {
     "localModifiedAt": "2026-12-03T21:01:33.000Z",
@@ -24686,22 +24766,24 @@
     "htmlFile": "es/8561-ca7bc19a6cd6fc008020.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:03:13.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 8562,
     "locale": "en",
-    "sourceRevision": 47219,
+    "sourceRevision": 52251,
     "title": "Solar, Lunar, and Stellar Record",
     "description": "Clears designated maps at level 1, designated monsters at level 2, and both at level 3.",
-    "htmlFile": "en/8562-d45234269e63335b29f8.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "en/8562-6137a2664ed4208a00a5.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:03:13.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 8562,
     "locale": "es",
-    "sourceRevision": 47219,
+    "sourceRevision": 52251,
     "title": "Registro Solar, Lunar y Estelar",
     "description": "Borra los mapas designados en el nivel 1, los monstruos en el nivel 2 y ambas selecciones en el nivel 3.",
-    "htmlFile": "es/8562-d39616ff722cdc7edd46.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "es/8562-3727dee0996829da4260.html"
   },
   {
     "localModifiedAt": "2026-12-03T18:36:51.000Z",
@@ -24740,40 +24822,44 @@
     "htmlFile": "es/8564-05fecf698cb087435c06.html"
   },
   {
-    "localModifiedAt": "2026-12-03T17:38:22.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 8565,
     "locale": "en",
-    "sourceRevision": 50586,
+    "sourceRevision": 52256,
     "title": "Soul Harvest",
     "description": "Spend 2 Soul Energy to ready your scythe. Physical and magical attacks then have a chance to restore 1 Soul Energy.",
-    "htmlFile": "en/8565-14ffdb1475d3dc0fb0f7.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "en/8565-99677e1fd2b3e7bb8458.html"
   },
   {
-    "localModifiedAt": "2026-12-03T17:38:22.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 8565,
     "locale": "es",
-    "sourceRevision": 50586,
+    "sourceRevision": 52256,
     "title": "Cosecha de Almas",
     "description": "Consume 2 puntos de Energía del alma para preparar tu guadaña. Tus ataques físicos y mágicos pueden restaurar 1 punto de Energía del alma.",
-    "htmlFile": "es/8565-f9251a5334fbf30ddc9d.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "es/8565-95250d91f8eb87bf888c.html"
   },
   {
-    "localModifiedAt": "2026-12-03T18:01:14.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 8566,
     "locale": "en",
-    "sourceRevision": 50675,
+    "sourceRevision": 52255,
     "title": "Evil Soul Curse",
     "description": "Commands evil souls and consumes 3 Soul Energy. Has a chance to inflict Soul Curse on the target and enemies within 7×7 cells of it.",
-    "htmlFile": "en/8566-4eb866e384155fb9f052.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "en/8566-6de91889226fb7decbb5.html"
   },
   {
-    "localModifiedAt": "2026-12-03T18:01:14.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 8566,
     "locale": "es",
-    "sourceRevision": 50675,
+    "sourceRevision": 52255,
     "title": "Maldición de Alma Maligna",
     "description": "Controla almas malignas y consume 3 unidades de Energía del alma. Puede infligir Maldición de Alma al objetivo y a los enemigos en 7×7 celdas a su alrededor.",
-    "htmlFile": "es/8566-2513a7fc2e246a5fe175.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "es/8566-526ee0597042cf179f75.html"
   },
   {
     "localModifiedAt": "2026-12-03T16:03:13.000Z",
@@ -25010,76 +25096,84 @@
     "htmlFile": "es/8579-c254648a4649de81f7ab.html"
   },
   {
-    "localModifiedAt": "2026-12-03T19:18:12.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 8580,
     "locale": "en",
-    "sourceRevision": 51422,
+    "sourceRevision": 52250,
     "title": "New Moon Kick",
     "description": "Deals melee physical damage in a 7×7 area. New Moon lets you move while hidden for 15 seconds and drains 1 SP per second.",
-    "htmlFile": "en/8580-38ea2a7bb860843c6e6c.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "en/8580-bfe61e956c772d2f7ddb.html"
   },
   {
-    "localModifiedAt": "2026-12-03T19:18:12.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 8580,
     "locale": "es",
-    "sourceRevision": 51422,
+    "sourceRevision": 52250,
     "title": "Patada de Luna Nueva",
     "description": "Inflige daño físico cuerpo a cuerpo en un área de 7×7 celdas. Luna nueva te oculta durante 15 segundos y consume 1 SP por segundo.",
-    "htmlFile": "es/8580-e8d6d6ee148301a49c40.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "es/8580-e40b6233280b75b1f183.html"
   },
   {
-    "localModifiedAt": "2026-12-03T19:36:18.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 8581,
     "locale": "en",
-    "sourceRevision": 51421,
+    "sourceRevision": 52249,
     "title": "Full Moon Kick",
     "description": "Ends New Moon mode and hits enemies in a 7×7 area around you, with a chance to blind them.",
-    "htmlFile": "en/8581-605057a326c43d20a793.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "en/8581-372636d5c55a0b8d4dcc.html"
   },
   {
-    "localModifiedAt": "2026-12-03T19:36:18.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 8581,
     "locale": "es",
-    "sourceRevision": 51421,
+    "sourceRevision": 52249,
     "title": "Patada de Luna Llena",
     "description": "Termina el modo Luna nueva y golpea a los enemigos en un área de 7×7 celdas a tu alrededor, con una probabilidad de cegarlos.",
-    "htmlFile": "es/8581-440bec860b2139494770.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "es/8581-680eef6f51f370e69f54.html"
   },
   {
-    "localModifiedAt": "2026-12-03T18:46:45.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 8582,
     "locale": "en",
-    "sourceRevision": 51417,
+    "sourceRevision": 52246,
     "title": "Blaze Kick",
     "description": "Focuses the power of solar prominences into a kick. Deals melee physical damage to one target. Also hits nearby enemies for 100% of ATK in a 3×3-cell area centered on you.",
-    "htmlFile": "en/8582-73642e702bff03d45da8.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "en/8582-1d431461abe5cd4ea6f7.html"
   },
   {
-    "localModifiedAt": "2026-12-03T18:46:45.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 8582,
     "locale": "es",
-    "sourceRevision": 51417,
+    "sourceRevision": 52246,
     "title": "Patada Abrasadora",
     "description": "Concentra el poder de las prominencias solares en una patada. Inflige daño físico cuerpo a cuerpo a un solo objetivo.",
-    "htmlFile": "es/8582-9d6a72cf3e8f3f8ca7ab.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "es/8582-a22d7197559a54b3fdbd.html"
   },
   {
-    "localModifiedAt": "2026-12-03T19:10:48.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 8583,
     "locale": "en",
-    "sourceRevision": 51418,
+    "sourceRevision": 52247,
     "title": "Solar Explosion",
     "description": "Chain this skill immediately after Blaze Kick to deal melee physical damage to enemies in a 7×7 area.",
-    "htmlFile": "en/8583-ad72f5563ac4bddbb479.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "en/8583-b415099231f25f9a6195.html"
   },
   {
-    "localModifiedAt": "2026-12-03T19:10:48.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 8583,
     "locale": "es",
-    "sourceRevision": 51418,
+    "sourceRevision": 52247,
     "title": "Explosión Solar",
     "description": "Encadena esta habilidad justo después de Patada Abrasadora para infligir daño físico cuerpo a cuerpo en un área de 7×7 celdas.",
-    "htmlFile": "es/8583-2951b569e7e6a210dd72.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "es/8583-dab5521c7d0e276e45aa.html"
   },
   {
     "localModifiedAt": "2026-12-03T18:06:59.000Z",
@@ -25190,58 +25284,64 @@
     "htmlFile": "es/8589-8ed9a3fe3132ce782c6a.html"
   },
   {
-    "localModifiedAt": "2026-12-03T19:18:12.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 8590,
     "locale": "en",
-    "sourceRevision": 51425,
+    "sourceRevision": 52252,
     "title": "Espa",
     "description": "Deals magic damage to a monster and opens a 5-second window to cast Eswhoo. Levels 1–9 consume 1 Soul Energy.",
-    "htmlFile": "en/8590-be23f77462082c293ae0.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "en/8590-a63ae27d30ec131b0044.html"
   },
   {
-    "localModifiedAt": "2026-12-03T19:18:12.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 8590,
     "locale": "es",
-    "sourceRevision": 51425,
+    "sourceRevision": 52252,
     "title": "Espa",
     "description": "Inflige daño mágico a un monstruo y permite lanzar Eswhoo durante 5 segundos. Los niveles 1 a 9 consumen 1 unidad de Energía del alma.",
-    "htmlFile": "es/8590-7c2507400d350e294e63.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "es/8590-98236700eb06c00771cf.html"
   },
   {
-    "localModifiedAt": "2026-12-03T20:51:55.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 8591,
     "locale": "en",
-    "sourceRevision": 51426,
+    "sourceRevision": 52253,
     "title": "Eswhoo",
     "description": "Cast Eswhoo after Espa to deal area magic damage. It spends 2 Soul Energy, or 1 at level 10, and enables Esma for 5 seconds.",
-    "htmlFile": "en/8591-adf83829549ecd5e6c2f.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "en/8591-eede9d9c570bcc74bb81.html"
   },
   {
-    "localModifiedAt": "2026-12-03T20:51:55.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 8591,
     "locale": "es",
-    "sourceRevision": 51426,
+    "sourceRevision": 52253,
     "title": "Eswhoo",
     "description": "Lanza Eswhoo después de Espa para infligir daño mágico en área. Consume 2 de Energía del alma, o 1 a nivel 10, y habilita Esma durante 5 segundos.",
-    "htmlFile": "es/8591-d1ad73f0c500ed5e2ceb.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "es/8591-391d583ea85fb033547d.html"
   },
   {
-    "localModifiedAt": "2026-12-03T19:18:12.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 8592,
     "locale": "en",
-    "sourceRevision": 51427,
+    "sourceRevision": 52254,
     "title": "Curse Explosion",
     "description": "Deals Dark magic damage in a 7×7 area around the target. Enemies affected by Evil Curse take extra damage.",
-    "htmlFile": "en/8592-f3605f60069c829f5eae.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "en/8592-e2fc1d84c513792ff166.html"
   },
   {
-    "localModifiedAt": "2026-12-03T19:18:12.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 8592,
     "locale": "es",
-    "sourceRevision": 51427,
+    "sourceRevision": 52254,
     "title": "Explosión de Maldiciones",
     "description": "Inflige daño mágico de elemento Oscuro en un área de 7×7 celdas alrededor del objetivo. Maldición de Alma aumenta el daño.",
-    "htmlFile": "es/8592-f592e2ffd1afb4b7f1ff.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "es/8592-d875e44ad353f2e2bf3d.html"
   },
   {
     "localModifiedAt": "2026-12-03T17:52:45.000Z",
@@ -25262,22 +25362,24 @@
     "htmlFile": "es/8593-e1177d28de5bd0ad21b1.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:11:16.636Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 8594,
     "locale": "en",
-    "sourceRevision": 51424,
+    "sourceRevision": 52248,
     "title": "Falling Stars",
     "description": "Focus on the stars. Each basic physical attack has a chance to call down a falling star. The star targets enemies in a 5 × 5 area centered on you that bear the Stellar Mark.",
-    "htmlFile": "en/8594-b2250c4af598d81c981f.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "en/8594-59a4061462fe933ff2d5.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:11:16.636Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 8594,
     "locale": "es",
-    "sourceRevision": 51424,
+    "sourceRevision": 52248,
     "title": "Estrellas Fugaces",
     "description": "Concéntrate en las estrellas. Cada ataque físico básico tiene una probabilidad de hacer caer una estrella fugaz.",
-    "htmlFile": "es/8594-3e4d0a42ad0ada94da36.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "es/8594-7c0ad75bd58d921ad8c2.html"
   },
   {
     "localModifiedAt": "2026-12-03T19:10:48.000Z",
@@ -25504,22 +25606,24 @@
     "htmlFile": "es/8933-47259e56c28ebe956752.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:52:42.643Z",
+    "localModifiedAt": "2026-12-10T15:19:57.392Z",
     "id": 8934,
     "locale": "en",
-    "sourceRevision": 47335,
+    "sourceRevision": 52353,
     "title": "Adventures in the District",
-    "description": "Reach the COR district through the portal in the field outside Einbroch and take on the requests there.",
-    "htmlFile": "en/8934-caf909e6585eb376b394.html"
+    "description": "Complete daily quests in the COR district and Rudus to earn EXP, Cor Cores and Mysterious Components.",
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "en/8934-9c1466aaa310bf84f2f4.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:52:42.643Z",
+    "localModifiedAt": "2026-12-10T15:19:57.392Z",
     "id": 8934,
     "locale": "es",
-    "sourceRevision": 47335,
+    "sourceRevision": 52353,
     "title": "Aventuras en el Distrito",
-    "description": "Llega al distrito COR por el portal de las afueras de Einbroch y acepta los encargos de la zona.",
-    "htmlFile": "es/8934-80328123eb063fdf9e69.html"
+    "description": "Completa misiones diarias en el distrito COR y Rudus para obtener EXP, Núcleos COR y Chips Misteriosos.",
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "es/8934-c43f3002f6dfed01fba7.html"
   },
   {
     "localModifiedAt": "2026-12-03T18:46:45.000Z",
@@ -26276,22 +26380,24 @@
     "htmlFile": "es/9155-d8cfa40390c1e737a0b8.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:33:18.805Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 9156,
     "locale": "en",
-    "sourceRevision": 51989,
+    "sourceRevision": 52244,
     "title": "Fatal Menace",
     "description": "Fatal Menace deals melee physical damage to the target and nearby enemies. A dagger doubles the damage.",
-    "htmlFile": "en/9156-5e438e47f0a93f8f0653.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "en/9156-0348561ad7bd78183ffd.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:33:18.805Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 9156,
     "locale": "es",
-    "sourceRevision": 51989,
+    "sourceRevision": 52244,
     "title": "Amenaza Mortal",
     "description": "Amenaza Mortal inflige daño físico cuerpo a cuerpo al objetivo y a los enemigos cercanos. Con una daga, el daño se duplica.",
-    "htmlFile": "es/9156-b283e6d52089840a5cce.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "es/9156-bd2d6e3f7ad85ee73476.html"
   },
   {
     "localModifiedAt": "2026-12-03T19:29:24.000Z",
@@ -26348,22 +26454,24 @@
     "htmlFile": "es/9159-7025f897393a18c194cc.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:55:48.904Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 9160,
     "locale": "en",
-    "sourceRevision": 51414,
+    "sourceRevision": 52213,
     "title": "Severe Rainstorm",
     "description": "Rain arrows over an 11 × 11 area for 3.3 seconds, dealing ranged physical damage every 0.3 seconds for up to 12 hits.",
-    "htmlFile": "en/9160-b1f46cd34751930219cc.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "en/9160-1ac9fd664463261e2b7d.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:55:48.904Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 9160,
     "locale": "es",
-    "sourceRevision": 51414,
+    "sourceRevision": 52213,
     "title": "Gran Tormenta",
     "description": "Lanza una lluvia de flechas sobre un área de 11 × 11 celdas durante 3,3 segundos. Inflige daño físico a distancia cada 0,3 segundos hasta 12 veces.",
-    "htmlFile": "es/9160-30c27a43d1015c8cb88d.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "es/9160-f1981a7a8579cc53a10a.html"
   },
   {
     "localModifiedAt": "2026-12-03T14:08:21.000Z",
@@ -26588,22 +26696,24 @@
     "htmlFile": "es/9393-d4830f36c8dbd91a6ac1.html"
   },
   {
-    "localModifiedAt": "2026-12-03T17:33:12.000Z",
+    "localModifiedAt": "2026-12-10T15:18:58.244Z",
     "id": 9395,
     "locale": "en",
-    "sourceRevision": 50518,
+    "sourceRevision": 52233,
     "title": "Dagger Throwing Practice",
     "description": "Practice throwing blades to deal more damage with shuriken and kunai. Increases the ATK bonus for throwing skills. bROWiki lists these skills among those affected:",
-    "htmlFile": "en/9395-525e29d677b9084fe621.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "en/9395-56b74f726a04c86b7c57.html"
   },
   {
-    "localModifiedAt": "2026-12-03T17:33:12.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 9395,
     "locale": "es",
-    "sourceRevision": 50518,
+    "sourceRevision": 52233,
     "title": "Práctica de Lanzamiento de Dagas",
     "description": "Practica el lanzamiento de hojas para infligir más daño con shuriken y kunai. Aumenta el ATQ adicional al lanzar armas. bROWiki incluye estas habilidades entre las afectadas:",
-    "htmlFile": "es/9395-eb3a874c024f1593ae01.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "es/9395-bde9f4f6c0834e8c7196.html"
   },
   {
     "localModifiedAt": "2026-12-03T16:09:56.000Z",
@@ -26624,22 +26734,24 @@
     "htmlFile": "es/9400-b642b5928a143474cca6.html"
   },
   {
-    "localModifiedAt": "2026-12-03T17:33:12.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 9409,
     "locale": "en",
-    "sourceRevision": 38840,
-    "title": "Fantastic books",
-    "description": "The Fantastic Books contain short stories, usually presented as an instance, where you can meet key characters from Ragnarök Online.",
-    "htmlFile": "en/9409-36e238e1bcbfb9b654c9.html"
+    "sourceRevision": 52152,
+    "title": "Fantasy Books",
+    "description": "Find the Fantasy Books in Prontera’s eastern library and exchange reading rewards for buffs, costumes and other items.",
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "en/9409-fb565aa0f099d4ec5e98.html"
   },
   {
-    "localModifiedAt": "2026-12-03T17:33:12.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 9409,
     "locale": "es",
-    "sourceRevision": 38840,
-    "title": "Libros Fantásticos",
-    "description": "Los Libros Fantásticos contienen relatos breves, por lo general en forma de instancia, en los que puedes conocer a personajes importantes de Ragnarök Online.",
-    "htmlFile": "es/9409-bf86e62757047da80894.html"
+    "sourceRevision": 52152,
+    "title": "Libros de Ilusiones",
+    "description": "Encuentra los Libros de Ilusiones en la biblioteca del este de Prontera y canjea tus recompensas de lectura por bonificaciones, disfraces y otros objetos.",
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "es/9409-73d270c75dfe1a0cf26b.html"
   },
   {
     "localModifiedAt": "2026-12-03T21:01:33.000Z",
@@ -26804,24 +26916,26 @@
     "htmlFile": "es/9434-94b6e1776a4ad4f1ba15.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 9444,
     "locale": "en",
-    "sourceRevision": 49966,
+    "sourceRevision": 52125,
     "title": "Costume Enchantment",
     "description": "The Fashion Shop Malangdo It is the most stylish place in all Rune-Midgard.",
     "automatic": true,
-    "htmlFile": "en/9444-04fe3f5b74773caa52d6.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "en/9444-49f339278ddb36830dd7.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 9444,
     "locale": "es",
-    "sourceRevision": 49966,
+    "sourceRevision": 52125,
     "title": "Encantamiento de disfraces",
     "description": "La tienda de moda de Malangdo Es el lugar más elegante de toda Rune-Midgard.",
     "automatic": true,
-    "htmlFile": "es/9444-68a9d190f4f98f5e18d3.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "es/9444-7d7e19fa0f956d6d2d71.html"
   },
   {
     "localModifiedAt": "2026-12-10T14:24:15.820Z",
@@ -26952,24 +27066,26 @@
     "htmlFile": "es/9664-9a7f9f29a930642929d0.html"
   },
   {
-    "localModifiedAt": "2026-12-03T17:11:20.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 9680,
     "locale": "en",
-    "sourceRevision": 51148,
+    "sourceRevision": 52176,
     "title": "JoyCoins",
     "description": "JoyCoins are virtual currencies purchased through a real cash payment.",
     "automatic": true,
-    "htmlFile": "en/9680-fdcbfb58456278101e72.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "en/9680-34183558761072d293b4.html"
   },
   {
-    "localModifiedAt": "2026-12-03T17:11:20.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 9680,
     "locale": "es",
-    "sourceRevision": 51148,
+    "sourceRevision": 52176,
     "title": "JoyCoins",
     "description": "JoyCoins son monedas virtuales adquiridas a través de un pago en dinero real.",
     "automatic": true,
-    "htmlFile": "es/9680-a3f0afaec786fb646e5d.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "es/9680-f82aea4e558452f63647.html"
   },
   {
     "localModifiedAt": "2026-12-10T14:33:18.805Z",
@@ -27380,22 +27496,24 @@
     "htmlFile": "es/9970-78875582cf2ef9ad88e3.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:24:15.820Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 9973,
     "locale": "en",
-    "sourceRevision": 51970,
+    "sourceRevision": 52278,
     "title": "Snow Festival",
     "description": "Collect Magical Snowflakes and help Krem build a snowman in the 2026 Brazilian Snow Festival.",
-    "htmlFile": "en/9973-64ca50b3423ba73cf216.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "en/9973-bfeacbbc929e31d02b10.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:24:15.820Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 9973,
     "locale": "es",
-    "sourceRevision": 51970,
+    "sourceRevision": 52278,
     "title": "Festival de la nieve",
     "description": "Reúne Copos de Nieve Mágicos y ayuda a Krem a construir un muñeco de nieve en el festival brasileño de 2026.",
-    "htmlFile": "es/9973-1ec0fac8ff2030c81b6d.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "es/9973-8dff01ee223377dca2a8.html"
   },
   {
     "localModifiedAt": "2026-12-03T19:18:12.000Z",
@@ -27616,62 +27734,66 @@
     "htmlFile": "es/10013-85f50393cf80f81ec3b0.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:39:32.373Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 10049,
     "locale": "en",
-    "sourceRevision": 52070,
+    "sourceRevision": 52126,
     "title": "Roulette",
     "description": "Learn how to earn roulette spins on the GnJoy Americas website and track your progress toward Ymir’s Blessing.",
-    "htmlFile": "en/10049-f68669197ac39a026173.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "en/10049-c00e3d0d8546a7a045cf.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:39:32.373Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 10049,
     "locale": "es",
-    "sourceRevision": 52070,
+    "sourceRevision": 52126,
     "title": "Ruleta",
     "description": "Descubre cómo conseguir giros de la ruleta en el sitio de GnJoy Americas y consultar el progreso de la Bendición de Ymir.",
-    "htmlFile": "es/10049-8eb9f52ef84c986f9533.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "es/10049-b111130a8cec0e3cf73b.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:52:42.000Z",
+    "localModifiedAt": "2026-12-10T15:19:57.392Z",
     "id": 10050,
     "locale": "en",
-    "sourceRevision": 47511,
-    "title": "Leveling Event",
-    "description": "During the event period, you can request an Evolution Box to receive several support items.",
-    "automatic": true,
-    "htmlFile": "en/10050-56f36dbcecac28b57f9f.html"
+    "sourceRevision": 52362,
+    "title": "Mega Booster Event",
+    "description": "Request your event character, complete one-time quests and exchange Booster Coins for equipment before the event ends on January 4, 2027.",
+    "sourceImportedAt": "2026-12-10T15:18:58.244Z",
+    "htmlFile": "en/10050-ea5f3452ca84519495e1.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:52:42.000Z",
+    "localModifiedAt": "2026-12-10T15:19:57.392Z",
     "id": 10050,
     "locale": "es",
-    "sourceRevision": 47511,
-    "title": "Evento de subida de nivel",
-    "description": "Durante el período del evento, puede solicitar una caja de desarrollo para recibir varios artículos de apoyo.",
-    "automatic": true,
-    "htmlFile": "es/10050-5df25a650ced8cadca0c.html"
+    "sourceRevision": 52362,
+    "title": "Evento Mega Booster",
+    "description": "Solicita tu personaje del evento, completa misiones de una sola vez y canjea Monedas de Apoyo por equipo antes de que el evento termine el 4 de enero de 2027.",
+    "sourceImportedAt": "2026-12-10T15:18:58.244Z",
+    "htmlFile": "es/10050-23ccc26ae578ad534018.html"
   },
   {
-    "localModifiedAt": "2026-12-03T17:11:20.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 10052,
     "locale": "en",
-    "sourceRevision": 43731,
+    "sourceRevision": 52169,
     "title": "Carnaval",
     "description": "Meet the event organizer in Brasilis to begin the Carnival activities described in the guide.",
     "automatic": true,
-    "htmlFile": "en/10052-0c26d337407545232a89.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "en/10052-4ee3c031b7074fb2911b.html"
   },
   {
-    "localModifiedAt": "2026-12-03T17:11:20.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 10052,
     "locale": "es",
-    "sourceRevision": 43731,
+    "sourceRevision": 52169,
     "title": "Carnaval",
     "description": "Busca al organizador del evento en Brasilis para empezar las actividades de Carnaval que describe la guía.",
     "automatic": true,
-    "htmlFile": "es/10052-0bf4672db3111dbed2d8.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "es/10052-11bf0f29f5329ecce160.html"
   },
   {
     "localModifiedAt": "2026-12-10T14:19:38.726Z",
@@ -27732,22 +27854,24 @@
     "htmlFile": "es/10055-9bbee172b4d3098d7b3b.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:33:18.805Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 10095,
     "locale": "en",
-    "sourceRevision": 50822,
+    "sourceRevision": 52162,
     "title": "Class Guides",
     "description": "Browse class guides by other players and choose your stats, equipment and skills.",
-    "htmlFile": "en/10095-619235db3e66930d7151.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "en/10095-3c7c141d8bb547c77130.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:33:18.805Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 10095,
     "locale": "es",
-    "sourceRevision": 50822,
+    "sourceRevision": 52162,
     "title": "Guías de clase",
     "description": "Consulta las guías de clase de otros jugadores para elegir tus atributos, equipo y habilidades.",
-    "htmlFile": "es/10095-d713290f77044220b612.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "es/10095-5e0fbbd75f01e0dc215f.html"
   },
   {
     "localModifiedAt": "2026-12-03T16:34:28.000Z",
@@ -27788,22 +27912,24 @@
     "htmlFile": "es/10099-70d5b16e818ad5f84cc1.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:19:38.726Z",
+    "localModifiedAt": "2026-12-10T15:19:57.392Z",
     "id": 10100,
     "locale": "en",
-    "sourceRevision": 47334,
+    "sourceRevision": 52352,
     "title": "Adventures in the Mansion",
     "description": "Find the daily quests in Varmunt’s Mansion, their prerequisites, hunting targets and rewards.",
-    "htmlFile": "en/10100-04acb9c91df85b0a248b.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "en/10100-b357893dddb8d2bce596.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:19:38.726Z",
+    "localModifiedAt": "2026-12-10T15:19:57.392Z",
     "id": 10100,
     "locale": "es",
-    "sourceRevision": 47334,
+    "sourceRevision": 52352,
     "title": "Aventuras en la mansión",
     "description": "Consulta los requisitos, objetivos y recompensas de las misiones diarias de la Mansión de Varmunt.",
-    "htmlFile": "es/10100-547e700d23dd0c18a253.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "es/10100-7902a8684280847e643f.html"
   },
   {
     "localModifiedAt": "2026-12-03T18:58:57.000Z",
@@ -27950,22 +28076,24 @@
     "htmlFile": "es/10109-781d603a9c822a3dbbe1.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 10110,
     "locale": "en",
-    "sourceRevision": 49918,
+    "sourceRevision": 52281,
     "title": "Relieve",
     "description": "Reduces all incoming physical and magic damage.",
-    "htmlFile": "en/10110-d3ed3c8734382d0cb234.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "en/10110-5bce13d208d9ecedb55e.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 10110,
     "locale": "es",
-    "sourceRevision": 49918,
+    "sourceRevision": 52281,
     "title": "Aliviar",
     "description": "Reduce todo el daño físico y mágico recibido.",
-    "htmlFile": "es/10110-b0430556cbb15519f3d5.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "es/10110-4d8a6dbb5f3958577b56.html"
   },
   {
     "localModifiedAt": "2026-12-03T14:08:21.000Z",
@@ -28004,22 +28132,24 @@
     "htmlFile": "es/10117-9d15a7a47e67e09593bd.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 10118,
     "locale": "en",
-    "sourceRevision": 48978,
+    "sourceRevision": 52116,
     "title": "Tracking Laser",
     "description": "Marks the target for a few seconds. Every second, the target takes fixed damage equal to 30,000 HP. Also damages enemies in a 7×7-cell area around the target.",
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
     "htmlFile": "en/10118-dc6eeeaa6af3b689ef7d.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 10118,
     "locale": "es",
-    "sourceRevision": 48978,
+    "sourceRevision": 52116,
     "title": "Láser rastreador",
     "description": "Marca al objetivo durante unos segundos. Cada segundo, el objetivo recibe un daño fijo de 30.000 HP. También daña a los enemigos en un área de 7×7 celdas alrededor del objetivo.",
-    "htmlFile": "es/10118-c6fd238023e34bbfe629.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "es/10118-1fa2cb3b59c16d645394.html"
   },
   {
     "localModifiedAt": "2026-12-03T19:48:15.000Z",
@@ -28058,24 +28188,24 @@
     "htmlFile": "es/10215-3e30a0dd2d5d65d47062.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:52:42.000Z",
+    "localModifiedAt": "2026-12-10T15:18:58.244Z",
     "id": 10216,
     "locale": "en",
-    "sourceRevision": 44285,
+    "sourceRevision": 52149,
     "title": "OGH Challenge",
     "description": "Investigate a rift in time with Oscar and enter a world where Varmunt, Schmidt and Heinrich never existed.",
-    "automatic": true,
-    "htmlFile": "en/10216-8ec684a6326c2777a7d4.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "en/10216-c4fb2ce2a5dfbdeb8c9e.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:52:42.000Z",
+    "localModifiedAt": "2026-12-10T15:18:58.244Z",
     "id": 10216,
     "locale": "es",
-    "sourceRevision": 44285,
+    "sourceRevision": 52149,
     "title": "Glast Heim Infernal",
     "description": "Investiga con Oscar una grieta en el tiempo y entra en un mundo donde Varmunt, Schmidt y Heinrich nunca existieron.",
-    "automatic": true,
-    "htmlFile": "es/10216-fc30241b5298e7d5f431.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "es/10216-882e89e35eaff1e75206.html"
   },
   {
     "localModifiedAt": "2026-12-03T20:02:56.000Z",
@@ -28892,22 +29022,24 @@
     "htmlFile": "es/10418-6ff5931f2e971517e1d8.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:05:22.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 10419,
     "locale": "en",
-    "sourceRevision": 51753,
+    "sourceRevision": 52286,
     "title": "Overslash",
     "description": "Strikes enemies in a 7x7-cell area. The attack hits 3, 5 or 7 times depending on the number of visible enemies. Requires Attack Stance.",
-    "htmlFile": "en/10419-fc3fb605ce1bfa38ea79.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "en/10419-f8224148d6b2d9c9451b.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:05:22.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 10419,
     "locale": "es",
-    "sourceRevision": 51753,
+    "sourceRevision": 52286,
     "title": "Golpe del Destino",
     "description": "Golpea a los enemigos en un área de 7x7 celdas. El ataque asesta 3, 5 o 7 golpes según el número de enemigos visibles. Requiere Posición de Ataque.",
-    "htmlFile": "es/10419-a1ab5795499ebbcefef2.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "es/10419-6aa842347884df877ddc.html"
   },
   {
     "localModifiedAt": "2026-12-03T15:25:33.000Z",
@@ -29288,22 +29420,24 @@
     "htmlFile": "es/10440-237f8497899947f0cf2f.html"
   },
   {
-    "localModifiedAt": "2026-12-03T17:11:20.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 10441,
     "locale": "en",
-    "sourceRevision": 50916,
+    "sourceRevision": 52338,
     "title": "Oleum Sanctum",
     "description": "Consumes one Holy Water and splashes nearby enemies with holy oil, dealing ranged physical damage. Applies [Oleum Sanctum] for 3–7 seconds, depending on skill level.",
-    "htmlFile": "en/10441-be1df8bc5ced5a469fa9.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "en/10441-333c889a4285ec90f9e3.html"
   },
   {
-    "localModifiedAt": "2026-12-03T17:11:20.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 10441,
     "locale": "es",
-    "sourceRevision": 50916,
+    "sourceRevision": 52338,
     "title": "Oleum Sanctum",
     "description": "Consume un Agua Bendita y rocía a los enemigos cercanos con óleo sagrado para infligirles daño físico a distancia.",
-    "htmlFile": "es/10441-6586052d7a2c3f4992f3.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "es/10441-b418fa0c7eca74d07757.html"
   },
   {
     "localModifiedAt": "2026-12-03T17:11:20.000Z",
@@ -29342,40 +29476,44 @@
     "htmlFile": "es/10443-1757a07a018429143519.html"
   },
   {
-    "localModifiedAt": "2026-12-03T17:11:20.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 10444,
     "locale": "en",
-    "sourceRevision": 51661,
+    "sourceRevision": 52339,
     "title": "Explosion Blaster",
     "description": "Focus energy in your hands. Strike the ground to trigger an explosion around you. Deals ranged physical damage to the target and nearby enemies.",
-    "htmlFile": "en/10444-a1c1a18ea790e8b11361.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "en/10444-2ba33f16601506fe1c8f.html"
   },
   {
-    "localModifiedAt": "2026-12-03T17:11:20.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 10444,
     "locale": "es",
-    "sourceRevision": 51661,
+    "sourceRevision": 52339,
     "title": "Destello Explosivo",
     "description": "Concentra energía en las manos. Golpea el suelo para provocar una explosión a tu alrededor. Inflige daño físico a distancia al objetivo y a los enemigos cercanos.",
-    "htmlFile": "es/10444-152ad750c439c8768b82.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "es/10444-63347aff711ee18927ba.html"
   },
   {
-    "localModifiedAt": "2026-12-03T17:11:20.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 10445,
     "locale": "en",
-    "sourceRevision": 50918,
+    "sourceRevision": 52331,
     "title": "First Brand",
     "description": "Brand enemies with a melee attack. Deals melee physical damage to the target and nearby enemies.",
-    "htmlFile": "en/10445-2dc330639d5e42cbf4a8.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "en/10445-a9b689fff04ebd8cb3d5.html"
   },
   {
-    "localModifiedAt": "2026-12-03T17:11:20.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 10445,
     "locale": "es",
-    "sourceRevision": 50918,
+    "sourceRevision": 52331,
     "title": "Estigma",
     "description": "Marca a los enemigos con un ataque cuerpo a cuerpo. Inflige daño físico cuerpo a cuerpo al objetivo y a los enemigos cercanos.",
-    "htmlFile": "es/10445-11eefcd661924851fda6.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "es/10445-fe51792c6cfe49675374.html"
   },
   {
     "localModifiedAt": "2026-12-03T17:11:20.000Z",
@@ -29468,22 +29606,24 @@
     "htmlFile": "es/10450-6d98567b7a5a01508e24.html"
   },
   {
-    "localModifiedAt": "2026-12-03T17:11:20.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 10451,
     "locale": "en",
-    "sourceRevision": 51657,
+    "sourceRevision": 52332,
     "title": "Third Punishment",
     "description": "Finish the combo with a series of punches. In LATAM, strike three times against enemies with [Brand of Judgment] in a 7×7 area around the target.",
-    "htmlFile": "en/10451-a199fff4e854d35f56f0.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "en/10451-b09012eec911d63fc192.html"
   },
   {
-    "localModifiedAt": "2026-12-03T17:11:20.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 10451,
     "locale": "es",
-    "sourceRevision": 51657,
+    "sourceRevision": 52332,
     "title": "Puño Guillotina",
     "description": "Termina el combo con una serie de puñetazos. En LATAM, golpea tres veces a los enemigos que tengan [Condena] dentro de un área de 7×7 celdas alrededor del objetivo.",
-    "htmlFile": "es/10451-8277decf1baa98302634.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "es/10451-6e4c38006f6bc1ed825a.html"
   },
   {
     "localModifiedAt": "2026-12-03T17:11:20.000Z",
@@ -29648,40 +29788,44 @@
     "htmlFile": "es/10460-35893a7a972c671964a2.html"
   },
   {
-    "localModifiedAt": "2026-12-03T17:11:20.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 10461,
     "locale": "en",
-    "sourceRevision": 51463,
+    "sourceRevision": 52287,
     "title": "Shield Shooting",
     "description": "Throws the shield like a boomerang, striking the target 7 times. Deals ranged physical damage to one target. When the shield returns, the caster gains [Shield Shooting]",
-    "htmlFile": "en/10461-e4f96090bbc043879416.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "en/10461-8001053ae9b0c198a347.html"
   },
   {
-    "localModifiedAt": "2026-12-03T17:11:20.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 10461,
     "locale": "es",
-    "sourceRevision": 51463,
+    "sourceRevision": 52287,
     "title": "Lanzamiento de Escudo",
     "description": "Lanza el escudo como un búmeran y golpea al objetivo 7 veces. Inflige daño físico a distancia a un objetivo.",
-    "htmlFile": "es/10461-8fa20fa2e00110d49748.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "es/10461-ec0cfc74733f50d7d36d.html"
   },
   {
-    "localModifiedAt": "2026-12-03T17:11:20.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 10462,
     "locale": "en",
-    "sourceRevision": 51754,
+    "sourceRevision": 52288,
     "title": "Cross Rain",
     "description": "Creates a rain of holy light on the ground for 4.5 seconds. Every 0.3 seconds, it deals magic damage of the Holy element in the area. Deals more damage if Holy Shield is active.",
-    "htmlFile": "en/10462-e553c40c9706b87f15ed.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "en/10462-21a3cc1d8601110027d5.html"
   },
   {
-    "localModifiedAt": "2026-12-03T17:11:20.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 10462,
     "locale": "es",
-    "sourceRevision": 51754,
+    "sourceRevision": 52288,
     "title": "Crux Tempestas",
     "description": "Crea una lluvia de luz sagrada en el suelo durante 4,5 segundos. Cada 0,3 segundos inflige daño mágico de elemento Sagrado en la zona.",
-    "htmlFile": "es/10462-e66941f7baa60f7c6e51.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "es/10462-d17370c279ac0acf9327.html"
   },
   {
     "localModifiedAt": "2026-12-03T17:11:20.000Z",
@@ -31160,40 +31304,44 @@
     "htmlFile": "es/10544-826e48339427134664f5.html"
   },
   {
-    "localModifiedAt": "2026-12-03T19:29:24.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 10545,
     "locale": "en",
-    "sourceRevision": 51509,
+    "sourceRevision": 52340,
     "title": "Metallic Fury",
     "description": "Fires one equipped arrow to deal magic damage. Its blast grows stronger with up to five targets marked by Sound Stigma and consumes those marks.",
-    "htmlFile": "en/10545-0a09f580ba3ae4eaddb5.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "en/10545-15886cb32c69fe0d9ce4.html"
   },
   {
-    "localModifiedAt": "2026-12-03T19:29:24.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 10545,
     "locale": "es",
-    "sourceRevision": 51509,
+    "sourceRevision": 52340,
     "title": "Furia Metálica",
     "description": "Dispara una flecha equipada e inflige daño mágico. La explosión aumenta su daño con hasta cinco objetivos con Marca Sonora y consume esas marcas.",
-    "htmlFile": "es/10545-9caa6b19f0b805555483.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "es/10545-2ead7493fcf1db7ea647.html"
   },
   {
-    "localModifiedAt": "2026-12-03T18:36:51.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 10546,
     "locale": "en",
-    "sourceRevision": 50959,
+    "sourceRevision": 52341,
     "title": "Sound Blend",
     "description": "Create a blend of sounds to mark an enemy. Applies Sound Stigma to one target for a few seconds.",
-    "htmlFile": "en/10546-8026c316c2b7d72ecc61.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "en/10546-08454549e0b8a2e40940.html"
   },
   {
-    "localModifiedAt": "2026-12-03T18:36:51.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 10546,
     "locale": "es",
-    "sourceRevision": 50959,
+    "sourceRevision": 52341,
     "title": "Mezcla de Sonidos",
     "description": "Combina sonidos para marcar a un enemigo. Aplica Marca Sonora a un objetivo durante unos segundos.",
-    "htmlFile": "es/10546-4a5576119ccd58298f92.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "es/10546-0c3583eba97e2edb17fc.html"
   },
   {
     "localModifiedAt": "2026-12-03T19:36:18.000Z",
@@ -31394,22 +31542,24 @@
     "htmlFile": "es/10557-977f9976f103b50d3a9d.html"
   },
   {
-    "localModifiedAt": "2026-12-03T18:36:51.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 10558,
     "locale": "en",
-    "sourceRevision": 52035,
+    "sourceRevision": 52333,
     "title": "Diamond Storm",
     "description": "Summons a diamond storm on a ground cell. The storm deals Water magic damage in a 9×9-cell area. The storm can inflict Rapid Cooling.",
-    "htmlFile": "en/10558-4cfd04961504ee0cc1ee.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "en/10558-1ffa442d3758483b4b76.html"
   },
   {
-    "localModifiedAt": "2026-12-03T18:36:51.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 10558,
     "locale": "es",
-    "sourceRevision": 52035,
+    "sourceRevision": 52333,
     "title": "Tormenta de Diamantes",
     "description": "Invoca una tormenta de diamantes en el suelo. La tormenta inflige daño mágico de Agua en un área de 9×9 celdas. La tormenta puede infligir Congelación súbita.",
-    "htmlFile": "es/10558-0e15a0b866120df95333.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "es/10558-8fb56f6a448c964073ea.html"
   },
   {
     "localModifiedAt": "2026-12-03T19:10:48.000Z",
@@ -31430,58 +31580,64 @@
     "htmlFile": "es/10559-473ceabade4fa39981e9.html"
   },
   {
-    "localModifiedAt": "2026-12-03T18:58:57.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 10560,
     "locale": "en",
-    "sourceRevision": 51492,
+    "sourceRevision": 52335,
     "title": "Venom Swamp",
     "description": "Creates a toxic swamp in a 9×9-cell area for 3 seconds. Every 0.3 seconds, a gas burst deals magic damage with the following element: Poison.",
-    "htmlFile": "en/10560-93724066cda328ef9145.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "en/10560-8f4f4f9db4f3fba8b2ea.html"
   },
   {
-    "localModifiedAt": "2026-12-03T18:58:57.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 10560,
     "locale": "es",
-    "sourceRevision": 51492,
+    "sourceRevision": 52335,
     "title": "Pantano Venenoso",
     "description": "Crea un pantano tóxico en un área de 9×9 celdas durante 3 segundos. Cada 0,3 segundos, una nube de gas inflige daño mágico de Veneno.",
-    "htmlFile": "es/10560-36a14157d54749e91828.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "es/10560-cf272b804ec0f843e53a.html"
   },
   {
-    "localModifiedAt": "2026-12-03T18:58:57.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 10561,
     "locale": "en",
-    "sourceRevision": 51489,
+    "sourceRevision": 52336,
     "title": "Conflagration",
     "description": "Sets the ground ablaze in a 9×9-cell area for 3 seconds. Every 0.3 seconds, the flames deal magic damage with the following element: Fire.",
-    "htmlFile": "en/10561-50745a1cf190a8a40655.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "en/10561-e8d393449ebf136b77e8.html"
   },
   {
-    "localModifiedAt": "2026-12-03T18:58:57.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 10561,
     "locale": "es",
-    "sourceRevision": 51489,
+    "sourceRevision": 52336,
     "title": "Conflagración",
     "description": "Incendia un área de 9×9 celdas del suelo durante 3 segundos. Cada 0,3 segundos, las llamas infligen daño mágico de Fuego. Cada estallido puede infligir Incendio en los oponentes.",
-    "htmlFile": "es/10561-dade79cd8a18e4c9c9e5.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "es/10561-471cc18f1cdda38a5f23.html"
   },
   {
-    "localModifiedAt": "2026-12-03T18:46:45.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 10562,
     "locale": "en",
-    "sourceRevision": 52036,
+    "sourceRevision": 52334,
     "title": "Terra Drive",
     "description": "Raises the ground in a 9×9-cell area. Deals Earth magic damage to targets in the area. Can inflict Crystallization. If Terremotus is summoned, Terra Drive deals more damage.",
-    "htmlFile": "en/10562-c5fcf8beff4318e72a5a.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "en/10562-2b40f0316236fd8365c1.html"
   },
   {
-    "localModifiedAt": "2026-12-03T18:46:45.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 10562,
     "locale": "es",
-    "sourceRevision": 52036,
+    "sourceRevision": 52334,
     "title": "Impulso de Tierra",
     "description": "Eleva el suelo en un área de 9×9 celdas. Inflige daño mágico de Tierra a los objetivos del área. Puede infligir Cristalización.",
-    "htmlFile": "es/10562-e14d9b7d2c12911b5a32.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "es/10562-3ba63171ebd6eb51f7a4.html"
   },
   {
     "localModifiedAt": "2026-12-03T17:24:57.000Z",
@@ -31954,62 +32110,68 @@
     "htmlFile": "es/10940-ac0160fb64585ce12c6c.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:52:42.643Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 10957,
     "locale": "en",
-    "sourceRevision": 49987,
+    "sourceRevision": 52140,
     "title": "The Path of Prayer",
     "description": "When they arrive at Rachel, small protests take place throughout the city, intensificing the conflicts between the indigenous communities and the faithful of Freya.",
     "automatic": true,
-    "htmlFile": "en/10957-85817159a58276b827f0.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "en/10957-6e5b14c7787c686cdc4b.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:52:42.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 10957,
     "locale": "es",
-    "sourceRevision": 49987,
+    "sourceRevision": 52140,
     "title": "El camino de la oración",
     "description": "Al llegar a Rachel, pequeños protestos se producen por toda la ciudad, intensificando los conflictos entre las comunidades indígenas y los fieles de Freya.",
     "automatic": true,
-    "htmlFile": "es/10957-056bdd6cb3c32fee4f64.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "es/10957-b449ba920a39de4a1e3e.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:52:42.643Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 10963,
     "locale": "en",
-    "sourceRevision": 52058,
+    "sourceRevision": 52360,
     "title": "Gray Wolf Village",
     "description": "The Village of the Grey Wolf was born from a repression caused by the faithful worshippers of Freya.",
     "automatic": true,
-    "htmlFile": "en/10963-fb9453f1b98c507b487d.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "en/10963-be0953fa4d4d0fb2fc87.html"
   },
   {
-    "localModifiedAt": "2026-12-03T17:11:20.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 10963,
     "locale": "es",
-    "sourceRevision": 52058,
+    "sourceRevision": 52360,
     "title": "Pueblo del Lobo Gris",
     "description": "El pueblo del lobo gris nació de una represión causada por los fieles adoradores de Freya.",
     "automatic": true,
-    "htmlFile": "es/10963-2070fa4df2edc10c467d.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "es/10963-b8305fee43937339795c.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:52:42.643Z",
+    "localModifiedAt": "2026-12-10T15:19:57.392Z",
     "id": 10966,
     "locale": "en",
-    "sourceRevision": 49717,
+    "sourceRevision": 52356,
     "title": "Village Adventures",
     "description": "Complete daily quests in Gray Wolf Village and Rachel. Rachel quests do not grant village reputation.",
-    "htmlFile": "en/10966-b39139c52e2ea4c68679.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "en/10966-5b336543a98ce3705a86.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:52:42.643Z",
+    "localModifiedAt": "2026-12-10T15:19:57.392Z",
     "id": 10966,
     "locale": "es",
-    "sourceRevision": 49717,
+    "sourceRevision": 52356,
     "title": "Aventuras en el pueblo",
     "description": "Completa misiones diarias en el Pueblo del Lobo Gris y Rachel. Las de Rachel no otorgan reputación en el pueblo.",
-    "htmlFile": "es/10966-1acc16cf7e957b2ae823.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "es/10966-3063738b4fca10300a17.html"
   },
   {
     "localModifiedAt": "2026-12-10T14:46:41.493Z",
@@ -32048,22 +32210,24 @@
     "htmlFile": "es/10970-55e7af15fa9cae9c3049.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 10972,
     "locale": "en",
-    "sourceRevision": 48814,
+    "sourceRevision": 52115,
     "title": "Evil Eye Scepters",
     "description": "For a few seconds, staves bearing evil eyes rise from the ground. Enemies take damage while inside the 7×7-cell area. Deals 15,000 fixed damage per attack.",
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
     "htmlFile": "en/10972-27206688045b42000cfb.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 10972,
     "locale": "es",
-    "sourceRevision": 48814,
+    "sourceRevision": 52115,
     "title": "Cetros del mal de ojo",
     "description": "Durante unos segundos, surgen del suelo bastones con ojos malignos. Los enemigos reciben daño mientras permanezcan en el área de 7×7 celdas.",
-    "htmlFile": "es/10972-abec88d1fbbbcd466c8e.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "es/10972-63deb5c6a4c62c504826.html"
   },
   {
     "localModifiedAt": "2026-12-03T19:29:24.000Z",
@@ -32614,22 +32778,24 @@
     "htmlFile": "es/11220-5853f3dd4d387ad4b394.html"
   },
   {
-    "localModifiedAt": "2026-12-03T17:11:20.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 11221,
     "locale": "en",
-    "sourceRevision": 51538,
+    "sourceRevision": 52327,
     "title": "Wild Fire",
     "description": "Fire at the ground to lay down suppressive fire. Deal ranged physical damage to enemies in the area. The effect depends on your firearm:",
-    "htmlFile": "en/11221-9773f453b98e8be904f0.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "en/11221-45b3b38e524c89b15d6d.html"
   },
   {
-    "localModifiedAt": "2026-12-03T17:11:20.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 11221,
     "locale": "es",
-    "sourceRevision": 51538,
+    "sourceRevision": 52327,
     "title": "Fuego Salvaje",
     "description": "Dispara al suelo para abrir fuego de supresión. Inflige daño físico a distancia a los enemigos del área. El efecto depende del arma de fuego equipada:",
-    "htmlFile": "es/11221-b5419647aa7883b291e9.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "es/11221-73398857e7963c51acec.html"
   },
   {
     "localModifiedAt": "2026-12-03T17:11:20.000Z",
@@ -32884,130 +33050,144 @@
     "htmlFile": "es/11254-0db95a8098291019f63f.html"
   },
   {
-    "localModifiedAt": "2026-12-03T17:11:20.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 11255,
     "locale": "en",
-    "sourceRevision": 51715,
+    "sourceRevision": 52296,
     "title": "Talisman of Soul Stealing",
     "description": "Throw a soul-stealing talisman at one target. The attack deals magic damage. Its element is Neutral by default, or the element granted by Mild Wind.",
-    "htmlFile": "en/11255-96dc3ca2dda04625ab61.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "en/11255-a01610ff477ed95d7dd5.html"
   },
   {
-    "localModifiedAt": "2026-12-03T17:11:20.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 11255,
     "locale": "es",
-    "sourceRevision": 51715,
+    "sourceRevision": 52296,
     "title": "Talismán del Robo de Almas",
     "description": "Lanza un talismán para robarle el alma a un objetivo. El ataque inflige daño mágico. Su elemento es Neutral por defecto. Puedes cambiarlo con Viento Suave.",
-    "htmlFile": "es/11255-c08c2319ed6195e02b43.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "es/11255-02905a8c14f50170f8bd.html"
   },
   {
-    "localModifiedAt": "2026-12-03T17:11:20.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 11256,
     "locale": "en",
-    "sourceRevision": 51714,
+    "sourceRevision": 52295,
     "title": "Exorcism of Malicious Soul",
     "description": "Exorcise malicious souls around you. The attack deals magic damage. Its element is Neutral by default, or the element granted by Mild Wind.",
-    "htmlFile": "en/11256-084cfaa9a68ae843e807.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "en/11256-81a0056a6de26d8a918d.html"
   },
   {
-    "localModifiedAt": "2026-12-03T17:11:20.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 11256,
     "locale": "es",
-    "sourceRevision": 51714,
+    "sourceRevision": 52295,
     "title": "Exorcismo de Almas",
     "description": "Exorciza las almas malignas a tu alrededor. El ataque inflige daño mágico. Su elemento es Neutral por defecto. Puedes cambiarlo con Viento Suave.",
-    "htmlFile": "es/11256-c0e8b9e34e06606dd545.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "es/11256-f25043c916e7aebedbee.html"
   },
   {
-    "localModifiedAt": "2026-12-03T17:11:20.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 11257,
     "locale": "en",
-    "sourceRevision": 51518,
+    "sourceRevision": 52289,
     "title": "Talisman of Blue Dragon",
     "description": "Throw the Azure Dragon's talisman at one target. The attack deals magic damage. Its element is Neutral by default, or the element granted by Mild Wind.",
-    "htmlFile": "en/11257-7487276b9b4ed3950fd1.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "en/11257-6dc443decfe3632e800b.html"
   },
   {
-    "localModifiedAt": "2026-12-03T17:11:20.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 11257,
     "locale": "es",
-    "sourceRevision": 51518,
+    "sourceRevision": 52289,
     "title": "Talismán del Dragón",
     "description": "Lanza el talismán del Dragón Azul a un objetivo. El ataque inflige daño mágico. Su elemento es Neutral por defecto. Puedes cambiarlo con Viento Suave.",
-    "htmlFile": "es/11257-d828c4ed2502cd6ea8b9.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "es/11257-487b5333b6b9b5d86f83.html"
   },
   {
-    "localModifiedAt": "2026-12-03T17:11:20.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 11258,
     "locale": "en",
-    "sourceRevision": 51519,
+    "sourceRevision": 52290,
     "title": "Talisman of White Tiger",
     "description": "Throws White Tiger talismans around you. The attack deals magic damage. Its element is Neutral by default, or the element granted by Mild Wind.",
-    "htmlFile": "en/11258-01d174c7216a4bbf1421.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "en/11258-bc07193aa9054b9ecf9a.html"
   },
   {
-    "localModifiedAt": "2026-12-03T17:11:20.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 11258,
     "locale": "es",
-    "sourceRevision": 51519,
+    "sourceRevision": 52290,
     "title": "Talismán del Tigre",
     "description": "Lanza talismanes del Tigre Blanco a tu alrededor. El ataque inflige daño mágico. Su elemento es Neutral por defecto. Puedes cambiarlo con Viento Suave.",
-    "htmlFile": "es/11258-9f1673a3e58a1f3bd054.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "es/11258-75cad6f711ea7f5a0add.html"
   },
   {
-    "localModifiedAt": "2026-12-03T17:11:20.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 11259,
     "locale": "en",
-    "sourceRevision": 51520,
+    "sourceRevision": 52291,
     "title": "Talisman of Red Phoenix",
     "description": "Throw the Red Phoenix's talisman at a target to hit it and nearby enemies. The attack deals magic damage. Its element is Neutral by default, or the element granted by Mild Wind.",
-    "htmlFile": "en/11259-eb1c29701967ae8ce2c4.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "en/11259-3d99eba2eea1aae7c182.html"
   },
   {
-    "localModifiedAt": "2026-12-03T17:11:20.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 11259,
     "locale": "es",
-    "sourceRevision": 51520,
+    "sourceRevision": 52291,
     "title": "Talismán del Fénix",
     "description": "Lanza el talismán del Fénix Rojo a un objetivo para golpearlo junto con los enemigos cercanos.",
-    "htmlFile": "es/11259-dc97f3e69dd16e1f99d5.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "es/11259-1c10c5893404dab7848b.html"
   },
   {
-    "localModifiedAt": "2026-12-03T17:11:20.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 11260,
     "locale": "en",
-    "sourceRevision": 51521,
+    "sourceRevision": 52293,
     "title": "Talisman of Black Tortoise",
     "description": "Throw the Black Tortoise's talisman at the ground to hit enemies in the area. The attack deals magic damage. Its element is Neutral by default, or the element granted by Mild Wind.",
-    "htmlFile": "en/11260-0a31f7ebc0aacfff2fc9.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "en/11260-d5e2fbcafeaefb3506a5.html"
   },
   {
-    "localModifiedAt": "2026-12-03T17:11:20.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 11260,
     "locale": "es",
-    "sourceRevision": 51521,
+    "sourceRevision": 52293,
     "title": "Talismán de la Tortuga",
     "description": "Lanza el talismán de la Tortuga Negra al suelo para golpear a los enemigos del área.",
-    "htmlFile": "es/11260-f04cd650ada1e0a3f390.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "es/11260-404ee03f6f74ff88583e.html"
   },
   {
-    "localModifiedAt": "2026-12-03T17:11:20.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 11261,
     "locale": "en",
-    "sourceRevision": 51032,
+    "sourceRevision": 52297,
     "title": "Talisman of Four Bearing God",
     "description": "Throw a talisman of the four guardian deities at a target to hit it and nearby enemies.",
-    "htmlFile": "en/11261-fc2fe873433eaafa7b95.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "en/11261-03e729638238a06a01aa.html"
   },
   {
-    "localModifiedAt": "2026-12-03T17:11:20.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 11261,
     "locale": "es",
-    "sourceRevision": 51032,
+    "sourceRevision": 52297,
     "title": "Talismán de las Divinidades",
     "description": "Lanza un talismán de las cuatro divinidades guardianas a un objetivo para golpearlo junto con los enemigos cercanos.",
-    "htmlFile": "es/11261-efa3b813d906a62fbec0.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "es/11261-a134853f94c064f08a26.html"
   },
   {
     "localModifiedAt": "2026-12-03T17:11:20.000Z",
@@ -33334,22 +33514,24 @@
     "htmlFile": "es/11324-7c924b8caa7a21003aa9.html"
   },
   {
-    "localModifiedAt": "2026-12-03T17:11:20.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 11325,
     "locale": "en",
-    "sourceRevision": 51662,
+    "sourceRevision": 52329,
     "title": "Chulho Sonic Claw",
     "description": "Strike with the sharp claws of Cheol-ho, the mystical tiger. Deals ranged physical damage to one target. Damage depends on the level of Mystical Creature Mastery you have learned.",
-    "htmlFile": "en/11325-9c847c147a269bcaac27.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "en/11325-b4edec0618af3b2814eb.html"
   },
   {
-    "localModifiedAt": "2026-12-03T17:11:20.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 11325,
     "locale": "es",
-    "sourceRevision": 51662,
+    "sourceRevision": 52329,
     "title": "Garras del Tigre",
     "description": "Ataca con las garras afiladas de Cheol-ho, el tigre místico. Inflige daño físico a distancia a un solo objetivo. El daño depende del nivel de Maestría Mística que hayas aprendido.",
-    "htmlFile": "es/11325-585276d4be156b188a46.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "es/11325-cd61607076eff987f678.html"
   },
   {
     "localModifiedAt": "2026-12-03T17:11:20.000Z",
@@ -33370,22 +33552,24 @@
     "htmlFile": "es/11326-1247f3304c65567cc450.html"
   },
   {
-    "localModifiedAt": "2026-12-03T17:11:20.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 11327,
     "locale": "en",
-    "sourceRevision": 51652,
+    "sourceRevision": 52330,
     "title": "Hogogong Strike",
     "description": "Strike enemies with the forepaws of Cheol-ho, the mystical tiger. Deal 3 hits of ranged physical damage to nearby enemies affected by [Hogogong Effect].",
-    "htmlFile": "en/11327-9b78bfdf3e31896b9cd8.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "en/11327-3f22a521bc5c01e9f2c2.html"
   },
   {
-    "localModifiedAt": "2026-12-03T17:11:20.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 11327,
     "locale": "es",
-    "sourceRevision": 51652,
+    "sourceRevision": 52330,
     "title": "Patada Felina",
     "description": "Golpea a los enemigos con las patas delanteras de Cheol-ho, el tigre místico. Inflige 3 golpes de daño físico a distancia a los enemigos cercanos bajo [Efecto de Rugido].",
-    "htmlFile": "es/11327-1e2259c9e17545cc55a1.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "es/11327-a29e3f32ea6afb1c2c93.html"
   },
   {
     "localModifiedAt": "2026-12-03T17:11:20.000Z",
@@ -34180,22 +34364,24 @@
     "htmlFile": "es/11404-7a14cbc14a0a11ff2576.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:52:42.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 11588,
     "locale": "en",
-    "sourceRevision": 48945,
+    "sourceRevision": 52114,
     "title": "Killing Aura",
     "description": "Creates a deadly aura around the monster. Enemies take damage while inside the 13×13-cell area. Deals 10,000 fixed damage per second.",
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
     "htmlFile": "en/11588-056210f9bf1e37060961.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:52:42.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 11588,
     "locale": "es",
-    "sourceRevision": 48945,
+    "sourceRevision": 52114,
     "title": "Aura asesina",
     "description": "Crea un aura mortal alrededor del monstruo. Los enemigos reciben daño mientras permanezcan en el área de 13×13 celdas. Inflige 10.000 puntos de daño fijo por segundo.",
-    "htmlFile": "es/11588-d904ec293fc69051d0f9.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "es/11588-c5d849da8e8a2ae8480d.html"
   },
   {
     "localModifiedAt": "2026-12-03T14:52:42.000Z",
@@ -34328,24 +34514,26 @@
     "htmlFile": "es/11845-63e89bd949438b39b258.html"
   },
   {
-    "localModifiedAt": "2026-12-03T20:51:55.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 11849,
     "locale": "en",
-    "sourceRevision": 52105,
+    "sourceRevision": 52342,
     "title": "Issgard",
     "description": "To ensure that he and his followers never again threaten the Midgard continent, the region was sealed by an impenetrating barrier.",
     "automatic": true,
-    "htmlFile": "en/11849-b15f816902a06f8380ef.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "en/11849-ff99ab4786c22163552e.html"
   },
   {
-    "localModifiedAt": "2026-12-03T20:51:55.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 11849,
     "locale": "es",
-    "sourceRevision": 52105,
+    "sourceRevision": 52342,
     "title": "Isgard",
     "description": "Para asegurarse de que él y sus seguidores nunca vuelvan a amenazar el continente de Midgard, la región fue segada por una barrera inmejorable.",
     "automatic": true,
-    "htmlFile": "es/11849-758cbfc6a33d94817659.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "es/11849-f049015d7dd4949ff9ac.html"
   },
   {
     "localModifiedAt": "2026-12-10T14:36:51.782Z",
@@ -34386,78 +34574,86 @@
     "htmlFile": "es/11852-c3bd116b6ff700dbe398.html"
   },
   {
-    "localModifiedAt": "2026-12-03T17:52:45.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 11853,
     "locale": "en",
-    "sourceRevision": 51950,
+    "sourceRevision": 52347,
     "title": "Simulation Battle",
     "description": "Find Arorong in the Serpent’s Nest, activate the summoning device and battle the simulated Juncea.",
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
     "htmlFile": "en/11853-5bcffad9dc9e31dfdc36.html"
   },
   {
-    "localModifiedAt": "2026-12-03T17:52:45.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 11853,
     "locale": "es",
-    "sourceRevision": 51950,
+    "sourceRevision": 52347,
     "title": "Combate de Simulación",
     "description": "Busca a Arorong en el Nido de la Serpiente, activa el dispositivo de invocación y combate contra la simulación de Juncea.",
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
     "htmlFile": "es/11853-26fbb2c148afaea7d819.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 11854,
     "locale": "en",
-    "sourceRevision": 51961,
+    "sourceRevision": 52346,
     "title": "Airship Destruction Operation",
     "description": "Infiltrate the airship used by Illusion and destroy the main core that controls its flight.",
     "automatic": true,
-    "htmlFile": "en/11854-c79a822e335ff7a65962.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "en/11854-48b0994e877a0b1b81fc.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 11854,
     "locale": "es",
-    "sourceRevision": 51961,
+    "sourceRevision": 52346,
     "title": "Operación de Destrucción de la Aeronave",
     "description": "Infíltrate en la aeronave de Ilusión y destruye el núcleo principal que controla el vuelo.",
     "automatic": true,
-    "htmlFile": "es/11854-99ae1ca29f224b30adb7.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "es/11854-8f246548904fd8f7d05e.html"
   },
   {
-    "localModifiedAt": "2026-12-03T17:11:20.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 11861,
     "locale": "en",
-    "sourceRevision": 51625,
+    "sourceRevision": 52326,
     "title": "Explosive Powder",
     "description": "Scatter explosive pollen around you. The explosion deals 3 hits of melee physical damage to nearby enemies. If Research Report is active, the explosion hits 5 times. Normal:",
-    "htmlFile": "en/11861-0b12834795868be0cf16.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "en/11861-80b9720c3d2495f49e42.html"
   },
   {
-    "localModifiedAt": "2026-12-03T17:11:20.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 11861,
     "locale": "es",
-    "sourceRevision": 51625,
+    "sourceRevision": 52326,
     "title": "Polen Explosivo",
     "description": "Esparce polen explosivo a tu alrededor. La explosión inflige 3 golpes de daño físico cuerpo a cuerpo a los enemigos cercanos. Si Eureka está activo, la explosión golpea 5 veces.",
-    "htmlFile": "es/11861-bccbd55f3d75dec0220e.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "es/11861-d8184653daf0d8bc8efd.html"
   },
   {
-    "localModifiedAt": "2026-12-03T17:11:20.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 11862,
     "locale": "en",
-    "sourceRevision": 51737,
+    "sourceRevision": 52337,
     "title": "Mayhemic Thorns",
     "description": "Summon a thorny plant that strikes the target 3 times. The plant deals ranged physical damage to the target and nearby enemies.",
-    "htmlFile": "en/11862-4bc781a897bae76466ad.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "en/11862-e6059f4cc7823f716a44.html"
   },
   {
-    "localModifiedAt": "2026-12-03T17:11:20.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 11862,
     "locale": "es",
-    "sourceRevision": 51737,
+    "sourceRevision": 52337,
     "title": "Espinas Frenéticas",
     "description": "Invoca una planta espinosa que golpea 3 veces al objetivo. La planta inflige daño físico a distancia al objetivo y a los enemigos cercanos.",
-    "htmlFile": "es/11862-eab5185a9b6283731148.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "es/11862-098beac6be83783cda79.html"
   },
   {
     "localModifiedAt": "2026-12-03T17:11:20.000Z",
@@ -34532,80 +34728,88 @@
     "htmlFile": "es/11866-bd2e5c257f0772d9a329.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:34:28.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 11875,
     "locale": "en",
-    "sourceRevision": 52065,
+    "sourceRevision": 52188,
     "title": "Winter Equipment",
     "description": "Bring materials from Issgard to Vellgunde’s laboratory inside the Ice Castle to obtain winter equipment.",
     "automatic": true,
-    "htmlFile": "en/11875-42539e95726221962b94.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "en/11875-cbb1de5c31c653ef47e8.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:45:59.000Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 11875,
     "locale": "es",
-    "sourceRevision": 52065,
+    "sourceRevision": 52188,
     "title": "Equipo de invierno",
     "description": "Lleva materiales de Issgard al laboratorio de Vellgunde, dentro del castillo de hielo, para conseguir equipo de invierno.",
     "automatic": true,
-    "htmlFile": "es/11875-1ec51a15942cd0bbc257.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "es/11875-8567e012a81c0ae19cd6.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:36:51.782Z",
+    "localModifiedAt": "2026-12-10T15:19:57.392Z",
     "id": 11881,
     "locale": "en",
-    "sourceRevision": 51942,
+    "sourceRevision": 52348,
     "title": "Adventures in Issgard",
-    "description": "These are the daily missions found in Issgard Some of them are in the Snake.",
+    "description": "Check the daily quests in Issgard and the Serpent’s Nest, including level requirements, reputation and rewards.",
     "automatic": true,
-    "htmlFile": "en/11881-aa8cbc06ef5309558b2b.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "en/11881-80eb04fb5ff1dc7956c1.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:36:51.782Z",
+    "localModifiedAt": "2026-12-10T15:19:57.392Z",
     "id": 11881,
     "locale": "es",
-    "sourceRevision": 51942,
-    "title": "Aventuras en Issgard",
-    "description": "Estas son las misiones diarias que se encuentran en Isgard y algunos en el Nino de la Serpiente.",
+    "sourceRevision": 52348,
+    "title": "Aventuras en Isgard",
+    "description": "Consulta las misiones diarias de Isgard y el Nido de la Serpiente, sus requisitos de nivel, la reputación y las recompensas.",
     "automatic": true,
-    "htmlFile": "es/11881-ef1063c4ed3e70d5ae82.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "es/11881-261d3fb22d1ce5fddd78.html"
   },
   {
-    "localModifiedAt": "2026-12-03T20:51:55.000Z",
+    "localModifiedAt": "2026-12-10T15:19:57.392Z",
     "id": 11897,
     "locale": "en",
-    "sourceRevision": 51923,
+    "sourceRevision": 52344,
     "title": "Purifying Saint",
     "description": "Find out why the cardinal who purifies Rgan cores in the Serpent’s Nest missed her appointment.",
-    "htmlFile": "en/11897-566d74c8915cdfe7e48f.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "en/11897-fa493bd25c6391a0b7a8.html"
   },
   {
-    "localModifiedAt": "2026-12-03T20:51:55.000Z",
+    "localModifiedAt": "2026-12-10T15:19:57.392Z",
     "id": 11897,
     "locale": "es",
-    "sourceRevision": 51923,
+    "sourceRevision": 52344,
     "title": "Santa de la Purificación",
-    "description": "Averigua qué le ocurrió a la cardenal que purifica núcleos de rgan en el Nido de la Serpiente y por qué faltó a la cita.",
-    "htmlFile": "es/11897-99502185168d6886ec10.html"
+    "description": "Averigua por qué faltó a su cita la cardenal que purifica los núcleos de Rgan en el Nido de la Serpiente.",
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "es/11897-ea130e7e70d302483e09.html"
   },
   {
-    "localModifiedAt": "2026-12-03T18:36:51.000Z",
+    "localModifiedAt": "2026-12-10T15:18:58.244Z",
     "id": 11898,
     "locale": "en",
-    "sourceRevision": 51921,
+    "sourceRevision": 52345,
     "title": "Underground Hideout",
-    "description": "Begin with the NPC “Horuru” at icas_in (32, 184). The quest requires base level 200.",
-    "htmlFile": "en/11898-e7711e3b5004f11264a4.html"
+    "description": "Help Horuru locate the Rgans’ hideout by burying 5 feelers in the Frozen Scale Plains and 5 in the Frozen Scale Glacier.",
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "en/11898-c3f80fa7322ce43044ae.html"
   },
   {
-    "localModifiedAt": "2026-12-03T18:36:51.000Z",
+    "localModifiedAt": "2026-12-10T15:18:58.244Z",
     "id": 11898,
     "locale": "es",
-    "sourceRevision": 51921,
+    "sourceRevision": 52345,
     "title": "Escondite subterráneo",
-    "description": "Empieza con el personaje «Horuru» en icas_in (32, 184). Necesitas nivel base 200.",
-    "htmlFile": "es/11898-e3b2a5245a291c5552bf.html"
+    "description": "Ayuda a Horuru a localizar el escondite de los Rgan. Entierra 5 antenas en la Llanura de Escamas Congeladas y 5 en el Glaciar de Escamas Congeladas.",
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "es/11898-a71260d78e869e7e541c.html"
   },
   {
     "localModifiedAt": "2026-12-10T14:36:51.782Z",
@@ -34644,22 +34848,24 @@
     "htmlFile": "es/11900-c843db06ebe7c914bce8.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:55:48.904Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 11901,
     "locale": "en",
-    "sourceRevision": 51928,
+    "sourceRevision": 52343,
     "title": "Serpent’s Nest",
     "description": "Unlock daily quests in the Serpent’s Nest with a Rgan Transformation Scroll.",
-    "htmlFile": "en/11901-a78d4859471848912715.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "en/11901-fcb60102046a65fe6d8a.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:55:48.904Z",
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
     "id": 11901,
     "locale": "es",
-    "sourceRevision": 51928,
+    "sourceRevision": 52343,
     "title": "Nido de la serpiente",
     "description": "Usa un pergamino de transformación en Rgan para desbloquear misiones diarias en el Nido de la serpiente.",
-    "htmlFile": "es/11901-dab03903c7d4c118e451.html"
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "es/11901-c4b9b9424a88173b6c87.html"
   },
   {
     "localModifiedAt": "2026-12-10T14:55:48.904Z",
@@ -34680,5 +34886,85 @@
     "description": "Recoge la invitación en la pestaña de noticias de RODEX para empezar la segunda temporada del Pase de Batalla.",
     "automatic": true,
     "htmlFile": "es/12007-110340f4e79a505d0989.html"
+  },
+  {
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
+    "id": 12012,
+    "locale": "en",
+    "sourceRevision": 52186,
+    "title": "The Wealthy Heiress Wants a Quiet Life",
+    "description": "Follow the clues in Lilium Palace, solve the mystery and defeat Levi in Spica Nerius’s Fantasy Book 001.",
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "en/12012-902289f816eff7879e2b.html"
+  },
+  {
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
+    "id": 12012,
+    "locale": "es",
+    "sourceRevision": 52186,
+    "title": "La rica heredera quiere una vida tranquila",
+    "description": "Sigue las pistas en el Palacio Lilium, resuelve el misterio y derrota a Levi en el Libro de Ilusiones 001 de Spica Nerius.",
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "es/12012-e115e31c4b637892aaa9.html"
+  },
+  {
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
+    "id": 12013,
+    "locale": "en",
+    "sourceRevision": 52156,
+    "title": "A Scientist's Escape Record",
+    "description": "Start Eisen Werner’s Fantasy Book 002 in Prontera and check the rewards for your Base Level.",
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "en/12013-124677854c4baa68d18c.html"
+  },
+  {
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
+    "id": 12013,
+    "locale": "es",
+    "sourceRevision": 52156,
+    "title": "Registro de escape de cierto científico",
+    "description": "Empieza el Libro de Ilusiones 002 de Eisen Werner en Prontera y consulta las recompensas según tu nivel base.",
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "es/12013-a2f3550fab8b3de47109.html"
+  },
+  {
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
+    "id": 12014,
+    "locale": "en",
+    "sourceRevision": 52157,
+    "title": "Elena Volkova, the Great Flame",
+    "description": "Join Elena Volkova on a mission to find a hidden laboratory in Fantasy Book 003. You need base level 100.",
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "en/12014-3c2ab104c1e01e71bbb1.html"
+  },
+  {
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
+    "id": 12014,
+    "locale": "es",
+    "sourceRevision": 52157,
+    "title": "Elena Volkova, la gran llama",
+    "description": "Acompaña a Elena Volkova en la búsqueda de un laboratorio secreto en el Libro de Ilusiones 003. Necesitas nivel base 100.",
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "es/12014-17b9888f93930a102a84.html"
+  },
+  {
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
+    "id": 12015,
+    "locale": "en",
+    "sourceRevision": 52158,
+    "title": "Ornamental Plants Anyone Can Grow (Practical Guide)",
+    "description": "Plant seeds and watch them grow in the lab in Fantasy Book 004. You need base level 100.",
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "en/12015-34901b85f43afeccd0d9.html"
+  },
+  {
+    "localModifiedAt": "2026-12-10T15:14:34.415Z",
+    "id": 12015,
+    "locale": "es",
+    "sourceRevision": 52158,
+    "title": "Plantas ornamentales fáciles de cultivar (Guía práctica)",
+    "description": "Siembra semillas y observa cómo crecen en el laboratorio del Libro de Ilusiones 004. Necesitas nivel base 100.",
+    "sourceImportedAt": "2026-12-10T15:14:34.415Z",
+    "htmlFile": "es/12015-4c4516f793ac358457da.html"
   }
 ]

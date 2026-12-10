@@ -320,7 +320,7 @@ title = ["The Secret of the Keys", "El secreto de las llaves"]
 description = ["Speak to Grandpa Turtle in Alberta and follow an explorer’s clues on Turtle Island.", "Habla con el Abuelo Tortuga en Alberta y sigue las pistas que dejó un explorador en la Isla Tortuga."]
 
 ["2000"]
-revision = 33302
+revision = 52168
 source = "Lenda de Comodo"
 title = ["The Legend of Comodo", "La leyenda de Comodo"]
 description = ["Talk to the residents of Comodo to piece together the legend of the witch Melopsum.", "Habla con los habitantes de Comodo para reconstruir la leyenda de la bruja Melopsum."]
@@ -818,7 +818,7 @@ title = ["Cat Hand Services", "Servicios de la Pata de Gato"]
 
 
 ["2228"]
-revision = 40660
+revision = 52150
 source = "Anel do Rei Sábio"
 description = ["Help build a device that translates the languages of the two peoples in Splendide and Manuk.", "Ayuda a fabricar un dispositivo que traduzca los idiomas de los pueblos de Splendide y Manuk."]
 
@@ -1606,7 +1606,7 @@ source = "Aventuras em Lasagna"
 description = ["Visit the chef in Lasagna to receive a daily task suited to your character’s base level.", "Visita al chef de Lasagna para recibir un encargo diario adecuado al nivel base de tu personaje."]
 
 ["7703"]
-revision = 52109
+revision = 52285
 source = "Logue e Ganhe"
 title = ["Daily Login", "Inicio de sesión diario"]
 description = ["Check in daily to receive a Daily Login Card by RODEX and exchange it for rewards.", "Registra tu asistencia diaria para recibir por RODEX una Tarjeta de Login Diario y canjearla por recompensas."]
@@ -1658,7 +1658,7 @@ source = "Mudar de Elemento"
 description = ["Monsters use different versions of this skill to change their own elemental property.", "Los monstruos usan distintas versiones de esta habilidad para cambiar su propia propiedad elemental."]
 
 ["8167"]
-revision = 51610
+revision = 52120
 source = "Baforada"
 description = ["The monster deals ranged physical damage in a straight line covering a 3 × 14 area.", "El monstruo inflige daño físico a distancia en línea recta, en un área de 3 × 14 celdas."]
 
@@ -1694,7 +1694,7 @@ title = ["Teleportation Ban", "Prohibición de la teletransportación"]
 description = ["Find out why an agreement with Rekenber prevents teleportation to cities within the Republic of Schwartzwald.", "Descubre por qué un acuerdo con Rekenber impide ofrecer teletransporte a las ciudades de la República de Schwartzwald."]
 
 ["8386"]
-revision = 47336
+revision = 52361
 source = "Clana Nemieri"
 title = ["Clana Nemieri", "Clana Nemieri"]
 
@@ -1782,7 +1782,7 @@ source = "Ilusión"
 description = ["Investigate disappearances linked to Rekenber at the request of the president of the republic.", "Investiga las desapariciones relacionadas con Rekenber a petición del presidente de la república."]
 
 ["8934"]
-revision = 47335
+revision = 52353
 source = "Aventuras no Distrito"
 description = ["Reach the COR district through the portal in the field outside Einbroch and take on the requests there.", "Llega al distrito COR por el portal de las afueras de Einbroch y acepta los encargos de la zona."]
 
@@ -2115,12 +2115,12 @@ source = "Queda de Glastheim"
 description = ["Follow Oscar into the past again and investigate Glast Heim’s fall. This version requires base level 170.", "Vuelve al pasado con Oscar e investiga la caída de Glast Heim. Esta versión requiere nivel base 170."]
 
 ["10050"]
-revision = 47511
+revision = 52362
 source = "Evento de Evolução"
 title = ["Leveling Event", "Evento de subida de nivel"]
 
 ["10052"]
-revision = 43731
+revision = 52169
 source = "Carnaval"
 description = ["Meet the event organizer in Brasilis to begin the Carnival activities described in the guide.", "Busca al organizador del evento en Brasilis para empezar las actividades de Carnaval que describe la guía."]
 
@@ -2151,7 +2151,7 @@ source = "Silêncio na Biblioteca"
 description = ["Speak to Tamarin in Varmunt’s mansion to begin the investigation in the library.", "Habla con Tamarin en la mansión de Varmunt para empezar la investigación de la biblioteca."]
 
 ["10100"]
-revision = 47334
+revision = 52352
 source = "Aventuras na Mansão"
 title = ["Adventures in the Mansion", "Aventuras en la mansión"]
 description = ["Find the daily quests in Varmunt’s Mansion, their prerequisites, hunting targets and rewards.", "Consulta los requisitos, objetivos y recompensas de las misiones diarias de la Mansión de Varmunt."]
@@ -2216,7 +2216,7 @@ title = ["Memories of Thanatos", "Recuerdos de Thanatos"]
 
 
 ["10216"]
-revision = 44285
+revision = 52149
 source = "Glastheim Infernal"
 description = ["Investigate a rift in time with Oscar and enter a world where Varmunt, Schmidt and Heinrich never existed.", "Investiga con Oscar una grieta en el tiempo y entra en un mundo donde Varmunt, Schmidt y Heinrich nunca existieron."]
 
@@ -2493,29 +2493,29 @@ source = "Patrulha da Águia"
 description = ["Join the patrol protecting Issgard from a mysterious serpent cult.", "Únete a la patrulla que protege a Issgard de una misteriosa secta de la serpiente."]
 
 ["11853"]
-revision = 51950
+revision = 52347
 source = "Batalha de Simulação"
 description = ["Find Arorong in the Serpent’s Nest, activate the summoning device and battle the simulated Juncea.", "Busca a Arorong en el Nido de la Serpiente, activa el dispositivo de invocación y combate contra la simulación de Juncea."]
 
 ["11854"]
-revision = 51961
+revision = 52346
 source = "Operação Destruição"
 description = ["Infiltrate the airship used by Illusion and destroy the main core that controls its flight.", "Infíltrate en la aeronave de Ilusión y destruye el núcleo principal que controla el vuelo."]
 
 ["11875"]
-revision = 52065
+revision = 52188
 source = "Equipamentos Invernais"
 title = ["Winter Equipment", "Equipo de invierno"]
 description = ["Bring materials from Issgard to Vellgunde’s laboratory inside the Ice Castle to obtain winter equipment.", "Lleva materiales de Issgard al laboratorio de Vellgunde, dentro del castillo de hielo, para conseguir equipo de invierno."]
 
 ["11897"]
-revision = 51923
+revision = 52344
 source = "Santa da Purificação"
 title = ["Purifying Saint", "Santa de la Purificación"]
 description = ["Find out why the cardinal who purifies Rgan cores in the Serpent’s Nest missed her appointment.", "Averigua qué le ocurrió a la cardenal que purifica núcleos de rgan en el Nido de la Serpiente y por qué faltó a la cita."]
 
 ["11898"]
-revision = 51921
+revision = 52345
 source = "Esconderijo Subterrâneo"
 title = ["Underground Hideout", "Escondite subterráneo"]
 description = ["Begin with the NPC “Horuru” at icas_in (32, 184). The quest requires base level 200.", "Empieza con el personaje «Horuru» en icas_in (32, 184). Necesitas nivel base 200."]
@@ -2533,7 +2533,7 @@ source = "Procura-se Ajuda"
 description = ["Find Lehar in the Ice Castle and help the travelers who got lost after passing through Issgard’s barrier.", "Busca a Lehar en el castillo de hielo y ayuda a los viajeros que se extraviaron tras atravesar la barrera de Issgard."]
 
 ["11901"]
-revision = 51928
+revision = 52343
 source = "Ninho da Serpente"
 description = ["Unlock daily quests in the Serpent’s Nest with a Rgan Transformation Scroll.", "Usa un pergamino de transformación en Rgan para desbloquear misiones diarias en el Nido de la serpiente."]
 
@@ -2593,7 +2593,7 @@ source = "Posição de Defesa"
 description = ["Increases equipment DEF and reduces equipment ATK. Requires a shield. Changing shields ends the stance.", "Aumenta la DEF que te otorga el equipo y reduce su ATQ. Requiere un escudo. Cambiar de escudo cancela la postura."]
 
 ["10419"]
-revision = 51753
+revision = 52286
 source = "Golpe do Destino"
 description = ["Strikes enemies in a 7x7-cell area. The attack hits 3, 5 or 7 times depending on the number of visible enemies. Requires Attack Stance.", "Golpea a los enemigos en un área de 7x7 celdas. El ataque asesta 3, 5 o 7 golpes según el número de enemigos visibles. Requiere Posición de Ataque."]
 
@@ -2729,7 +2729,7 @@ source = "Postura Estelar"
 description = ["Enables stellar skills and increases your attack speed by 6–10% while the stance is active.", "Habilita las habilidades estelares y aumenta tu velocidad de ataque un 6–10% mientras dura la postura."]
 
 ["8562"]
-revision = 47219
+revision = 52251
 source = "Registro Solar, Lunar e Estelar"
 description = ["Clears designated maps at level 1, designated monsters at level 2, and both at level 3.", "Borra los mapas designados en el nivel 1, los monstruos en el nivel 2 y ambas selecciones en el nivel 3."]
 
@@ -3196,7 +3196,7 @@ source = "Tormenta"
 description = ["Creates a field that deals Wind magic damage every 0.3 seconds for 3 seconds. Each hit can inflict Torrent.", "Crea un campo que inflige daño mágico de Viento cada 0,3 segundos durante 3 segundos. Cada impacto puede causar Corriente intensa."]
 
 ["8583"]
-revision = 51418
+revision = 52247
 source = "Explosão Solar"
 description = ["Chain this skill immediately after Blaze Kick to deal melee physical damage to enemies in a 7×7 area.", "Encadena esta habilidad justo después de Patada Abrasadora para infligir daño físico cuerpo a cuerpo en un área de 7×7 celdas."]
 
@@ -3216,22 +3216,22 @@ source = "Serenata de Jawaii"
 description = ["Increases S.MATK and movement speed for you and nearby party members for 180 seconds. A nearby partner increases the effect.", "Aumenta tu S.ATQM y tu velocidad de movimiento y las de tu grupo cercano durante 180 segundos. Otro intérprete cercano aumenta el efecto."]
 
 ["8591"]
-revision = 51426
+revision = 52253
 source = "Eswhoo"
 description = ["Cast Eswhoo after Espa to deal area magic damage. It spends 2 Soul Energy, or 1 at level 10, and enables Esma for 5 seconds.", "Lanza Eswhoo después de Espa para infligir daño mágico en área. Consume 2 de Energía del alma, o 1 a nivel 10, y habilita Esma durante 5 segundos."]
 
 ["8592"]
-revision = 51427
+revision = 52254
 source = "Necroexplosão"
 description = ["Deals Dark magic damage in a 7×7 area around the target. Enemies affected by Evil Curse take extra damage.", "Inflige daño mágico de elemento Oscuro en un área de 7×7 celdas alrededor del objetivo. Maldición de Alma aumenta el daño."]
 
 ["8580"]
-revision = 51422
+revision = 52250
 source = "Eclipse Lunar"
 description = ["Deals melee physical damage in a 7×7 area. New Moon lets you move while hidden for 15 seconds and drains 1 SP per second.", "Inflige daño físico cuerpo a cuerpo en un área de 7×7 celdas. Luna nueva te oculta durante 15 segundos y consume 1 SP por segundo."]
 
 ["8590"]
-revision = 51425
+revision = 52252
 source = "Espa"
 description = ["Deals magic damage to a monster and opens a 5-second window to cast Eswhoo. Levels 1–9 consume 1 Soul Energy.", "Inflige daño mágico a un monstruo y permite lanzar Eswhoo durante 5 segundos. Los niveles 1 a 9 consumen 1 unidad de Energía del alma."]
 
@@ -3276,7 +3276,7 @@ source = "Tiro Neutralizante"
 description = ["Fires one shotgun bullet to deal ranged physical damage. A hit has a chance to remove certain buffs and other effects from the target.", "Dispara una bala de escopeta para infligir daño físico a distancia. Si acierta, puede eliminar ciertos beneficios y otros efectos del objetivo."]
 
 ["10545"]
-revision = 51509
+revision = 52340
 source = "Fúria Estridente"
 description = ["Fires one equipped arrow to deal magic damage. Its blast grows stronger with up to five targets marked by Sound Stigma and consumes those marks.", "Dispara una flecha equipada e inflige daño mágico. La explosión aumenta su daño con hasta cinco objetivos con Marca Sonora y consume esas marcas."]
 
@@ -3286,12 +3286,12 @@ source = "Stasis"
 description = ["Prevents affected characters from casting certain skills. Outside PvP maps, Stasis affects only monsters.", "Impide que los personajes afectados lancen ciertas habilidades. Fuera de los mapas de PvP, Stasis solo afecta a los monstruos."]
 
 ["6835"]
-revision = 51428
+revision = 52259
 source = "Descarregar Tambor"
 description = ["Consumes 3 bullets to deal ranged physical damage to enemies in a 7×7 area around you.", "Consume 3 balas para infligir daño físico a distancia a los enemigos en un área de 7×7 celdas a tu alrededor."]
 
 ["8581"]
-revision = 51421
+revision = 52249
 source = "Chute Lunar"
 description = ["Ends New Moon mode and hits enemies in a 7×7 area around you, with a chance to blind them.", "Termina el modo Luna nueva y golpea a los enemigos en un área de 7×7 celdas a tu alrededor, con una probabilidad de cegarlos."]
 
@@ -3355,19 +3355,19 @@ description = ["Royal Clans let players who do not have a guild meet other adven
 
 
 ["9973"]
-revision = 51970
+revision = 52278
 source = "Festival da Neve"
 title = ["Snow Festival", "Festival de la nieve"]
 description = ["Collect Magical Snowflakes and help Krem build a snowman in the 2026 Brazilian Snow Festival.", "Reúne Copos de Nieve Mágicos y ayuda a Krem a construir un muñeco de nieve en el festival brasileño de 2026."]
 
 ["10095"]
-revision = 50822
+revision = 52162
 source = "Guias de Classe"
 description = ["Browse class guides by other players and choose your stats, equipment and skills.", "Consulta las guías de clase de otros jugadores para elegir tus atributos, equipo y habilidades."]
 
 
 ["9156"]
-revision = 51989
+revision = 52244
 source = "Ofensiva Fatal"
 description = ["Fatal Menace deals melee physical damage to the target and nearby enemies. A dagger doubles the damage.", "Amenaza Mortal inflige daño físico cuerpo a cuerpo al objetivo y a los enemigos cercanos. Con una daga, el daño se duplica."]
 
@@ -3388,7 +3388,7 @@ source = "Mora"
 description = ["Find your way to Mora beneath Bifröst, meet the villagers and spend Mora Coins on equipment and enchants.", "Descubre cómo llegar a Mora bajo Bifröst, conoce a sus habitantes y usa las monedas de Mora para comprar y encantar equipo."]
 
 ["10049"]
-revision = 52070
+revision = 52126
 source = "Roleta"
 description = ["Learn how to earn roulette spins on the GnJoy Americas website and track your progress toward Ymir’s Blessing.", "Descubre cómo conseguir giros de la ruleta en el sitio de GnJoy Americas y consultar el progreso de la Bendición de Ymir."]
 
@@ -3433,13 +3433,13 @@ description = ["Race through 9 sections in 15 minutes and exchange your Turbo Tr
 
 
 ["10966"]
-revision = 49717
+revision = 52356
 source = "Aventuras na Aldeia"
 title = ["Village Adventures", "Aventuras en el pueblo"]
 description = ["Complete daily quests in Gray Wolf Village and Rachel. Rachel quests do not grant village reputation.", "Completa misiones diarias en el Pueblo del Lobo Gris y Rachel. Las de Rachel no otorgan reputación en el pueblo."]
 
 ["9160"]
-revision = 51414
+revision = 52213
 source = "Temporal de Flechas"
 description = ["Rain arrows over an 11 × 11 area for 3.3 seconds, dealing ranged physical damage every 0.3 seconds for up to 12 hits.", "Lanza una lluvia de flechas sobre un área de 11 × 11 celdas durante 3,3 segundos. Inflige daño físico a distancia cada 0,3 segundos hasta 12 veces."]
 

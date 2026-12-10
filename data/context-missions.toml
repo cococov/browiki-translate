@@ -944,7 +944,7 @@
 "Funcionária de Votação Kafra" = ["Kafra Voting Attendant", "Encargada de votación de Kafra"]
 "Funcionário de Votação Zonda" = ["Zonda Voting Attendant", "Encargado de votación de Zonda"]
 
-# bROWiki oldid=48039
+# bROWiki oldid=52166
 [124]
 ", espaço de meditação e fé construído em homenagem à Santa." = [", a place of meditation built in honor of the saint.", ", un lugar de meditación construido en honor a la santa."]
 "A cidade é uma metrópole completa: possui bares, bibliotecas, estalagens e enfermarias, salão de beleza, catedral, cavalaria e, é claro, um Palácio Real." = ["The capital has bars, libraries, inns, infirmaries and a beauty salon, as well as a cathedral, cavalry quarters and the Royal Palace.", "La capital tiene bares, bibliotecas, posadas, enfermerías y un salón de belleza. También alberga la catedral, la caballería y el Palacio Real."]
@@ -1985,7 +1985,7 @@
 "build" = ["build", "configuración"]
 "se torna uma matadora em" = ["excels in", "destaca en"]
 
-# bROWiki oldid=33302
+# bROWiki oldid=52168
 [2000]
 "A história da terrível bruxa Melopsum que aterrorizava a cidade ainda é contada pelos moradores. As respostas para descobrir o paradeiro das espadas que selaram a bruxa na prisão podem estar nos próprios aventureiros que a enfrentaram!" = ["The people of Comodo still tell stories of Melopsum, the witch who terrorized the town. The adventurers who faced her may know where to find the swords that sealed her away.", "Los habitantes de Comodo aún cuentan historias de Melopsum, la bruja que aterrorizó la ciudad. Los aventureros que se enfrentaron a ella podrían saber dónde están las espadas que la encerraron."]
 "ATENÇÃO!" = ["Important!", "¡Atención!"]
@@ -4545,7 +4545,7 @@
 [6702]
 "Itens relacionados:" = ["Related items:", "Objetos relacionados:"]
 
-# bROWiki oldid=21177
+# bROWiki oldid=52118
 [6709]
 "Drenar Energia" = ["Drenar Energia", "Drenar Energia"]
 
@@ -4853,7 +4853,7 @@
 "A redução da" = ["The", "La reducción de"]
 "é contabilizada a partir da 4ª célula distante do alvo." = ["penalty starts at 4 cells from the target.", "se aplica desde la cuarta celda de distancia al objetivo."]
 
-# bROWiki oldid=51428
+# bROWiki oldid=52259
 [6835]
 "5 Projéteis" = ["3 bullets", "3 balas"]
 "Pistola" = ["Revolver (pistol)", "Revólver (pistola)"]
@@ -4864,7 +4864,7 @@
 "Brinco Sombrio de Tambor" = ["Fire Dance Shadow Earring", "Arete Sombrío del Baile de Fuego"]
 "Colar Sombrio de Tambor" = ["Fire Dance Shadow Pendant", "Collar Sombrío del Baile de Fuego"]
 
-# bROWiki oldid=51312
+# bROWiki oldid=52258
 [6836]
 "10 Projéteis" = ["10 bullets", "10 balas"]
 "Metralhadora Gatling" = ["Gatling Gun", "Ametralladora"]
@@ -4933,7 +4933,7 @@
 "Se um alvo possuir 0% de resistência e receber o efeito da habilidade em nível 5, ele continuará com 0% de resistência." = ["A target with 0% resistance still has 0% after the level 5 effect.", "Un objetivo con un 0 % de resistencia sigue con un 0 % tras el efecto de nivel 5."]
 ", mas como eles possuem 0% de resistência, nada muda." = [", but the resistance stays at 0%.", ", pero su resistencia se mantiene en un 0 %."]
 
-# bROWiki oldid=51433
+# bROWiki oldid=52257
 [6840]
 "5 Projéteis" = ["5 bullets", "5 balas"]
 "Metralhadora Gatling" = ["Gatling Gun", "Ametralladora"]
@@ -4964,7 +4964,7 @@
 "fornecido é um bônus de" = ["you gain is a", "se considera una bonificación de"]
 "perícia" = ["mastery bonus", "maestría"]
 
-# bROWiki oldid=50536
+# bROWiki oldid=52260
 [6842]
 "Aquece o barril da sua arma." = ["Heats your weapon’s barrel.", "Calienta el cañón de tu arma."]
 "Consome todas as moedas ativas para garantir os seguintes efeitos:" = ["Consumes every active coin charge and grants these effects for 60 seconds:", "Consume todas las monedas activas y aplica estos efectos durante 60 segundos:"]
@@ -6199,7 +6199,7 @@
 "Maratona Doram" = ["Racing (Doram) 3", "Carreras (Doram) 3"]
 "3x3 a 7x7" = ["3×3 to 7×7 cells", "De 3×3 a 7×7 celdas"]
 
-# bROWiki oldid=52109
+# bROWiki oldid=52285
 [7703]
 "Logue e Ganhe" = ["Daily Login", "Inicio de sesión diario"]
 "é um evento de premiação por login na conta." = ["rewards you for checking in each day you play.", "te da una recompensa por registrar tu asistencia cada día que juegas."]
@@ -6647,7 +6647,7 @@
 "Níveis:" = ["Levels:", "Niveles:"]
 "monstro." = ["monster.", "monstruo."]
 
-# bROWiki oldid=51610
+# bROWiki oldid=52120
 [8167]
 "NPC_BREATH (Vários)" = ["NPC_BREATH (multiple skills)", "NPC_BREATH (varias habilidades)"]
 "Níveis:" = ["Levels:", "Niveles:"]
@@ -7071,7 +7071,7 @@
 "Não pode ser usada simultaneamente com a" = ["You cannot combine this stance with", "No puedes combinar esta postura con"]
 "Habilidades Universais" = ["Universal skills", "Habilidades universales"]
 
-# bROWiki oldid=47219
+# bROWiki oldid=52251
 [8562]
 "Apaga os alinhamentos registrados pelas habilidades de" = ["Clears the maps or monsters you designated with", "Borra los mapas o monstruos que designaste con"]
 "Percepção" = ["Solar, Lunar and Stellar Perception", "Percepción Solar, Lunar y Estelar"]
@@ -7124,13 +7124,13 @@
 "O status pode ser ativado ou desativado." = ["You can turn collection on or off.", "Puedes activar o desactivar la recolección."]
 "As Almas não podem ser removidas por" = ["You keep your souls even if someone uses", "Conservas las almas aunque alguien use"]
 
-# bROWiki oldid=50586
+# bROWiki oldid=52256
 [8565]
 "Prepara sua foice para ceifar as almas dos inimigos." = ["Spend 2 Soul Energy to ready your scythe.", "Consume 2 puntos de Energía del alma para preparar tu guadaña."]
 "Ao realizar ataques físicos ou mágicos, haverá uma chance de conseguir 1 Alma." = ["Physical and magical attacks then have a chance to restore 1 Soul Energy.", "Tus ataques físicos y mágicos pueden restaurar 1 punto de Energía del alma."]
 "Também ativa com ataques refletidos." = ["Reflected attacks can also trigger the effect.", "Los ataques reflejados también pueden activar el efecto."]
 
-# bROWiki oldid=50675
+# bROWiki oldid=52255
 [8566]
 "3 Almas" = ["3 Soul Energy", "3 unidades de Energía del alma"]
 "Usa a técnica de manipulação dos mortos." = ["Commands evil souls and consumes 3 Soul Energy.", "Controla almas malignas y consume 3 unidades de Energía del alma."]
@@ -7286,7 +7286,7 @@
 "Limite" = ["Soul limit", "Límite de almas"]
 "Almas acumuladas aumentam de tamanho e mudam de cor." = ["Stored souls grow larger and change color as you collect more.", "Las almas acumuladas aumentan de tamaño y cambian de color a medida que reúnes más."]
 
-# bROWiki oldid=51422
+# bROWiki oldid=52250
 [8580]
 "Reproduz um eclipse da lua." = ["Creates a lunar eclipse.", "Provoca un eclipse lunar."]
 "Após o ataque, o usuário entra no estado de" = ["After the attack, you enter", "Después del ataque, entras en el estado"]
@@ -7310,7 +7310,7 @@
 "800%" = ["900%", "900%"]
 "900%" = ["1,000%", "1.000%"]
 
-# bROWiki oldid=51421
+# bROWiki oldid=52249
 [8581]
 "Só pode ser usada no estado de" = ["You can only use this skill while in", "Solo puedes usar esta habilidad mientras tengas activo el modo"]
 "Penumbra" = ["New Moon mode", "Luna nueva"]
@@ -7326,7 +7326,7 @@
 "Armas Paenitentia" = ["Paenitentia Weapons", "Armas Paenitentia"]
 "Equipamentos de Honra" = ["Honor Equipment", "Equipo de Honor"]
 
-# bROWiki oldid=51417
+# bROWiki oldid=52246
 [8582]
 "Solar" = ["Solar", "Solar"]
 "Técnica de ataque que concentra o poder das proeminências solares." = ["Focuses the power of solar prominences into a kick.", "Concentra el poder de las prominencias solares en una patada."]
@@ -7340,7 +7340,7 @@
 "(prioridade) ou da arma equipada." = ["when active. Otherwise it follows the equipped weapon.", "si está activo. Si no, se toma el elemento del arma equipada."]
 "O tempo para uso de" = ["You can follow up with", "Puedes encadenar"]
 
-# bROWiki oldid=51418
+# bROWiki oldid=52247
 [8583]
 "Só pode ser ativada 2 segundos após usar" = ["Use this during the combo window immediately after", "Úsala durante la ventana de combo inmediatamente después de"]
 "Cria uma grande explosão." = ["The explosion hits enemies around you.", "La explosión alcanza a los enemigos que te rodean."]
@@ -7447,7 +7447,7 @@
 "Es-" = ["Es-", "Es-"]
 "do movimento" = [" duration", " (duración)"]
 
-# bROWiki oldid=51425
+# bROWiki oldid=52252
 [8590]
 "Consome:" = ["Cost", "Consumo"]
 "1 Alma" = ["1 Soul Energy (levels 1–9)", "1 unidad de Energía del alma (niveles 1–9)"]
@@ -7463,7 +7463,7 @@
 ", não funciona em jogadores." = [". Players are unaffected.", ". Los jugadores quedan fuera del efecto."]
 "Eswhoo" = ["Eswhoo.", "Eswhoo."]
 
-# bROWiki oldid=51426
+# bROWiki oldid=52253
 [8591]
 "2 Almas" = ["2 Soul Energy (1 at Lv. 10)", "2 de Energía del alma (1 a nivel 10)"]
 "Só pode ser usada após" = ["Use this skill during the combo after", "Usa esta habilidad durante el combo después de"]
@@ -7474,7 +7474,7 @@
 "Causa dano na" = ["Can damage", "Puede dañar la"]
 "ATQM = {[1.500 + (Nv. da habilidade × 200)] × (Nv. de base ÷ 100)}%" = ["MATK = (1,500 + skill level × 200) × (base level ÷ 100)%", "ATQM = (1.500 + nivel de habilidad × 200) × (nivel base ÷ 100) %"]
 
-# bROWiki oldid=51427
+# bROWiki oldid=52254
 [8592]
 "Cria uma explosão necrosante." = ["Creates an explosion of dark magic.", "Crea una explosión de magia oscura."]
 "Causa dano mágico de propriedade" = ["Deals", "Inflige daño mágico de elemento"]
@@ -7504,7 +7504,7 @@
 ", a habilidade falha." = [", the skill fails.", ", la habilidad falla."]
 "O dano não é reduzido pela" = ["This damage bypasses the reduction from the", "Este daño ignora la reducción de la"]
 
-# bROWiki oldid=51424
+# bROWiki oldid=52248
 [8594]
 "Estelar" = ["Stellar Stance", "Postura Estelar"]
 "Concentra-se para olhar as Estrelas." = ["Focus on the stars.", "Concéntrate en las estrellas."]
@@ -7932,7 +7932,7 @@
 "Ovo de Lobo do Deserto Bebê" = ["Baby Desert Wolf Egg", "Huevo de Cría de Lobo de Desierto"]
 "A cada 10 segundos," = ["Every 10 seconds,", "Cada 10 segundos,"]
 
-# bROWiki oldid=47335
+# bROWiki oldid=52353
 [8934]
 "Retirar pulgões" = ["Catching aphids.", "Retirar pulgones."]
 "Remover ervas daninhas" = ["Pulls out weeds.", "Arrancar malezas."]
@@ -8858,7 +8858,7 @@
 "Equipamentos Automatron" = ["Automatic equipment", "Equipos Automatron"]
 "Equipamentos Invernais" = ["Winter Equipment", "Equipo de invierno"]
 
-# bROWiki oldid=51989
+# bROWiki oldid=52244
 [9156]
 "Ameaça um alvo, afetando oponentes ao redor dele." = ["Threatens the target and affects nearby enemies.", "Amenaza al objetivo y afecta a los enemigos cercanos."]
 "Se usada com adagas, o dano é dobrado." = ["Using a dagger doubles the damage.", "Si usas una daga, el daño se duplica."]
@@ -8903,7 +8903,7 @@
 "ao redor do personagem." = ["within a 3×3 area centered on you.", "en un área de 3×3 celdas a tu alrededor."]
 "Mochila de Amstir Concentrada" = ["Amistr Concentrated Backpack", "Bolso de aumento de la concentración de Amistr"]
 
-# bROWiki oldid=51414
+# bROWiki oldid=52213
 [9160]
 "[4,5 + (Nv. da hab. × 0,5) segundos" = ["4.5 + (Skill Level × 0.5) seconds", "4,5 + (nivel de habilidad × 0,5) segundos"]
 "11x11 células" = ["11 × 11 cells", "11 × 11 celdas"]
@@ -9213,12 +9213,12 @@
 "Pode mudar de arma equipada enquanto conjura." = ["You can switch weapons while casting.", "Puedes cambiar de arma mientras conjuras."]
 "O personagem não perderá a arma ao atirá-la." = ["The weapon stays equipped when you throw it.", "El arma sigue en tu equipo cuando la lanzas."]
 
-# bROWiki oldid=50518
+# bROWiki oldid=52233
 [9395]
 "Melhora suas práticas de arremesso com lâminas." = ["Practice throwing blades to deal more damage with shuriken and kunai.", "Practica el lanzamiento de hojas para infligir más daño con shuriken y kunai."]
 "de perícia das seguintes habilidades:" = ["bonus for throwing skills. bROWiki lists these skills among those affected:", "adicional al lanzar armas. bROWiki incluye estas habilidades entre las afectadas:"]
 
-# bROWiki oldid=38840
+# bROWiki oldid=52152
 [9409]
 "Livros Fantásticos são pequenas histórias, na maiora das vezes em formato de" = ["The Fantastic Books contain short stories, usually presented as an", "Los Libros Fantásticos contienen relatos breves, por lo general en forma de"]
 "instância" = ["instance", "instancia"]
@@ -9961,7 +9961,7 @@
 "por" = ["for", "por"]
 "itens natalinos" = ["Christmas items", "objetos navideños"]
 
-# bROWiki oldid=51970
+# bROWiki oldid=52278
 [9973]
 "Festival da Neve" = ["Snow Festival", "Festival de la nieve"]
 "é um evento temporário!" = ["is a limited-time event on the Brazilian server.", "es un evento temporal del servidor brasileño."]
@@ -10508,7 +10508,7 @@
 "Os cristais podem ser usados nas" = ["Use the crystals in", "Usa los cristales en las"]
 "Máquinas do Oscar" = ["Oscar’s Machines", "máquinas de Oscar"]
 
-# bROWiki oldid=52070
+# bROWiki oldid=52126
 [10049]
 "é contado apenas na compra da loja no jogo. Não contam-se as recargas." = ["counts only when you make purchases in the in-game shop. Top-ups do not count.", "solo cuenta al comprar en la tienda del juego. Las recargas no cuentan."]
 "Aparência da roleta" = ["Roulette wheel", "Ruleta"]
@@ -10603,7 +10603,7 @@
 "Armazém Tártaro - 1º andar" = ["Tartaros Storage Upper Floor", "Almacén Tártaro, Piso Superior"]
 "Armazém Tártaro - 2º andar" = ["Tartaros Storage Lower Floor", "Almacén Tártaro, Piso Inferior"]
 
-# bROWiki oldid=50822
+# bROWiki oldid=52162
 [10095]
 "Sunrïse, D.Kage & Falli" = ["Sunrïse, D.Kage & Falli", "Sunrïse, D.Kage & Falli"]
 "YuukiiBr" = ["YuukiiBr", "YuukiiBr"]
@@ -10762,7 +10762,7 @@
 "500.000" = ["500,000", "500.000"]
 "300.000" = ["300,000", "300.000"]
 
-# bROWiki oldid=47334
+# bROWiki oldid=52352
 [10100]
 "Espera:" = ["Daily reset", "Reinicio diario"]
 "4 da manhã" = ["04:00", "04:00"]
@@ -12453,7 +12453,7 @@
 "Pode ser desativada ao usar novamente." = ["Use the skill again to end the stance.", "Vuelve a usar la habilidad para salir de la postura."]
 "Trocar de escudo cancela o estado." = ["Switching shields ends the stance.", "Cambiar de escudo cancela la postura."]
 
-# bROWiki oldid=51753
+# bROWiki oldid=52286
 [10419]
 "Golpeia 3 vezes o alvo e oponentes ao redor." = ["Strikes the target and nearby enemies at least 3 times.", "Golpeas al objetivo y a los enemigos cercanos al menos 3 veces."]
 "Os golpes aumentam de acordo com o número de inimigos na área." = ["The number of hits increases with the number of enemies in the area.", "La cantidad de golpes aumenta según el número de enemigos en el área."]
@@ -13276,7 +13276,7 @@
 "Cinzas do Atirador" = ["Gray Magic (Shooter) Lv. 1", "Magia Gris (Tirador) Nv. 1"]
 "Encantamento" = ["Enchanting", "Encantamiento"]
 
-# bROWiki oldid=51509
+# bROWiki oldid=52340
 [10545]
 "1 flecha" = ["1 equipped arrow", "1 flecha equipada"]
 "Dispara uma flecha sonora em um alvo." = ["Fires a magical sound arrow at a single target.", "Dispara una flecha mágica sonora contra un solo objetivo."]
@@ -13294,7 +13294,7 @@
 "ATQM = {Dano + [(FEI x 1,5) x (Nv. de Presença de Palco)]} x (Nv. base ÷ 100)%" = ["MATK = {base damage + [(SPL × 1.5) × Stage Etiquette level]} × (base level ÷ 100)%", "ATQM = {daño base + [(HEC × 1,5) × nivel de Presencia Escénica]} × (nivel base ÷ 100)%"]
 "Remove o estado de" = ["The blast removes the", "La explosión elimina la"]
 
-# bROWiki oldid=50959
+# bROWiki oldid=52341
 [10546]
 "Regen. de" = ["Recovery of", "Recuperación de"]
 "10 a 20" = ["10 to 20 seconds", "10 a 20 segundos"]
@@ -13659,7 +13659,7 @@
 "Não pode ser usado em si mesmo." = ["You cannot target yourself.", "No puedes seleccionarte a ti."]
 "Increase AP / Canalizar Energía" = ["Increase AP / Canalizar Energía", "Increase AP / Canalizar Energía"]
 
-# bROWiki oldid=52035
+# bROWiki oldid=52333
 [10558]
 "Regen. de" = ["Recovery of", "Recuperación de"]
 "9x9 células" = ["9×9 cells", "9×9 celdas"]
@@ -13697,7 +13697,7 @@
 "se errar o alvo." = ["if the bolt misses.", "si el rayo falla."]
 "A chance de inflição conta a cada 0,3 segundos dentro da área." = ["Enemies in the area can receive the status effect with each hit, every 0.3 seconds.", "Cada impacto sobre un enemigo en el área puede aplicar el estado alterado, cada 0,3 segundos."]
 
-# bROWiki oldid=51492
+# bROWiki oldid=52335
 [10560]
 "Regen. de" = ["Recovery of", "Recuperación de"]
 "9x9 células" = ["9×9 cells", "9×9 celdas"]
@@ -13717,7 +13717,7 @@
 "se errar o alvo." = ["on a target it fails to hit.", "si no alcanza al objetivo."]
 "A chance de inflição conta a cada 0,3 segundos dentro da área." = ["The status chance is checked every 0.3 seconds for targets inside the area.", "Se comprueba la probabilidad del estado cada 0,3 segundos para los objetivos dentro del área."]
 
-# bROWiki oldid=51489
+# bROWiki oldid=52336
 [10561]
 "Regen. de" = ["Recovery of", "Recuperación de"]
 "9x9 células" = ["9×9 cells", "9×9 celdas"]
@@ -13737,7 +13737,7 @@
 "A chance de inflição conta a cada 0,3 segundos dentro da área." = ["The status chance is checked every 0.3 seconds for targets inside the area.", "Se comprueba la probabilidad del estado cada 0,3 segundos para los objetivos dentro del área."]
 "Armas Pænitentia" = ["Paenitentia Weapons", "Armas Paenitentia"]
 
-# bROWiki oldid=52036
+# bROWiki oldid=52334
 [10562]
 "Regen. de" = ["Recovery of", "Recuperación de"]
 "9x9 células" = ["9×9 cells", "9×9 celdas"]
@@ -14186,7 +14186,7 @@
 "2.500z" = ["2,500z", "2.500z"]
 "7.000z" = ["7,000z", "7.000z"]
 
-# bROWiki oldid=49717
+# bROWiki oldid=52356
 [10966]
 "Aventuras na Aldeia" = ["Village Adventures", "Aventuras en el pueblo"]
 "Caminho da Oração" = ["Direction of Prayer", "Camino de la Oración"]
@@ -15241,7 +15241,7 @@
 "Entregue a" = ["Turn in the", "Entrega la"]
 "para receber sua recompensa." = ["to collect the optional quest reward.", "para recibir la recompensa de la misión opcional."]
 
-# bROWiki oldid=51950
+# bROWiki oldid=52347
 [11853]
 "Retorno" = ["Entry reset", "Reinicio de entrada"]
 "Reseta 4 da manhã" = ["4 a.m. each day", "A las 4:00 a. m. cada día"]
@@ -15260,7 +15260,7 @@
 "Issgard" = ["Issgard", "Issgard"]
 "Ninho da Serpente" = ["Serpent’s Nest", "Nido de la Serpiente"]
 
-# bROWiki oldid=51923
+# bROWiki oldid=52344
 [11897]
 "Santa da Purificação" = ["Purifying Saint", "Santa de la Purificación"]
 "Uma importante Cardeal é capaz de purificar Núcleos de Rgan encontrados no" = ["A cardinal can purify the Rgan cores found in the", "Una cardenal puede purificar los núcleos de rgan del"]
@@ -15320,7 +15320,7 @@
 "13.045.020 de" = ["13,045,020 Base", "13.045.020 de"]
 "base e 9.103.640 de classe." = ["and 9,103,640 Job EXP.", "base y 9.103.640 de clase."]
 
-# bROWiki oldid=51921
+# bROWiki oldid=52345
 [11898]
 "Enterre Antenas para rastrear Rgans em seus esconderijos subterrâneos." = ["Bury feelers to track Rgans in their underground hideouts.", "Entierra antenas para localizar a los Rgan en sus escondites subterráneos."]
 "+5 para o" = ["+5 with the", "+5 con el"]
@@ -15441,7 +15441,7 @@
 "Issgard" = ["Issgard", "Issgard"]
 "\"." = [".", "."]
 
-# bROWiki oldid=51928
+# bROWiki oldid=52343
 [11901]
 "O Ninho da Serpente é uma área onde vivem os Rgans de alto escalão." = ["High-ranking Rgans live in the Serpent’s Nest.", "Los Rgan de alto rango viven en el Nido de la serpiente."]
 "Os Rgans possuem hierarquias de acordo com o desenvolvimento do seu corpo." = ["An Rgan’s rank depends on how far its body has developed.", "El rango de cada Rgan depende del desarrollo de su cuerpo."]

@@ -101,14 +101,16 @@ def localize_links(document, mark_infoboxes=False, preserve_presentation=False):
 
 NOVICE_REWARD_PAGES = {2324, 2325, *range(4875, 4882)}
 FORGING_REVISIONS = {539: 46755, 541: 46757, 542: 46758, 543: 46756, 544: 46759, 545: 46754, 546: 46760}
-REVIEWED_DESTINATION_PAGES = FORGING_REVISIONS.keys() | {93, 119, 123, 124, 1998, 2127, 2133, 2247, 2293, 2300, 2326, 3021, 4874, 6358, 7549, 8818, 8934, 9242, 9902, 9983, 9986, 10011, 10053, 10102, 10506, 10512, 10517, 11068, 11069, 11070, 11071, 11072, 11073, 11898} | NOVICE_REWARD_PAGES
+REVIEWED_DESTINATION_PAGES = FORGING_REVISIONS.keys() | {93, 119, 123, 124, 1998, 2127, 2133, 2247, 2293, 2300, 2326, 3021, 4874, 6358, 7549, 8818, 8934, 9242, 9902, 9983, 9986, 10011, 10050, 10053, 10102, 10506, 10512, 10517, 11068, 11069, 11070, 11071, 11072, 11073, 11881, 11898} | NOVICE_REWARD_PAGES
 
 
 def reviewed_article_href(page, label, href, revision=None):
+    if (page, revision) == (10050, 52362):
+        return {"#Encantamentos": "#Encantamento", "#Equipamentos": "#Equipamentos_de_Apoio"}.get(href, href)
     if (page, revision) == (10011, 49012) and label in {"Mana Coagulada", "Mana Sombria"}:
         item = 6608 if label == "Mana Coagulada" else 6755
         return href.replace("/item/25739/", f"/item/{item}/")
-    if (page, revision, label) == (8934, 47335, "Bellare"):
+    if (page, revision, label) == (8934, 52353, "Bellare"):
         return href.replace("/monster/20361/", "/monster/20355/")
     if (page, revision, label) == (9983, 43602, "Búfalo Bandido"):
         return href.replace("/monster/3738/", "/monster/3736/")
@@ -136,10 +138,12 @@ def reviewed_article_href(page, label, href, revision=None):
     if (page == 93 and revision == 27814 and label == "Raydric Arqueiro"
             and href == "http://www.divine-pride.net/database/monster/1176/"):
         return "http://www.divine-pride.net/database/monster/1276/"
-    if (page == 11898 and revision == 51921 and label == "Geleira Congelada"
+    if (page, revision, label) == (11881, 52348, "Planície Congelada"):
+        return href.replace("/map/jor_back1/", "/map/jor_back2/")
+    if ((page, revision) in {(11898, 52345), (11881, 52348)} and label == "Geleira Congelada"
             and href == "http://www.divine-pride.net/database/map/jor_back2/"):
         return "http://www.divine-pride.net/database/map/jor_back3/"
-    if (page == 124 and revision == 48039 and label == "Labirinto da Floresta"
+    if (page == 124 and revision == 52166 and label == "Labirinto da Floresta"
             and href == "http://www.divine-pride.net/database/map/com_d02_i/"):
         return "http://www.divine-pride.net/database/map/prt_mz03_i/"
     if (page == 119 and revision == 42666 and label == "Geffenia - 4º andar"
@@ -296,7 +300,27 @@ def update_skill_prerequisite(document, page, revision):
 # Coordinates from client Navi_Npc, keyed by the bROWiki page, revision and source marker.
 # 17898 is the ruler of Moscovia. 21585 is Rachel's Madogear Manager.
 REVIEWED_COORDINATES = {
-    (11901, 51928): {
+    (11881, 52348): {
+        ("jor_nest", "257", "26", "Nosso Precioso Alimento"): ("jor_nest", "34", "79"),
+        ("icas_in", "28", "119"): ("icas_in", "27", "122"),
+        ("jor_ab01", "115", "14"): ("jor_ab01", "116", "10"),
+        ("icas_in", "33", "56", "Diversão às Escondidas"): ("icas_in", "33", "53"),
+        ("icas_in", "33", "56", "Materiais de Pesquisa"): ("icas_in", "185", "63"),
+    },
+    (8386, 52361): {
+        ("pub_cat", "85", "105"): ("pub_cat", "86", "105"),
+        ("einbroch", "168", "160"): ("einbroch", "167", "160"),
+        ("einbroch", "163", "152"): ("einbroch", "162", "153"),
+        ("einbroch", "255", "109"): ("ein_in01", "38", "21"),
+        ("ein_fild09", "255", "282"): ("ein_fild09", "256", "282"),
+        ("ein_fild09", "71", "106"): ("ein_fild09", "71", "109"),
+    },
+    # Fantasy Books 001–004. iRO update 414 lists the reading spots inside the library.
+    (12012, 52186): {("prt_fild05", "145", "235"): ("prt_elib", "54", "61")},
+    (12013, 52156): {("prt_fild05", "145", "235"): ("prt_elib", "59", "61")},
+    (12014, 52157): {("prt_fild05", "145", "235"): ("prt_elib", "54", "53")},
+    (12015, 52158): {("prt_fild05", "145", "235"): ("prt_elib", "59", "53")},
+    (11901, 52343): {
         ("jor_nest", "34", "79", "Aceite ajudar Alleigand"): ("jor_nest", "74", "100"),
         ("jor_nest", "34", "79", "Entregue 10"): ("jor_nest", "74", "100"),
         ("jor_nest", "257", "26", "Nosso Precioso Alimento"): ("jor_nest", "34", "79"),
@@ -316,7 +340,7 @@ REVIEWED_COORDINATES = {
     (90, 27756): {
         ("turbo_room", "107", "117"): ("turbo_room", "106", "117"),
     },
-    (2000, 33302): {
+    (2000, 52168): {
         ("izlude", "213", "129"): ("izlude_in", "173", "88"),
         ("comodo", "188", "152"): ("comodo", "187", "153"),
         ("aldebaran", "45", "52"): ("aldebaran", "44", "53"),
@@ -359,7 +383,7 @@ REVIEWED_COORDINATES = {
         ("prt_cas_q", "97", "6", "No quarto dos Wigner, fale com Katrin Wigner"): ("prt_cas_q", "96", "7"),
         ("prt_cas_q", "97", "6", "Converse com Jurgen Wigner, no Palácio"): ("prt_cas_q", "95", "9"),
     },
-    (10100, 47334): {("pub_cat", "85", "105"): ("pub_cat", "86", "105")},
+    (10100, 52352): {("pub_cat", "85", "105"): ("pub_cat", "86", "105")},
     (10053, 52057): {
         ("pub_cat", "85", "105"): ("pub_cat", "86", "105"),
         ("ba_in01", "87", "383", "Upsilon"): ("ba_in01", "87", "380"),
@@ -378,7 +402,7 @@ REVIEWED_COORDINATES = {
         ("rebel_in", "88", "51"): ("rebel_in", "90", "51"),
     },
     # The quest log distinguishes the main quest (11796, 11810) from the daily (11812–11813).
-    (11897, 51923): {
+    (11897, 52344): {
         ("icas_in", "162", "224", "Após o diálogo, volte a falar com Voglinde"): ("icas_in", "164", "228"),
         ("icecastle", "59", "212", "Vá ao quarto de Friederike"): ("icecastle", "59", "213"),
         ("icecastle", "59", "212", "Aceite ajudar Friederike"): ("icas_in", "32", "120"),
@@ -525,7 +549,7 @@ REVIEWED_COORDINATES = {
     (2351, 44630): {
         ("s_atelier", "26", "67"): ("s_atelier", "26", "68"),  # Navi_Npc 20553
     },
-    (8934, 47335): {
+    (8934, 52353): {
         ("pub_cat", "85", "105"): ("pub_cat", "86", "105"),  # Navi_Npc 24489
     },
     (2202, 43891): {("mosk_in", "131", "192"): ("mosk_in", "131", "92")},
@@ -539,9 +563,9 @@ REVIEWED_COORDINATES = {
         ("dic_fild01", "246", "182", "Brare"): ("dic_fild01", "259", "172"),  # 14064
     },
     # Regional navigation markers for the quest actors Arorong, Knight of Armament, Rensiz and Nid.
-    (11853, 51950): {("jor_nest", "65", "259"): ("jor_nest", "66", "260")},
+    (11853, 52347): {("jor_nest", "65", "259"): ("jor_nest", "66", "260")},
     (10376, 49146): {("prontera", "277", "354"): ("prontera", "276", "355")},
-    (124, 48039): {
+    (124, 52166): {
         ("prt_cas", "166", "255"): ("prt_cas", "165", "255"),  # Commissary (23712)
         ("prt_cas", "180", "276"): ("prt_cas", "180", "275"),  # Logistics Manager (23713)
     },
