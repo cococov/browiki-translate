@@ -309,6 +309,30 @@ def update_skill_prerequisite(document, page, revision):
 # Coordinates from client Navi_Npc, keyed by the bROWiki page, revision and source marker.
 # 17898 is the ruler of Moscovia. 21585 is Rachel's Madogear Manager.
 REVIEWED_COORDINATES = {
+    (9134, 42617): {
+        ("har_in01", "34", "81", "Capa dos Elementos"): ("har_in01", "24", "69"),
+    },
+    (150, 51158): {
+        ("xmas", "183", "266"): ("xmas", "183", "267"),
+        ("xmas", "114", "296"): ("xmas", "117", "295"),
+    },
+    (2345, 41012): {
+        ("tur_dun01", "157", "36"): ("tur_dun01", "156", "36"),
+    },
+    (9014, 50028): {
+        ("prt_fild01", "136", "370"): ("prt_maze01", "97", "26"),  # Navi_Npc 21874
+    },
+    (7231, 41067): {
+        ("prt_cas_q", "13", "185"): ("prt_cas_q", "14", "184"),  # Navi_Npc 23631
+        ("prt_pri00", "55", "119"): ("prt_pri00", "57", "119"),  # Navi_Npc 23634
+        ("prt_cas_q", "94", "9"): ("prt_cas_q", "95", "9"),  # Navi_Npc 23639
+    },
+    (7470, 42627): {
+        ("izlude", "198", "183"): ("izlude", "195", "213"),  # Navi_Npc 24636
+        ("lasagna", "203", "188"): ("lasagna", "206", "188"),  # Navi_Npc 19077
+        ("lasagna", "130", "244"): ("lasagna", "131", "245"),  # Navi_Npc 24775
+        ("lasagna", "141", "244"): ("lasagna", "140", "245"),  # Navi_Npc 24774
+    },
     (10957, 52140): {
         ("oz_dun01", "26", "184"): ("oz_dun01", "27", "184"),
         ("oz_dun02", "150", "275"): ("oz_dun02", "152", "276"),

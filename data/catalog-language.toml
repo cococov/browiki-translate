@@ -1559,7 +1559,7 @@ description = ["Begin with the NPC “Royal Sauce Master” at prt_cas (319, 211
 ["7631"]
 revision = 48902
 source = "Invocadores"
-description = ["Doram Summoners begin in Lasagna. Their skills branch into the powers of life, land and sea.", "Los Invocadores de la raza doram empiezan en Lasagna. Sus habilidades se dividen en las ramas de la vida, la tierra y el mar."]
+description = ["Doram start as Summoners in Lasagna. Combine support skills with ranged physical attacks or magic.", "Los Doram comienzan como Invocadores en Lasagna. Combina el apoyo al grupo con ataques físicos a distancia o magia."]
 
 ["7640"]
 revision = 39852
@@ -3456,3 +3456,26 @@ revision = 50181
 source = "Profeta K"
 title = ["Prophet K", "Profeta K"]
 description = ["Hunt monsters for Prophet K, deliver spirits in two batches and trade materials for a monthly costume.", "Caza monstruos para el Profeta K, entrega los espíritus en dos tandas y canjea materiales por un disfraz mensual."]
+
+["6772"]
+revision = 47066
+source = "Interface"
+description = ["Learn how to use the interface, move your character, adjust the camera and configure chat tabs.", "Aprende a usar la interfaz, mover a tu personaje, ajustar la cámara y configurar las pestañas del chat."]
+
+
+["7470"]
+revision = 42627
+source = "Lasagna"
+description = ["Explore Lasagna, the Doram capital. Find its services, reach the Dragon’s Lair and exchange equipment for Doram tokens.", "Explora Lasagna, capital de los Doram. Encuentra sus servicios, visita la Guarida del Dragón y canjea equipo por Fichas Doram."]
+
+
+["9134"]
+revision = 42617
+source = "Rockridge"
+description = ["Travel to Rock Ridge with Karam Puchi, check the Armor Merchant’s schedule and learn the risks of resetting enchantments.", "Viaja a Rockridge con Karam Puchi, consulta el calendario del Comerciante de Armaduras y conoce los riesgos de restablecer encantamientos."]
+
+
+["2154"]
+revision = 49083
+source = "Estilista"
+description = ["Change your hairstyle, hair color or clothing color. Alternative outfits are also available for certain classes.", "Cambia tu peinado, el color del cabello o el de la ropa. También hay atuendos alternativos para algunas clases."]

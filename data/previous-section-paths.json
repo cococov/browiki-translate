@@ -240,11 +240,17 @@
     ],
     "user-content-Encantamento": [
       "the-enchantment"
+    ],
+    "user-content-Itens_Natalinos": [
+      "items-of-natalinos"
     ]
   },
   "150:es": {
     "wiki-start": [
       "lucia"
+    ],
+    "user-content-Itens_Natalinos": [
+      "items-natalinos"
     ]
   },
   "247:en": {
@@ -2523,11 +2529,17 @@
   "7631:en": {
     "user-content-Constru.C3.A7.C3.A3o_do_Personagem": [
       "construction-of-the-character"
+    ],
+    "user-content-Encantos_e_Sombrios": [
+      "famous-and-shadow"
     ]
   },
   "7631:es": {
     "user-content-Constru.C3.A7.C3.A3o_do_Personagem": [
       "construccion-del-personaje"
+    ],
+    "user-content-Encantos_e_Sombrios": [
+      "encantos-y-sombras"
     ]
   },
   "7640:en": {
@@ -2761,6 +2773,12 @@
   "9134:en": {
     "wiki-start": [
       "rockridge"
+    ],
+    "user-content-Moeda_Rockridge": [
+      "the-rockridge-currency"
+    ],
+    "user-content-Encantamentos": [
+      "the-enchantment"
     ]
   },
   "9137:en": {
@@ -6681,6 +6699,162 @@
     ],
     "user-content-Caos_no_Ninho": [
       "el-caos-en-el-nicho"
+    ]
+  },
+  "2154:en": {
+    "user-content-Doram": [
+      "painful"
+    ],
+    "user-content-Humanos": [
+      "the-human"
+    ],
+    "user-content-Cores_de_Roupas": [
+      "colors-of-clothes"
+    ],
+    "user-content-Aprendizes_e_evolu.C3.A7.C3.B5es": [
+      "learning-and-evolution"
+    ],
+    "user-content-Espadachins_e_evolu.C3.A7.C3.B5es": [
+      "swords-and-evolution"
+    ],
+    "user-content-Magos_e_evolu.C3.A7.C3.B5es": [
+      "magists-and-evolution"
+    ],
+    "user-content-Mercadores_e_evolu.C3.A7.C3.B5es": [
+      "marketers-and-evolution"
+    ],
+    "user-content-Gatunos_e_evolu.C3.A7.C3.B5es": [
+      "gats-and-evolution"
+    ],
+    "user-content-Novi.C3.A7os_e_evolu.C3.A7.C3.B5es": [
+      "news-and-evolution"
+    ],
+    "user-content-Arqueiros_e_evolu.C3.A7.C3.B5es": [
+      "archaeologists-and-evolution"
+    ],
+    "user-content-Taekwons_e_evolu.C3.A7.C3.B5es": [
+      "taekwons-and-evolution"
+    ],
+    "user-content-Justiceiros_e_evolu.C3.A7.C3.B5es": [
+      "justice-and-evolution"
+    ],
+    "user-content-Ninjas_e_evolu.C3.A7.C3.B5es": [
+      "ninjas-and-evolution"
+    ],
+    "user-content-Invocadores_e_evolu.C3.A7.C3.B5es": [
+      "invitations-and-evolution"
+    ]
+  },
+  "2154:es": {
+    "user-content-Doram": [
+      "dolorado"
+    ],
+    "user-content-Cores_de_Roupas": [
+      "color-de-ropa"
+    ],
+    "user-content-Aprendizes_e_evolu.C3.A7.C3.B5es": [
+      "aprendizaje-y-evolucion"
+    ],
+    "user-content-Espadachins_e_evolu.C3.A7.C3.B5es": [
+      "espadachines-y-evoluciones"
+    ],
+    "user-content-Magos_e_evolu.C3.A7.C3.B5es": [
+      "magos-y-evoluciones"
+    ],
+    "user-content-Mercadores_e_evolu.C3.A7.C3.B5es": [
+      "mercadores-y-evoluciones"
+    ],
+    "user-content-Gatunos_e_evolu.C3.A7.C3.B5es": [
+      "gatos-y-evoluciones"
+    ],
+    "user-content-Novi.C3.A7os_e_evolu.C3.A7.C3.B5es": [
+      "noticias-y-evoluciones"
+    ],
+    "user-content-Arqueiros_e_evolu.C3.A7.C3.B5es": [
+      "arqueadores-y-evoluciones"
+    ],
+    "user-content-Taekwons_e_evolu.C3.A7.C3.B5es": [
+      "taekwones-y-evoluciones"
+    ],
+    "user-content-Justiceiros_e_evolu.C3.A7.C3.B5es": [
+      "justicia-y-evolucion"
+    ],
+    "user-content-Ninjas_e_evolu.C3.A7.C3.B5es": [
+      "ninjas-y-evoluciones"
+    ],
+    "user-content-Invocadores_e_evolu.C3.A7.C3.B5es": [
+      "invocadores-y-evoluciones"
+    ]
+  },
+  "7076:en": {
+    "user-content-Coletando_Ovos_de_Draco": [
+      "the-eggs-of-dragon"
+    ],
+    "user-content-Artes.C3.A3o_Espl.C3.AAndido": [
+      "the-splendid-art"
+    ],
+    "user-content-Perfume_de_.C3.81lfheim": [
+      "the-perfume-of-alpham"
+    ],
+    "user-content-A_Pesquisa_Continua": [
+      "the-research-continues"
+    ],
+    "user-content-Investiga.C3.A7.C3.A3o_na_Tribo": [
+      "research-in-the-tribe"
+    ],
+    "user-content-Mineral_Misterioso": [
+      "the-mysterious-mineral"
+    ]
+  },
+  "7076:es": {
+    "user-content-Coletando_Ovos_de_Draco": [
+      "colectando-huevos-de-dragon"
+    ],
+    "user-content-Artes.C3.A3o_Espl.C3.AAndido": [
+      "artesania-esplendida"
+    ],
+    "user-content-A_Pesquisa_Continua": [
+      "la-investigacion-continua"
+    ]
+  },
+  "7231:es": {
+    "user-content-Os_Nerius": [
+      "los-nerios"
+    ]
+  },
+  "7470:en": {
+    "user-content-Emblema_Doram": [
+      "the-emblem"
+    ],
+    "user-content-Aprimoramento": [
+      "improved"
+    ]
+  },
+  "7470:es": {
+    "user-content-Emblema_Doram": [
+      "el-emblema-doram"
+    ],
+    "user-content-Troca": [
+      "intercambios"
+    ],
+    "user-content-Aprimoramento": [
+      "mejoramiento"
+    ]
+  },
+  "9014:en": {
+    "user-content-Miss.C3.A3o_de_acesso": [
+      "mission-of-access"
+    ],
+    "user-content-Miss.C3.B5es_di.C3.A1rias": [
+      "daily-missions"
+    ],
+    "user-content-Fabrica.C3.A7.C3.A3o": [
+      "manufacture"
+    ]
+  },
+  "9134:es": {
+    "user-content-Moeda_Rockridge": [
+      "moneda-de-rockridge"
     ]
   }
 }

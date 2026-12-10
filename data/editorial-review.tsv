@@ -144,8 +144,8 @@ id	locale	source_revision	edition_sha256	source_fields	changed_text	changed_tail
 148	es	49187	2eca6df5d570a321770780bdb08c4cb93c7d1833a99d1d04fae0361c0ba40ed8	106	35	1	0	0	title,description		corrected=1	map:dali,dali02,moc_fild22,npc:14559,npc:22502	instance:caverna_mors,instance:covil_vermes,instance:ilha_bios,instance:mausoleu_magoas,instance:memorias_sarah,instance:palacio_mag,instance:sarah_fenrir,instance:templo_demonio_rei,instance:torre_demonio	reviewed
 149	en	38590	2c64605b66b8130f2d07f57156112d481eb62ee9fc311a8dce67f7473cfe6e5c	63	23	2	0	0	description					reviewed
 149	es	38590	256c496d5bc21f2931b4200d89fd3fd17251254f35600c5ea6b515c395ac0778	63	21	2	0	0	description		corrected=1			reviewed
-150	en	51158	83138afcb2bd4f05d7b0e2775a95501c3a70cffe96a9100c6fa348b137b08e98	320	28	0	0	0	title				instance:fabrica_infantil	screened
-150	es	51158	122a8ef8e61381854c43900e6c9d73670638b135d5d5cc07ceb8cec344a44aac	320	28	0	0	0	title		corrected=1		instance:fabrica_infantil	screened
+150	en	51158	676667d1988aeb36b85b54e74c37662d2fff5789c9298d68bf9e63e975b4f313	320	71	12	0	0	title			map:xmas_dun01,npc:20152	instance:fabrica_infantil	reviewed
+150	es	51158	dd0985234ce96d66372dc806ea92ecb737d67ff88c9434ca17ff1d3f9fa7f3ff	320	72	10	0	0	title		corrected=1	map:xmas_dun01,npc:20152	instance:fabrica_infantil	reviewed
 151	en	50013	821b32924a98c67575c7aebff249618cbda6370e7ea36e65e30d9d11c167d788	297	27	1	0	0	description		corrected=1		instance:caverna_polvo	screened
 151	es	50013	d40bbf5333d63c3a2bc00ae3ebac1ab0115b504d7b97b08b4bd9606481711193	297	26	1	0	0	description				instance:caverna_polvo	screened
 153	en	42587	f2ba3c50d3070f6a8d1b58b5d80c9ecca457791f20c724e48b431cd41cb8fdd0	214	54	4	0	0	description			item:47960,map:anthell01,npc:24862	instance:espaco_infinito,item:47960	reviewed
@@ -1896,8 +1896,8 @@ id	locale	source_revision	edition_sha256	source_fields	changed_text	changed_tail
 2152	es	27827	4dc22ae545c70f116c02b1391dd53b67885b6567dc944bc17140646ffa284622	152	61	11	0	0	title,description		already-corrected=1,corrected=1	dialogue:poem,quest:11070	quest:11070	reviewed
 2153	en	27828	5ccfc7a368ccdbaf10bc599bead9dba32f54256d6518afd3f74831d8fbb73665	26	12	1	0	0	title,description					reviewed
 2153	es	27828	b44260037c523424f7c4d8c9ccd96330e056846c4f81217bda712568cfc3a39b	26	12	0	0	0	description					reviewed
-2154	en	49083	66b6a4f8b274e5b4db3d90c24e0006fb36a841d36a96030fc182f45dc3f24dca	276	1	0	0	0						screened
-2154	es	49083	1e5f1e57df8f0ab9e6ddd604e1afeb6ab1036e2b66c009872ea73efb2fc36104	276	1	0	0	0						screened
+2154	en	49083	e76d61c72b3b8c4c2325dd59ab00c7e18eca2d36b68a50924f6997ca4bb44e68	276	83	12	0	0	description			item:25736,npc:salons	npc:salons	reviewed
+2154	es	49083	1554db68dad281da8bf55bb6791dfb9213f9ab94ad92324131d6ace521acfbd8	276	71	12	0	0	description			item:25736,npc:salons	npc:salons	reviewed
 2155	en	44634	5c10246e3a3b92b234ab9bbb1bcbb6846fe7c4be7654cff807391ca8c8b2aad9	161	48	7	0	0	title,description			quest:spoken-phrases	item:7361	reviewed
 2155	es	44634	05be217a53a524d1c54dc91a623609882819bd767f891346101806b0db73163d	161	47	7	0	0	title,description		already-corrected=1	quest:spoken-phrases	item:7361	reviewed
 2156	en	39015	90f4801fa42660c562f34f57bc0b23af075fb1f1316623609609f508b77f7c75	75	25	5	0	0	description			item:19979	item:19979	reviewed
@@ -2224,8 +2224,8 @@ id	locale	source_revision	edition_sha256	source_fields	changed_text	changed_tail
 2343	es	43204	dd93adb6dba45e511a55369caf84d9e243016bbb30cb61fe813eab29fe630455	133	49	20	0	0	description		corrected=1	monster:2035,quest:blue-aura	monster:2035	reviewed
 2344	en	43971	5ec1120be6144d696d1108168539f7dead0177bf455dd0e99ca9027bd6242dbf	122	37	2	0	0	description					reviewed
 2344	es	43971	b49a01e60e2c8d1462a03f0941cfcf9c5137b7c9b2694c2bb2d9ddffeab254d8	122	39	2	0	0	description					reviewed
-2345	en	41012	b312abd2d537c955e37526a980706e04827b5b9286546b0df86f12a3f7766b31	199	17	3	0	0	description	corrected=1			monster:1232,monster:1904	screened
-2345	es	41012	b65741a257bc372a0880aec6f1b9f485aac3116644d1cf5406befe55b7553838	199	19	3	0	0	description	corrected=1			monster:1232,monster:1904	screened
+2345	en	41012	f121ac4612930119943f1c392f4c981b95d6f63b367730c96279ac15d6c1c488	199	76	25	0	0	description	corrected=1		npc:20429,quest:ranger-practical	monster:1232,monster:1904	reviewed
+2345	es	41012	e3c1ef0d453e6269bbf67251d7104302474a4e05e66d2d0425c87e78a76ba5b3	199	81	23	0	0	description	corrected=1		npc:20429,quest:ranger-practical	monster:1232,monster:1904	reviewed
 2346	en	41014	93cdef3bac416ca827f2638c92ea262c38741c64a88a33f521eaa8a52ce5bf85	156	37	10	0	0	description					reviewed
 2346	es	41014	e05d6721c2897c5fce19cc0ae81a28668cfa3b82b33641481e42bd0fbc17da90	156	38	9	0	0	description		corrected=1			reviewed
 2347	en	41013	4ca5b364e1f9a6131c04180b4b5690509ba2c079fb20dfeae7fc5e019fbc84a2	75	17	5	0	0	description					reviewed
@@ -2234,8 +2234,8 @@ id	locale	source_revision	edition_sha256	source_fields	changed_text	changed_tail
 2348	es	42954	9bd5f1e5d0f8687ca4c1d8def7112a378e811b37da81011b5c90407ec137f08b	97	23	12	0	0	description					reviewed
 2349	en	41359	d02f1fbdcb2e4bd4e4cb948dd066f576827b2f92be8532250bc702a4045f4c16	110	43	11	0	0	description				monster:1224	reviewed
 2349	es	41359	02600208b34c8efdfd04cef74c726e1fbc2fd20d7e013857d1c1b1933996adde	110	44	11	0	0	description				monster:1224	reviewed
-2350	en	49174	80d2f7c3e0095b9592c6f059e30af6382a77872a7d4909951e98706924d7796e	222	13	1	0	0	description	corrected=1			monster:2030,monster:2031	screened
-2350	es	49174	84fea29a4e8b33bfab6a517e2ca8d9e8eab2dd50ebdaed08958028e873e0212f	222	16	1	0	0	description		corrected=1		monster:2030,monster:2031	screened
+2350	en	49174	bd117b856113be2cee9f881d85358f57ba0cd3d0f70b932fc83c52692747ebaf	222	98	17	0	0	description	corrected=1		mechanic:assessment,npc:20408	monster:2030,monster:2031	reviewed
+2350	es	49174	19708ff6c868938fcdb4cbde2f24714c3d5b0233ccd50d1ffb0c501beae7c751	222	108	17	0	0	description		corrected=1	mechanic:assessment,npc:20408	monster:2030,monster:2031	reviewed
 2351	en	44630	d06816715f436f78aaaba592410817de789efb7c972d2a4b8cddbc7e708d72dc	230	83	15	0	0	description			npc:20546,npc:20561	npc:20561	reviewed
 2351	es	44630	6f784f2afce605ef81c307be72438165503b99adffb2966686d17c66d76436b0	230	82	12	0	0	description			npc:20546,npc:20561	npc:20561	reviewed
 2352	en	50765	a61c5481f21a2adea42f57108664871e97964368a65830e3ca0a7e598ad18361	147	61	18	0	0	description		corrected=1	item:12797,monster:2036,npc:20392	item:12797	reviewed
@@ -2442,8 +2442,8 @@ id	locale	source_revision	edition_sha256	source_fields	changed_text	changed_tail
 6752	es	40378	799bd49ce5f7b9ab8bc52ac22adfc8f8d750a436ef4d35b7d14b7bdf021c3284	147	46	9	0	0	description		corrected=1	clan:names,reward:threshold	guide:6752,guide:96,reward:threshold	reviewed
 6764	en	37521	a3a22b374b7bdb5e2a55bfb92ed5edf7321a9c4d88c07009b772bf53cae6e1b6	19	5	1	0	0	description				skill:195	reviewed
 6764	es	37521	fb3cd055213311d08a9d1326904dfbe4d48ba9ec7d02d1915c7ed60cc97850ba	19	5	0	0	0	description				skill:195	reviewed
-6772	en	47066	de87f72393b3cb2f1cf2b869a682d8dcaf2519ec0ee5704abd7dd57aa9c3a03c	167	7	0	0	0					guide:6752,guide:96	screened
-6772	es	47066	be6dbe431b85abfcc20828da3b33be66d2ce640bf3372aae25f2a175c7da6866	167	9	0	0	0			corrected=1		guide:6752,guide:96	screened
+6772	en	47066	83a9c4f617f2eae66d64edba38fcb5bbfb1460928455533562d38e9842126a87	167	63	41	0	0	description			interface:6772	guide:6752,guide:96	reviewed
+6772	es	47066	d5dd4aa723f4f8c60b7e0791be9b6d8428024a77a930632803c1dd65c37406ae	167	63	36	0	0	description		corrected=1	interface:6772	guide:6752,guide:96	reviewed
 6784	en	45534	fa3f39ea0fc70eeeff88fd9c5ba24a8561dcf7c93ad88907a9248bb03fd59941	117	38	20	0	0	title,description			skill:unspecified	skill:unspecified	reviewed
 6784	es	45534	b44e10272dd0a0ae9f177b15ecfec43e026e2944606c1d3a52c156c50b0fd31b	117	33	16	0	0	title,description			skill:unspecified	skill:unspecified	reviewed
 6791	en	42344	0827d5ebd7a49d84ea1baf6754758bd4065ae4469c3be8729ba4196472813d50	49	4	2	0	0	description				instance:covil_vermes	reviewed
@@ -2506,20 +2506,20 @@ id	locale	source_revision	edition_sha256	source_fields	changed_text	changed_tail
 6997	es	33911	517f97f1ff045ef8c40e078986340459118609209a49710215e641e91b69c88d	53	15	4	0	0	description		already-corrected=3			reviewed
 7075	en	47345	4d7e496559c0f476d5f19c9132bc51b2bbf9890bce21ea0da14e0bd3b7fcf4a7	396	66	0	0	0	description					screened
 7075	es	47345	170520ede198e536e2276a906bce101e863d266487f4185426e0d38498c751b6	396	75	0	0	0	description					screened
-7076	en	47341	9e1d386fc9c7778069bce1f77b67ae7f99ea629f6ff6eac27c3c6a3fc7a93981	343	40	2	0	0	description					screened
-7076	es	47341	c230fda4ead4c22aecf93794e4829cb6544ddf3fca25c1ec2110e728d94fce26	343	42	2	0	0	description		corrected=4			screened
+7076	en	47341	d33b112f95d52c2d81a162b5ba2380c55a0bb6d07b401ec57bd37de6677b1dc1	343	89	16	0	0	description			item:6032,npc:13925		reviewed
+7076	es	47341	84c72dbc6a744e7c091267e7d67241a2d7251e76f5a2b287af7f4b5877863d89	343	88	16	0	0	description		corrected=4	item:6032,npc:13925		reviewed
 7224	en	45518	e178f270f21d36d378e05795f4f2510e6b784497ebe58835a49fc98117f6e46c	1525	118	0	0	0	title				instance:altar_selo,instance:caverna_buwaya,instance:caverna_mors,instance:covil_vermes,instance:glastheim_infernal,instance:hospital_abandonado,instance:ilha_bios,instance:lago_bakonawa,instance:maldicao_glastheim,instance:ogh_sombria,instance:sarah_fenrir,instance:templo_demonio_rei,monster:2319,monster:2476,monster:2529,monster:2533,monster:2534,monster:2535,monster:2996,monster:3097,monster:3150,monster:3190	screened
 7224	es	45518	d3e58023972e0e87939a606b2647bbbe2f32724139a644b936dfcb6fe4d9223f	1525	112	0	0	0	title		corrected=1		instance:altar_selo,instance:caverna_buwaya,instance:caverna_mors,instance:covil_vermes,instance:glastheim_infernal,instance:hospital_abandonado,instance:ilha_bios,instance:lago_bakonawa,instance:maldicao_glastheim,instance:ogh_sombria,instance:sarah_fenrir,instance:templo_demonio_rei,monster:2319,monster:2476,monster:2529,monster:2533,monster:2534,monster:2535,monster:2996,monster:3097,monster:3150,monster:3190	screened
 7226	en	47500	3dbd96143116da87127fdc44549ad67b36a5996592dbb90fdbf54b7ec4852898	335	39	5	0	0	title,description				monster:3473,monster:3474,monster:3475,monster:3476,monster:3477,monster:3478,monster:3479,monster:3480,monster:3481,monster:3482,monster:3483	screened
 7226	es	47500	f501a3ee4747987cf5a2b070286e86002c72e569cd4250203d736b9bb1ca31a3	335	40	5	0	0	title,description		corrected=2		monster:3473,monster:3474,monster:3475,monster:3476,monster:3477,monster:3478,monster:3479,monster:3480,monster:3481,monster:3482,monster:3483	screened
 7227	en	49047	c7da8a0c5c0d473b0353fd77684d73ae00f4a14e239e6c60a9440e3478bda137	65	31	4	0	0	title,description			dialogue:ymir,map:1@mir,npc:23617	monster:3445,monster:3446,monster:3447,monster:3448,monster:3450	reviewed
 7227	es	49047	7543b724392079b2c494106aebee38a247211824bd6a5f7827fc3ad850bd0581	65	29	3	0	0	description			dialogue:ymir,map:1@mir,npc:23617	monster:3445,monster:3446,monster:3447,monster:3448,monster:3450	reviewed
-7229	en	41496	971c9a353aba6e18cbc1c33203cbf6d13b029a12caf66318b03bfe4d31d2a530	174	12	0	0	0	description				monster:3454	screened
-7229	es	41496	dc62c120e40c2226f1f8773d1c650a09ad775881687db98d3e75c2c3b8ba6669	174	8	0	0	0	description				monster:3454	screened
+7229	en	41496	0dd0f7ef2d1a522ca8dbcf1024b9292be062686e8a075d2734ef7081ddeb1f59	174	77	11	0	0	description			achievement:royalty,npc:23571	achievement:royalty,monster:3454	reviewed
+7229	es	41496	1c80b79e4ba5fbb60478edf55ad94f3694b7d44fac4f6d71afb9fcef6361f1e2	174	65	9	0	0	description			achievement:royalty,npc:23571	achievement:royalty,monster:3454	reviewed
 7230	en	28609	002f613b2ba84016293a1b8cbe6773fa7dc644821c5ff2ac2133095a81b2bf71	87	46	7	0	0	description			lore:star,npc:coronation,ui:time-machine		reviewed
 7230	es	28609	84e158b04011662394e7549ba54e9561444e8f46613eb84e4c0fa1d672355897	87	38	7	0	0	description		corrected=1	lore:star,npc:coronation,ui:time-machine		reviewed
-7231	en	41067	95c632eca90f5286191d423db1d1421ecd6a10b91cf267eba99afa985d544d02	291	41	0	0	0	description					screened
-7231	es	41067	44bc7e34df7e06ef46760b73e50f5b95b580ead4ce6ea10d57db6f4edfccba09	291	40	0	0	0	description		corrected=2			screened
+7231	en	41067	18a161b38041aac9eb4d9b8c88f04f205828036493900ad7f14fda9f2e6e92d7	291	100	7	0	0	description			achievement:Assaltante de Geladeira,npc:23634	achievement:Assaltante de Geladeira	reviewed
+7231	es	41067	95587e4bae12d4949246ad7b75998613180c9b86abf60b2653684f5cb167f072	291	93	7	0	0	description		corrected=2	achievement:Assaltante de Geladeira,npc:23634	achievement:Assaltante de Geladeira	reviewed
 7232	en	37393	9b4c7626dac9534ef4fce70674775fed9065957304822f0fadcf4a5f49637c7b	85	41	7	0	0	description			dialogue:sauce,item:6935,monster:3455,npc:23682–23690,23700–23706		reviewed
 7232	es	37393	3d3e3a1353d429adf98bcc82a0abc6583b72c240961d1f27442495dab776ef9f	85	40	8	0	0	description			dialogue:sauce,item:6935,monster:3455,npc:23682–23690,23700–23706		reviewed
 7233	en	41637	e51596bab02ff6499f035630f6e8d08efbbd5ce825eb11d7198ac992b6652383	74	27	3	0	0	title,description			npc:23358,quest:5415		reviewed
@@ -2538,8 +2538,8 @@ id	locale	source_revision	edition_sha256	source_fields	changed_text	changed_tail
 7304	es	47337	58a73d4daae2bf826d36fa3c6c3d8b9e7d4cdfd407ae901a597b8cdca49fbc19	89	38	7	0	0	description			item:6935,npc:23683,npc:23700,npc:23701		reviewed
 7422	en	45439	544808d09055b83299b29bbff3f73d12c4280dff71d5747866f0d9c41ff8d19f	524	36	1	0	0		equivalent=1				screened
 7422	es	45439	43048af099d2317fbd18bf44c4b1225ae67d5f2469a3c78d5e7c22738b9d31b1	524	35	1	0	0			corrected=1		npc:14210	screened
-7470	en	42627	d81c8a986b8e39f717b0b97037a9cd9a9a081bf60b75e9172c8e76f26ec1b0a6	271	24	1	0	0	description					screened
-7470	es	42627	9082c9567f0ae7217bc80fc107ffb34be70529f39587ba0f165bf1ffada5144a	271	16	1	0	0	description		corrected=1			screened
+7470	en	42627	43f58afd0c69ec3eb968293134c855a15a7e3d3e77ebaf2eae58e3e51c72d252	271	93	16	0	0	description			item:25142,npc:lasagna:170:182,npc:lasagna:173:182	npc:lasagna:170:182,npc:lasagna:173:182	reviewed
+7470	es	42627	77b8d614b0408d47bfe1038a3304c7b66c7212781a04817ff23d979773e4236a	271	85	16	0	0	description		corrected=1	item:25142,npc:lasagna:170:182,npc:lasagna:173:182	npc:lasagna:170:182,npc:lasagna:173:182	reviewed
 7519	en	50450	dc445bcc3bd0883112aa22e4abc4eb0e52f85470d264bbaa44bc086979e070cb	32	11	1	0	0	description					reviewed
 7519	es	50450	2fca927ee66d8622af0adee8e2635dfbc87a25bbcbae1bf1325cd5b24dd16168	32	12	1	0	0						reviewed
 7520	en	50451	e92a215ac49307e5b66b50aeaaa6801bd7844660f464bf6d85a189cf06e32f62	35	8	1	0	0	description			skill:5019		reviewed
@@ -2606,8 +2606,8 @@ id	locale	source_revision	edition_sha256	source_fields	changed_text	changed_tail
 7552	es	51448	30053d87008ad2b60a1b9d8780b2cd8bd46e719e73c024dc6a5eec66b98f9b88	104	14	3	0	0	description			skill:5046		reviewed
 7553	en	50465	2bbf857dfcda306962c7da819065a8071fd3aa0bc1526e11e48190b4170edc32	30	4	2	0	0	description					reviewed
 7553	es	50465	092e429bce13744120fd0eff30a28e8e9979f77787547ed2ae33a930abbf357a	30	4	2	0	0	description					reviewed
-7631	en	48902	5f14073d34645a7bde001e0a6544a0003e5c0a7f9ed591b71c8a0c268284e188	204	24	1	1	0	description					screened
-7631	es	48902	3b95c66dc544f4e3d361062effe4b951d8b987677fa6f722aef8d29de64e2871	204	16	1	1	0	description					screened
+7631	en	48902	1f3ae170862601e3c8803289f39a79b94849b673f763869caf992008a1b371b3	204	61	11	1	0	description			skill:5025		reviewed
+7631	es	48902	d7cce175fc44f1f11111a83d4513ae76db60fc8a7c546146a973596d90dd64c8	204	52	11	1	0	description			skill:5025		reviewed
 7640	en	39852	78f4cfbd6a44405a9b75b81db9fe1c279c0fdd47309d597ff501882420eace8c	490	31	3	0	0	title,description					screened
 7640	es	39852	b74d6dba5c2a7737eef867d8ba497c9e2ea1262b8bb931d5072c416c6417854d	490	30	3	0	0	title,description					screened
 7641	en	28080	c1e2ad2f320decd23b8a10916700a0c47717702fe41d36613218c542aedbd318	178	64	11	0	0	title,description			monster:3502,npc:24695		reviewed
@@ -2832,8 +2832,8 @@ id	locale	source_revision	edition_sha256	source_fields	changed_text	changed_tail
 9012	es	41315	a6ac5b2ce1d808fc024a3bfe5807134cf65df5b5fe530e7cc95026b369a3f2a3	211	51	10	0	0	description		corrected=1	monster:20260,quest:11570		reviewed
 9013	en	41643	f766f04bc026ddb76fe4cef6883477a5c1f359c555a9e22a17a54b46426b3ddf	220	64	12	0	0	description			npc:21683,npc:beach_dun2:244:251,quest:5847	npc:beach_dun2:244:251	reviewed
 9013	es	41643	89edfe31826b5d2f7c44d85ad6d2d90a3959b7ebaaa85d2bce72924821341ef1	220	49	12	0	0	description		equivalent=1	npc:21683,npc:beach_dun2:244:251,quest:5847	npc:beach_dun2:244:251	reviewed
-9014	en	50028	4c2d837deadd3f5ebe5410f4a40379c60ac5d182464ff65d95bd2c9baa44ed21	251	26	2	0	0	description				monster:20520,monster:20521,monster:20522,monster:20523,monster:20524,skill:685	screened
-9014	es	50028	716bbdc8d5b23b6cf7e6c187ff3c8d02a0ebadd6dc5a86dcc230bdfa07079842	251	19	2	0	0	description		corrected=2		monster:20520,monster:20521,monster:20522,monster:20523,monster:20524,skill:685	screened
+9014	en	50028	acf3c4f9bf3996ed6d3dd50a795e5a4bc04f43dbcb84286aca0f37ba65c5ba2c	251	62	21	0	0	description			monster:20520	monster:20520,monster:20521,monster:20522,monster:20523,monster:20524,skill:685	reviewed
+9014	es	50028	ba628cb0a6794fc4db739a1de6d2d582980ed60837fb0496011c8a73ad3d189c	251	50	21	0	0	description		corrected=2	monster:20520	monster:20520,monster:20521,monster:20522,monster:20523,monster:20524,skill:685	reviewed
 9016	en	49867	17752a081834f78f2bd162461404e2a0a546fd3466719d47a7e883557de6c8b2	137	52	21	0	0	title,description			npc:festival,reward:odds	reward:odds	reviewed
 9016	es	49867	666d58fb1fbd6101f3d4bb9e1bedabf9b3c040ae027f13730338561d27518a41	137	45	20	0	0	title,description		corrected=1	npc:festival,reward:odds	reward:odds	reviewed
 9028	en	49890	1a71c0206ac0b91d6d55ba868308b338fd470de430f84a817b69bf6c399af22b	55	13	11	0	0	description			skill:8016		reviewed
@@ -2866,8 +2866,8 @@ id	locale	source_revision	edition_sha256	source_fields	changed_text	changed_tail
 9116	es	46882	484e238eae4c025ea5e2dfc453758e97a82cfb0afad7e9af7041c054594844c1	64	13	1	0	0	description					reviewed
 9133	en	40473	8b5cc522d7e7742e396ceb6df6de18db2a7e68acf7508414ad432d5de1905cbf	811	197	0	1	0	title,description		corrected=1			screened
 9133	es	40473	0844afac1542ad51292ee016a86adab6962128a3e1d3eca4170214621f55337b	811	47	0	1	0	title,description		corrected=1			screened
-9134	en	42617	d7430beff86843f5303d44762e1deb5bbbad25ba3e108b0c53c5f6aac3034bc4	278	21	0	0	0	title					screened
-9134	es	42617	b23b311cf84459bccab122488491fca9c0cdd468643344f89694bda1c1140b87	278	15	0	0	0						screened
+9134	en	42617	ef2ada3ec9749c5f9638249fa0614bc028545fcac5a88efd22b5517a0801e8f2	278	89	12	0	0	title,description			item:15176,npc:26649		reviewed
+9134	es	42617	d4991c863f6f462d2941256615154a7ab17aa1f92eb7cd66b4515e3c7a8cd0b5	278	71	11	0	0	description			item:15176,npc:26649		reviewed
 9135	en	49010	0bf24fcf11fb0da6fadc3451b5ef26021693a464c667aa1b0875fda4b51886f7	378	15	6	0	0		corrected=1				screened
 9135	es	49010	a0fec60dcc57335c90644c2d47dcb29310870a9a2bc43341ef3e50d4de1c25f4	378	11	6	0	0						screened
 9136	en	31644	e526dd9ae15ec7c093a7c8e15e6987eae729fda2bc9f5c62b47481524de83574	86	32	6	0	0	description			item:909,12580,15033,npc:21564–21570		reviewed

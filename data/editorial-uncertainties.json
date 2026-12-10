@@ -446,6 +446,19 @@
     }
   },
   {
+    "page": 150,
+    "revision": 51158,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:20152": "Mr. Claus and Sr. Claus follow Navi_Npc 20152. Lutie merchants match 19209, 19165, 19159, 19160, 19332, 18956, 18875 and 24885–24887.",
+      "map:xmas_dun01": "Floor names match the LATAM map labels xmas_dun01 and xmas_dun02. Both floor numbers are retained."
+    },
+    "provisionalTerms": []
+  },
+  {
     "page": 153,
     "revision": 42587,
     "locales": [
@@ -1598,6 +1611,21 @@
     ]
   },
   {
+    "page": 2154,
+    "revision": 49083,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "item:25736": "Hairstyle Coupon II covers styles 30–31. Distinguish 7622 from 6707 despite the identical EN label. Restore Doram dye exclusions, mount previews and client class names.",
+      "npc:salons": "Navi_Npc 18665 and BKnDAQ confirm Jovovich. The stylist markers do not give personal names at all six locations. Retain Verônica, Max, Longka and Asobis from the source. FCjX confirms Prince Shammi."
+    },
+    "provisionalTerms": [
+      "npc:salons"
+    ]
+  },
+  {
     "page": 2155,
     "revision": 44634,
     "locales": [
@@ -2330,6 +2358,32 @@
     }
   },
   {
+    "page": 2345,
+    "revision": 41012,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:20429": "Survival Instructor ResQ and Practice Examiner Teardrop follow Navi_Npc 20429 and 20431. Kowsyun, Rust, Fritz and the Ranger Master follow CW3cAg, GW3cAg, RG3cAg and Zm3cAg.",
+      "quest:ranger-practical": "The LATAM client PG3cAg specifies Alt plus left-click for movement and double-click to attack, contrary to PT. PW3cAg confirms 10 of 20 Egg Bombs. bm3cAg requires dismissing the falcon and spending remaining skill points. Pudding and Marin match 72zcAg and 7GzcAg."
+    },
+    "provisionalTerms": []
+  },
+  {
+    "page": 2350,
+    "revision": 49174,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:20408": "GRF jl/ZAg and Navi_Npc confirm Mayssel. Match the five witness dialogues, Estillda’s two scenes and the Girl’s questions to localized menu strings, including K2DZAg Troban/Trovan, fGDZAg, gmDZAg, imDZAg and 1GDZAg. AWHZAg and DWHZAg confirm Kirke Sarha and Oresa Labar.",
+      "mechanic:assessment": "Keep the optional 5,000 Zeny, 3 or 5 witnesses, offline wait, 10-minute retry, three-hour rendezvous, 10-minute solo mansion limit and grades S through C. Only grades above C receive a Jewelry Box."
+    },
+    "provisionalTerms": []
+  },
+  {
     "page": 2351,
     "revision": 44630,
     "locales": [
@@ -2712,6 +2766,18 @@
     ]
   },
   {
+    "page": 6772,
+    "revision": 47066,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "interface:6772": "Checked controls, hotkeys, chat recipients and ten-tab limit. Distinguish public and private messages, guild and royal clan."
+    },
+    "provisionalTerms": []
+  },
+  {
     "page": 6784,
     "revision": 45534,
     "locales": [
@@ -2942,6 +3008,19 @@
     ]
   },
   {
+    "page": 7076,
+    "revision": 47341,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:13925": "Pinedel and egg markers 13927–13938. Keep seven-minute egg and two-minute nest timers, the ring-only exception, five of seven soldiers and the one-minute respawn. BJ8k and J58k identify the mining dialogue for 2179–2182. Keep 5/5/10 minerals and the instruction to stop the dialogue.",
+      "item:6032": "The short horn label also means Horn of Hillslion. Navi_Npc 13737, 13738 and 13923 distinguish Bazett, the Worker and the Manuk Engineer."
+    },
+    "provisionalTerms": []
+  },
+  {
     "page": 7227,
     "revision": 49047,
     "locales": [
@@ -2953,6 +3032,21 @@
       "npc:23617": "Navi_Npc locates Friedrich S. Heine at prt_cas_q (21, 83). NPCs 23574 and 23577 identify Servant Bell and Court Mage Nillem in the indicated room.",
       "dialogue:ymir": "The instance dialogue eed44e8add6aa909b069b9311054ae8e67ca82ad4c11ce9198c4601c05da574e rows lQWbBw, lgWbBw, lwWbBw and mQWbBw identify the skeleton wave and Renovated Amdarais. The general monster name table uses Enhanced variants for these same targets."
     }
+  },
+  {
+    "page": 7229,
+    "revision": 41496,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:23571": "Servant Bell, Nyhill, Po Richard, Lindt, the Guardian Knight and Terketh follow Navi_Npc 23571, 23622, 23512, 23599, 23551 and 23553. Preserve the seven family visits, optional branches, split 10+20 tokens and 300k+400k EXP and episode links.",
+      "achievement:royalty": "Use the meaning of Parte da Realeza in the seven-family context. No matching client achievement label was confirmed."
+    },
+    "provisionalTerms": [
+      "achievement:royalty"
+    ]
   },
   {
     "page": 7230,
@@ -2967,6 +3061,21 @@
       "lore:star": "Client dialogue xS+HBw calls the jewel Star of Blessing / Estrella de bendición / Estrela Abençoada. Gravity’s episode 16.2 notice uses Blessing Star / Estrella de la Bendición."
     },
     "provisionalTerms": []
+  },
+  {
+    "page": 7231,
+    "revision": 41067,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:23634": "Restored Bigfoot, 1–2 a.m., quantities and recipients. Checked quest titles 14510–14515, walk triggers, Wigner delivery and historical Dragon caveat. Achievement name translated provisionally from Assaltante de Geladeira.",
+      "achievement:Assaltante de Geladeira": "Translation of the bROWiki achievement Assaltante de Geladeira pending LATAM confirmation."
+    },
+    "provisionalTerms": [
+      "achievement:Assaltante de Geladeira"
+    ]
   },
   {
     "page": 7232,
@@ -3060,6 +3169,23 @@
       "npc:23701": "The Grilled Griffon is at prt_cas (358, 124) in Navi_Npc.",
       "item:6935": "The quest item is High-Class Dish / Plato Lujoso. The monster that drops it is Plate / Plato Lujoso (GLASS_PLATE, 3455). The ingredient Manteira in the source matches Manteiga / Giantaurus Butter / Mantequilla in the client event dialogue XtGOBw."
     }
+  },
+  {
+    "page": 7470,
+    "revision": 42627,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "item:25142": "Verified Doram token prices, refinement and card loss, Chara family navigation 24774–24777, three Dragon’s Lair maps, ship dialogue S8gCCA, Pub-Oven TUgBCA and Kaluna milk 7EUBCA. Mount NPC names at source coordinates pending navigation match.",
+      "npc:lasagna:170:182": "Mount NPC at lasagna 170 182. Source name retained until matched in LATAM navigation.",
+      "npc:lasagna:173:182": "Mount NPC at lasagna 173 182. Source name retained until matched in LATAM navigation."
+    },
+    "provisionalTerms": [
+      "npc:lasagna:170:182",
+      "npc:lasagna:173:182"
+    ]
   },
   {
     "page": 7520,
@@ -3225,6 +3351,18 @@
     "notes": {
       "skill:5046": "SU_SVG_SPIRIT: fixed cast times at levels 1–5 are 2.5/2/1.5/1/0 s. Variable cast is 1 s at levels 1–4 and 0 s at level 5 in the client. The historical sidebar gives a single variable time and incorrect fixed times."
     }
+  },
+  {
+    "page": 7631,
+    "revision": 48902,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:5025": "Client skills 5025, 5031 and 5037 identify Land, Life and Sea. Client spellings Power Of Lock and Sprit Of Savage are retained for 5045 and 5046."
+    },
+    "provisionalTerms": []
   },
   {
     "page": 7641,
@@ -3980,6 +4118,18 @@
     ]
   },
   {
+    "page": 9014,
+    "revision": 50028,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "monster:20520": "Client U48B, UY8B and wntUBg for Chaotic Baphomet, Chaotic Andrea and normal Twisted Rift. Checked 5.5% to 17%, 10-second checks, hour timers, quest titles 12470–12481 and all remains. ES journal Anes differs from NPC Agnes."
+    },
+    "provisionalTerms": []
+  },
+  {
     "page": 9016,
     "revision": 49867,
     "locales": [
@@ -4072,6 +4222,19 @@
     "notes": {
       "skill:5073": "AB_CONVENIO requires Oratio level 5 and Ancilla level 1 in all three regional tooltips. bROWiki revision 48544 gives Oratio level 1."
     }
+  },
+  {
+    "page": 9134,
+    "revision": 42617,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:26649": "Navi_Npc 26649 and eXkzDA place Gentle Lady at har_in01 24 69, separate from Harold at 34 81. Other merchants follow 26573, 26826, 26824, 26647, 26648 and 26674.",
+      "item:15176": "Client items 15176 and 28441 supply Vigilante Suit and Vigilante Badge. Item 25250 has different spacing from map harboro1."
+    },
+    "provisionalTerms": []
   },
   {
     "page": 9136,

@@ -1,6 +1,6 @@
 # Relevo de la revisión trilingüe de Ragnarok Online LATAM
 
-Los lotes 119 a 131 parten de `a71dd742`. La actualización del 10 de diciembre incorpora 4 artículos, 106 revisiones y 6 redirecciones. El lote 132 quedó en pausa antes de la actualización.
+Los lotes 119 a 131 parten de `a71dd742`. La actualización del 10 de diciembre incorpora 4 artículos, 106 revisiones y 6 redirecciones. El PR [#7](https://github.com/cococov/browiki-translate/pull/7) se desplegó desde `64b65b4d` con 3.578 firmas. Se retomó la revisión en la rama local `fix/revision-trilingue-132`. Los lotes posteriores al despliegue permanecen sin publicar.
 
 ## Estado comprobado
 
@@ -8,9 +8,9 @@ Los lotes 119 a 131 parten de `a71dd742`. La actualización del 10 de diciembre 
 |---|---:|
 | Revisiones portuguesas cotejadas | 1.916 |
 | Ediciones ES/EN cotejadas con el original | 3.832 |
-| Lectura completa y firma válida para el contenido guardado | 3.578 |
-| Lectura pendiente | 254 |
-| Artículos pendientes | 127, en ambos idiomas |
+| Lectura completa y firma válida para el contenido guardado | 3.602 |
+| Lectura pendiente | 230 |
+| Artículos pendientes | 115, en ambos idiomas |
 
 El commit de relevo original, `deb215d7`, tenía 2.816 firmas. El registro durable de cobertura está en `data/editorial-review.tsv` y los hashes de cada lectura en `data/editorial-signoffs.json`. La cola vigente está en `.cache/editorial-audit/relevo/pendientes.tsv`, con ID, títulos, revisión e idioma. `.cache/editorial-audit/relevo/inventario.py` genera una vista ordenada por número de palabras en portugués.
 
@@ -24,11 +24,11 @@ La regeneración conserva la base original del registro y toma de `data/source-b
 audit=.cache/editorial-audit
 py=.cache/review-env/bin/python
 node scripts/article-paths.mjs update "$audit/relevo/rutas-publicadas.json"
-node scripts/article-paths.mjs snapshot "$audit/routes132.json"
+node scripts/article-paths.mjs snapshot "$audit/routes133.json"
 pnpm build
-"$py" -B scripts/section-aliases.py update .next/server/app "$audit/routes132.json" "$audit/previous-sections.json"
+"$py" -B scripts/section-aliases.py update .next/server/app "$audit/routes133.json" "$audit/previous-sections.json"
 pnpm build
-"$py" -B scripts/section-aliases.py check .next/server/app "$audit/routes132.json" "$audit/previous-sections.json"
+"$py" -B scripts/section-aliases.py check .next/server/app "$audit/routes133.json" "$audit/previous-sections.json"
 node scripts/article-paths.mjs check "$audit/relevo/rutas-publicadas.json"
 "$py" -B scripts/check-rendered-mechanics.py .cache/browiki-source
 "$py" -B "$audit/relevo/check-navi.py"
@@ -72,7 +72,8 @@ pnpm lint
 - El lote 126 cubre las filas 13 a 24. Se recuperaron los versos de la familia real, el destino de Claude y las dos variantes del Báculo del Sobreviviente. La tabla de monstruos del cliente confirmó los nombres de 2473, 3758, 3764, 3804 y 20260. Los destinos de 2209 y 9983 están preparados y su lectura queda para el lote 127.
 - Los lotes 127 a 129 incluyen los versos del Bardo, la prueba de Perseguidor de Sombras, los Susurros de las valquirias, los destinos de Verus y las criaturas de cada dificultad de la Mansión de la Desilusión. Las contraseñas se cotejaron con los textos locales, sin comprobarlas en servidor.
 - Los lotes 130 y 131 recuperan el coste de 1.000 fragmentos de Edda Arunafeltz, los tres juramentos de Touha, los materiales de OSC1127 y las variantes de las instancias de Thanatos y Charleston.
-- El siguiente lote comienza en la fila 85. La lista ordenada de esta captura es `.cache/editorial-audit/inv125`. No hay que publicar mientras queden lecturas pendientes.
+- El lote 132 cubre 12 artículos en ambos idiomas, entre ellos Lasagna, Lutie, Rockridge, las Familias Reales y el Banquete Real. Se corrigieron las ubicaciones del cliente y se conservaron los destinos de los enlaces anteriores.
+- El siguiente lote comienza en la fila 97. La lista ordenada de esta captura es `.cache/editorial-audit/inv125`. Omite las filas 132, 162, 164, 175, 183 y 200, ya firmadas en el PR #7. Comprueba el estado por ID en el registro antes de importar otro lote. No publiques otra vez mientras queden lecturas pendientes.
 - Sigue usando los nombres de navegación para localizar al personaje y los del diario al citar el texto del juego. Si difieren el cliente, la revisión portuguesa o los idiomas, registra el conflicto en `data/editorial-uncertainties.json`. Las correcciones persistentes se aplican durante la regeneración.
 
 ## Rutina para un modelo de menor coste
