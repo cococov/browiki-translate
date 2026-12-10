@@ -1,6 +1,7 @@
 import type { Element, Root, RootContent, Text } from "hast";
 import knownIcons from "../../data/article-item-icons.json" with { type: "json" };
 import verifiedIcons from "../../data/verified-item-icons.json" with { type: "json" };
+import { isItemIconSource } from "./article-images.ts";
 import type { Presentation } from "./article-presentation.ts";
 
 const icons = new Set([...knownIcons, ...verifiedIcons]);
@@ -47,6 +48,27 @@ function imageSource(node: Element) {
 
 function iconId(src?: string) {
   return src?.startsWith(iconOrigin) ? src.slice(iconOrigin.length, -4) : undefined;
+}
+
+export function markItemPreviews() {
+  return (tree: Root) => {
+    function visit(parent: Root | Element, insideLink = false) {
+      for (const node of elements(parent)) {
+        if (node.tagName === "a") {
+          const id = linkedItemId(node.properties.href);
+          if (id && !isExampleItemLink(id, content(node))) node.properties.dataItemId = id;
+          visit(node, true);
+        } else {
+          const source = imageSource(node);
+          if (!insideLink && source && isItemIconSource(source)) {
+            node.properties.dataItemId = iconId(source);
+          }
+          visit(node, insideLink);
+        }
+      }
+    }
+    visit(tree);
+  };
 }
 
 export function decorateArticle(tree: Root, presentation?: Presentation) {

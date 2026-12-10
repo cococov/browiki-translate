@@ -8,6 +8,9 @@ import { entryPath, getEntry, sourceSite } from "@/lib/catalog";
 import { copy, type ReadingLocale } from "@/lib/locales";
 import { layoutWikiContent } from "@/lib/wiki-content";
 import type { Presentation } from "@/lib/article-presentation";
+import { markItemPreviews } from "@/lib/article-inline";
+import { ItemPreviews } from "./item-preview";
+import { previewCopy } from "@/lib/item-preview-copy";
 import { ArticleAnchors, CopyNavi } from "./article-interactions";
 import { HeadingLink } from "./wiki-heading";
 
@@ -35,9 +38,10 @@ export function ArticleBody({ content, locale, infoboxes = [], presentation, tit
 }) {
   const { contents: index, top: start, details, overview, mount } = copy[locale];
 
-  return <><ArticleAnchors /><Markdown remarkPlugins={[remarkGfm]} rehypePlugins={[
+  return <><ArticleAnchors /><ItemPreviews key={titleId} locale={locale}><Markdown remarkPlugins={[remarkGfm]} rehypePlugins={[
     ...(html ? [rehypeRaw, sanitizeArticle] : []),
     [layoutWikiContent, { locale, infoboxes, index, start, details, overview, mount, presentation, alphabetical, titleId, previousHeadings }],
+    markItemPreviews,
   ]} skipHtml={!html}
     urlTransform={(url, key) => {
       if (key === "src") return articleImageSource(url);
@@ -73,9 +77,23 @@ export function ArticleBody({ content, locale, infoboxes = [], presentation, tit
         return <CopyNavi map={map} x={x} y={y} label={text.copyNavigation}
           copied={text.navigationCopied} failed={text.navigationCopyFailed} />;
       },
-      img: ({ src, alt, width, height }) => src ? <img src={src} alt={alt ?? ""} width={width} height={height}
-        className={typeof src === "string" && isItemIconSource(src) ? "wiki-item-icon" : undefined} loading="lazy" decoding="async" /> : alt,
+      a: ({ node, children, ...props }) => {
+        const id = node?.properties.dataItemId;
+        if (typeof id !== "string") return <a {...props}>{children}</a>;
+        return <><a {...props} data-item-id={id}>{children}</a>
+          <button type="button" className="wiki-item-touch" data-item-id={id}
+            aria-label={previewCopy[locale].open}>ⓘ</button></>;
+      },
+      img: ({ node, src, alt, width, height }) => {
+        if (!src) return alt;
+        const icon = typeof src === "string" && isItemIconSource(src);
+        const image = <img src={src} alt={alt ?? ""} width={width} height={height}
+          className={icon ? "wiki-item-icon" : undefined} loading="lazy" decoding="async" />;
+        const id = node?.properties.dataItemId;
+        return typeof id === "string" ? <button type="button" className="wiki-item-icon-button" data-item-id={id}
+          aria-label={alt ? `${previewCopy[locale].open} · ${alt}` : `${previewCopy[locale].open} · ${id}`}>{image}</button> : image;
+      },
     }}>
     {content}
-  </Markdown></>;
+  </Markdown></ItemPreviews></>;
 }
