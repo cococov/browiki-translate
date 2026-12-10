@@ -53,7 +53,7 @@ description = ["Find the arenas where players can fight each other and check the
 revision = 49850
 source = "Batalhas Campais"
 title = ["Battlegrounds", "Campos de batalla"]
-description = ["Two armies compete for control of Maroll. The objectives and team sizes depend on the battleground.", "Dos ejércitos se disputan el control de Maroll. Los objetivos y el número de participantes dependen del campo de batalla."]
+description = ["Historical bRO battlegrounds guide covering Tierra Gorge, Flavius Arena and Krieger von Midgard, their rules and rewards.", "Guía histórica de los campos de batalla de bRO. Incluye las reglas y recompensas del Desfiladero de Tierra, la Arena de Flavius y Krieger von Midgard."]
 
 ["103"]
 revision = 51787
@@ -2155,6 +2155,8 @@ description = ["Begin with the NPC “Rookie” at sp_cor (255, 285). The quest 
 revision = 51667
 source = "Liga dos Desbravadores"
 title = ["League of Explorers", "Liga de los Exploradores"]
+description = ["Hunt monsters in instances, earn Explorers’ Coins and redeem them for equipment, consumables or costumes.", "Caza monstruos en instancias, gana Monedas de los Exploradores y canjéalas por equipo, consumibles o disfraces."]
+
 
 ["10097"]
 revision = 52072
@@ -2371,6 +2373,8 @@ description = ["Advance from Arch Bishop to Cardinal. You need base level 200 an
 revision = 50747
 source = "Equipamentos Cinzentos"
 description = ["Speak to Emet in Gray Wolf Village to buy and enchant equipment.", "Habla con Emet en el Pueblo del Lobo Gris para comprar y encantar equipo."]
+title = ["Gray Wolf Equipment", "Equipo del Lobo Gris"]
+
 
 ["11039"]
 revision = 48246
@@ -3627,3 +3631,56 @@ description = ["Investigate Kiel Hyre Academy, recover the keycards and unlock b
 revision = 45487
 source = "Central de Suporte"
 title = ["Support Center", "Centro de asistencia"]
+
+["10939"]
+revision = 50140
+source = "Reforma"
+description = ["Compare equipment reform methods, required materials, refinement levels and the bonuses each method preserves.", "Compara los métodos de reforma de equipo, sus materiales, los niveles de refinamiento necesarios y los bonos que se conservan."]
+
+
+["61"]
+revision = 51965
+source = "Episódios"
+description = ["Compare episodes and updates on the Korean and Latin American servers, including release dates, new areas and level caps.", "Compara los episodios y actualizaciones de los servidores coreano y latinoamericano, con fechas de lanzamiento, zonas nuevas y niveles máximos."]
+
+
+["8701"]
+revision = 51962
+source = "Cavernas Ilusionais"
+description = ["Illusion Dungeon daily quests, EXP, equipment drops, enchantment costs and random options.", "Misiones diarias, EXP, equipo, costos de encantamiento y bonos aleatorios de las Mazmorras de Ilusión."]
+
+["88"]
+revision = 50739
+source = "Grupo do Éden"
+description = ["Find Eden Group quests by level, check daily and hourly resets, and compare story mode, deliveries and champion hunts.", "Busca misiones del Grupo del Edén por nivel y consulta los reinicios, el modo historia, las entregas y las cacerías de campeones."]
+
+
+["77"]
+revision = 47158
+source = "Monstros"
+description = ["Identify normal monsters, bosses and MVPs. Compare races, sizes, elemental damage and the five champion variants.", "Distingue a los monstruos normales, jefes y MVP. Compara razas, tamaños, daño elemental y las cinco variantes de campeones."]
+
+
+["8107"]
+revision = 49006
+source = "Tumba da Honra"
+title = ["Tomb of Honor", "Tumba de Honor"]
+description = ["Enter the Tomb of Honor, summon an MVP and craft and enchant headgear.", "Entra en la Tumba de Honor, invoca a un MVP y aprende a fabricar y encantar sombreros."]
+
+["2619"]
+revision = 44537
+source = "Slot"
+description = ["Learn how card slots work and compare the costs and risks of adding one with Seiyablem or Leablem.", "Consulta cómo funcionan las ranuras para cartas y compara los costos y riesgos de abrir una con Seiyablem o Leablem."]
+
+
+["9684"]
+revision = 49011
+source = "Glastheim"
+title = ["Glast Heim", "Glast Heim"]
+description = ["Explore Glast Heim and compare the costs, success rates and risks of enchanting Temporal Boots and Circlets of Time.", "Explora Glast Heim y compara los costos, las probabilidades de éxito y los riesgos de encantar Botas temporales y Diademas Temporales."]
+
+
+["82"]
+revision = 52082
+source = "Mascotes"
+description = ["Tame and hatch pets, check hunger and intimacy, and compare food, evolution materials and bonuses.", "Aprende a domesticar e incubar mascotas. Consulta su hambre e intimidad, los alimentos, los materiales de evolución y las bonificaciones."]

@@ -13,6 +13,7 @@ import ctranslate2
 import sentencepiece
 from lxml import etree, html
 
+from reviewed_database import REVIEWED_DATABASE_LINKS, database_label
 from translation_case import capitalize_title, restore_capitalization
 
 PROJECT = Path(__file__).resolve().parents[1]
@@ -309,6 +310,23 @@ def update_skill_prerequisite(document, page, revision):
 # Coordinates from client Navi_Npc, keyed by the bROWiki page, revision and source marker.
 # 17898 is the ruler of Moscovia. 21585 is Rachel's Madogear Manager.
 REVIEWED_COORDINATES = {
+    (82, 52082): {
+        ("izlude_in", "55", "104"): ("izlude_in", "55", "105"),
+    },
+    (8933, 44611): {
+        ("sp_cor", "255", "284"): ("sp_cor", "255", "285"),
+        ("sp_cor", "137", "210"): ("sp_cor", "136", "210"),
+        ("sp_cor", "122", "140"): ("sp_cor", "122", "141"),
+        ("sp_os", "252", "358"): ("sp_os", "252", "359"),
+        ("rgsr_in", "18", "49"): ("rgsr_in", "12", "46"),
+        ("rgsr_in", "158", "83"): ("rgsr_in", "161", "85"),
+    },
+    (9684, 49011): {
+        ("glast_01", "143", "288", "Completar a"): ("glast_01", "141", "291"),
+    },
+    (88, 50739): {
+        ("comodo", "170", "346"): ("comodo", "170", "347"),
+    },
     (69, 48364): {
         ("izlude", "47", "169"): ("izlude", "47", "170"),
     },
@@ -728,6 +746,10 @@ REVIEWED_COORDINATES = {
     (9133, 40473): {
         ("moc_para01", "106", "39"): ("moc_para01", "106", "38"),  # Navi_Npc 19419
     },
+    (2619, 44537): {
+        ("prt_in", "22", "61"): ("prontera", "244", "169"),  # Navi_Npc 21384
+        ("moc_ruins", "154", "86"): ("morocc", "270", "159"),  # Navi_Npc 21385
+    },
     (2202, 43891): {("mosk_in", "131", "192"): ("mosk_in", "131", "92")},
     (132, 47468): {("rachel", "106", "13"): ("rachel", "106", "134")},
     # 14208 is the Sapha who opens the Nightmare route.
@@ -771,31 +793,17 @@ REVIEWED_COORDINATES = {
 }
 
 
-# Match the original label as well as the exact source revision and URL.
-# Several arena opponents share a copied URL despite being different monsters.
-REVIEWED_DATABASE_LINKS = {
-    (91, 27755): {
-        ("Sorrateiros", "monster/1248"): "monster/1037",
-        ("Sorrateiro", "monster/1248"): "monster/1037",
-        ("Soldadinhos de Chumbo", "monster/1037"): "monster/1248",
-        ("Argiopes", "monster/1068"): "monster/1099",
-        ("Ridewords", "monster/1068"): "monster/1195",
-        ("Rideword", "monster/1068"): "monster/1195",
-        ("Ermitão Maligno", "monster/1402"): "monster/1412",
-        ("Lontras", "monster/1317"): "monster/1323",
-    },
-    (2304, 41081): {("General Daehyeon", "monster/2255"): "monster/2253"},  # Quest 7536
-    (8944, 51670): {("S-SPR", "item/29530"): "item/29532"},
-    (7640, 39852): {("Asa de Mosca de Iniciante", "item/601"): "item/12323"},
-}
-
-
-def reviewed_database_link(key, label, href):
+def reviewed_database_link(key, link, href):
     prefix = "http://www.divine-pride.net/database/"
     if not href or not href.startswith(prefix):
         return None
     original = href[len(prefix):].removesuffix("/")
-    corrected = REVIEWED_DATABASE_LINKS.get(key, {}).get((normalize(label), original))
+    label = normalize(link.text_content())
+    if key == (110, 51783) and label == "+2" and original == "item/4713":
+        previous = link.xpath("preceding::a[1]")
+        if previous:
+            label = database_label(key, label, original, normalize(previous[0].text_content()))
+    corrected = REVIEWED_DATABASE_LINKS.get(key, {}).get((label, original))
     return f"{prefix}{corrected}/" if corrected else None
 
 
@@ -836,10 +844,15 @@ def prepare(source, *, mark_infoboxes=False, preserve_presentation=False):
                     part.text = value
     localize_links(document, mark_infoboxes, preserve_presentation)
     update_skill_prerequisite(document, source.get("id"), source.get("sourceRevision"))
+    if (source.get("id"), source.get("sourceRevision")) == (96, 49848):
+        for row in document.xpath('.//tr[.//a[.="Mardol"]]'):
+            for link in row.xpath('.//a[@href="http://www.divine-pride.net/database/map/teg_dun02/"]'):
+                link.set("href", "http://www.divine-pride.net/database/map/arug_dun01/")
+                link.text = "arug_dun01"
     database_key = (source.get("id"), source.get("sourceRevision"))
     if database_key in REVIEWED_DATABASE_LINKS:
         for link in document.iter("a"):
-            if href := reviewed_database_link(database_key, link.text_content(), link.get("href")):
+            if href := reviewed_database_link(database_key, link, link.get("href")):
                 link.set("href", href)
     if (source.get("id"), source.get("sourceRevision")) == (2125, 27759):
         # Two copied links contradict the seal named in the announcement column.

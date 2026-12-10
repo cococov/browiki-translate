@@ -1,5 +1,44 @@
 [
   {
+    "page": 60,
+    "revision": 50743,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "command:/navi": "Checked modifier keys, literal slash commands and aliases, skill vs attack switches, stat commands, navigation example, party/guild authority, F7/F8/F9, volume ranges and kRO-only emotes."
+    },
+    "provisionalTerms": []
+  },
+  {
+    "page": 61,
+    "revision": 51965,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "guide:episodes": "Compared chronological update rows, level caps, dates and names. The Korean release calendar is a reference, not a LATAM schedule.",
+      "update:kRO": "Labels for kRO-only updates, including unreleased biospheres and Precision Damage, are descriptive translations of revision 51965."
+    },
+    "provisionalTerms": [
+      "update:kRO"
+    ]
+  },
+  {
+    "page": 63,
+    "revision": 43931,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "guide:glossary": "Reviewed the full alphabetical list and numeric section, preserving bRO slang as lookup terms, distinguishing alternative meanings and mapping classes, skills and items to client names. Corrected k/kk/kkk and b magnitudes."
+    },
+    "provisionalTerms": []
+  },
+  {
     "page": 64,
     "revision": 52106,
     "locales": [
@@ -86,6 +125,18 @@
     ]
   },
   {
+    "page": 70,
+    "revision": 47230,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "item:100371": "Tablet grants 50 loyalty. Rechecked thresholds, auto-feeding, 30-minute summon duration and loss at evolution. Preserved ALT + R, ALT + T, /hoai and literal USER_AI."
+    },
+    "provisionalTerms": []
+  },
+  {
     "page": 71,
     "revision": 44729,
     "locales": [
@@ -135,6 +186,46 @@
     ]
   },
   {
+    "page": 76,
+    "revision": 44318,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "guide:cooking": "Checked stacking and failure, stat multipliers, over-400 bonus, all recipe levels, kits, novice exemption and recipe tables against source and item IDs.",
+      "item:100075": "Kept the client’s Caster Level 5–10 (100075–100080) and Bat in a strawberry (12060) as searchable item labels."
+    },
+    "provisionalTerms": []
+  },
+  {
+    "page": 77,
+    "revision": 47158,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "Champions": "Matched Swift, Solid, Ringleader, Furious and Elusive to GRF 268db71 rows 1706–1710. Checked gray and gold skulls, race distinctions, mounts, level 1 card priority, elemental tables and looter item loss after ten."
+    },
+    "provisionalTerms": []
+  },
+  {
+    "page": 82,
+    "revision": 52082,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "pets:ui": "Client msgstringtable_ml.csv MSI_PET_SHOWINFO, MSI_PET_FRIENDLY, MSI_VERY_HUNGRY through MSI_VERY_FRIENDLY, MSI_PET_RETURN_EGG and MSI_NAMED_PET confirm menu and meter labels. Pet names follow linked egg IDs.",
+      "pets:manager": "Pet ticket exchange at prontera 221/209 follows bROWiki 52082. Its NPC could not be located in the regional navigation list."
+    },
+    "provisionalTerms": [
+      "pets:manager"
+    ]
+  },
+  {
     "page": 84,
     "revision": 42661,
     "locales": [
@@ -148,6 +239,21 @@
     },
     "provisionalTerms": [
       "lore:peoples"
+    ]
+  },
+  {
+    "page": 88,
+    "revision": 50739,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "eden:targets": "Matched journal, map, NPC and monster IDs. Quests 21351 and 21353 confirm purple and green, then orange and blue Venatu. Corrected five copied monster links. NPCs 25371, 28074 and 21409 confirm registration, deliveries and hunts.",
+      "eden:variants": "Quest names shared by multiple journal entries use the first matching board title. Story mode titles may differ. Walking Tree is provisional from bROWiki 50739."
+    },
+    "provisionalTerms": [
+      "eden:variants"
     ]
   },
   {
@@ -235,6 +341,22 @@
     ]
   },
   {
+    "page": 96,
+    "revision": 49848,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "War of Emperium": "Mapped castles by regional navigation map codes rather than literal PT names. Distinguished bRO times and unspecified SE slot. Checked basic attacks, portal protection, trap duration, guild access, rebuilding after five minutes, restricted skills and 24-hour TE rentals above Base Level 40.",
+      "Rental gear": "Matched rental equipment and restrictions by linked item ID. English 13117 shares its visible title with the grenade launcher despite being a revolver in Spanish, so clarified the type. Retained 510071 and 510070 by ID despite reversed PT labels.",
+      "Sealed Tao Gunka Card": "Item 4493 has no visible client name locally. Used descriptive translations of the source restriction."
+    },
+    "provisionalTerms": [
+      "Sealed Tao Gunka Card"
+    ]
+  },
+  {
     "page": 97,
     "revision": 38965,
     "locales": [
@@ -243,6 +365,19 @@
     ],
     "notes": {
       "guild:commands": "The guild created with /guild is distinct from Royal Clans. Guild skills and storage use Gremio in the LATAM client. Emblem and _tmpEmblem are folder names."
+    },
+    "provisionalTerms": []
+  },
+  {
+    "page": 99,
+    "revision": 49850,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "Tierra and Flavius": "Restored basic attacks only, guard and flag dependencies, respawn and individual badge rewards. Checked KVM brackets and scores, the 30-second claim window and /battlechat.",
+      "Medal of Honor": "Matched the six class variants by IDs 2720–2725. Checked Sprint and Leap by skill IDs 411 and 426, plus Butcher in the Glorious Gladius tooltip."
     },
     "provisionalTerms": []
   },
@@ -260,6 +395,19 @@
     "provisionalTerms": [
       "mode:removed"
     ]
+  },
+  {
+    "page": 102,
+    "revision": 52067,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:25601": "Richard in Malangdo. Essence exception and doubled mid-headgear cost retained. Card affixes follow the client English and Spanish cardprefixnametable entries by ID.",
+      "item:27176": "Rockridge Cramp Card matches PT Carta Gabiru and da Sujeira, unlike 27290. The question marks for unspecified effects at 125 are intentional in revision 52067."
+    },
+    "provisionalTerms": []
   },
   {
     "page": 108,
@@ -286,8 +434,10 @@
       "item:4766": "The ATQ +1% source link goes to ATK +2% (4766). The client description confirms +2% physical damage against Normal and Boss enemies. Preserve the source's +1% until the correct enchantment variant is identified.",
       "item:4767": "The ATQ +2% source link goes to ATK +3% (4767). The client description confirms +3% physical damage against Normal and Boss enemies. Keep the source's +2% for these particular rows.",
       "item:4869": "The +2% entry is in a Max HP row. Its target is ASPD 1 (4869), whose client description grants +4% attack speed. Keep the Max HP percentage shown in the original row.",
-      "item:4761": "Two DEF +6 cells point to MATK +2 (4761). The client describes +2% magic damage, not DEF. Preserve the original DEF value until its target is established."
-    }
+      "item:4761": "Two DEF +6 cells point to MATK +2 (4761). The client describes +2% magic damage, not DEF. Preserve the original DEF value until its target is established.",
+      "npc:19031": "Navi_Npc 19030–19032. Guaranteed enchanting differs from the 20% risk of losing the entire item on reset. Compared linked enchantment IDs to client PT attributes and amounts, including abbreviated values within each group."
+    },
+    "provisionalTerms": []
   },
   {
     "page": 111,
@@ -2902,6 +3052,19 @@
     ]
   },
   {
+    "page": 2354,
+    "revision": 50026,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "Guide Gion": "Verified 50 questions and answers against regional GRF 353d1dd, rows 239–436. In particular, PT Refinaria maps to Guarantor in English and Refinería in Spanish, and the three element questions ask about armor.",
+      "Vision and Red Leopard Joe": "Checked all 40 squares against bRO and noted LATAM starts on block 0. Restored HP, rock-paper-scissors, parity, material values, alternating actions, loss of one refine level and final target Family's Past / Family Secret from row 869."
+    },
+    "provisionalTerms": []
+  },
+  {
     "page": 2355,
     "revision": 41311,
     "locales": [
@@ -2957,6 +3120,18 @@
     "notes": {
       "skill:143": "The client lists enemy attacks among the ways to cancel this stance. bROWiki states that the stance prevents attacks and records a hit during activation as an exception."
     }
+  },
+  {
+    "page": 2619,
+    "revision": 44537,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:21384": "Checked visible slot counts, success rates, material and zeny requirements, failure loss and Leablem addresses (21384/21385). Pump of Spirit and Puncher follow client 25041/6396."
+    },
+    "provisionalTerms": []
   },
   {
     "page": 3075,
@@ -4151,6 +4326,19 @@
     ]
   },
   {
+    "page": 8107,
+    "revision": 49006,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:16773": "JJDv and NpDv confirm 2,000,000 Zeny instead of malformed 2.000.0000. NpDv PT/ES and JJDv ES require 30 fragments. English dialogue omits them. I5Dv confirms 150,000 plus 20 fragments for the dungeon.",
+      "npc:24892": "Hot Air Machine and guaranteed method to level 5. Client 4ILs, AO/n, gAnu and 6wnu confirm crafting NPCs. V44B and mmjm confirm Wanderer Trentini and the cooldown broadcast."
+    },
+    "provisionalTerms": []
+  },
+  {
     "page": 8108,
     "revision": 40631,
     "locales": [
@@ -4609,6 +4797,33 @@
     ]
   },
   {
+    "page": 8694,
+    "revision": 42860,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:24891": "Navi_Npc 24888 Kachua and 24891 Blacksmith Miner/Herrera. Client IDs 19283, 19284 and 19836 resolve duplicate labels. Preserved separate slot variants."
+    },
+    "provisionalTerms": []
+  },
+  {
+    "page": 8701,
+    "revision": 51962,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "Illusion Mage and Illusionist": "Matched NPCs 26293 and 26294. Checked nine daily locations, 100 kills, 4 a.m. reset, reset risk and costs, gear requirements, option counts, size and race exclusions, DEF and MDEF by monster type.",
+      "Joel and the nine agency agents": "Kept bRO names for event NPCs absent at those coordinates in the LATAM navigation catalog."
+    },
+    "provisionalTerms": [
+      "Joel and the nine agency agents"
+    ]
+  },
+  {
     "page": 8764,
     "revision": 44079,
     "locales": [
@@ -4702,6 +4917,19 @@
     ],
     "notes": {
       "support": "Preserved the original OTP heading [9191] and body [9101] as distinct source codes. Restored error strings, case-sensitive email examples, reinstall and rename instructions, and the _old suffix."
+    },
+    "provisionalTerms": []
+  },
+  {
+    "page": 8933,
+    "revision": 44611,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:24101": "Científico at 161/85 and Sammy at 12/46. 17010 confirms Sammy, 17017 Tess. Navi_Npc 24025 Dien, 23969 Gony, 23971 Rookie and 24057 Leizi resolve names and positions.",
+      "monster:20352": "S8zIBw and +I4B confirm Fatal Pompom, 18zIBw Restrained Test Subject. Retained code 0315, blue-red-white-yellow, repeatability before completion, separate EXP installments and the instruction to skip Est’s instance until later."
     },
     "provisionalTerms": []
   },
@@ -4929,6 +5157,21 @@
     "notes": {
       "skill:5073": "AB_CONVENIO requires Oratio level 5 and Ancilla level 1 in all three regional tooltips. bROWiki revision 48544 gives Oratio level 1."
     }
+  },
+  {
+    "page": 9133,
+    "revision": 40473,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "map:paramk": "Checked hours, Tuesday closures, weekend discounts, stock, prices, monthly ranges, entrance and stall positions against Navi_Npc 19419 and 19428–19456.",
+      "shop:Para Market": "Shop slogans retain Portuguese trade names where only the NPC names are available. Schedules and Tuesday exceptions follow the source, even where both notices overlap."
+    },
+    "provisionalTerms": [
+      "shop:Para Market"
+    ]
   },
   {
     "page": 9134,
@@ -5510,6 +5753,18 @@
     ]
   },
   {
+    "page": 9684,
+    "revision": 49011,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "map:glast_01": "Checked Hugin staff, HUGINN2001 vs MUNNIN2003, card prices, maps, boot slots [0]/[1], failure rules, enchant order, class labels, insignia levels and conversion rates. Enchants use the linked client item names."
+    },
+    "provisionalTerms": []
+  },
+  {
     "page": 9685,
     "revision": 40849,
     "locales": [
@@ -5822,6 +6077,18 @@
     "provisionalTerms": []
   },
   {
+    "page": 10005,
+    "revision": 52050,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "item:810": "Season 2 invitation and passes 801/802. Client AKiWDA Ascundaiga, YKZkDQ Neowmus Andersoon and F5EB Book of Death. Preserved the dated event end and bRO coordinates, the two 04:00 conditions, 444 missions and the refresh cap."
+    },
+    "provisionalTerms": []
+  },
+  {
     "page": 10008,
     "revision": 52069,
     "locales": [
@@ -6043,6 +6310,18 @@
     "provisionalTerms": [
       "monster:20681"
     ]
+  },
+  {
+    "page": 10055,
+    "revision": 51667,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "quest:1033": "Compared journal 1017–1099 and the dungeon targets. Quest 1033 uses Nightmarish Jitterburg while 5483 uses Ivory Requiem. 1049 and 1073 require the different shadow variants. Kept their distinct IDs. The board resets at 04:00."
+    },
+    "provisionalTerms": []
   },
   {
     "page": 10095,
@@ -7644,6 +7923,21 @@
     }
   },
   {
+    "page": 10939,
+    "revision": 50140,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "map:rgsr_in": "Checked mineral tiers, costs, each equipment pair and suffix, +7/+9 thresholds, card and option retention, and 5/1 losses vs 1 gain. Research staff follow Navi_Npc 27398 and 27405–27417.",
+      "item:500003": "The source lists 500003 → 500017 among the -LT pairs. Both PT names match their IDs. This exception needs client confirmation before changing the pair."
+    },
+    "provisionalTerms": [
+      "item:500003"
+    ]
+  },
+  {
     "page": 10940,
     "revision": 52068,
     "locales": [
@@ -7714,6 +8008,18 @@
     "notes": {
       "quest:5935,5937": "Quest 5935 and dialogue 80da16f83df3a684b2fa829265473ee32248e568b78c72cfb6677d3f62798c59 confirm the practice menu sequence: cut at 20 degrees, leave four leaves, pour 30 ml and add 6 g. Quest 5937 and Navi_Npc preserve Half Flower / Media Flor and Manager Mejai. Navi_Npc confirms Dahil, Amodipin and Junok."
     }
+  },
+  {
+    "page": 11032,
+    "revision": 50747,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "Gray Wolf": "Checked Emet at wolfvill 164 137, Asad at 167 135, refiners 100626–100627, +7 minimum, all three slot prices, guaranteed success, selection, reset and equipment costs. Matched accessory VIT 2 and SPR 4 to client items 310488 and 310642 despite the duplicated source label and link."
+    },
+    "provisionalTerms": []
   },
   {
     "page": 11039,
@@ -8425,6 +8731,21 @@
       "npc:28664": "Navi_Npc 28664 gives Sidrgand and Sirgad. Quest titles follow 18143, 8792, 18139, 18141 and 8798."
     },
     "provisionalTerms": []
+  },
+  {
+    "page": 12007,
+    "revision": 52101,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "Season 2": "Matched invitation 810, ticket 1000103, Violet Pitaya 20652 and Book of Death 20780. Checked reward tracks through 3000, Premium restrictions, daily reset, 444 missions, ruins, research intervals and slot order.",
+      "Ascundaiga and Neowmus Andersoon": "Retained bRO names and locations for seasonal actors absent from the permanent regional navigation catalog."
+    },
+    "provisionalTerms": [
+      "Ascundaiga and Neowmus Andersoon"
+    ]
   },
   {
     "page": 12012,

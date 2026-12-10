@@ -82,6 +82,9 @@
     ],
     "user-content-Homunculus": [
       "homunculos-2"
+    ],
+    "user-content-Comandos": [
+      "comando"
     ]
   },
   "81:en": {
@@ -92,11 +95,62 @@
   "88:en": {
     "user-content-Miss.C3.B5es_por_n.C3.ADvel": [
       "mission-by-level"
+    ],
+    "user-content-N.C3.ADvel_1_a_39": [
+      "level-1-to-39"
+    ],
+    "user-content-N.C3.ADvel_40_a_69": [
+      "level-40-to-69"
+    ],
+    "user-content-N.C3.ADvel_70_a_99": [
+      "level-70-to-99"
+    ],
+    "user-content-N.C3.ADvel_100_a_110": [
+      "level-100-to-110"
+    ],
+    "user-content-N.C3.ADvel_120_a_140": [
+      "level-120-to-140"
+    ],
+    "user-content-N.C3.ADvel_130_a_190": [
+      "level-130-to-190"
+    ],
+    "user-content-Outras_miss.C3.B5es": [
+      "other-missions"
+    ],
+    "user-content-Entrega": [
+      "delivery"
+    ],
+    "user-content-Ca.C3.A7ada": [
+      "the-hunt"
     ]
   },
   "88:es": {
     "user-content-Miss.C3.B5es_por_n.C3.ADvel": [
       "mision-por-nivel"
+    ],
+    "user-content-N.C3.ADvel_1_a_39": [
+      "nivel-1-a-39"
+    ],
+    "user-content-N.C3.ADvel_40_a_69": [
+      "nivel-40-a-69"
+    ],
+    "user-content-N.C3.ADvel_70_a_99": [
+      "nivel-70-a-99"
+    ],
+    "user-content-N.C3.ADvel_100_a_110": [
+      "nivel-100-a-110"
+    ],
+    "user-content-N.C3.ADvel_120_a_140": [
+      "nivel-120-a-140"
+    ],
+    "user-content-N.C3.ADvel_130_a_190": [
+      "nivel-130-a-190"
+    ],
+    "user-content-Entrega": [
+      "entrega"
+    ],
+    "user-content-Ca.C3.A7ada": [
+      "caza"
     ]
   },
   "91:en": {
@@ -186,6 +240,9 @@
     ],
     "user-content-Carniceiro": [
       "carnival"
+    ],
+    "user-content-Arenas": [
+      "the-arena"
     ]
   },
   "99:es": {
@@ -2896,11 +2953,17 @@
   "8694:en": {
     "wiki-start": [
       "diamonds-of-kachua"
+    ],
+    "user-content-Lista": [
+      "list-of"
     ]
   },
   "8694:es": {
     "wiki-start": [
       "diamantes-de-la-kachua"
+    ],
+    "user-content-Lista": [
+      "lista"
     ]
   },
   "8926:en": {
@@ -2994,6 +3057,24 @@
     ],
     "user-content-Culin.C3.A1ria": [
       "the-culinary"
+    ],
+    "user-content-Forja": [
+      "forge"
+    ],
+    "user-content-Joias": [
+      "jewelry"
+    ],
+    "user-content-Alquimia": [
+      "alchemistry"
+    ],
+    "user-content-Catalisadores": [
+      "catalytic"
+    ],
+    "user-content-Calabou.C3.A7os": [
+      "the-calabouces"
+    ],
+    "user-content-Chap.C3.A9us": [
+      "the-hat"
     ]
   },
   "9133:es": {
@@ -3002,6 +3083,18 @@
     ],
     "user-content-Culin.C3.A1ria": [
       "culinaria"
+    ],
+    "user-content-Joias": [
+      "joias"
+    ],
+    "user-content-Calabou.C3.A7os": [
+      "calabuces"
+    ],
+    "user-content-Chap.C3.A9us": [
+      "capas"
+    ],
+    "user-content-Equipamentos": [
+      "equipos"
     ]
   },
   "9134:en": {
@@ -3096,11 +3189,59 @@
   "9684:en": {
     "wiki-start": [
       "glast-heim"
+    ],
+    "user-content-Quests_.26_Calabou.C3.A7os": [
+      "quests-dungeons"
+    ],
+    "user-content-Itens_Temporais": [
+      "temporary-items"
+    ],
+    "user-content-Fabrica.C3.A7.C3.A3o": [
+      "manufacture"
+    ],
+    "user-content-Encantamento_.28Normal.29": [
+      "the-fun-normal"
+    ],
+    "user-content-Encantamento_.28Avan.C3.A7ado.29": [
+      "the-advanced-advanced"
+    ],
+    "user-content-Encanto_Garantido": [
+      "enchanted-guaranteed"
+    ],
+    "user-content-Modo_Inferno": [
+      "the-hell"
+    ],
+    "user-content-Encanto": [
+      "the-charm"
+    ],
+    "user-content-Convers.C3.A3o_de_Diadema_Selado": [
+      "conversion-of-diadema"
     ]
   },
   "9684:es": {
     "wiki-start": [
       "glast-heim"
+    ],
+    "user-content-Itens_Temporais": [
+      "items-temporales"
+    ],
+    "user-content-Encantamento_.28Normal.29": [
+      "el-placer-normal"
+    ],
+    "user-content-Encantamento_.28Avan.C3.A7ado.29": [
+      "el-encanto-avanzado"
+    ],
+    "user-content-Encanto_Garantido": [
+      "encanto-garantizado"
+    ],
+    "user-content-Modo_Inferno": [
+      "modo-inferno"
+    ],
+    "user-content-Encanto": [
+      "encanto"
+    ],
+    "user-content-Convers.C3.A3o_de_Diadema_Selado": [
+      "conversion-de-diadema-selado"
     ]
   },
   "9862:en": {
@@ -3149,6 +3290,12 @@
   "10005:en": {
     "wiki-start": [
       "pass-of-battle"
+    ],
+    "user-content-Miss.C3.B5es": [
+      "mission-of"
+    ],
+    "user-content-Encantamento": [
+      "the-enchantment"
     ]
   },
   "10005:es": {
@@ -3260,11 +3407,26 @@
   "10055:en": {
     "wiki-start": [
       "the-league-of-disbravers"
+    ],
+    "user-content-Miss.C3.B5es": [
+      "mission-of"
+    ],
+    "user-content-Transforma.C3.A7.C3.A3o_de_Visuais": [
+      "transformation-of-visual"
+    ],
+    "user-content-Pr.C3.AAmio_Aleat.C3.B3rio": [
+      "areas-of-prize"
+    ],
+    "user-content-Encantamento": [
+      "the-enchantment"
     ]
   },
   "10055:es": {
     "wiki-start": [
       "liga-de-los-desbravadores"
+    ],
+    "user-content-Transforma.C3.A7.C3.A3o_de_Visuais": [
+      "transformacion-de-visual"
     ]
   },
   "10100:en": {
@@ -7852,6 +8014,280 @@
   "11589:es": {
     "user-content-B.C3.B4nus_aleat.C3.B3rios": [
       "bonos-aleatorios"
+    ]
+  },
+  "60:en": {
+    "user-content-Configura.C3.A7.C3.B5es": [
+      "configurations"
+    ],
+    "user-content-Atalhos": [
+      "the-attack"
+    ],
+    "user-content-Teclas": [
+      "key-to"
+    ],
+    "user-content-Texto": [
+      "text"
+    ],
+    "user-content-Exclusivos_do_kRO": [
+      "exclusive-of-the-kro"
+    ]
+  },
+  "60:es": {
+    "user-content-Configura.C3.A7.C3.B5es": [
+      "configuraciones"
+    ],
+    "user-content-Atalhos": [
+      "atalhos"
+    ],
+    "user-content-Texto": [
+      "texto"
+    ],
+    "user-content-Emoticons": [
+      "emoticon"
+    ],
+    "user-content-Exclusivos_do_kRO": [
+      "exclusivos-del-kro"
+    ]
+  },
+  "61:en": {
+    "user-content-Lista": [
+      "updates"
+    ]
+  },
+  "61:es": {
+    "user-content-Lista": [
+      "actualizaciones"
+    ]
+  },
+  "70:en": {
+    "user-content-Comandos": [
+      "commanded"
+    ]
+  },
+  "76:en": {
+    "user-content-Receitas": [
+      "recommendations"
+    ]
+  },
+  "77:en": {
+    "user-content-Ra.C3.A7as": [
+      "the-races"
+    ],
+    "user-content-Monstros_Campe.C3.B5es": [
+      "monsters-championship"
+    ]
+  },
+  "77:es": {
+    "user-content-Ra.C3.A7as": [
+      "raza"
+    ]
+  },
+  "82:en": {
+    "user-content-Por_Evolu.C3.A7.C3.A3o": [
+      "by-evolution"
+    ]
+  },
+  "82:es": {
+    "wiki-start": [
+      "mascotas"
+    ],
+    "user-content-Mascotes": [
+      "mascotas-2"
+    ]
+  },
+  "96:en": {
+    "user-content-Mec.C3.A2nica": [
+      "mechanical"
+    ],
+    "user-content-Guerra_do_Emperium:_Cl.C3.A1ssica": [
+      "war-of-emperium-classic"
+    ],
+    "user-content-Portal_do_Abismo": [
+      "the-abyss-portal"
+    ],
+    "user-content-Guerra_do_Emperium:_Terceira_Edi.C3.A7.C3.A3o": [
+      "war-of-emperium-third-edition"
+    ],
+    "user-content-Equipamento_TE": [
+      "equipment-to"
+    ]
+  },
+  "96:es": {
+    "user-content-Portal_do_Abismo": [
+      "portal-del-abismo"
+    ],
+    "user-content-Guerra_do_Emperium:_Terceira_Edi.C3.A7.C3.A3o": [
+      "guerra-del-emperium-tercera-edicion"
+    ]
+  },
+  "102:en": {
+    "user-content-Separa.C3.A7.C3.A3o": [
+      "separation"
+    ],
+    "user-content-Lista": [
+      "list-of"
+    ],
+    "user-content-Ra.C3.A7a": [
+      "the-race"
+    ]
+  },
+  "102:es": {
+    "user-content-Separa.C3.A7.C3.A3o": [
+      "separacion"
+    ],
+    "user-content-Lista": [
+      "lista"
+    ]
+  },
+  "110:en": {
+    "user-content-Rel.C3.ADquias_de_Mora": [
+      "relic-of-mor"
+    ]
+  },
+  "110:es": {
+    "user-content-Rel.C3.ADquias_de_Mora": [
+      "reliquias-de-mor"
+    ]
+  },
+  "2619:en": {
+    "user-content-Sloteamento": [
+      "slot-addition"
+    ]
+  },
+  "2619:es": {
+    "user-content-Sloteamento": [
+      "apertura-de-slots"
+    ]
+  },
+  "8107:en": {
+    "wiki-start": [
+      "the-tomb-of-honor"
+    ],
+    "user-content-Acesso": [
+      "access-to"
+    ],
+    "user-content-Mec.C3.A2nicas": [
+      "mechanical"
+    ],
+    "user-content-Sombra_do_Pesar": [
+      "shadow-of-the-pesar"
+    ],
+    "user-content-Chap.C3.A9us": [
+      "the-hat"
+    ],
+    "user-content-Encantamento": [
+      "the-enchantment"
+    ],
+    "user-content-Encanto_Garantido": [
+      "enchanted-guaranteed"
+    ]
+  },
+  "8107:es": {
+    "user-content-Sombra_do_Pesar": [
+      "la-sombra-del-pesar"
+    ],
+    "user-content-Chap.C3.A9us": [
+      "capas"
+    ],
+    "user-content-Encanto_Garantido": [
+      "encanto-garantizado"
+    ]
+  },
+  "8701:en": {
+    "user-content-Ag.C3.AAncia_Ilusional": [
+      "illusional-agency"
+    ],
+    "user-content-Encantamentos_Ilusionais": [
+      "illusional-enchantments"
+    ],
+    "user-content-B.C3.B4nus_Aleat.C3.B3rios": [
+      "avoidable-bonus"
+    ],
+    "user-content-Combinador": [
+      "combined"
+    ],
+    "user-content-Derrubados_por_monstros": [
+      "dropped-by-monsters"
+    ]
+  },
+  "8701:es": {
+    "user-content-Ag.C3.AAncia_Ilusional": [
+      "agencia-ilusionaria"
+    ],
+    "user-content-Encantamentos_Ilusionais": [
+      "encantamientos-ilusionales"
+    ],
+    "user-content-Derrubados_por_monstros": [
+      "los-sueltan-los-monstruos"
+    ]
+  },
+  "8933:en": {
+    "user-content-Investigando_Rudus": [
+      "researching-rudus"
+    ],
+    "user-content-Invas.C3.A3o_na_Regenschirm": [
+      "the-invasion-of-regenschirm"
+    ],
+    "user-content-Crise_na_Rekenber": [
+      "the-rekenber-crisis"
+    ],
+    "user-content-Como_nos_velhos_tempos": [
+      "as-in-the-old-times"
+    ],
+    "user-content-Capturando_Elyumina": [
+      "the-elyumine"
+    ]
+  },
+  "8933:es": {
+    "user-content-Investigando_Rudus": [
+      "investigar-a-rudus"
+    ],
+    "user-content-Invas.C3.A3o_na_Regenschirm": [
+      "invasiones-en-regenschirm"
+    ],
+    "user-content-Crise_na_Rekenber": [
+      "la-crisis-en-rekenber"
+    ],
+    "user-content-Como_nos_velhos_tempos": [
+      "como-en-los-tiempos-antiguos"
+    ],
+    "user-content-Capturando_Elyumina": [
+      "capturar-elumina"
+    ]
+  },
+  "10939:en": {
+    "user-content-Reformas": [
+      "reforms"
+    ]
+  },
+  "11032:en": {
+    "wiki-start": [
+      "gray-equipment"
+    ],
+    "user-content-Capas": [
+      "the-capes"
+    ]
+  },
+  "11032:es": {
+    "wiki-start": [
+      "equipo-gris"
+    ]
+  },
+  "12007:en": {
+    "user-content-Miss.C3.B5es": [
+      "mission-of"
+    ],
+    "user-content-Novidades": [
+      "news"
+    ],
+    "user-content-Encantamento": [
+      "the-enchantment"
+    ]
+  },
+  "12007:es": {
+    "user-content-Novidades": [
+      "noticias"
     ]
   }
 }

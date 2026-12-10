@@ -14,6 +14,12 @@ from translate_articles import reviewed_coordinate
 ROOT = Path(__file__).resolve().parents[1]
 # Each expression belongs to one row or paragraph in the cited revision.
 CASES = (
+    (69, 48364, "tr", r"Trocar de AI.*/merai", r"Switch AI.*/merai", r"Cambiar de IA.*/merai"),
+    (69, 48364, "li", r"USER_AI.*apenas 1 AI", r"only one custom AI in USER_AI", r"una sola IA personalizada en USER_AI"),
+    (88, 50739, "li", r"dobro de EXP.*primeira vez", r"double EXP the first time", r"doble de EXP la primera vez"),
+    (82, 52082, "li", r"RODEX remove a lealdade", r"RODEX resets your pet’s intimacy", r"RODEX elimina la intimidad"),
+    (82, 52082, "li", r"apenas 1 ponto de lealdade.*20 pontos",
+     r"only 1 intimacy point.*unevolved pet loses 20", r"solo pierde 1 punto de intimidad.*sin evolucionar pierde 20"),
     (74, 49991, "li", r"Drena 10% do HP máx.*até 9 de HP",
      r"Drains 10% of your maximum HP every second until you have 9 HP",
      r"Pierdes un 10% de tu HP máximo por segundo hasta quedarte con 9 de HP"),

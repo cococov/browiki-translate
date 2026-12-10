@@ -18,64 +18,58 @@
     "htmlFile": "es/58-28a7d425f2c25a1c52fd.html"
   },
   {
-    "localModifiedAt": "2026-12-10T17:38:15.236Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 60,
     "locale": "en",
     "sourceRevision": 50743,
     "title": "Commands",
     "description": "Configure the game and look up chat, interface, and navigation commands.",
-    "automatic": true,
-    "htmlFile": "en/60-e69262d5f6a29c600f01.html"
+    "htmlFile": "en/60-9fccce38e2d07b067037.html"
   },
   {
-    "localModifiedAt": "2026-12-10T17:38:15.236Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 60,
     "locale": "es",
     "sourceRevision": 50743,
     "title": "Comandos",
     "description": "Configura el juego y consulta los comandos de chat, interfaz y navegación.",
-    "automatic": true,
-    "htmlFile": "es/60-5c13a2f4d4f7c30ee830.html"
+    "htmlFile": "es/60-5c8220c2055891503d73.html"
   },
   {
-    "localModifiedAt": "2026-12-10T17:38:15.236Z",
+    "localModifiedAt": "2026-12-10T17:52:44.452Z",
     "id": 61,
     "locale": "en",
     "sourceRevision": 51965,
     "title": "Episodes",
-    "description": "Ragnarök Online receives regular updates called episodes, which add new maps, items, monsters, and more.",
-    "automatic": true,
-    "htmlFile": "en/61-e21605c60f053d6802e1.html"
+    "description": "Compare episodes and updates on the Korean and Latin American servers, including release dates, new areas and level caps.",
+    "htmlFile": "en/61-a0a6e3e7daf91285a725.html"
   },
   {
-    "localModifiedAt": "2026-12-10T17:38:15.236Z",
+    "localModifiedAt": "2026-12-10T17:52:44.452Z",
     "id": 61,
     "locale": "es",
     "sourceRevision": 51965,
     "title": "Episodios",
-    "description": "Ragnarök Online recibe actualizaciones periódicas llamadas «episodios», que incorporan mapas, objetos, monstruos y otras novedades.",
-    "automatic": true,
-    "htmlFile": "es/61-9f50a2430ac9e34c7595.html"
+    "description": "Compara los episodios y actualizaciones de los servidores coreano y latinoamericano, con fechas de lanzamiento, zonas nuevas y niveles máximos.",
+    "htmlFile": "es/61-fd8e3241c750932b684c.html"
   },
   {
-    "localModifiedAt": "2026-12-10T17:38:15.236Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 63,
     "locale": "en",
     "sourceRevision": 43931,
     "title": "Glossary",
     "description": "Common abbreviations and terms used by Ragnarok Online players.",
-    "automatic": true,
-    "htmlFile": "en/63-d910d4ac2bb4af98fb90.html"
+    "htmlFile": "en/63-b6e0724218b949c12eae.html"
   },
   {
-    "localModifiedAt": "2026-12-10T17:38:15.236Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 63,
     "locale": "es",
     "sourceRevision": 43931,
     "title": "Glosario",
     "description": "Términos y abreviaturas que usan los jugadores de Ragnarok Online.",
-    "automatic": true,
-    "htmlFile": "es/63-0ba896e3998ae6d10328.html"
+    "htmlFile": "es/63-c514b2a3cf646e652f83.html"
   },
   {
     "localModifiedAt": "2026-12-10T17:31:29.502Z",
@@ -186,24 +180,22 @@
     "htmlFile": "es/69-dee95b3f43351be287ed.html"
   },
   {
-    "localModifiedAt": "2026-12-10T17:31:29.502Z",
+    "localModifiedAt": "2026-12-10T17:55:09.296Z",
     "id": 70,
     "locale": "en",
     "sourceRevision": 47230,
     "title": "Homunculus",
     "description": "Homunculi are companions created by Alchemists and their advanced classes to assist their masters in battle.",
-    "automatic": true,
-    "htmlFile": "en/70-34c989f466689762a307.html"
+    "htmlFile": "en/70-cc6b4ad4bbceb9c85906.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:52:42.000Z",
+    "localModifiedAt": "2026-12-10T17:55:09.296Z",
     "id": 70,
     "locale": "es",
     "sourceRevision": 47230,
     "title": "Homúnculo",
     "description": "Los homúnculos son compañeros creados por Alquimistas y sus clases avanzadas para ayudar a sus amos en combate.",
-    "automatic": true,
-    "htmlFile": "es/70-d96f49498643918e8eba.html"
+    "htmlFile": "es/70-770f4768414985ce557c.html"
   },
   {
     "localModifiedAt": "2026-12-10T17:44:44.665Z",
@@ -280,44 +272,40 @@
     "htmlFile": "es/74-84ff675ad68c30d190d8.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:45:59.000Z",
+    "localModifiedAt": "2026-12-10T17:52:44.452Z",
     "id": 76,
     "locale": "en",
     "sourceRevision": 44318,
     "title": "Cooking",
     "description": "Prepare dishes that grant temporary stat bonuses and recover a little HP.",
-    "automatic": true,
-    "htmlFile": "en/76-bc8ce811088ed6e44cd5.html"
+    "htmlFile": "en/76-6027d993f8833297626e.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:45:59.000Z",
+    "localModifiedAt": "2026-12-10T17:52:44.452Z",
     "id": 76,
     "locale": "es",
     "sourceRevision": 44318,
     "title": "Culinaria",
     "description": "Prepara platos que otorgan bonificaciones temporales a los atributos y recuperan algo de HP.",
-    "automatic": true,
-    "htmlFile": "es/76-0f37e5df04df00bf75ee.html"
+    "htmlFile": "es/76-c06182717b383c8f63fb.html"
   },
   {
-    "localModifiedAt": "2026-12-10T17:31:29.502Z",
+    "localModifiedAt": "2026-12-10T17:55:09.296Z",
     "id": 77,
     "locale": "en",
     "sourceRevision": 47158,
     "title": "Monsters",
-    "description": "The world of Ragnarok It is the home of several creatures that dwell in various maps of the game – except for cities – and which guarantee Experience and The drop!",
-    "automatic": true,
-    "htmlFile": "en/77-86bdc6cb14207f11f9da.html"
+    "description": "Identify normal monsters, bosses and MVPs. Compare races, sizes, elemental damage and the five champion variants.",
+    "htmlFile": "en/77-213bff9e9539ef19babb.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:52:42.000Z",
+    "localModifiedAt": "2026-12-10T17:55:09.296Z",
     "id": 77,
     "locale": "es",
     "sourceRevision": 47158,
     "title": "Monstruos",
-    "description": "El mundo de Ragnarok es el hogar de varias criaturas que habitan diferentes mapas del juego - con excepción de las ciudades - y que garantizan Experiencia y Drop!",
-    "automatic": true,
-    "htmlFile": "es/77-5001d120730520a7fb7e.html"
+    "description": "Distingue a los monstruos normales, jefes y MVP. Compara razas, tamaños, daño elemental y las cinco variantes de campeones.",
+    "htmlFile": "es/77-2016c40864a655aa1483.html"
   },
   {
     "localModifiedAt": "2026-12-10T15:14:34.415Z",
@@ -340,24 +328,22 @@
     "htmlFile": "es/81-a7c9c6fc3fb6042ff271.html"
   },
   {
-    "localModifiedAt": "2026-12-10T17:23:18.723Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 82,
     "locale": "en",
     "sourceRevision": 52082,
     "title": "Pets",
-    "description": "Learn which monsters you can tame and how to care for your pets.",
-    "automatic": true,
-    "htmlFile": "en/82-a8b6ea31550d0d37b534.html"
+    "description": "Tame and hatch pets, check hunger and intimacy, and compare food, evolution materials and bonuses.",
+    "htmlFile": "en/82-22a10342255553780eba.html"
   },
   {
-    "localModifiedAt": "2026-12-10T17:31:29.502Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 82,
     "locale": "es",
     "sourceRevision": 52082,
-    "title": "Mascotas",
-    "description": "Descubre qué monstruos puedes domesticar y cómo cuidar a tus mascotas.",
-    "automatic": true,
-    "htmlFile": "es/82-0a2cefea4ad4960af4f4.html"
+    "title": "Las mascotas",
+    "description": "Aprende a domesticar e incubar mascotas. Consulta su hambre e intimidad, los alimentos, los materiales de evolución y las bonificaciones.",
+    "htmlFile": "es/82-644ea225fd1c6b36b594.html"
   },
   {
     "localModifiedAt": "2026-12-03T21:01:33.000Z",
@@ -378,44 +364,42 @@
     "htmlFile": "es/84-b5d079afd93911076614.html"
   },
   {
-    "localModifiedAt": "2026-12-10T17:23:18.723Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 87,
     "locale": "en",
     "sourceRevision": 52102,
     "title": "Quests",
     "description": "Find quests and learn how to complete them to earn rewards.",
     "automatic": true,
-    "htmlFile": "en/87-b64bc3f134c039379eba.html"
+    "htmlFile": "en/87-87c6852b83117006ccdd.html"
   },
   {
-    "localModifiedAt": "2026-12-10T17:48:44.880Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 87,
     "locale": "es",
     "sourceRevision": 52102,
     "title": "Misiones",
     "description": "Encuentra misiones y consulta cómo completarlas para obtener recompensas.",
     "automatic": true,
-    "htmlFile": "es/87-08c6b14fc2c9d82b3a66.html"
+    "htmlFile": "es/87-6ebbdc99d7302dbfe0c6.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:36:51.782Z",
+    "localModifiedAt": "2026-12-10T17:55:09.296Z",
     "id": 88,
     "locale": "en",
     "sourceRevision": 50739,
     "title": "Eden Group",
     "description": "Join the Eden Group and find daily quests on the boards in the lobby.",
-    "automatic": true,
-    "htmlFile": "en/88-401ec472bf97892ab578.html"
+    "htmlFile": "en/88-94bad09e0433a513ab04.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:36:51.782Z",
+    "localModifiedAt": "2026-12-10T17:55:09.296Z",
     "id": 88,
     "locale": "es",
     "sourceRevision": 50739,
     "title": "Grupo del Edén",
     "description": "Inscríbete en el Grupo del Edén y consulta las misiones diarias en los tablones del vestíbulo.",
-    "automatic": true,
-    "htmlFile": "es/88-f40b821bb061960209fe.html"
+    "htmlFile": "es/88-aca09d1de42e25cbdd91.html"
   },
   {
     "localModifiedAt": "2026-12-10T17:38:15.236Z",
@@ -544,24 +528,22 @@
     "htmlFile": "es/95-b3475e610439e950fe0f.html"
   },
   {
-    "localModifiedAt": "2026-12-10T17:38:15.236Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 96,
     "locale": "en",
     "sourceRevision": 49848,
     "title": "War of Emperium",
     "description": "War of Emperium (WoE) is an event with 3 editions in which GvG is enabled for 2 hours. The goal is to destroy the Emperium in a castle.",
-    "automatic": true,
-    "htmlFile": "en/96-15b2b7b0d5a38e219c37.html"
+    "htmlFile": "en/96-885a43e86a04a9c2a60e.html"
   },
   {
-    "localModifiedAt": "2026-12-10T17:38:15.236Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 96,
     "locale": "es",
     "sourceRevision": 49848,
     "title": "Guerra del Emperium",
     "description": "La Guerra del Emperium (WoE) es un evento de 3 ediciones en el que GvG se activa durante 2 horas. El objetivo es destruir el Emperium de un castillo.",
-    "automatic": true,
-    "htmlFile": "es/96-798e572afa6fedc250e6.html"
+    "htmlFile": "es/96-4d00e4acc97076f8346b.html"
   },
   {
     "localModifiedAt": "2026-12-10T17:38:15.236Z",
@@ -600,24 +582,22 @@
     "htmlFile": "es/98-4f272f315c5b6a5d2572.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:52:42.000Z",
+    "localModifiedAt": "2026-12-10T17:52:44.452Z",
     "id": 99,
     "locale": "en",
     "sourceRevision": 49850,
     "title": "Battlegrounds",
-    "description": "Two armies compete for control of Maroll. The objectives and team sizes depend on the battleground.",
-    "automatic": true,
-    "htmlFile": "en/99-77becbb10cf8ba4ae1c2.html"
+    "description": "Historical bRO battlegrounds guide covering Tierra Gorge, Flavius Arena and Krieger von Midgard, their rules and rewards.",
+    "htmlFile": "en/99-8f4eb9e1eaedee691499.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:52:42.000Z",
+    "localModifiedAt": "2026-12-10T17:52:44.452Z",
     "id": 99,
     "locale": "es",
     "sourceRevision": 49850,
     "title": "Campos de batalla",
-    "description": "Dos ejércitos se disputan el control de Maroll. Los objetivos y el número de participantes dependen del campo de batalla.",
-    "automatic": true,
-    "htmlFile": "es/99-14c497436d4342e511bf.html"
+    "description": "Guía histórica de los campos de batalla de bRO. Incluye las reglas y recompensas del Desfiladero de Tierra, la Arena de Flavius y Krieger von Midgard.",
+    "htmlFile": "es/99-794f9545150d921f9fbd.html"
   },
   {
     "localModifiedAt": "2026-12-10T14:24:15.820Z",
@@ -638,24 +618,22 @@
     "htmlFile": "es/100-30ea11ca00bc06b4088a.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:52:42.000Z",
+    "localModifiedAt": "2026-12-10T17:55:09.296Z",
     "id": 102,
     "locale": "en",
     "sourceRevision": 52067,
     "title": "Cards",
     "description": "Insert monster cards into slotted equipment to gain special bonuses.",
-    "automatic": true,
-    "htmlFile": "en/102-c201a747780b23e95065.html"
+    "htmlFile": "en/102-c76f8b9a4f617de6b721.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:52:42.000Z",
+    "localModifiedAt": "2026-12-10T17:55:09.296Z",
     "id": 102,
     "locale": "es",
     "sourceRevision": 52067,
     "title": "Cartas",
     "description": "Inserta cartas de monstruos en equipos con ranuras para obtener bonificaciones especiales.",
-    "automatic": true,
-    "htmlFile": "es/102-50f0302755198845f434.html"
+    "htmlFile": "es/102-f618772326539e7df613.html"
   },
   {
     "localModifiedAt": "2026-12-03T14:08:21.000Z",
@@ -720,24 +698,22 @@
     "htmlFile": "es/109-27f722041ca6bc16388e.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 110,
     "locale": "en",
     "sourceRevision": 51783,
     "title": "Mora Enchants",
     "description": "Spend Mora Coins to obtain and enchant equipment in Mora.",
-    "automatic": true,
-    "htmlFile": "en/110-583e65c7e4d0bc480eda.html"
+    "htmlFile": "en/110-470ed789ac941c0dc116.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 110,
     "locale": "es",
     "sourceRevision": 51783,
     "title": "Encantamientos de Mora",
     "description": "Usa monedas de Mora para conseguir y encantar equipo en Mora.",
-    "automatic": true,
-    "htmlFile": "es/110-4e8b19e54e3b24d972a9.html"
+    "htmlFile": "es/110-90824fac1019d5218fa2.html"
   },
   {
     "localModifiedAt": "2026-12-10T17:40:56.031Z",
@@ -994,22 +970,22 @@
     "htmlFile": "es/129-36469fa7e1b113648c5e.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:39:32.373Z",
+    "localModifiedAt": "2026-12-10T17:55:09.296Z",
     "id": 130,
     "locale": "en",
     "sourceRevision": 42662,
     "title": "Lighthalzen",
     "description": "Lightal Zenit Zerter founded Lighthalzen and Rekenber Corporation, which funds scientific research.",
-    "htmlFile": "en/130-117373702919caf2968b.html"
+    "htmlFile": "en/130-21cc9c20b8623c8046fe.html"
   },
   {
-    "localModifiedAt": "2026-12-03T18:29:00.000Z",
+    "localModifiedAt": "2026-12-10T17:55:09.296Z",
     "id": 130,
     "locale": "es",
     "sourceRevision": 42662,
     "title": "Lighthalzen",
     "description": "Lightal Zenit Zerter fundó Lighthalzen y la Corporación Rekenber, que financia investigaciones científicas.",
-    "htmlFile": "es/130-de86d2c601ad330e9ae0.html"
+    "htmlFile": "es/130-5fbfe56b3459452ca66a.html"
   },
   {
     "localModifiedAt": "2026-12-03T14:08:21.000Z",
@@ -1732,22 +1708,22 @@
     "htmlFile": "es/175-b580061c78dad9481d5e.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:52:42.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 176,
     "locale": "en",
     "sourceRevision": 51982,
     "title": "Focused Arrow Strike",
     "description": "Fires an arrow that hits the target and nearby enemies. The attack can deal critical damage and gains +50 CRIT.",
-    "htmlFile": "en/176-17dee9bab269b86708ad.html"
+    "htmlFile": "en/176-55ccb39e860f9ad9fbf4.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:52:42.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 176,
     "locale": "es",
     "sourceRevision": 51982,
     "title": "Tiro Certero",
     "description": "Dispara una flecha que alcanza al objetivo y a los enemigos cercanos. El ataque puede causar daño crítico y obtiene +50 de CRIT.",
-    "htmlFile": "es/176-cef25826177dc0dd5cb0.html"
+    "htmlFile": "es/176-624c824d11c52cd65389.html"
   },
   {
     "localModifiedAt": "2026-12-03T14:52:42.000Z",
@@ -1930,22 +1906,22 @@
     "htmlFile": "es/186-474750cb62daaa1447d3.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:52:42.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 187,
     "locale": "en",
     "sourceRevision": 47636,
     "title": "Cluster Bomb",
     "description": "Sets a trap on the ground. Deals melee physical damage of the element Neutral in a 7×7 area. Damage depends on the level of Trap Research.",
-    "htmlFile": "en/187-a6c9647a28bd1c85dc5c.html"
+    "htmlFile": "en/187-39b79be5730712038da2.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:52:42.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 187,
     "locale": "es",
     "sourceRevision": 47636,
     "title": "Bomba de Tiempo",
     "description": "Coloca una trampa en el suelo. Inflige daño físico cuerpo a cuerpo de elemento Neutral en un área de 7×7 celdas. El daño depende del nivel de Investigación de Trampas.",
-    "htmlFile": "es/187-b3e82fae4e340ad272cb.html"
+    "htmlFile": "es/187-9a5f240d502929ae61f4.html"
   },
   {
     "localModifiedAt": "2026-12-03T14:52:42.000Z",
@@ -1984,22 +1960,22 @@
     "htmlFile": "es/189-21cda287689a78f967b3.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:52:42.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 190,
     "locale": "en",
     "sourceRevision": 51987,
     "title": "Aimed Bolt",
     "description": "Fires an arrow that deals ranged physical damage to one target. Fear Breeze increases the damage.",
-    "htmlFile": "en/190-2ced719e47ad855e126b.html"
+    "htmlFile": "en/190-c48a4374c36346117cf4.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:52:42.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 190,
     "locale": "es",
     "sourceRevision": 51987,
     "title": "Flecha Dirigida",
     "description": "Dispara una flecha que inflige daño físico a distancia a un objetivo. Viento Aterrador aumenta el daño.",
-    "htmlFile": "es/190-7e6a28f7cce105fdde47.html"
+    "htmlFile": "es/190-b7605b81ef612a57d8cb.html"
   },
   {
     "localModifiedAt": "2026-12-03T14:52:42.000Z",
@@ -2182,22 +2158,22 @@
     "htmlFile": "es/200-350a4fc90b7ce967f58f.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:52:42.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 201,
     "locale": "en",
     "sourceRevision": 51986,
     "title": "Arrow Storm",
     "description": "Fires arrows at the target, dealing ranged physical damage to nearby enemies. Deals more damage while under the effect of Fear Breeze. Damage = [Base damage × (Base Level ÷ 100)]%",
-    "htmlFile": "en/201-049378c2eb33192c767b.html"
+    "htmlFile": "en/201-4d31e921199cd64cd848.html"
   },
   {
-    "localModifiedAt": "2026-12-10T17:48:44.880Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 201,
     "locale": "es",
     "sourceRevision": 51986,
     "title": "Tormenta de Flechas",
     "description": "Dispara flechas al objetivo e inflige daño físico a distancia a los enemigos cercanos. Inflige más daño mientras está activo el efecto de Viento Aterrador.",
-    "htmlFile": "es/201-d203c8ce7521625fe132.html"
+    "htmlFile": "es/201-0380baaa1a0ff978b751.html"
   },
   {
     "localModifiedAt": "2026-12-03T14:52:42.000Z",
@@ -2562,22 +2538,22 @@
     "htmlFile": "es/223-4613ba6942cddc50010e.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:05:22.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 225,
     "locale": "en",
     "sourceRevision": 51286,
     "title": "Arrow Vulcan",
     "description": "Fires a barrage of arrows at one target. Deals ranged physical damage based on the element of the equipped ammunition. Damage = {[Base damage] × (Base Level ÷ 100)}%",
-    "htmlFile": "en/225-84906e0b58d36bdcb776.html"
+    "htmlFile": "en/225-9a1ac675848b8311ba41.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:05:22.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 225,
     "locale": "es",
     "sourceRevision": 51286,
     "title": "Volcán Flecha",
     "description": "Dispara una ráfaga de flechas contra un objetivo. Inflige daño físico a distancia según el elemento de la munición equipada. Daño = {[Daño base] × (nivel base ÷ 100)}%",
-    "htmlFile": "es/225-c57a9e5227378f7ebcbb.html"
+    "htmlFile": "es/225-b6bc36129c3f15069ee7.html"
   },
   {
     "localModifiedAt": "2026-12-03T15:05:22.000Z",
@@ -2778,22 +2754,22 @@
     "htmlFile": "es/236-68b9f4d6cab37a74ef39.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:55:48.904Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 237,
     "locale": "en",
     "sourceRevision": 51416,
     "title": "Reverberation",
     "description": "Sends a sound wave through the target and nearby enemies. Deals magic damage based on the element of the equipped arrow.",
-    "htmlFile": "en/237-94667d6155130522b9cb.html"
+    "htmlFile": "en/237-dcbc892463351593534f.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:55:48.904Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 237,
     "locale": "es",
     "sourceRevision": 51416,
     "title": "Reverberación",
     "description": "Envía una onda sonora que alcanza al objetivo y a los enemigos cercanos. Inflige daño mágico según el elemento de la flecha equipada.",
-    "htmlFile": "es/237-408756d74b2d909dc538.html"
+    "htmlFile": "es/237-8276c883c98dd1dfa4f7.html"
   },
   {
     "localModifiedAt": "2026-12-03T15:25:33.000Z",
@@ -2814,22 +2790,22 @@
     "htmlFile": "es/238-4aedac097e5e8eb4067e.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:25:33.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 239,
     "locale": "en",
     "sourceRevision": 51415,
     "title": "Metallic Sound",
     "description": "Emits two high-pitched sounds. Deals Neutral magic damage to the target.",
-    "htmlFile": "en/239-3976bd57d716e2028846.html"
+    "htmlFile": "en/239-eed757f191bae5d7ed77.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:25:33.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 239,
     "locale": "es",
     "sourceRevision": 51415,
     "title": "Sonido Metálico",
     "description": "Emite dos sonidos agudos. Inflige daño mágico de elemento Neutral al objetivo.",
-    "htmlFile": "es/239-68d09732b045852a53b7.html"
+    "htmlFile": "es/239-7b5ca639031f8069a492.html"
   },
   {
     "localModifiedAt": "2026-12-03T16:09:56.000Z",
@@ -3662,58 +3638,58 @@
     "htmlFile": "es/286-4af50efa6affb8091377.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:25:33.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 287,
     "locale": "en",
     "sourceRevision": 52038,
     "title": "Ignition Break",
     "description": "Deals melee physical damage in a 9×9 area centered on you. The attack can deal critical damage.",
-    "htmlFile": "en/287-07e17569e48df6dab796.html"
+    "htmlFile": "en/287-76f504bc90da52a0db78.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:25:33.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 287,
     "locale": "es",
     "sourceRevision": 52038,
     "title": "Explosión Ígnea",
     "description": "Inflige daño físico cuerpo a cuerpo en un área de 9×9 celdas centrada en ti. El ataque puede causar daño crítico.",
-    "htmlFile": "es/287-7e3a679921ac0e715327.html"
+    "htmlFile": "es/287-c0cde17336ef49eab784.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:25:33.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 288,
     "locale": "en",
     "sourceRevision": 51360,
     "title": "Hundred Spears",
     "description": "Gives your spear additional points. Hits the target 5 times and deals ranged physical damage to nearby enemies. The damage depends on your level of Clashing Spiral.",
-    "htmlFile": "en/288-d54c7b6db0a9ea6c8154.html"
+    "htmlFile": "en/288-7bd044aad68ab27bb903.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:25:33.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 288,
     "locale": "es",
     "sourceRevision": 51360,
     "title": "Cien Lanzas",
     "description": "Añade puntas a la lanza. Golpea al objetivo 5 veces e inflige daño físico a distancia a los enemigos cercanos. El daño depende de tu nivel de Espiral Perforante.",
-    "htmlFile": "es/288-b97536bb773bfeb5ee7e.html"
+    "htmlFile": "es/288-acfd69f74683b7a55b46.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:49:29.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 289,
     "locale": "en",
     "sourceRevision": 51651,
     "title": "Sonic Wave",
     "description": "Deals ranged physical damage with a sonic wave. The attack can deal critical damage and gains accuracy as its level increases.",
-    "htmlFile": "en/289-6cb75d8386da2a7684a4.html"
+    "htmlFile": "en/289-fd48a2bfdeeaa79bd2bc.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:49:29.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 289,
     "locale": "es",
     "sourceRevision": 51651,
     "title": "Onda Sónica",
     "description": "Inflige daño físico a distancia con una onda sonora. El ataque puede causar daño crítico y gana precisión conforme sube su nivel.",
-    "htmlFile": "es/289-3014a0d7cb23695e2212.html"
+    "htmlFile": "es/289-af9a7a928bb34ba7f263.html"
   },
   {
     "localModifiedAt": "2026-12-03T15:49:29.000Z",
@@ -3770,40 +3746,40 @@
     "htmlFile": "es/292-1444133fa7e7a012980a.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:49:29.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 294,
     "locale": "en",
     "sourceRevision": 51355,
     "title": "Dragon's Breath",
     "description": "Commands the dragon to breathe over an area. Has a 15% chance to inflict Burning for 10 seconds. Deals ranged physical damage. Its default element is Fire and it ignores Flee.",
-    "htmlFile": "en/294-e17a03c5c2774ff46bd5.html"
+    "htmlFile": "en/294-87a887da2df170af4c56.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:49:29.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 294,
     "locale": "es",
     "sourceRevision": 51355,
     "title": "Aliento de Dragón",
     "description": "Ordena al dragón que sople sobre un área. Tiene un 15% de probabilidad de causar Ignición durante 10 segundos.",
-    "htmlFile": "es/294-02f3fa91e7d3bd1e7435.html"
+    "htmlFile": "es/294-4979ed2861dc0ca565e3.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:49:29.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 295,
     "locale": "en",
     "sourceRevision": 51794,
     "title": "Wind Cutter",
     "description": "Swings the weapon to cut the wind around you. The type of physical damage depends on your weapon: With a two-handed sword, the skill hits twice.",
-    "htmlFile": "en/295-ac8beafdb5d4515ab175.html"
+    "htmlFile": "en/295-a68b6d96adaeef08e8e2.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:49:29.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 295,
     "locale": "es",
     "sourceRevision": 51794,
     "title": "Ráfaga Cortante",
     "description": "Blandes el arma y cortas el viento a tu alrededor. El tipo de daño físico depende del arma que lleves: Con un mandoble, la habilidad golpea dos veces.",
-    "htmlFile": "es/295-93e0059e90fa3e4642fc.html"
+    "htmlFile": "es/295-89509245c5998d60d47e.html"
   },
   {
     "localModifiedAt": "2026-12-03T15:49:29.000Z",
@@ -4296,22 +4272,22 @@
     "htmlFile": "es/323-a4ea96d653fa8327fde0.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:49:29.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 324,
     "locale": "en",
     "sourceRevision": 51201,
     "title": "Gloria Domini",
     "description": "Calls down a great cross onto the target. Deals magic damage of the element Holy to one target. Damage = {[(skill level × 150) + 500] × (Base Level ÷ 100)}%",
-    "htmlFile": "en/324-309d958813c5e17ba4bf.html"
+    "htmlFile": "en/324-0752b7bbf9784d31586d.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:49:29.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 324,
     "locale": "es",
     "sourceRevision": 51201,
     "title": "Gloria Domini",
     "description": "Invoca una gran cruz que cae sobre el objetivo. Inflige daño mágico de elemento Sagrado a un solo objetivo. Daño = {[(nivel de habilidad × 150) + 500] × (nivel base ÷ 100)}%",
-    "htmlFile": "es/324-6aa49090ddb7dc13d780.html"
+    "htmlFile": "es/324-e2a3c827baa2bc86ac03.html"
   },
   {
     "localModifiedAt": "2026-12-03T15:49:29.000Z",
@@ -4350,22 +4326,22 @@
     "htmlFile": "es/326-3bf113be12f7c35d9ea0.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:49:29.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 327,
     "locale": "en",
     "sourceRevision": 51368,
     "title": "Earth Drive",
     "description": "Slams your shield into the ground around you. Deals melee physical damage even to targets using Hiding, revealing them. Destroys ground spells in the area around the impact.",
-    "htmlFile": "en/327-8d3189f27e97c1fa2046.html"
+    "htmlFile": "en/327-9aabc308f3bf2356305a.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:49:29.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 327,
     "locale": "es",
     "sourceRevision": 51368,
     "title": "Golpe de Tierra",
     "description": "Golpeas con el escudo el suelo a tu alrededor. Inflige daño físico cuerpo a cuerpo incluso a los objetivos que usen Ocultarse, y los revela.",
-    "htmlFile": "es/327-06e94e3dfabafcdc0225.html"
+    "htmlFile": "es/327-236138e2a93b74ca376b.html"
   },
   {
     "localModifiedAt": "2026-12-03T15:49:29.000Z",
@@ -4404,22 +4380,22 @@
     "htmlFile": "es/329-9c118ca08f5d042ea337.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:49:29.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 330,
     "locale": "en",
     "sourceRevision": 51636,
     "title": "Cannon Spear",
     "description": "Thrusts the spear to deal ranged physical damage to the target and nearby enemies. The attack can deal critical damage.(learn more) The critical hit chance equals your CRIT stat.",
-    "htmlFile": "en/330-1b48735312482e64d391.html"
+    "htmlFile": "en/330-680609c349be7ad4fee2.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:49:29.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 330,
     "locale": "es",
     "sourceRevision": 51636,
     "title": "Lanza Cañón",
     "description": "Lanza una estocada que inflige daño físico a distancia al objetivo y a los enemigos cercanos. El ataque puede causar daño crítico.(más información)",
-    "htmlFile": "es/330-f0ce787f918cd0705958.html"
+    "htmlFile": "es/330-2735d045f8a9b8ef1410.html"
   },
   {
     "localModifiedAt": "2026-12-03T15:49:29.000Z",
@@ -4530,22 +4506,22 @@
     "htmlFile": "es/336-56c76e89657a267f5cba.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:55:48.904Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 337,
     "locale": "en",
     "sourceRevision": 51362,
     "title": "Overbrand",
     "description": "Swings the spear to deal melee physical damage to all nearby enemies. Deals more damage if you have the Overbrand Ready. Damage = [(base damage + STR + DEX) × (Base Level ÷ 100)]%",
-    "htmlFile": "en/337-60caebf8994256480f7f.html"
+    "htmlFile": "en/337-dee8c6aad020a0d618c3.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:55:48.904Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 337,
     "locale": "es",
     "sourceRevision": 51362,
     "title": "Marca Dominante",
     "description": "Blandes la lanza e infliges daño físico cuerpo a cuerpo a todos los enemigos cercanos. Inflige más daño si tienes el estado Marca de Blanco Lista.",
-    "htmlFile": "es/337-e1552f8febe0bfe7a88e.html"
+    "htmlFile": "es/337-98fce4841d9ae76d158f.html"
   },
   {
     "localModifiedAt": "2026-12-03T15:49:29.000Z",
@@ -4620,22 +4596,22 @@
     "htmlFile": "es/343-e4957e5669019f1d2f75.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:49:29.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 344,
     "locale": "en",
     "sourceRevision": 51364,
     "title": "Vanishing Point",
     "description": "Thrusts your spear at one target, dealing ranged physical damage. Damage depends on your level of Bash. Higher skill levels improve the Hit of the attack.",
-    "htmlFile": "en/344-1919ac4b4d6b088f4fa5.html"
+    "htmlFile": "en/344-2c1afe304bb8c925a4de.html"
   },
   {
-    "localModifiedAt": "2026-12-10T17:48:44.880Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 344,
     "locale": "es",
     "sourceRevision": 51364,
     "title": "Punto de Fuga",
     "description": "Atacas a un objetivo con la lanza y le infliges daño físico a distancia. El daño depende de tu nivel de Golpe Fulminante.",
-    "htmlFile": "es/344-cbd167b8b1b3252b2c37.html"
+    "htmlFile": "es/344-b30e2de5505dc846e402.html"
   },
   {
     "localModifiedAt": "2026-12-03T16:09:56.000Z",
@@ -4746,22 +4722,22 @@
     "htmlFile": "es/350-679c9f0896a24db5fd29.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:03:13.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 351,
     "locale": "en",
     "sourceRevision": 51207,
     "title": "Sonic Blow",
     "description": "Strike the target eight times in quick succession with a katar. Deals melee physical damage with a chance to inflict Stun.",
-    "htmlFile": "en/351-7038c7ed0990e4d5480e.html"
+    "htmlFile": "en/351-a0d7d2c10be8c195cbc3.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:03:13.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 351,
     "locale": "es",
     "sourceRevision": 51207,
     "title": "Impacto Sónico",
     "description": "Golpea al objetivo ocho veces seguidas con un katar. Inflige daño físico cuerpo a cuerpo y puede causar Aturdimiento.",
-    "htmlFile": "es/351-d99e7a15e32bd2e73fe6.html"
+    "htmlFile": "es/351-29dc60cceb7bae26951e.html"
   },
   {
     "localModifiedAt": "2026-12-03T16:03:13.000Z",
@@ -4890,22 +4866,22 @@
     "htmlFile": "es/358-42ffbfec160a33e395a1.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:03:13.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 359,
     "locale": "en",
     "sourceRevision": 51635,
     "title": "Soul Destroyer",
     "description": "Deals ranged physical damage. The chance to land a critical hit equals half your CRIT.",
-    "htmlFile": "en/359-c81c4c6d838d0beb859f.html"
+    "htmlFile": "en/359-7c12a3fd703e3277a212.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:03:13.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 359,
     "locale": "es",
     "sourceRevision": 51635,
     "title": "Destructor de Almas",
     "description": "Inflige daño físico a distancia. La probabilidad de asestar un golpe crítico equivale a la mitad de tu CRIT.",
-    "htmlFile": "es/359-44470167118f197a506c.html"
+    "htmlFile": "es/359-b43935cb03150ff17982.html"
   },
   {
     "localModifiedAt": "2026-12-03T16:03:13.000Z",
@@ -4998,22 +4974,22 @@
     "htmlFile": "es/365-abe5e10e01c8870f1eea.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:03:13.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 366,
     "locale": "en",
     "sourceRevision": 51381,
     "title": "Cross Ripper Slasher",
     "description": "Throw your katars at the target. Requires an active Spin Count from Rolling Cutter. Deals ranged physical damage to the target.",
-    "htmlFile": "en/366-1b7a1d9642ed2ff79d87.html"
+    "htmlFile": "en/366-156fb85f0c29c6d96daa.html"
   },
   {
-    "localModifiedAt": "2026-12-10T17:48:44.880Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 366,
     "locale": "es",
     "sourceRevision": 51381,
     "title": "Hoja Cruzada Giratoria",
     "description": "Lanza tus katares al objetivo. Requiere tener activo el recuento de giros de Espiral Cortante. Inflige daño físico a distancia al objetivo.",
-    "htmlFile": "es/366-8cfd58e167fa783069da.html"
+    "htmlFile": "es/366-0f4c9e144389a2ba1956.html"
   },
   {
     "localModifiedAt": "2026-12-10T15:14:34.415Z",
@@ -5090,40 +5066,40 @@
     "htmlFile": "es/370-516e58c93972be5d86a9.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:03:13.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 371,
     "locale": "en",
     "sourceRevision": 51380,
     "title": "Rolling Cutter",
     "description": "Spins the katar to strike nearby opponents. Deals melee physical damage in the area. Each spin adds 1 to your Spin Count for a maximum of 10.",
-    "htmlFile": "en/371-efa10ec19d1ebd2736f0.html"
+    "htmlFile": "en/371-1d359a2bfe26b1fc5cd9.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:03:13.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 371,
     "locale": "es",
     "sourceRevision": 51380,
     "title": "Espiral Cortante",
     "description": "Gira el katar para golpear a los oponentes cercanos. Inflige daño físico cuerpo a cuerpo en el área. Cada vuelta suma 1 al recuento de giros hasta un máximo de 10.",
-    "htmlFile": "es/371-9c9755599930b9ffc2b0.html"
+    "htmlFile": "es/371-baf34a6c2996208f150a.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:55:48.904Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 372,
     "locale": "en",
     "sourceRevision": 51649,
     "title": "Cross Impact",
     "description": "Closes the distance to the target and deals melee physical damage. The chance to land a critical hit equals half your CRIT.",
-    "htmlFile": "en/372-c8d0b2a7015e48dc163f.html"
+    "htmlFile": "en/372-02ad5e8c9f9ad150c70b.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:55:48.904Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 372,
     "locale": "es",
     "sourceRevision": 51649,
     "title": "Impacto Cruzado",
     "description": "Te acerca al objetivo e inflige daño físico cuerpo a cuerpo. La probabilidad de asestar un golpe crítico equivale a la mitad de tu CRIT.",
-    "htmlFile": "es/372-8b2f611aeedd58785c60.html"
+    "htmlFile": "es/372-3235f9d6c11def018276.html"
   },
   {
     "localModifiedAt": "2026-12-03T16:03:13.000Z",
@@ -5252,22 +5228,22 @@
     "htmlFile": "es/379-3effc564f8686a46508e.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:09:56.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 380,
     "locale": "en",
     "sourceRevision": 51382,
     "title": "Counter Slash",
     "description": "Requires the following stance: Counter Stance. Retaliate against an enemy attack. Deals melee physical damage and ignores the DEF of nearby opponents.",
-    "htmlFile": "en/380-a12795f470f1663c55d9.html"
+    "htmlFile": "en/380-bebf774ee0ef97bff889.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:09:56.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 380,
     "locale": "es",
     "sourceRevision": 51382,
     "title": "Contragolpe",
     "description": "Requiere la siguiente postura: Postura contraria. Contraataca tras un ataque enemigo. Inflige daño físico cuerpo a cuerpo e ignora la DEF de los enemigos cercanos.",
-    "htmlFile": "es/380-d5f5188f02cd1b63fb77.html"
+    "htmlFile": "es/380-39eaf1051260bd3ae685.html"
   },
   {
     "localModifiedAt": "2026-12-03T16:03:13.000Z",
@@ -5762,22 +5738,22 @@
     "htmlFile": "es/408-df3b2612640b802ab123.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:09:56.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 409,
     "locale": "en",
     "sourceRevision": 51385,
     "title": "Triangle Shot",
     "description": "Draws a triangle with 3 arrows. Deals ranged physical damage to one target. Damage = {[base damage + (AGI × 3)] × (Base Level ÷ 100)}%",
-    "htmlFile": "en/409-53d62ec5828fb464d5af.html"
+    "htmlFile": "en/409-6779314509562b59ff26.html"
   },
   {
-    "localModifiedAt": "2026-12-10T17:48:44.880Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 409,
     "locale": "es",
     "sourceRevision": 51385,
     "title": "Tiro Triangular",
     "description": "Dibuja un triángulo con 3 flechas. Inflige daño físico a distancia a un solo objetivo. Daño = {[daño base + (AGI × 3)] × (nivel base ÷ 100)}%",
-    "htmlFile": "es/409-61172431e368c6235116.html"
+    "htmlFile": "es/409-8737da66afd832695830.html"
   },
   {
     "localModifiedAt": "2026-12-03T16:09:56.000Z",
@@ -6428,22 +6404,22 @@
     "htmlFile": "es/446-8a9994891b904a205d5e.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:21:16.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 447,
     "locale": "en",
     "sourceRevision": 51392,
     "title": "Earth Strain",
     "description": "Start an earthquake at the selected point. Spikes travel across the ground in a straight line for 15 cells. Deals magic damage of the following element: Earth to enemies hit.",
-    "htmlFile": "en/447-52a4c69eb29f977b9ee5.html"
+    "htmlFile": "en/447-0e1ab605689b0e57dc9e.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:21:16.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 447,
     "locale": "es",
     "sourceRevision": 51392,
     "title": "Temblor Sísmico",
     "description": "Provoca un temblor en el punto elegido. Las púas recorren el suelo en línea recta a lo largo de 15 celdas. Inflige daño mágico de elemento Tierra a los enemigos alcanzados.",
-    "htmlFile": "es/447-524d32397c5aa977e02e.html"
+    "htmlFile": "es/447-8e6ca2d5167bda47d96e.html"
   },
   {
     "localModifiedAt": "2026-12-03T16:21:16.000Z",
@@ -6464,40 +6440,40 @@
     "htmlFile": "es/448-a70198194bc156c8db1b.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:21:16.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 449,
     "locale": "en",
     "sourceRevision": 51395,
     "title": "Comet",
     "description": "Summon a massive comet at the selected location. Deals magic damage of the following element: Neutral. Enemies hit are afflicted with Magic Poison.",
-    "htmlFile": "en/449-8c23cb4a65daf47f9574.html"
+    "htmlFile": "en/449-c6ba5cf5e1aca2832f34.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:21:16.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 449,
     "locale": "es",
     "sourceRevision": 51395,
     "title": "Cometa",
     "description": "Invoca un gran cometa en el lugar elegido. Inflige daño mágico de elemento Neutral. Los enemigos alcanzados sufren Veneno mágico. Daño = [daño base × (nivel base ÷ 100)]%",
-    "htmlFile": "es/449-1a3380d38d4a881c0aaf.html"
+    "htmlFile": "es/449-58ddaf8b1e6e137e020f.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:21:16.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 450,
     "locale": "en",
     "sourceRevision": 51391,
     "title": "Chain Lightning",
     "description": "Send a series of lightning strikes through your enemies. Deals magic damage of the following element: Wind to the target. Each subsequent strike hits one nearby enemy at a time.",
-    "htmlFile": "en/450-5f60e2ca208d3af45888.html"
+    "htmlFile": "en/450-3814dc8044cfba1c53c6.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:21:16.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 450,
     "locale": "es",
     "sourceRevision": 51391,
     "title": "Relámpago de Cadena",
     "description": "Lanza una serie de descargas eléctricas que saltan entre los enemigos. Inflige daño mágico de elemento Viento al objetivo.",
-    "htmlFile": "es/450-4dbadfc8b9dbf5007eaa.html"
+    "htmlFile": "es/450-588f28536c1126709fd9.html"
   },
   {
     "localModifiedAt": "2026-12-03T16:21:16.000Z",
@@ -6518,22 +6494,22 @@
     "htmlFile": "es/453-b234660a8493d8fbc69a.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:21:16.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 454,
     "locale": "en",
     "sourceRevision": 51390,
     "title": "Jack Frost",
     "description": "Raise an ice coffin around the target. Deals magic damage of the following element: Water in the area around the target. Enemies affected by Frozen Status take more damage.",
-    "htmlFile": "en/454-a16c77557056ffb67020.html"
+    "htmlFile": "en/454-043ecaeae1a715791d5c.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:21:16.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 454,
     "locale": "es",
     "sourceRevision": 51390,
     "title": "Jack Escarcha",
     "description": "Levanta un ataúd de hielo alrededor del objetivo. Inflige daño mágico de elemento Agua en el área alrededor del objetivo. Los enemigos que sufran Estado Congelado reciben más daño.",
-    "htmlFile": "es/454-5aec13e06b89444be1d7.html"
+    "htmlFile": "es/454-1d1b452b40e8d98756e1.html"
   },
   {
     "localModifiedAt": "2026-12-03T16:21:16.000Z",
@@ -6698,22 +6674,22 @@
     "htmlFile": "es/465-890fbc54c3fd1372d8de.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:34:28.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 466,
     "locale": "en",
     "sourceRevision": 51389,
     "title": "Crimson Rock",
     "description": "Opens a gap through which a meteor falls. Deals magic damage of the element Fire to the target and nearby enemies. Knocks enemies hit back 3 cells.",
-    "htmlFile": "en/466-dd75452e189f8e9c373e.html"
+    "htmlFile": "en/466-00862e2ead4d3bcffeb6.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:34:28.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 466,
     "locale": "es",
     "sourceRevision": 51389,
     "title": "Roca Carmesí",
     "description": "Abre una brecha por la que cae un meteorito. Inflige daño mágico de elemento Fuego al objetivo y a los enemigos cercanos. Empuja a los enemigos alcanzados 3 celdas.",
-    "htmlFile": "es/466-b27026cc61949f894ae9.html"
+    "htmlFile": "es/466-c673785d5eaf4d23c73d.html"
   },
   {
     "localModifiedAt": "2026-12-03T16:34:28.000Z",
@@ -6752,22 +6728,22 @@
     "htmlFile": "es/468-f70ee3deb8239d1548aa.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:34:28.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 469,
     "locale": "en",
     "sourceRevision": 52039,
     "title": "Tetra Vortex",
     "description": "Combine four elemental spheres. Consumes all active spheres and strikes the target 4 times. Each hit deals magic damage of the element of the sphere used for that hit.",
-    "htmlFile": "en/469-ad73c005902890424b23.html"
+    "htmlFile": "en/469-7caeb71065ed01b2b7cf.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:34:28.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 469,
     "locale": "es",
     "sourceRevision": 52039,
     "title": "Tetra Vortex",
     "description": "Combina cuatro esferas elementales. Consume todas las esferas activas y golpea al objetivo 4 veces. Cada golpe inflige daño mágico del elemento de la esfera lanzada en ese golpe.",
-    "htmlFile": "es/469-d31984e2e3715a580c87.html"
+    "htmlFile": "es/469-07a512fcc20b8eb52013.html"
   },
   {
     "localModifiedAt": "2026-12-03T16:34:28.000Z",
@@ -7294,22 +7270,22 @@
     "htmlFile": "es/498-7fbef060065f890e1b58.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:34:28.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 499,
     "locale": "en",
     "sourceRevision": 51400,
     "title": "Earth Grave",
     "description": "Makes sharp roots sprout in the selected area. Deals magic damage of the element Earth, hitting even enemies using Hiding. Can inflict Bleeding.",
-    "htmlFile": "en/499-d3654eefa6bb0bb3a15c.html"
+    "htmlFile": "en/499-ca89d0c88afcfaa72fc6.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:34:28.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 499,
     "locale": "es",
     "sourceRevision": 51400,
     "title": "Tumba de Tierra",
     "description": "Hace brotar raíces puntiagudas en el área seleccionada. Inflige daño mágico de elemento Tierra, incluso a los enemigos que usen Ocultarse. Puede causar Sangrado.",
-    "htmlFile": "es/499-331747357858aaf9b493.html"
+    "htmlFile": "es/499-152f64007c5e43e01092.html"
   },
   {
     "localModifiedAt": "2026-12-03T16:34:28.000Z",
@@ -7348,58 +7324,58 @@
     "htmlFile": "es/501-f50245c4e88e1488183b.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:34:28.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 502,
     "locale": "en",
     "sourceRevision": 51401,
     "title": "Poison Burst",
     "description": "Detonate the poison in the target’s veins. Deals magic damage of the element Poison to the target and nearby enemies.",
-    "htmlFile": "en/502-1ec3a534c5f8b94f80ba.html"
+    "htmlFile": "en/502-af575e83c863cb96c756.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:34:28.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 502,
     "locale": "es",
     "sourceRevision": 51401,
     "title": "Ráfaga Venenosa",
     "description": "Haz estallar el veneno que circula por las venas del objetivo. Inflige daño mágico de elemento Veneno al objetivo y a los enemigos cercanos.",
-    "htmlFile": "es/502-e1afa6971dcc99ea945c.html"
+    "htmlFile": "es/502-957bbc15d9483c98eec4.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:34:28.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 503,
     "locale": "en",
     "sourceRevision": 51399,
     "title": "Varetyr Spear",
     "description": "Call down the spear of the Norse gods on the target and nearby enemies. Deals magic damage of the element Wind. Can inflict Stun. Damage depends on your level of Endow Tornado.",
-    "htmlFile": "en/503-46ba2026e2f48a1401c9.html"
+    "htmlFile": "en/503-83f2fb8727d61ce0bfa2.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:34:28.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 503,
     "locale": "es",
     "sourceRevision": 51399,
     "title": "Estocada Divina",
     "description": "Haz caer la lanza de los dioses nórdicos sobre el objetivo y los enemigos cercanos. Inflige daño mágico de elemento Viento. Puede causar Aturdimiento.",
-    "htmlFile": "es/503-485249ba2566f60051fd.html"
+    "htmlFile": "es/503-c4fe6436994194808c15.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:34:28.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 504,
     "locale": "en",
     "sourceRevision": 51244,
     "title": "Killing Cloud",
     "description": "Create a poison cloud that lasts 5 seconds.",
-    "htmlFile": "en/504-65ff29712673b5a3fb61.html"
+    "htmlFile": "en/504-cdf5bb0e2b835a0d543f.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:34:28.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 504,
     "locale": "es",
     "sourceRevision": 51244,
     "title": "Nube Asesina",
     "description": "Crea una nube de veneno que dura 5 segundos.",
-    "htmlFile": "es/504-595044e3009af723a1b3.html"
+    "htmlFile": "es/504-4edbef0546c4b1f9a4af.html"
   },
   {
     "localModifiedAt": "2026-12-10T15:14:34.415Z",
@@ -7458,22 +7434,22 @@
     "htmlFile": "es/508-66e8b61baa068425fcc8.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:34:28.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 509,
     "locale": "en",
     "sourceRevision": 51398,
     "title": "Diamond Dust",
     "description": "Shower the selected area with ice. Deals magic damage of the element Water.",
-    "htmlFile": "en/509-a8e1ca4b210dccd73803.html"
+    "htmlFile": "en/509-d682fe6118194ea2e6ec.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:34:28.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 509,
     "locale": "es",
     "sourceRevision": 51398,
     "title": "Polvo Diamantino",
     "description": "Haz caer hielo sobre la zona seleccionada. Inflige daño mágico de elemento Agua.",
-    "htmlFile": "es/509-7d4f401742693c357993.html"
+    "htmlFile": "es/509-79f0f50aa4ff911cb68d.html"
   },
   {
     "localModifiedAt": "2026-12-03T16:45:59.000Z",
@@ -8286,22 +8262,22 @@
     "htmlFile": "es/556-2f338ad038b9013aad01.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:45:59.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 557,
     "locale": "en",
     "sourceRevision": 51566,
     "title": "Axe Boomerang",
     "description": "Throw your axe like a boomerang. Deals ranged physical damage and knocks the target back. Damage = {[Base damage] + axe weight} × (Base Level ÷ 100)",
-    "htmlFile": "en/557-53a0e56607354a9187a5.html"
+    "htmlFile": "en/557-ab490d2cc4019d91bd2a.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:45:59.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 557,
     "locale": "es",
     "sourceRevision": 51566,
     "title": "Hacha Bumerán",
     "description": "Lanza tu hacha como un bumerán. Inflige daño físico a distancia y hace retroceder al objetivo. Daño = {[Daño base] + peso del hacha} × (nivel base ÷ 100)",
-    "htmlFile": "es/557-51009fa01fcd48df84d9.html"
+    "htmlFile": "es/557-83180f642a8ebaa04d45.html"
   },
   {
     "localModifiedAt": "2026-12-03T16:45:59.000Z",
@@ -8358,22 +8334,22 @@
     "htmlFile": "es/561-383cef3633eb58540c8f.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:45:59.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 562,
     "locale": "en",
     "sourceRevision": 51569,
     "title": "Power Swing",
     "description": "Strike the target once with your weapon. Deals melee physical damage to a single target. Has a 10% chance to inflict Stun on the target for 2 seconds.",
-    "htmlFile": "en/562-043e409348fa8d05d323.html"
+    "htmlFile": "en/562-b39825465a465b2a43d2.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:45:59.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 562,
     "locale": "es",
     "sourceRevision": 51569,
     "title": "Balanceo de Poder",
     "description": "Golpea al objetivo una vez con tu arma. Inflige daño físico cuerpo a cuerpo a un solo objetivo. Tiene un 10% de probabilidad de causar Aturdimiento al objetivo durante 2 segundos.",
-    "htmlFile": "es/562-576b535bbd35846012c1.html"
+    "htmlFile": "es/562-f29aaa92c9dcfe406e42.html"
   },
   {
     "localModifiedAt": "2026-12-03T16:45:59.000Z",
@@ -8430,22 +8406,22 @@
     "htmlFile": "es/565-ded786977b6fac363954.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:45:59.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 566,
     "locale": "en",
     "sourceRevision": 51560,
     "title": "Arm Cannon",
     "description": "Fire one cannonball at the target. Deals ranged physical damage and ignores the DEF and Flee of nearby enemies. ATK = [base damage × (Base Level ÷ 100)]%",
-    "htmlFile": "en/566-07953a00ad83cdcce588.html"
+    "htmlFile": "en/566-b08b987338b6d3786af4.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:45:59.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 566,
     "locale": "es",
     "sourceRevision": 51560,
     "title": "Cañón de Brazo",
     "description": "Dispara una bala de cañón al objetivo. Inflige daño físico a distancia e ignora la DEF y la evasión de los enemigos cercanos. ATQ = [daño base × (nivel base ÷ 100)]%",
-    "htmlFile": "es/566-c42c3c47eb5bfb6dab56.html"
+    "htmlFile": "es/566-a8853ae9ee0ae3e9cc36.html"
   },
   {
     "localModifiedAt": "2026-12-03T16:45:59.000Z",
@@ -8466,22 +8442,22 @@
     "htmlFile": "es/567-c83d692f7b2008820650.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:55:48.904Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 568,
     "locale": "en",
     "sourceRevision": 51699,
     "title": "Axe Tornado",
     "description": "Spin your axe to create a whirlwind. Deals melee physical damage to surrounding enemies. If the Axe Stomp status is active, damage increases.",
-    "htmlFile": "en/568-c92dad3141c154466128.html"
+    "htmlFile": "en/568-2675bbac041d824418b3.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:55:48.904Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 568,
     "locale": "es",
     "sourceRevision": 51699,
     "title": "Tornado de Hacha",
     "description": "Gira el hacha para crear un torbellino. Inflige daño físico cuerpo a cuerpo a los enemigos que te rodean. Si el estado Hachazo está activo, el daño aumenta.",
-    "htmlFile": "es/568-8031d5d8a2daf79a86db.html"
+    "htmlFile": "es/568-d63961a3cf4a0cc5f2fe.html"
   },
   {
     "localModifiedAt": "2026-12-03T17:11:20.000Z",
@@ -8556,22 +8532,22 @@
     "htmlFile": "es/572-48d51390df9e0383fa30.html"
   },
   {
-    "localModifiedAt": "2026-12-03T17:11:20.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 573,
     "locale": "en",
     "sourceRevision": 51565,
     "title": "Vulcan Arm",
     "description": "Fire the Madogear’s mounted gun to hit the target once. Deals ranged physical damage to enemies in a 5 × 5 area around the target.",
-    "htmlFile": "en/573-42fea021d112a7f87eb1.html"
+    "htmlFile": "en/573-13e263d4e900e4eae47a.html"
   },
   {
-    "localModifiedAt": "2026-12-03T17:11:20.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 573,
     "locale": "es",
     "sourceRevision": 51565,
     "title": "Brazo Vulcano",
     "description": "Usa la ametralladora del Meca mágico para golpear una vez al objetivo. Inflige daño físico a distancia a los enemigos en las 5 × 5 casillas que rodean al objetivo.",
-    "htmlFile": "es/573-678fcce72a5f088f3561.html"
+    "htmlFile": "es/573-1753a54a1dc60e1acc79.html"
   },
   {
     "localModifiedAt": "2026-12-03T17:11:20.000Z",
@@ -8628,22 +8604,22 @@
     "htmlFile": "es/576-28d1ca4b5027646c911e.html"
   },
   {
-    "localModifiedAt": "2026-12-03T17:11:20.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 577,
     "locale": "en",
     "sourceRevision": 51559,
     "title": "Knuckle Boost",
     "description": "Launch the Madogear’s fist to strike one target once. Deals ranged physical damage. Damage = [(base damage + DEX) × (Base Level ÷ 100)]%",
-    "htmlFile": "en/577-56bf2f2208229b922818.html"
+    "htmlFile": "en/577-3c3e34029c06da09a9d0.html"
   },
   {
-    "localModifiedAt": "2026-12-03T17:11:20.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 577,
     "locale": "es",
     "sourceRevision": 51559,
     "title": "Propulsión de Puño de Acero",
     "description": "Dispara el puño del Meca mágico para golpear una vez a un objetivo. Inflige daño físico a distancia. Daño = [(daño base + DES) × (nivel base ÷ 100)]%",
-    "htmlFile": "es/577-1e0ee4010a1337114e33.html"
+    "htmlFile": "es/577-569c96ec746710869472.html"
   },
   {
     "localModifiedAt": "2026-12-03T17:11:20.000Z",
@@ -9132,22 +9108,22 @@
     "htmlFile": "es/605-021c45240aa90212da99.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:52:42.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 606,
     "locale": "en",
     "sourceRevision": 51573,
     "title": "Acid Bomb",
     "description": "Combines an Acid Bottle with a Bottle Grenade. Deals ranged physical damage and may break the weapon or armor of the opponent.",
-    "htmlFile": "en/606-68a77ff23b6763c39556.html"
+    "htmlFile": "en/606-9c415018b5e63e6fd19e.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:52:42.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 606,
     "locale": "es",
     "sourceRevision": 51573,
     "title": "Bomba Ácida",
     "description": "Combina una Botella de Ácido con una Botella de granada. Inflige daño físico a distancia y puede romper el arma o la armadura del oponente.",
-    "htmlFile": "es/606-6228ae0896d8f8542659.html"
+    "htmlFile": "es/606-5b98132b2a737778f8d0.html"
   },
   {
     "localModifiedAt": "2026-12-03T14:52:42.000Z",
@@ -9276,22 +9252,22 @@
     "htmlFile": "es/613-bfdc2e24d1f49bca8e83.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:52:42.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 614,
     "locale": "en",
     "sourceRevision": 51376,
     "title": "Cart Cannon",
     "description": "Fires a cannonball from the cannon on the cart. Deals ranged physical damage that ignores DEF of the target and nearby opponents.",
-    "htmlFile": "en/614-32a6d2a2574ae2806a44.html"
+    "htmlFile": "en/614-09d6bcb925cf7ca0cd4d.html"
   },
   {
-    "localModifiedAt": "2026-12-10T17:48:44.880Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 614,
     "locale": "es",
     "sourceRevision": 51376,
     "title": "Cañón de Carreta",
     "description": "Dispara una bala desde el cañón de la carreta. Inflige daño físico a distancia que ignora la DEF del objetivo y de los oponentes cercanos.",
-    "htmlFile": "es/614-bf02e158373b6dea365f.html"
+    "htmlFile": "es/614-e464b7fcd671eda9b50e.html"
   },
   {
     "localModifiedAt": "2026-12-03T14:52:42.000Z",
@@ -9348,40 +9324,40 @@
     "htmlFile": "es/617-665fb9af08dd9f7c6e1c.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:52:42.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 618,
     "locale": "en",
     "sourceRevision": 51378,
     "title": "Crazy Vines",
     "description": "Scatters weeds across the area. Each weed deals ranged physical damage and removes the effects of skills placed on the ground.",
-    "htmlFile": "en/618-8d467dc8b83b677eb9f4.html"
+    "htmlFile": "en/618-97d16566d88be426d235.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:52:42.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 618,
     "locale": "es",
     "sourceRevision": 51378,
     "title": "Enredaderas Locas",
     "description": "Esparce maleza por el área. Cada hierba inflige daño físico a distancia y elimina los efectos de las habilidades colocadas en el suelo.",
-    "htmlFile": "es/618-c11a1796ada7521a7170.html"
+    "htmlFile": "es/618-f299ee15f3c0fbc9b2a8.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:52:42.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 619,
     "locale": "en",
     "sourceRevision": 51574,
     "title": "Spore Explosion",
     "description": "Attaches a spore to the target. The spore then explodes. Deals ranged physical damage around the target. Enemies hit suffer the Spore effect for 5 seconds.",
-    "htmlFile": "en/619-ba6711bbdb21a4033fbe.html"
+    "htmlFile": "en/619-bc98c85637cd844a8baf.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:52:42.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 619,
     "locale": "es",
     "sourceRevision": 51574,
     "title": "Explosión de Espora",
     "description": "Adhiere una espora al objetivo. La espora explota a continuación. Inflige daño físico a distancia alrededor del objetivo.",
-    "htmlFile": "es/619-8bbc77bad53a6d29100d.html"
+    "htmlFile": "es/619-cedbf41d5620c119c693.html"
   },
   {
     "localModifiedAt": "2026-12-03T17:11:20.000Z",
@@ -9456,22 +9432,22 @@
     "htmlFile": "es/623-785344452d89f2d93061.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:52:42.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 624,
     "locale": "en",
     "sourceRevision": 51558,
     "title": "Hell Plant",
     "description": "Plants a carnivorous plant on your armor. Those around you take melee physical damage every 0.3 seconds. Damage depends on the level of Summon Flora.",
-    "htmlFile": "en/624-af6cf5fcf586ec97ee1f.html"
+    "htmlFile": "en/624-e96792cd8d9615e215bc.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:52:42.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 624,
     "locale": "es",
     "sourceRevision": 51558,
     "title": "Planta Infernal",
     "description": "Coloca una planta carnívora en tu armadura. Quienes estén a tu alrededor recibirán daño físico cuerpo a cuerpo cada 0,3 segundos. El daño depende del nivel de Invocar a Flora.",
-    "htmlFile": "es/624-ef8dc0daab38137f59c3.html"
+    "htmlFile": "es/624-2142e0a2db5417f42f80.html"
   },
   {
     "localModifiedAt": "2026-12-03T15:49:29.000Z",
@@ -9528,22 +9504,22 @@
     "htmlFile": "es/627-a749512716c64fca292c.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:49:29.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 628,
     "locale": "en",
     "sourceRevision": 51557,
     "title": "Cart Tornado",
     "description": "Swings your pushcart around you. Deals melee physical damage to nearby enemies. The more weight your cart carries, the more damage the skill deals.",
-    "htmlFile": "en/628-eeeb6d219f930393bd5b.html"
+    "htmlFile": "en/628-94af07ddb8b52094198f.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:49:29.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 628,
     "locale": "es",
     "sourceRevision": 51557,
     "title": "Tornado de Carreta",
     "description": "Gira tu carreta a tu alrededor. Inflige daño físico cuerpo a cuerpo a los enemigos cercanos. Cuanto más peso lleves en la carreta, más daño infliges.",
-    "htmlFile": "es/628-f2e9bfa05b460d700763.html"
+    "htmlFile": "es/628-5df2c9e4c597cc97ab29.html"
   },
   {
     "localModifiedAt": "2026-12-03T16:09:56.000Z",
@@ -9620,22 +9596,22 @@
     "htmlFile": "es/632-3d40050453d3a7d0d2d5.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:49:29.000Z",
+    "localModifiedAt": "2026-12-10T17:55:09.296Z",
     "id": 633,
     "locale": "en",
     "sourceRevision": 49943,
     "title": "Safety Wall",
     "description": "Creates a magic light on the selected cell. The light temporarily blocks melee physical attacks. Higher skill levels increase the HP of the barrier.",
-    "htmlFile": "en/633-3a7562b903f8a47f238d.html"
+    "htmlFile": "en/633-9dc8c6e9d521c059d7c8.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:49:29.000Z",
+    "localModifiedAt": "2026-12-10T17:55:09.296Z",
     "id": 633,
     "locale": "es",
     "sourceRevision": 49943,
     "title": "Barrera de Protección",
     "description": "Crea una luz mágica en la celda seleccionada. La luz bloquea temporalmente los ataques físicos cuerpo a cuerpo. Al subir el nivel de la habilidad, aumentan los HP de la barrera.",
-    "htmlFile": "es/633-d697309d94cf6ba5e28d.html"
+    "htmlFile": "es/633-0bb9f6dcb4e27f8f4398.html"
   },
   {
     "localModifiedAt": "2026-12-03T15:49:29.000Z",
@@ -9764,22 +9740,22 @@
     "htmlFile": "es/640-f1463579b678771c605b.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:49:29.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 641,
     "locale": "en",
     "sourceRevision": 51257,
     "title": "Magnus Exorcismus",
     "description": "Creates a large cross on the ground that sends out a pulse of light every 3 seconds.",
-    "htmlFile": "en/641-20e6aedd3328270f4ecd.html"
+    "htmlFile": "en/641-7e0edb6efc13fd64de52.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:49:29.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 641,
     "locale": "es",
     "sourceRevision": 51257,
     "title": "Magnus Exorcismus",
     "description": "Crea una gran cruz en el suelo que emite un pulso de luz cada 3 segundos.",
-    "htmlFile": "es/641-63346a495c247d73b0a2.html"
+    "htmlFile": "es/641-58174aa9c0e8dc86ef6a.html"
   },
   {
     "localModifiedAt": "2026-12-03T15:25:33.000Z",
@@ -9890,22 +9866,22 @@
     "htmlFile": "es/647-f6f6a865c2c13a1fc273.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:49:29.000Z",
+    "localModifiedAt": "2026-12-10T17:55:09.296Z",
     "id": 648,
     "locale": "en",
     "sourceRevision": 46857,
     "title": "Assumptio",
     "description": "Blesses the target, increasing its DEF and healing received.",
-    "htmlFile": "en/648-4defdeaa3e88ce8d939e.html"
+    "htmlFile": "en/648-65627696aca6482ed93e.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:49:29.000Z",
+    "localModifiedAt": "2026-12-10T17:55:09.296Z",
     "id": 648,
     "locale": "es",
     "sourceRevision": 46857,
     "title": "Assumptio",
     "description": "Bendice al objetivo y aumenta su DEF y la curación que recibe.",
-    "htmlFile": "es/648-323efe61dcb2cebf5e52.html"
+    "htmlFile": "es/648-3e39fa60a070adc3bb35.html"
   },
   {
     "localModifiedAt": "2026-12-03T15:25:33.000Z",
@@ -9962,22 +9938,22 @@
     "htmlFile": "es/651-5fb788b1bb6ac3b6879a.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:49:29.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 652,
     "locale": "en",
     "sourceRevision": 51977,
     "title": "Adoramus",
     "description": "Calls divine light down from the sky. Deals magic damage of the element Holy. If Ancilla is active, the damage element changes to Neutral.",
-    "htmlFile": "en/652-e1e242543720d8562706.html"
+    "htmlFile": "en/652-a6de44baee85e80906f9.html"
   },
   {
-    "localModifiedAt": "2026-12-10T17:48:44.880Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 652,
     "locale": "es",
     "sourceRevision": 51977,
     "title": "Adoramus",
     "description": "Hace descender una luz divina del cielo. Inflige daño mágico de elemento Sagrado. Si Ancilla está activa, el daño pasa a ser de elemento Neutral.",
-    "htmlFile": "es/652-3aa6a1af1dbe0f1d8e34.html"
+    "htmlFile": "es/652-81b37affd5b1c2b68ad1.html"
   },
   {
     "localModifiedAt": "2026-12-03T16:09:56.000Z",
@@ -10106,22 +10082,22 @@
     "htmlFile": "es/659-678216cc26fafc813f06.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:49:29.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 660,
     "locale": "en",
     "sourceRevision": 51404,
     "title": "Duple Light",
     "description": "Summons the lights of Magni and Modi. Each melee physical hit has a chance to trigger either light. Magni’s light deals ranged physical damage.",
-    "htmlFile": "en/660-937f94698e5fcdb1d80b.html"
+    "htmlFile": "en/660-57766803997db2fe9a34.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:49:29.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 660,
     "locale": "es",
     "sourceRevision": 51404,
     "title": "Gemini Lumen",
     "description": "Invoca las luces de Magni y Modi. Cada golpe físico cuerpo a cuerpo puede activar una de las dos luces. La luz de Magni inflige daño físico a distancia.",
-    "htmlFile": "es/660-e21eb6381116baca2aef.html"
+    "htmlFile": "es/660-d9766dcb21d83f4ba24d.html"
   },
   {
     "localModifiedAt": "2026-12-03T15:49:29.000Z",
@@ -10142,22 +10118,22 @@
     "htmlFile": "es/661-cae9392dd146bfe969b8.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:09:56.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 662,
     "locale": "en",
     "sourceRevision": 51978,
     "title": "Judex",
     "description": "Calls down the light of judgment on a target. Deals magic damage of the element Holy on nearby enemies. Damage = [Base damage × (Base Level ÷ 100)]%",
-    "htmlFile": "en/662-65691571f51a0bfbd082.html"
+    "htmlFile": "en/662-de0c06e1078653b3edfa.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:09:56.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 662,
     "locale": "es",
     "sourceRevision": 51978,
     "title": "Judex",
     "description": "Invoca la luz del juicio sobre un objetivo. Inflige daño mágico de elemento Sagrado a los enemigos cercanos. Daño = [Daño base × (nivel base ÷ 100)]%",
-    "htmlFile": "es/662-0c38d16801b2570c05a1.html"
+    "htmlFile": "es/662-ef947a398701a5c3ca9a.html"
   },
   {
     "localModifiedAt": "2026-12-03T15:49:29.000Z",
@@ -10880,40 +10856,40 @@
     "htmlFile": "es/702-ae97dfd75177df15b055.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:49:29.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 703,
     "locale": "en",
     "sourceRevision": 51406,
     "title": "Rampage Blast",
     "description": "Requires Fury. Deals ranged physical damage to enemies around you. Enemies marked by Earth Shaker take extra damage.",
-    "htmlFile": "en/703-3c95bbe954e704bbcb5f.html"
+    "htmlFile": "en/703-8aa3359d4fbfed9d8a11.html"
   },
   {
-    "localModifiedAt": "2026-12-10T17:48:44.880Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 703,
     "locale": "es",
     "sourceRevision": 51406,
     "title": "Ráfaga de Explosiones",
     "description": "Requiere Furia. Inflige daño físico a distancia a los enemigos que te rodean. Los enemigos marcados por Agitador de Tierra reciben más daño.",
-    "htmlFile": "es/703-4ea3428625178c06423b.html"
+    "htmlFile": "es/703-7c7868c4da47757731cf.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:49:29.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 704,
     "locale": "en",
     "sourceRevision": 51405,
     "title": "Tiger Cannon",
     "description": "Requires Fury. Deals melee physical damage to enemies around you. The two parts of the damage depend on your HP and SP maximum values.",
-    "htmlFile": "en/704-8c076812d0e37d0cda45.html"
+    "htmlFile": "en/704-b16b34bab3b2269743c0.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:49:29.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 704,
     "locale": "es",
     "sourceRevision": 51405,
     "title": "Cañón de Tigre",
     "description": "Requiere Furia. Inflige daño físico cuerpo a cuerpo a los enemigos a tu alrededor. Los dos componentes del daño dependen de tus HP y SP máximos.",
-    "htmlFile": "es/704-b3b088ba97beaa6cbfe2.html"
+    "htmlFile": "es/704-144238f65150f55aadeb.html"
   },
   {
     "localModifiedAt": "2026-12-03T15:49:29.000Z",
@@ -10934,22 +10910,22 @@
     "htmlFile": "es/705-9222e77fca000b883d52.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:49:29.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 707,
     "locale": "en",
     "sourceRevision": 51270,
     "title": "Gates of Hell",
     "description": "Opens the gates of the underworld. Deals ranged physical damage of the element Neutral on the target. The lower your HP, the more damage you deal.",
-    "htmlFile": "en/707-9e06aaf76de6707a09c5.html"
+    "htmlFile": "en/707-67cd36f2fb85e0585c36.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:49:29.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 707,
     "locale": "es",
     "sourceRevision": 51270,
     "title": "Puertas del Infierno",
     "description": "Abre las puertas del inframundo. Inflige daño físico a distancia de elemento Neutral al objetivo. Cuando te quedan pocos HP, infliges más daño.",
-    "htmlFile": "es/707-1d5c1f1bf20b785166b8.html"
+    "htmlFile": "es/707-0c6d9c4a80169c388746.html"
   },
   {
     "localModifiedAt": "2026-12-03T15:25:33.000Z",
@@ -11006,22 +10982,22 @@
     "htmlFile": "es/711-e803f764bef898f950bb.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:49:29.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 712,
     "locale": "en",
     "sourceRevision": 51265,
     "title": "Fallen Empire",
     "description": "Strikes the target with your shoulder for melee physical damage. Can only be used after Dragon Combo. You can follow up with Tiger Cannon or Gates of Hell.",
-    "htmlFile": "en/712-2ce7331a37d150e2e5e2.html"
+    "htmlFile": "en/712-13b7d49ed822b0e18226.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:49:29.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 712,
     "locale": "es",
     "sourceRevision": 51265,
     "title": "Imperio Caído",
     "description": "Golpeas al objetivo con el hombro y le infliges daño físico cuerpo a cuerpo. Solo puedes usarla después de Combo de Dragón.",
-    "htmlFile": "es/712-4937cb251b8fa6d58f38.html"
+    "htmlFile": "es/712-3bafc0b391551c3d1ea5.html"
   },
   {
     "localModifiedAt": "2026-12-03T15:49:29.000Z",
@@ -11060,22 +11036,22 @@
     "htmlFile": "es/714-58a6744ccfd48f35ee26.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:49:29.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 715,
     "locale": "en",
     "sourceRevision": 51408,
     "title": "Lightning Ride",
     "description": "Detonates Spirit Spheres in the target area. Each hit deals ranged physical damage. Equipping a knuckle weapon increases the damage.",
-    "htmlFile": "en/715-8d9aa070d3aeb511c804.html"
+    "htmlFile": "en/715-6483737b9509ce170ee3.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:49:29.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 715,
     "locale": "es",
     "sourceRevision": 51408,
     "title": "Ataque Relámpago",
     "description": "Hace estallar esferas espirituales en el área seleccionada. Cada golpe inflige daño físico a distancia. Si equipas una manopla, infliges más daño.",
-    "htmlFile": "es/715-1264b07eaaa3219e9cba.html"
+    "htmlFile": "es/715-74b6bbd0e3c02f32625e.html"
   },
   {
     "localModifiedAt": "2026-12-03T14:52:42.000Z",
@@ -11816,22 +11792,22 @@
     "htmlFile": "es/758-7c1ad2cc4eeee46560d5.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:05:22.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 759,
     "locale": "en",
     "sourceRevision": 51297,
     "title": "Esma",
     "description": "Summons cutting rings of spiritual energy. The rings deal magic damage of the Neutral element to the target. The number of rings increases with skill level.",
-    "htmlFile": "en/759-e66fed7ba33e5e4b98aa.html"
+    "htmlFile": "en/759-bea9773c37b90cdc2cf7.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:05:22.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 759,
     "locale": "es",
     "sourceRevision": 51297,
     "title": "Esma",
     "description": "Invoca anillos cortantes de energía espiritual. Los anillos infligen daño mágico de elemento Neutral al objetivo. La cantidad de anillos aumenta con el nivel de la habilidad.",
-    "htmlFile": "es/759-b958a604ee2cd7bf0e0c.html"
+    "htmlFile": "es/759-1944dd0bb452e0846194.html"
   },
   {
     "localModifiedAt": "2026-12-03T15:05:22.000Z",
@@ -12344,22 +12320,22 @@
     "htmlFile": "es/789-ffc0f378f24516f07208.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:49:29.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 790,
     "locale": "en",
     "sourceRevision": 51437,
     "title": "First Wind",
     "description": "Gathers a powerful gust of wind in the palm of your hand. Deals magic damage of the element Wind to the target and every enemy in a straight line between you and the target.",
-    "htmlFile": "en/790-d6c97a3e44f826f164e8.html"
+    "htmlFile": "en/790-bc5c27111cb6ce143441.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:49:29.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 790,
     "locale": "es",
     "sourceRevision": 51437,
     "title": "Primer Viento",
     "description": "Concentra una ráfaga de viento en la palma de la mano. Inflige daño mágico de elemento Viento al objetivo y a todos los enemigos en línea recta entre ambos.",
-    "htmlFile": "es/790-d2181426128975bef04d.html"
+    "htmlFile": "es/790-6da4f9741f2857b54877.html"
   },
   {
     "localModifiedAt": "2026-12-03T14:52:42.000Z",
@@ -12434,22 +12410,22 @@
     "htmlFile": "es/794-13d256793f4023c57014.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:49:29.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 795,
     "locale": "en",
     "sourceRevision": 51435,
     "title": "Exploding Dragon",
     "description": "Summons a great dragon of flame. Deals magic damage of the element Fire to the target and nearby enemies in a 5×5 area.",
-    "htmlFile": "en/795-90e2db412512d5fef693.html"
+    "htmlFile": "en/795-beed1c89fcf9a2e5cf97.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:49:29.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 795,
     "locale": "es",
     "sourceRevision": 51435,
     "title": "Dragón Explosivo",
     "description": "Invoca un gran dragón de fuego. Inflige daño mágico de elemento Fuego al objetivo y a los enemigos en un área de 5 × 5 celdas a su alrededor.",
-    "htmlFile": "es/795-eaea363015446c62835c.html"
+    "htmlFile": "es/795-908f93eba21166cccd4b.html"
   },
   {
     "localModifiedAt": "2026-12-03T15:25:33.000Z",
@@ -12488,22 +12464,22 @@
     "htmlFile": "es/797-390f90ff2ed1884eea7a.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:49:29.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 798,
     "locale": "en",
     "sourceRevision": 51436,
     "title": "Snow Flake Draft",
     "description": "Drops a huge block of ice from the sky. Deals magic damage of the element Water in a 7×7 area around you. Affected targets have a chance to suffer Freezing.",
-    "htmlFile": "en/798-67eb7bdc1d9d08781a04.html"
+    "htmlFile": "en/798-c04aab5dd939542a0232.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:49:29.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 798,
     "locale": "es",
     "sourceRevision": 51436,
     "title": "Ráfaga de Copos de Nieve",
     "description": "Hace caer un enorme bloque de hielo del cielo. Inflige daño mágico de elemento Agua en un área de 7 × 7 celdas a tu alrededor. Los objetivos alcanzados pueden sufrir Congelación.",
-    "htmlFile": "es/798-ecc58a58a80405af4ab3.html"
+    "htmlFile": "es/798-2add092adbdf8be5479f.html"
   },
   {
     "localModifiedAt": "2026-12-03T15:25:33.000Z",
@@ -14384,22 +14360,22 @@
     "htmlFile": "es/917-8f2c298bc48fd53748a8.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:49:29.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 918,
     "locale": "en",
     "sourceRevision": 51366,
     "title": "Genesis Ray",
     "description": "Channels divine light through your feet to strike enemies around you. Deals magic damage of the element Holy. If Inspiration is active, the damage element changes to Neutral.",
-    "htmlFile": "en/918-49eb1058d598c38cf202.html"
+    "htmlFile": "en/918-3d627ea5061c03082340.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:49:29.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 918,
     "locale": "es",
     "sourceRevision": 51366,
     "title": "Rayo Génesis",
     "description": "Canaliza la luz divina a través de tus pies para golpear a los enemigos que te rodean. Inflige daño mágico de elemento Sagrado.",
-    "htmlFile": "es/918-d5a6a051ced1e3ce9d9c.html"
+    "htmlFile": "es/918-832d09cc04afdeb87966.html"
   },
   {
     "localModifiedAt": "2026-12-03T14:08:21.000Z",
@@ -15536,94 +15512,94 @@
     "htmlFile": "es/1743-cd83a2ccd49391b3613d.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:49:29.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 1744,
     "locale": "en",
     "sourceRevision": 42178,
     "title": "Knight",
     "description": "Knights can ride a Peco Peco to move faster and deal more damage with spears.",
-    "htmlFile": "en/1744-6f7a0ac807a969e02eca.html"
+    "htmlFile": "en/1744-fa37c447bfdf0431c5d2.html"
   },
   {
-    "localModifiedAt": "2026-12-10T17:48:44.880Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 1744,
     "locale": "es",
     "sourceRevision": 42178,
     "title": "Caballero",
     "description": "Los Caballeros pueden montar un Peco Peco para moverse más rápido e infligir más daño con lanzas.",
-    "htmlFile": "es/1744-8c1525784af119d4a0fb.html"
+    "htmlFile": "es/1744-fda2c2041684242c8c3a.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:03:13.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 1745,
     "locale": "en",
     "sourceRevision": 42187,
     "title": "Crusader",
     "description": "Crusaders use their shields both to guard against attacks and to strike their opponents.",
-    "htmlFile": "en/1745-828fd4a90f9e30ff3885.html"
+    "htmlFile": "en/1745-ca8265b4ef39e227915b.html"
   },
   {
-    "localModifiedAt": "2026-12-10T17:48:44.880Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 1745,
     "locale": "es",
     "sourceRevision": 42187,
     "title": "Cruzado",
     "description": "Los Cruzados usan el escudo tanto para protegerse de los ataques como para golpear a sus adversarios.",
-    "htmlFile": "es/1745-a8def68bf2bea6596bb1.html"
+    "htmlFile": "es/1745-6237b3e3b1d8929d202c.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:03:13.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 1746,
     "locale": "en",
     "sourceRevision": 37566,
     "title": "Lord Knight",
     "description": "The Lord Knight job follows High Swordman. Its skill tree includes Bowling Bash and Aura Blade.",
-    "htmlFile": "en/1746-95bd11d33780c0586bc9.html"
+    "htmlFile": "en/1746-cf259680c138c16332b3.html"
   },
   {
-    "localModifiedAt": "2026-12-10T17:48:44.880Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 1746,
     "locale": "es",
     "sourceRevision": 37566,
     "title": "Lord Caballero",
     "description": "Puedes pasar de Espadachín T. a Lord Caballero. Entre sus habilidades están Golpe Expansivo y Aura de Espada.",
-    "htmlFile": "es/1746-b279d47541ccd7b22c75.html"
+    "htmlFile": "es/1746-93861d2d922291bdcd93.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:03:13.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 1747,
     "locale": "en",
     "sourceRevision": 44361,
     "title": "Rune Knight",
     "description": "Rune Knights combine swordsmanship with arcane magic.",
-    "htmlFile": "en/1747-c1e8cf74e33e4923a36d.html"
+    "htmlFile": "en/1747-ae0cc8f5c79c83f6485b.html"
   },
   {
-    "localModifiedAt": "2026-12-10T17:48:44.880Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 1747,
     "locale": "es",
     "sourceRevision": 44361,
     "title": "Caballero Rúnico",
     "description": "Los Caballeros Rúnicos combinan la esgrima con la magia arcana.",
-    "htmlFile": "es/1747-38277b3f535d23f77881.html"
+    "htmlFile": "es/1747-bf31aae77001fefbe62f.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:03:13.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 1748,
     "locale": "en",
     "sourceRevision": 44362,
     "title": "Royal Guard",
     "description": "The Royal Guard job follows Paladin. Its skill tree includes Vanishing Point and Genesis Ray.",
-    "htmlFile": "en/1748-def71e563ea1ae7fda7d.html"
+    "htmlFile": "en/1748-f570aeef586ee73dd6ee.html"
   },
   {
-    "localModifiedAt": "2026-12-10T17:48:44.880Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 1748,
     "locale": "es",
     "sourceRevision": 44362,
     "title": "Guardia Real",
     "description": "Puedes pasar de Paladín a Guardia Real. Entre sus habilidades están Punto de Fuga y Rayo Génesis.",
-    "htmlFile": "es/1748-64d43923aa3adbea5c8d.html"
+    "htmlFile": "es/1748-e654d88b9b4482c10f5d.html"
   },
   {
     "localModifiedAt": "2026-12-10T17:31:29.502Z",
@@ -15644,130 +15620,130 @@
     "htmlFile": "es/1749-cc494a250c7b187d6ce1.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:49:29.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 1750,
     "locale": "en",
     "sourceRevision": 42226,
     "title": "Assassin",
     "description": "Assassins wield a weapon in each hand, strike from hiding and use poison against their enemies.",
-    "htmlFile": "en/1750-4ab4761a09ccad259cc9.html"
+    "htmlFile": "en/1750-1a5227b606acda9bc046.html"
   },
   {
-    "localModifiedAt": "2026-12-10T17:48:44.880Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 1750,
     "locale": "es",
     "sourceRevision": 42226,
     "title": "Asesino",
     "description": "Los Asesinos pueden empuñar un arma en cada mano, atacar sin ser vistos y envenenar a sus enemigos.",
-    "htmlFile": "es/1750-2f2102fb6f8a3f603bc2.html"
+    "htmlFile": "es/1750-d707c7121765c019b47d.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:03:13.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 1751,
     "locale": "en",
     "sourceRevision": 42234,
     "title": "Rogue",
     "description": "The Rogue job follows Thief. Its skill tree includes Back Stab and Double Strafe.",
-    "htmlFile": "en/1751-fb5c54b4b31ef4eca3b9.html"
+    "htmlFile": "en/1751-81bfaf8c382384a83f8b.html"
   },
   {
-    "localModifiedAt": "2026-12-10T17:48:44.880Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 1751,
     "locale": "es",
     "sourceRevision": 42234,
     "title": "Pícaro",
     "description": "Puedes pasar de Ladrón a Pícaro. Entre sus habilidades están Puñalada por la Espalda y Disparo Doble.",
-    "htmlFile": "es/1751-3b1d4786a37fb021c4b5.html"
+    "htmlFile": "es/1751-1328a5a402991fe1e2c0.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:03:13.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 1752,
     "locale": "en",
     "sourceRevision": 34222,
     "title": "Assassin Cross",
     "description": "The Assassin Cross job follows High Thief. Its skill tree includes Katar Mastery and Cloaking.",
-    "htmlFile": "en/1752-88d349b532cfbc43d111.html"
+    "htmlFile": "en/1752-45362fa3b0871226debc.html"
   },
   {
-    "localModifiedAt": "2026-12-10T17:48:44.880Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 1752,
     "locale": "es",
     "sourceRevision": 34222,
     "title": "Asesino Cruzado",
     "description": "Puedes pasar de Ladrón T. a Asesino Cruzado. Entre sus habilidades están Maestría de Katar y Ocultamiento.",
-    "htmlFile": "es/1752-e3e6adcc0baec11d08d3.html"
+    "htmlFile": "es/1752-61da06f68bdf17f27967.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:03:13.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 1753,
     "locale": "en",
     "sourceRevision": 36366,
     "title": "Paladin",
     "description": "The Paladin job follows High Swordman. Its skill tree includes Holy Cross and Faith.",
-    "htmlFile": "en/1753-03c31d3a42a742f241ab.html"
+    "htmlFile": "en/1753-a27bed85724776840b6f.html"
   },
   {
-    "localModifiedAt": "2026-12-10T17:48:44.880Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 1753,
     "locale": "es",
     "sourceRevision": 36366,
     "title": "Paladín",
     "description": "Puedes pasar de Espadachín T. a Paladín. Entre sus habilidades están Cruz Sagrada y Fe.",
-    "htmlFile": "es/1753-45d1b37e8cdd7e089abc.html"
+    "htmlFile": "es/1753-342a27055d9290b19275.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:03:13.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 1754,
     "locale": "en",
     "sourceRevision": 36368,
     "title": "Stalker",
     "description": "The Stalker job follows High Thief. Its skill tree includes Back Stab and Double Strafe.",
-    "htmlFile": "en/1754-20213ef07a19374949a3.html"
+    "htmlFile": "en/1754-4cbc5270df250944eb5a.html"
   },
   {
-    "localModifiedAt": "2026-12-10T17:48:44.880Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 1754,
     "locale": "es",
     "sourceRevision": 36368,
     "title": "Perseguidor",
     "description": "Puedes pasar de Ladrón T. a Perseguidor. Entre sus habilidades están Puñalada por la Espalda y Disparo Doble.",
-    "htmlFile": "es/1754-41936ab9c3f9eedcb3ca.html"
+    "htmlFile": "es/1754-98ac8d9ddd2c4a2de3f2.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:03:13.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 1755,
     "locale": "en",
     "sourceRevision": 44368,
     "title": "Glt. Cross",
     "description": "The Glt. Cross job follows Assassin Cross. Its skill tree includes New Poison Research and Rolling Cutter.",
-    "htmlFile": "en/1755-daccebf6ffb7dff02e0e.html"
+    "htmlFile": "en/1755-a56cbc5d12d3285a9007.html"
   },
   {
-    "localModifiedAt": "2026-12-10T17:48:44.880Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 1755,
     "locale": "es",
     "sourceRevision": 44368,
     "title": "Cortador de Cruces",
     "description": "Puedes pasar de Asesino Cruzado a Cortador de Cruces. Entre sus habilidades están Investigación de Veneno Nuevo y Espiral Cortante.",
-    "htmlFile": "es/1755-b93214912287d004f12b.html"
+    "htmlFile": "es/1755-fa4d6a2163b7d34b4d21.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:03:13.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 1756,
     "locale": "en",
     "sourceRevision": 44369,
     "title": "Shadow Chaser",
     "description": "The Shadow Chaser job follows Stalker. Its skill tree includes Fatal Menace and Triangle Shot.",
-    "htmlFile": "en/1756-a2324ae6ebb00019cbbe.html"
+    "htmlFile": "en/1756-517d632e57f9f29c12c3.html"
   },
   {
-    "localModifiedAt": "2026-12-10T17:48:44.880Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 1756,
     "locale": "es",
     "sourceRevision": 44369,
     "title": "Perseguidor de Sombras",
     "description": "Puedes pasar de Perseguidor a Perseguidor de Sombras. Entre sus habilidades están Amenaza Mortal y Tiro Triangular.",
-    "htmlFile": "es/1756-3c3e8d5910ad791237a6.html"
+    "htmlFile": "es/1756-8cf3e1487e67bb4b9dca.html"
   },
   {
     "localModifiedAt": "2026-12-10T17:31:29.502Z",
@@ -15788,166 +15764,166 @@
     "htmlFile": "es/1757-af29c3290c846ad02cd0.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:03:13.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 1758,
     "locale": "en",
     "sourceRevision": 42276,
     "title": "Hunter",
     "description": "The Hunter job follows Archer. Its skill tree includes Land Mine and Blitz Beat.",
-    "htmlFile": "en/1758-ab9efd807de2af9ba56f.html"
+    "htmlFile": "en/1758-fe3eb83bcce1255f2a0b.html"
   },
   {
-    "localModifiedAt": "2026-12-10T17:48:44.880Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 1758,
     "locale": "es",
     "sourceRevision": 42276,
     "title": "Cazador",
     "description": "Puedes pasar de Arquero a Cazador. Entre sus habilidades están Mina Terrestre y Bombardeo Feroz.",
-    "htmlFile": "es/1758-1e63deefeb99465d9239.html"
+    "htmlFile": "es/1758-1190079515ae2033121f.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:03:13.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 1759,
     "locale": "en",
     "sourceRevision": 38779,
     "title": "Sniper",
     "description": "The Sniper job follows High Archer. Its skill tree includes Land Mine and Blitz Beat.",
-    "htmlFile": "en/1759-c6599624470b67a0a8dc.html"
+    "htmlFile": "en/1759-01880dd33b2acd9593a7.html"
   },
   {
-    "localModifiedAt": "2026-12-10T17:48:44.880Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 1759,
     "locale": "es",
     "sourceRevision": 38779,
     "title": "Francotirador",
     "description": "Puedes pasar de Arquero T. a Francotirador. Entre sus habilidades están Mina Terrestre y Bombardeo Feroz.",
-    "htmlFile": "es/1759-31dc2380ec95cf9a5fa5.html"
+    "htmlFile": "es/1759-760ce25cfbaaf08c72f4.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:03:13.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 1760,
     "locale": "en",
     "sourceRevision": 34228,
     "title": "Minstrel",
     "description": "The Minstrel job follows High Archer. Its skill tree includes Music Lessons and Acoustic Rhythm.",
-    "htmlFile": "en/1760-42374fcf64423471702c.html"
+    "htmlFile": "en/1760-1ff4444669ab6575d295.html"
   },
   {
-    "localModifiedAt": "2026-12-10T17:48:44.880Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 1760,
     "locale": "es",
     "sourceRevision": 34228,
     "title": "Ministril",
     "description": "Puedes pasar de Arquero T. a Ministril. Entre sus habilidades están Lecciones de Música y Ritmo Acústico.",
-    "htmlFile": "es/1760-2e4ed6a02574faa6c89c.html"
+    "htmlFile": "es/1760-48db76e624cc0f4c2547.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:03:13.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 1761,
     "locale": "en",
     "sourceRevision": 34230,
     "title": "Destiny Dancer",
     "description": "The Destiny Dancer job follows High Archer. Its skill tree includes Dance Lessons and Acoustic Rhythm.",
-    "htmlFile": "en/1761-8cebe5f992c2df7fb30e.html"
+    "htmlFile": "en/1761-d5edf62bedc2d90c80c8.html"
   },
   {
-    "localModifiedAt": "2026-12-10T17:48:44.880Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 1761,
     "locale": "es",
     "sourceRevision": 34230,
     "title": "Gitana",
     "description": "Puedes pasar de Arquero T. a Gitana. Entre sus habilidades están Lecciones de Baile y Ritmo Acústico.",
-    "htmlFile": "es/1761-b678eca8703edf3bc161.html"
+    "htmlFile": "es/1761-e3c7f326f2e77ea11559.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:21:16.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 1762,
     "locale": "en",
     "sourceRevision": 44370,
     "title": "Ranger",
     "description": "The Ranger job follows Sniper. Its skill tree includes Main Ranger and Warg Mastery.",
-    "htmlFile": "en/1762-d981106b7dba63ecd097.html"
+    "htmlFile": "en/1762-2b47030e868886b73ac5.html"
   },
   {
-    "localModifiedAt": "2026-12-10T17:48:44.880Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 1762,
     "locale": "es",
     "sourceRevision": 44370,
     "title": "Errante",
     "description": "Puedes pasar de Francotirador a Errante. Entre sus habilidades están Tácticas de Supervivencia y Dominio de Worg.",
-    "htmlFile": "es/1762-49f925b9bce5b6d6f2db.html"
+    "htmlFile": "es/1762-daf9ecb3b855cda27b8b.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:21:16.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 1763,
     "locale": "en",
     "sourceRevision": 44371,
     "title": "Troubadour",
     "description": "The Troubadour job follows Minstrel. Its skill tree includes Severe Rainstorm and Harmonize.",
-    "htmlFile": "en/1763-ec985010902328043bc6.html"
+    "htmlFile": "en/1763-2baf3ed7dc7765b2e92f.html"
   },
   {
-    "localModifiedAt": "2026-12-10T17:48:44.880Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 1763,
     "locale": "es",
     "sourceRevision": 44371,
     "title": "Trovador",
     "description": "Puedes pasar de Ministril a Trovador. Entre sus habilidades están Gran Tormenta y Armonizar.",
-    "htmlFile": "es/1763-dcba606a1d8cd5d8f7dc.html"
+    "htmlFile": "es/1763-f91dde1f808fa3de34cb.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:09:56.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 1764,
     "locale": "en",
     "sourceRevision": 39080,
     "title": "Bard",
     "description": "The Bard job follows Archer. Its skill tree includes Music Lessons and Acoustic Rhythm.",
-    "htmlFile": "en/1764-4299d4bca2f5254b2f12.html"
+    "htmlFile": "en/1764-83fb62ea61d924ed093e.html"
   },
   {
-    "localModifiedAt": "2026-12-10T17:48:44.880Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 1764,
     "locale": "es",
     "sourceRevision": 39080,
     "title": "Bardo",
     "description": "Puedes pasar de Arquero a Bardo. Entre sus habilidades están Lecciones de Música y Ritmo Acústico.",
-    "htmlFile": "es/1764-e193b2d4528c69551f97.html"
+    "htmlFile": "es/1764-de4cf276556b2d5b1c11.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:09:56.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 1765,
     "locale": "en",
     "sourceRevision": 39078,
     "title": "Dancer",
     "description": "Dancers use their performances to support allies. This job branches from Archer and uses a whip in combat.",
-    "htmlFile": "en/1765-e64245ec91df0386837f.html"
+    "htmlFile": "en/1765-1aaeb3498d1a47802942.html"
   },
   {
-    "localModifiedAt": "2026-12-10T17:48:44.880Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 1765,
     "locale": "es",
     "sourceRevision": 39078,
     "title": "Bailarina",
     "description": "Las Bailarinas apoyan a sus aliados con sus danzas. Esta clase deriva de Arquero y combate con látigo.",
-    "htmlFile": "es/1765-5cfa321cb190c1b7c177.html"
+    "htmlFile": "es/1765-e73e1365514f1927f86a.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:21:16.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 1766,
     "locale": "en",
     "sourceRevision": 47933,
     "title": "Wanderer",
     "description": "The Wanderer job follows Destiny Dancer. Its skill tree includes Severe Rainstorm and Swing Dance.",
-    "htmlFile": "en/1766-369d7afab20148f6bd4c.html"
+    "htmlFile": "en/1766-e3bcb8e1b626a4fa2204.html"
   },
   {
-    "localModifiedAt": "2026-12-10T17:48:44.880Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 1766,
     "locale": "es",
     "sourceRevision": 47933,
     "title": "Nómada",
     "description": "Puedes pasar de Gitana a Nómada. Entre sus habilidades están Gran Tormenta y Baile Swing.",
-    "htmlFile": "es/1766-0f2c71daf7195de6c0c7.html"
+    "htmlFile": "es/1766-d555a47971378b77c1ad.html"
   },
   {
     "localModifiedAt": "2026-12-10T17:31:29.502Z",
@@ -15968,112 +15944,112 @@
     "htmlFile": "es/1767-1df24a5b6e211f067639.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:49:29.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 1768,
     "locale": "en",
     "sourceRevision": 42197,
     "title": "Wizard",
     "description": "The Wizard job follows Mage. Its skill tree includes Earth Spike and Meteor Storm.",
-    "htmlFile": "en/1768-3a2a5db1679653b597a7.html"
+    "htmlFile": "en/1768-d26917521ef90ae6699d.html"
   },
   {
-    "localModifiedAt": "2026-12-10T17:48:44.880Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 1768,
     "locale": "es",
     "sourceRevision": 42197,
     "title": "Hechicero",
     "description": "Puedes pasar de Mago a Hechicero. Entre sus habilidades están Pico de Tierra y Tormenta de Meteoros.",
-    "htmlFile": "es/1768-92000575b808225eb879.html"
+    "htmlFile": "es/1768-fb0b2dd9c782c91fbf16.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:09:56.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 1769,
     "locale": "en",
     "sourceRevision": 34208,
     "title": "High Wizard",
     "description": "The High Wizard job follows High Mage. Its skill tree includes Earth Spike and Meteor Storm.",
-    "htmlFile": "en/1769-bdf377c67a21ae694f72.html"
+    "htmlFile": "en/1769-abe30ae1f5278f637a1a.html"
   },
   {
-    "localModifiedAt": "2026-12-10T17:48:44.880Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 1769,
     "locale": "es",
     "sourceRevision": 34208,
     "title": "Gran Hechicero",
     "description": "Puedes pasar de Mago T. a Gran Hechicero. Entre sus habilidades están Pico de Tierra y Tormenta de Meteoros.",
-    "htmlFile": "es/1769-e9a7aa33535dc2fd0fdf.html"
+    "htmlFile": "es/1769-9dd786928052320c29cd.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:21:16.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 1770,
     "locale": "en",
     "sourceRevision": 52073,
     "title": "Warlock",
     "description": "The Warlock job follows High Wizard. Its skill tree includes Recognized Spell and Frost Misty.",
-    "htmlFile": "en/1770-150cfbe4efa524a7d298.html"
+    "htmlFile": "en/1770-0bec61abc6ca4f4d88d3.html"
   },
   {
-    "localModifiedAt": "2026-12-10T17:48:44.880Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 1770,
     "locale": "es",
     "sourceRevision": 52073,
     "title": "Brujo",
     "description": "Puedes pasar de Gran Hechicero a Brujo. Entre sus habilidades están Hechizo Reconocido y Niebla Congelante.",
-    "htmlFile": "es/1770-51c16542cb053a2677e6.html"
+    "htmlFile": "es/1770-885db461e7f52ff9abe0.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:09:56.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 1771,
     "locale": "en",
     "sourceRevision": 42211,
     "title": "Sage",
     "description": "The Sage job follows Mage. Its skill tree includes Hindsight and Free Cast.",
-    "htmlFile": "en/1771-78dd6e43f28b9ed1490d.html"
+    "htmlFile": "en/1771-fb31d234bb9231d89c2a.html"
   },
   {
-    "localModifiedAt": "2026-12-10T17:48:44.880Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 1771,
     "locale": "es",
     "sourceRevision": 42211,
     "title": "Sabio",
     "description": "Puedes pasar de Mago a Sabio. Entre sus habilidades están Auto Hechizo y Lanzamiento Libre.",
-    "htmlFile": "es/1771-38b3f2f6af63b931b309.html"
+    "htmlFile": "es/1771-58f8cf69e8a2631b7c7d.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:09:56.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 1772,
     "locale": "en",
     "sourceRevision": 42097,
     "title": "Scholar",
     "description": "The Scholar job follows High Mage. Its skill tree includes Hindsight and Free Cast.",
-    "htmlFile": "en/1772-b808432ea69ca79d0bee.html"
+    "htmlFile": "en/1772-9b4a4ac67e09e0ff8a25.html"
   },
   {
-    "localModifiedAt": "2026-12-10T17:48:44.880Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 1772,
     "locale": "es",
     "sourceRevision": 42097,
     "title": "Erudito",
     "description": "Puedes pasar de Mago T. a Erudito. Entre sus habilidades están Auto Hechizo y Lanzamiento Libre.",
-    "htmlFile": "es/1772-e51033162879426e30af.html"
+    "htmlFile": "es/1772-8dd62da0ce81cf80c5e4.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:21:16.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 1773,
     "locale": "en",
     "sourceRevision": 49713,
     "title": "Sorcerer",
     "description": "The Sorcerer job follows Scholar. Its skill tree includes Psychic Wave and Call Agni.",
-    "htmlFile": "en/1773-d90c60fad15c5596497c.html"
+    "htmlFile": "en/1773-2d019cd7af910d7a4b64.html"
   },
   {
-    "localModifiedAt": "2026-12-10T17:48:44.880Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 1773,
     "locale": "es",
     "sourceRevision": 49713,
     "title": "Conjurador",
     "description": "Puedes pasar de Erudito a Conjurador. Entre sus habilidades están Onda Psíquica y Invocar a Agni.",
-    "htmlFile": "es/1773-4c0aba513d59d5a4e9f0.html"
+    "htmlFile": "es/1773-026408211b2781e42124.html"
   },
   {
     "localModifiedAt": "2026-12-10T17:31:29.502Z",
@@ -16112,238 +16088,238 @@
     "htmlFile": "es/1775-07087d8864c34d52d831.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:09:56.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 1776,
     "locale": "en",
     "sourceRevision": 42245,
     "title": "Blacksmith",
     "description": "Blacksmiths can specialize in forging weapons or use their combat skills and cart to fight.",
-    "htmlFile": "en/1776-047d0a143b1f0adb7e30.html"
+    "htmlFile": "en/1776-1fb2e3f72310598f388d.html"
   },
   {
-    "localModifiedAt": "2026-12-10T17:48:44.880Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 1776,
     "locale": "es",
     "sourceRevision": 42245,
     "title": "Herrero",
     "description": "Los Herreros pueden especializarse en forjar armas o combatir con sus habilidades y su carreta.",
-    "htmlFile": "es/1776-65f5df8908734af7092e.html"
+    "htmlFile": "es/1776-e6e0789da58f44267989.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:09:56.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 1777,
     "locale": "en",
     "sourceRevision": 42254,
     "title": "Priest",
     "description": "Priests draw divine power from their faith in Odin.",
-    "htmlFile": "en/1777-2ee1211922a37fc169d6.html"
+    "htmlFile": "en/1777-5b8394d31072749f4d4b.html"
   },
   {
-    "localModifiedAt": "2026-12-10T17:48:44.880Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 1777,
     "locale": "es",
     "sourceRevision": 42254,
     "title": "Sacerdote",
     "description": "Los Sacerdotes reciben poder divino de su fe en Odín.",
-    "htmlFile": "es/1777-a6dd7c9f38d5dd486876.html"
+    "htmlFile": "es/1777-ba7832688f1ecc034c73.html"
   },
   {
-    "localModifiedAt": "2026-12-10T17:31:29.502Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 1778,
     "locale": "en",
     "sourceRevision": 42249,
     "title": "Alchemist",
     "description": "Alchemists specialize in brewing potions and creating life.",
-    "htmlFile": "en/1778-0a40639397bae88f6c12.html"
+    "htmlFile": "en/1778-8dcc6c59f3a7b2f7d670.html"
   },
   {
-    "localModifiedAt": "2026-12-10T17:48:44.880Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 1778,
     "locale": "es",
     "sourceRevision": 42249,
     "title": "Alquimista",
     "description": "Los Alquimistas se especializan en preparar pociones y crear vida.",
-    "htmlFile": "es/1778-467cf5b3d2b3e40ae252.html"
+    "htmlFile": "es/1778-8e8c0070e184f8ba1817.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:09:56.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 1779,
     "locale": "en",
     "sourceRevision": 42268,
     "title": "Monk",
     "description": "The Monk job follows Acolyte. Its skill tree includes Iron Fists and Occult Impaction.",
-    "htmlFile": "en/1779-afc790b170ba91e9f237.html"
+    "htmlFile": "en/1779-d0eb45f021d2382efd6f.html"
   },
   {
-    "localModifiedAt": "2026-12-10T17:48:44.880Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 1779,
     "locale": "es",
     "sourceRevision": 42268,
     "title": "Monje",
     "description": "Puedes pasar de Acólito a Monje. Entre sus habilidades están Puños de Hierro y Impacto Oculto.",
-    "htmlFile": "es/1779-c6712ba3452f7ac28ed3.html"
+    "htmlFile": "es/1779-66849d3b85b9f1f05c3d.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:21:16.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 1780,
     "locale": "en",
     "sourceRevision": 34217,
     "title": "Mastersmith",
     "description": "Mastersmiths build on the Blacksmith’s forging techniques and learn to refine weapons.",
-    "htmlFile": "en/1780-a07f964b86fc048a1364.html"
+    "htmlFile": "en/1780-3971864d279ae66f5349.html"
   },
   {
-    "localModifiedAt": "2026-12-10T17:48:44.880Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 1780,
     "locale": "es",
     "sourceRevision": 34217,
     "title": "Maestro Herrero",
     "description": "Los Maestros Herreros amplían las técnicas de forja del Herrero y aprenden a refinar armas.",
-    "htmlFile": "es/1780-56239f7239222c207646.html"
+    "htmlFile": "es/1780-a7f778524a9997a22189.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:21:16.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 1781,
     "locale": "en",
     "sourceRevision": 34204,
     "title": "High Priest",
     "description": "The High Priest job follows High Acolyte. Its skill tree includes Increase SP Recovery and Magnus Exorcismus.",
-    "htmlFile": "en/1781-8bf878cb8d523af09ee9.html"
+    "htmlFile": "en/1781-70f3fc98e894431c8174.html"
   },
   {
-    "localModifiedAt": "2026-12-10T17:48:44.880Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 1781,
     "locale": "es",
     "sourceRevision": 34204,
     "title": "Sumo Sacerdote",
     "description": "Puedes pasar de Acólito T. a Sumo Sacerdote. Entre sus habilidades están Aumentar Recuperación de SP y Magnus Exorcismus.",
-    "htmlFile": "es/1781-db7c910934987d4f466a.html"
+    "htmlFile": "es/1781-5d2b96a37e312471595a.html"
   },
   {
-    "localModifiedAt": "2026-12-10T17:31:29.502Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 1782,
     "locale": "en",
     "sourceRevision": 38771,
     "title": "Biochemist",
     "description": "The Biochemist job follows High Merchant. Its skill tree includes Prepare Potion and Potion Research.",
-    "htmlFile": "en/1782-05a3a569213a6e0227fc.html"
+    "htmlFile": "en/1782-ab5d6bcb18ebc483db41.html"
   },
   {
-    "localModifiedAt": "2026-12-10T17:48:44.880Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 1782,
     "locale": "es",
     "sourceRevision": 38771,
     "title": "Bioquímico",
     "description": "Puedes pasar de Comerciante T. a Bioquímico. Entre sus habilidades están Preparación de Pociones y Aprendizaje de Pociones.",
-    "htmlFile": "es/1782-93a4005dcd74ce12af54.html"
+    "htmlFile": "es/1782-fb684151459d2591315c.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:21:16.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 1783,
     "locale": "en",
     "sourceRevision": 42117,
     "title": "Champion",
     "description": "The Champion job follows High Acolyte. Its skill tree includes Iron Fists and Flee.",
-    "htmlFile": "en/1783-201c6a4fcb47b93127e8.html"
+    "htmlFile": "en/1783-5e3c02e7b4de899831ae.html"
   },
   {
-    "localModifiedAt": "2026-12-10T17:48:44.880Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 1783,
     "locale": "es",
     "sourceRevision": 42117,
     "title": "Campeón",
     "description": "Puedes pasar de Acólito T. a Campeón. Entre sus habilidades están Puños de Hierro y Maestría en Esquivar.",
-    "htmlFile": "es/1783-0bc7cc3a9b497a08efc8.html"
+    "htmlFile": "es/1783-88414fb07314b0679881.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:21:16.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 1784,
     "locale": "en",
     "sourceRevision": 44364,
     "title": "Mechanic",
     "description": "The Mechanic job follows Mastersmith. Its skill tree includes Axe Tornado and Arm Cannon.",
-    "htmlFile": "en/1784-781adcc74065903f9b28.html"
+    "htmlFile": "en/1784-64bdadf6bbb38a60a355.html"
   },
   {
-    "localModifiedAt": "2026-12-10T17:48:44.880Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 1784,
     "locale": "es",
     "sourceRevision": 44364,
     "title": "Mecánico",
     "description": "Puedes pasar de Maestro Herrero a Mecánico. Entre sus habilidades están Tornado de Hacha y Cañón de Brazo.",
-    "htmlFile": "es/1784-4bd57e1bb1e34c209c47.html"
+    "htmlFile": "es/1784-7a1e15d7a2f57bc1e865.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:21:16.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 1785,
     "locale": "en",
     "sourceRevision": 44366,
     "title": "Arch Bishop",
     "description": "The Arch Bishop job follows High Priest. Its skill tree includes Coluseo Heal and Adoramus.",
-    "htmlFile": "en/1785-eae8f633c246f96c1d99.html"
+    "htmlFile": "en/1785-7323034d9136660fb5ad.html"
   },
   {
-    "localModifiedAt": "2026-12-10T17:48:44.880Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 1785,
     "locale": "es",
     "sourceRevision": 44366,
     "title": "Arzobispo",
     "description": "Puedes pasar de Sumo Sacerdote a Arzobispo. Entre sus habilidades están Curación Masiva y Adoramus.",
-    "htmlFile": "es/1785-36ba4cbb2437a9f6b345.html"
+    "htmlFile": "es/1785-f71e10d4137635e8a78d.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:21:16.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 1786,
     "locale": "en",
     "sourceRevision": 51162,
     "title": "Geneticist",
     "description": "The Geneticist job follows Biochemist. Its skill tree includes Geneticist Cart Boost and Special Pharmacy.",
-    "htmlFile": "en/1786-89e0adfd49e50d2290a6.html"
+    "htmlFile": "en/1786-989fb1eb751a6b77e619.html"
   },
   {
-    "localModifiedAt": "2026-12-10T17:48:44.880Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 1786,
     "locale": "es",
     "sourceRevision": 51162,
     "title": "Genetista",
     "description": "Puedes pasar de Bioquímico a Genetista. Entre sus habilidades están Propulsión de Carreta y Farmacia Especial.",
-    "htmlFile": "es/1786-c82309caa8d91d0c4772.html"
+    "htmlFile": "es/1786-30c6911171de88aa0ded.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:21:16.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 1788,
     "locale": "en",
     "sourceRevision": 44367,
     "title": "Sura",
     "description": "The Sura job follows Champion. Its skill tree includes Flash Combo and Knuckle Arrow.",
-    "htmlFile": "en/1788-9310209432484b895e0e.html"
+    "htmlFile": "en/1788-df1ba7ce54059c0808e6.html"
   },
   {
-    "localModifiedAt": "2026-12-10T17:48:44.880Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 1788,
     "locale": "es",
     "sourceRevision": 44367,
     "title": "Sura",
     "description": "Puedes pasar de Campeón a Sura. Entre sus habilidades están Combo de Destello y Nudillos de Acero.",
-    "htmlFile": "es/1788-557de0d0ff7cca31a820.html"
+    "htmlFile": "es/1788-25d5ba6967921a4662fb.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:49:29.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 1789,
     "locale": "en",
     "sourceRevision": 36125,
     "title": "TaeKwon Boy",
     "description": "The TaeKwon Boy job follows Novice. Its skill tree includes Tornado Stance and Tornado Kick.",
-    "htmlFile": "en/1789-ec74872f445358e996c0.html"
+    "htmlFile": "en/1789-f95afe0cbfe2a3e86a2a.html"
   },
   {
-    "localModifiedAt": "2026-12-10T17:48:44.880Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 1789,
     "locale": "es",
     "sourceRevision": 36125,
     "title": "Taekwon",
     "description": "Puedes pasar de Principiante a Taekwon. Entre sus habilidades están Postura Torbellino y Patada Torbellino.",
-    "htmlFile": "es/1789-40a4bd876655eb83921d.html"
+    "htmlFile": "es/1789-fb5029412a001a6a3288.html"
   },
   {
     "localModifiedAt": "2026-12-03T16:21:16.000Z",
@@ -16364,58 +16340,58 @@
     "htmlFile": "es/1790-6d5515bb17f98e9c5003.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:49:29.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 1791,
     "locale": "en",
     "sourceRevision": 42021,
     "title": "Ninja",
     "description": "The Ninja job follows Novice. Its skill tree includes Flaming Petals and Throw Kunai.",
-    "htmlFile": "en/1791-c537e3dd4e4ffc6076bb.html"
+    "htmlFile": "en/1791-0ad438fd8cfa03c0d3da.html"
   },
   {
-    "localModifiedAt": "2026-12-10T17:48:44.880Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 1791,
     "locale": "es",
     "sourceRevision": 42021,
     "title": "Ninja",
     "description": "Puedes pasar de Principiante a Ninja. Entre sus habilidades están Pétalos de Fuego y Arrojar Kunai.",
-    "htmlFile": "es/1791-734cdd9e0fe9ccecdcb8.html"
+    "htmlFile": "es/1791-09f0bb34a02f1d38707c.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:21:16.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 1792,
     "locale": "en",
     "sourceRevision": 42047,
     "title": "Taekwon Master",
     "description": "Taekwon Masters draw on the sun, moon and stars to strengthen their martial arts.",
-    "htmlFile": "en/1792-170371b30e25e5342ba4.html"
+    "htmlFile": "en/1792-8bef29e1381713a9b9e1.html"
   },
   {
-    "localModifiedAt": "2026-12-10T17:48:44.880Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 1792,
     "locale": "es",
     "sourceRevision": 42047,
     "title": "Maestro de Taekwon",
     "description": "Los Maestros de Taekwon aprovechan el poder del sol, la luna y las estrellas para reforzar sus técnicas de combate.",
-    "htmlFile": "es/1792-c40b08d46b16604004dc.html"
+    "htmlFile": "es/1792-3d44c747f1a9d919791f.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:21:16.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 1793,
     "locale": "en",
     "sourceRevision": 42048,
     "title": "Soul Linker",
     "description": "The Soul Linker job follows TaeKwon Boy. Its skill tree includes Alchemist Spirit and Esma.",
-    "htmlFile": "en/1793-08aa6607da49c6361109.html"
+    "htmlFile": "en/1793-2b1b8cdf2303d75c73b2.html"
   },
   {
-    "localModifiedAt": "2026-12-10T17:48:44.880Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 1793,
     "locale": "es",
     "sourceRevision": 42048,
     "title": "Vinculador de Almas",
     "description": "Puedes pasar de Taekwon a Vinculador de Almas. Entre sus habilidades están Espíritu de Alquimista y Esma.",
-    "htmlFile": "es/1793-5554d064f7ea2392a801.html"
+    "htmlFile": "es/1793-038f9ce8d6d3822ecf99.html"
   },
   {
     "localModifiedAt": "2026-12-03T15:49:29.000Z",
@@ -16436,58 +16412,58 @@
     "htmlFile": "es/1794-4264bc745144f7533792.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:21:16.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 1795,
     "locale": "en",
     "sourceRevision": 44378,
     "title": "Super Novice",
     "description": "The Super Novice job follows Novice. Its skill tree includes Bash and Double Attack.",
-    "htmlFile": "en/1795-73154da1bacc6e0b8a32.html"
+    "htmlFile": "en/1795-b0f2674c59f733e2e8d9.html"
   },
   {
-    "localModifiedAt": "2026-12-10T17:48:44.880Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 1795,
     "locale": "es",
     "sourceRevision": 44378,
     "title": "Superprincipiante",
     "description": "Puedes pasar de Principiante a Superprincipiante. Entre sus habilidades están Golpe Fulminante y Doble Ataque.",
-    "htmlFile": "es/1795-46977d14ad7712916b82.html"
+    "htmlFile": "es/1795-da64a5c2289b4338c624.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:21:16.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 1796,
     "locale": "en",
     "sourceRevision": 44375,
     "title": "Kagerou",
     "description": "The Kagerou job follows Ninja. Its skill tree includes Kunai Explosion and Shadow Warrior.",
-    "htmlFile": "en/1796-77c2f3de49377d7f41cd.html"
+    "htmlFile": "en/1796-100c769136a84e36e8ab.html"
   },
   {
-    "localModifiedAt": "2026-12-10T17:48:44.880Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 1796,
     "locale": "es",
     "sourceRevision": 44375,
     "title": "Kagerou",
     "description": "Puedes pasar de Ninja a Kagerou. Entre sus habilidades están Explosión de Kunai y Guerrero de las Sombras.",
-    "htmlFile": "es/1796-47d33272f846485cad72.html"
+    "htmlFile": "es/1796-d5c46333a0a207f4fbe7.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:21:16.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 1797,
     "locale": "en",
     "sourceRevision": 44376,
     "title": "Oboro",
     "description": "The Oboro job follows Ninja. Its skill tree includes Kunai Explosion and Ominous Moonlight.",
-    "htmlFile": "en/1797-fea39bb14cbc31581409.html"
+    "htmlFile": "en/1797-f75d9f7af3cf9373015f.html"
   },
   {
-    "localModifiedAt": "2026-12-10T17:48:44.880Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 1797,
     "locale": "es",
     "sourceRevision": 44376,
     "title": "Oboro",
     "description": "Puedes pasar de Ninja a Oboro. Entre sus habilidades están Explosión de Kunai y Luz de Luna Siniestra.",
-    "htmlFile": "es/1797-1190de3cc2dbb6d5a17e.html"
+    "htmlFile": "es/1797-23c2f58d4ef7e86a688d.html"
   },
   {
     "localModifiedAt": "2026-12-03T16:21:16.000Z",
@@ -20278,24 +20254,22 @@
     "htmlFile": "es/2353-5936f33e60ab9bb6afb6.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:52:42.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 2354,
     "locale": "en",
     "sourceRevision": 50026,
     "title": "Kagerou and Oboro Job Change",
     "description": "Advance from Ninja to Kagerou or Oboro. You need base level 99 and job level 70 to take the job change quest.",
-    "automatic": true,
-    "htmlFile": "en/2354-b29f8f8eb84f0b3c91b1.html"
+    "htmlFile": "en/2354-8134a4a6202834b20dbb.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:52:42.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 2354,
     "locale": "es",
     "sourceRevision": 50026,
     "title": "Cambio de clase a Kagerou y Oboro",
     "description": "Completa el cambio de Ninja a Kagerou u Oboro. Para aceptar la misión necesitas nivel base 99 y nivel de clase 70.",
-    "automatic": true,
-    "htmlFile": "es/2354-ab7c6a995baed8f84d1a.html"
+    "htmlFile": "es/2354-6de2edb3539c8112de80.html"
   },
   {
     "localModifiedAt": "2026-12-10T17:31:29.502Z",
@@ -20460,24 +20434,22 @@
     "htmlFile": "es/2570-c4fa1624e8f7034365cb.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 2619,
     "locale": "en",
     "sourceRevision": 44537,
     "title": "Slot",
-    "description": "Slot means space and refers to a place in certain equipment pieces or weapons where you can insert a card.",
-    "automatic": true,
-    "htmlFile": "en/2619-e0dba227751312b3c3fd.html"
+    "description": "Learn how card slots work and compare the costs and risks of adding one with Seiyablem or Leablem.",
+    "htmlFile": "en/2619-2fc782a23f9b1173f7bb.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 2619,
     "locale": "es",
     "sourceRevision": 44537,
     "title": "Slot",
-    "description": "Slot significa espacio y se refiere a un espacio de ciertos equipos o armas donde se puede insertar una carta.",
-    "automatic": true,
-    "htmlFile": "es/2619-5af9446f80d6d4b9e281.html"
+    "description": "Consulta cómo funcionan las ranuras para cartas y compara los costos y riesgos de abrir una con Seiyablem o Leablem.",
+    "htmlFile": "es/2619-3090e6812718c547016a.html"
   },
   {
     "localModifiedAt": "2026-12-03T16:09:56.000Z",
@@ -20932,22 +20904,22 @@
     "htmlFile": "es/3075-82a528b305f83d9bc3a4.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:34:28.000Z",
+    "localModifiedAt": "2026-12-10T17:55:09.296Z",
     "id": 3331,
     "locale": "en",
     "sourceRevision": 46777,
     "title": "Suicidal Destruction",
     "description": "The Mechanic ejects from the Madogear, draining all remaining SP and dealing physical damage to nearby enemies.",
-    "htmlFile": "en/3331-42ad5b5cb8c31dfdd861.html"
+    "htmlFile": "en/3331-b2294525f6a2a429350e.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:34:28.000Z",
+    "localModifiedAt": "2026-12-10T17:55:09.296Z",
     "id": 3331,
     "locale": "es",
     "sourceRevision": 46777,
     "title": "Destrucción Suicida",
     "description": "El Mecánico sale del Meca Mágico, consume todos los SP restantes e inflige daño físico a los enemigos cercanos.",
-    "htmlFile": "es/3331-3b90df9b2d33494b2ca1.html"
+    "htmlFile": "es/3331-efcd486f9736c513efcb.html"
   },
   {
     "localModifiedAt": "2026-12-03T16:34:28.000Z",
@@ -22176,22 +22148,22 @@
     "htmlFile": "es/6795-fb659a642ffa44aec9b1.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:36:51.782Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 6804,
     "locale": "en",
     "sourceRevision": 50014,
     "title": "Rebellion",
     "description": "The Rebellion job follows Gunslinger. Its skill tree includes Rich's Coin and Vanishing Buster.",
-    "htmlFile": "en/6804-e3b49e71bf51ea356fac.html"
+    "htmlFile": "en/6804-4c13ef1e7b00ec6f828d.html"
   },
   {
-    "localModifiedAt": "2026-12-10T17:48:44.880Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 6804,
     "locale": "es",
     "sourceRevision": 50014,
     "title": "Rebelde",
     "description": "Puedes pasar de Pistolero a Rebelde. Entre sus habilidades están Moneda de los Ricos y Disparo Neutralizador.",
-    "htmlFile": "es/6804-ebbb10692fb867ab43ac.html"
+    "htmlFile": "es/6804-166ad49e4741c476ea84.html"
   },
   {
     "localModifiedAt": "2026-12-03T20:25:47.000Z",
@@ -22230,22 +22202,22 @@
     "htmlFile": "es/6832-60c7596dcde6e08aad63.html"
   },
   {
-    "localModifiedAt": "2026-12-03T18:58:57.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 6833,
     "locale": "en",
     "sourceRevision": 51313,
     "title": "Howling Mine",
     "description": "Fires 1 Grenade Launcher consumable at the target. Deals ranged physical damage that follows the element of your ammunition. The grenade sticks to the target for 50 seconds.",
-    "htmlFile": "en/6833-17f00dcc76a4e84e8d5c.html"
+    "htmlFile": "en/6833-738a30c0978341b58214.html"
   },
   {
-    "localModifiedAt": "2026-12-03T18:58:57.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 6833,
     "locale": "es",
     "sourceRevision": 51313,
     "title": "Lanzar Granada",
     "description": "Dispara 1 Granada adherente al objetivo. Inflige daño físico a distancia del mismo elemento que la munición. La granada se queda adherida al objetivo durante 50 segundos.",
-    "htmlFile": "es/6833-3933d393dddd52f8bf80.html"
+    "htmlFile": "es/6833-f91af3f1d641114f4cdd.html"
   },
   {
     "localModifiedAt": "2026-12-03T18:36:51.000Z",
@@ -22324,22 +22296,22 @@
     "htmlFile": "es/6837-a61934569ab1d39e3682.html"
   },
   {
-    "localModifiedAt": "2026-12-03T20:10:00.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 6838,
     "locale": "en",
     "sourceRevision": 51429,
     "title": "God's Hammer",
     "description": "A rifle attack that consumes all active Coins and deals additional damage if the target has Crimson Marker.",
-    "htmlFile": "en/6838-579ea2dcdb408c7e3e60.html"
+    "htmlFile": "en/6838-aa6ee43346eadc5777cf.html"
   },
   {
-    "localModifiedAt": "2026-12-10T17:48:44.880Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 6838,
     "locale": "es",
     "sourceRevision": 51429,
     "title": "Martillo de los Dioses",
     "description": "Ataque de rifle que consume todas las Monedas activas y hace más daño si el objetivo tiene Marcador Carmesí.",
-    "htmlFile": "es/6838-f466e59efebc4d61735d.html"
+    "htmlFile": "es/6838-ab10c31b78c64021b0e3.html"
   },
   {
     "localModifiedAt": "2026-12-03T18:36:51.000Z",
@@ -22436,22 +22408,22 @@
     "htmlFile": "es/6843-d6d9557a0ad4c44760dc.html"
   },
   {
-    "localModifiedAt": "2026-12-03T20:19:17.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 6844,
     "locale": "en",
     "sourceRevision": 51430,
     "title": "Dragon Tail",
     "description": "Fires a missile shaped like a dragon’s tail. Deals ranged physical damage to the target and surrounding enemies.",
-    "htmlFile": "en/6844-103259aa5d9f19e77b25.html"
+    "htmlFile": "en/6844-d87a73078bb8f4797315.html"
   },
   {
-    "localModifiedAt": "2026-12-03T20:19:17.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 6844,
     "locale": "es",
     "sourceRevision": 51430,
     "title": "Cola de Dragón",
     "description": "Dispara un misil con forma de cola de dragón. Inflige daño físico a distancia al objetivo y a los enemigos que lo rodean.",
-    "htmlFile": "es/6844-b1d7781436fbdb09681d.html"
+    "htmlFile": "es/6844-669da9fc67339858ec4f.html"
   },
   {
     "localModifiedAt": "2026-12-03T17:11:20.000Z",
@@ -22490,22 +22462,22 @@
     "htmlFile": "es/6846-f8819c48829579bd4d50.html"
   },
   {
-    "localModifiedAt": "2026-12-03T19:10:48.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 6847,
     "locale": "en",
     "sourceRevision": 51431,
     "title": "Shattering Storm",
     "description": "Fires one shotgun bullet to deal ranged physical damage. The shrapnel can break upper headgear.",
-    "htmlFile": "en/6847-a1f1ba262a3af5b662c7.html"
+    "htmlFile": "en/6847-739737b3be6740a1620a.html"
   },
   {
-    "localModifiedAt": "2026-12-03T19:10:48.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 6847,
     "locale": "es",
     "sourceRevision": 51431,
     "title": "Tormenta Destructora",
     "description": "Dispara una bala de escopeta para infligir daño físico a distancia. La metralla puede romper el equipo de cabeza de la posición superior.",
-    "htmlFile": "es/6847-b60cadb527a57f3eac13.html"
+    "htmlFile": "es/6847-5732293bdee827df61e1.html"
   },
   {
     "localModifiedAt": "2026-12-03T17:11:20.000Z",
@@ -22562,22 +22534,22 @@
     "htmlFile": "es/6850-1f7a945f5ef413b34fc3.html"
   },
   {
-    "localModifiedAt": "2026-12-03T19:29:24.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 6851,
     "locale": "en",
     "sourceRevision": 51432,
     "title": "Vanishing Buster",
     "description": "Fires one shotgun bullet to deal ranged physical damage. A hit has a chance to remove certain buffs and other effects from the target.",
-    "htmlFile": "en/6851-122f37e74e17dd2cb15a.html"
+    "htmlFile": "en/6851-3475ccc6ed4fdf8d7633.html"
   },
   {
-    "localModifiedAt": "2026-12-03T19:29:24.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 6851,
     "locale": "es",
     "sourceRevision": 51432,
     "title": "Disparo Neutralizador",
     "description": "Dispara una bala de escopeta para infligir daño físico a distancia. Si acierta, puede eliminar ciertos beneficios y otros efectos del objetivo.",
-    "htmlFile": "es/6851-a56cea4715fa7e40d8dd.html"
+    "htmlFile": "es/6851-df362a06dee93f0b22d9.html"
   },
   {
     "localModifiedAt": "2026-12-03T14:52:42.000Z",
@@ -22942,22 +22914,22 @@
     "htmlFile": "es/7304-ab7b4f8b5165a52c490f.html"
   },
   {
-    "localModifiedAt": "2026-12-10T17:44:44.665Z",
+    "localModifiedAt": "2026-12-10T17:55:09.296Z",
     "id": 7422,
     "locale": "en",
     "sourceRevision": 45439,
     "title": "Maps",
     "description": "Find leveling routes, dungeon entrances and the Training Center in Midgard.",
-    "htmlFile": "en/7422-c64e1f6e908dd2cc4329.html"
+    "htmlFile": "en/7422-be784acf0026585ffd14.html"
   },
   {
-    "localModifiedAt": "2026-12-10T17:44:44.665Z",
+    "localModifiedAt": "2026-12-10T17:55:09.296Z",
     "id": 7422,
     "locale": "es",
     "sourceRevision": 45439,
     "title": "Mapas",
     "description": "Consulta rutas para subir de nivel, entradas a mazmorras y el centro de entrenamiento de Midgard.",
-    "htmlFile": "es/7422-5e9e7e8274e72993962a.html"
+    "htmlFile": "es/7422-4fd77cca010505b2aa35.html"
   },
   {
     "localModifiedAt": "2026-12-10T15:33:49.695Z",
@@ -23158,22 +23130,22 @@
     "htmlFile": "es/7529-75059f230a854b52e11a.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:34:28.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 7530,
     "locale": "en",
     "sourceRevision": 50484,
     "title": "Tuna Party",
     "description": "Shield a target for up to 30 seconds. Your maximum HP determines how much physical and magic damage the shield can absorb.",
-    "htmlFile": "en/7530-5664ead71a98e5d29218.html"
+    "htmlFile": "en/7530-75f119d9731de914d377.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:34:28.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 7530,
     "locale": "es",
     "sourceRevision": 50484,
     "title": "Banquete de Atún",
     "description": "Protege a un objetivo hasta 30 segundos. Tus HP máximos determinan cuánto daño físico y mágico puede absorber el escudo.",
-    "htmlFile": "es/7530-58193185de4bfd956d69.html"
+    "htmlFile": "es/7530-a52c2cab63bb422b81ce.html"
   },
   {
     "localModifiedAt": "2026-12-03T16:34:28.000Z",
@@ -23230,22 +23202,22 @@
     "htmlFile": "es/7533-ffb8b91d95a52807d091.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:45:59.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 7534,
     "locale": "en",
     "sourceRevision": 50488,
     "title": "Tasty Shrimp Party",
     "description": "Cast Fresh Shrimp on nearby party members. You also gain 150% extra natural SP recovery for 12–20 seconds, depending on skill level.",
-    "htmlFile": "en/7534-fdc068e182a91cd062b1.html"
+    "htmlFile": "en/7534-7511b227716334f7a70d.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:45:59.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 7534,
     "locale": "es",
     "sourceRevision": 50488,
     "title": "Fiesta de Camarones",
     "description": "Lanza Camarones Frescos sobre tu grupo cercano. También aumenta un 150% tu regeneración natural de SP durante 12 a 20 segundos, según el nivel.",
-    "htmlFile": "es/7534-1370b254ba12377d6598.html"
+    "htmlFile": "es/7534-d8359c4a5ef1caa63816.html"
   },
   {
     "localModifiedAt": "2026-12-03T16:34:28.000Z",
@@ -23266,22 +23238,22 @@
     "htmlFile": "es/7535-f53b840ed318eaa73c57.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:34:28.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 7536,
     "locale": "en",
     "sourceRevision": 51444,
     "title": "Silvervine Stem Spear",
     "description": "Strike one enemy for 700% MATK with a 10% chance to cause Bleeding. Skill level sets the element. From base level 30, the spell can activate twice.",
-    "htmlFile": "en/7536-5bf398221822b41aac48.html"
+    "htmlFile": "en/7536-0526587ccb5c8339be45.html"
   },
   {
-    "localModifiedAt": "2026-12-10T17:48:44.880Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 7536,
     "locale": "es",
     "sourceRevision": 51444,
     "title": "Lanza de Tallo",
     "description": "Ataca a un enemigo con el 700% del ATQM y un 10% de probabilidad de causar Sangrado. El nivel de habilidad determina el elemento. Desde el nivel base 30 puede activarse dos veces.",
-    "htmlFile": "es/7536-642b07f1285ff779721b.html"
+    "htmlFile": "es/7536-9d0d7a9adc371f0c44ab.html"
   },
   {
     "localModifiedAt": "2026-12-03T16:34:28.000Z",
@@ -23302,22 +23274,22 @@
     "htmlFile": "es/7537-bbe6daa903e3b9f6c9d0.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:34:28.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 7538,
     "locale": "en",
     "sourceRevision": 51445,
     "title": "Catnip Meteor",
     "description": "Drop three to seven meteors in a 7×7 area. Each hits a 5×5 area. Carrying Nepeta Cataria lets the skill consume one fruit for a chance to cause Curse.",
-    "htmlFile": "en/7538-cf1b891904427a32be1c.html"
+    "htmlFile": "en/7538-8ca336566f41069581f5.html"
   },
   {
-    "localModifiedAt": "2026-12-10T17:48:44.880Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 7538,
     "locale": "es",
     "sourceRevision": 51445,
     "title": "Meteoro de Gatera",
     "description": "Haz caer de tres a siete meteoros en una zona de 7×7 celdas. Cada uno golpea un área de 5×5. Si llevas Fruto de Nepeta, consume uno para tener la posibilidad de causar Maldición.",
-    "htmlFile": "es/7538-932750455295e5bf6aaa.html"
+    "htmlFile": "es/7538-9036ff66f9259d14738a.html"
   },
   {
     "localModifiedAt": "2026-12-03T16:34:28.000Z",
@@ -23428,22 +23400,22 @@
     "htmlFile": "es/7544-6153d013adb24e80922f.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:45:59.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 7545,
     "locale": "en",
     "sourceRevision": 51782,
     "title": "Picky Peck",
     "description": "Deal ranged physical damage to one enemy. Picky Peck deals double damage when the target has less than 50% HP. From base level 30, it can activate twice.",
-    "htmlFile": "en/7545-175c530a5cb29c62cca4.html"
+    "htmlFile": "en/7545-06900f8825857e89ae2f.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:45:59.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 7545,
     "locale": "es",
     "sourceRevision": 51782,
     "title": "Picoteo de Pollito",
     "description": "Ataca a un enemigo a distancia. Picoteo de Pollito inflige el doble de daño cuando al objetivo le queda menos del 50% de sus HP. Desde el nivel base 30 puede repetirse.",
-    "htmlFile": "es/7545-4e751add762736446fbc.html"
+    "htmlFile": "es/7545-b204c4150eadbd52d236.html"
   },
   {
     "localModifiedAt": "2026-12-03T16:45:59.000Z",
@@ -23572,22 +23544,22 @@
     "htmlFile": "es/7553-f4c0134ac52408961126.html"
   },
   {
-    "localModifiedAt": "2026-12-10T15:33:49.695Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 7631,
     "locale": "en",
     "sourceRevision": 48902,
     "title": "Summoner",
     "description": "Doram start as Summoners in Lasagna. Combine support skills with ranged physical attacks or magic.",
-    "htmlFile": "en/7631-cc0c09db3a3f5adc114e.html"
+    "htmlFile": "en/7631-149630502d59c93280bf.html"
   },
   {
-    "localModifiedAt": "2026-12-10T17:48:44.880Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 7631,
     "locale": "es",
     "sourceRevision": 48902,
     "title": "Invocador",
     "description": "Los Doram comienzan como Invocadores en Lasagna. Combina el apoyo al grupo con ataques físicos a distancia o magia.",
-    "htmlFile": "es/7631-9baf2538aa1729a4a0a7.html"
+    "htmlFile": "es/7631-a73eab5dcfc3df212ca1.html"
   },
   {
     "localModifiedAt": "2026-12-10T17:48:44.880Z",
@@ -23752,22 +23724,22 @@
     "htmlFile": "es/7697-3923e139b0248a3e2d31.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:45:59.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 7698,
     "locale": "en",
     "sourceRevision": 51781,
     "title": "Lunatic Carrot Beat",
     "description": "Deal ranged physical damage in an area. Carrying a Carrot lets the skill consume one for a 20% chance to inflict Stun. From base level 100, your STR and base level affect damage.",
-    "htmlFile": "en/7698-fda9c6c6a7e480985cf7.html"
+    "htmlFile": "en/7698-ff0b08e1a7cb6e6e1d34.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:45:59.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 7698,
     "locale": "es",
     "sourceRevision": 51781,
     "title": "Zanahoria Lunática",
     "description": "Ataca a distancia en área. Si llevas una Zanahoria, consume una y tiene un 20% de probabilidad de causar Aturdimiento. Desde el nivel base 100, influyen tu FUE y nivel.",
-    "htmlFile": "es/7698-d307e0705b3a5283aa8d.html"
+    "htmlFile": "es/7698-314d3b13ced2eebd3ffe.html"
   },
   {
     "localModifiedAt": "2026-12-10T15:14:34.415Z",
@@ -24078,24 +24050,22 @@
     "htmlFile": "es/8076-3f4b3cad7983f5197423.html"
   },
   {
-    "localModifiedAt": "2026-12-10T17:31:29.502Z",
+    "localModifiedAt": "2026-12-10T17:55:09.296Z",
     "id": 8107,
     "locale": "en",
     "sourceRevision": 49006,
-    "title": "The Tomb of Honor",
-    "description": "Under the quiet streets Lighthalzen The Biolaboratory is located, the place where much of Regenschirm research takes place.",
-    "automatic": true,
-    "htmlFile": "en/8107-3a29b69a1bafa17e6632.html"
+    "title": "Tomb of Honor",
+    "description": "Enter the Tomb of Honor, summon an MVP and craft and enchant headgear.",
+    "htmlFile": "en/8107-dcd31a657a89063a0b21.html"
   },
   {
-    "localModifiedAt": "2026-12-10T17:27:22.116Z",
+    "localModifiedAt": "2026-12-10T17:55:09.296Z",
     "id": 8107,
     "locale": "es",
     "sourceRevision": 49006,
-    "title": "Tumba de honor",
-    "description": "En las calles tranquilas de Lighthalzen Se encuentra el Biolaboratorio, el lugar donde se realiza la mayor parte de las investigaciones de Regenschirm.",
-    "automatic": true,
-    "htmlFile": "es/8107-08f1f21380445ad283cb.html"
+    "title": "Tumba de Honor",
+    "description": "Entra en la Tumba de Honor, invoca a un MVP y aprende a fabricar y encantar sombreros.",
+    "htmlFile": "es/8107-d840327247f7afc1313a.html"
   },
   {
     "localModifiedAt": "2026-12-03T14:17:57.000Z",
@@ -24536,40 +24506,40 @@
     "htmlFile": "es/8529-35080f77938f5e019756.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:36:51.782Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 8556,
     "locale": "en",
     "sourceRevision": 44373,
     "title": "Star Emperor",
     "description": "The Star Emperor job follows Taekwon Master. Its skill tree includes Solar Stance and Lunar Stance.",
-    "htmlFile": "en/8556-e6aad6d0a387fb82a423.html"
+    "htmlFile": "en/8556-a01aba730fada8cb2895.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:36:51.782Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 8556,
     "locale": "es",
     "sourceRevision": 44373,
     "title": "Emperador Estelar",
     "description": "Puedes pasar de Maestro de Taekwon a Emperador Estelar. Entre sus habilidades están Postura Solar y Postura Lunar.",
-    "htmlFile": "es/8556-d3f0d4948102c8e94f06.html"
+    "htmlFile": "es/8556-8ca2f21a68921cda66ae.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:39:32.373Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 8557,
     "locale": "en",
     "sourceRevision": 44374,
     "title": "Soul Reaper",
     "description": "The Soul Reaper job follows Soul Linker. Its skill tree includes Soul Harvest and Evil Soul Curse.",
-    "htmlFile": "en/8557-09c7494fc4df982cd9af.html"
+    "htmlFile": "en/8557-c5d20f24596e34fb762e.html"
   },
   {
-    "localModifiedAt": "2026-12-10T17:48:44.880Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 8557,
     "locale": "es",
     "sourceRevision": 44374,
     "title": "Segador de Almas",
     "description": "Puedes pasar de Vinculador de Almas a Segador de Almas. Entre sus habilidades están Cosecha de Almas y Maldición de Alma Maligna.",
-    "htmlFile": "es/8557-3a6a9825db08f7e0fed2.html"
+    "htmlFile": "es/8557-ad6d155db6ddb6ac22d6.html"
   },
   {
     "localModifiedAt": "2026-12-03T16:03:13.000Z",
@@ -25054,22 +25024,22 @@
     "htmlFile": "es/8583-dab5521c7d0e276e45aa.html"
   },
   {
-    "localModifiedAt": "2026-12-03T18:06:59.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 8584,
     "locale": "en",
     "sourceRevision": 51423,
     "title": "Flash Kick",
     "description": "Kicks one target with stellar energy. Deals 100% melee physical damage. Applies a Star Mark. Up to five enemies can be marked at once. The mark’s duration depends on skill level.",
-    "htmlFile": "en/8584-d7d346d6bd16dba7c78c.html"
+    "htmlFile": "en/8584-f4590f3fc68c24645fe6.html"
   },
   {
-    "localModifiedAt": "2026-12-03T18:06:59.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 8584,
     "locale": "es",
     "sourceRevision": 51423,
     "title": "Patada Destellante",
     "description": "Da una patada cargada de energía estelar a un objetivo. Inflige un 100 % de daño físico cuerpo a cuerpo. Aplica una Marca estrella.",
-    "htmlFile": "es/8584-26d32276b0807add5a37.html"
+    "htmlFile": "es/8584-9d10b9b2b90767d47dac.html"
   },
   {
     "localModifiedAt": "2026-12-03T18:01:14.000Z",
@@ -25296,44 +25266,40 @@
     "htmlFile": "es/8596-9f071abd15030e1239d2.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T17:55:09.296Z",
     "id": 8694,
     "locale": "en",
     "sourceRevision": 42860,
     "title": "Kachua’s Diamonds",
     "description": "Give Kachua a three-carat diamond in Comodo to receive a random piece of equipment.",
-    "automatic": true,
-    "htmlFile": "en/8694-5acc6e49380e051c2498.html"
+    "htmlFile": "en/8694-07026ad05ccecc627233.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T17:55:09.296Z",
     "id": 8694,
     "locale": "es",
     "sourceRevision": 42860,
     "title": "Diamantes de Kachua",
     "description": "Entrega a Kachua un diamante de tres quilates en Comodo para recibir una pieza de equipo al azar.",
-    "automatic": true,
-    "htmlFile": "es/8694-2e126f61fb066f9281a7.html"
+    "htmlFile": "es/8694-9f72665517123cd889c6.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:52:42.000Z",
+    "localModifiedAt": "2026-12-10T17:52:44.452Z",
     "id": 8701,
     "locale": "en",
     "sourceRevision": 51962,
     "title": "Illusion Dungeons",
-    "description": "Illusional caves are different from nightmare mode caves because they have standardized mechanics.",
-    "automatic": true,
-    "htmlFile": "en/8701-c8f81f75bdc96839ff84.html"
+    "description": "Illusion Dungeon daily quests, EXP, equipment drops, enchantment costs and random options.",
+    "htmlFile": "en/8701-594c56c97c6802fb1035.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:52:42.000Z",
+    "localModifiedAt": "2026-12-10T17:52:44.452Z",
     "id": 8701,
     "locale": "es",
     "sourceRevision": 51962,
     "title": "Mazmorras de Ilusión",
-    "description": "Las cuevas ilusionales son diferentes de las cuevas del modo pesadelo por tener mecánicas estándar.",
-    "automatic": true,
-    "htmlFile": "es/8701-d28908e09611f0f711ab.html"
+    "description": "Misiones diarias, EXP, equipo, costos de encantamiento y bonos aleatorios de las Mazmorras de Ilusión.",
+    "htmlFile": "es/8701-89fb356c1393bc0c0fa9.html"
   },
   {
     "localModifiedAt": "2026-12-03T20:25:47.000Z",
@@ -25462,24 +25428,22 @@
     "htmlFile": "es/8926-25acf1c5e92d8b0f31ff.html"
   },
   {
-    "localModifiedAt": "2026-12-03T17:11:20.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 8933,
     "locale": "en",
     "sourceRevision": 44611,
     "title": "Illusion",
     "description": "Investigate disappearances linked to Rekenber at the request of the president of the republic.",
-    "automatic": true,
-    "htmlFile": "en/8933-aa696b4b8958f4e3e4a5.html"
+    "htmlFile": "en/8933-3d19a749278d33f6cde7.html"
   },
   {
-    "localModifiedAt": "2026-12-10T17:48:44.880Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 8933,
     "locale": "es",
     "sourceRevision": 44611,
     "title": "Ilusión",
     "description": "Investiga las desapariciones relacionadas con Rekenber a petición del presidente de la república.",
-    "automatic": true,
-    "htmlFile": "es/8933-4f736402f76f86700960.html"
+    "htmlFile": "es/8933-9534ac5528f484fd772e.html"
   },
   {
     "localModifiedAt": "2026-12-10T15:19:57.392Z",
@@ -25754,22 +25718,22 @@
     "htmlFile": "es/9031-b64e488e02732890e401.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:33:18.805Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 9032,
     "locale": "en",
     "sourceRevision": 51356,
     "title": "Water Dragon Breath",
     "description": "Deal ranged Water damage with your dragon’s breath. Learn how runes and Dragonic Aura affect the attack.",
-    "htmlFile": "en/9032-6437c71bb7b0fc12f80f.html"
+    "htmlFile": "en/9032-1a42ed8246e78640dc5e.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:33:18.805Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 9032,
     "locale": "es",
     "sourceRevision": 51356,
     "title": "Aliento de Dragón de Agua",
     "description": "Inflige daño de Agua a distancia con el aliento de tu dragón. Consulta cómo influyen las runas y Aura de Dragón en el ataque.",
-    "htmlFile": "es/9032-9b5b515dd2109a0f63e8.html"
+    "htmlFile": "es/9032-507145eb020244123ce2.html"
   },
   {
     "localModifiedAt": "2026-12-03T16:21:16.000Z",
@@ -25936,24 +25900,22 @@
     "htmlFile": "es/9116-a102a21dab167c88f400.html"
   },
   {
-    "localModifiedAt": "2026-12-10T17:48:44.880Z",
+    "localModifiedAt": "2026-12-10T17:52:44.452Z",
     "id": 9133,
     "locale": "en",
     "sourceRevision": 40473,
     "title": "Para Market",
     "description": "Visit the Eden Group’s market to barter for supplies. The guide lists the merchants, prices and stock.",
-    "automatic": true,
-    "htmlFile": "en/9133-2e0698af4e45494b54fd.html"
+    "htmlFile": "en/9133-6219476c85f98eaf5cd9.html"
   },
   {
-    "localModifiedAt": "2026-12-10T17:48:44.880Z",
+    "localModifiedAt": "2026-12-10T17:52:44.452Z",
     "id": 9133,
     "locale": "es",
     "sourceRevision": 40473,
     "title": "Mercado de Edén",
     "description": "Visita el mercado del Grupo del Edén para conseguir suministros mediante trueque. La guía reúne comerciantes, precios y existencias.",
-    "automatic": true,
-    "htmlFile": "es/9133-bacf1755534fbf6c89d5.html"
+    "htmlFile": "es/9133-409c7945a69b98346661.html"
   },
   {
     "localModifiedAt": "2026-12-10T15:33:49.695Z",
@@ -26228,22 +26190,22 @@
     "htmlFile": "es/9153-a6d9c9b6ba72643dc02f.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:33:18.805Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 9155,
     "locale": "en",
     "sourceRevision": 51409,
     "title": "Knuckle Arrow",
     "description": "Rushes toward the target, dealing ranged physical damage and knocking it back.",
-    "htmlFile": "en/9155-9ad92079cbdc9d6a5c81.html"
+    "htmlFile": "en/9155-f86d29a4005778ec6a8f.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:33:18.805Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 9155,
     "locale": "es",
     "sourceRevision": 51409,
     "title": "Nudillos de Acero",
     "description": "Te lanzas hacia el objetivo, le infliges daño físico a distancia y lo empujas hacia atrás.",
-    "htmlFile": "es/9155-d8cfa40390c1e737a0b8.html"
+    "htmlFile": "es/9155-1cf385adc45e7378c7e6.html"
   },
   {
     "localModifiedAt": "2026-12-10T15:14:34.415Z",
@@ -26944,24 +26906,22 @@
     "htmlFile": "es/9680-5a778db0ec9e1d8740c3.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:33:18.805Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 9684,
     "locale": "en",
     "sourceRevision": 49011,
-    "title": "Glastheim",
-    "description": "The ruins of what was the capital of Rune-Midgard, a lesson of morality marked with blood and the ruins of what remains from the city of Glastheim.",
-    "automatic": true,
-    "htmlFile": "en/9684-e596363fce8a512896a9.html"
+    "title": "Glast Heim",
+    "description": "Explore Glast Heim and compare the costs, success rates and risks of enchanting Temporal Boots and Circlets of Time.",
+    "htmlFile": "en/9684-5aead198abdfa50f5204.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:33:18.805Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 9684,
     "locale": "es",
     "sourceRevision": 49011,
-    "title": "Glastheim",
-    "description": "Las ruinas de lo que ya fue la capital de Rune-Midgard, una lección de moral marcada en sangre y a los destrucciones de lo que quedó de la ciudad de Glastheim.",
-    "automatic": true,
-    "htmlFile": "es/9684-8ee889e84f9fb6ccb164.html"
+    "title": "Glast Heim",
+    "description": "Explora Glast Heim y compara los costos, las probabilidades de éxito y los riesgos de encantar Botas temporales y Diademas Temporales.",
+    "htmlFile": "es/9684-49a6c6f4c17aa688639a.html"
   },
   {
     "localModifiedAt": "2026-12-10T17:27:22.116Z",
@@ -27490,24 +27450,22 @@
     "htmlFile": "es/9986-8e290f020b5dd98e666e.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:55:48.904Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 10005,
     "locale": "en",
     "sourceRevision": 52050,
     "title": "Battle Pass",
     "description": "Open the News tab in RODEX to claim the invitation and begin the Battle Pass missions.",
-    "automatic": true,
-    "htmlFile": "en/10005-143eca8f25980ad78220.html"
+    "htmlFile": "en/10005-b3c02e254fd254f9d083.html"
   },
   {
-    "localModifiedAt": "2026-12-03T20:19:17.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 10005,
     "locale": "es",
     "sourceRevision": 52050,
     "title": "Pase de batalla",
     "description": "Abre la pestaña de noticias de RODEX para recibir la invitación y empezar las misiones del Pase de Batalla.",
-    "automatic": true,
-    "htmlFile": "es/10005-8873d72bd001ccd19ccf.html"
+    "htmlFile": "es/10005-e9a80000d87c8f5573ef.html"
   },
   {
     "localModifiedAt": "2026-12-03T18:01:14.000Z",
@@ -27678,24 +27636,22 @@
     "htmlFile": "es/10054-10a4d44e8067758648e6.html"
   },
   {
-    "localModifiedAt": "2026-12-10T17:38:15.236Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 10055,
     "locale": "en",
     "sourceRevision": 51667,
     "title": "League of Explorers",
-    "description": "A group of different dimensions are looking for experienced adventurers.",
-    "automatic": true,
-    "htmlFile": "en/10055-e8ca4e96191643ae6511.html"
+    "description": "Hunt monsters in instances, earn Explorers’ Coins and redeem them for equipment, consumables or costumes.",
+    "htmlFile": "en/10055-d45e8c1b91da5966d50c.html"
   },
   {
-    "localModifiedAt": "2026-12-10T17:38:15.236Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 10055,
     "locale": "es",
     "sourceRevision": 51667,
     "title": "Liga de los Exploradores",
-    "description": "Un grupo de seres de otra dimensión están buscando aventureros experimentados.",
-    "automatic": true,
-    "htmlFile": "es/10055-33a7341f4dda6cf1b48d.html"
+    "description": "Caza monstruos en instancias, gana Monedas de los Exploradores y canjéalas por equipo, consumibles o disfraces.",
+    "htmlFile": "es/10055-1547ee66a6ff3fe52a9a.html"
   },
   {
     "localModifiedAt": "2026-12-10T15:14:34.415Z",
@@ -28160,58 +28116,58 @@
     "htmlFile": "es/10286-e40d05f5b4e76829161f.html"
   },
   {
-    "localModifiedAt": "2026-12-03T19:42:03.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 10300,
     "locale": "en",
     "sourceRevision": 48840,
     "title": "Shadow Cross",
     "description": "Shadow Crosses master stealth and striking with deadly precision.",
-    "htmlFile": "en/10300-ce8a0e19b20c2e51334c.html"
+    "htmlFile": "en/10300-fec9b7fb4cc08608ae1e.html"
   },
   {
-    "localModifiedAt": "2026-12-03T19:42:03.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 10300,
     "locale": "es",
     "sourceRevision": 48840,
     "title": "Ejecutor",
     "description": "Los Ejecutores dominan el sigilo y los ataques de precisión letal.",
-    "htmlFile": "es/10300-a832d6ffb0c984d65fc1.html"
+    "htmlFile": "es/10300-23d802b0962d738630c0.html"
   },
   {
-    "localModifiedAt": "2026-12-10T17:48:44.880Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 10305,
     "locale": "en",
     "sourceRevision": 51763,
     "title": "Windhawk",
     "description": "Windhawks channel the wind into their shots, giving them extraordinary accuracy with a bow.",
-    "htmlFile": "en/10305-d67789b86bbbcc406620.html"
+    "htmlFile": "en/10305-9e76ad4efe70ac57c42c.html"
   },
   {
-    "localModifiedAt": "2026-12-10T17:31:29.502Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 10305,
     "locale": "es",
     "sourceRevision": 51763,
     "title": "Cazavientos",
     "description": "Los Cazavientos canalizan el viento en sus disparos y consiguen una precisión extraordinaria con el arco.",
-    "htmlFile": "es/10305-45c32d8699ca323fc6ac.html"
+    "htmlFile": "es/10305-2805887cefa7526d6756.html"
   },
   {
-    "localModifiedAt": "2026-12-03T19:42:03.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 10308,
     "locale": "en",
     "sourceRevision": 50787,
     "title": "Meister",
     "description": "Meisters advance from Mechanic and build Automatic Battle Robots (ABRs).",
-    "htmlFile": "en/10308-dfd95c2f679d28f337f5.html"
+    "htmlFile": "en/10308-8103fcb15475257a7f87.html"
   },
   {
-    "localModifiedAt": "2026-12-03T19:42:03.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 10308,
     "locale": "es",
     "sourceRevision": 50787,
     "title": "Meister",
     "description": "La clase Meister deriva de Mecánico y permite construir Autómatas de Batalla Rápida (ABR).",
-    "htmlFile": "es/10308-ec459c26e110960e06aa.html"
+    "htmlFile": "es/10308-97c4afe3606697a16086.html"
   },
   {
     "localModifiedAt": "2026-12-10T14:33:18.805Z",
@@ -28268,22 +28224,22 @@
     "htmlFile": "es/10314-ca52e92d7e4d546e980d.html"
   },
   {
-    "localModifiedAt": "2026-12-10T17:48:44.880Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 10318,
     "locale": "en",
     "sourceRevision": 52100,
     "title": "Dragon Knight",
     "description": "As direct successors to the Rune Knights, Dragon Knights command even greater power.",
-    "htmlFile": "en/10318-6728522b3a7f78e879b2.html"
+    "htmlFile": "en/10318-a4607e0e823388f64f0b.html"
   },
   {
-    "localModifiedAt": "2026-12-10T17:31:29.502Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 10318,
     "locale": "es",
     "sourceRevision": 52100,
     "title": "Caballero Dragón",
     "description": "Como sucesores de los Caballeros Rúnicos, los Caballeros Dragón alcanzan un poder aún mayor.",
-    "htmlFile": "es/10318-5fbf24130f5e1c7357fa.html"
+    "htmlFile": "es/10318-49289280d9f4778377e7.html"
   },
   {
     "localModifiedAt": "2026-12-10T14:19:38.726Z",
@@ -28340,22 +28296,22 @@
     "htmlFile": "es/10352-bd1e776c25b7b7a60131.html"
   },
   {
-    "localModifiedAt": "2026-12-03T20:10:00.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 10353,
     "locale": "en",
     "sourceRevision": 47839,
     "title": "Elemental Master",
     "description": "The Elemental Master job follows Sorcerer. Its skill tree includes Conflagration and Summon Elemental: Ador.",
-    "htmlFile": "en/10353-726e34104e43e85e2b1f.html"
+    "htmlFile": "en/10353-309b3b9d6d3733a74af2.html"
   },
   {
-    "localModifiedAt": "2026-12-03T20:10:00.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 10353,
     "locale": "es",
     "sourceRevision": 47839,
     "title": "Elementalista",
     "description": "Puedes pasar de Conjurador a Elementalista. Entre sus habilidades están Conflagración y Invocar Elemental: Ardor.",
-    "htmlFile": "es/10353-c521d1d99c92d967e7da.html"
+    "htmlFile": "es/10353-9e661a6ba14de9a2bc08.html"
   },
   {
     "localModifiedAt": "2026-12-03T20:25:47.000Z",
@@ -28376,40 +28332,40 @@
     "htmlFile": "es/10354-c1bea40288a8a2f5411d.html"
   },
   {
-    "localModifiedAt": "2026-12-03T19:42:03.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 10355,
     "locale": "en",
     "sourceRevision": 50791,
     "title": "Biolo",
     "description": "The Biolo job follows Geneticist. Its skill tree includes Bionic Pharmacy and Research Report.",
-    "htmlFile": "en/10355-e645984b8d7a7bc0a915.html"
+    "htmlFile": "en/10355-6a717b333c0d68f1ed0f.html"
   },
   {
-    "localModifiedAt": "2026-12-03T19:42:03.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 10355,
     "locale": "es",
     "sourceRevision": 50791,
     "title": "Biólogo",
     "description": "Puedes pasar de Genetista a Biólogo. Entre sus habilidades están Manipular Poción y Eureka.",
-    "htmlFile": "es/10355-28b39a4372fd0699ec2d.html"
+    "htmlFile": "es/10355-a7012c7a0c749bef7024.html"
   },
   {
-    "localModifiedAt": "2026-12-03T19:42:03.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 10356,
     "locale": "en",
     "sourceRevision": 48498,
     "title": "Cardinal",
     "description": "The Cardinal job follows Arch Bishop. Its skill tree includes Arbitrium and Argutus Telum.",
-    "htmlFile": "en/10356-3a17562cd704c507790d.html"
+    "htmlFile": "en/10356-73fe9cce1f51f4a08b9c.html"
   },
   {
-    "localModifiedAt": "2026-12-03T19:42:03.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 10356,
     "locale": "es",
     "sourceRevision": 48498,
     "title": "Cardenal",
     "description": "Puedes pasar de Arzobispo a Cardenal. Entre sus habilidades están Arbitrium y Argutus Telum.",
-    "htmlFile": "es/10356-a8139ffe5f83a5290892.html"
+    "htmlFile": "es/10356-59894d9ba642a003a8b3.html"
   },
   {
     "localModifiedAt": "2026-12-03T20:19:17.000Z",
@@ -28430,40 +28386,40 @@
     "htmlFile": "es/10357-1ca56572237f1162aa33.html"
   },
   {
-    "localModifiedAt": "2026-12-03T20:10:00.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 10358,
     "locale": "en",
     "sourceRevision": 47853,
     "title": "Maestro",
     "description": "The Maestro job follows Troubadour. Its skill tree includes Stage Etiquette and Mystic Symphony.",
-    "htmlFile": "en/10358-89c73f4addd0ae307c7b.html"
+    "htmlFile": "en/10358-caa0caf8e2dd282f842e.html"
   },
   {
-    "localModifiedAt": "2026-12-03T20:10:00.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 10358,
     "locale": "es",
     "sourceRevision": 47853,
     "title": "Maestro",
     "description": "Puedes pasar de Trovador a Maestro. Entre sus habilidades están Presencia Escénica y Sinfonía Mística.",
-    "htmlFile": "es/10358-69383480e931026311ca.html"
+    "htmlFile": "es/10358-7a9a83d88f02cc2abf89.html"
   },
   {
-    "localModifiedAt": "2026-12-03T19:55:36.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 10359,
     "locale": "en",
     "sourceRevision": 47852,
     "title": "Diva",
     "description": "The Diva job follows Wanderer. Its skill tree includes Stage Etiquette and Mystic Symphony.",
-    "htmlFile": "en/10359-7c77b26dd3271ac015b3.html"
+    "htmlFile": "en/10359-95a8b534fb1ec1f3ef6e.html"
   },
   {
-    "localModifiedAt": "2026-12-03T19:55:36.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 10359,
     "locale": "es",
     "sourceRevision": 47852,
     "title": "Diva",
     "description": "Puedes pasar de Nómada a Diva. Entre sus habilidades están Presencia Escénica y Sinfonía Mística.",
-    "htmlFile": "es/10359-50517c522dbe8fcd5af8.html"
+    "htmlFile": "es/10359-aa03db9a43a9eba8723c.html"
   },
   {
     "localModifiedAt": "2026-12-03T17:38:22.000Z",
@@ -31912,24 +31868,22 @@
     "htmlFile": "es/10775-68587c586301a9170d72.html"
   },
   {
-    "localModifiedAt": "2026-12-10T17:48:44.880Z",
+    "localModifiedAt": "2026-12-10T17:52:44.452Z",
     "id": 10939,
     "locale": "en",
     "sourceRevision": 50140,
     "title": "Reform",
-    "description": "Reform is a system that can transform Equipment in more powerful versions.",
-    "automatic": true,
-    "htmlFile": "en/10939-ad1b90b3b232863dfd6a.html"
+    "description": "Compare equipment reform methods, required materials, refinement levels and the bonuses each method preserves.",
+    "htmlFile": "en/10939-7942f14ec5b0464e63fb.html"
   },
   {
-    "localModifiedAt": "2026-12-10T17:48:44.880Z",
+    "localModifiedAt": "2026-12-10T17:52:44.452Z",
     "id": 10939,
     "locale": "es",
     "sourceRevision": 50140,
     "title": "Reforma",
-    "description": "La reforma es un sistema que permite transformar Equipamiento en versiones más poderosas.",
-    "automatic": true,
-    "htmlFile": "es/10939-2408db813c373905c82f.html"
+    "description": "Compara los métodos de reforma de equipo, sus materiales, los niveles de refinamiento necesarios y los bonos que se conservan.",
+    "htmlFile": "es/10939-618d32cec4f7b3113997.html"
   },
   {
     "localModifiedAt": "2026-12-10T14:46:41.493Z",
@@ -31970,24 +31924,24 @@
     "htmlFile": "es/10957-066897c0b08bee345a9e.html"
   },
   {
-    "localModifiedAt": "2026-12-10T17:40:56.031Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 10963,
     "locale": "en",
     "sourceRevision": 52360,
     "title": "Gray Wolf Village",
     "description": "Find Gray Wolf Village, unlock services with reputation and compare the materials for upgrading Adulter Fides equipment.",
     "sourceImportedAt": "2026-12-10T15:14:34.415Z",
-    "htmlFile": "en/10963-713be70fa7ad26e72c23.html"
+    "htmlFile": "en/10963-faf3205b259c07c0e332.html"
   },
   {
-    "localModifiedAt": "2026-12-10T17:40:56.031Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 10963,
     "locale": "es",
     "sourceRevision": 52360,
     "title": "Pueblo del Lobo Gris",
     "description": "Encuentra el Pueblo del Lobo Gris, desbloquea servicios con tu reputación y compara los materiales para mejorar equipo Adulter Fides.",
     "sourceImportedAt": "2026-12-10T15:14:34.415Z",
-    "htmlFile": "es/10963-dff967f1bd39e0949bb8.html"
+    "htmlFile": "es/10963-ca495ef4fdbc63fd694b.html"
   },
   {
     "localModifiedAt": "2026-12-10T15:19:57.392Z",
@@ -32084,24 +32038,22 @@
     "htmlFile": "es/11031-fccee9032d48fef48876.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 11032,
     "locale": "en",
     "sourceRevision": 50747,
-    "title": "Gray Equipment",
+    "title": "Gray Wolf Equipment",
     "description": "Speak to Emet in Gray Wolf Village to buy and enchant equipment.",
-    "automatic": true,
-    "htmlFile": "en/11032-c73cfc70d9a53cf99dd0.html"
+    "htmlFile": "en/11032-e5d32a63daa1c24e8ffd.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 11032,
     "locale": "es",
     "sourceRevision": 50747,
-    "title": "Equipo Gris",
+    "title": "Equipo del Lobo Gris",
     "description": "Habla con Emet en el Pueblo del Lobo Gris para comprar y encantar equipo.",
-    "automatic": true,
-    "htmlFile": "es/11032-12895187157bf11228a7.html"
+    "htmlFile": "es/11032-99a49cfb61c8ca0724ca.html"
   },
   {
     "localModifiedAt": "2026-12-03T18:36:51.000Z",
@@ -32122,24 +32074,24 @@
     "htmlFile": "es/11039-5b316df5f79b52b555f7.html"
   },
   {
-    "localModifiedAt": "2026-12-10T17:31:29.502Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 11047,
     "locale": "en",
     "sourceRevision": 51672,
     "title": "Constellation Tower",
     "description": "Climb the former Endless Tower, now under a new ruler after the defeat of Naght Sieger.",
     "automatic": true,
-    "htmlFile": "en/11047-cdac273fecbaf68dce77.html"
+    "htmlFile": "en/11047-adb9cea79a86e30a44cc.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:52:42.000Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 11047,
     "locale": "es",
     "sourceRevision": 51672,
     "title": "Torre de la Constelación",
     "description": "Sube a la antigua Torre sin Fin, ahora bajo el mando de un nuevo gobernante tras la derrota de Naght Sieger.",
     "automatic": true,
-    "htmlFile": "es/11047-9bde263d4d4505113e24.html"
+    "htmlFile": "es/11047-9fe1628b746909fc9d97.html"
   },
   {
     "localModifiedAt": "2026-12-10T17:23:18.723Z",
@@ -32322,22 +32274,22 @@
     "htmlFile": "es/11076-2895df8d60c5aff06438.html"
   },
   {
-    "localModifiedAt": "2026-12-10T17:31:29.502Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 11077,
     "locale": "en",
     "sourceRevision": 50602,
     "title": "Alitea",
     "description": "In the Japanese edition, Alitea advances from Karnos and combines nature magic with werewolf and were-raptor forms.",
-    "htmlFile": "en/11077-70ec5c18ddba7aa9516a.html"
+    "htmlFile": "en/11077-fd7f51522f6bd7083b13.html"
   },
   {
-    "localModifiedAt": "2026-12-10T17:48:44.880Z",
+    "localModifiedAt": "2026-12-10T18:03:12.219Z",
     "id": 11077,
     "locale": "es",
     "sourceRevision": 50602,
     "title": "Alitea",
     "description": "En la edición japonesa, Alitea evoluciona de Karnos y combina magia de la naturaleza con las formas de lobo y raptor.",
-    "htmlFile": "es/11077-bd5768b59a1a67b2d92e.html"
+    "htmlFile": "es/11077-c43e04d7f7c1f0c171d0.html"
   },
   {
     "localModifiedAt": "2026-12-03T19:18:12.000Z",
@@ -34688,24 +34640,22 @@
     "htmlFile": "es/11901-c4b9b9424a88173b6c87.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:55:48.904Z",
+    "localModifiedAt": "2026-12-10T17:55:09.296Z",
     "id": 12007,
     "locale": "en",
     "sourceRevision": 52101,
     "title": "Battle Pass 2",
     "description": "Claim the invitation from the News tab in RODEX to begin the second Battle Pass season.",
-    "automatic": true,
-    "htmlFile": "en/12007-040cdf925c42182e3dfd.html"
+    "htmlFile": "en/12007-231369148779c59fa991.html"
   },
   {
-    "localModifiedAt": "2026-12-03T20:19:17.000Z",
+    "localModifiedAt": "2026-12-10T17:55:09.296Z",
     "id": 12007,
     "locale": "es",
     "sourceRevision": 52101,
     "title": "Pase de batalla 2",
     "description": "Recoge la invitación en la pestaña de noticias de RODEX para empezar la segunda temporada del Pase de Batalla.",
-    "automatic": true,
-    "htmlFile": "es/12007-110340f4e79a505d0989.html"
+    "htmlFile": "es/12007-e37de4a95974d50bcee7.html"
   },
   {
     "localModifiedAt": "2026-12-10T15:14:34.415Z",

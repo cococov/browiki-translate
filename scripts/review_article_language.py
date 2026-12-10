@@ -183,8 +183,14 @@ def main():
                     and old.get("src", "").endswith("/7326.png") and new.get("src", "").endswith("/7317.png")):
                 new.set("src", old.get("src"))
                 dirty = True
+            if ((page, source["sourceRevision"], old.tag) == (96, 49848, "a")
+                    and old.get("href") == "http://www.divine-pride.net/database/map/arug_dun01/"
+                    and new.get("href") == "http://www.divine-pride.net/database/map/teg_dun02/"):
+                new.set("href", old.get("href"))
+                new.text = old.text
+                dirty = True
             if old.tag == new.tag == "a" and old.get("href") != new.get("href"):
-                corrected = reviewed_database_link((page, source["sourceRevision"]), old.text_content(), new.get("href"))
+                corrected = reviewed_database_link((page, source["sourceRevision"]), old, new.get("href"))
                 if corrected and corrected == old.get("href"):
                     new.set("href", corrected)
                     dirty = True
@@ -253,6 +259,18 @@ def main():
                     anchor = old.getnext() if attr == "tail" else next(iter(old), None)
                     if anchor is not None and anchor.get("href") in {"/wiki/114", "/wiki/1831", "/wiki/3073", "/wiki/3074"}:
                         target = reward_amount(src, locale) or target
+                if ((page, source["sourceRevision"]) == (10005, 52050) and locale == "es" and old.tag == "li"
+                        and attr == "text" and src.strip() == "A" and "Máscara de Pesar" in old.text_content()):
+                    target = "La "
+                if (page, source["sourceRevision"]) == (63, 43931) and attr == "tail" and old.tag == "b":
+                    # Articles in definitions share their spelling with index letters.
+                    if (old.text, src.strip()) in {("Éden:", "O"), ("Nv:", "O")}:
+                        target = " "
+                    elif old.text == "Job:" and src.strip() == "A":
+                        target = " A " if locale == "en" else " La "
+                if ((page, source["sourceRevision"]) == (11032, 50747) and attr == "text"
+                        and old.get("href", "").endswith("/item/310488/") and src.strip() == "Orbe Lupino - INT 2"):
+                    target = preserve_space(src, "Wolf Orb - VIT 2" if locale == "en" else "Orbe Lupino - VIT 2")
                 if (page, source["sourceRevision"]) == (2161, 44639) and attr == "tail" and src.strip() == ", 2":
                     if old.getnext() is not None and old.getnext().text_content() == "Martelo de Oridecon":
                         target = ", 2 × "

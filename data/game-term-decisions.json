@@ -5341,6 +5341,658 @@
       "sourcePage": 9327,
       "pt": "Fantasma da Aranha",
       "ptAliases": []
+    },
+    "2650": {
+      "key": "JI0B",
+      "code": "C5_SOLACE",
+      "sourcePage": 88,
+      "pt": "Conforto Fugaz",
+      "ptAliases": []
+    },
+    "2726": {
+      "key": "aI0B",
+      "code": "C3_OBSERVATION",
+      "sourcePage": 88,
+      "pt": "Observação Alfa",
+      "ptAliases": []
+    },
+    "20994": {
+      "key": "spEB",
+      "code": "MD_BETELGEUSE",
+      "sourcePage": 11047,
+      "pt": "Betelgeuse",
+      "ptAliases": []
+    },
+    "20995": {
+      "key": "s5EB",
+      "code": "MD_G_DEADSOUL",
+      "sourcePage": 11047,
+      "pt": "Alma Morta",
+      "ptAliases": [
+        "Almas Mortas"
+      ]
+    },
+    "20996": {
+      "key": "tJEB",
+      "code": "MD_NAGHT_SIEGER",
+      "sourcePage": 11047,
+      "pt": "Naght Sieger Mutante",
+      "ptAliases": [
+        "Naght Sieger"
+      ]
+    },
+    "20998": {
+      "key": "tpEB",
+      "code": "MD_T_JAKK",
+      "sourcePage": 11047,
+      "pt": "Jakk",
+      "ptAliases": []
+    },
+    "20999": {
+      "key": "t5EB",
+      "code": "MD_T_STONE_SHOOTER",
+      "sourcePage": 11047,
+      "pt": "Atirador de Pedras",
+      "ptAliases": []
+    },
+    "21000": {
+      "key": "uJEB",
+      "code": "MD_T_GRIZZLY",
+      "sourcePage": 11047,
+      "pt": "Grizzly",
+      "ptAliases": []
+    },
+    "21001": {
+      "key": "uZEB",
+      "code": "MD_T_STALACTIC_GOLEM",
+      "sourcePage": 11047,
+      "pt": "Golem Estalactítico",
+      "ptAliases": []
+    },
+    "21002": {
+      "key": "upEB",
+      "code": "MD_T_CHIMERA",
+      "sourcePage": 11047,
+      "pt": "Quimera",
+      "ptAliases": []
+    },
+    "21003": {
+      "key": "u5EB",
+      "code": "MD_T_KARAKASA",
+      "sourcePage": 11047,
+      "pt": "Karakasa",
+      "ptAliases": []
+    },
+    "21004": {
+      "key": "vJEB",
+      "code": "MD_T_RIDEWORD",
+      "sourcePage": 11047,
+      "pt": "Rideword",
+      "ptAliases": []
+    },
+    "21005": {
+      "key": "vZEB",
+      "code": "MD_T_PARASITE",
+      "sourcePage": 11047,
+      "pt": "Parasita",
+      "ptAliases": []
+    },
+    "21006": {
+      "key": "vpEB",
+      "code": "MD_T_WRAITH",
+      "sourcePage": 11047,
+      "pt": "Alma Penada",
+      "ptAliases": [
+        "Aparição"
+      ]
+    },
+    "21007": {
+      "key": "v5EB",
+      "code": "MD_T_PETIT_",
+      "sourcePage": 11047,
+      "pt": "Petite Voador",
+      "ptAliases": []
+    },
+    "21008": {
+      "key": "wJEB",
+      "code": "MD_T_WIND_GHOST",
+      "sourcePage": 11047,
+      "pt": "Xamã do Vento",
+      "ptAliases": []
+    },
+    "21009": {
+      "key": "wZEB",
+      "code": "MD_T_CLOCK",
+      "sourcePage": 11047,
+      "pt": "Relógio",
+      "ptAliases": []
+    },
+    "21010": {
+      "key": "wpEB",
+      "code": "MD_T_RAYDRIC_ARCHER",
+      "sourcePage": 11047,
+      "pt": "Raydric Arqueiro",
+      "ptAliases": []
+    },
+    "21011": {
+      "key": "w5EB",
+      "code": "MD_T_INCREASE_SOIL",
+      "sourcePage": 11047,
+      "pt": "Mi Gao",
+      "ptAliases": []
+    },
+    "21012": {
+      "key": "xJEB",
+      "code": "MD_T_PENOMENA",
+      "sourcePage": 11047,
+      "pt": "Penomena",
+      "ptAliases": []
+    },
+    "21013": {
+      "key": "xZEB",
+      "code": "MD_T_PETIT",
+      "sourcePage": 11047,
+      "pt": "Petite",
+      "ptAliases": []
+    },
+    "21014": {
+      "key": "xpEB",
+      "code": "MD_T_ALARM",
+      "sourcePage": 11047,
+      "pt": "Alarme",
+      "ptAliases": []
+    },
+    "21015": {
+      "key": "x5EB",
+      "code": "MD_T_ZOMBIE_PRISONER",
+      "sourcePage": 11047,
+      "pt": "Zumbi Prisioneiro",
+      "ptAliases": []
+    },
+    "21016": {
+      "key": "yJEB",
+      "code": "MD_T_MARIONETTE",
+      "sourcePage": 11047,
+      "pt": "Marionete",
+      "ptAliases": []
+    },
+    "21017": {
+      "key": "yZEB",
+      "code": "MD_T_PERMETER",
+      "sourcePage": 11047,
+      "pt": "Batedor",
+      "ptAliases": []
+    },
+    "21018": {
+      "key": "ypEB",
+      "code": "MD_T_SKEL_PRISONER",
+      "sourcePage": 11047,
+      "pt": "Esqueleto Prisioneiro",
+      "ptAliases": []
+    },
+    "21019": {
+      "key": "y5EB",
+      "code": "MD_T_OWL_DUKE",
+      "sourcePage": 11047,
+      "pt": "Duque Coruja",
+      "ptAliases": []
+    },
+    "21020": {
+      "key": "zJEB",
+      "code": "MD_T_DEVIRUCHI",
+      "sourcePage": 11047,
+      "pt": "Deviruchi",
+      "ptAliases": []
+    },
+    "21021": {
+      "key": "zZEB",
+      "code": "MD_T_BLOOD_BUTTERFLY",
+      "sourcePage": 11047,
+      "pt": "Borboleta Sanguinária",
+      "ptAliases": []
+    },
+    "21022": {
+      "key": "zpEB",
+      "code": "MD_T_STAPO",
+      "sourcePage": 11047,
+      "pt": "Stapo",
+      "ptAliases": []
+    },
+    "21023": {
+      "key": "z5EB",
+      "code": "MD_T_EVIL_CLOUD_HERMIT",
+      "sourcePage": 11047,
+      "pt": "Ermitão Maligno",
+      "ptAliases": []
+    },
+    "21024": {
+      "key": "0JEB",
+      "code": "MD_T_THE_PAPER",
+      "sourcePage": 11047,
+      "pt": "Papel",
+      "ptAliases": []
+    },
+    "21025": {
+      "key": "0ZEB",
+      "code": "MD_T_TENGU",
+      "sourcePage": 11047,
+      "pt": "Tengu",
+      "ptAliases": []
+    },
+    "21026": {
+      "key": "0pEB",
+      "code": "MD_T_ALICE",
+      "sourcePage": 11047,
+      "pt": "Alice",
+      "ptAliases": []
+    },
+    "21027": {
+      "key": "05EB",
+      "code": "MD_T_ANACONDAQ",
+      "sourcePage": 11047,
+      "pt": "Anaconda",
+      "ptAliases": []
+    },
+    "21028": {
+      "key": "1JEB",
+      "code": "MD_T_GARGOYLE",
+      "sourcePage": 11047,
+      "pt": "Gárgula",
+      "ptAliases": [
+        "Gárgola"
+      ]
+    },
+    "21029": {
+      "key": "1ZEB",
+      "code": "MD_T_CARAT",
+      "sourcePage": 11047,
+      "pt": "Carat",
+      "ptAliases": []
+    },
+    "21030": {
+      "key": "1pEB",
+      "code": "MD_T_STING",
+      "sourcePage": 11047,
+      "pt": "Sting",
+      "ptAliases": []
+    },
+    "21031": {
+      "key": "15EB",
+      "code": "MD_T_GRYPHON",
+      "sourcePage": 11047,
+      "pt": "Grifo",
+      "ptAliases": []
+    },
+    "21032": {
+      "key": "2JEB",
+      "code": "MD_T_GIBBET",
+      "sourcePage": 11047,
+      "pt": "Árvore Maldita",
+      "ptAliases": []
+    },
+    "21033": {
+      "key": "2ZEB",
+      "code": "MD_T_NIGHTMARE_TERROR",
+      "sourcePage": 11047,
+      "pt": "Pesadelo Sombrio",
+      "ptAliases": []
+    },
+    "21034": {
+      "key": "2pEB",
+      "code": "MD_T_ANOLIAN",
+      "sourcePage": 11047,
+      "pt": "Anolian",
+      "ptAliases": []
+    },
+    "21035": {
+      "key": "25EB",
+      "code": "MD_T_BLOODY_MURDERER",
+      "sourcePage": 11047,
+      "pt": "Serial Killer",
+      "ptAliases": []
+    },
+    "21036": {
+      "key": "3JEB",
+      "code": "MD_T_ALIOT",
+      "sourcePage": 11047,
+      "pt": "Aliot",
+      "ptAliases": []
+    },
+    "21037": {
+      "key": "3ZEB",
+      "code": "MD_T_VENATU",
+      "sourcePage": 11047,
+      "pt": "Venatu Vermelho",
+      "ptAliases": [
+        "Venatu"
+      ]
+    },
+    "21038": {
+      "key": "3pEB",
+      "code": "MD_T_DEATHWORD",
+      "sourcePage": 11047,
+      "pt": "Palavra Morta",
+      "ptAliases": []
+    },
+    "21039": {
+      "key": "35EB",
+      "code": "MD_T_PLASMA_B",
+      "sourcePage": 11047,
+      "pt": "Plasma",
+      "ptAliases": []
+    },
+    "21040": {
+      "key": "4JEB",
+      "code": "MD_T_DIMIK",
+      "sourcePage": 11047,
+      "pt": "Dimik Roxo",
+      "ptAliases": [
+        "Dimik"
+      ]
+    },
+    "21041": {
+      "key": "4ZEB",
+      "code": "MD_T_MINI_DEMON",
+      "sourcePage": 11047,
+      "pt": "Diabinho",
+      "ptAliases": []
+    },
+    "21042": {
+      "key": "4pEB",
+      "code": "MD_T_LEIB_OLMAI",
+      "sourcePage": 11047,
+      "pt": "Leib Olmai",
+      "ptAliases": []
+    },
+    "21043": {
+      "key": "45EB",
+      "code": "MD_T_WANDER_MAN",
+      "sourcePage": 11047,
+      "pt": "Andarilho",
+      "ptAliases": []
+    },
+    "21044": {
+      "key": "5JEB",
+      "code": "MD_T_RETRIBUTION",
+      "sourcePage": 11047,
+      "pt": "Retribuição",
+      "ptAliases": []
+    },
+    "21045": {
+      "key": "5ZEB",
+      "code": "MD_T_FLAME_SKULL",
+      "sourcePage": 11047,
+      "pt": "Crânio Flamejante",
+      "ptAliases": []
+    },
+    "21046": {
+      "key": "5pEB",
+      "code": "MD_T_KNIGHT_OF_ABYSS",
+      "sourcePage": 11047,
+      "pt": "Cavaleiro do Abismo",
+      "ptAliases": []
+    },
+    "21047": {
+      "key": "55EB",
+      "code": "MD_T_BANSHEE",
+      "sourcePage": 11047,
+      "pt": "Banshee",
+      "ptAliases": []
+    },
+    "21325": {
+      "key": "/pEB",
+      "code": "MD_T_MASTERING",
+      "sourcePage": 11047,
+      "pt": "Mastering",
+      "ptAliases": []
+    },
+    "21326": {
+      "key": "6JEB",
+      "code": "MD_T_VAGABOND_WOLF",
+      "sourcePage": 11047,
+      "pt": "Lobo Errante",
+      "ptAliases": []
+    },
+    "21327": {
+      "key": "6ZEB",
+      "code": "MD_T_VOCAL",
+      "sourcePage": 11047,
+      "pt": "Vocal",
+      "ptAliases": []
+    },
+    "21328": {
+      "key": "6pEB",
+      "code": "MD_T_GOLDEN_BUG",
+      "sourcePage": 11047,
+      "pt": "Besouro-Ladrão Dourado",
+      "ptAliases": [
+        "Besouro Ladrão-Dourado"
+      ]
+    },
+    "21329": {
+      "key": "65EB",
+      "code": "MD_T_MISTRESS",
+      "sourcePage": 11047,
+      "pt": "Abelha-Rainha",
+      "ptAliases": []
+    },
+    "21330": {
+      "key": "7JEB",
+      "code": "MD_T_MAYA",
+      "sourcePage": 11047,
+      "pt": "Maya",
+      "ptAliases": []
+    },
+    "21331": {
+      "key": "7ZEB",
+      "code": "MD_T_PHREEONI",
+      "sourcePage": 11047,
+      "pt": "Freeoni",
+      "ptAliases": []
+    },
+    "21332": {
+      "key": "7pEB",
+      "code": "MD_T_DRAKE",
+      "sourcePage": 11047,
+      "pt": "Drake",
+      "ptAliases": []
+    },
+    "21333": {
+      "key": "75EB",
+      "code": "MD_T_MOONLIGHT",
+      "sourcePage": 11047,
+      "pt": "Flor do Luar",
+      "ptAliases": []
+    },
+    "21334": {
+      "key": "8JEB",
+      "code": "MD_T_BACSOJIN",
+      "sourcePage": 11047,
+      "pt": "Lady Branca",
+      "ptAliases": []
+    },
+    "21335": {
+      "key": "8ZEB",
+      "code": "MD_T_GOBLIN_LEADER",
+      "sourcePage": 11047,
+      "pt": "Líder Goblin",
+      "ptAliases": []
+    },
+    "21336": {
+      "key": "8pEB",
+      "code": "MD_T_KOBOLD_LEADER",
+      "sourcePage": 11047,
+      "pt": "Líder Kobold",
+      "ptAliases": []
+    },
+    "21337": {
+      "key": "85EB",
+      "code": "MD_T_TURTLE_GENERAL",
+      "sourcePage": 11047,
+      "pt": "General Tartaruga",
+      "ptAliases": []
+    },
+    "21338": {
+      "key": "9JEB",
+      "code": "MD_T_SAMURAI",
+      "sourcePage": 11047,
+      "pt": "Samurai Encarnado",
+      "ptAliases": []
+    },
+    "21339": {
+      "key": "9ZEB",
+      "code": "MD_T_TOAD",
+      "sourcePage": 11047,
+      "pt": "Sapo-Cururu",
+      "ptAliases": [
+        "Sapo Cururu"
+      ]
+    },
+    "21340": {
+      "key": "9pEB",
+      "code": "MD_T_OSIRIS",
+      "sourcePage": 11047,
+      "pt": "Osíris",
+      "ptAliases": []
+    },
+    "21341": {
+      "key": "95EB",
+      "code": "MD_T_PHARAOH",
+      "sourcePage": 11047,
+      "pt": "Faraó",
+      "ptAliases": []
+    },
+    "21342": {
+      "key": "+JEB",
+      "code": "MD_T_AMON_RA",
+      "sourcePage": 11047,
+      "pt": "Amon Ra",
+      "ptAliases": [
+        "Amon-Rá"
+      ]
+    },
+    "21343": {
+      "key": "+ZEB",
+      "code": "MD_T_DARK_SNAKE_LORD",
+      "sourcePage": 11047,
+      "pt": "Serpente Suprema",
+      "ptAliases": []
+    },
+    "21344": {
+      "key": "+pEB",
+      "code": "MD_T_ARCHANGELING",
+      "sourcePage": 11047,
+      "pt": "ArchAngeling",
+      "ptAliases": [
+        "Archangeling"
+      ]
+    },
+    "21345": {
+      "key": "+5EB",
+      "code": "MD_T_DEVILING",
+      "sourcePage": 11047,
+      "pt": "Deviling",
+      "ptAliases": []
+    },
+    "21346": {
+      "key": "/JEB",
+      "code": "MD_T_ANGELING",
+      "sourcePage": 11047,
+      "pt": "Angeling",
+      "ptAliases": []
+    },
+    "21347": {
+      "key": "/ZEB",
+      "code": "MD_T_GHOSTRING",
+      "sourcePage": 11047,
+      "pt": "Ghostring",
+      "ptAliases": []
+    },
+    "21348": {
+      "key": "/5EB",
+      "code": "MD_T_B_YGNIZEM",
+      "sourcePage": 11047,
+      "pt": "Egnigem Cenia",
+      "ptAliases": [
+        "Espadachim Egnigem"
+      ]
+    },
+    "21349": {
+      "key": "AJIB",
+      "code": "MD_T_DOPPELGANGER",
+      "sourcePage": 11047,
+      "pt": "Doppelganger",
+      "ptAliases": []
+    },
+    "21350": {
+      "key": "AZIB",
+      "code": "MD_T_ATROCE",
+      "sourcePage": 11047,
+      "pt": "Atroce",
+      "ptAliases": []
+    },
+    "21351": {
+      "key": "ApIB",
+      "code": "MD_T_ORK_HERO",
+      "sourcePage": 11047,
+      "pt": "Orc Herói",
+      "ptAliases": []
+    },
+    "21352": {
+      "key": "A5IB",
+      "code": "MD_T_ORC_LORD",
+      "sourcePage": 11047,
+      "pt": "Senhor dos Orcs",
+      "ptAliases": []
+    },
+    "21353": {
+      "key": "BJIB",
+      "code": "MD_T_BAPHOMET",
+      "sourcePage": 11047,
+      "pt": "Bafomé",
+      "ptAliases": []
+    },
+    "21354": {
+      "key": "BZIB",
+      "code": "MD_T_DARK_LORD",
+      "sourcePage": 11047,
+      "pt": "Senhor das Trevas",
+      "ptAliases": []
+    },
+    "21355": {
+      "key": "BpIB",
+      "code": "MD_T_FALLINGBISHOP",
+      "sourcePage": 11047,
+      "pt": "Bispo Decadente",
+      "ptAliases": []
+    },
+    "21356": {
+      "key": "B5IB",
+      "code": "MD_T_IFRIT",
+      "sourcePage": 11047,
+      "pt": "Ifrit",
+      "ptAliases": []
+    },
+    "21357": {
+      "key": "CJIB",
+      "code": "MD_T_RANDGRIS",
+      "sourcePage": 11047,
+      "pt": "Valquíria Randgris",
+      "ptAliases": []
+    },
+    "21358": {
+      "key": "CZIB",
+      "code": "MD_T_BEELZEBUB",
+      "sourcePage": 11047,
+      "pt": "Belzebu",
+      "ptAliases": []
+    },
+    "21359": {
+      "key": "CpIB",
+      "code": "MD_T_BEELZEBUB_",
+      "sourcePage": 11047,
+      "pt": "Belzebu",
+      "ptAliases": []
     }
   },
   "statTooltips": {
