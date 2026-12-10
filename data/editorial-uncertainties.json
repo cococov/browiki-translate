@@ -152,6 +152,23 @@
     ]
   },
   {
+    "page": 72,
+    "revision": 49018,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "Items": "Checked shortcuts, 100 to 200 slot expansion, 10 free slots, rentals, swaps, repair vs. destruction, size multipliers, ammo, set and autocast exceptions, costumes and all modifiers. Corrected Golem Card to 4072. Checked 25793, 17251, 12887, 490120, 450182, 4876, 20955, 28744, 510019 and 12132 in the client. Cross-reference to 103 clarifies level 5 gear beyond the source’s level 1–4 example.",
+      "Oktoberfest Bag": "Source label and ID 22625 retained as a descriptive translation. No regional client entry for this ID.",
+      "Druids": "Class listed in the source and on page 11075. No localized client title established."
+    },
+    "provisionalTerms": [
+      "Oktoberfest Bag",
+      "Druids"
+    ]
+  },
+  {
     "page": 73,
     "revision": 19413,
     "locales": [
@@ -240,6 +257,18 @@
     "provisionalTerms": [
       "lore:peoples"
     ]
+  },
+  {
+    "page": 87,
+    "revision": 52102,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:27421": "Skipkyrie / Pulalquíria at prt_cas 373/77. Checked episode skips, class training labels, story links, rewards, seasonal events, and access restrictions against targets. Helmet of Orc Hero name is attested on 5094, matching the bRO label."
+    },
+    "provisionalTerms": []
   },
   {
     "page": 88,
@@ -410,6 +439,18 @@
     "provisionalTerms": []
   },
   {
+    "page": 103,
+    "revision": 51787,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "Refining": "Checked all four rate tables through +20, shadow cap and exclusions, safe limits, grade multipliers, ore failure penalties, and Blacksmith Blessing (6635) quantities for +7 through +13 inclusive. Matched Refining Researcher to NPC 25608 and kept the nearby bRO refinery position by Polinn."
+    },
+    "provisionalTerms": []
+  },
+  {
     "page": 108,
     "revision": 52283,
     "locales": [
@@ -417,11 +458,26 @@
       "es"
     ],
     "notes": {
-      "item:48433": "The linked text is 4 in the upgrade step 3 → 4 for P. Crítico. Revision 51759 supplies no item name. Neither LATAM item table includes this ID; retain the numeric label."
+      "item:48433": "The linked text is 4 in the upgrade step 3 → 4 for P. Crítico. Revision 51759 supplies no item name. Neither LATAM item table includes this ID; retain the numeric label.",
+      "enchants": "Preserved category headings and numerical upgrade ladders. Slot 3 drops one enchantment level on failure. Pump of Spirit follows item 25041. Unlisted shadow abbreviations are from the linked Portuguese item labels. Items 400374, 102074 and 102540 use the family names of related equipment pending client evidence."
     },
     "provisionalTerms": [
+      "enchants",
       "item:48433"
     ]
+  },
+  {
+    "page": 109,
+    "revision": 40072,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:18526": "Mayomayo at malangdo 213 167 verified in LATAM navigation. Checked weapon tiers, coins, random types and levels, and the Morroc essence exception.",
+      "item:4816": "Checked Sharp 3 against client ID 4816 and MDEF +4 against 4787, correcting the misleading original links."
+    },
+    "provisionalTerms": []
   },
   {
     "page": 110,
@@ -1874,6 +1930,20 @@
     },
     "provisionalTerms": [
       "npc:Kino"
+    ]
+  },
+  {
+    "page": 2131,
+    "revision": 50139,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npcs": "Matched names by map and coordinates. Generic Traveler and Young man cover more than one NPC. Payon Cave 4 requires the quest-specific Nine Tails. Rachel 91/273 remains ?? as in the source, with no matching local NPC."
+    },
+    "provisionalTerms": [
+      "npcs"
     ]
   },
   {
@@ -3785,6 +3855,21 @@
     "provisionalTerms": []
   },
   {
+    "page": 7224,
+    "revision": 45518,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "achievement:220009": "Client achievement_list.lub EN and ES summaries 220009–220013 and 220023–220029 specify minimum purchase and NPC resale thresholds even though bRO uses até. Matched achievement titles by trilingual ID including the two Ferlock variants. Client retains the English title for 200006 and the literal spelling Markey for 220009–220013.",
+      "titles": "Reward title translations and song name Bom Dia follow bRO when no local title string was found. NPC 23638 confirms Jurgen Wigner, and 170000 uses Orint. Elemental variants 2533–2535 use the Faceworm Queen name of 2529."
+    },
+    "provisionalTerms": [
+      "titles"
+    ]
+  },
+  {
     "page": 7226,
     "revision": 47500,
     "locales": [
@@ -4358,6 +4443,18 @@
     ],
     "notes": {
       "Fenrir and Sarah": "Navi_Npc 24853–24854. Dialogue HqONCA and H6ONCA has identical names but opposite immunities. Distinguished those from laONCA, l6ONCA and X44B–Yo4B. Checked both five-minute routes, 200 HP and 50-second attack window, escape, earrings, reset cost and side-specific options."
+    },
+    "provisionalTerms": []
+  },
+  {
+    "page": 8168,
+    "revision": 51601,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "item:22529": "Verified Shadow Synthesis Box, Athena Combiner and Full Tempest Shadow Mix Box by ID. Distinguished random results, excluded eggs, refinements, module categories and restrictions by recipe."
     },
     "provisionalTerms": []
   },
@@ -5148,6 +5245,18 @@
     }
   },
   {
+    "page": 9090,
+    "revision": 47502,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "Honor equipment": "Navi_Npc 14618–14620 confirms the three merchants and positions. Checked episode costs, +9 guarantee, class restriction, item IDs 100128–100138, four random option groups, card retention and all class sets at levels 100, 125 and 150. Distinguished ranged physical damage and size bonuses from range."
+    },
+    "provisionalTerms": []
+  },
+  {
     "page": 9115,
     "revision": 48544,
     "locales": [
@@ -5209,6 +5318,21 @@
       "npc:21564–21570": "Navi_Npc resolves the five nearby trainer identities on the second floor of moc_para01. Text distinguishes the two event instructors. The exact catalogue vendor appears in abdee9fc547ce8b466a5078a3a6e6a6584c793b2f32ad75f9ece4af01ad1e2f1 row 4Ae8AQ, with speaker label Catálogo de Mago in ES.",
       "item:909,12580,15033": "The literal answer Jellopy is preserved. It is also the client name for 909. Client iteminfo confirms the catalogue and tutorial mantle names."
     }
+  },
+  {
+    "page": 9137,
+    "revision": 50011,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "Union": "Client dialogue confirms Union Member and Union Board, NPC 26428 confirms Government Official. Checked the 20% party condition, rank and Fame thresholds, once-daily restriction, weekly and daily resets, 24 bosses and all deliveries by client map ID. Kept bRO map numbers beside regional floor names where numbering differs.",
+      "Lonely Girl (kh_dun01)": "The source lists kh_dun01 2 208. This position has no matching entry in Navi_Npc. The label matches the same delivery NPC on kh_dun02 and in the Bio Lab."
+    },
+    "provisionalTerms": [
+      "Lonely Girl (kh_dun01)"
+    ]
   },
   {
     "page": 9140,
@@ -5753,6 +5877,21 @@
     ]
   },
   {
+    "page": 9680,
+    "revision": 52176,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "item:25793": "Client grants 10 spaces up to 10 times, taking the original 100 slots to 200 rather than adding 200. Bells 22907 and 22908 summon Edward and Elise. Item 23165 summons a Moon Warrior.",
+      "headgear": "For 19128, 19129 and 19178 used original headgear names from the same rows. 18608 follows 5085 Small Ribbons, attested under the same Portuguese label."
+    },
+    "provisionalTerms": [
+      "headgear"
+    ]
+  },
+  {
     "page": 9684,
     "revision": 49011,
     "locales": [
@@ -5962,6 +6101,18 @@
     ],
     "notes": {
       "Sky Fortress": "Navi_Npc 23734 and 23738, monsters 3473–3483, ticket 14505 and Vicious Mind items 1400 and 13128. Checked 10% initial damage, optional portal conditions, secret rooms, 70% and 20% thresholds, purple 5 by 5 warning, 7 and 20 seconds and the separate pools of random options."
+    },
+    "provisionalTerms": []
+  },
+  {
+    "page": 9921,
+    "revision": 49190,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "rules": "Retained the separate 5-minute reconnect window and 3-minute start delay, distinct Priest and Arch Bishop exclusions, and the specific best-of-three exception to roster changes."
     },
     "provisionalTerms": []
   },
@@ -6337,6 +6488,18 @@
     "provisionalTerms": [
       "class:wiki-11075"
     ]
+  },
+  {
+    "page": 10097,
+    "revision": 52072,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:24487": "Upsilon, Epsilon and Liza verified using client navigation. Compared grades, material costs, bonus ranges, slot limits, equipment and skill names against source and client."
+    },
+    "provisionalTerms": []
   },
   {
     "page": 10099,
@@ -8034,6 +8197,18 @@
     }
   },
   {
+    "page": 11047,
+    "revision": 51672,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "Constellation Tower": "Checked Captain Janssen, Leticia in client dialogue, floor skips, deaths, optional bosses, both dimension paths, five thorn counts, HP thresholds, star multipliers, unlock scores, chests, exchange rates, slot costs and reset failure against the revision. Tower-specific monster names use the LATAM client CSV for 20994–21047 and 21325–21359. Matched Sharp, Spell, Stars, Nebulas and Star Clusters to linked item IDs."
+    },
+    "provisionalTerms": []
+  },
+  {
     "page": 11048,
     "revision": 49980,
     "locales": [
@@ -8652,6 +8827,23 @@
     "provisionalTerms": [
       "item:400381",
       "item:312448"
+    ]
+  },
+  {
+    "page": 11875,
+    "revision": 52188,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "item:311449": "The English client label says Lv2. PT, ES and the level 1 to 2 upgrade table agree on starting grade 1. The table keeps Physical 1 pending clarification.",
+      "npc:28634": "Checked Vellgunde and Poruru (28637) against navigation and compared armor slots, prices, enchants, class skills and material exceptions for Dim Glacier weapons.",
+      "skill:2284": "SC_FATALMENACE belongs to Shadow Chaser. Corrected the two class rowspans at item 311218. The source summary omits the 25 Solid Iron Pieces exception shown for Shield Press.",
+      "skill:5435": "Cheol-ho Sonic Claw is the skill list name and crystal label. Chulho Sonic Claw remains the tooltip alias."
+    },
+    "provisionalTerms": [
+      "item:311449"
     ]
   },
   {

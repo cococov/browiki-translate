@@ -17,7 +17,8 @@ from semantic_terms import BONUS, ClientNames, coordinate, experience, localized
 from audit_translations import protected_attrs
 from review_latam_names import edition_fields, read
 from translate_articles import update_skill_prerequisite
-from translate_articles import LANGUAGES, PROJECT, REVIEWED_DESTINATION_PAGES, SKIP_TEXT, TERMINOLOGY, reviewed_article_href, reviewed_database_link, normalize, prepare, preserve_space
+from reviewed_database import reviewed_icon_change
+from translate_articles import align_fatal_menace, LANGUAGES, PROJECT, REVIEWED_DESTINATION_PAGES, SKIP_TEXT, TERMINOLOGY, reviewed_article_href, reviewed_database_link, normalize, prepare, preserve_space
 
 INLINE = {"a", "b", "strong", "em", "i", "span", "u", "small", "code", "font", "big"}
 PETS = re.compile(r"\bmascot(?:tes?|es?|ts?|s)?\b", re.I)
@@ -165,12 +166,17 @@ def main():
         before_html = html.tostring(translated, encoding="unicode")
         before = [normalize(n.text_content()) for n in translated.iter("p")]
         dirty = update_skill_prerequisite(translated, page, source["sourceRevision"])
+        dirty |= align_fatal_menace(translated, page, source["sourceRevision"])
         for old, new in zip(original.iter(), translated.iter(), strict=True):
             if page in REVIEWED_DESTINATION_PAGES and new.tag == "a" and new.get("href"):
                 href = reviewed_article_href(page, old.text_content() if page == 10053 else old.text, new.get("href"), source["sourceRevision"])
                 if href != new.get("href"):
                     new.set("href", href)
                     dirty = True
+            if (old.tag == new.tag == "img" and new.get("src") != old.get("src")
+                    and reviewed_icon_change((page, source["sourceRevision"]), new.get("src"), old.get("src"))):
+                new.set("src", old.get("src"))
+                dirty = True
             if (page == 9986 and old.tag == new.tag == "img"
                     and old.get("src", "").endswith("/517.png") and new.get("src", "").endswith("/516.png")):
                 new.set("src", old.get("src"))
@@ -259,6 +265,14 @@ def main():
                     anchor = old.getnext() if attr == "tail" else next(iter(old), None)
                     if anchor is not None and anchor.get("href") in {"/wiki/114", "/wiki/1831", "/wiki/3073", "/wiki/3074"}:
                         target = reward_amount(src, locale) or target
+                if ((page, source["sourceRevision"]) == (11047, 51672) and attr == "text"
+                        and old.get("href", "").endswith("/item/310736/") and src.strip() == "Encanto"):
+                    target = "Nebula of Spell" if locale == "en" else "Nebulosa del Hechizo"
+                if ((page, source["sourceRevision"]) == (103, 51787) and src.strip() == "A"
+                        and attr in ("text", "tail")):
+                    following = old.getnext() if attr == "tail" else next(iter(old), None)
+                    if following is not None and following.xpath('.//a[contains(@href, "/item/6635/")]'):
+                        target = "The " if locale == "en" else "La "
                 if ((page, source["sourceRevision"]) == (10005, 52050) and locale == "es" and old.tag == "li"
                         and attr == "text" and src.strip() == "A" and "Máscara de Pesar" in old.text_content()):
                     target = "La "

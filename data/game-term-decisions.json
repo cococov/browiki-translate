@@ -5993,6 +5993,45 @@
       "sourcePage": 11047,
       "pt": "Belzebu",
       "ptAliases": []
+    },
+    "2529": {
+      "key": "JYwB",
+      "code": "FACEWORM_QUEEN",
+      "sourcePage": 9137,
+      "pt": "Rainha Verme",
+      "ptAliases": []
+    },
+    "3097": {
+      "key": "9IsB",
+      "code": "MM_MOROCC_ADT",
+      "sourcePage": 9137,
+      "pt": "Deus Morroc",
+      "ptAliases": []
+    },
+    "3073": {
+      "key": "CYwB",
+      "code": "GRAND_PERE",
+      "sourcePage": 9137,
+      "pt": "Grand Pere",
+      "ptAliases": []
+    },
+    "2542": {
+      "key": "LowB",
+      "code": "IRENE_ELDER",
+      "sourcePage": 9137,
+      "pt": "Lorde Irine",
+      "ptAliases": []
+    },
+    "3190": {
+      "key": "WI4B",
+      "code": "MM_SARAH",
+      "sourcePage": 9137,
+      "pt": "Sarah",
+      "ptAliases": [
+        "Sara",
+        "Sara Irine",
+        "Sarah Irine"
+      ]
     }
   },
   "statTooltips": {

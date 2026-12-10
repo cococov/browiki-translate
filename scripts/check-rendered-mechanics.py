@@ -14,6 +14,20 @@ from translate_articles import reviewed_coordinate
 ROOT = Path(__file__).resolve().parents[1]
 # Each expression belongs to one row or paragraph in the cited revision.
 CASES = (
+    (7224, 45518, "tr", r"Mostre ao Capitão quem manda.*Noviços",
+     r"Show the Weak Captain Who.s Boss", r"Demuestra al Capitán Débil Quién Manda"),
+    (7224, 45518, "tr", r"Mostre ao Capitão quem manda.*Ferlock 1 vez",
+     r"Show the Captain Who.s Boss", r"Demuestra al Capitán Quién Manda"),
+    (87, 52102, "tr", r"Herói dos Orcs.*55.*Elmo de Orc Herói",
+     r"55.*Helmet of Orc Hero", r"55.*Casco de Héroe orco"),
+    (11875, 52188, "tr", r"Ofensiva Fatal.*150 Poeira Venenosa",
+     r"Shadow Chaser.*Fatal Menace.*150 Poisonous Powder", r"Perseguidor de Sombras.*Amenaza Mortal.*150 Polvo Venenoso"),
+    (11875, 52188, "tr", r"Escudo Compressor.*25 Pedaço de Ferro Sólido",
+     r"Shield Press.*25 Solid Iron Pieces", r"Presión de Escudo.*25 Piezas de hierro macizo"),
+    (11875, 52188, "li", r"Vil Invernal não há cobrança", r"Dim Glacier weapons, you don’t need",
+     r"Vil Invernal no necesitas"),
+    (96, 49848, "tr", r"Mardol.*teg_dun02", r"Mardol.*arug_dun01", r"Mardol.*arug_dun01"),
+    (9137, 50011, "tr", r"Memórias de Sara.*Lorde Irine", r"Irene The Wise Elder.*100", r"Irene la Anciana Sabia.*100"),
     (69, 48364, "tr", r"Trocar de AI.*/merai", r"Switch AI.*/merai", r"Cambiar de IA.*/merai"),
     (69, 48364, "li", r"USER_AI.*apenas 1 AI", r"only one custom AI in USER_AI", r"una sola IA personalizada en USER_AI"),
     (88, 50739, "li", r"dobro de EXP.*primeira vez", r"double EXP the first time", r"doble de EXP la primera vez"),

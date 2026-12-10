@@ -212,9 +212,9 @@ test("combo, autocast and talent guides retain the terms and punctuation across 
   assert.match(en, /will <b>not<\/b> receive the combo bonus twice/);
   assert.match(en, /<i>Proc<\/i>\) is an effect/);
   assert.match(es, /<i>Proc<\/i>\) es un efecto/);
-  assert.match(en, />Monster transformation Autocast</);
+  assert.match(en, />Automatic monster transformations</);
   assert.match(es, />Autoconjuración de habilidades</);
-  assert.match(es, />Autoconjuración de efecto</);
+  assert.match(es, />Efectos automáticos</);
   assert.equal(getTitle(getEntry(10275)!, "en"), "Talents");
   assert.doesNotMatch(body(10275, "en"), /T\.CR[IÍ]T/);
   assert.match(body(10275, "es"), /10 de T\.CRÍT/);

@@ -259,11 +259,26 @@
     ],
     "user-content-B.C3.B4nus_por_refino": [
       "bonus-for-refined"
+    ],
+    "user-content-Min.C3.A9rios": [
+      "mines-of"
+    ],
+    "user-content-Chances_de_sucesso": [
+      "chances-of-success"
+    ],
+    "user-content-Evento_de_Refino": [
+      "the-refine-event"
     ]
   },
   "103:es": {
     "user-content-B.C3.B4nus_por_refino": [
       "bonos-por-refino"
+    ],
+    "user-content-Chances_de_sucesso": [
+      "chances-de-exito"
+    ],
+    "user-content-Evento_de_Refino": [
+      "evento-de-refino"
     ]
   },
   "111:en": {
@@ -2723,11 +2738,44 @@
   "7224:en": {
     "wiki-start": [
       "conqueror"
+    ],
+    "user-content-Lista_de_Conquistas": [
+      "list-of-conquerors"
+    ],
+    "user-content-Etc": [
+      "and-c"
+    ],
+    "user-content-Ilhas_Na.C3.A7.C3.B5es": [
+      "the-islands-of-nations"
+    ],
+    "user-content-Batalhas": [
+      "the-battle"
+    ],
+    "user-content-Quest": [
+      "quest"
+    ],
+    "user-content-N.C3.ADvel_de_Conquista": [
+      "level-of-conquest"
     ]
   },
   "7224:es": {
     "wiki-start": [
       "conquista"
+    ],
+    "user-content-Lista_de_Conquistas": [
+      "lista-de-conqueridos"
+    ],
+    "user-content-Etc": [
+      "etc"
+    ],
+    "user-content-Ilhas_Na.C3.A7.C3.B5es": [
+      "islas-naciones"
+    ],
+    "user-content-Quest": [
+      "mision"
+    ],
+    "user-content-N.C3.ADvel_de_Conquista": [
+      "nivel-de-conquista"
     ]
   },
   "7226:en": {
@@ -3111,11 +3159,26 @@
   "9137:en": {
     "wiki-start": [
       "trade-union-of-cities"
+    ],
+    "user-content-Sistema_de_Fama": [
+      "the-fame-system"
+    ],
+    "user-content-Equipamentos_Esmeralda": [
+      "the-smaragd-equipment"
+    ],
+    "user-content-Miss.C3.B5es": [
+      "mission-of"
+    ],
+    "user-content-Procura-se": [
+      "is-searching"
     ]
   },
   "9137:es": {
     "wiki-start": [
       "sindicato-de-las-ciudades"
+    ],
+    "user-content-Equipamentos_Esmeralda": [
+      "equipos-esmeralda"
     ]
   },
   "9140:en": {
@@ -3801,6 +3864,21 @@
   "11875:es": {
     "wiki-start": [
       "equipos-invernos"
+    ],
+    "user-content-Armaduras_Invernais": [
+      "armaduras-invernosas"
+    ],
+    "user-content-Armas_Invernais": [
+      "armas-de-invierno"
+    ],
+    "user-content-Encanto_de_Grau": [
+      "encanto-de-grado"
+    ],
+    "user-content-Encantos_de_Habilidades_de_Classe_4": [
+      "encuentros-de-habilidades-de-clase-4"
+    ],
+    "user-content-Encantos_de_Habilidades_de_Classe_3": [
+      "encantos-de-habilidades-de-clase-3"
     ]
   },
   "11897:en": {
@@ -8288,6 +8366,231 @@
   "12007:es": {
     "user-content-Novidades": [
       "noticias"
+    ]
+  },
+  "108:en": {
+    "user-content-Encantador_Ziki": [
+      "the-charming-ziki"
+    ],
+    "user-content-Elmos": [
+      "elmos"
+    ],
+    "user-content-Sombrios": [
+      "the-shadow"
+    ],
+    "user-content-Outros_Encantadores": [
+      "other-charmers"
+    ]
+  },
+  "108:es": {
+    "user-content-Encantador_Ziki": [
+      "encantador-ziki"
+    ],
+    "user-content-Elmos": [
+      "elmos"
+    ],
+    "user-content-Sombrios": [
+      "oscuros"
+    ],
+    "user-content-Outros_Encantadores": [
+      "otros-encantaristas"
+    ]
+  },
+  "109:en": {
+    "user-content-Armas_encant.C3.A1veis": [
+      "the-charming-weapons"
+    ]
+  },
+  "109:es": {
+    "user-content-Armas_encant.C3.A1veis": [
+      "armas-encantadoras"
+    ],
+    "user-content-Encantamentos_poss.C3.ADveis": [
+      "el-encanto-posible"
+    ]
+  },
+  "8168:en": {
+    "wiki-start": [
+      "combos"
+    ],
+    "user-content-Sombrios_B.C3.A1sicos": [
+      "the-basic-darkness"
+    ],
+    "user-content-Sombrios_Principais": [
+      "the-principal-darkness"
+    ],
+    "user-content-Troca": [
+      "exchange"
+    ]
+  },
+  "8168:es": {
+    "user-content-Sombrios_B.C3.A1sicos": [
+      "oscuros-basicos"
+    ],
+    "user-content-Sombrios_Principais": [
+      "oscuros-principales"
+    ]
+  },
+  "9090:en": {
+    "wiki-start": [
+      "equipment-of-honor"
+    ],
+    "user-content-B.C3.B4nus_aleat.C3.B3rios": [
+      "random-bonus"
+    ]
+  },
+  "9090:es": {
+    "wiki-start": [
+      "equipos-de-honor"
+    ],
+    "user-content-Equipamentos": [
+      "equipos"
+    ]
+  },
+  "9921:en": {
+    "user-content-Partida": [
+      "partition"
+    ]
+  },
+  "9921:es": {
+    "user-content-Partida": [
+      "participacion"
+    ]
+  },
+  "10097:en": {
+    "wiki-start": [
+      "automatic-equipment"
+    ],
+    "user-content-Armas_do_Pecado": [
+      "weapons-of-sin"
+    ],
+    "user-content-Equipamentos_Automatron": [
+      "automatic-equipment-2"
+    ]
+  },
+  "10097:es": {
+    "wiki-start": [
+      "equipos-automatron"
+    ],
+    "user-content-Armas_do_Pecado": [
+      "las-armas-del-pecado"
+    ],
+    "user-content-Equipamentos_Automatron": [
+      "equipos-automatron-2"
+    ]
+  },
+  "11047:en": {
+    "user-content-Mec.C3.A2nica_da_Batalha": [
+      "mechanics-of-battle"
+    ],
+    "user-content-Batalha_contra_Naght_Sieger": [
+      "the-battle-of-naght-sieger"
+    ],
+    "user-content-Batalha_contra_Betelgeuse": [
+      "battle-of-betelgeuse"
+    ],
+    "user-content-Encanto_da_Constela.C3.A7.C3.A3o": [
+      "the-enchantment-of-constellation"
+    ]
+  },
+  "11047:es": {
+    "user-content-Mec.C3.A2nica_da_Batalha": [
+      "mecanica-de-la-batalla"
+    ],
+    "user-content-Batalha_contra_Naght_Sieger": [
+      "la-batalla-contra-naght-sieger"
+    ],
+    "user-content-Batalha_contra_Betelgeuse": [
+      "batalla-contra-betelgeuse"
+    ],
+    "user-content-Encanto_da_Constela.C3.A7.C3.A3o": [
+      "el-encanto-de-la-constelacion"
+    ]
+  },
+  "11875:en": {
+    "wiki-start": [
+      "winter-equipment"
+    ],
+    "user-content-Armaduras_Invernais": [
+      "winter-arms"
+    ],
+    "user-content-Armas_Invernais": [
+      "the-winter-weapons"
+    ],
+    "user-content-Encanto_de_Grau": [
+      "the-charm-of-grade"
+    ],
+    "user-content-Encantos_de_Habilidades_de_Classe_4": [
+      "4th-grade-skills"
+    ],
+    "user-content-Encantos_de_Habilidades_de_Classe_3": [
+      "class-3-skills"
+    ]
+  },
+  "72:en": {
+    "user-content-Fantasias": [
+      "fantastic"
+    ],
+    "user-content-Descri.C3.A7.C3.B5es": [
+      "description-of"
+    ]
+  },
+  "72:es": {
+    "user-content-Fantasias": [
+      "fantasias"
+    ],
+    "user-content-Descri.C3.A7.C3.B5es": [
+      "descripcion"
+    ]
+  },
+  "87:en": {
+    "user-content-Pular_Miss.C3.B5es": [
+      "the-missions"
+    ],
+    "user-content-Arcos_de_Hist.C3.B3ria": [
+      "arcs-of-history"
+    ],
+    "user-content-Todas_as_Miss.C3.B5es": [
+      "all-the-missions"
+    ]
+  },
+  "87:es": {
+    "user-content-Pular_Miss.C3.B5es": [
+      "pular-misiones"
+    ],
+    "user-content-Arcos_de_Hist.C3.B3ria": [
+      "arcos-de-historia"
+    ]
+  },
+  "9680:en": {
+    "user-content-Shopping": [
+      "shopping"
+    ],
+    "user-content-Destaques": [
+      "the-highlight"
+    ],
+    "user-content-Carigato": [
+      "carigate"
+    ],
+    "user-content-Arcanjo_Ca.C3.ADdo": [
+      "the-fallen-archbishop"
+    ],
+    "user-content-Sloteamento": [
+      "slot-addition"
+    ]
+  },
+  "9680:es": {
+    "user-content-Shopping": [
+      "shopping"
+    ],
+    "user-content-Carigato": [
+      "carigato"
+    ],
+    "user-content-Arcanjo_Ca.C3.ADdo": [
+      "arcanjo-caido"
+    ],
+    "user-content-Sloteamento": [
+      "apertura-de-slots"
     ]
   }
 }

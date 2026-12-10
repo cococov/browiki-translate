@@ -13,7 +13,7 @@ import ctranslate2
 import sentencepiece
 from lxml import etree, html
 
-from reviewed_database import REVIEWED_DATABASE_LINKS, database_label
+from reviewed_database import REVIEWED_DATABASE_LINKS, database_label, item_icon
 from translation_case import capitalize_title, restore_capitalization
 
 PROJECT = Path(__file__).resolve().parents[1]
@@ -310,6 +310,22 @@ def update_skill_prerequisite(document, page, revision):
 # Coordinates from client Navi_Npc, keyed by the bROWiki page, revision and source marker.
 # 17898 is the ruler of Moscovia. 21585 is Rachel's Madogear Manager.
 REVIEWED_COORDINATES = {
+    (9680, 52176): {
+        ("itemmall", "35", "75", "Mister Pesoitemmall3575"): ("itemmall", "16", "78"),
+        ("itemmall", "35", "75", "Abraitemmall3575"): ("itemmall", "40", "85"),
+        ("itemmall", "19", "74"): ("itemmall", "19", "71"),
+        ("rachel", "124", "144"): ("rachel", "128", "144"),
+    },
+    (9137, 50011): {
+        ("einbroch", "240", "178"): ("einbroch", "244", "180"),
+        ("lighthalzen", "220", "110"): ("lighthalzen", "220", "113"),
+    },
+    (2131, 50139): {
+        ("prontera", "165", "232"): ("prontera", "172", "230"),
+        ("payon_in01", "55", "12"): ("payon_in01", "56", "12"),
+        ("xmas", "115", "295"): ("xmas", "117", "295"),
+        ("alberta_in", "29", "139"): ("alberta_in", "29", "140"),
+    },
     (82, 52082): {
         ("izlude_in", "55", "104"): ("izlude_in", "55", "105"),
     },
@@ -828,6 +844,24 @@ def reviewed_coordinate(page, revision, marker, point):
     return corrections.get(point, point)
 
 
+def align_fatal_menace(document, page, revision):
+    """Fatal Menace (SC_FATALMENACE) belongs to Shadow Chaser, not Guillotine Cross."""
+    if (page, revision) != (11875, 52188):
+        return False
+    link, = document.xpath('.//a[contains(@href, "/item/311218/")]')
+    row = next(link.iterancestors("tr"))
+    if len(row) == 4 and row[0].get("rowspan") == "4":
+        return False
+    previous = row.xpath("preceding-sibling::tr[4]")[0][0]
+    following = row.getnext()[0]
+    if (previous.get("rowspan"), following.get("rowspan"), len(row)) != ("5", "3", 3):
+        raise ValueError("Unexpected class groups around Fatal Menace")
+    previous.set("rowspan", "4")
+    following.set("rowspan", "4")
+    row.insert(0, following)
+    return True
+
+
 def prepare(source, *, mark_infoboxes=False, preserve_presentation=False):
     document = html.fragment_fromstring(source["html"], create_parent="div")
     etree.strip_elements(document, etree.Comment, *MARKUP, with_tail=False)
@@ -853,6 +887,10 @@ def prepare(source, *, mark_infoboxes=False, preserve_presentation=False):
     if database_key in REVIEWED_DATABASE_LINKS:
         for link in document.iter("a"):
             if href := reviewed_database_link(database_key, link, link.get("href")):
+                before = item_icon(link.get("href").split("/database/")[-1].rstrip("/"))
+                icon = link.getparent().getprevious()
+                if before and icon is not None and icon.tag == "img" and icon.get("src") == before:
+                    icon.set("src", item_icon(href.split("/database/")[-1].rstrip("/")))
                 link.set("href", href)
     if (source.get("id"), source.get("sourceRevision")) == (2125, 27759):
         # Two copied links contradict the seal named in the announcement column.
@@ -887,6 +925,13 @@ def prepare(source, *, mark_infoboxes=False, preserve_presentation=False):
         for image in document.iter("img"):
             if url := clan_ingredient_icon(image):
                 image.set("src", url)
+    if (source.get("id"), source.get("sourceRevision")) == (7224, 45518):
+        # achievement_list.lub 128039 and 128038 share a label in this revision.
+        for row in document.xpath('.//tr[.//a[contains(@href, "/monster/3188/")]]'):
+            for cell in row:
+                if normalize(cell.text or "") == "Mostre ao Capitão quem manda":
+                    cell.text = preserve_space(cell.text, "Mostre ao Capitão Fraco Quem Manda")
+    align_fatal_menace(document, source.get("id"), source.get("sourceRevision"))
     return document
 
 

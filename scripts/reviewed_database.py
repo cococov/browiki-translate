@@ -1,6 +1,54 @@
 # Match the original label as well as the exact source revision and URL.
 # Several arena opponents share a copied URL despite being different monsters.
 REVIEWED_DATABASE_LINKS = {
+    (87, 52102): {
+        ("Elmo de Orc Herói", "item/5095"): "item/5094",
+    },
+    (72, 49018): {
+        ("carta Golem", "item/4073"): "item/4072",
+    },
+    (109, 40072): {
+        ("Pedra de Crítico 3", "item/4818"): "item/4816",
+        ("DEFM +4", "item/4751"): "item/4787",
+    },
+    (9137, 50011): {
+        ("Entweihen Crothen", "monster/501"): "monster/1957",
+        ("Bafomé", "monster/602"): "monster/1929",
+        ("Bakonawa", "monster/501"): "monster/2320",
+        ("Buwaya", "monster/717"): "monster/2319",
+        ("Amdarais", "monster/523"): "monster/2476",
+        ("Rainha Verme", "monster/501"): "monster/2529",
+        ("Fenrir", "monster/501"): "monster/2564",
+        ("Celine Kimi", "monster/506"): "monster/2996",
+        ("Necromante de Morroc", "monster/503"): "monster/3000",
+        ("Ceifador Ankou", "monster/501"): "monster/3029",
+        ("Deus Morroc", "monster/503"): "monster/3097",
+        ("Amdarais Sombrio", "monster/501"): "monster/3150",
+        ("Grand Pere", "monster/502"): "monster/3073",
+        ("Charleston 03", "monster/503"): "monster/3124",
+        ("Sara", "monster/503"): "monster/3190",
+        ("Capitão Ferlock", "monster/2301"): "monster/3181",
+        ("T_W_O", "monster/601"): "monster/3254",
+        ("Bijou", "monster/517"): "monster/3450",
+        ("Jack Wolf", "monster/516"): "monster/3473",
+        ("Sombra de Nidhogg", "monster/611"): "monster/2022",
+        ("Dragão Púrpura", "monster/528"): "monster/2131",
+        ("Bangungot", "monster/645"): "monster/2317",
+        ("Lorde Irine", "monster/601"): "monster/2542",
+        ("Angústia Torturante", "monster/601"): "monster/2959",
+    },
+    (8168, 51601): {
+        ("Combinador de Sombrios", "item/23153"): "item/22529",
+        ("Combinador de Atena", "item/101181"): "item/23666",
+        ("Combinador Tempestivo", "item/100572"): "item/100596",
+    },
+    (108, 52283): {
+        ("AGI +1", "item/4700"): "item/4730",
+        ("VIT +1", "item/4730"): "item/4740",
+        ("SAB +3", "item/312192"): "item/312191",
+        ("T.CRÍT", "item/4818"): "item/311088",
+        ("C.Mais", "item/4863"): "item/311090",
+    },
     (11032, 50747): {("Orbe Lupino - SPR 4", "item/310641"): "item/310642"},
     (110, 51783): {
         ("INT +5", "item/4713"): "item/4714",
@@ -54,3 +102,14 @@ def database_label(key, text, target, previous):
         if previous in ("INT +1", "DES +1"):
             return previous[:-1] + "2"
     return text
+
+
+def item_icon(target):
+    if target.startswith("item/"):
+        return f"https://static.divine-pride.net/images/items/{target}.png"
+    return None
+
+
+def reviewed_icon_change(key, before, after):
+    return bool(before and after) and any(item_icon(src) == before and item_icon(dst) == after
+               for (_, src), dst in REVIEWED_DATABASE_LINKS.get(key, {}).items())

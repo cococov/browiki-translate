@@ -64,7 +64,7 @@ description = ["Refine weapons and armor to improve their combat stats. Check th
 ["109"]
 revision = 40072
 source = "Encantamentos de Malangdo"
-description = ["Spend coins earned from quests on Malangdo to enchant level 3 and 4 weapons.", "Usa las monedas que obtienes en las misiones de Malangdo para encantar armas de nivel 3 y 4."]
+description = ["Enchant level 3 and 4 weapons with Mayomayo in Malangdo. Check costs, available enchantments and reset rules.", "Encanta armas de nivel 3 y 4 con Mayomayo en Malangdo. Consulta costos, encantamientos disponibles y reglas de restablecimiento."]
 
 ["110"]
 revision = 51783
@@ -1502,6 +1502,8 @@ description = ["Visit the pet breeder at the expedition camp for quests involvin
 revision = 45518
 source = "Conquistas"
 title = ["Achievements", "Logros"]
+description = ["Find achievement requirements, treasure chest locations, rewards and titles in Ragnarök Online.", "Consulta los requisitos de los logros, las ubicaciones de los cofres, las recompensas y los títulos de Ragnarök Online."]
+
 
 ["7226"]
 revision = 47500
@@ -1857,7 +1859,7 @@ description = ["Visit the Eden Group’s market to barter for supplies. The guid
 ["9137"]
 revision = 50011
 source = "Sindicato das Cidades"
-description = ["Join the delivery service linking nine cities. Sign up at Eden Group headquarters and speak to the government officer to begin.", "Únete al servicio de reparto que conecta nueve ciudades. Inscríbete en la sede del Grupo del Edén y habla con la representante del gobierno para empezar."]
+description = ["Join the Union of Cities at the Eden Group. Earn Union Coins through deliveries and boss hunts and invest them to unlock Emerald equipment.", "Únete a la Unión de Ciudades en el Grupo del Edén. Gana Monedas de Unión con entregas y misiones de caza de jefes e inviértelas para desbloquear equipo Esmeralda."]
 
 ["9140"]
 revision = 40592
@@ -2161,7 +2163,9 @@ description = ["Hunt monsters in instances, earn Explorers’ Coins and redeem t
 ["10097"]
 revision = 52072
 source = "Equipamentos Automatron"
-description = ["Visit the dining hall in Varmunt’s mansion to exchange vouchers for equipment.", "Visita el comedor de la mansión de Varmunt para canjear vales por equipo."]
+description = ["Exchange Varmeal Tickets for Automatron equipment, reroll Sin Weapon options and enchant gear with Automodules.", "Canjea Vales Varmida por equipo Automatron, cambia las bonificaciones de las Armas del Pecado y usa automódulos para encantar tu equipo."]
+title = ["Automatron Equipment", "Equipo Automatron"]
+
 
 ["10099"]
 revision = 43684
@@ -2525,8 +2529,8 @@ description = ["Infiltrate the airship used by Illusion and destroy the main cor
 ["11875"]
 revision = 52188
 source = "Equipamentos Invernais"
-title = ["Winter Equipment", "Equipo de invierno"]
-description = ["Bring materials from Issgard to Vellgunde’s laboratory inside the Ice Castle to obtain winter equipment.", "Lleva materiales de Issgard al laboratorio de Vellgunde, dentro del castillo de hielo, para conseguir equipo de invierno."]
+title = ["Snow Flower Equipment and Glacier Weapons", "Equipo y armas invernales"]
+description = ["Compare Snow Flower armor and Glacier weapon enchants, slot order, materials and skill bonuses.", "Consulta los encantamientos de las armaduras y armas invernales, el orden de las ranuras, los materiales y las bonificaciones por habilidad."]
 
 ["11897"]
 revision = 52344
@@ -3684,3 +3688,27 @@ description = ["Explore Glast Heim and compare the costs, success rates and risk
 revision = 52082
 source = "Mascotes"
 description = ["Tame and hatch pets, check hunger and intimacy, and compare food, evolution materials and bonuses.", "Aprende a domesticar e incubar mascotas. Consulta su hambre e intimidad, los alimentos, los materiales de evolución y las bonificaciones."]
+
+["9921"]
+revision = 49190
+source = "RO Stars"
+description = ["RO Stars is an annual PvP tournament. Check the LATAM server settings, class restrictions, match rules and tiebreakers.", "RO Stars es un torneo anual de PvP. Consulta la configuración del servidor LATAM, las restricciones de clase y las reglas de combate y desempate."]
+
+
+["8168"]
+revision = 51601
+source = "Combinação"
+title = ["Item Combination", "Combinación de objetos"]
+description = ["Look up item combinations, refinement chances and the materials needed to make Shadow equipment, modules and costume stones.", "Consulta combinaciones de objetos, probabilidades de refinamiento y materiales para crear equipo sombrío, módulos y piedras de disfraz."]
+
+
+["9090"]
+revision = 47502
+source = "Equipamentos de Honra"
+title = ["Honor Equipment", "Equipo de honor"]
+description = ["Compare Noblesse, Imperial and Grace equipment after level 99. Find each exchange officer, upgrade ticket and full set bonus.", "Compara el equipo Noble, Ilustre y Grácil después del nivel 99. Consulta dónde canjearlo, los boletos de refinamiento y los bonos de cada conjunto completo."]
+
+["9680"]
+revision = 52176
+source = "JoyCoins"
+description = ["Buy items with JoyCoins or free JoyPoints. Find Item Mall NPCs, slotting requirements, enchantments and VIP benefits.", "Compra objetos con JoyCoins o JoyPoints gratuitos. Consulta los NPC del centro comercial, los requisitos para añadir ranuras, los encantamientos y los beneficios VIP."]
