@@ -77,21 +77,13 @@ export function ArticleBody({ content, locale, infoboxes = [], presentation, tit
         return <CopyNavi map={map} x={x} y={y} label={text.copyNavigation}
           copied={text.navigationCopied} failed={text.navigationCopyFailed} />;
       },
-      a: ({ node, children, ...props }) => {
-        const id = node?.properties.dataItemId;
-        if (typeof id !== "string") return <a {...props}>{children}</a>;
-        return <><a {...props} data-item-id={id}>{children}</a>
-          <button type="button" className="wiki-item-touch" data-item-id={id}
-            aria-label={previewCopy[locale].open}>ⓘ</button></>;
-      },
       img: ({ node, src, alt, width, height }) => {
         if (!src) return alt;
-        const icon = typeof src === "string" && isItemIconSource(src);
-        const image = <img src={src} alt={alt ?? ""} width={width} height={height}
-          className={icon ? "wiki-item-icon" : undefined} loading="lazy" decoding="async" />;
-        const id = node?.properties.dataItemId;
-        return typeof id === "string" ? <button type="button" className="wiki-item-icon-button" data-item-id={id}
-          aria-label={alt ? `${previewCopy[locale].open} · ${alt}` : `${previewCopy[locale].open} · ${id}`}>{image}</button> : image;
+        const id = typeof node?.properties.dataItemId === "string" ? node.properties.dataItemId : undefined;
+        return <img src={src} alt={alt || (id ? `${previewCopy[locale].open} · ${id}` : "")}
+          width={width} height={height} data-item-id={id} tabIndex={id ? 0 : undefined}
+          className={typeof src === "string" && isItemIconSource(src) ? "wiki-item-icon" : undefined}
+          loading="lazy" decoding="async" />;
       },
     }}>
     {content}
