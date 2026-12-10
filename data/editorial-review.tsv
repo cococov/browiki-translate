@@ -2788,8 +2788,8 @@ id	locale	source_revision	edition_sha256	source_fields	changed_text	changed_tail
 8592	es	51427	2239b26c1801470a2f53767864ed08464222357d1dbc1772f7c6b9e8efd55e59	175	19	3	0	0	description			skill:2600	instance:glastheim_infernal	reviewed
 8593	en	50599	c3a5d46a46bb00189169bba34c8ed4b16531ef055b8cf49b9bcec9e9352e69c4	76	13	2	0	0	description				guide:96	reviewed
 8593	es	50599	61c209507b974c07472d2c76caf6b040c1a7639e30734cd65fcc73071258b9e3	76	15	4	0	0	description		equivalent=1		guide:96	reviewed
-8594	en	51424	a0dfc2f07c835dab9bd90c4b8eb77d886ebaa98e66a55753e7736ade3c1a2412	171	12	0	0	0	description				instance:glastheim_infernal	screened
-8594	es	51424	d2602260c1fc4603d7341a552b1dbfef9df7fd79d52ab26a0fc4ee206e954256	171	12	0	0	0	description				instance:glastheim_infernal	screened
+8594	en	51424	76ce6eb30c3de65aa610c091a605423a2ef2307274a85091be45f8772d017836	171	28	1	0	0	description			instance:glastheim_infernal,skill:2584	instance:glastheim_infernal	reviewed
+8594	es	51424	23ddea4bfa2a55b6242fdc903833725d756211d234b6038f43d0e5d9531ed93d	171	26	1	0	0	description			instance:glastheim_infernal,skill:2584	instance:glastheim_infernal	reviewed
 8595	en	41021	874c79c06c4b0649cb86f146dd4bb153d128e7b5f4f41537a679a409310ba8fa	99	32	6	0	0	description			npc:22271,22276,22280,22330,22332–22334,quest:11573–11585		reviewed
 8595	es	41021	f8538d69c923bcffeadc769c31b3fb8e8e1c856ab09779ab8fc1d9d2b1af0e7b	99	31	6	0	0	description			npc:22271,22276,22280,22330,22332–22334,quest:11573–11585		reviewed
 8596	en	43205	c2391c41a72066b7976d8a93901657be93a3cd0918294dd621f8dc0bf3ace0f5	108	36	11	0	0	description			monsters:ritual,quest:cost,quest:labels	monster:1420,monster:1423,monster:1471,monster:1472,monster:1490,monster:1564,monster:1566,monsters:ritual	reviewed

@@ -4349,6 +4349,27 @@
 ", a habilidade falha." = [", the skill fails.", ", la habilidad falla."]
 "O dano não é reduzido pela" = ["This damage bypasses the reduction from the", "Este daño ignora la reducción de la"]
 
+# bROWiki oldid=51424
+[8594]
+"Estelar" = ["Stellar Stance", "Postura Estelar"]
+"Concentra-se para olhar as Estrelas." = ["Focus on the stars.", "Concéntrate en las estrellas."]
+"A cada ataque físico corpo a corpo, haverá a chance de autoconjurar uma Estrela Cadente." = ["Each basic physical attack has a chance to call down a falling star.", "Cada ataque físico básico tiene una probabilidad de hacer caer una estrella fugaz."]
+"A Estela cairá contra os oponentes que estão 5x5 células ao seu redor e alinhados com a" = ["The star targets enemies in a 5 × 5 area centered on you that bear the", "La estrella cae sobre los enemigos que estén en un área de 5 × 5 celdas a tu alrededor y tengan la"]
+"Marca Estelar" = ["Stellar Mark", "Marca Estelar"]
+"Possui uma área de 3x3 células." = ["The star affects a 3 × 3 area centered on the marked target.", "La estrella afecta un área de 3 × 3 celdas centrada en el objetivo marcado."]
+"O ataque é dividido em 2 partes:" = ["The attack has two stages.", "El ataque tiene dos fases."]
+"O primeiro ataque só atinge alvos marcados e acerta 3 vezes." = ["The first stage only hits marked targets and displays 3 hits.", "La primera fase solo afecta a los objetivos marcados y muestra 3 golpes."]
+"O segundo ataque atinge qualquer alvo ao redor, mesmo sem marcação, e acerta 2 vezes." = ["The second stage displays 2 hits and affects nearby enemies even if unmarked.", "La segunda fase muestra 2 golpes y afecta a los enemigos cercanos aunque no tengan la marca."]
+"Após um alvo ser atingido pela estrela, haverá 0,3 segundos para que outros oponentes próximos de 3x3 células sejam atingidos também." = ["The area damage occurs 0.3 seconds after the star hits the marked target.", "El daño de área se aplica 0,3 segundos después de que la estrella golpea al objetivo marcado."]
+"O alvo marcado recebe o dano duas vezes." = ["The marked target takes damage twice.", "El objetivo marcado recibe daño dos veces."]
+"A quantidade de golpes afeta apenas a visualização do dano." = ["The displayed hit count does not multiply the damage.", "La cantidad de golpes que ves en pantalla no multiplica el daño."]
+"ATQ = [100 + (Nv. da habilidade × 100)] × (Nv. de base ÷ 100)]%" = ["ATK = [100 + (skill level × 100)] × (base level ÷ 100)%", "ATQ = [100 + (nivel de habilidad × 100)] × (nivel base ÷ 100) %"]
+"Se alternar de postura, o efeito é cancelado." = ["Changing stances cancels the effect.", "Si cambias de postura, el efecto se cancela."]
+"A" = ["The", "El"]
+"propriedade" = ["element", "elemento"]
+"do dano pode ser alterada por" = ["of the damage can be changed with", "del daño se puede cambiar con"]
+"Armas Fides" = ["Fides Weapons", "Armas de Fides"]
+
 # bROWiki oldid=41021
 [8595]
 "Sua jornada começa perguntando \"" = ["Start by choosing “", "Empieza por elegir «"]

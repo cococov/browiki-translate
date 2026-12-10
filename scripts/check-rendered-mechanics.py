@@ -14,6 +14,8 @@ from translate_articles import reviewed_coordinate
 ROOT = Path(__file__).resolve().parents[1]
 # Each expression belongs to one row or paragraph in the cited revision.
 CASES = (
+    (8594, 51424, "block", r"O alvo marcado recebe o dano duas vezes",
+     r"The marked target takes damage twice", r"El objetivo marcado recibe daño dos veces"),
     (2253, 41360, "li", r"Aguarde 23 horas", r"Wait about 24 hours", r"Espera unas 24 horas"),
     (2253, 41360, "li", r"Continuar incomodando", r"Bully anyway.*30 wins", r"Continúa atormentando.*30 veces"),
     (9148, 41634, "li", r"Elimine 10 Nove-Caudas", r"Defeat 10 Nine Tail", r"Derrota a 10 Nueve Colas"),

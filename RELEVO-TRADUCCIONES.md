@@ -1,6 +1,6 @@
 # Relevo de la revisión trilingüe de Ragnarok Online LATAM
 
-El PR de `fix/revision-trilingue-avance` entrega el corte confirmado de **3.324 ediciones firmadas**. Los lotes locales 119 y 120 parten de `a71dd742` y suman 14 lecturas. Quedan 486. El borrador [#4](https://github.com/cococov/browiki-translate/pull/4) conserva el corte anterior.
+El PR de `fix/revision-trilingue-avance` entrega el corte confirmado de **3.324 ediciones firmadas**. Los lotes locales 119 a 121 parten de `a71dd742` y suman 16 lecturas. Quedan 484. El borrador [#4](https://github.com/cococov/browiki-translate/pull/4) conserva el corte anterior.
 
 ## Estado comprobado
 
@@ -8,8 +8,8 @@ El PR de `fix/revision-trilingue-avance` entrega el corte confirmado de **3.324 
 |---|---:|
 | Revisiones portuguesas cotejadas | 1.912 |
 | Ediciones ES/EN cotejadas con el original | 3.824 |
-| Lectura completa y firma válida para el contenido guardado | 3.338 |
-| Lectura pendiente | 486 |
+| Lectura completa y firma válida para el contenido guardado | 3.340 |
+| Lectura pendiente | 484 |
 | Artículos pendientes | 250, en ambos idiomas |
 
 El commit de relevo original, `deb215d7`, tenía 2.816 firmas. El registro durable de cobertura está en `data/editorial-review.tsv` y los hashes de cada lectura en `data/editorial-signoffs.json`. La cola vigente está en `.cache/editorial-audit/relevo/pendientes.tsv`, con ID, títulos, revisión e idioma. `.cache/editorial-audit/relevo/inventario.py` genera una vista ordenada por número de palabras en portugués.
@@ -18,7 +18,7 @@ El commit de relevo original, `deb215d7`, tenía 2.816 firmas. El registro durab
 
 Se verificaron en cada idioma los botones `/navi mosk_in 131/92`, del zar en la misión 2202 (bROWiki 43891, Navi_Npc 17898), y `/navi rachel 106/134`, del encargado de mecas en la ficha 132 (bROWiki 47468, Navi_Npc 21585). El script local `.cache/editorial-audit/relevo/check-navi.py` comprueba las páginas compiladas, incluida la ausencia de las coordenadas anteriores.
 
-La captura `.cache/editorial-audit/clean120verify` reproduce las 3.824 ediciones, incluidas las 3.338 firmadas. Al corregir coordenadas, sincroniza también `data/article-presentation.json` con los marcadores de `prepare(payload, preserve_presentation=True)` para que se genere el botón. Para compilar y comprobar rutas, secciones, coordenadas y mecánicas:
+La captura `.cache/editorial-audit/clean121verify` reproduce las 3.824 ediciones, incluidas las 3.340 firmadas. Al corregir coordenadas, sincroniza también `data/article-presentation.json` con los marcadores de `prepare(payload, preserve_presentation=True)` para que se genere el botón. Para compilar y comprobar rutas, secciones, coordenadas y mecánicas:
 
 ```sh
 audit=.cache/editorial-audit
@@ -64,7 +64,8 @@ pnpm lint
 - Se firmaron 11070, 11074, 11075, 11076 y 11115. Se comprobó la evolución desde Superprincipiante y se recuperaron dos destinos y los requisitos del cambio a Asceta de Almas. Las fichas de Druida y Karnos distinguen la información japonesa confirmada del material copiado. Los menús relacionados de Druida, Karnos y Alitea también quedan marcados como archivos cerrados.
 - Se firmaron 2253, 9148, 6534, 2152 y 2295. La ruta histórica del Rey del veneno se distingue de los pasos del diario LATAM. En Payon sigue pendiente verificar la EXP base total en el servidor. Se conserva la ruta `registration-of-memories` y los dos encabezados anteriores.
 - Se firmaron 10564 y 10568. Las descripciones de cliente 5375 y 5379 confirman los objetos y bonos. Los nombres de los modos siguen siendo provisionales. Se guardaron las anclas anteriores.
-- El siguiente lote puede empezar por 10305, 7237, 9016, 7895 y 8594. Regenera las vistas desde el contenido actual. Los enlaces actualizados a 6534 en 87, 6504, 6528, 6529, 6530 y 9886 no cuentan como lectura de esas guías.
+- Se firmó 8594 en ambos idiomas. Se verificaron las dos áreas de Estrellas Fugaces y el daño doble al objetivo marcado.
+- El siguiente lote puede empezar por 10305, 7237, 9016, 7895 y 11116. Regenera las vistas desde el contenido actual. Los enlaces actualizados a 6534 en 87, 6504, 6528, 6529, 6530 y 9886 no cuentan como lectura de esas guías.
 - Sigue usando los nombres de navegación para localizar al personaje y los del diario al citar el texto del juego. Si difieren el cliente, la revisión portuguesa o los idiomas, registra el conflicto en `data/editorial-uncertainties.json`. Las correcciones persistentes se aplican durante la regeneración.
 
 ## Rutina para un modelo de menor coste

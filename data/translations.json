@@ -25366,24 +25366,22 @@
     "htmlFile": "es/8593-e1177d28de5bd0ad21b1.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T14:11:16.636Z",
     "id": 8594,
     "locale": "en",
     "sourceRevision": 51424,
     "title": "Falling Stars",
-    "description": "Focus on looking at the stars. Each melee physical attack has a chance to call down a falling star automatically.",
-    "automatic": true,
-    "htmlFile": "en/8594-78ac1b057a3865a4fabd.html"
+    "description": "Focus on the stars. Each basic physical attack has a chance to call down a falling star. The star targets enemies in a 5 × 5 area centered on you that bear the Stellar Mark.",
+    "htmlFile": "en/8594-b2250c4af598d81c981f.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T14:11:16.636Z",
     "id": 8594,
     "locale": "es",
     "sourceRevision": 51424,
     "title": "Estrellas Fugaces",
-    "description": "Concentra para mirar las estrellas. Cada ataque físico cuerpo a cuerpo tiene una probabilidad de hacer caer automáticamente una estrella fugaz.",
-    "automatic": true,
-    "htmlFile": "es/8594-2a55395a89013e71596f.html"
+    "description": "Concéntrate en las estrellas. Cada ataque físico básico tiene una probabilidad de hacer caer una estrella fugaz.",
+    "htmlFile": "es/8594-3e4d0a42ad0ada94da36.html"
   },
   {
     "localModifiedAt": "2026-12-03T19:10:48.000Z",

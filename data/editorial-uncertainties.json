@@ -3056,6 +3056,21 @@
     }
   },
   {
+    "page": 8594,
+    "revision": 51424,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:2584": "LATAM SkillDescript 2584 specifies basic physical attacks, Stellar Mark, a 5 × 5 target search around the caster and a 3 × 3 damage area around each marked target. SkillInfo 2578 gives Stellar Stance / Postura Estelar. The two stages and 0.3-second delay follow the Portuguese revision.",
+      "instance:glastheim_infernal": "The equipment reference retains the linked guide title OGH Challenge / Glast Heim Infernal pending confirmation of the regional instance name."
+    },
+    "provisionalTerms": [
+      "instance:glastheim_infernal"
+    ]
+  },
+  {
     "page": 8595,
     "revision": 41021,
     "locales": [
