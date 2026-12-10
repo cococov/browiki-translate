@@ -304,7 +304,9 @@ def build(manifest, navigation, originals, item_dir):
         if client["monster", int(number)]["code"] != info["code"] or dialogue["names"]["pt"] != info["pt"]:
             raise ValueError(f"Monster identity changed for {number}")
         row = entities["monster:" + number]
-        row.update(names=named(dialogue["names"], "client-dialogue"), code=info["code"],
+        # A trailing # separates the display name from an empty NPC suffix.
+        labels = {lang: value.removesuffix("#") for lang, value in dialogue["names"].items()}
+        row.update(names=named(labels, "client-dialogue"), code=info["code"],
                    sourcePage=info["sourcePage"], dialogueKey=info["key"], dialogueFile=dialogue["path"])
         row.pop("pending", None)
         for field in ("ptAliases", "databaseLabels", "section"):

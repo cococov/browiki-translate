@@ -15,6 +15,92 @@
     ]
   },
   {
+    "page": 65,
+    "revision": 44728,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "class:4190": "Preserved Super Novice EX / Superprincipiante Ex., base 200 and job 70. PT 15 vezes corrected to a 15-level difference per table (90% EXP), +10 gives 140%. Preserved drop exemptions, formula and /effect."
+    },
+    "provisionalTerms": []
+  },
+  {
+    "page": 66,
+    "revision": 50300,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "stat:ASPD": "The source gives 190 through level 99 and 193 above level 100, without specifying level 100. Preserved both bounds.",
+      "stat:cast": "Preserved the weighted 2 × DEX + INT formula, the 530 threshold, fixed and variable reductions, and the distinction between cooldown and after-cast delay.",
+      "item:minus-potion": "Provisional name from Poção Menos on bROWiki 50300."
+    },
+    "provisionalTerms": [
+      "stat:ASPD",
+      "item:minus-potion"
+    ]
+  },
+  {
+    "page": 67,
+    "revision": 49015,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "status:67": "Checked shortcuts, skill reset eligibility, cast timing and global delay. Clan icons follow client statuses 762–765, family skills 130 and 5065. Silver Bell is a descriptive rendering of Sino Prateado.",
+      "item:Sino Prateado": "Source label retained descriptively without a confirmed LATAM item ID."
+    },
+    "provisionalTerms": [
+      "item:Sino Prateado"
+    ]
+  },
+  {
+    "page": 68,
+    "revision": 50133,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:gorurug": "Ferocious Gorurug follows 6eMW. Silver and Gold lotteries differ in cost, and dungeon teleports are discontinued per bROWiki."
+    },
+    "provisionalTerms": []
+  },
+  {
+    "page": 69,
+    "revision": 48364,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "mercenaries": "Matched Mercenary Guild Managers 19008–19010, skills 8201–8241 and scrolls 12153–12182. Client uses para Asesinos for mercenary potions.",
+      "mercenary:names": "Personal names in bROWiki 48364 retained when the scroll name identifies only a type and rank. Custom AI message translated descriptively."
+    },
+    "provisionalTerms": [
+      "mercenary:names"
+    ]
+  },
+  {
+    "page": 71,
+    "revision": 44729,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "Family": "Matched client skills by Portuguese name and NPCs 15240, 24998, 24999, 19517 and 18415. Restored eligibility, party, stat caps, cooldowns, costs and unilateral divorce.",
+      "D'Italie, Emily, Norton": "Prontera registry NPC names follow bRO as the entry point does not establish a client equivalent."
+    },
+    "provisionalTerms": [
+      "D'Italie, Emily, Norton"
+    ]
+  },
+  {
     "page": 73,
     "revision": 19413,
     "locales": [
@@ -30,6 +116,22 @@
     "provisionalTerms": [
       "playback:speeds",
       "recording:duplicates"
+    ]
+  },
+  {
+    "page": 74,
+    "revision": 49991,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "status:duration": "bROWiki 49991 gives Burning a default duration of 15 seconds and a maximum of 5 seconds when reduced. Both numbers retained.",
+      "status:labels": "Client terms for the ten advanced effects 1205–1215 where attested. Traditional status names without a client label follow bROWiki 49991, including the separate effects Cristalização and Concretação."
+    },
+    "provisionalTerms": [
+      "status:duration",
+      "status:labels"
     ]
   },
   {
@@ -49,6 +151,18 @@
     ]
   },
   {
+    "page": 89,
+    "revision": 51963,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "Instance rules and cooldowns": "Checked offline party restrictions, leadership, disconnection versus voluntary exit and all level, requirement, reward and reset rows. Restored episode decimals, client instance 8503 and rental access items 6436 and 6442."
+    },
+    "provisionalTerms": []
+  },
+  {
     "page": 90,
     "revision": 27756,
     "locales": [
@@ -57,6 +171,19 @@
     ],
     "notes": {
       "services": "Navi_Npc 15938, 15931 and 15932 confirm the Peco Peco and point exchange contacts. Client items 687, 689, 691, 693, 695, 697, 699, 12000 and 12002 distinguish the nine level 5 rewards."
+    },
+    "provisionalTerms": []
+  },
+  {
+    "page": 91,
+    "revision": 27755,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:15942": "Point manager at prt_are_in 103/11. Checked goals and exceptions against PT, including no skills for Ancient Mummy and no EXP or drops from arena MVPs.",
+      "monster:1037": "Client IDs correct reversed Cruiser and Side Winder, Sea Otter 1323, Rideword 1195, Argiope 1099 and Taoist Hermit 1412. Arena-only MVPs retain their IDs and use base names 1389, 1418 and 1492."
     },
     "provisionalTerms": []
   },
@@ -91,6 +218,33 @@
       "npc:Conjurador",
       "npc:Guia de Batalha"
     ]
+  },
+  {
+    "page": 94,
+    "revision": 41329,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "Trading": "Client skills 1 and 5018 both allow trading at level 1, despite bRO saying above 1. Checked 1-cell range, 999,999,999 per trade, 10 items, above 70%, bank limits and scope, catalog prices and 10 searches. NPCs 19029 and 24977 use the client labels.",
+      "Shop search controls": "The functional labels for sales, purchases, partial search and warnings are translations of the bRO controls. Exact LATAM button text unverified."
+    },
+    "provisionalTerms": [
+      "Shop search controls"
+    ]
+  },
+  {
+    "page": 97,
+    "revision": 38965,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "guild:commands": "The guild created with /guild is distinct from Royal Clans. Guild skills and storage use Gremio in the LATAM client. Emblem and _tmpEmblem are folder names."
+    },
+    "provisionalTerms": []
   },
   {
     "page": 100,
@@ -134,6 +288,18 @@
       "item:4869": "The +2% entry is in a Max HP row. Its target is ASPD 1 (4869), whose client description grants +4% attack speed. Keep the Max HP percentage shown in the original row.",
       "item:4761": "Two DEF +6 cells point to MATK +2 (4761). The client describes +2% magic damage, not DEF. Preserve the original DEF value until its target is established."
     }
+  },
+  {
+    "page": 111,
+    "revision": 50394,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "Eden quartermasters": "Navi_Npc 28052–28055 and 22670. Matched linked weapon and Shadow equipment IDs against both client catalogs separately from skill and class names. Checked levels 10, 45 and 100, all three material amounts, 10-coin replacements and 72-hour rentals at 20 coins for advanced gear."
+    },
+    "provisionalTerms": []
   },
   {
     "page": 116,
@@ -455,6 +621,18 @@
     "notes": {
       "npc:20152": "Mr. Claus and Sr. Claus follow Navi_Npc 20152. Lutie merchants match 19209, 19165, 19159, 19160, 19332, 18956, 18875 and 24885–24887.",
       "map:xmas_dun01": "Floor names match the LATAM map labels xmas_dun01 and xmas_dun02. Both floor numbers are retained."
+    },
+    "provisionalTerms": []
+  },
+  {
+    "page": 151,
+    "revision": 50013,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "Malangdo merchants": "Navi_Npc 18526–18528, 18531–18533, 18623–18624, 19336 and 21579 confirm Mayomayo and the trade and enchantment contacts. Checked rental items 1198, 1489, 13068, 16016, 18108, 6436 and 6442 and Angel Wings 2573. Retained exchange ratios, fees, duration prices and failure risk."
     },
     "provisionalTerms": []
   },
@@ -1445,6 +1623,43 @@
     }
   },
   {
+    "page": 2003,
+    "revision": 27799,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:19827": "Navi_Npc 19827–19839 and dialogue SvIsAg, YvIsAg, jfMsAg, wPMsAg, HfQsAg and e/IsAg identify Doug, the Crusaders, Employee and Security Officer, and confirm the password and white option.",
+      "quest:library": "Client keyword fragments zvIsAg–0fIsAg and /fIsAg–AfMsAg preserved verbatim, including the3rd and la3ª. Input matching not tested in game."
+    },
+    "provisionalTerms": []
+  },
+  {
+    "page": 2124,
+    "revision": 41309,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "item:18765": "Enhanced Corsair matched by ID despite a source typo. Energy crystal tiers use 6623, 6624 and 6625. The 20 h buff and 23 h hunt timers are separate."
+    },
+    "provisionalTerms": []
+  },
+  {
+    "page": 2125,
+    "revision": 27759,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:19812": "Checked four Grunburti locations, guild and castle requirements, 50/100 characters, one item per cycle, seal restrictions and announcements. Reset NPC 18415 is Deviruchi."
+    },
+    "provisionalTerms": []
+  },
+  {
     "page": 2126,
     "revision": 44229,
     "locales": [
@@ -1674,6 +1889,21 @@
     }
   },
   {
+    "page": 2161,
+    "revision": 44639,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "quest:The Sign": "Checked all four parts, both paths, the eight clock locations, medal limits and pickup windows. LATAM dialogue tables 1356bb2957b8, da9e8d5b5f99, 0b1d48aa3ad7 confirm the quiz choices, dance, names and branching dialogue.",
+      "quest:input": "Client string Engel Howard differs from Engel Howards in bROWiki 44639. Both preserved. Dialogue choices may vary by branch."
+    },
+    "provisionalTerms": [
+      "quest:input"
+    ]
+  },
+  {
     "page": 2165,
     "revision": 40739,
     "locales": [
@@ -1787,6 +2017,46 @@
     "notes": {
       "item:7357-7359": "The English client gives items 7356–7359 the same display name, Crest Piece (Blue). The Spanish client identifies the four IDs as blue, green, orange and purple respectively. The English guide keeps the tooltip name and identifies each variant."
     }
+  },
+  {
+    "page": 2175,
+    "revision": 44235,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:27392": "Checked access and elevator fees, floors 1–12, Mini Robe and Tamila, 50 vs 10 materials, mandatory second method-1 enchant and 30% accessory loss vs guaranteed reset."
+    },
+    "provisionalTerms": []
+  },
+  {
+    "page": 2176,
+    "revision": 43755,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:24829": "Checked pillar locations, 30-second portal and repeated offering, rope at the Sign (24825), Rubya and Cerulyan (24829/24830), craft quantities and all three sets of random options."
+    },
+    "provisionalTerms": []
+  },
+  {
+    "page": 2177,
+    "revision": 44259,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "Elly and Mitchelle": "Matched navigation actors and regional script a9522ec including the pond, sword sequence, test tube, grandmother and Butler. Preserved literal bRO passwords and flagged regional variation.",
+      "Kiel and Kiehl": "Distinguished the father from the NPC Kiehl and the monster named Kiel in the client (1733). Checked 70,000 plus 80,000 Base EXP, four keycards per member, four pushes, individual credit and ring before exit.",
+      "Cobaia and Experimento": "Monster IDs 2376 and 2375 have no client names in the local glossary. Kept original names with descriptive translations."
+    },
+    "provisionalTerms": [
+      "Cobaia and Experimento"
+    ]
   },
   {
     "page": 2182,
@@ -1997,6 +2267,18 @@
     }
   },
   {
+    "page": 2249,
+    "revision": 47347,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "quest:12099": "All 55 quest titles from 12099–12111 and 12117–12158. NPCs 14067–14078 verified against script d7d54c. Spanish manager labels differ from Portuguese, so include the department and route number."
+    },
+    "provisionalTerms": []
+  },
+  {
     "page": 2253,
     "revision": 41360,
     "locales": [
@@ -2007,6 +2289,31 @@
       "npc:14280": "Navi_Npc names the researcher Raffle Researcher / Sombra negra / Pesquisador de Mora. Spanish dialogue uses Investigador Rafflesia. The creature appears as ??? in Spanish. Fishee is the name to type.",
       "quest:5020": "QuestInfo 5020 and dialogue KdJN indicate approximately 24 hours for the first analysis. The Portuguese guide gives 23. The later waits of 6 and 12 hours are separate.",
       "dialogue:reset": "Bully anyway. / Continúa atormentando. resets the 30 wins. The later family search requires Fishee."
+    },
+    "provisionalTerms": []
+  },
+  {
+    "page": 2254,
+    "revision": 47344,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "Mora contacts": "Navi_Npc 14245–14251 labels are displaced in Spanish. Cross-checked dialogue i7dH, srdH, YLdH, f7dH and 2bdH with coordinates, QuestInfo 12225–12240, 12243–12252 and 1509. Preserved the possibility of zero coins and island thresholds 65 and 68.",
+      "Knights Boss": "Navi_Npc 14256. Checked the once-daily conversion of 200 seeds and the job EXP table, 50 times level squared through 49 and zero at 50."
+    },
+    "provisionalTerms": []
+  },
+  {
+    "page": 2256,
+    "revision": 35765,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "Hazy Forest": "GRF f71767e982 confirms individual gardener names, including Sad Neoron and Spyder, o2m7CA and y2m7CA for the NPCs and LWq7CA for the exit warning. Preserved all island routes, 1@mist positions, dragon triggers and early Mora access. Flagged the conflicting two-hour index and two-and-a-half-hour return time in the body."
     },
     "provisionalTerms": []
   },
@@ -2207,6 +2514,19 @@
     "provisionalTerms": []
   },
   {
+    "page": 2304,
+    "revision": 41081,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "quest:7525": "LATAM 7525–7542 and 7561–7562 supply challenge names, target counts and monster identities. pEp8Ag confirms the menu name. Navi_Npc 19898 and 19900 identify Britoria and Valkyrie instructors.",
+      "monster:2253": "7536 spells the name Daehyeon. Entity 2253 is General Daehyun, not Kades 2255."
+    },
+    "provisionalTerms": []
+  },
+  {
     "page": 2306,
     "revision": 40639,
     "locales": [
@@ -2216,6 +2536,18 @@
     "notes": {
       "npc:24883": "GRF lh+yDA and Navi_Npc 24883 confirm the instance and Catherine. Keep the millionth doll, 3 and 5 minute Cookie disguises, revival penalty, 40 kills and 10 workers.",
       "monster:Celine": "GRF 1YsB through 34sB distinguish monsters and the two identically named Celines. Keep simultaneous attacks, 30% HP balancing, healing and reset conditions, south exit and chests unaffected by drop bonuses."
+    },
+    "provisionalTerms": []
+  },
+  {
+    "page": 2307,
+    "revision": 52170,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "Retired Morroc quests": "Client item 6685 confirms the unusual Mérito marroquí and Navi_Npc 22812 the vending machine. Preserved historical coordinates including the shared reward location and overlapping level 150, material failure, incompatible quests, 100-unit deliveries, one-minute escort and cooking table."
     },
     "provisionalTerms": []
   },
@@ -2231,6 +2563,19 @@
     }
   },
   {
+    "page": 2315,
+    "revision": 42673,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:22518": "LATAM navigation 22518, 22519, 22567 and 22568 confirms Hishieh, Guardian Nidhogg, Commander Hibba Agip and Adjutant Abidal.",
+      "monster:temple": "Client 7osB to +YsB include names for Brinaranea, Muspellskoll and all Morroc stages. Spelling Reprodution follows 84sB. Shnaim follows item 6714."
+    },
+    "provisionalTerms": []
+  },
+  {
     "page": 2318,
     "revision": 42521,
     "locales": [
@@ -2240,6 +2585,31 @@
     "notes": {
       "quest:knights": "At job level 35 the native dialogue CwkeAw and QQkeAw explicitly identifies De Thomas the Knight and HP Recovery While Moving. The Knight Order Member is the visible regional navigation label for prt_in 85,99. Essofeit is recorded in native PT as Knight Yeo Chi / Caballero Saltamontes (RxNgDQ)."
     }
+  },
+  {
+    "page": 2321,
+    "revision": 47932,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "Merchant quest NPCs": "Navi_Npc 20175–20177, 21141–21142, 21115–21116, 26326 and 21123 confirm contacts. GRF ay+TAg and gMQrAw corroborate Gosangs and Akkie. Cart Decoration skill 2544 and dialogue qvk3Aw, q/k3Aw, rPk3Aw, E/o3Aw and Ofo3Aw supply options and props. Do not extend Cart Revolution's Gastangs step to Pile Bunker.",
+      "Bioethics and mutations": "Navi_Npc 21029–21033 and 20642, answers kCMkAw, kyMkAw and myMkAw. Checked 90% weight, fewer than 500 unused points and the distinction between choosing a mutation for 50,000 Zeny and receiving a random one."
+    },
+    "provisionalTerms": []
+  },
+  {
+    "page": 2322,
+    "revision": 46224,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:21044": "Navi_Npc 20168, 20169, 18800, 21037–21038 and 21041–21048 identify the instructors and grak family. Client zrcoAw and gLcoAw confirm Keyena and Assassin. Passwords match dwqwBg and dQqwBg."
+    },
+    "provisionalTerms": []
   },
   {
     "page": 2323,
@@ -2285,6 +2655,60 @@
     "provisionalTerms": []
   },
   {
+    "page": 2326,
+    "revision": 49775,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:22110": "Client Knight script d38ef4 and Navi 22110–22116. Verified two lists, eight answers, 3-minute combat test, 8 of 10, four minutes without attacking and 7 potions."
+    },
+    "provisionalTerms": []
+  },
+  {
+    "page": 2327,
+    "revision": 40763,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "Crusader tests": "Navi_Npc 22151–22154 confirms the four NPC labels including Patron Kinght. GRF f674b9d Ke+pBg, Re+pBg, Ru+pBg, cO+pBg, qu+pBg and adjacent quiz options confirm Gabriel Valentine and the negative Evil Druid question despite a missing negative in the article. Preserved the equipped Rosary, alternative hand-in, no attacks, battle timer and six or twelve potions.",
+      "Quiz II options": "The bRO answers Gierath and Cochicho are identified as bRO answers. The corresponding LATAM quiz text does not conclusively associate the four choices with the same questions."
+    },
+    "provisionalTerms": [
+      "Quiz II options"
+    ]
+  },
+  {
+    "page": 2328,
+    "revision": 34372,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:22119": "Wizard Guildsman and Gloomy Wizard (22120) confirmed at gef_tower. Client dialogue 8eff02, rows 125–263 and 327–340, supplies the three quizzes and retry questions. The client asks about looting, displays Soldier Andre Card and gives the unusual Spanish Roda Frog option verbatim."
+    },
+    "provisionalTerms": []
+  },
+  {
+    "page": 2329,
+    "revision": 49777,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "quest:Sage": "Compared written exam sets, registration fees, three rooms and thesis options against client script 487098. Localized questions and answers by matching script keys, e.g. Diamante rachado becomes Garnet/Granate. Preserved source final Physics choice rather than guessing a replacement.",
+      "npc:Marianne": "The bRO Payon question is about the youngest Kafra in the LATAM client. No corresponding label for Marianne found among the four names in 487098, rows 201–204."
+    },
+    "provisionalTerms": [
+      "npc:Marianne"
+    ]
+  },
+  {
     "page": 2330,
     "revision": 43967,
     "locales": [
@@ -2305,6 +2729,69 @@
     "notes": {
       "npc:22150": "Copied 30 individual highlighted lines from client script 66f403, rows 91–120, preserving all punctuation and client spellings. Verified initial choices and /+GmBg, AOKmBg for the reward branches.",
       "npc:20155": "d6eRAg confirms Snowysnow? / ¿Nieve-nevín? and DqiRAg confirms the clown topic. Navi_Npc 20152 and 20155–20162 supply the names and coordinates in Lutie."
+    },
+    "provisionalTerms": []
+  },
+  {
+    "page": 2332,
+    "revision": 34344,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "Dancer exam": "Navi_Npc 22157, 22159–22160 and 22163. Matched the three quizzes to client dialogue 72c9b6a, including distinct names Moo (3HWrBg) and Ryu (KXarBg) for Jonas. Aile is labeled Familia in the Spanish navigator. Checked first and last movement shortcuts, the Poring target, restart steps and job-level rewards."
+    },
+    "provisionalTerms": []
+  },
+  {
+    "page": 2333,
+    "revision": 49105,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:22093": "Client Blacksmith script e28f9a and Navi 22093–22100. Preserved bROWiki exception +4 on quiz 2 and 5 vs 30 Steel based on starting job level."
+    },
+    "provisionalTerms": []
+  },
+  {
+    "page": 2334,
+    "revision": 40857,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "Raspuchin Gregory and Darwin": "Compared regional GRF script d785691 rows 85–102, 133, 154 and 174–200. Kept the bRO answer key, clarified the one vs two Helms discrepancy and matched potion choices to the LATAM dialogue.",
+      "Word puzzles": "Kept Portuguese letter strings and answers together. The regional script rows 307–371 have different puzzles and options, so identified the tables as bRO only.",
+      "Alchemist Guild": "Matched NPCs 22126–22131, Bain and Bajin. Restored the requirement to answer 80 percent correctly, the level 50 exemption, the Illusion Flower shortcut and the level-dependent volumes."
+    },
+    "provisionalTerms": []
+  },
+  {
+    "page": 2335,
+    "revision": 34377,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "Assassin Guild": "Navi_Npc 22052, 22073 and 22081 confirm Guildsman, Thomas (Dante in bRO) and Guildmaster. Checked all three quiz sets against skills 49, 132, 135, 137, 138 and 141, items 4052 and 4102 and monster names. Preserved 9 answers, six targets in three minutes and weapon slots by starting job level.",
+      "Job change target": "GRF n5OUBg, nZOUBg and o5OUBg give the required target label. DZOUBg confirms Hammer Goblin despite an axe in Portuguese. Matched quiz answer labels to KZOUBg, RZOUBg, 65KUBg and EpOUBg."
+    },
+    "provisionalTerms": []
+  },
+  {
+    "page": 2336,
+    "revision": 43969,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "Rogue exam and passwords": "Navi_Npc 22215. Quiz answers from GRF 3ea57d43. fwmwBg uses 2 Rogues in LATAM where bRO says 3. Preserved the discrepancy and matched all password prompts to dQqwBg, dwqwBg and YgqwBg. Checked item sets, maze, stealth and slots."
     },
     "provisionalTerms": []
   },
@@ -2423,6 +2910,18 @@
     ],
     "notes": {
       "npcs": "Navigation 20373–20379, 20383, 20388 and 20389 confirm the crafting contacts. Items 13301 and 7098 confirm the localized names. Crafting failure and guaranteed enchanting are distinct."
+    },
+    "provisionalTerms": []
+  },
+  {
+    "page": 2356,
+    "revision": 36878,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:19345": "Scripts 01a22a and 0ac88a confirm spellbook categories/options, five energy names and four permanent element options. Verified six NPC corrections, six-hour wait, failure costs and quantities."
     },
     "provisionalTerms": []
   },
@@ -2614,6 +3113,49 @@
     ]
   },
   {
+    "page": 6360,
+    "revision": 40637,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "map:1@face": "Client map name, NPCs 22385–22389, item IDs 20717/20718. Verified 4 a.m. reset, five stages, boss HP, 27 chest coordinates, 24-hour errands, separate completion and enchant mechanics.",
+      "monster:Faceworm": "Spanish compound forms follow client map 1@face and item 13090, with descriptive color variants."
+    },
+    "provisionalTerms": [
+      "monster:Faceworm"
+    ]
+  },
+  {
+    "page": 6361,
+    "revision": 40634,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:22421": "Navi_Npc 22421, EK1LBw, OK1LBw, Rq1LBw, aCesCA, fCesCA, gSesCA, qiesCA, qyesCA, rCesCA confirm Shep, Artie, device, Heim, Fama, injured soldiers and assassins.",
+      "monster:2942": "SowB–TYwB confirm three separate Evil Shadow IDs and Evil Fanatic. J66tCA gives Magic Seal.",
+      "skill:loki": "Mercenary skill name follows the commonly used Mind Blaster pending verification of its client tooltip."
+    },
+    "provisionalTerms": [
+      "skill:loki"
+    ]
+  },
+  {
+    "page": 6362,
+    "revision": 47504,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "Ghost Palace": "Navi_Npc 22360 and 22362 and client monster CSV 268db71f rows UIwB to XIwB confirm all 13 labels. The two final monsters share the same label, but the second must be left to Sakray. Checked first and repeat rewards, shard costs, weapon groups, chances, retained cards and refinement."
+    },
+    "provisionalTerms": []
+  },
+  {
     "page": 6502,
     "revision": 49106,
     "locales": [
@@ -2641,6 +3183,19 @@
       "monster:3253": "The LATAM client identity JT_SYS_MSG and i18n entry k4wB show System Message / Mensaje del Sistema / Glitch do Sistema. The instance dialogue file 7652d098cab0551ac517ba175b3b9d1eb8cb99a202168f561500e4619aff3d79 row hvp6Bw matches the source label Mensagem do Sistema.",
       "quest:1038,11379": "The author of revision 40640 gives a reset at 4 a.m. LATAM journal entry 1038 simply says to return tomorrow. Entry 11379 specifies 23 hours in EN and ES. Both timings appear in the guide and a live cooldown check remains open."
     }
+  },
+  {
+    "page": 6504,
+    "revision": 42637,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:24869": "Navi_Npc 24869–24872 confirms Sue Wintergard and Ingrata A, M and D. 22820, 22713 and 23180 identify Pierrot, Kesler and the Scrap Collector.",
+      "map:ver_eju": "Eastern Ruins of Juperos and Ruina Oeste de Juperos intentionally follow the different client map labels."
+    },
+    "provisionalTerms": []
   },
   {
     "page": 6528,
@@ -2723,6 +3278,27 @@
     },
     "provisionalTerms": [
       "instance:sala_final"
+    ]
+  },
+  {
+    "page": 6636,
+    "revision": 51588,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "pet:6636": "Names from client egg items, removing Egg/Huevo de for the monster column, including SkellyCat Cage. Checked normal and high loyalty, food, accessories, chance and stat signs, event footnotes.",
+      "item:103219": "PT witness: Watch Lubricant. No corresponding name in the local client.",
+      "item:103218": "PT witness: Angel's Song. No corresponding name in the local client.",
+      "monster:2319": "PT witness: Buwaya. No corresponding name in the local client.",
+      "item:102723": "PT witness: Beehive Box. No corresponding name in the local client."
+    },
+    "provisionalTerms": [
+      "item:103219",
+      "item:103218",
+      "monster:2319",
+      "item:102723"
     ]
   },
   {
@@ -3008,6 +3584,19 @@
     ]
   },
   {
+    "page": 7075,
+    "revision": 47345,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:18301": "Navi_Npc 18296–18325 identifies Rodel, Woeon, Kiko and Maries. Véase is the Spanish NPC label, while quest 7386 says Talah. Both are retained.",
+      "quest:7395": "Quest journal 7388, 7391, 7393 and 7395 and dialogues iV53AQ, TF93AQ, 6V93AQ and LmB3AQ identify the quests and dialogue options."
+    },
+    "provisionalTerms": []
+  },
+  {
     "page": 7076,
     "revision": 47341,
     "locales": [
@@ -3017,6 +3606,18 @@
     "notes": {
       "npc:13925": "Pinedel and egg markers 13927–13938. Keep seven-minute egg and two-minute nest timers, the ring-only exception, five of seven soldiers and the one-minute respawn. BJ8k and J58k identify the mining dialogue for 2179–2182. Keep 5/5/10 minerals and the instruction to stop the dialogue.",
       "item:6032": "The short horn label also means Horn of Hillslion. Navi_Npc 13737, 13738 and 13923 distinguish Bazett, the Worker and the Manuk Engineer."
+    },
+    "provisionalTerms": []
+  },
+  {
+    "page": 7226,
+    "revision": 47500,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "monster:3473": "Opening phase removes 10% of HP. Summons and lethal Earthquake start at 70% and 20%. Names use client dialogue for 3473–3483, ticket 14505 and weapons 13128 and 1400."
     },
     "provisionalTerms": []
   },
@@ -3169,6 +3770,18 @@
       "npc:23701": "The Grilled Griffon is at prt_cas (358, 124) in Navi_Npc.",
       "item:6935": "The quest item is High-Class Dish / Plato Lujoso. The monster that drops it is Plate / Plato Lujoso (GLASS_PLATE, 3455). The ingredient Manteira in the source matches Manteiga / Giantaurus Butter / Mantequilla in the client event dialogue XtGOBw."
     }
+  },
+  {
+    "page": 7422,
+    "revision": 45439,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:14210": "The entrance at dic_dun01 266/113 uses different labels in the two clients. Map names follow Navi_Map, retaining floor numbers and monster targets."
+    },
+    "provisionalTerms": []
   },
   {
     "page": 7470,
@@ -3365,6 +3978,18 @@
     "provisionalTerms": []
   },
   {
+    "page": 7640,
+    "revision": 39852,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:24717": "Navi_Npc and dialogue 2e2884, 02187c and 376201 identify the Vigilantes, Eggling, ship crew, healing options and the tune corresponding to the bRO joke. Checked collection counts, cooking cutoff and return passage."
+    },
+    "provisionalTerms": []
+  },
+  {
     "page": 7641,
     "revision": 28080,
     "locales": [
@@ -3510,6 +4135,22 @@
     ]
   },
   {
+    "page": 8076,
+    "revision": 50914,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "quest:11687": "11685–11689 confirm that Wiz takes one bone and the other goes to southern Jakk. 11656–58 confirm two separate hunts of 20 Garlings.",
+      "npc:skellycat": "Client LEDgDQ, MUDgDQ, PUDgDQ, SUDgDQ, gkDgDQ, 4kDgDQ and 7EDgDQ confirm the four trembling NPCs, grave and event contacts.",
+      "monster:halloween": "IYwB, eY8B and 7ZAB distinguish Runaway Jakk, Garling and Jakk the Giant even though the source links reuse monster IDs."
+    },
+    "provisionalTerms": [
+      "monster:halloween"
+    ]
+  },
+  {
     "page": 8108,
     "revision": 40631,
     "locales": [
@@ -3519,6 +4160,31 @@
     "notes": {
       "monster:3179": "Revision 40631 calls 3179 and 3186 blue and 3178 and 3185 golden, in both ordinary and Archbishop groups. The client has the same English and Spanish names for both colors; the guide distinguishes them explicitly. The regional community database reverses the Portuguese colors. The entries retain the database spellings separately from the source and client designations."
     }
+  },
+  {
+    "page": 8109,
+    "revision": 51874,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "Fenrir and Sarah": "Navi_Npc 24853–24854. Dialogue HqONCA and H6ONCA has identical names but opposite immunities. Distinguished those from laONCA, l6ONCA and X44B–Yo4B. Checked both five-minute routes, 200 HP and 50-second attack window, escape, earrings, reset cost and side-specific options."
+    },
+    "provisionalTerms": []
+  },
+  {
+    "page": 8278,
+    "revision": 47507,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "quest:royal-hunt": "Client YVahDA, gVahDA, jVahDA and 61ahDA confirm the event and officers.",
+      "monster:royal-hunt": "Client monster labels HY8B to KI8B confirm 12 targets, distinct from the announcements."
+    },
+    "provisionalTerms": []
   },
   {
     "page": 8371,
@@ -3547,6 +4213,22 @@
     "provisionalTerms": [
       "boss:3826",
       "instance:daily"
+    ]
+  },
+  {
+    "page": 8380,
+    "revision": 49084,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:23816": "Leizi/Lazy, Secret Wings/Viento Secreto, Rookie/Lukie and other aliases follow Navi_Npc and localized dialogue. Confirmed route, solo restriction, Arch Bishop exemption, 4 a.m., supplies, rewards and optional fight.",
+      "quest:Werner": "Security Device dialogue b6ab14 rows 24–34 and 57 distinguishes Sunset/Crepúsculo from Dusk/Atardecer and maps the remaining specimens. The area-clearing choice is descriptive.",
+      "quest:Clear the area": "Source option retained descriptively pending exact LATAM menu."
+    },
+    "provisionalTerms": [
+      "quest:Clear the area"
     ]
   },
   {
@@ -4012,6 +4694,18 @@
     ]
   },
   {
+    "page": 8926,
+    "revision": 45487,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "support": "Preserved the original OTP heading [9191] and body [9101] as distinct source codes. Restored error strings, case-sensitive email examples, reinstall and rename instructions, and the _old suffix."
+    },
+    "provisionalTerms": []
+  },
+  {
     "page": 8934,
     "revision": 52353,
     "locales": [
@@ -4074,6 +4768,19 @@
       "exp": "bROWiki’s summary lists 900,000 base and job EXP. The steps list 300,000, 300,000, and 600,000 of each. The localized summary retains the source discrepancy pending confirmation of current rewards.",
       "npc:24200": "The first Suspicious Trace NPC is at sp_rudus (227, 351) in Navi_Npc. The five optional trace locations further down the guide already match their markers."
     }
+  },
+  {
+    "page": 8944,
+    "revision": 51670,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:23973": "Navi_Npc 23973 Eliumina/Elyumina, 23972 Rebellion/Rebelde and 24031 RS26. Weapon options can be rerolled. Equipment enchants cannot.",
+      "item:29532": "Local client catalogs distinguish SP Recovery Amount 29532 from Mental Power 29530."
+    },
+    "provisionalTerms": []
   },
   {
     "page": 9003,
@@ -4233,6 +4940,18 @@
     "notes": {
       "npc:26649": "Navi_Npc 26649 and eXkzDA place Gentle Lady at har_in01 24 69, separate from Harold at 34 81. Other merchants follow 26573, 26826, 26824, 26647, 26648 and 26674.",
       "item:15176": "Client items 15176 and 28441 supply Vigilante Suit and Vigilante Badge. Item 25250 has different spacing from map harboro1."
+    },
+    "provisionalTerms": []
+  },
+  {
+    "page": 9135,
+    "revision": 49010,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "Monster Race": "Navi_Npc 26329, 26328 and 24893 and dialogue ZRThCw confirm contacts. Matched class names separately from cap and enchant tooltips, including Super Novice EX. Checked costs, 11% upgrade chance, level floor, class mismatch and guaranteed upgrades requiring slots 3 and 4."
     },
     "provisionalTerms": []
   },
@@ -4404,6 +5123,22 @@
     "provisionalTerms": []
   },
   {
+    "page": 9153,
+    "revision": 49866,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "quest:17559": "Quest journal 17558–17561 confirms the four duck locations. 17555 lists 1 Meatball while bROWiki lists 3. Both counts are identified.",
+      "npc:orzo": "FUvQCw, OkvQCw, ZUvQCw, WkzQCw and Z0zQCw confirm Orzo, Lami, Domi and both exchange stations. X48B, YI8B, ZI8B provide monster names.",
+      "item:aegir": "The client catalog lacks 18728, 15061 and 20700. Source labels retained to distinguish historical variants."
+    },
+    "provisionalTerms": [
+      "item:aegir"
+    ]
+  },
+  {
     "page": 9155,
     "revision": 51409,
     "locales": [
@@ -4462,6 +5197,37 @@
     "provisionalTerms": []
   },
   {
+    "page": 9233,
+    "revision": 49692,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:24880": "Client scripts 9e87af rows 7 and 17 and aeedd7 rows 13, 16, 25, 40 and 43 confirm instance, Stranger, search option, Lich Lord and Nightmare. Verified one fight, 30 minutes, 10 stones, 20%, cooldown 5 minutes, right slot and reset risks.",
+      "item:2736": "No local client entry. Keep PT Piercing da Marinha.",
+      "item:2737": "No local client entry. Keep PT Tornozeleira da Marinha.",
+      "item:2784": "No local client entry. Keep PT Caixinha Noite Feliz."
+    },
+    "provisionalTerms": [
+      "item:2736",
+      "item:2737",
+      "item:2784"
+    ]
+  },
+  {
+    "page": 9235,
+    "revision": 51864,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:24489": "Verified dungeon contacts, first 175 requirement, 4 a.m. reset, quest IDs 7879–7899, 8541–8559, 8643–8656 and 16524–16539. Distinguish Angelgolt variants 20605 pink and 20604 blue, 300 vs weekly 1,500."
+    },
+    "provisionalTerms": []
+  },
+  {
     "page": 9242,
     "revision": 51969,
     "locales": [
@@ -4493,6 +5259,29 @@
     },
     "provisionalTerms": [
       "monster:1384"
+    ]
+  },
+  {
+    "page": 9327,
+    "revision": 42586,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "event:9327": "Client dialogue 268db7 confirms the named illusion monsters. Cards matched to inventory by PT, including Sara → Sarah and T_W_O → T W O. Checked rentals, two separate event NPC coordinates, 200 exchanges, 1% draw, resets and three floors. The NPC role is translated descriptively.",
+      "item:103647": "PT witness: Poção Visionária. No corresponding name in the local client.",
+      "item:103650": "PT witness: Poção Média de Alívio. No corresponding name in the local client.",
+      "item:103649": "PT witness: Poção Grande de Alívio. No corresponding name in the local client.",
+      "item:103648": "PT witness: Medicina Visionária. No corresponding name in the local client.",
+      "item:9581": "PT witness: Envelope Molhado. No corresponding name in the local client."
+    },
+    "provisionalTerms": [
+      "item:103647",
+      "item:103650",
+      "item:103649",
+      "item:103648",
+      "item:9581"
     ]
   },
   {
@@ -4625,6 +5414,18 @@
     }
   },
   {
+    "page": 9444,
+    "revision": 52125,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "Malangdo Fashion Shop": "Navi_Npc 19396, 24993–24995, 27933 and 25598. Checked the two 50% failure cases, Dual Stone exception, graphic removal, matching positions and all five historical selections. Item IDs 1002727, 314171–314172 and 314813 supply transfer and footprint labels."
+    },
+    "provisionalTerms": []
+  },
+  {
     "page": 9590,
     "revision": 41493,
     "locales": [
@@ -4638,6 +5439,19 @@
     "provisionalTerms": [
       "quest:eden"
     ]
+  },
+  {
+    "page": 9598,
+    "revision": 43941,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:24835": "Navi_Npc 24835 and 24836 confirm Rabian and Sierra. The Portuguese daily reset is 4 a.m.",
+      "monster:20536": "Client nFVeCA, P5AB, SdJcCA, SNJcCA, R9JcCA, PZAB, PJAB and SdBcCA distinguish the two swordsmen, guards and other enemies."
+    },
+    "provisionalTerms": []
   },
   {
     "page": 9603,
@@ -4696,6 +5510,31 @@
     ]
   },
   {
+    "page": 9685,
+    "revision": 40849,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:24848": "Navi_Npc 24848, joiHCA, 54iHCA and Tw+JCA identify Hugin, Heinrich, Domun and Varmunt’s Ghost.",
+      "monster:2475": "Client labels XowB–a4wB confirm the monster sequence, including both Royal Knights, Corrupted Root and Amdarais."
+    },
+    "provisionalTerms": []
+  },
+  {
+    "page": 9686,
+    "revision": 40645,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "Old Glast Heim Hard": "Navi_Npc 24850. The original resets at 4 a.m., not 4 p.m. GRF 54iHCA, AYmHCA and LImHCA confirm Domun, Holgren and Corrupted Soul. Checked sectors, party leader and kill-credit conditions, both reward tiers, seven temporal buffs, seven statues and 90/10 odds."
+    },
+    "provisionalTerms": []
+  },
+  {
     "page": 9805,
     "revision": 46543,
     "locales": [
@@ -4727,6 +5566,19 @@
     "notes": {
       "skill:243": "The guide copied Bioethics as the prerequisite. EN, ES and PT-BR require skill AM_REST (244) Lv. 1. The guide and PT tooltip distinguish calling the existing homunculus with one Seed of Life from creating a random one with an Embryo."
     }
+  },
+  {
+    "page": 9835,
+    "revision": 50010,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "quest:21932": "Flyer locations follow 21932. The three children instead follow 21916–18 and Navi_Npc 25321–23. 25329 confirms the soldier and 25333 the shipwreck.",
+      "quest:16142": "Navi_Npc 25291 and 16142 give Rachel 219/134. 16159 lists 129/134 without a matching Rumin NPC, so both missing markers use 219/134. 16143–47 supply the contacts, culprit and guard. KZ1jCg and LJ1jCg confirm Ruhelmina and Mantova/Mantua."
+    },
+    "provisionalTerms": []
   },
   {
     "page": 9862,
@@ -4843,6 +5695,18 @@
     "notes": {
       "npc:23182": "bVlzBw confirms MARS_01 activates both robots. UVlzBw and UllzBw identify PLUTO_09 as the equipment and diagram vendor. Navi_Npc 23182 and 23181 place them at (165,217) and (163,219) respectively, contrary to the guide.",
       "item:6962": "Keep the 5-tank diagram exchange at 30% distinct from guaranteed irreversible enchantment. E-series diagrams go first. The four armor elements, +5 per 10 stats, resistance pairs, five-second recovery and item limits follow the source table."
+    },
+    "provisionalTerms": []
+  },
+  {
+    "page": 9908,
+    "revision": 47499,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "Sky Fortress": "Navi_Npc 23734 and 23738, monsters 3473–3483, ticket 14505 and Vicious Mind items 1400 and 13128. Checked 10% initial damage, optional portal conditions, secret rooms, 70% and 20% thresholds, purple 5 by 5 warning, 7 and 20 seconds and the separate pools of random options."
     },
     "provisionalTerms": []
   },
@@ -5140,6 +6004,18 @@
     ]
   },
   {
+    "page": 10052,
+    "revision": 52169,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "event:Brasilis": "Client script oGOkDA and following rows confirm Event Organizer, Mysterious Sand, Dancing Queen, Jobim, Waitress, Samba Dancer and Folklorist. Kept temporary event coordinates and ten-day rewards."
+    },
+    "provisionalTerms": []
+  },
+  {
     "page": 10053,
     "revision": 52057,
     "locales": [
@@ -5152,6 +6028,21 @@
       "item:1000105": "Automodule / Automódulo is the generic name attested in the client item names 1000105–1000108."
     },
     "provisionalTerms": []
+  },
+  {
+    "page": 10054,
+    "revision": 48705,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:24435": "Verified Mansion Manager Alpha separately from Tamarin, all three relay rewards, 5 cores and Sweety participation. Client scripts 43e329, 661e16, 45a71a and 7e19da confirm choices, Beta Almond, Alf, Lasis and Crux.",
+      "monster:20681": "Invaders is descriptive, based on the PT source, with no client name for the specific spawn."
+    },
+    "provisionalTerms": [
+      "monster:20681"
+    ]
   },
   {
     "page": 10095,
@@ -5341,6 +6232,23 @@
     }
   },
   {
+    "page": 10243,
+    "revision": 44338,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "Battle Pass": "Reviewed both reward tracks through level 200, upgrade and turn-in conditions, 4 a.m. reset, ten EXP per level, enchantment limits and effects at +9. Matched monster 3621 and costume 19871 to the client.",
+      "Ascundaiga, RS26": "The seasonal event actors are not in the permanent navigation list at prontera 164 302. Retained the original event names and coordinates.",
+      "Battle Pass Invitation": "Item 810 now identifies Season 2 in all three client locales. Kept the historical generic label from the first-season revision instead of sending players to Season 2."
+    },
+    "provisionalTerms": [
+      "Ascundaiga, RS26",
+      "Battle Pass Invitation"
+    ]
+  },
+  {
     "page": 10281,
     "revision": 49167,
     "locales": [
@@ -5352,6 +6260,18 @@
       "npc:yoop": "In the Arch Mage instance script, lines IkBhDA and OEBhDA call the fairies Yoop and Maggie in EN/PT and Yup and Magi in ES. The ES quest log uses Yoop and Maggie.",
       "instance:job4_mag": "Client lines MkBhDA, SUBhDA and U0BhDA identify the rooms. Lines JEBhDA, UEBhDA, UUBhDA and WUBhDA record the restart if the fire is extinguished or the Mana Spring dries."
     }
+  },
+  {
+    "page": 10286,
+    "revision": 48870,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:18840": "Jewel Merchant verified. Reconciled PT weapon typo with level 5 eligibility, +11 cost reference with separate +9/+10 rates, and safe B→A cost of 10 rather than 5. Checked +0 reset, preserved bonuses and event rates."
+    },
+    "provisionalTerms": []
   },
   {
     "page": 10305,
@@ -6747,6 +7667,18 @@
     }
   },
   {
+    "page": 10963,
+    "revision": 52360,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "map:wolfvill": "Verified client NPCs Asad, Emet, Camper, Bamdatt and Butterfly Merchant. Fides table uses short class-specific labels from each item ID under Adulter and Vivatus columns. Checked +9 minimum, losses of 5/1/0 and option ranges."
+    },
+    "provisionalTerms": []
+  },
+  {
     "page": 10966,
     "revision": 52356,
     "locales": [
@@ -6813,20 +7745,23 @@
       "monster:Jakk Jakk Natalino": "Portuguese appearance label in revision 49980; the LATAM monster table did not establish a unique EN/ES mapping.",
       "monster:Canhão de Fótons": "Portuguese appearance label in revision 49980; the LATAM monster table did not establish a unique EN/ES mapping.",
       "monster:Atirador Wootan": "Portuguese appearance label in revision 49980; the LATAM monster table did not establish a unique EN/ES mapping.",
-      "monster:Nove-Caudas": "Portuguese appearance label in revision 49980; the LATAM monster table did not establish a unique EN/ES mapping."
+      "monster:Nove-Caudas": "Portuguese appearance label in revision 49980; the LATAM monster table did not establish a unique EN/ES mapping.",
+      "npc:27800": "Navi_Npc 27800 and LATAM tower dialogue 4SFGDQ–6yFGDQ confirm Leticia and the level ranges. Laila uses the alternate Torre Hundida in ZYPSDQ.",
+      "monster:appearance": "The bROWiki list illustrates possible appearances, not monster identity. Retain unsupported variants provisionally."
     },
     "provisionalTerms": [
+      "monster:Atirador Wootan",
+      "monster:Bebê Ísis",
+      "monster:Canhão de Fótons",
+      "monster:Estrela-do-Mar",
       "monster:Giearth",
       "monster:Goblin",
-      "monster:Mão de Ferro",
-      "monster:Estrela-do-Mar",
-      "monster:Ísis",
-      "monster:Bebê Ísis",
       "monster:Golem",
       "monster:Jakk Jakk Natalino",
-      "monster:Canhão de Fótons",
-      "monster:Atirador Wootan",
-      "monster:Nove-Caudas"
+      "monster:Mão de Ferro",
+      "monster:Nove-Caudas",
+      "monster:appearance",
+      "monster:Ísis"
     ]
   },
   {
@@ -7051,6 +7986,18 @@
     }
   },
   {
+    "page": 11122,
+    "revision": 50172,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "Tomb of Remorse": "Navi_Npc 27801–27804, quests 16465, 16467, 16469, 16471 and monster labels 20892–20900. Checked resets, both boss thresholds, pillar counts, 700 Mineas, class sets, Mucro 510027 and two versus three random lines. The bRO note on cards and refinement names Gray weapons, so it is explicitly attributed instead of extending it to Paenitentia."
+    },
+    "provisionalTerms": []
+  },
+  {
     "page": 11215,
     "revision": 48780,
     "locales": [
@@ -7235,6 +8182,19 @@
     }
   },
   {
+    "page": 11589,
+    "revision": 49930,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:27927": "Navi_Npc 27927, 27926 and 27929 distinguish introduction, portal and vending machine. 32 traps and withdrawal condition follow revision 49930.",
+      "monster:20872": "Fenrir follows regional notice 98. Contestants use client card labels 27249–27263 and 300177–300191. The source pairings for D.Y. and Fei Kanabian are retained."
+    },
+    "provisionalTerms": []
+  },
+  {
     "page": 11590,
     "revision": 49703,
     "locales": [
@@ -7264,6 +8224,18 @@
     "provisionalTerms": [
       "monster:22755–22758"
     ]
+  },
+  {
+    "page": 11838,
+    "revision": 51768,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:28030": "Admin Beta at ba_in01 252 353. Normal monsters take 10% of damage, bosses take 1%. Checked crafting costs, +7 minimum and 70% reset without breakage."
+    },
+    "provisionalTerms": []
   },
   {
     "page": 11845,
@@ -7296,6 +8268,18 @@
     ]
   },
   {
+    "page": 11851,
+    "revision": 52104,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "Ice Castle": "Navi_Npc 28144, 28140, 28628, 28630, 28632–28634 and 28637–28638. Matched jor_back1–3, jor_ab01–02 and jor_dun01–02 to the map catalog. Verified 100 petals for armor, 150,000 or 114,000 Zeny for weapons, monster-only Dim Glacier gear, recipes and odds. Items 1001029, 1001030, 101637 and 1000811 distinguish ores and refinement device."
+    },
+    "provisionalTerms": []
+  },
+  {
     "page": 11852,
     "revision": 51952,
     "locales": [
@@ -7316,6 +8300,19 @@
     ],
     "notes": {
       "monster:21533": "Client db code EP19_MD_JUNCEA_S and the name dialog record d5IB identify Simulation Juncea / Juncea de Simulación. The instance dialogue cbb7DQ uses a Spanish variant, Junca de simulación."
+    },
+    "provisionalTerms": []
+  },
+  {
+    "page": 11854,
+    "revision": 52346,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:28685": "Rope confirmed in Navi_Npc. ii0XDg–jC0XDg, li0XDg, ny0XDg match classes, fight response and protection announcement. jpIB and j5IB give stone names.",
+      "monster:20631": "Broken automata follow lZAB, apAB, bZAB and d5AB. Some variants of Broken Gardener Beta share its name."
     },
     "provisionalTerms": []
   },

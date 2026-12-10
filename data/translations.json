@@ -18,192 +18,182 @@
     "htmlFile": "es/58-28a7d425f2c25a1c52fd.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T17:38:15.236Z",
     "id": 60,
     "locale": "en",
     "sourceRevision": 50743,
     "title": "Commands",
     "description": "Configure the game and look up chat, interface, and navigation commands.",
     "automatic": true,
-    "htmlFile": "en/60-c11d62cbbb72de03dbb0.html"
+    "htmlFile": "en/60-e69262d5f6a29c600f01.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T17:38:15.236Z",
     "id": 60,
     "locale": "es",
     "sourceRevision": 50743,
     "title": "Comandos",
     "description": "Configura el juego y consulta los comandos de chat, interfaz y navegación.",
     "automatic": true,
-    "htmlFile": "es/60-3f475d41c9048e5fa4dc.html"
+    "htmlFile": "es/60-5c13a2f4d4f7c30ee830.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:55:48.904Z",
+    "localModifiedAt": "2026-12-10T17:38:15.236Z",
     "id": 61,
     "locale": "en",
     "sourceRevision": 51965,
     "title": "Episodes",
     "description": "Ragnarök Online receives regular updates called episodes, which add new maps, items, monsters, and more.",
     "automatic": true,
-    "htmlFile": "en/61-8f7be80dc2e9c82b0544.html"
+    "htmlFile": "en/61-e21605c60f053d6802e1.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:55:48.904Z",
+    "localModifiedAt": "2026-12-10T17:38:15.236Z",
     "id": 61,
     "locale": "es",
     "sourceRevision": 51965,
     "title": "Episodios",
     "description": "Ragnarök Online recibe actualizaciones periódicas llamadas «episodios», que incorporan mapas, objetos, monstruos y otras novedades.",
     "automatic": true,
-    "htmlFile": "es/61-e1b10777662fbc23b4c1.html"
+    "htmlFile": "es/61-9f50a2430ac9e34c7595.html"
   },
   {
-    "localModifiedAt": "2026-12-03T20:44:05.000Z",
+    "localModifiedAt": "2026-12-10T17:38:15.236Z",
     "id": 63,
     "locale": "en",
     "sourceRevision": 43931,
     "title": "Glossary",
     "description": "Common abbreviations and terms used by Ragnarok Online players.",
     "automatic": true,
-    "htmlFile": "en/63-8f435aadc1df24c38311.html"
+    "htmlFile": "en/63-d910d4ac2bb4af98fb90.html"
   },
   {
-    "localModifiedAt": "2026-12-03T20:44:05.000Z",
+    "localModifiedAt": "2026-12-10T17:38:15.236Z",
     "id": 63,
     "locale": "es",
     "sourceRevision": 43931,
     "title": "Glosario",
     "description": "Términos y abreviaturas que usan los jugadores de Ragnarok Online.",
     "automatic": true,
-    "htmlFile": "es/63-9443729fa580856f07d7.html"
+    "htmlFile": "es/63-0ba896e3998ae6d10328.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:42:32.926Z",
+    "localModifiedAt": "2026-12-10T17:31:29.502Z",
     "id": 64,
     "locale": "en",
     "sourceRevision": 52106,
     "title": "Classes",
     "description": "Classes, job changes, and transcendent jobs in Ragnarok Online LATAM.",
-    "htmlFile": "en/64-f62eeffd89902d23cd68.html"
+    "htmlFile": "en/64-b6ebd637a8e4efb22b82.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:42:32.926Z",
+    "localModifiedAt": "2026-12-10T17:31:29.502Z",
     "id": 64,
     "locale": "es",
     "sourceRevision": 52106,
     "title": "Clases",
     "description": "Clases, cambios de clase y renacimiento en Ragnarok Online LATAM.",
-    "htmlFile": "es/64-68d667747e93836d1a07.html"
+    "htmlFile": "es/64-f70bf3b32da06556217b.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:52:42.000Z",
+    "localModifiedAt": "2026-12-10T17:38:15.236Z",
     "id": 65,
     "locale": "en",
     "sourceRevision": 44728,
     "title": "Level",
     "description": "Your character has a Base Level and a Job Level.",
-    "automatic": true,
-    "htmlFile": "en/65-a31089254c58b01fe406.html"
+    "htmlFile": "en/65-25a65d8f6d903c93f25c.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:52:42.000Z",
+    "localModifiedAt": "2026-12-10T17:38:15.236Z",
     "id": 65,
     "locale": "es",
     "sourceRevision": 44728,
     "title": "Nivel",
     "description": "Tu personaje tiene dos niveles, el nivel base y el nivel de clase.",
-    "automatic": true,
-    "htmlFile": "es/65-4bb1f81a4e5ceb25b806.html"
+    "htmlFile": "es/65-4eb06ebb2468c0a0ed10.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:05:22.000Z",
+    "localModifiedAt": "2026-12-10T17:28:30.472Z",
     "id": 66,
     "locale": "en",
     "sourceRevision": 50300,
-    "title": "Attributes",
-    "description": "It is displayed as \"A + B\" in the The window of attributes of your character, where A is soft MDEF and B is hard MDEF.",
-    "automatic": true,
-    "htmlFile": "en/66-f9addf9bd21558f73bbd.html"
+    "title": "Stats",
+    "description": "Compare the six primary stats, calculate attack and defense, and check cast times, weight limits and stat resets.",
+    "htmlFile": "en/66-a2102999b9e3659e20de.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:05:22.000Z",
+    "localModifiedAt": "2026-12-10T17:27:22.116Z",
     "id": 66,
     "locale": "es",
     "sourceRevision": 50300,
     "title": "Atributos",
-    "description": "Se muestra como \"A + B\" en la La ventana de atributos de tu personaje, donde A es la DEFM de atributos y B, la DEFM de equipo.",
-    "automatic": true,
-    "htmlFile": "es/66-c8fbf6454890986fb5be.html"
+    "description": "Compara los seis atributos primarios, calcula el ataque y la defensa y consulta los tiempos de lanzamiento, el límite de peso y cómo redistribuir tus puntos.",
+    "htmlFile": "es/66-5b4f3483921e4b822dd5.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T17:23:18.723Z",
     "id": 67,
     "locale": "en",
     "sourceRevision": 49015,
     "title": "Skills",
     "description": "The Skill Window, shortcuts, skill reset, casting, cooldowns, and status icons.",
-    "automatic": true,
-    "htmlFile": "en/67-14c1ead06a1657fe09ea.html"
+    "htmlFile": "en/67-e822949c1f27b6110551.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T17:23:18.723Z",
     "id": 67,
     "locale": "es",
     "sourceRevision": 49015,
     "title": "Habilidades",
     "description": "La ventana de habilidades, los atajos, el reinicio, la conjuración, la recarga y los íconos de estado.",
-    "automatic": true,
-    "htmlFile": "es/67-7a3b692ed76c4f12a58b.html"
+    "htmlFile": "es/67-22743e447905370635ad.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:46:41.493Z",
+    "localModifiedAt": "2026-12-10T17:31:29.502Z",
     "id": 68,
     "locale": "en",
     "sourceRevision": 50133,
     "title": "Services",
-    "description": "In Ragnarok, There are NPCs that are essential to your adventure.",
-    "automatic": true,
-    "htmlFile": "en/68-be15e180cd4098a23c3e.html"
+    "description": "Find storage, save your respawn point and compare services from Kafra, Zonda and the Cat Hand Agency.",
+    "htmlFile": "en/68-86a71e64faa19385c392.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:46:41.493Z",
+    "localModifiedAt": "2026-12-10T17:31:29.502Z",
     "id": 68,
     "locale": "es",
     "sourceRevision": 50133,
     "title": "Servicios",
-    "description": "En Ragnarok, Hay NPCs esenciales para su aventura.",
-    "automatic": true,
-    "htmlFile": "es/68-6590bf42aa4acf822c08.html"
+    "description": "Encuentra almacenes, guarda tu punto de regreso y compara los servicios de Kafra, Zonda y la Agencia Pata de Gato.",
+    "htmlFile": "es/68-e2bcbf0e1cffc558927a.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T17:48:44.880Z",
     "id": 69,
     "locale": "en",
     "sourceRevision": 48364,
     "title": "Mercenaries",
-    "description": "Hire a companion to fight alongside you. Mercenaries follow an AI similar to the one used by homunculi.",
-    "automatic": true,
-    "htmlFile": "en/69-3a387e512771ae22b61e.html"
+    "description": "Compare mercenary stats, scroll prices and loyalty requirements. Learn how to issue commands and switch AI.",
+    "htmlFile": "en/69-126c307bd3a4b94e0c71.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T17:48:44.880Z",
     "id": 69,
     "locale": "es",
     "sourceRevision": 48364,
     "title": "Mercenarios",
-    "description": "Contrata a un compañero para que luche a tu lado. Los mercenarios siguen una inteligencia artificial parecida a la de los homúnculos.",
-    "automatic": true,
-    "htmlFile": "es/69-439109e13faa9f456eab.html"
+    "description": "Compara los atributos de los mercenarios, los precios de los pergaminos y los requisitos de lealtad. Aprende a dar órdenes y cambiar la IA.",
+    "htmlFile": "es/69-dee95b3f43351be287ed.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:52:42.000Z",
+    "localModifiedAt": "2026-12-10T17:31:29.502Z",
     "id": 70,
     "locale": "en",
     "sourceRevision": 47230,
     "title": "Homunculus",
     "description": "Homunculi are companions created by Alchemists and their advanced classes to assist their masters in battle.",
     "automatic": true,
-    "htmlFile": "en/70-cccbb8f1a2185730b2e6.html"
+    "htmlFile": "en/70-34c989f466689762a307.html"
   },
   {
     "localModifiedAt": "2026-12-03T14:52:42.000Z",
@@ -216,24 +206,22 @@
     "htmlFile": "es/70-d96f49498643918e8eba.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:52:42.000Z",
+    "localModifiedAt": "2026-12-10T17:44:44.665Z",
     "id": 71,
     "locale": "en",
     "sourceRevision": 44729,
     "title": "Family",
-    "description": "Your characters will be able to marry other users and adopt a child to form a family!",
-    "automatic": true,
-    "htmlFile": "en/71-62ce365333d1f3216a17.html"
+    "description": "Marriage, adoption, family skills, emancipation and divorce requirements in Prontera and Lasagna.",
+    "htmlFile": "en/71-f092140c5e37ba749ffe.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:52:42.000Z",
+    "localModifiedAt": "2026-12-10T17:44:44.665Z",
     "id": 71,
     "locale": "es",
     "sourceRevision": 44729,
     "title": "Familia",
-    "description": "Sus personajes podrán casarse con otros usuarios y adoptar un niño para formar una familia!",
-    "automatic": true,
-    "htmlFile": "es/71-0f47f2124f944523a540.html"
+    "description": "Requisitos para casarte, adoptar, usar las habilidades familiares, emanciparte y divorciarte en Prontera y Lasagna.",
+    "htmlFile": "es/71-79f5da44ee11f757dbd6.html"
   },
   {
     "localModifiedAt": "2026-12-03T14:52:42.000Z",
@@ -274,24 +262,22 @@
     "htmlFile": "es/73-8f63afe40a538ff2348a.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:34:28.000Z",
+    "localModifiedAt": "2026-12-10T17:44:44.665Z",
     "id": 74,
     "locale": "en",
     "sourceRevision": 49991,
     "title": "Status Effects",
-    "description": "See how negative status effects work and how to prevent or remove them.",
-    "automatic": true,
-    "htmlFile": "en/74-c778333dbbe6a9238088.html"
+    "description": "Check how each status effect changes combat, how long it lasts and which items or skills remove it.",
+    "htmlFile": "en/74-10fddd4c6a801a70a983.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:05:22.000Z",
+    "localModifiedAt": "2026-12-10T17:44:44.665Z",
     "id": 74,
     "locale": "es",
     "sourceRevision": 49991,
     "title": "Efectos negativos",
-    "description": "Consulta cómo funcionan los estados negativos y cómo prevenirlos o quitarlos.",
-    "automatic": true,
-    "htmlFile": "es/74-687ae3932c7590ba8bd8.html"
+    "description": "Consulta cómo afecta cada estado al combate, cuánto dura y qué objetos o habilidades lo eliminan.",
+    "htmlFile": "es/74-84ff675ad68c30d190d8.html"
   },
   {
     "localModifiedAt": "2026-12-03T16:45:59.000Z",
@@ -314,14 +300,14 @@
     "htmlFile": "es/76-0f37e5df04df00bf75ee.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:52:42.000Z",
+    "localModifiedAt": "2026-12-10T17:31:29.502Z",
     "id": 77,
     "locale": "en",
     "sourceRevision": 47158,
     "title": "Monsters",
     "description": "The world of Ragnarok It is the home of several creatures that dwell in various maps of the game – except for cities – and which guarantee Experience and The drop!",
     "automatic": true,
-    "htmlFile": "en/77-4c8f4b0b07e2bcd86a70.html"
+    "htmlFile": "en/77-86bdc6cb14207f11f9da.html"
   },
   {
     "localModifiedAt": "2026-12-03T14:52:42.000Z",
@@ -354,24 +340,24 @@
     "htmlFile": "es/81-a7c9c6fc3fb6042ff271.html"
   },
   {
-    "localModifiedAt": "2026-12-03T17:11:20.000Z",
+    "localModifiedAt": "2026-12-10T17:23:18.723Z",
     "id": 82,
     "locale": "en",
     "sourceRevision": 52082,
     "title": "Pets",
     "description": "Learn which monsters you can tame and how to care for your pets.",
     "automatic": true,
-    "htmlFile": "en/82-411e4d439ddfd0558be1.html"
+    "htmlFile": "en/82-a8b6ea31550d0d37b534.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:52:42.643Z",
+    "localModifiedAt": "2026-12-10T17:31:29.502Z",
     "id": 82,
     "locale": "es",
     "sourceRevision": 52082,
     "title": "Mascotas",
     "description": "Descubre qué monstruos puedes domesticar y cómo cuidar a tus mascotas.",
     "automatic": true,
-    "htmlFile": "es/82-ee27c8d121dc0f01d8e9.html"
+    "htmlFile": "es/82-0a2cefea4ad4960af4f4.html"
   },
   {
     "localModifiedAt": "2026-12-03T21:01:33.000Z",
@@ -392,24 +378,24 @@
     "htmlFile": "es/84-b5d079afd93911076614.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:55:48.904Z",
+    "localModifiedAt": "2026-12-10T17:23:18.723Z",
     "id": 87,
     "locale": "en",
     "sourceRevision": 52102,
     "title": "Quests",
     "description": "Find quests and learn how to complete them to earn rewards.",
     "automatic": true,
-    "htmlFile": "en/87-e34fbb4d2c8e4e3cbbc8.html"
+    "htmlFile": "en/87-b64bc3f134c039379eba.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:55:48.904Z",
+    "localModifiedAt": "2026-12-10T17:48:44.880Z",
     "id": 87,
     "locale": "es",
     "sourceRevision": 52102,
     "title": "Misiones",
     "description": "Encuentra misiones y consulta cómo completarlas para obtener recompensas.",
     "automatic": true,
-    "htmlFile": "es/87-197310af701dcf516fa1.html"
+    "htmlFile": "es/87-08c6b14fc2c9d82b3a66.html"
   },
   {
     "localModifiedAt": "2026-12-10T14:36:51.782Z",
@@ -432,24 +418,22 @@
     "htmlFile": "es/88-f40b821bb061960209fe.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:55:48.904Z",
+    "localModifiedAt": "2026-12-10T17:38:15.236Z",
     "id": 89,
     "locale": "en",
     "sourceRevision": 51963,
     "title": "Instances",
     "description": "Instance entry, level requirements, rewards, and cooldowns.",
-    "automatic": true,
-    "htmlFile": "en/89-57d12f78a333071201fa.html"
+    "htmlFile": "en/89-fd3ee30a295f1418d4e2.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:55:48.904Z",
+    "localModifiedAt": "2026-12-10T17:38:15.236Z",
     "id": 89,
     "locale": "es",
     "sourceRevision": 51963,
     "title": "Instancias",
     "description": "Acceso a instancias, niveles requeridos, recompensas y tiempos de recarga.",
-    "automatic": true,
-    "htmlFile": "es/89-2b4e8e65ee6f23070387.html"
+    "htmlFile": "es/89-32f8b45d048b760bedb9.html"
   },
   {
     "localModifiedAt": "2026-12-10T14:52:42.643Z",
@@ -470,24 +454,22 @@
     "htmlFile": "es/90-c0ece04c53a87ec6ac37.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T17:48:44.880Z",
     "id": 91,
     "locale": "en",
     "sourceRevision": 27755,
     "title": "Izlude Battle Arena",
     "description": "Enter the arena on the east side of Izlude to take on its timed combat challenges.",
-    "automatic": true,
-    "htmlFile": "en/91-dae2fc6286880c8a098e.html"
+    "htmlFile": "en/91-698e42a148fe26a807ad.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T17:48:44.880Z",
     "id": 91,
     "locale": "es",
     "sourceRevision": 27755,
     "title": "Arena de batalla de Izlude",
     "description": "Entra en la arena del este de Izlude para superar sus pruebas de combate contrarreloj.",
-    "automatic": true,
-    "htmlFile": "es/91-d9cf9495fe281b2b5eee.html"
+    "htmlFile": "es/91-3e6f254bbced9edfc00f.html"
   },
   {
     "localModifiedAt": "2026-12-10T14:52:42.643Z",
@@ -526,24 +508,22 @@
     "htmlFile": "es/93-5e96e19181d5052d29d6.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T17:40:56.031Z",
     "id": 94,
     "locale": "en",
     "sourceRevision": 41329,
     "title": "Trading",
     "description": "Learn how Zeny, trades between players and shops work in Ragnarok Online.",
-    "automatic": true,
-    "htmlFile": "en/94-8e8d813f32f0b0f2fda0.html"
+    "htmlFile": "en/94-8f89bb5f86358d2e1566.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T17:40:56.031Z",
     "id": 94,
     "locale": "es",
     "sourceRevision": 41329,
     "title": "Comercio",
     "description": "Aprende a usar el zeny, intercambiar objetos con otros jugadores y comerciar en tiendas.",
-    "automatic": true,
-    "htmlFile": "es/94-1fe1ad1119334b2862b2.html"
+    "htmlFile": "es/94-79725f498b5bccb1ab7b.html"
   },
   {
     "localModifiedAt": "2026-12-03T14:08:21.000Z",
@@ -564,44 +544,42 @@
     "htmlFile": "es/95-b3475e610439e950fe0f.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:42:32.926Z",
+    "localModifiedAt": "2026-12-10T17:38:15.236Z",
     "id": 96,
     "locale": "en",
     "sourceRevision": 49848,
     "title": "War of Emperium",
     "description": "War of Emperium (WoE) is an event with 3 editions in which GvG is enabled for 2 hours. The goal is to destroy the Emperium in a castle.",
     "automatic": true,
-    "htmlFile": "en/96-72aa42b8a73ff3cc0d03.html"
+    "htmlFile": "en/96-15b2b7b0d5a38e219c37.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:42:32.926Z",
+    "localModifiedAt": "2026-12-10T17:38:15.236Z",
     "id": 96,
     "locale": "es",
     "sourceRevision": 49848,
     "title": "Guerra del Emperium",
     "description": "La Guerra del Emperium (WoE) es un evento de 3 ediciones en el que GvG se activa durante 2 horas. El objetivo es destruir el Emperium de un castillo.",
     "automatic": true,
-    "htmlFile": "es/96-4238dbc1cccb8dbfc5b8.html"
+    "htmlFile": "es/96-798e572afa6fedc250e6.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T17:38:15.236Z",
     "id": 97,
     "locale": "en",
     "sourceRevision": 38965,
     "title": "Guild",
-    "description": "Create or join a guild to play with other characters and take part in War of Emperium.",
-    "automatic": true,
-    "htmlFile": "en/97-0e88b4c3d06eae24568a.html"
+    "description": "Create and manage a guild, transfer leadership and unlock guild skills for War of Emperium.",
+    "htmlFile": "en/97-b32fd578d5134acdfe16.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T17:38:15.236Z",
     "id": 97,
     "locale": "es",
     "sourceRevision": 38965,
-    "title": "Clan",
-    "description": "Crea un clan o únete a uno para jugar en equipo y participar en la Guerra del Emperium.",
-    "automatic": true,
-    "htmlFile": "es/97-073ba12a302e53e9a3da.html"
+    "title": "Gremio",
+    "description": "Crea y administra un gremio, transfiere el liderazgo y desbloquea habilidades de gremio para la Guerra del Emperium.",
+    "htmlFile": "es/97-94b0a36b2ae1514cab9f.html"
   },
   {
     "localModifiedAt": "2026-12-03T14:08:21.000Z",
@@ -762,24 +740,22 @@
     "htmlFile": "es/110-4e8b19e54e3b24d972a9.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:34:28.000Z",
+    "localModifiedAt": "2026-12-10T17:40:56.031Z",
     "id": 111,
     "locale": "en",
     "sourceRevision": 50394,
     "title": "Eden Group Equipment",
     "description": "Join the Eden Group to take on quests and obtain equipment for your character.",
-    "automatic": true,
-    "htmlFile": "en/111-8e18a200ac472e1c526f.html"
+    "htmlFile": "en/111-fb328699c3e808c9b3ce.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:52:42.000Z",
+    "localModifiedAt": "2026-12-10T17:40:56.031Z",
     "id": 111,
     "locale": "es",
     "sourceRevision": 50394,
     "title": "Equipo del Grupo del Edén",
     "description": "Inscríbete en el Grupo del Edén para aceptar misiones y conseguir equipo para tu personaje.",
-    "automatic": true,
-    "htmlFile": "es/111-dd69283cb522abc5c030.html"
+    "htmlFile": "es/111-0b36559bb690c1f129de.html"
   },
   {
     "localModifiedAt": "2026-12-03T18:17:10.000Z",
@@ -791,13 +767,13 @@
     "htmlFile": "en/116-7dc4d25e49a76e2e54d3.html"
   },
   {
-    "localModifiedAt": "2026-12-03T18:17:10.000Z",
+    "localModifiedAt": "2026-12-10T17:23:18.723Z",
     "id": 116,
     "locale": "es",
     "sourceRevision": 49188,
     "title": "Alberta",
     "description": "Alberta es un puerto comercial de larga tradición marítima. Recibe barcos de las islas y conecta con otros puertos como Izlude.",
-    "htmlFile": "es/116-d4bcb9f854e6a8e34c31.html"
+    "htmlFile": "es/116-3ef2348abcd2e02f400e.html"
   },
   {
     "localModifiedAt": "2026-12-03T18:17:10.000Z",
@@ -809,13 +785,13 @@
     "htmlFile": "en/117-7e5ff7d7e1d663ce0808.html"
   },
   {
-    "localModifiedAt": "2026-12-03T18:17:10.000Z",
+    "localModifiedAt": "2026-12-10T17:40:56.031Z",
     "id": 117,
     "locale": "es",
     "sourceRevision": 51933,
     "title": "Aldebaran",
     "description": "La frontera entre el Reino de Rune-Midgard y la República de Schwartzwald pasa por Aldebaran, una ciudad conocida por sus canales y molinos de viento.",
-    "htmlFile": "es/117-ea7ebcfe2268f9721fd6.html"
+    "htmlFile": "es/117-3b940d6d0cbf9b1133e3.html"
   },
   {
     "localModifiedAt": "2026-12-03T18:17:10.000Z",
@@ -836,22 +812,22 @@
     "htmlFile": "es/118-4f6d3230132d861ada01.html"
   },
   {
-    "localModifiedAt": "2026-12-03T18:17:10.000Z",
+    "localModifiedAt": "2026-12-10T17:38:15.236Z",
     "id": 119,
     "locale": "en",
     "sourceRevision": 42666,
     "title": "Geffen",
     "description": "Magic is central to life in Geffen. The city draws aspiring spellcasters and students of mysticism.",
-    "htmlFile": "en/119-80941a55b16167fe5b60.html"
+    "htmlFile": "en/119-a6f4020202b69f5a5915.html"
   },
   {
-    "localModifiedAt": "2026-12-03T18:17:10.000Z",
+    "localModifiedAt": "2026-12-10T17:40:56.031Z",
     "id": 119,
     "locale": "es",
     "sourceRevision": 42666,
     "title": "Geffen",
     "description": "La magia es parte de la vida en Geffen. La ciudad atrae a quienes quieren aprender hechicería y estudiar el misticismo.",
-    "htmlFile": "es/119-109ccccf3f1959264b92.html"
+    "htmlFile": "es/119-1027b3b8b32a9bde7812.html"
   },
   {
     "localModifiedAt": "2026-12-10T14:55:48.904Z",
@@ -899,13 +875,13 @@
     "htmlFile": "en/123-9dba3800b83e66f953c2.html"
   },
   {
-    "localModifiedAt": "2026-12-03T18:17:10.000Z",
+    "localModifiedAt": "2026-12-10T17:40:56.031Z",
     "id": 123,
     "locale": "es",
     "sourceRevision": 42647,
     "title": "Payon",
     "description": "Payon se inspira en Corea del Sur. Se alza entre montañas, rodeada de un bosque del que se obtienen materiales para fabricar arcos y flechas.",
-    "htmlFile": "es/123-a858157ee2842b3b8312.html"
+    "htmlFile": "es/123-dcebd3959f5e192b72a6.html"
   },
   {
     "localModifiedAt": "2026-12-10T15:14:34.415Z",
@@ -1333,13 +1309,13 @@
     "htmlFile": "en/148-abc935fb862c789a393a.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:19:38.726Z",
+    "localModifiedAt": "2026-12-10T17:23:18.723Z",
     "id": 148,
     "locale": "es",
     "sourceRevision": 49187,
     "title": "Grieta Dimensional",
     "description": "Descubre cómo entrar en la Grieta Dimensional y qué instancias puedes visitar desde allí.",
-    "htmlFile": "es/148-6637307096e06bb3b268.html"
+    "htmlFile": "es/148-86a1b72feb35a1bd386f.html"
   },
   {
     "localModifiedAt": "2026-12-03T17:11:20.000Z",
@@ -1378,24 +1354,22 @@
     "htmlFile": "es/150-fce7339124101a1579fe.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:42:32.926Z",
+    "localModifiedAt": "2026-12-10T17:23:18.723Z",
     "id": 151,
     "locale": "en",
     "sourceRevision": 50013,
     "title": "Malangdo",
-    "description": "The group The Cat's Foot It is composed and administered by members of the elusive race of the Dorams, catlike humanoids with a greedy streak and an appetite for fish!",
-    "automatic": true,
-    "htmlFile": "en/151-e83e00ad05176a107349.html"
+    "description": "Explore Malangdo, find merchants, exchange coins and enchant Angel Wings.",
+    "htmlFile": "en/151-256c6f30423e18ff6485.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:42:32.926Z",
+    "localModifiedAt": "2026-12-10T17:23:18.723Z",
     "id": 151,
     "locale": "es",
     "sourceRevision": 50013,
     "title": "Malangdo",
-    "description": "El grupo Pato de gato Se compone y administrado por miembros de la raza elusiva de los Dorams, humanoides felinos con debilidad por las riquezas y el pescado.",
-    "automatic": true,
-    "htmlFile": "es/151-5ebfb960874e14c92b9b.html"
+    "description": "Explora Malangdo, encuentra comerciantes, cambia monedas y encanta las Alas de Arcángel.",
+    "htmlFile": "es/151-1bfdcfc729bd10b810b0.html"
   },
   {
     "localModifiedAt": "2026-12-10T14:42:32.926Z",
@@ -2217,13 +2191,13 @@
     "htmlFile": "en/201-049378c2eb33192c767b.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:52:42.000Z",
+    "localModifiedAt": "2026-12-10T17:48:44.880Z",
     "id": 201,
     "locale": "es",
     "sourceRevision": 51986,
     "title": "Tormenta de Flechas",
     "description": "Dispara flechas al objetivo e inflige daño físico a distancia a los enemigos cercanos. Inflige más daño mientras está activo el efecto de Viento Aterrador.",
-    "htmlFile": "es/201-f029f4bdc1502ca86c57.html"
+    "htmlFile": "es/201-d203c8ce7521625fe132.html"
   },
   {
     "localModifiedAt": "2026-12-03T14:52:42.000Z",
@@ -4655,13 +4629,13 @@
     "htmlFile": "en/344-1919ac4b4d6b088f4fa5.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:49:29.000Z",
+    "localModifiedAt": "2026-12-10T17:48:44.880Z",
     "id": 344,
     "locale": "es",
     "sourceRevision": 51364,
     "title": "Punto de Fuga",
     "description": "Atacas a un objetivo con la lanza y le infliges daño físico a distancia. El daño depende de tu nivel de Golpe Fulminante.",
-    "htmlFile": "es/344-f2b6c51f5dedd4abf2e9.html"
+    "htmlFile": "es/344-cbd167b8b1b3252b2c37.html"
   },
   {
     "localModifiedAt": "2026-12-03T16:09:56.000Z",
@@ -5033,13 +5007,13 @@
     "htmlFile": "en/366-1b7a1d9642ed2ff79d87.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:03:13.000Z",
+    "localModifiedAt": "2026-12-10T17:48:44.880Z",
     "id": 366,
     "locale": "es",
     "sourceRevision": 51381,
     "title": "Hoja Cruzada Giratoria",
     "description": "Lanza tus katares al objetivo. Requiere tener activo el recuento de giros de Espiral Cortante. Inflige daño físico a distancia al objetivo.",
-    "htmlFile": "es/366-3b071c28974bc5d2f7c7.html"
+    "htmlFile": "es/366-8cfd58e167fa783069da.html"
   },
   {
     "localModifiedAt": "2026-12-10T15:14:34.415Z",
@@ -5797,13 +5771,13 @@
     "htmlFile": "en/409-53d62ec5828fb464d5af.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:09:56.000Z",
+    "localModifiedAt": "2026-12-10T17:48:44.880Z",
     "id": 409,
     "locale": "es",
     "sourceRevision": 51385,
     "title": "Tiro Triangular",
     "description": "Dibuja un triángulo con 3 flechas. Inflige daño físico a distancia a un solo objetivo. Daño = {[daño base + (AGI × 3)] × (nivel base ÷ 100)}%",
-    "htmlFile": "es/409-1400b4c92e532d8725f2.html"
+    "htmlFile": "es/409-61172431e368c6235116.html"
   },
   {
     "localModifiedAt": "2026-12-03T16:09:56.000Z",
@@ -6481,13 +6455,13 @@
     "htmlFile": "en/448-ab6d438b6bec0abdd442.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:21:16.000Z",
+    "localModifiedAt": "2026-12-10T17:48:44.880Z",
     "id": 448,
     "locale": "es",
     "sourceRevision": 49806,
     "title": "Llamas de Hela",
     "description": "Invoca fuego infernal contra el objetivo y los enemigos cercanos. El primer golpe inflige daño mágico de elemento Fuego.",
-    "htmlFile": "es/448-9110d704e587d28d7b33.html"
+    "htmlFile": "es/448-a70198194bc156c8db1b.html"
   },
   {
     "localModifiedAt": "2026-12-03T16:21:16.000Z",
@@ -9311,13 +9285,13 @@
     "htmlFile": "en/614-32a6d2a2574ae2806a44.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:52:42.000Z",
+    "localModifiedAt": "2026-12-10T17:48:44.880Z",
     "id": 614,
     "locale": "es",
     "sourceRevision": 51376,
     "title": "Cañón de Carreta",
     "description": "Dispara una bala desde el cañón de la carreta. Inflige daño físico a distancia que ignora la DEF del objetivo y de los oponentes cercanos.",
-    "htmlFile": "es/614-3bf7c677a38decbfbf59.html"
+    "htmlFile": "es/614-bf02e158373b6dea365f.html"
   },
   {
     "localModifiedAt": "2026-12-03T14:52:42.000Z",
@@ -9997,13 +9971,13 @@
     "htmlFile": "en/652-e1e242543720d8562706.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:49:29.000Z",
+    "localModifiedAt": "2026-12-10T17:48:44.880Z",
     "id": 652,
     "locale": "es",
     "sourceRevision": 51977,
     "title": "Adoramus",
     "description": "Hace descender una luz divina del cielo. Inflige daño mágico de elemento Sagrado. Si Ancilla está activa, el daño pasa a ser de elemento Neutral.",
-    "htmlFile": "es/652-6a0f620bd53d96e17b42.html"
+    "htmlFile": "es/652-3aa6a1af1dbe0f1d8e34.html"
   },
   {
     "localModifiedAt": "2026-12-03T16:09:56.000Z",
@@ -10915,13 +10889,13 @@
     "htmlFile": "en/703-3c95bbe954e704bbcb5f.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:49:29.000Z",
+    "localModifiedAt": "2026-12-10T17:48:44.880Z",
     "id": 703,
     "locale": "es",
     "sourceRevision": 51406,
     "title": "Ráfaga de Explosiones",
     "description": "Requiere Furia. Inflige daño físico a distancia a los enemigos que te rodean. Los enemigos marcados por Agitador de Tierra reciben más daño.",
-    "htmlFile": "es/703-771fbfd12f2a8107df6f.html"
+    "htmlFile": "es/703-4ea3428625178c06423b.html"
   },
   {
     "localModifiedAt": "2026-12-03T15:49:29.000Z",
@@ -12947,13 +12921,13 @@
     "htmlFile": "en/823-6b2adace040a8973e3d2.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:49:29.000Z",
+    "localModifiedAt": "2026-12-10T17:48:44.880Z",
     "id": 823,
     "locale": "es",
     "sourceRevision": 51441,
     "title": "Salpicadura de Kunai",
     "description": "Gira y lanza kunais en todas direcciones. Inflige daño físico a distancia a los enemigos que te rodean.",
-    "htmlFile": "es/823-4b97e0fb310e41c57039.html"
+    "htmlFile": "es/823-7129935d5ee5834dadda.html"
   },
   {
     "localModifiedAt": "2026-12-10T15:18:58.244Z",
@@ -13545,13 +13519,13 @@
     "htmlFile": "en/869-d3f676088abeee6659ea.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:49:29.000Z",
+    "localModifiedAt": "2026-12-10T17:48:44.880Z",
     "id": 869,
     "locale": "es",
     "sourceRevision": 50443,
     "title": "Bola de Fuego",
     "description": "Dispara bolas de fuego al objetivo. Inflige daño mágico de elemento Fuego a los enemigos cercanos.",
-    "htmlFile": "es/869-1d45de6230516f82e8f5.html"
+    "htmlFile": "es/869-5f11e4e67f221b919507.html"
   },
   {
     "localModifiedAt": "2026-12-03T15:25:33.000Z",
@@ -15544,22 +15518,22 @@
     "htmlFile": "es/988-3fe167562cbfb62d3292.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:49:29.000Z",
+    "localModifiedAt": "2026-12-10T17:31:29.502Z",
     "id": 1743,
     "locale": "en",
     "sourceRevision": 36054,
     "title": "Swordman",
     "description": "Swordmen can wear some of Rune-Midgard’s best armor. Their toughness and fast recovery help them hold the front line.",
-    "htmlFile": "en/1743-b5d336167d9512f77b71.html"
+    "htmlFile": "en/1743-922bb6f231d0f2f336e0.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:49:29.000Z",
+    "localModifiedAt": "2026-12-10T17:31:29.502Z",
     "id": 1743,
     "locale": "es",
     "sourceRevision": 36054,
     "title": "Espadachín",
     "description": "Los Espadachines pueden usar algunas de las mejores armaduras de Rune-Midgard. Su resistencia y su rápida recuperación les permiten combatir en primera línea.",
-    "htmlFile": "es/1743-9b2e16a3fa36442fcfe9.html"
+    "htmlFile": "es/1743-cd83a2ccd49391b3613d.html"
   },
   {
     "localModifiedAt": "2026-12-03T15:49:29.000Z",
@@ -15571,13 +15545,13 @@
     "htmlFile": "en/1744-6f7a0ac807a969e02eca.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:49:29.000Z",
+    "localModifiedAt": "2026-12-10T17:48:44.880Z",
     "id": 1744,
     "locale": "es",
     "sourceRevision": 42178,
     "title": "Caballero",
     "description": "Los Caballeros pueden montar un Peco Peco para moverse más rápido e infligir más daño con lanzas.",
-    "htmlFile": "es/1744-88a6f4230ba41c0bcd9b.html"
+    "htmlFile": "es/1744-8c1525784af119d4a0fb.html"
   },
   {
     "localModifiedAt": "2026-12-03T16:03:13.000Z",
@@ -15589,13 +15563,13 @@
     "htmlFile": "en/1745-828fd4a90f9e30ff3885.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:03:13.000Z",
+    "localModifiedAt": "2026-12-10T17:48:44.880Z",
     "id": 1745,
     "locale": "es",
     "sourceRevision": 42187,
     "title": "Cruzado",
     "description": "Los Cruzados usan el escudo tanto para protegerse de los ataques como para golpear a sus adversarios.",
-    "htmlFile": "es/1745-c8649b4213ce67f1560d.html"
+    "htmlFile": "es/1745-a8def68bf2bea6596bb1.html"
   },
   {
     "localModifiedAt": "2026-12-03T16:03:13.000Z",
@@ -15607,13 +15581,13 @@
     "htmlFile": "en/1746-95bd11d33780c0586bc9.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:03:13.000Z",
+    "localModifiedAt": "2026-12-10T17:48:44.880Z",
     "id": 1746,
     "locale": "es",
     "sourceRevision": 37566,
     "title": "Lord Caballero",
     "description": "Puedes pasar de Espadachín T. a Lord Caballero. Entre sus habilidades están Golpe Expansivo y Aura de Espada.",
-    "htmlFile": "es/1746-91fe82c961f9038adeac.html"
+    "htmlFile": "es/1746-b279d47541ccd7b22c75.html"
   },
   {
     "localModifiedAt": "2026-12-03T16:03:13.000Z",
@@ -15625,13 +15599,13 @@
     "htmlFile": "en/1747-c1e8cf74e33e4923a36d.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:03:13.000Z",
+    "localModifiedAt": "2026-12-10T17:48:44.880Z",
     "id": 1747,
     "locale": "es",
     "sourceRevision": 44361,
     "title": "Caballero Rúnico",
     "description": "Los Caballeros Rúnicos combinan la esgrima con la magia arcana.",
-    "htmlFile": "es/1747-32c9d19893a70b8bb320.html"
+    "htmlFile": "es/1747-38277b3f535d23f77881.html"
   },
   {
     "localModifiedAt": "2026-12-03T16:03:13.000Z",
@@ -15643,31 +15617,31 @@
     "htmlFile": "en/1748-def71e563ea1ae7fda7d.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:03:13.000Z",
+    "localModifiedAt": "2026-12-10T17:48:44.880Z",
     "id": 1748,
     "locale": "es",
     "sourceRevision": 44362,
     "title": "Guardia Real",
     "description": "Puedes pasar de Paladín a Guardia Real. Entre sus habilidades están Punto de Fuga y Rayo Génesis.",
-    "htmlFile": "es/1748-cadd6037f6aeb97e0369.html"
+    "htmlFile": "es/1748-64d43923aa3adbea5c8d.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:49:29.000Z",
+    "localModifiedAt": "2026-12-10T17:31:29.502Z",
     "id": 1749,
     "locale": "en",
     "sourceRevision": 36055,
     "title": "Thief",
     "description": "Thieves are exceptionally agile.",
-    "htmlFile": "en/1749-7e872cda06638194bee7.html"
+    "htmlFile": "en/1749-7c43d8cf7ce4fa4bee56.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:49:29.000Z",
+    "localModifiedAt": "2026-12-10T17:31:29.502Z",
     "id": 1749,
     "locale": "es",
     "sourceRevision": 36055,
     "title": "Ladrón",
     "description": "Los Ladrones destacan por su agilidad.",
-    "htmlFile": "es/1749-9eec1480fc534fdaf831.html"
+    "htmlFile": "es/1749-cc494a250c7b187d6ce1.html"
   },
   {
     "localModifiedAt": "2026-12-03T15:49:29.000Z",
@@ -15679,13 +15653,13 @@
     "htmlFile": "en/1750-4ab4761a09ccad259cc9.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:49:29.000Z",
+    "localModifiedAt": "2026-12-10T17:48:44.880Z",
     "id": 1750,
     "locale": "es",
     "sourceRevision": 42226,
     "title": "Asesino",
     "description": "Los Asesinos pueden empuñar un arma en cada mano, atacar sin ser vistos y envenenar a sus enemigos.",
-    "htmlFile": "es/1750-e8bf8cd9a5ee7e71dd32.html"
+    "htmlFile": "es/1750-2f2102fb6f8a3f603bc2.html"
   },
   {
     "localModifiedAt": "2026-12-03T16:03:13.000Z",
@@ -15697,13 +15671,13 @@
     "htmlFile": "en/1751-fb5c54b4b31ef4eca3b9.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:03:13.000Z",
+    "localModifiedAt": "2026-12-10T17:48:44.880Z",
     "id": 1751,
     "locale": "es",
     "sourceRevision": 42234,
     "title": "Pícaro",
     "description": "Puedes pasar de Ladrón a Pícaro. Entre sus habilidades están Puñalada por la Espalda y Disparo Doble.",
-    "htmlFile": "es/1751-7aea815947e22df08e30.html"
+    "htmlFile": "es/1751-3b1d4786a37fb021c4b5.html"
   },
   {
     "localModifiedAt": "2026-12-03T16:03:13.000Z",
@@ -15715,13 +15689,13 @@
     "htmlFile": "en/1752-88d349b532cfbc43d111.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:03:13.000Z",
+    "localModifiedAt": "2026-12-10T17:48:44.880Z",
     "id": 1752,
     "locale": "es",
     "sourceRevision": 34222,
     "title": "Asesino Cruzado",
     "description": "Puedes pasar de Ladrón T. a Asesino Cruzado. Entre sus habilidades están Maestría de Katar y Ocultamiento.",
-    "htmlFile": "es/1752-d3f3b843e5e824ad25b7.html"
+    "htmlFile": "es/1752-e3e6adcc0baec11d08d3.html"
   },
   {
     "localModifiedAt": "2026-12-03T16:03:13.000Z",
@@ -15733,13 +15707,13 @@
     "htmlFile": "en/1753-03c31d3a42a742f241ab.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:03:13.000Z",
+    "localModifiedAt": "2026-12-10T17:48:44.880Z",
     "id": 1753,
     "locale": "es",
     "sourceRevision": 36366,
     "title": "Paladín",
     "description": "Puedes pasar de Espadachín T. a Paladín. Entre sus habilidades están Cruz Sagrada y Fe.",
-    "htmlFile": "es/1753-920a2b3a77183ea6094f.html"
+    "htmlFile": "es/1753-45d1b37e8cdd7e089abc.html"
   },
   {
     "localModifiedAt": "2026-12-03T16:03:13.000Z",
@@ -15751,13 +15725,13 @@
     "htmlFile": "en/1754-20213ef07a19374949a3.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:03:13.000Z",
+    "localModifiedAt": "2026-12-10T17:48:44.880Z",
     "id": 1754,
     "locale": "es",
     "sourceRevision": 36368,
     "title": "Perseguidor",
     "description": "Puedes pasar de Ladrón T. a Perseguidor. Entre sus habilidades están Puñalada por la Espalda y Disparo Doble.",
-    "htmlFile": "es/1754-b3a5c00a02c2d8e1bb49.html"
+    "htmlFile": "es/1754-41936ab9c3f9eedcb3ca.html"
   },
   {
     "localModifiedAt": "2026-12-03T16:03:13.000Z",
@@ -15769,13 +15743,13 @@
     "htmlFile": "en/1755-daccebf6ffb7dff02e0e.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:03:13.000Z",
+    "localModifiedAt": "2026-12-10T17:48:44.880Z",
     "id": 1755,
     "locale": "es",
     "sourceRevision": 44368,
     "title": "Cortador de Cruces",
     "description": "Puedes pasar de Asesino Cruzado a Cortador de Cruces. Entre sus habilidades están Investigación de Veneno Nuevo y Espiral Cortante.",
-    "htmlFile": "es/1755-9fc251315f28e27ac00b.html"
+    "htmlFile": "es/1755-b93214912287d004f12b.html"
   },
   {
     "localModifiedAt": "2026-12-03T16:03:13.000Z",
@@ -15787,31 +15761,31 @@
     "htmlFile": "en/1756-a2324ae6ebb00019cbbe.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:03:13.000Z",
+    "localModifiedAt": "2026-12-10T17:48:44.880Z",
     "id": 1756,
     "locale": "es",
     "sourceRevision": 44369,
     "title": "Perseguidor de Sombras",
     "description": "Puedes pasar de Perseguidor a Perseguidor de Sombras. Entre sus habilidades están Amenaza Mortal y Tiro Triangular.",
-    "htmlFile": "es/1756-3290d79aa16d3ec5312e.html"
+    "htmlFile": "es/1756-3c3e8d5910ad791237a6.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:49:29.000Z",
+    "localModifiedAt": "2026-12-10T17:31:29.502Z",
     "id": 1757,
     "locale": "en",
     "sourceRevision": 42126,
     "title": "Archer",
     "description": "Archers are quick, accurate marksmen who specialize in bows and arrows.",
-    "htmlFile": "en/1757-0d0407b33f132ca9f779.html"
+    "htmlFile": "en/1757-dad7bc43ef83ced57c91.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:49:29.000Z",
+    "localModifiedAt": "2026-12-10T17:31:29.502Z",
     "id": 1757,
     "locale": "es",
     "sourceRevision": 42126,
     "title": "Arquero",
     "description": "Los Arqueros se especializan en el arco y la flecha. Destacan por su rapidez y precisión.",
-    "htmlFile": "es/1757-d5c2b4f62f27f5fe76e7.html"
+    "htmlFile": "es/1757-af29c3290c846ad02cd0.html"
   },
   {
     "localModifiedAt": "2026-12-03T16:03:13.000Z",
@@ -15823,13 +15797,13 @@
     "htmlFile": "en/1758-ab9efd807de2af9ba56f.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:03:13.000Z",
+    "localModifiedAt": "2026-12-10T17:48:44.880Z",
     "id": 1758,
     "locale": "es",
     "sourceRevision": 42276,
     "title": "Cazador",
     "description": "Puedes pasar de Arquero a Cazador. Entre sus habilidades están Mina Terrestre y Bombardeo Feroz.",
-    "htmlFile": "es/1758-a19fe6ffe6f822bf14ab.html"
+    "htmlFile": "es/1758-1e63deefeb99465d9239.html"
   },
   {
     "localModifiedAt": "2026-12-03T16:03:13.000Z",
@@ -15841,13 +15815,13 @@
     "htmlFile": "en/1759-c6599624470b67a0a8dc.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:03:13.000Z",
+    "localModifiedAt": "2026-12-10T17:48:44.880Z",
     "id": 1759,
     "locale": "es",
     "sourceRevision": 38779,
     "title": "Francotirador",
     "description": "Puedes pasar de Arquero T. a Francotirador. Entre sus habilidades están Mina Terrestre y Bombardeo Feroz.",
-    "htmlFile": "es/1759-249bd1923b126f54bc53.html"
+    "htmlFile": "es/1759-31dc2380ec95cf9a5fa5.html"
   },
   {
     "localModifiedAt": "2026-12-03T16:03:13.000Z",
@@ -15859,13 +15833,13 @@
     "htmlFile": "en/1760-42374fcf64423471702c.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:03:13.000Z",
+    "localModifiedAt": "2026-12-10T17:48:44.880Z",
     "id": 1760,
     "locale": "es",
     "sourceRevision": 34228,
     "title": "Ministril",
     "description": "Puedes pasar de Arquero T. a Ministril. Entre sus habilidades están Lecciones de Música y Ritmo Acústico.",
-    "htmlFile": "es/1760-87c8bebaae01ec4d4cd9.html"
+    "htmlFile": "es/1760-2e4ed6a02574faa6c89c.html"
   },
   {
     "localModifiedAt": "2026-12-03T16:03:13.000Z",
@@ -15877,13 +15851,13 @@
     "htmlFile": "en/1761-8cebe5f992c2df7fb30e.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:03:13.000Z",
+    "localModifiedAt": "2026-12-10T17:48:44.880Z",
     "id": 1761,
     "locale": "es",
     "sourceRevision": 34230,
     "title": "Gitana",
     "description": "Puedes pasar de Arquero T. a Gitana. Entre sus habilidades están Lecciones de Baile y Ritmo Acústico.",
-    "htmlFile": "es/1761-7939a5075703f861a26c.html"
+    "htmlFile": "es/1761-b678eca8703edf3bc161.html"
   },
   {
     "localModifiedAt": "2026-12-03T16:21:16.000Z",
@@ -15895,13 +15869,13 @@
     "htmlFile": "en/1762-d981106b7dba63ecd097.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:21:16.000Z",
+    "localModifiedAt": "2026-12-10T17:48:44.880Z",
     "id": 1762,
     "locale": "es",
     "sourceRevision": 44370,
     "title": "Errante",
     "description": "Puedes pasar de Francotirador a Errante. Entre sus habilidades están Tácticas de Supervivencia y Dominio de Worg.",
-    "htmlFile": "es/1762-0d5be251c97368f4c199.html"
+    "htmlFile": "es/1762-49f925b9bce5b6d6f2db.html"
   },
   {
     "localModifiedAt": "2026-12-03T16:21:16.000Z",
@@ -15913,13 +15887,13 @@
     "htmlFile": "en/1763-ec985010902328043bc6.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:21:16.000Z",
+    "localModifiedAt": "2026-12-10T17:48:44.880Z",
     "id": 1763,
     "locale": "es",
     "sourceRevision": 44371,
     "title": "Trovador",
     "description": "Puedes pasar de Ministril a Trovador. Entre sus habilidades están Gran Tormenta y Armonizar.",
-    "htmlFile": "es/1763-b632c6f570e563469555.html"
+    "htmlFile": "es/1763-dcba606a1d8cd5d8f7dc.html"
   },
   {
     "localModifiedAt": "2026-12-03T16:09:56.000Z",
@@ -15931,13 +15905,13 @@
     "htmlFile": "en/1764-4299d4bca2f5254b2f12.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:09:56.000Z",
+    "localModifiedAt": "2026-12-10T17:48:44.880Z",
     "id": 1764,
     "locale": "es",
     "sourceRevision": 39080,
     "title": "Bardo",
     "description": "Puedes pasar de Arquero a Bardo. Entre sus habilidades están Lecciones de Música y Ritmo Acústico.",
-    "htmlFile": "es/1764-237dbd81b6902eb497d3.html"
+    "htmlFile": "es/1764-e193b2d4528c69551f97.html"
   },
   {
     "localModifiedAt": "2026-12-03T16:09:56.000Z",
@@ -15949,13 +15923,13 @@
     "htmlFile": "en/1765-e64245ec91df0386837f.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:09:56.000Z",
+    "localModifiedAt": "2026-12-10T17:48:44.880Z",
     "id": 1765,
     "locale": "es",
     "sourceRevision": 39078,
     "title": "Bailarina",
     "description": "Las Bailarinas apoyan a sus aliados con sus danzas. Esta clase deriva de Arquero y combate con látigo.",
-    "htmlFile": "es/1765-1c6a3846812f19284ef9.html"
+    "htmlFile": "es/1765-5cfa321cb190c1b7c177.html"
   },
   {
     "localModifiedAt": "2026-12-03T16:21:16.000Z",
@@ -15967,31 +15941,31 @@
     "htmlFile": "en/1766-369d7afab20148f6bd4c.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:21:16.000Z",
+    "localModifiedAt": "2026-12-10T17:48:44.880Z",
     "id": 1766,
     "locale": "es",
     "sourceRevision": 47933,
     "title": "Nómada",
     "description": "Puedes pasar de Gitana a Nómada. Entre sus habilidades están Gran Tormenta y Baile Swing.",
-    "htmlFile": "es/1766-83f3705b1a0601667fbe.html"
+    "htmlFile": "es/1766-0f2c71daf7195de6c0c7.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:49:29.000Z",
+    "localModifiedAt": "2026-12-10T17:31:29.502Z",
     "id": 1767,
     "locale": "en",
     "sourceRevision": 42168,
     "title": "Mage",
     "description": "Mages wield staves to amplify their magic. Their command of the elements lets them deal heavy damage in seconds.",
-    "htmlFile": "en/1767-d50000dc5a1b1c00dc99.html"
+    "htmlFile": "en/1767-6ac69723ca6f702db49f.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:49:29.000Z",
+    "localModifiedAt": "2026-12-10T17:31:29.502Z",
     "id": 1767,
     "locale": "es",
     "sourceRevision": 42168,
     "title": "Mago",
     "description": "Los Magos empuñan báculos para potenciar su magia. Su dominio de los elementos les permite infligir mucho daño en pocos segundos.",
-    "htmlFile": "es/1767-7b2cabd1e5057cf61f51.html"
+    "htmlFile": "es/1767-1df24a5b6e211f067639.html"
   },
   {
     "localModifiedAt": "2026-12-03T15:49:29.000Z",
@@ -16003,13 +15977,13 @@
     "htmlFile": "en/1768-3a2a5db1679653b597a7.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:49:29.000Z",
+    "localModifiedAt": "2026-12-10T17:48:44.880Z",
     "id": 1768,
     "locale": "es",
     "sourceRevision": 42197,
     "title": "Hechicero",
     "description": "Puedes pasar de Mago a Hechicero. Entre sus habilidades están Pico de Tierra y Tormenta de Meteoros.",
-    "htmlFile": "es/1768-360fa3955b755e68cb6a.html"
+    "htmlFile": "es/1768-92000575b808225eb879.html"
   },
   {
     "localModifiedAt": "2026-12-03T16:09:56.000Z",
@@ -16021,13 +15995,13 @@
     "htmlFile": "en/1769-bdf377c67a21ae694f72.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:09:56.000Z",
+    "localModifiedAt": "2026-12-10T17:48:44.880Z",
     "id": 1769,
     "locale": "es",
     "sourceRevision": 34208,
     "title": "Gran Hechicero",
     "description": "Puedes pasar de Mago T. a Gran Hechicero. Entre sus habilidades están Pico de Tierra y Tormenta de Meteoros.",
-    "htmlFile": "es/1769-ae64bb844c2b8b3ebdfb.html"
+    "htmlFile": "es/1769-e9a7aa33535dc2fd0fdf.html"
   },
   {
     "localModifiedAt": "2026-12-03T16:21:16.000Z",
@@ -16039,13 +16013,13 @@
     "htmlFile": "en/1770-150cfbe4efa524a7d298.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:21:16.000Z",
+    "localModifiedAt": "2026-12-10T17:48:44.880Z",
     "id": 1770,
     "locale": "es",
     "sourceRevision": 52073,
     "title": "Brujo",
     "description": "Puedes pasar de Gran Hechicero a Brujo. Entre sus habilidades están Hechizo Reconocido y Niebla Congelante.",
-    "htmlFile": "es/1770-35af78020cca29469030.html"
+    "htmlFile": "es/1770-51c16542cb053a2677e6.html"
   },
   {
     "localModifiedAt": "2026-12-03T16:09:56.000Z",
@@ -16057,13 +16031,13 @@
     "htmlFile": "en/1771-78dd6e43f28b9ed1490d.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:09:56.000Z",
+    "localModifiedAt": "2026-12-10T17:48:44.880Z",
     "id": 1771,
     "locale": "es",
     "sourceRevision": 42211,
     "title": "Sabio",
     "description": "Puedes pasar de Mago a Sabio. Entre sus habilidades están Auto Hechizo y Lanzamiento Libre.",
-    "htmlFile": "es/1771-c196c81e7d624bc13ad7.html"
+    "htmlFile": "es/1771-38b3f2f6af63b931b309.html"
   },
   {
     "localModifiedAt": "2026-12-03T16:09:56.000Z",
@@ -16075,13 +16049,13 @@
     "htmlFile": "en/1772-b808432ea69ca79d0bee.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:09:56.000Z",
+    "localModifiedAt": "2026-12-10T17:48:44.880Z",
     "id": 1772,
     "locale": "es",
     "sourceRevision": 42097,
     "title": "Erudito",
     "description": "Puedes pasar de Mago T. a Erudito. Entre sus habilidades están Auto Hechizo y Lanzamiento Libre.",
-    "htmlFile": "es/1772-a5d1a264bd9f19f543d7.html"
+    "htmlFile": "es/1772-e51033162879426e30af.html"
   },
   {
     "localModifiedAt": "2026-12-03T16:21:16.000Z",
@@ -16093,49 +16067,49 @@
     "htmlFile": "en/1773-d90c60fad15c5596497c.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:21:16.000Z",
+    "localModifiedAt": "2026-12-10T17:48:44.880Z",
     "id": 1773,
     "locale": "es",
     "sourceRevision": 49713,
     "title": "Conjurador",
     "description": "Puedes pasar de Erudito a Conjurador. Entre sus habilidades están Onda Psíquica y Invocar a Agni.",
-    "htmlFile": "es/1773-df0e552a4f3e8264641e.html"
+    "htmlFile": "es/1773-4c0aba513d59d5a4e9f0.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:49:29.000Z",
+    "localModifiedAt": "2026-12-10T17:31:29.502Z",
     "id": 1774,
     "locale": "en",
     "sourceRevision": 42144,
     "title": "Merchant",
     "description": "Merchants specialize in trade and have few combat skills.",
-    "htmlFile": "en/1774-40810bf9e26951fdf469.html"
+    "htmlFile": "en/1774-4f8a22dea08a9391891a.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:49:29.000Z",
+    "localModifiedAt": "2026-12-10T17:31:29.502Z",
     "id": 1774,
     "locale": "es",
     "sourceRevision": 42144,
     "title": "Comerciante",
     "description": "Los Comerciantes se especializan en el comercio y tienen pocas habilidades de combate.",
-    "htmlFile": "es/1774-40b01f5ced77d6d5d16c.html"
+    "htmlFile": "es/1774-9e81a5a3a801b9be7e3c.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:49:29.000Z",
+    "localModifiedAt": "2026-12-10T17:31:29.502Z",
     "id": 1775,
     "locale": "en",
     "sourceRevision": 42131,
     "title": "Acolyte",
     "description": "Acolytes can heal wounds.",
-    "htmlFile": "en/1775-e564d1c36285c9a1e9e8.html"
+    "htmlFile": "en/1775-6c9cff564cc0a80a2fa2.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:49:29.000Z",
+    "localModifiedAt": "2026-12-10T17:31:29.502Z",
     "id": 1775,
     "locale": "es",
     "sourceRevision": 42131,
     "title": "Acólito",
     "description": "Los Acólitos pueden curar heridas.",
-    "htmlFile": "es/1775-5f56b3e532b4dcaae58c.html"
+    "htmlFile": "es/1775-07087d8864c34d52d831.html"
   },
   {
     "localModifiedAt": "2026-12-03T16:09:56.000Z",
@@ -16147,13 +16121,13 @@
     "htmlFile": "en/1776-047d0a143b1f0adb7e30.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:09:56.000Z",
+    "localModifiedAt": "2026-12-10T17:48:44.880Z",
     "id": 1776,
     "locale": "es",
     "sourceRevision": 42245,
     "title": "Herrero",
     "description": "Los Herreros pueden especializarse en forjar armas o combatir con sus habilidades y su carreta.",
-    "htmlFile": "es/1776-d2929951c9f27cf02a00.html"
+    "htmlFile": "es/1776-65f5df8908734af7092e.html"
   },
   {
     "localModifiedAt": "2026-12-03T16:09:56.000Z",
@@ -16165,31 +16139,31 @@
     "htmlFile": "en/1777-2ee1211922a37fc169d6.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:09:56.000Z",
+    "localModifiedAt": "2026-12-10T17:48:44.880Z",
     "id": 1777,
     "locale": "es",
     "sourceRevision": 42254,
     "title": "Sacerdote",
     "description": "Los Sacerdotes reciben poder divino de su fe en Odín.",
-    "htmlFile": "es/1777-63ce61b3dc5b63a3c464.html"
+    "htmlFile": "es/1777-a6dd7c9f38d5dd486876.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:49:29.000Z",
+    "localModifiedAt": "2026-12-10T17:31:29.502Z",
     "id": 1778,
     "locale": "en",
     "sourceRevision": 42249,
     "title": "Alchemist",
     "description": "Alchemists specialize in brewing potions and creating life.",
-    "htmlFile": "en/1778-038180eba3a9c6df9e53.html"
+    "htmlFile": "en/1778-0a40639397bae88f6c12.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:49:29.000Z",
+    "localModifiedAt": "2026-12-10T17:48:44.880Z",
     "id": 1778,
     "locale": "es",
     "sourceRevision": 42249,
     "title": "Alquimista",
     "description": "Los Alquimistas se especializan en preparar pociones y crear vida.",
-    "htmlFile": "es/1778-a34658e7f1565a80e566.html"
+    "htmlFile": "es/1778-467cf5b3d2b3e40ae252.html"
   },
   {
     "localModifiedAt": "2026-12-03T16:09:56.000Z",
@@ -16201,13 +16175,13 @@
     "htmlFile": "en/1779-afc790b170ba91e9f237.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:09:56.000Z",
+    "localModifiedAt": "2026-12-10T17:48:44.880Z",
     "id": 1779,
     "locale": "es",
     "sourceRevision": 42268,
     "title": "Monje",
     "description": "Puedes pasar de Acólito a Monje. Entre sus habilidades están Puños de Hierro y Impacto Oculto.",
-    "htmlFile": "es/1779-e562adae56601c9b71e6.html"
+    "htmlFile": "es/1779-c6712ba3452f7ac28ed3.html"
   },
   {
     "localModifiedAt": "2026-12-03T16:21:16.000Z",
@@ -16219,13 +16193,13 @@
     "htmlFile": "en/1780-a07f964b86fc048a1364.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:21:16.000Z",
+    "localModifiedAt": "2026-12-10T17:48:44.880Z",
     "id": 1780,
     "locale": "es",
     "sourceRevision": 34217,
     "title": "Maestro Herrero",
     "description": "Los Maestros Herreros amplían las técnicas de forja del Herrero y aprenden a refinar armas.",
-    "htmlFile": "es/1780-3d8b4449ed9eae0a3ce0.html"
+    "htmlFile": "es/1780-56239f7239222c207646.html"
   },
   {
     "localModifiedAt": "2026-12-03T16:21:16.000Z",
@@ -16237,31 +16211,31 @@
     "htmlFile": "en/1781-8bf878cb8d523af09ee9.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:21:16.000Z",
+    "localModifiedAt": "2026-12-10T17:48:44.880Z",
     "id": 1781,
     "locale": "es",
     "sourceRevision": 34204,
     "title": "Sumo Sacerdote",
     "description": "Puedes pasar de Acólito T. a Sumo Sacerdote. Entre sus habilidades están Aumentar Recuperación de SP y Magnus Exorcismus.",
-    "htmlFile": "es/1781-37052b097f04bd8464a3.html"
+    "htmlFile": "es/1781-db7c910934987d4f466a.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:21:16.000Z",
+    "localModifiedAt": "2026-12-10T17:31:29.502Z",
     "id": 1782,
     "locale": "en",
     "sourceRevision": 38771,
     "title": "Biochemist",
     "description": "The Biochemist job follows High Merchant. Its skill tree includes Prepare Potion and Potion Research.",
-    "htmlFile": "en/1782-0096ee2e117d03082107.html"
+    "htmlFile": "en/1782-05a3a569213a6e0227fc.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:21:16.000Z",
+    "localModifiedAt": "2026-12-10T17:48:44.880Z",
     "id": 1782,
     "locale": "es",
     "sourceRevision": 38771,
     "title": "Bioquímico",
     "description": "Puedes pasar de Comerciante T. a Bioquímico. Entre sus habilidades están Preparación de Pociones y Aprendizaje de Pociones.",
-    "htmlFile": "es/1782-38509c931e7a351c2da2.html"
+    "htmlFile": "es/1782-93a4005dcd74ce12af54.html"
   },
   {
     "localModifiedAt": "2026-12-03T16:21:16.000Z",
@@ -16273,13 +16247,13 @@
     "htmlFile": "en/1783-201c6a4fcb47b93127e8.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:21:16.000Z",
+    "localModifiedAt": "2026-12-10T17:48:44.880Z",
     "id": 1783,
     "locale": "es",
     "sourceRevision": 42117,
     "title": "Campeón",
     "description": "Puedes pasar de Acólito T. a Campeón. Entre sus habilidades están Puños de Hierro y Maestría en Esquivar.",
-    "htmlFile": "es/1783-709e5508b9409186c071.html"
+    "htmlFile": "es/1783-0bc7cc3a9b497a08efc8.html"
   },
   {
     "localModifiedAt": "2026-12-03T16:21:16.000Z",
@@ -16291,13 +16265,13 @@
     "htmlFile": "en/1784-781adcc74065903f9b28.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:21:16.000Z",
+    "localModifiedAt": "2026-12-10T17:48:44.880Z",
     "id": 1784,
     "locale": "es",
     "sourceRevision": 44364,
     "title": "Mecánico",
     "description": "Puedes pasar de Maestro Herrero a Mecánico. Entre sus habilidades están Tornado de Hacha y Cañón de Brazo.",
-    "htmlFile": "es/1784-d88d575329134bbceadc.html"
+    "htmlFile": "es/1784-4bd57e1bb1e34c209c47.html"
   },
   {
     "localModifiedAt": "2026-12-03T16:21:16.000Z",
@@ -16309,13 +16283,13 @@
     "htmlFile": "en/1785-eae8f633c246f96c1d99.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:21:16.000Z",
+    "localModifiedAt": "2026-12-10T17:48:44.880Z",
     "id": 1785,
     "locale": "es",
     "sourceRevision": 44366,
     "title": "Arzobispo",
     "description": "Puedes pasar de Sumo Sacerdote a Arzobispo. Entre sus habilidades están Curación Masiva y Adoramus.",
-    "htmlFile": "es/1785-c783300222d3425b6293.html"
+    "htmlFile": "es/1785-36ba4cbb2437a9f6b345.html"
   },
   {
     "localModifiedAt": "2026-12-03T16:21:16.000Z",
@@ -16327,13 +16301,13 @@
     "htmlFile": "en/1786-89e0adfd49e50d2290a6.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:21:16.000Z",
+    "localModifiedAt": "2026-12-10T17:48:44.880Z",
     "id": 1786,
     "locale": "es",
     "sourceRevision": 51162,
     "title": "Genetista",
     "description": "Puedes pasar de Bioquímico a Genetista. Entre sus habilidades están Propulsión de Carreta y Farmacia Especial.",
-    "htmlFile": "es/1786-37536818d8c883412b32.html"
+    "htmlFile": "es/1786-c82309caa8d91d0c4772.html"
   },
   {
     "localModifiedAt": "2026-12-03T16:21:16.000Z",
@@ -16345,13 +16319,13 @@
     "htmlFile": "en/1788-9310209432484b895e0e.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:21:16.000Z",
+    "localModifiedAt": "2026-12-10T17:48:44.880Z",
     "id": 1788,
     "locale": "es",
     "sourceRevision": 44367,
     "title": "Sura",
     "description": "Puedes pasar de Campeón a Sura. Entre sus habilidades están Combo de Destello y Nudillos de Acero.",
-    "htmlFile": "es/1788-857180883f8457f9f0f0.html"
+    "htmlFile": "es/1788-557de0d0ff7cca31a820.html"
   },
   {
     "localModifiedAt": "2026-12-03T15:49:29.000Z",
@@ -16363,13 +16337,13 @@
     "htmlFile": "en/1789-ec74872f445358e996c0.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:49:29.000Z",
+    "localModifiedAt": "2026-12-10T17:48:44.880Z",
     "id": 1789,
     "locale": "es",
     "sourceRevision": 36125,
     "title": "Taekwon",
     "description": "Puedes pasar de Principiante a Taekwon. Entre sus habilidades están Postura Torbellino y Patada Torbellino.",
-    "htmlFile": "es/1789-b8f5f97803406fffd74c.html"
+    "htmlFile": "es/1789-40a4bd876655eb83921d.html"
   },
   {
     "localModifiedAt": "2026-12-03T16:21:16.000Z",
@@ -16399,13 +16373,13 @@
     "htmlFile": "en/1791-c537e3dd4e4ffc6076bb.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:49:29.000Z",
+    "localModifiedAt": "2026-12-10T17:48:44.880Z",
     "id": 1791,
     "locale": "es",
     "sourceRevision": 42021,
     "title": "Ninja",
     "description": "Puedes pasar de Principiante a Ninja. Entre sus habilidades están Pétalos de Fuego y Arrojar Kunai.",
-    "htmlFile": "es/1791-7bd85e2320d4243f6b87.html"
+    "htmlFile": "es/1791-734cdd9e0fe9ccecdcb8.html"
   },
   {
     "localModifiedAt": "2026-12-03T16:21:16.000Z",
@@ -16417,13 +16391,13 @@
     "htmlFile": "en/1792-170371b30e25e5342ba4.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:21:16.000Z",
+    "localModifiedAt": "2026-12-10T17:48:44.880Z",
     "id": 1792,
     "locale": "es",
     "sourceRevision": 42047,
     "title": "Maestro de Taekwon",
     "description": "Los Maestros de Taekwon aprovechan el poder del sol, la luna y las estrellas para reforzar sus técnicas de combate.",
-    "htmlFile": "es/1792-c28aac4aeda200454c4e.html"
+    "htmlFile": "es/1792-c40b08d46b16604004dc.html"
   },
   {
     "localModifiedAt": "2026-12-03T16:21:16.000Z",
@@ -16435,13 +16409,13 @@
     "htmlFile": "en/1793-08aa6607da49c6361109.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:21:16.000Z",
+    "localModifiedAt": "2026-12-10T17:48:44.880Z",
     "id": 1793,
     "locale": "es",
     "sourceRevision": 42048,
     "title": "Vinculador de Almas",
     "description": "Puedes pasar de Taekwon a Vinculador de Almas. Entre sus habilidades están Espíritu de Alquimista y Esma.",
-    "htmlFile": "es/1793-eb99a8743ecfc7e5b1b8.html"
+    "htmlFile": "es/1793-5554d064f7ea2392a801.html"
   },
   {
     "localModifiedAt": "2026-12-03T15:49:29.000Z",
@@ -16471,13 +16445,13 @@
     "htmlFile": "en/1795-73154da1bacc6e0b8a32.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:21:16.000Z",
+    "localModifiedAt": "2026-12-10T17:48:44.880Z",
     "id": 1795,
     "locale": "es",
     "sourceRevision": 44378,
     "title": "Superprincipiante",
     "description": "Puedes pasar de Principiante a Superprincipiante. Entre sus habilidades están Golpe Fulminante y Doble Ataque.",
-    "htmlFile": "es/1795-66cc03617efc82e87c12.html"
+    "htmlFile": "es/1795-46977d14ad7712916b82.html"
   },
   {
     "localModifiedAt": "2026-12-03T16:21:16.000Z",
@@ -16489,13 +16463,13 @@
     "htmlFile": "en/1796-77c2f3de49377d7f41cd.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:21:16.000Z",
+    "localModifiedAt": "2026-12-10T17:48:44.880Z",
     "id": 1796,
     "locale": "es",
     "sourceRevision": 44375,
     "title": "Kagerou",
     "description": "Puedes pasar de Ninja a Kagerou. Entre sus habilidades están Explosión de Kunai y Guerrero de las Sombras.",
-    "htmlFile": "es/1796-670db7ffd3c2a3f8fa31.html"
+    "htmlFile": "es/1796-47d33272f846485cad72.html"
   },
   {
     "localModifiedAt": "2026-12-03T16:21:16.000Z",
@@ -16507,13 +16481,13 @@
     "htmlFile": "en/1797-fea39bb14cbc31581409.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:21:16.000Z",
+    "localModifiedAt": "2026-12-10T17:48:44.880Z",
     "id": 1797,
     "locale": "es",
     "sourceRevision": 44376,
     "title": "Oboro",
     "description": "Puedes pasar de Ninja a Oboro. Entre sus habilidades están Explosión de Kunai y Luz de Luna Siniestra.",
-    "htmlFile": "es/1797-0ba38d6d7fb7d1500031.html"
+    "htmlFile": "es/1797-1190de3cc2dbb6d5a17e.html"
   },
   {
     "localModifiedAt": "2026-12-03T16:21:16.000Z",
@@ -16626,64 +16600,58 @@
     "htmlFile": "es/2002-eddcd286e62f780f26c4.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T17:23:18.723Z",
     "id": 2003,
     "locale": "en",
     "sourceRevision": 27799,
     "title": "Seal of Megingjard",
     "description": "Seek out the members of a disbanded platoon to learn the story behind the seal of Megingjard.",
-    "automatic": true,
-    "htmlFile": "en/2003-54f75e916796bd3e9d86.html"
+    "htmlFile": "en/2003-3025bd4bb980e01835f3.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T17:23:18.723Z",
     "id": 2003,
     "locale": "es",
     "sourceRevision": 27799,
     "title": "Sello de Megingjard",
     "description": "Busca a los miembros de un antiguo pelotón para conocer la historia del sello de Megingjard.",
-    "automatic": true,
-    "htmlFile": "es/2003-3d909093706ecf70504d.html"
+    "htmlFile": "es/2003-bdf0af963c0d9631fdfe.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:52:42.000Z",
+    "localModifiedAt": "2026-12-10T17:44:44.665Z",
     "id": 2124,
     "locale": "en",
     "sourceRevision": 41309,
     "title": "Crystal Synthesis",
     "description": "Speak to Reno at Eden Group headquarters to learn how to improve equipment with crystals.",
-    "automatic": true,
-    "htmlFile": "en/2124-40f015f80a6a29db8e6f.html"
+    "htmlFile": "en/2124-e939c9fb588ba4ef2e44.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:52:42.000Z",
+    "localModifiedAt": "2026-12-10T17:44:44.665Z",
     "id": 2124,
     "locale": "es",
     "sourceRevision": 41309,
     "title": "Síntesis de cristales",
     "description": "Habla con Reno en la sede del Grupo del Edén para aprender a mejorar equipo con cristales.",
-    "automatic": true,
-    "htmlFile": "es/2124-de431aaeca0d5415e0e3.html"
+    "htmlFile": "es/2124-6aba5948b20d9c92f809.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:52:42.000Z",
+    "localModifiedAt": "2026-12-10T17:31:29.502Z",
     "id": 2125,
     "locale": "en",
     "sourceRevision": 27759,
     "title": "Divine Seals",
     "description": "Learn how the four seal quests allow guilds to forge divine items for the classic War of Emperium.",
-    "automatic": true,
-    "htmlFile": "en/2125-eb506d8c67474f1fc5d2.html"
+    "htmlFile": "en/2125-3ca93dc33d244f05716e.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:52:42.000Z",
+    "localModifiedAt": "2026-12-10T17:31:29.502Z",
     "id": 2125,
     "locale": "es",
     "sourceRevision": 27759,
     "title": "Sellos divinos",
     "description": "Descubre cómo las cuatro misiones de los sellos permiten a los gremios fabricar objetos divinos para la Guerra del Emperium clásica.",
-    "automatic": true,
-    "htmlFile": "es/2125-8f80b4ce71459b2f70a0.html"
+    "htmlFile": "es/2125-940e6b34a542ab6d23bc.html"
   },
   {
     "localModifiedAt": "2026-12-10T14:42:32.926Z",
@@ -17318,24 +17286,22 @@
     "htmlFile": "es/2160-ad660eaf75b288dec3ad.html"
   },
   {
-    "localModifiedAt": "2026-12-03T17:11:20.000Z",
+    "localModifiedAt": "2026-12-10T17:40:56.031Z",
     "id": 2161,
     "locale": "en",
     "sourceRevision": 44639,
     "title": "The Sign",
-    "description": "X The artistic 1 Mr. Smile 100 Fluff 50 Poison Spores 30 Scorpion Tails 20 Rotten Bandages 15 Little Evil Horns 10 Empty Test Tubes 2 Yggdrasil Leaves 10 Green Herbs 10 Royal…",
-    "automatic": true,
-    "htmlFile": "en/2161-6f5d9deb3d99180cffb2.html"
+    "description": "Follow Metz’s quest through the quiz, dance test and seals of Glast Heim to open the portal to Gefenia.",
+    "htmlFile": "en/2161-a1c44b470c2ecd37b469.html"
   },
   {
-    "localModifiedAt": "2026-12-03T17:11:20.000Z",
+    "localModifiedAt": "2026-12-10T17:40:56.031Z",
     "id": 2161,
     "locale": "es",
     "sourceRevision": 44639,
-    "title": "La señal",
-    "description": "X Items Artesanales 1 Máscara de sonrisa 100 Pelusa 50 Esporas venenosas 30 Colas de escorpión 20 Vendajes Podridos 15 Cuernos de Baphomet pequeños 10 Tubos de ensayo vacíos 2…",
-    "automatic": true,
-    "htmlFile": "es/2161-b8b9a7e42e4a241aa84a.html"
+    "title": "La Señal",
+    "description": "Supera el cuestionario, la prueba de baile y los sellos de Glast Heim en la misión de Metz para abrir el portal a Gefenia.",
+    "htmlFile": "es/2161-06df3b8b04d0f6c59910.html"
   },
   {
     "localModifiedAt": "2026-12-03T17:11:20.000Z",
@@ -17554,64 +17520,58 @@
     "htmlFile": "es/2174-eeab011a1995acc24b58.html"
   },
   {
-    "localModifiedAt": "2026-12-03T20:02:56.000Z",
+    "localModifiedAt": "2026-12-10T17:27:22.116Z",
     "id": 2175,
     "locale": "en",
     "sourceRevision": 44235,
     "title": "Thanatos Tower",
-    "description": "And when the world saw itself at the edge of destruction in front of the power of the Devil King, the legendary Knight Thanatos rose up against all the army invoked through the…",
-    "automatic": true,
-    "htmlFile": "en/2175-d5a9ff0448bf1f7b86f4.html"
+    "description": "How to enter Thanatos Tower, use the elevator and enchant Sinful and Brilliant Light accessories.",
+    "htmlFile": "en/2175-5f30817269f6f75a011a.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:55:48.904Z",
+    "localModifiedAt": "2026-12-10T17:27:22.116Z",
     "id": 2175,
     "locale": "es",
     "sourceRevision": 44235,
     "title": "Torre de Thanatos",
-    "description": "Y cuando el mundo se vio a la margen de la destrucción ante el poder del Rey Demón, el legendario Caballero Thanatos se levantó contra todo el ejército invocado a través de la…",
-    "automatic": true,
-    "htmlFile": "es/2175-5c57d6b11f573ec059a4.html"
+    "description": "Cómo entrar en la Torre de Thanatos, usar el ascensor y encantar accesorios profanos y radiantes.",
+    "htmlFile": "es/2175-623711b0df50f427c610.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T17:40:56.031Z",
     "id": 2176,
     "locale": "en",
     "sourceRevision": 43755,
     "title": "Abyss Lake",
-    "description": "Nearby Hugel It may seem strange, but this is the only lake in the whole Republic of Schwartzwald.",
-    "automatic": true,
-    "htmlFile": "en/2176-eb3aab10901e5b18a4bc.html"
+    "description": "Open the portal to Abyss Lake’s underground cave near Hugel and craft dragon equipment with Rubya and Cerulyan.",
+    "htmlFile": "en/2176-876b6c1ccb441d39ccc0.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T17:40:56.031Z",
     "id": 2176,
     "locale": "es",
     "sourceRevision": 43755,
     "title": "Lago del abismo",
-    "description": "Cerca de Hugel Puede parecer extraño, pero este es el único lago en toda la República de Schwartzwald.",
-    "automatic": true,
-    "htmlFile": "es/2176-b0cd4880bf0a1450b71b.html"
+    "description": "Abre el portal a la cueva subterránea del Lago del abismo cerca de Hugel y fabrica equipo de dragón con Cabeza Roja y Cabeza Azul.",
+    "htmlFile": "es/2176-013c06ae3aafa25d51c2.html"
   },
   {
-    "localModifiedAt": "2026-12-03T17:11:20.000Z",
+    "localModifiedAt": "2026-12-10T17:48:44.880Z",
     "id": 2177,
     "locale": "en",
     "sourceRevision": 44259,
     "title": "Kiel Hyre Academy",
-    "description": "5 Cacao 7 Milk 4 Solid Iron Pieces 10 Raw Fish",
-    "automatic": true,
-    "htmlFile": "en/2177-838a6de056e113ae30e1.html"
+    "description": "Investigate Kiel Hyre Academy, recover the keycards and unlock both floors of the Robot Factory.",
+    "htmlFile": "en/2177-65a02ce398be625effe8.html"
   },
   {
-    "localModifiedAt": "2026-12-03T17:11:20.000Z",
+    "localModifiedAt": "2026-12-10T17:48:44.880Z",
     "id": 2177,
     "locale": "es",
     "sourceRevision": 44259,
     "title": "Academia Kiel Hyre",
-    "description": "5 Cacao 7 Leche 4 Piezas de hierro macizo 10 Pescado crudo",
-    "automatic": true,
-    "htmlFile": "es/2177-989762cc85b9d8362df9.html"
+    "description": "Investiga la Academia Kiel Hyre, recupera las tarjetas de acceso y desbloquea los dos pisos de la Fábrica de Robots.",
+    "htmlFile": "es/2177-bd6164b09c9f5d06100c.html"
   },
   {
     "localModifiedAt": "2026-12-03T15:25:33.000Z",
@@ -18768,24 +18728,22 @@
     "htmlFile": "es/2248-32f83d139a44ef5d2cd2.html"
   },
   {
-    "localModifiedAt": "2026-12-03T17:11:20.000Z",
+    "localModifiedAt": "2026-12-10T17:31:29.502Z",
     "id": 2249,
     "locale": "en",
     "sourceRevision": 47347,
     "title": "Department of Explorers",
-    "description": "The trade in El Dicastes The certificate is obtained by the completion of the assignments given by NPCs.",
-    "automatic": true,
-    "htmlFile": "en/2249-ec4d3de25926d5e1dc78.html"
+    "description": "Earn Sapha Certifications in El Dicastes. Check each request, its turn-in location and the base EXP reward.",
+    "htmlFile": "en/2249-4d48679387241a5cbf6c.html"
   },
   {
-    "localModifiedAt": "2026-12-03T17:11:20.000Z",
+    "localModifiedAt": "2026-12-10T17:31:29.502Z",
     "id": 2249,
     "locale": "es",
     "sourceRevision": 47347,
     "title": "Departamento de Exploradores",
-    "description": "El comercio en El Dicastes se realiza a través de los certificados adquiridos al completar las misiones NPCs.",
-    "automatic": true,
-    "htmlFile": "es/2249-cdcb24e2a19c9a38a6cf.html"
+    "description": "Consigue certificaciones Sapha en El Dicastes. Consulta los encargos, los puntos de entrega y la EXP base de cada misión.",
+    "htmlFile": "es/2249-58551b80f96e95b4ef59.html"
   },
   {
     "localModifiedAt": "2026-12-03T16:34:28.000Z",
@@ -18860,24 +18818,22 @@
     "htmlFile": "es/2253-7ccf2185aa0a02433c18.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:52:42.000Z",
+    "localModifiedAt": "2026-12-10T17:23:18.723Z",
     "id": 2254,
     "locale": "en",
     "sourceRevision": 47344,
     "title": "Adventures in Mora",
-    "description": "Accept requests from the villagers of Mora, starting with Chow Chow.",
-    "automatic": true,
-    "htmlFile": "en/2254-e35b0d4811085ed51238.html"
+    "description": "Take requests from Mora villagers, starting with Bow-wow at Mora (119, 103).",
+    "htmlFile": "en/2254-597906edec06b1b1a518.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:52:42.000Z",
+    "localModifiedAt": "2026-12-10T17:23:18.723Z",
     "id": 2254,
     "locale": "es",
     "sourceRevision": 47344,
     "title": "Aventuras en Mora",
-    "description": "Acepta encargos de los habitantes de Mora. Empieza por hablar con Chow Chow.",
-    "automatic": true,
-    "htmlFile": "es/2254-2308316bba14cc7156a6.html"
+    "description": "Acepta encargos de los habitantes de Mora. Empieza en Mora (119, 103) con Bow-wow, que figura como Distribuidor General Good en español.",
+    "htmlFile": "es/2254-94b4e125e03dda8ffbee.html"
   },
   {
     "localModifiedAt": "2026-12-10T14:46:41.493Z",
@@ -18898,24 +18854,22 @@
     "htmlFile": "es/2255-b52c764575b7a70c769c.html"
   },
   {
-    "localModifiedAt": "2026-12-03T17:11:20.000Z",
+    "localModifiedAt": "2026-12-10T17:38:15.236Z",
     "id": 2256,
     "locale": "en",
     "sourceRevision": 35765,
     "title": "Hazy Forest",
     "description": "Cross the maze in Bifröst, where adventurers lose their way in the mist. The instance requires base level 99.",
-    "automatic": true,
-    "htmlFile": "en/2256-c812f44f008af4bed73f.html"
+    "htmlFile": "en/2256-8dfad98a56af6644a94b.html"
   },
   {
-    "localModifiedAt": "2026-12-03T17:11:20.000Z",
+    "localModifiedAt": "2026-12-10T17:38:15.236Z",
     "id": 2256,
     "locale": "es",
     "sourceRevision": 35765,
     "title": "El laberinto de la niebla",
     "description": "Cruza el laberinto de Bifröst, donde los aventureros se pierden entre la niebla. La instancia requiere nivel base 99.",
-    "automatic": true,
-    "htmlFile": "es/2256-7b82d6bdee42ac10e5bf.html"
+    "htmlFile": "es/2256-e75b4a7688d488fe7da5.html"
   },
   {
     "localModifiedAt": "2026-12-10T14:42:32.926Z",
@@ -19476,24 +19430,22 @@
     "htmlFile": "es/2303-b9373d025ebc864a175f.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T17:38:15.236Z",
     "id": 2304,
     "locale": "en",
     "sourceRevision": 41081,
     "title": "Guild Dungeon Hunt",
     "description": "Visit an instructor in a War of Emperium territory to choose a guild dungeon hunt.",
-    "automatic": true,
-    "htmlFile": "en/2304-9b16353d2b47f5a69703.html"
+    "htmlFile": "en/2304-e6a686b5bce7d46630f8.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T17:38:15.236Z",
     "id": 2304,
     "locale": "es",
     "sourceRevision": 41081,
     "title": "Cacería en la mazmorra del gremio",
     "description": "Visita al instructor de un feudo de la Guerra del Emperium para elegir una misión de caza en la mazmorra del gremio.",
-    "automatic": true,
-    "htmlFile": "es/2304-0e18d2074fec16e90362.html"
+    "htmlFile": "es/2304-5a5f529f5cbc700d02d9.html"
   },
   {
     "localModifiedAt": "2026-12-03T14:52:42.000Z",
@@ -19532,26 +19484,24 @@
     "htmlFile": "es/2306-4a3090c5f9083508ee4f.html"
   },
   {
-    "localModifiedAt": "2026-12-10T15:26:46.345Z",
+    "localModifiedAt": "2026-12-10T17:27:22.116Z",
     "id": 2307,
     "locale": "en",
     "sourceRevision": 52170,
     "title": "Rebuilding Morroc",
     "description": "This retired quest line let players rebuild Morroc, transport supplies and earn Morocc Merits.",
-    "automatic": true,
     "sourceImportedAt": "2026-12-10T15:14:34.415Z",
-    "htmlFile": "en/2307-9633d6f56f2473d4b6a3.html"
+    "htmlFile": "en/2307-4e3af680ee2f98f24376.html"
   },
   {
-    "localModifiedAt": "2026-12-10T15:26:46.345Z",
+    "localModifiedAt": "2026-12-10T17:27:22.116Z",
     "id": 2307,
     "locale": "es",
     "sourceRevision": 52170,
     "title": "Reconstrucción de Morroc",
     "description": "Estas misiones, ya retiradas del juego, permitían reconstruir Morroc, transportar suministros y obtener Méritos marroquíes.",
-    "automatic": true,
     "sourceImportedAt": "2026-12-10T15:14:34.415Z",
-    "htmlFile": "es/2307-a77b6cba19fd35bc7715.html"
+    "htmlFile": "es/2307-e15dfa7ce7e0064932ff.html"
   },
   {
     "localModifiedAt": "2026-12-10T14:46:41.493Z",
@@ -19662,24 +19612,22 @@
     "htmlFile": "es/2314-c1718468e15cd02ffb6c.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T17:23:18.723Z",
     "id": 2315,
     "locale": "en",
     "sourceRevision": 42673,
     "title": "Temple of Demon God",
-    "description": "When you open the box, you will receive 2 items, 1 of which is from the list. to 1 of the list B.",
-    "automatic": true,
-    "htmlFile": "en/2315-d1da855472fcd9864b36.html"
+    "description": "Defeat the apostles and stop Morroc from recovering HP in the Temple of Demon God.",
+    "htmlFile": "en/2315-66444e03abbee0e6891b.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T17:23:18.723Z",
     "id": 2315,
     "locale": "es",
     "sourceRevision": 42673,
     "title": "Templo del Dios Demonio",
-    "description": "Al abrir la caja, recibirás 2 artículos, siendo 1 de la lista a 1 de la lista B.",
-    "automatic": true,
-    "htmlFile": "es/2315-983fd352ed9e8630591b.html"
+    "description": "Derrota a los apóstoles e impide que Morroc recupere HP en el Templo del Dios Demonio.",
+    "htmlFile": "es/2315-e3c07f6c393efbae5d89.html"
   },
   {
     "localModifiedAt": "2026-12-03T15:49:29.000Z",
@@ -19736,44 +19684,40 @@
     "htmlFile": "es/2320-8276c813548d196231c6.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T17:23:18.723Z",
     "id": 2321,
     "locale": "en",
     "sourceRevision": 47932,
     "title": "Merchant Branch Quest Skills",
-    "description": "These skills will be available after completion. Quests, this means you don’t need to spend skill points with them.",
-    "automatic": true,
-    "htmlFile": "en/2321-9568806290138ba113c6.html"
+    "description": "Learn Merchant branch skills through quests without spending skill points.",
+    "htmlFile": "en/2321-b46fae5e774a25bbac1f.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T17:23:18.723Z",
     "id": 2321,
     "locale": "es",
     "sourceRevision": 47932,
     "title": "Habilidades de misión de la rama de Comerciante",
-    "description": "Estas habilidades estarán disponibles después de completar Misiones, Esto significa que no necesitas gastar puntos de habilidad con ellos.",
-    "automatic": true,
-    "htmlFile": "es/2321-525a4db539edbd731a16.html"
+    "description": "Aprende habilidades de la rama de Comerciante mediante misiones sin gastar puntos de habilidad.",
+    "htmlFile": "es/2321-2c5fd9009c4006020a61.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T17:27:22.116Z",
     "id": 2322,
     "locale": "en",
     "sourceRevision": 46224,
     "title": "Thief Branch Quest Skills",
-    "description": "These skills will be available after completion. Quests, this means you don’t need to spend skill points with them.",
-    "automatic": true,
-    "htmlFile": "en/2322-d556601ac721504f7e3e.html"
+    "description": "Learn quest skills as a Thief, Assassin or Rogue without spending skill points.",
+    "htmlFile": "en/2322-ff04ae0a84e4b48292aa.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T17:27:22.116Z",
     "id": 2322,
     "locale": "es",
     "sourceRevision": 46224,
     "title": "Habilidades de misión de la rama de Ladrón",
-    "description": "Estas habilidades estarán disponibles después de completar Misiones, Esto significa que no necesitas gastar puntos de habilidad con ellos.",
-    "automatic": true,
-    "htmlFile": "es/2322-9132c9e350ed81fcb1f6.html"
+    "description": "Aprende habilidades de misión de Ladrón, Asesino o Pícaro sin gastar puntos de habilidad.",
+    "htmlFile": "es/2322-0f9f216b020f0c7cfcdf.html"
   },
   {
     "localModifiedAt": "2026-12-10T14:52:42.643Z",
@@ -19830,84 +19774,76 @@
     "htmlFile": "es/2325-52592b68090f4b5f7db5.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:25:33.000Z",
+    "localModifiedAt": "2026-12-10T17:27:22.116Z",
     "id": 2326,
     "locale": "en",
     "sourceRevision": 49775,
     "title": "Knight Job Change",
     "description": "Advance from Swordman to Knight. You need job level 40 to take the job change quest.",
-    "automatic": true,
-    "htmlFile": "en/2326-0723b0819a9db16bdac0.html"
+    "htmlFile": "en/2326-e4dd8a472efd165ba274.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:25:33.000Z",
+    "localModifiedAt": "2026-12-10T17:27:22.116Z",
     "id": 2326,
     "locale": "es",
     "sourceRevision": 49775,
     "title": "Cambio de clase a Caballero",
     "description": "Completa el cambio de Espadachín a Caballero. Para aceptar la misión necesitas nivel de clase 40.",
-    "automatic": true,
-    "htmlFile": "es/2326-c18691e0de3bfe3d2018.html"
+    "htmlFile": "es/2326-bac5159bd79b2ec39e89.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:45:59.000Z",
+    "localModifiedAt": "2026-12-10T17:27:22.116Z",
     "id": 2327,
     "locale": "en",
     "sourceRevision": 40763,
     "title": "Crusader Job Change",
     "description": "Advance from Swordman to Crusader. You need job level 40 to take the job change quest.",
-    "automatic": true,
-    "htmlFile": "en/2327-aef57d2c6970edd3bf65.html"
+    "htmlFile": "en/2327-c64f8f52f7eadfe26d2c.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:45:59.000Z",
+    "localModifiedAt": "2026-12-10T17:27:22.116Z",
     "id": 2327,
     "locale": "es",
     "sourceRevision": 40763,
     "title": "Cambio de clase a Cruzado",
     "description": "Completa el cambio de Espadachín a Cruzado. Para aceptar la misión necesitas nivel de clase 40.",
-    "automatic": true,
-    "htmlFile": "es/2327-969eb8903328b6fcdc84.html"
+    "htmlFile": "es/2327-fbd6b054abaceacf192a.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T17:23:18.723Z",
     "id": 2328,
     "locale": "en",
     "sourceRevision": 34372,
     "title": "Wizard Job Change",
     "description": "Advance from Mage to Wizard. You need job level 40 to take the job change quest.",
-    "automatic": true,
-    "htmlFile": "en/2328-8777def63c85d1dd5498.html"
+    "htmlFile": "en/2328-116b3f2441ceed6d000f.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T17:23:18.723Z",
     "id": 2328,
     "locale": "es",
     "sourceRevision": 34372,
     "title": "Cambio de clase a Hechicero",
     "description": "Completa el cambio de Mago a Hechicero. Para aceptar la misión necesitas nivel de clase 40.",
-    "automatic": true,
-    "htmlFile": "es/2328-648dcc98b6e5cf2bc7a7.html"
+    "htmlFile": "es/2328-08fcdff1ec42ffb63cc6.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:45:59.000Z",
+    "localModifiedAt": "2026-12-10T17:48:44.880Z",
     "id": 2329,
     "locale": "en",
     "sourceRevision": 49777,
     "title": "Sage Job Change",
     "description": "Advance from Mage to Sage. You need job level 40 to take the job change quest.",
-    "automatic": true,
-    "htmlFile": "en/2329-005cf7c658a9b14414d3.html"
+    "htmlFile": "en/2329-9d19a2ee815e80339218.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:45:59.000Z",
+    "localModifiedAt": "2026-12-10T17:48:44.880Z",
     "id": 2329,
     "locale": "es",
     "sourceRevision": 49777,
     "title": "Cambio de clase a Sabio",
     "description": "Completa el cambio de Mago a Sabio. Para aceptar la misión necesitas nivel de clase 40.",
-    "automatic": true,
-    "htmlFile": "es/2329-3e9c92fa449057aa3cc5.html"
+    "htmlFile": "es/2329-e8f131a4f4ed2287981a.html"
   },
   {
     "localModifiedAt": "2026-12-03T17:11:20.000Z",
@@ -19946,104 +19882,94 @@
     "htmlFile": "es/2331-7fa7a1f0bb338025bbf0.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:52:42.000Z",
+    "localModifiedAt": "2026-12-10T17:31:29.502Z",
     "id": 2332,
     "locale": "en",
     "sourceRevision": 34344,
     "title": "Dancer Job Change",
     "description": "Take the job change quest for Dancer once you reach job level 40.",
-    "automatic": true,
-    "htmlFile": "en/2332-69efb4390552c4ddd77e.html"
+    "htmlFile": "en/2332-a4a37f5a707a47831105.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:52:42.000Z",
+    "localModifiedAt": "2026-12-10T17:31:29.502Z",
     "id": 2332,
     "locale": "es",
     "sourceRevision": 34344,
     "title": "Cambio de clase a Bailarina",
     "description": "Puedes empezar la misión de cambio a Bailarina al alcanzar nivel de clase 40.",
-    "automatic": true,
-    "htmlFile": "es/2332-40b2b08eca39262b3aa9.html"
+    "htmlFile": "es/2332-6b76305a104741bd8eb5.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:52:42.000Z",
+    "localModifiedAt": "2026-12-10T17:27:22.116Z",
     "id": 2333,
     "locale": "en",
     "sourceRevision": 49105,
     "title": "Blacksmith Job Change",
     "description": "Take the job change quest for Blacksmith once you reach job level 40.",
-    "automatic": true,
-    "htmlFile": "en/2333-2488651d652a1176f99b.html"
+    "htmlFile": "en/2333-3e93ab274ad099d407e2.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:52:42.000Z",
+    "localModifiedAt": "2026-12-10T17:27:22.116Z",
     "id": 2333,
     "locale": "es",
     "sourceRevision": 49105,
     "title": "Cambio de clase a Herrero",
     "description": "Puedes empezar la misión de cambio a Herrero al alcanzar nivel de clase 40.",
-    "automatic": true,
-    "htmlFile": "es/2333-0cec174115defe8cc854.html"
+    "htmlFile": "es/2333-4dcf01f245438dc05ccc.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:52:42.000Z",
+    "localModifiedAt": "2026-12-10T17:44:44.665Z",
     "id": 2334,
     "locale": "en",
     "sourceRevision": 40857,
     "title": "Alchemist Job Change",
     "description": "Advance from Merchant to Alchemist. You need job level 40 to take the job change quest.",
-    "automatic": true,
-    "htmlFile": "en/2334-cbf10b412f858e941583.html"
+    "htmlFile": "en/2334-fac37377fe4b6bd0555c.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:52:42.000Z",
+    "localModifiedAt": "2026-12-10T17:44:44.665Z",
     "id": 2334,
     "locale": "es",
     "sourceRevision": 40857,
     "title": "Cambio de clase a Alquimista",
     "description": "Completa el cambio de Comerciante a Alquimista. Para aceptar la misión necesitas nivel de clase 40.",
-    "automatic": true,
-    "htmlFile": "es/2334-efd8aa8acbb431ae8c68.html"
+    "htmlFile": "es/2334-0ef379253608236e44e6.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:52:42.000Z",
+    "localModifiedAt": "2026-12-10T17:23:18.723Z",
     "id": 2335,
     "locale": "en",
     "sourceRevision": 34377,
     "title": "Assassin Job Change",
     "description": "Advance from Thief to Assassin. You need job level 40 to take the job change quest.",
-    "automatic": true,
-    "htmlFile": "en/2335-11eea31e25e9cef5bf8e.html"
+    "htmlFile": "en/2335-352ea0e375bddf8f6270.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:52:42.000Z",
+    "localModifiedAt": "2026-12-10T17:23:18.723Z",
     "id": 2335,
     "locale": "es",
     "sourceRevision": 34377,
     "title": "Cambio de clase a Asesino",
     "description": "Completa el cambio de Ladrón a Asesino. Para aceptar la misión necesitas nivel de clase 40.",
-    "automatic": true,
-    "htmlFile": "es/2335-1fa1fbd14fa46e54cbf8.html"
+    "htmlFile": "es/2335-67739fa31bea6b868c7f.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:52:42.000Z",
+    "localModifiedAt": "2026-12-10T17:31:29.502Z",
     "id": 2336,
     "locale": "en",
     "sourceRevision": 43969,
     "title": "Rogue Job Change",
     "description": "Advance from Thief to Rogue. You need job level 40 to take the job change quest.",
-    "automatic": true,
-    "htmlFile": "en/2336-b1b2055bfd2534cd76e8.html"
+    "htmlFile": "en/2336-dcdd275f36be1ffd52e3.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:52:42.000Z",
+    "localModifiedAt": "2026-12-10T17:31:29.502Z",
     "id": 2336,
     "locale": "es",
     "sourceRevision": 43969,
     "title": "Cambio de clase a Pícaro",
     "description": "Completa el cambio de Ladrón a Pícaro. Para aceptar la misión necesitas nivel de clase 40.",
-    "automatic": true,
-    "htmlFile": "es/2336-b57b9a06e1e73cfee517.html"
+    "htmlFile": "es/2336-bc6b46330131afed9261.html"
   },
   {
     "localModifiedAt": "2026-12-03T16:34:28.000Z",
@@ -20372,13 +20298,13 @@
     "htmlFile": "es/2354-ab7c6a995baed8f84d1a.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:46:41.493Z",
+    "localModifiedAt": "2026-12-10T17:31:29.502Z",
     "id": 2355,
     "locale": "en",
     "sourceRevision": 41311,
     "title": "Ninja Equipment",
     "description": "Find the craftsmen who forge and enchant weapons and equipment for the Ninja job line.",
-    "htmlFile": "en/2355-66d76916d915b5dab78b.html"
+    "htmlFile": "en/2355-b8d97d4175c6b8c1cad2.html"
   },
   {
     "localModifiedAt": "2026-12-10T14:46:41.493Z",
@@ -20390,24 +20316,22 @@
     "htmlFile": "es/2355-ffe86d70b4d87fdd6a98.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:34:28.000Z",
+    "localModifiedAt": "2026-12-10T17:31:29.502Z",
     "id": 2356,
     "locale": "en",
     "sourceRevision": 36878,
     "title": "Mage Branch Quest Skills",
-    "description": "These skills will be available after completion. Quests, this means you don’t need to spend skill points with them.",
-    "automatic": true,
-    "htmlFile": "en/2356-4065fa354cec296e52bf.html"
+    "description": "Learn quest skills for Mages, Sages and Wizards, then unlock spell books and the Comet and Tetra Vortex quests.",
+    "htmlFile": "en/2356-fcf549802e07f2e406a9.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:34:28.000Z",
+    "localModifiedAt": "2026-12-10T17:31:29.502Z",
     "id": 2356,
     "locale": "es",
     "sourceRevision": 36878,
     "title": "Habilidades de misión de la rama de Mago",
-    "description": "Estas habilidades estarán disponibles después de completar Misiones, Esto significa que no necesitas gastar puntos de habilidad con ellos.",
-    "automatic": true,
-    "htmlFile": "es/2356-941044be71f53c0bff24.html"
+    "description": "Aprende habilidades de misión de Mago, Sabio y Hechicero y desbloquea los libros de hechizos de Cometa y Tetravórtice.",
+    "htmlFile": "es/2356-e350820b53664d662fe5.html"
   },
   {
     "localModifiedAt": "2026-12-03T16:09:56.000Z",
@@ -20464,13 +20388,13 @@
     "htmlFile": "es/2428-a2fcd90b97c8ad861e50.html"
   },
   {
-    "localModifiedAt": "2026-12-03T19:18:12.000Z",
+    "localModifiedAt": "2026-12-10T17:31:29.502Z",
     "id": 2502,
     "locale": "en",
     "sourceRevision": 46677,
     "title": "Harmonic Lick",
     "description": "Play an ensemble that gives you and each nearby party member one random bonus for 60 seconds.",
-    "htmlFile": "en/2502-fbe82ffc5126d064faec.html"
+    "htmlFile": "en/2502-1b391d0c70aa8e9ca80e.html"
   },
   {
     "localModifiedAt": "2026-12-03T19:18:12.000Z",
@@ -21350,64 +21274,58 @@
     "htmlFile": "es/6359-8a67b8500bd80a71093a.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T17:27:22.116Z",
     "id": 6360,
     "locale": "en",
     "sourceRevision": 40637,
     "title": "Faceworm Nest",
-    "description": "Travel back in time to face the monsters in the Faceworm Nest. Finishing quickly improves the rewards.",
-    "automatic": true,
-    "htmlFile": "en/6360-15e80b479662f0309b71.html"
+    "description": "Travel back in time to face the Faceworm Queen. Compare the stages, rewards and enchant rates in each mode.",
+    "htmlFile": "en/6360-d26f849a76ba64cccebe.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T17:27:22.116Z",
     "id": 6360,
     "locale": "es",
     "sourceRevision": 40637,
-    "title": "Nido de Gusanos",
-    "description": "Viaja al pasado para enfrentarte a los monstruos del Nido de Gusanos. Terminar antes mejora las recompensas.",
-    "automatic": true,
-    "htmlFile": "es/6360-98cc50a99f46ffe92816.html"
+    "title": "Nido de Lombrirrostro",
+    "description": "Viaja al pasado para enfrentarte a la Reina Lombrirrostro. Compara las etapas, las recompensas y las probabilidades de encantamiento de cada modo.",
+    "htmlFile": "es/6360-03e02b585f43bcd25776.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:52:42.000Z",
+    "localModifiedAt": "2026-12-10T17:27:22.116Z",
     "id": 6361,
     "locale": "en",
     "sourceRevision": 40634,
     "title": "Devil's Tower",
     "description": "Help a Rune Knight stop the sacrifices intended to summon Satan Morroc.",
-    "automatic": true,
-    "htmlFile": "en/6361-fd5afeb2961b8c392e97.html"
+    "htmlFile": "en/6361-4f62f9282615edb49e88.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:52:42.000Z",
+    "localModifiedAt": "2026-12-10T17:27:22.116Z",
     "id": 6361,
     "locale": "es",
     "sourceRevision": 40634,
     "title": "Torre del Demonio",
     "description": "Ayuda a un Caballero Rúnico a impedir los sacrificios con los que se pretende invocar a Satan Morroc.",
-    "automatic": true,
-    "htmlFile": "es/6361-2edd536b2d6f4cfcb1f4.html"
+    "htmlFile": "es/6361-4ab2cb970c00cd6b5d95.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T17:27:22.116Z",
     "id": 6362,
     "locale": "en",
     "sourceRevision": 47504,
     "title": "Ghost Palace",
     "description": "Return to a lost kingdom and uncover the story of its cursed knight in this solo instance.",
-    "automatic": true,
-    "htmlFile": "en/6362-195b6121cffff9d402bd.html"
+    "htmlFile": "en/6362-f807c409f48e247d68af.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T17:27:22.116Z",
     "id": 6362,
     "locale": "es",
     "sourceRevision": 47504,
     "title": "Palacio de las Penas",
     "description": "Viaja al pasado de un reino desaparecido y descubre la historia de su caballero maldito en esta instancia individual.",
-    "automatic": true,
-    "htmlFile": "es/6362-7ef92d5dfb776811ddfb.html"
+    "htmlFile": "es/6362-ebfae544a96151ad2101.html"
   },
   {
     "localModifiedAt": "2026-12-03T17:33:12.000Z",
@@ -21500,24 +21418,22 @@
     "htmlFile": "es/6503-e222fa2203af5aac3d50.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:55:48.904Z",
+    "localModifiedAt": "2026-12-10T17:27:22.116Z",
     "id": 6504,
     "locale": "en",
     "sourceRevision": 42637,
     "title": "Verus",
-    "description": "For years, the ruins of Juperos represented one of the greatest mysteries of the world. The Republic of Schwartzwald.",
-    "automatic": true,
-    "htmlFile": "en/6504-8cc30c19c1a030fd0951.html"
+    "description": "Find services in Verus and learn how to exchange Charleston Components, add slots and enchant equipment.",
+    "htmlFile": "en/6504-ab44fa0465f53727bbe2.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:55:48.904Z",
+    "localModifiedAt": "2026-12-10T17:27:22.116Z",
     "id": 6504,
     "locale": "es",
     "sourceRevision": 42637,
     "title": "Verus",
-    "description": "Durante años, las ruinas de Juperos representaron uno de los mayores misterios de la República de Schwartzwald.",
-    "automatic": true,
-    "htmlFile": "es/6504-44018a920175f6efc206.html"
+    "description": "Localiza los servicios de Verus y aprende a intercambiar Componentes de Charleston, añadir ranuras y encantar equipo.",
+    "htmlFile": "es/6504-f2134cf791caaf8f618c.html"
   },
   {
     "localModifiedAt": "2026-12-10T14:39:32.373Z",
@@ -21646,24 +21562,22 @@
     "htmlFile": "es/6534-c8e0dfdb57ad2003dce0.html"
   },
   {
-    "localModifiedAt": "2026-12-03T17:11:20.000Z",
+    "localModifiedAt": "2026-12-10T17:40:56.031Z",
     "id": 6636,
     "locale": "en",
     "sourceRevision": 51588,
     "title": "Test page",
     "description": "This bROWiki test page lists pets, taming items, food, accessories and loyalty bonuses.",
-    "automatic": true,
-    "htmlFile": "en/6636-7ab203fbe75726436856.html"
+    "htmlFile": "en/6636-a9caacb2ab95cb8ecf49.html"
   },
   {
-    "localModifiedAt": "2026-12-03T17:11:20.000Z",
+    "localModifiedAt": "2026-12-10T17:40:56.031Z",
     "id": 6636,
     "locale": "es",
     "sourceRevision": 51588,
     "title": "Página de pruebas",
     "description": "Esta página de pruebas de bROWiki enumera mascotas, objetos de domesticación, alimentos, accesorios y bonificaciones de lealtad.",
-    "automatic": true,
-    "htmlFile": "es/6636-4c97f2a4013dfd4efc8f.html"
+    "htmlFile": "es/6636-5af423a8a17040a165a4.html"
   },
   {
     "localModifiedAt": "2026-12-03T17:11:20.000Z",
@@ -22172,13 +22086,13 @@
     "htmlFile": "es/6764-131f70be23ab106fbdf2.html"
   },
   {
-    "localModifiedAt": "2026-12-10T15:33:49.695Z",
+    "localModifiedAt": "2026-12-10T17:31:29.502Z",
     "id": 6772,
     "locale": "en",
     "sourceRevision": 47066,
     "title": "Interface",
     "description": "Learn how to use the interface, move your character, adjust the camera and configure chat tabs.",
-    "htmlFile": "en/6772-fac1cecb166e82084e1f.html"
+    "htmlFile": "en/6772-4ceed1c03e9cbf21740e.html"
   },
   {
     "localModifiedAt": "2026-12-10T15:33:49.695Z",
@@ -22217,13 +22131,13 @@
     "htmlFile": "en/6791-9b85dc7469e311ed7af0.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:52:42.000Z",
+    "localModifiedAt": "2026-12-10T17:23:18.723Z",
     "id": 6791,
     "locale": "es",
     "sourceRevision": 42344,
     "title": "Niebla Venenosa",
     "description": "Extiende una neblina alrededor del usuario. Los objetivos que estén dentro del área pueden sufrir Envenenamiento mortal.",
-    "htmlFile": "es/6791-3dff6ee23247ae5766fc.html"
+    "htmlFile": "es/6791-087b176f415b7d381091.html"
   },
   {
     "localModifiedAt": "2026-12-03T14:08:21.000Z",
@@ -22271,13 +22185,13 @@
     "htmlFile": "en/6804-e3b49e71bf51ea356fac.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:36:51.782Z",
+    "localModifiedAt": "2026-12-10T17:48:44.880Z",
     "id": 6804,
     "locale": "es",
     "sourceRevision": 50014,
     "title": "Rebelde",
     "description": "Puedes pasar de Pistolero a Rebelde. Entre sus habilidades están Moneda de los Ricos y Disparo Neutralizador.",
-    "htmlFile": "es/6804-40b1bca3eca3821b9615.html"
+    "htmlFile": "es/6804-ebbb10692fb867ab43ac.html"
   },
   {
     "localModifiedAt": "2026-12-03T20:25:47.000Z",
@@ -22419,13 +22333,13 @@
     "htmlFile": "en/6838-579ea2dcdb408c7e3e60.html"
   },
   {
-    "localModifiedAt": "2026-12-03T20:10:00.000Z",
+    "localModifiedAt": "2026-12-10T17:48:44.880Z",
     "id": 6838,
     "locale": "es",
     "sourceRevision": 51429,
     "title": "Martillo de los Dioses",
     "description": "Ataque de rifle que consume todas las Monedas activas y hace más daño si el objetivo tiene Marcador Carmesí.",
-    "htmlFile": "es/6838-666796f1568279d6caac.html"
+    "htmlFile": "es/6838-f466e59efebc4d61735d.html"
   },
   {
     "localModifiedAt": "2026-12-03T18:36:51.000Z",
@@ -22738,24 +22652,22 @@
     "htmlFile": "es/6997-6e088034532a3b49477b.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T17:31:29.502Z",
     "id": 7075,
     "locale": "en",
     "sourceRevision": 47345,
     "title": "Adventures in Malaya",
-    "description": "Begin with the NPC “Collection Dealer Woeon” at malaya (295, 171). The quest requires base level 100.",
-    "automatic": true,
-    "htmlFile": "en/7075-61b1277145971df7cbac.html"
+    "description": "Help the residents of Port Malaya with repeatable quests that reward EXP and Lesser Agimats.",
+    "htmlFile": "en/7075-c4591be9f498eae9ea38.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T17:31:29.502Z",
     "id": 7075,
     "locale": "es",
     "sourceRevision": 47345,
     "title": "Aventuras en Malaya",
-    "description": "Empieza con el personaje «Colección Distribuidor Woeon» en malaya (295, 171). Necesitas nivel base 100.",
-    "automatic": true,
-    "htmlFile": "es/7075-b7fd06951daf092e5d42.html"
+    "description": "Ayuda a los habitantes de Puerto Malaya en misiones repetibles para obtener EXP y Agimats menores.",
+    "htmlFile": "es/7075-1d79b406075b12b1e730.html"
   },
   {
     "localModifiedAt": "2026-12-10T15:33:49.695Z",
@@ -22776,44 +22688,42 @@
     "htmlFile": "es/7076-8b066bb826555d20c7d4.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:39:32.373Z",
+    "localModifiedAt": "2026-12-10T17:27:22.116Z",
     "id": 7224,
     "locale": "en",
     "sourceRevision": 45518,
     "title": "Achievements",
     "description": "Different from Quests, the Conquistas system brings tasks so that a player can explore a little more of the Ragnarök Online.",
     "automatic": true,
-    "htmlFile": "en/7224-f0224845657a7c4018b7.html"
+    "htmlFile": "en/7224-31b4036db4b544d76970.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:55:48.904Z",
+    "localModifiedAt": "2026-12-10T17:27:22.116Z",
     "id": 7224,
     "locale": "es",
     "sourceRevision": 45518,
     "title": "Logros",
     "description": "Diferencias de las Misiones, el sistema de Conquistas trae tareas para que un jugador pueda explorar más un poco de Ragnarök Online.",
     "automatic": true,
-    "htmlFile": "es/7224-ecae7700c468a2a8b0bf.html"
+    "htmlFile": "es/7224-46d65d29e59cda4912dc.html"
   },
   {
-    "localModifiedAt": "2026-12-03T18:58:57.000Z",
+    "localModifiedAt": "2026-12-10T17:44:44.665Z",
     "id": 7226,
     "locale": "en",
     "sourceRevision": 47500,
     "title": "Dark Whisper",
     "description": "Speak to Doyeon in Prontera and investigate the flying fortress Bijou used during the invasion.",
-    "automatic": true,
-    "htmlFile": "en/7226-c2d9f1d6ebcb9be8315a.html"
+    "htmlFile": "en/7226-e323b739c243e6adaed1.html"
   },
   {
-    "localModifiedAt": "2026-12-03T17:11:20.000Z",
+    "localModifiedAt": "2026-12-10T17:44:44.665Z",
     "id": 7226,
     "locale": "es",
     "sourceRevision": 47500,
     "title": "Susurro oscuro",
     "description": "Habla con Doyeon en Prontera e investiga la fortaleza voladora que utilizó Bijou durante la invasión.",
-    "automatic": true,
-    "htmlFile": "es/7226-8785454126cf5e707888.html"
+    "htmlFile": "es/7226-121c2b7cfb403e10f5a7.html"
   },
   {
     "localModifiedAt": "2026-12-03T18:58:57.000Z",
@@ -23032,24 +22942,22 @@
     "htmlFile": "es/7304-ab7b4f8b5165a52c490f.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:55:48.904Z",
+    "localModifiedAt": "2026-12-10T17:44:44.665Z",
     "id": 7422,
     "locale": "en",
     "sourceRevision": 45439,
     "title": "Maps",
-    "description": "Midgard, the world of humans, is 1 of the 9 worlds in the mythology.",
-    "automatic": true,
-    "htmlFile": "en/7422-b60f9e1d0bb226d44c4c.html"
+    "description": "Find leveling routes, dungeon entrances and the Training Center in Midgard.",
+    "htmlFile": "en/7422-c64e1f6e908dd2cc4329.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:55:48.904Z",
+    "localModifiedAt": "2026-12-10T17:44:44.665Z",
     "id": 7422,
     "locale": "es",
     "sourceRevision": 45439,
     "title": "Mapas",
-    "description": "Midgard, el mundo de los humanos, es 1 de los 9 mundos de la mitología.",
-    "automatic": true,
-    "htmlFile": "es/7422-73db724ab05873a6c2af.html"
+    "description": "Consulta rutas para subir de nivel, entradas a mazmorras y el centro de entrenamiento de Midgard.",
+    "htmlFile": "es/7422-5e9e7e8274e72993962a.html"
   },
   {
     "localModifiedAt": "2026-12-10T15:33:49.695Z",
@@ -23367,13 +23275,13 @@
     "htmlFile": "en/7536-5bf398221822b41aac48.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:34:28.000Z",
+    "localModifiedAt": "2026-12-10T17:48:44.880Z",
     "id": 7536,
     "locale": "es",
     "sourceRevision": 51444,
     "title": "Lanza de Tallo",
     "description": "Ataca a un enemigo con el 700% del ATQM y un 10% de probabilidad de causar Sangrado. El nivel de habilidad determina el elemento. Desde el nivel base 30 puede activarse dos veces.",
-    "htmlFile": "es/7536-261c28d7ae23bf2009c9.html"
+    "htmlFile": "es/7536-642b07f1285ff779721b.html"
   },
   {
     "localModifiedAt": "2026-12-03T16:34:28.000Z",
@@ -23403,13 +23311,13 @@
     "htmlFile": "en/7538-cf1b891904427a32be1c.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:34:28.000Z",
+    "localModifiedAt": "2026-12-10T17:48:44.880Z",
     "id": 7538,
     "locale": "es",
     "sourceRevision": 51445,
     "title": "Meteoro de Gatera",
     "description": "Haz caer de tres a siete meteoros en una zona de 7×7 celdas. Cada uno golpea un área de 5×5. Si llevas Fruto de Nepeta, consume uno para tener la posibilidad de causar Maldición.",
-    "htmlFile": "es/7538-21cddb62bcdd5db03e74.html"
+    "htmlFile": "es/7538-932750455295e5bf6aaa.html"
   },
   {
     "localModifiedAt": "2026-12-03T16:34:28.000Z",
@@ -23673,33 +23581,31 @@
     "htmlFile": "en/7631-cc0c09db3a3f5adc114e.html"
   },
   {
-    "localModifiedAt": "2026-12-10T15:33:49.695Z",
+    "localModifiedAt": "2026-12-10T17:48:44.880Z",
     "id": 7631,
     "locale": "es",
     "sourceRevision": 48902,
     "title": "Invocador",
     "description": "Los Doram comienzan como Invocadores en Lasagna. Combina el apoyo al grupo con ataques físicos a distancia o magia.",
-    "htmlFile": "es/7631-e806bad13b98a83427ac.html"
+    "htmlFile": "es/7631-9baf2538aa1729a4a0a7.html"
   },
   {
-    "localModifiedAt": "2026-12-03T17:11:20.000Z",
+    "localModifiedAt": "2026-12-10T17:48:44.880Z",
     "id": 7640,
     "locale": "en",
     "sourceRevision": 39852,
     "title": "Buongiorno",
-    "description": "1 White Shirt 1 White Eco Shirt 1 Hardwood Slipper 1 The Farfelle Hat 1 Foxtail Ring 140 Novice Potions 50 The Mosque of Beginner 30 Novice Butterfly Wing 20 Novice Magnifiers…",
-    "automatic": true,
-    "htmlFile": "en/7640-a87004a7da27ab26e436.html"
+    "description": "Learn the basic controls as a Doram, join the Vigilantes in Lasagna and board the ship to Izlude.",
+    "htmlFile": "en/7640-bf799564d94551c6c498.html"
   },
   {
-    "localModifiedAt": "2026-12-03T17:11:20.000Z",
+    "localModifiedAt": "2026-12-10T17:48:44.880Z",
     "id": 7640,
     "locale": "es",
     "sourceRevision": 39852,
     "title": "Buongiorno",
-    "description": "1 Camiseta Branca 1 Camiseta Ecológica 1 Sandalias Ecológicas 1 Capillo de Farfelle 1 Anillo Cola de Gato 140 Pociones para Principiantes 50 Asas de Moscú de Inicio 30 Ala de…",
-    "automatic": true,
-    "htmlFile": "es/7640-65e4b0bf7752ca132f0e.html"
+    "description": "Aprende los controles básicos con tu Doram, únete a los justicieros de Lasagna y embarca rumbo a Izlude.",
+    "htmlFile": "es/7640-6e54901fe4d7f43b66fd.html"
   },
   {
     "localModifiedAt": "2026-12-10T14:52:42.643Z",
@@ -24082,22 +23988,22 @@
     "htmlFile": "es/7864-80894fb413ac4dd3e4da.html"
   },
   {
-    "localModifiedAt": "2026-12-03T19:18:12.000Z",
+    "localModifiedAt": "2026-12-10T17:31:29.502Z",
     "id": 7890,
     "locale": "en",
     "sourceRevision": 40625,
     "title": "Poring Village",
     "description": "Visit the island where the Porings live. This instance is open to characters from base level 30 to 60.",
-    "htmlFile": "en/7890-f8935b740c42adb7cdf6.html"
+    "htmlFile": "en/7890-abdd07e335bff686c3be.html"
   },
   {
-    "localModifiedAt": "2026-12-03T19:18:12.000Z",
+    "localModifiedAt": "2026-12-10T17:31:29.502Z",
     "id": 7890,
     "locale": "es",
     "sourceRevision": 40625,
     "title": "Aldea de los Porings",
     "description": "Visita la isla donde viven los Porings. Pueden entrar personajes de nivel base 30 a 60.",
-    "htmlFile": "es/7890-e9ea97a5cfe65fc43cec.html"
+    "htmlFile": "es/7890-b729287a6926c27557bc.html"
   },
   {
     "localModifiedAt": "2026-12-10T14:55:48.904Z",
@@ -24154,44 +24060,42 @@
     "htmlFile": "es/7895-806e1f8553460397bc0b.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T17:38:15.236Z",
     "id": 8076,
     "locale": "en",
     "sourceRevision": 50914,
     "title": "Halloween",
     "description": "Guide to the Halloween event that begins with Hurirong in Prontera, Payon or Morroc.",
-    "automatic": true,
-    "htmlFile": "en/8076-9bc71a96403123eb8569.html"
+    "htmlFile": "en/8076-c91d8e3c43921abfe33b.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T17:38:15.236Z",
     "id": 8076,
     "locale": "es",
     "sourceRevision": 50914,
     "title": "Halloween",
     "description": "Guía del evento de Halloween que comienza con Hurirong en Prontera, Payon o Morroc.",
-    "automatic": true,
-    "htmlFile": "es/8076-372c7fa01c195c2b0331.html"
+    "htmlFile": "es/8076-3f4b3cad7983f5197423.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:52:42.000Z",
+    "localModifiedAt": "2026-12-10T17:31:29.502Z",
     "id": 8107,
     "locale": "en",
     "sourceRevision": 49006,
     "title": "The Tomb of Honor",
     "description": "Under the quiet streets Lighthalzen The Biolaboratory is located, the place where much of Regenschirm research takes place.",
     "automatic": true,
-    "htmlFile": "en/8107-3b557373e97cdfb3493f.html"
+    "htmlFile": "en/8107-3a29b69a1bafa17e6632.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:52:42.000Z",
+    "localModifiedAt": "2026-12-10T17:27:22.116Z",
     "id": 8107,
     "locale": "es",
     "sourceRevision": 49006,
     "title": "Tumba de honor",
     "description": "En las calles tranquilas de Lighthalzen Se encuentra el Biolaboratorio, el lugar donde se realiza la mayor parte de las investigaciones de Regenschirm.",
     "automatic": true,
-    "htmlFile": "es/8107-985a274e2cdb0540ee2c.html"
+    "htmlFile": "es/8107-08f1f21380445ad283cb.html"
   },
   {
     "localModifiedAt": "2026-12-03T14:17:57.000Z",
@@ -24212,24 +24116,22 @@
     "htmlFile": "es/8108-184a8862012f5fb42a8b.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:52:42.000Z",
+    "localModifiedAt": "2026-12-10T17:31:29.502Z",
     "id": 8109,
     "locale": "en",
     "sourceRevision": 51874,
     "title": "Sarah vs Fenrir",
     "description": "Join Fenrir as she faces Sarah in the ruins of an ancient city. Entry requires base level 145.",
-    "automatic": true,
-    "htmlFile": "en/8109-30618caf70f45d7b8fb2.html"
+    "htmlFile": "en/8109-922957936f998b405c59.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:52:42.000Z",
+    "localModifiedAt": "2026-12-10T17:31:29.502Z",
     "id": 8109,
     "locale": "es",
     "sourceRevision": 51874,
     "title": "Sarah vs. Fenrir",
     "description": "Acompaña a Fenrir en su enfrentamiento con Sarah entre las ruinas de una antigua ciudad. Se requiere nivel base 145.",
-    "automatic": true,
-    "htmlFile": "es/8109-3250f2c24e18eb493308.html"
+    "htmlFile": "es/8109-5591750a09e25ab73760.html"
   },
   {
     "localModifiedAt": "2026-12-03T14:52:42.000Z",
@@ -24298,14 +24200,14 @@
     "htmlFile": "en/8168-512f60e54cd605910780.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:52:42.000Z",
+    "localModifiedAt": "2026-12-10T17:48:44.880Z",
     "id": 8168,
     "locale": "es",
     "sourceRevision": 51601,
     "title": "Combinación de objetos",
     "description": "Usa un objeto combinador para abrir la ventana de combinación.",
     "automatic": true,
-    "htmlFile": "es/8168-f1c5bc87e67e37401713.html"
+    "htmlFile": "es/8168-eb2e51d3c01c8ac8452b.html"
   },
   {
     "localModifiedAt": "2026-12-03T14:52:42.000Z",
@@ -24326,13 +24228,13 @@
     "htmlFile": "es/8213-adcb1fca0468ecfd2d50.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T17:31:29.502Z",
     "id": 8214,
     "locale": "en",
     "sourceRevision": 42350,
     "title": "All Stats Down",
-    "description": "Reduces all Attributes of the target. The reduction depends on skill level.",
-    "htmlFile": "en/8214-f3a661a36a9d8ca7a440.html"
+    "description": "Reduces all Stats of the target. The reduction depends on skill level.",
+    "htmlFile": "en/8214-7a1ccc7dfb57aa25b07e.html"
   },
   {
     "localModifiedAt": "2026-12-03T14:08:21.000Z",
@@ -24452,24 +24354,22 @@
     "htmlFile": "es/8231-24d990d24ecc2e8513bf.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T17:23:18.723Z",
     "id": 8278,
     "locale": "en",
     "sourceRevision": 47507,
     "title": "Royal Hunt",
     "description": "Find the royal official in one of the main cities and travel to the hunting grounds outside Prontera.",
-    "automatic": true,
-    "htmlFile": "en/8278-a84740fd217d1bca38be.html"
+    "htmlFile": "en/8278-b789774c4f712f2a144e.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T17:23:18.723Z",
     "id": 8278,
     "locale": "es",
     "sourceRevision": 47507,
-    "title": "Cacería real",
+    "title": "Cacería Real",
     "description": "Busca al oficial real en una de las ciudades principales y viaja al coto de caza de las afueras de Prontera.",
-    "automatic": true,
-    "htmlFile": "es/8278-f7fb773bcff097067561.html"
+    "htmlFile": "es/8278-5b3676a09bcd768aca83.html"
   },
   {
     "localModifiedAt": "2026-12-03T19:18:12.000Z",
@@ -24508,24 +24408,22 @@
     "htmlFile": "es/8372-af17d8f969fcaee9c568.html"
   },
   {
-    "localModifiedAt": "2026-12-03T21:01:33.000Z",
+    "localModifiedAt": "2026-12-10T17:48:44.880Z",
     "id": 8380,
     "locale": "en",
     "sourceRevision": 49084,
     "title": "Terra Gloria",
     "description": "Track down the stolen royal crown. The investigation begins in Prontera Castle and leads into the Republic of Schwartzwald.",
-    "automatic": true,
-    "htmlFile": "en/8380-f2260df344250638cbf6.html"
+    "htmlFile": "en/8380-6dc296f403d6b9fd4b92.html"
   },
   {
-    "localModifiedAt": "2026-12-03T19:18:12.000Z",
+    "localModifiedAt": "2026-12-10T17:48:44.880Z",
     "id": 8380,
     "locale": "es",
     "sourceRevision": 49084,
     "title": "Terra Gloria",
     "description": "Sigue la pista de la corona real robada. La investigación comienza en el castillo de Prontera y continúa en la República de Schwartzwald.",
-    "automatic": true,
-    "htmlFile": "es/8380-81e675d62caae6b00eca.html"
+    "htmlFile": "es/8380-a0f42cd5a66019850882.html"
   },
   {
     "localModifiedAt": "2026-12-03T17:33:12.000Z",
@@ -24665,13 +24563,13 @@
     "htmlFile": "en/8557-09c7494fc4df982cd9af.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:39:32.373Z",
+    "localModifiedAt": "2026-12-10T17:48:44.880Z",
     "id": 8557,
     "locale": "es",
     "sourceRevision": 44374,
     "title": "Segador de Almas",
     "description": "Puedes pasar de Vinculador de Almas a Segador de Almas. Entre sus habilidades están Cosecha de Almas y Maldición de Alma Maligna.",
-    "htmlFile": "es/8557-951c32b4a4c33a18d917.html"
+    "htmlFile": "es/8557-3a6a9825db08f7e0fed2.html"
   },
   {
     "localModifiedAt": "2026-12-03T16:03:13.000Z",
@@ -24728,13 +24626,13 @@
     "htmlFile": "es/8560-8ffa5e167ddbd9c4cca8.html"
   },
   {
-    "localModifiedAt": "2026-12-03T17:11:20.000Z",
+    "localModifiedAt": "2026-12-10T17:31:29.502Z",
     "id": 8561,
     "locale": "en",
     "sourceRevision": 47218,
     "title": "Universal Stance",
     "description": "Enter Universal Stance to increase all your stats. The EN and ES client descriptions say the stance grants access to skills from every stance.",
-    "htmlFile": "en/8561-a32bd634e280ba4cdbe1.html"
+    "htmlFile": "en/8561-0cff9cbf19f7882fbb6e.html"
   },
   {
     "localModifiedAt": "2026-12-03T17:11:20.000Z",
@@ -25546,24 +25444,22 @@
     "htmlFile": "es/8925-babbe1afef55824b16f2.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:52:42.000Z",
+    "localModifiedAt": "2026-12-10T17:48:44.880Z",
     "id": 8926,
     "locale": "en",
     "sourceRevision": 45487,
-    "title": "Support Centre",
+    "title": "Support Center",
     "description": "GnJoy LATAM’s Support Center helps players resolve problems with the game.",
-    "automatic": true,
-    "htmlFile": "en/8926-45e431477d73a8e2e84e.html"
+    "htmlFile": "en/8926-a2f7d0cccd392d452536.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:52:42.000Z",
+    "localModifiedAt": "2026-12-10T17:48:44.880Z",
     "id": 8926,
     "locale": "es",
     "sourceRevision": 45487,
-    "title": "Centro de Apoyo",
+    "title": "Centro de asistencia",
     "description": "El centro de asistencia de GnJoy LATAM ayuda a los jugadores a resolver problemas con el juego.",
-    "automatic": true,
-    "htmlFile": "es/8926-cf136fb04f767aec2f4d.html"
+    "htmlFile": "es/8926-25acf1c5e92d8b0f31ff.html"
   },
   {
     "localModifiedAt": "2026-12-03T17:11:20.000Z",
@@ -25576,14 +25472,14 @@
     "htmlFile": "en/8933-aa696b4b8958f4e3e4a5.html"
   },
   {
-    "localModifiedAt": "2026-12-03T18:06:59.000Z",
+    "localModifiedAt": "2026-12-10T17:48:44.880Z",
     "id": 8933,
     "locale": "es",
     "sourceRevision": 44611,
     "title": "Ilusión",
     "description": "Investiga las desapariciones relacionadas con Rekenber a petición del presidente de la república.",
     "automatic": true,
-    "htmlFile": "es/8933-47259e56c28ebe956752.html"
+    "htmlFile": "es/8933-4f736402f76f86700960.html"
   },
   {
     "localModifiedAt": "2026-12-10T15:19:57.392Z",
@@ -25633,13 +25529,13 @@
     "htmlFile": "en/8936-fa22876c44d01a655090.html"
   },
   {
-    "localModifiedAt": "2026-12-03T20:44:05.000Z",
+    "localModifiedAt": "2026-12-10T17:48:44.880Z",
     "id": 8936,
     "locale": "es",
     "sourceRevision": 41365,
     "title": "Misión OS",
     "description": "Únete a los rebeldes en su misión para expulsar a los monstruos del distrito OS.",
-    "htmlFile": "es/8936-e403e5554c63d57314ba.html"
+    "htmlFile": "es/8936-2e481ba32fe4fde19650.html"
   },
   {
     "localModifiedAt": "2026-12-03T19:29:24.000Z",
@@ -25651,13 +25547,13 @@
     "htmlFile": "en/8937-de06c382d2244e46428b.html"
   },
   {
-    "localModifiedAt": "2026-12-03T19:29:24.000Z",
+    "localModifiedAt": "2026-12-10T17:48:44.880Z",
     "id": 8937,
     "locale": "es",
     "sourceRevision": 47261,
     "title": "Memorial COR",
     "description": "Entra en el Memorial COR y ayuda a Elena a desactivar las trampas de Elyumina y derrotar a EL-A17T.",
-    "htmlFile": "es/8937-7ea5badd508649d2067e.html"
+    "htmlFile": "es/8937-f3a4c1e339baf0571d41.html"
   },
   {
     "localModifiedAt": "2026-12-03T18:06:59.000Z",
@@ -25678,24 +25574,22 @@
     "htmlFile": "es/8940-1e145c6a7139a201c796.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:52:42.000Z",
+    "localModifiedAt": "2026-12-10T17:48:44.880Z",
     "id": 8944,
     "locale": "en",
     "sourceRevision": 51670,
     "title": "Illusion equipment",
-    "description": "Contact Elyumina to obtain equipment, enchant Illusion gear and add random options to OS weapons.",
-    "automatic": true,
-    "htmlFile": "en/8944-f3f2c9e78234f582eb55.html"
+    "description": "Talk to Eliumina to get Illusion equipment and OS weapons. Learn how modules and modulators work.",
+    "htmlFile": "en/8944-54ec9ad293578e789650.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:52:42.000Z",
+    "localModifiedAt": "2026-12-10T17:48:44.880Z",
     "id": 8944,
     "locale": "es",
     "sourceRevision": 51670,
-    "title": "Equipos de ilusión",
-    "description": "Contacta con Elyumina para conseguir equipo, encantar piezas de Ilusión y añadir bonificaciones aleatorias a las armas OS.",
-    "automatic": true,
-    "htmlFile": "es/8944-6ebf97e2a0274776cf53.html"
+    "title": "Equipo Ilusión",
+    "description": "Habla con Elyumina para obtener equipo Ilusión y armas OS. Descubre cómo usar módulos y moduladores.",
+    "htmlFile": "es/8944-4260ff447a06197dfcf9.html"
   },
   {
     "localModifiedAt": "2026-12-10T14:24:15.820Z",
@@ -26042,24 +25936,24 @@
     "htmlFile": "es/9116-a102a21dab167c88f400.html"
   },
   {
-    "localModifiedAt": "2026-12-03T17:11:20.000Z",
+    "localModifiedAt": "2026-12-10T17:48:44.880Z",
     "id": 9133,
     "locale": "en",
     "sourceRevision": 40473,
     "title": "Para Market",
     "description": "Visit the Eden Group’s market to barter for supplies. The guide lists the merchants, prices and stock.",
     "automatic": true,
-    "htmlFile": "en/9133-1324b24689dca20be926.html"
+    "htmlFile": "en/9133-2e0698af4e45494b54fd.html"
   },
   {
-    "localModifiedAt": "2026-12-03T17:11:20.000Z",
+    "localModifiedAt": "2026-12-10T17:48:44.880Z",
     "id": 9133,
     "locale": "es",
     "sourceRevision": 40473,
     "title": "Mercado de Edén",
     "description": "Visita el mercado del Grupo del Edén para conseguir suministros mediante trueque. La guía reúne comerciantes, precios y existencias.",
     "automatic": true,
-    "htmlFile": "es/9133-2b3cfbf8e2fc6909e1e2.html"
+    "htmlFile": "es/9133-bacf1755534fbf6c89d5.html"
   },
   {
     "localModifiedAt": "2026-12-10T15:33:49.695Z",
@@ -26080,24 +25974,22 @@
     "htmlFile": "es/9134-36f4b33e1ff91c8bca00.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T17:38:15.236Z",
     "id": 9135,
     "locale": "en",
     "sourceRevision": 49010,
     "title": "Monster Race",
-    "description": "One of the biggest attractions of Hugel It was the Monster Race.",
-    "automatic": true,
-    "htmlFile": "en/9135-5b4b436e7fe6f6d4e092.html"
+    "description": "Review Hugel's former pet race, current medal and ticket exchanges, and Racing Cap enchantments.",
+    "htmlFile": "en/9135-5337fbed41a353d44d80.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T17:38:15.236Z",
     "id": 9135,
     "locale": "es",
     "sourceRevision": 49010,
     "title": "Carrera de monstruos",
-    "description": "Una de las atracciones más importantes de Hugel Era la carrera de monstruos.",
-    "automatic": true,
-    "htmlFile": "es/9135-470bb5ccb60259a0200f.html"
+    "description": "Conoce la antigua carrera de mascotas de Hugel y consulta los canjes de medallas y entradas y los encantamientos de las Gorras de Carreras.",
+    "htmlFile": "es/9135-6696f295661e0ca967f4.html"
   },
   {
     "localModifiedAt": "2026-12-03T19:10:48.000Z",
@@ -26128,14 +26020,14 @@
     "htmlFile": "en/9137-e128c65895700bb5eb91.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:55:48.904Z",
+    "localModifiedAt": "2026-12-10T17:23:18.723Z",
     "id": 9137,
     "locale": "es",
     "sourceRevision": 50011,
     "title": "Unión de Ciudades",
     "description": "Únete al servicio de reparto que conecta nueve ciudades. Inscríbete en la sede del Grupo del Edén y habla con la representante del gobierno para empezar.",
     "automatic": true,
-    "htmlFile": "es/9137-29c99bba0a22e17eb123.html"
+    "htmlFile": "es/9137-1db956c0780b5b3a5b98.html"
   },
   {
     "localModifiedAt": "2026-12-03T20:10:00.000Z",
@@ -26318,24 +26210,22 @@
     "htmlFile": "es/9150-3363c3c670cd5b78419e.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T17:31:29.502Z",
     "id": 9153,
     "locale": "en",
     "sourceRevision": 49866,
     "title": "Noodle Festival",
-    "description": "Take part in the Noodle Festival on Lasagna. The event guide lists the city announcers who offer transport.",
-    "automatic": true,
-    "htmlFile": "en/9153-2872cccba41af0fdb553.html"
+    "description": "Find the lost ducklings in Nyail Cave and earn prizes at the Noodle Festival in Lasagna.",
+    "htmlFile": "en/9153-4eae620fc7cbf8712a2a.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T17:31:29.502Z",
     "id": 9153,
     "locale": "es",
     "sourceRevision": 49866,
-    "title": "Festival de Fideos",
-    "description": "Participa en el Festival de Fideos en Lasagna. La guía indica dónde encontrar a los anunciantes que ofrecen transporte desde las ciudades.",
-    "automatic": true,
-    "htmlFile": "es/9153-9db96aa421caf5c14692.html"
+    "title": "Festival de los Fideos",
+    "description": "Busca los patitos perdidos en la Cueva de Miaul y consigue premios en el Festival de los Fideos de Lasagna.",
+    "htmlFile": "es/9153-a6d9c9b6ba72643dc02f.html"
   },
   {
     "localModifiedAt": "2026-12-10T14:33:18.805Z",
@@ -26385,13 +26275,13 @@
     "htmlFile": "en/9157-2ce98db025118453e775.html"
   },
   {
-    "localModifiedAt": "2026-12-03T19:29:24.000Z",
+    "localModifiedAt": "2026-12-10T17:38:15.236Z",
     "id": 9157,
     "locale": "es",
     "sourceRevision": 46509,
     "title": "Stasis",
     "description": "Impide que los personajes afectados lancen ciertas habilidades. Fuera de los mapas de PvP, Stasis solo afecta a los monstruos.",
-    "htmlFile": "es/9157-7987860fe36ee5225cbc.html"
+    "htmlFile": "es/9157-9a76ed1adbf84abedad1.html"
   },
   {
     "localModifiedAt": "2026-12-03T16:03:13.000Z",
@@ -26450,44 +26340,40 @@
     "htmlFile": "es/9160-f1981a7a8579cc53a10a.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T17:38:15.236Z",
     "id": 9233,
     "locale": "en",
     "sourceRevision": 49692,
-    "title": "Tomb of the Monarch",
-    "description": "Speak to Mariaju in Geffen Tower, choose a difficulty level and hunt the monsters that appear.",
-    "automatic": true,
-    "htmlFile": "en/9233-2215c86732914349ac5e.html"
+    "title": "Friday Memorial Dungeon",
+    "description": "Talk to Mariage in Geffen Tower on Friday to enter the Tomb of the Monarch, hunt monsters and enchant accessories.",
+    "htmlFile": "en/9233-206891fa082e77329644.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T17:38:15.236Z",
     "id": 9233,
     "locale": "es",
     "sourceRevision": 49692,
-    "title": "Tumba del Monarca",
-    "description": "Habla con Mariaju en la torre de Geffen, elige un nivel de dificultad y caza a los monstruos que aparezcan.",
-    "automatic": true,
-    "htmlFile": "es/9233-596ee81c2196938eb114.html"
+    "title": "Mazmorra Torre de Geffen",
+    "description": "Habla con Mariage en la torre de Geffen el viernes para entrar en la Tumba del Monarca, cazar monstruos y encantar accesorios.",
+    "htmlFile": "es/9233-19e3016326d9c22f771e.html"
   },
   {
-    "localModifiedAt": "2026-12-03T17:11:20.000Z",
+    "localModifiedAt": "2026-12-10T17:38:15.236Z",
     "id": 9235,
     "locale": "en",
     "sourceRevision": 51864,
     "title": "Beyond the Limit",
-    "description": "From the level 175, some caves have NPCs for daily missions.",
-    "automatic": true,
-    "htmlFile": "en/9235-f2592ef0476c7fd70e14.html"
+    "description": "Find daily dungeon quests starting at base level 175, with the targets, locations and EXP rewards for each hunt.",
+    "htmlFile": "en/9235-e3168ba1bf933b03f2ee.html"
   },
   {
-    "localModifiedAt": "2026-12-03T17:11:20.000Z",
+    "localModifiedAt": "2026-12-10T17:38:15.236Z",
     "id": 9235,
     "locale": "es",
     "sourceRevision": 51864,
     "title": "Más allá del límite",
-    "description": "Desde el nivel 175, algunas cuevas tienen NPCs para las misiones diarias.",
-    "automatic": true,
-    "htmlFile": "es/9235-8e497b742b7705fb65ba.html"
+    "description": "Encuentra misiones diarias de mazmorra desde el nivel base 175 y consulta los objetivos, las ubicaciones y la EXP de cada cacería.",
+    "htmlFile": "es/9235-f7aa1930fea99bfca261.html"
   },
   {
     "localModifiedAt": "2026-12-10T14:24:15.820Z",
@@ -26526,24 +26412,22 @@
     "htmlFile": "es/9285-0af61f11729f7db2fcc3.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T17:40:56.031Z",
     "id": 9327,
     "locale": "en",
     "sourceRevision": 42586,
     "title": "The Ghost Corridor",
-    "description": "Visit Comodo to find the specter who admits adventurers to the Ghost Corridor event.",
-    "automatic": true,
-    "htmlFile": "en/9327-354fc1018277127985f8.html"
+    "description": "This event has ended. Check the Ghost Corridor entry fees, MVPs on each floor and the rules for exchanging flowers.",
+    "htmlFile": "en/9327-59139570c088d4cceb62.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T17:40:56.031Z",
     "id": 9327,
     "locale": "es",
     "sourceRevision": 42586,
-    "title": "Corredor fantasma",
-    "description": "Visita Comodo y busca al espectro que permite a los aventureros entrar en el evento del Corredor Fantasma.",
-    "automatic": true,
-    "htmlFile": "es/9327-07ecb1def2d3dc580045.html"
+    "title": "El Corredor Fantasma",
+    "description": "Este evento ya terminó. Consulta las tarifas de entrada al Corredor Fantasma, los MVP de cada piso y las reglas para canjear flores.",
+    "htmlFile": "es/9327-bc73c339259afcaf5672.html"
   },
   {
     "localModifiedAt": "2026-12-03T17:11:20.000Z",
@@ -26892,26 +26776,24 @@
     "htmlFile": "es/9434-94b6e1776a4ad4f1ba15.html"
   },
   {
-    "localModifiedAt": "2026-12-10T15:14:34.415Z",
+    "localModifiedAt": "2026-12-10T17:38:15.236Z",
     "id": 9444,
     "locale": "en",
     "sourceRevision": 52125,
     "title": "Costume Enchantment",
-    "description": "The Fashion Shop Malangdo It is the most stylish place in all Rune-Midgard.",
-    "automatic": true,
+    "description": "Get costume stones in Malangdo, enchant costumes and transfer their effects.",
     "sourceImportedAt": "2026-12-10T15:14:34.415Z",
-    "htmlFile": "en/9444-49f339278ddb36830dd7.html"
+    "htmlFile": "en/9444-252d5dbf3f81e1e613f8.html"
   },
   {
-    "localModifiedAt": "2026-12-10T15:14:34.415Z",
+    "localModifiedAt": "2026-12-10T17:38:15.236Z",
     "id": 9444,
     "locale": "es",
     "sourceRevision": 52125,
     "title": "Encantamiento de disfraces",
-    "description": "La tienda de moda de Malangdo Es el lugar más elegante de toda Rune-Midgard.",
-    "automatic": true,
+    "description": "Consigue piedras de disfraz en Malangdo, encanta tus disfraces y transfiere sus efectos.",
     "sourceImportedAt": "2026-12-10T15:14:34.415Z",
-    "htmlFile": "es/9444-7d7e19fa0f956d6d2d71.html"
+    "htmlFile": "es/9444-e25d4982ce37664070d4.html"
   },
   {
     "localModifiedAt": "2026-12-10T14:24:15.820Z",
@@ -26932,24 +26814,22 @@
     "htmlFile": "es/9590-32aebb07ef47cb8f76ec.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T17:44:44.665Z",
     "id": 9598,
     "locale": "en",
     "sourceRevision": 43941,
     "title": "Edda Biolab",
-    "description": "The award given by the Boo is the Content from the item below.",
-    "automatic": true,
-    "htmlFile": "en/9598-9aa00c83e77ffcc03a0c.html"
+    "description": "Choose Battle or Expedition Mode, reach the morgue with your party and enchant your weapons with Rabian.",
+    "htmlFile": "en/9598-f1fb90d49b7f2148db4b.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T17:44:44.665Z",
     "id": 9598,
     "locale": "es",
     "sourceRevision": 43941,
     "title": "Edda del Biolaboratorio",
-    "description": "3 Documentos de Bioinvestigación 5 Fragmento de Experimento",
-    "automatic": true,
-    "htmlFile": "es/9598-caab55339853b2c3c58c.html"
+    "description": "Elige entre los modos Batalla y Expedición, llega a la morgue con tu grupo y encanta tus armas con Rabian.",
+    "htmlFile": "es/9598-0f2f387ccffe109e9dae.html"
   },
   {
     "localModifiedAt": "2026-12-03T18:58:57.000Z",
@@ -27042,7 +26922,7 @@
     "htmlFile": "es/9664-9a7f9f29a930642929d0.html"
   },
   {
-    "localModifiedAt": "2026-12-10T15:23:42.759Z",
+    "localModifiedAt": "2026-12-10T17:31:29.502Z",
     "id": 9680,
     "locale": "en",
     "sourceRevision": 52176,
@@ -27050,7 +26930,7 @@
     "description": "JoyCoins are virtual currencies purchased through a real cash payment.",
     "automatic": true,
     "sourceImportedAt": "2026-12-10T15:14:34.415Z",
-    "htmlFile": "en/9680-8bd9fe8ee5c25aa1986e.html"
+    "htmlFile": "en/9680-000320b8643fc7db1eae.html"
   },
   {
     "localModifiedAt": "2026-12-10T15:23:42.759Z",
@@ -27084,44 +26964,40 @@
     "htmlFile": "es/9684-8ee889e84f9fb6ccb164.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:36:51.782Z",
+    "localModifiedAt": "2026-12-10T17:27:22.116Z",
     "id": 9685,
     "locale": "en",
     "sourceRevision": 40849,
     "title": "Curse of Glast Heim",
     "description": "Witness the fall of Rune-Midgard’s former capital and meet the Valkyrie Himmelmez.",
-    "automatic": true,
-    "htmlFile": "en/9685-ee9e7601311cf9fff0d4.html"
+    "htmlFile": "en/9685-2ec796066d9ea14b6440.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:36:51.782Z",
+    "localModifiedAt": "2026-12-10T17:27:22.116Z",
     "id": 9685,
     "locale": "es",
     "sourceRevision": 40849,
     "title": "Maldición de Glast Heim",
     "description": "Presencia la caída de la antigua capital de Rune-Midgard y conoce a la valquiria Himmelmez.",
-    "automatic": true,
-    "htmlFile": "es/9685-5c4841b6692f5c9fb1ac.html"
+    "htmlFile": "es/9685-6bf927d1fc33aa777976.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T17:31:29.502Z",
     "id": 9686,
     "locale": "en",
     "sourceRevision": 40645,
     "title": "OGH Hard",
     "description": "Face a harder version of the events behind the fall of Glast Heim. Entry requires base level 160.",
-    "automatic": true,
-    "htmlFile": "en/9686-324ec60a02b719657ad0.html"
+    "htmlFile": "en/9686-d4b8db1009fb69806668.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T17:31:29.502Z",
     "id": 9686,
     "locale": "es",
     "sourceRevision": 40645,
     "title": "Glast Heim Sombrío",
     "description": "Afronta una versión más difícil de los sucesos que llevaron a la caída de Glast Heim. La entrada requiere nivel base 160.",
-    "automatic": true,
-    "htmlFile": "es/9686-6a78551d90bbb5f266f8.html"
+    "htmlFile": "es/9686-2145d5ad69d2c23ff68a.html"
   },
   {
     "localModifiedAt": "2026-12-03T16:21:16.000Z",
@@ -27214,24 +27090,22 @@
     "htmlFile": "es/9812-da25da159338e26b95e6.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:36:51.782Z",
+    "localModifiedAt": "2026-12-10T17:38:15.236Z",
     "id": 9835,
     "locale": "en",
     "sourceRevision": 50010,
     "title": "Exploring the World",
-    "description": "Begin with the NPC “Sprakki” at iz_ac01 (102, 44).",
-    "automatic": true,
-    "htmlFile": "en/9835-2d8d8baa069d22df4cfd.html"
+    "description": "Follow Leno and Rumin from Criatura Academy to the New World. Find the missing children and explore a mysterious shipwreck.",
+    "htmlFile": "en/9835-f97de87ad94606038e50.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:36:51.782Z",
+    "localModifiedAt": "2026-12-10T17:38:15.236Z",
     "id": 9835,
     "locale": "es",
     "sourceRevision": 50010,
     "title": "Explorando el mundo",
-    "description": "Empieza con el personaje «Sprakki» en iz_ac01 (102, 44).",
-    "automatic": true,
-    "htmlFile": "es/9835-0eada95bbe65a6196aeb.html"
+    "description": "Acompaña a Leno y Rumin desde la Academia Criatura hasta el Nuevo Mundo. Busca a los niños perdidos y explora un naufragio misterioso.",
+    "htmlFile": "es/9835-37d24a19ba12a356cebd.html"
   },
   {
     "localModifiedAt": "2026-12-10T14:39:32.373Z",
@@ -27396,24 +27270,22 @@
     "htmlFile": "es/9906-2375b98d9586b0d00d77.html"
   },
   {
-    "localModifiedAt": "2026-12-03T18:58:57.000Z",
+    "localModifiedAt": "2026-12-10T17:40:56.031Z",
     "id": 9908,
     "locale": "en",
     "sourceRevision": 47499,
     "title": "Sky Fortress",
     "description": "Board the fortress Bijou used to invade Prontera and confront the creature inside.",
-    "automatic": true,
-    "htmlFile": "en/9908-0799b288b1b5fada69c3.html"
+    "htmlFile": "en/9908-ce98cd355965a1700c3f.html"
   },
   {
-    "localModifiedAt": "2026-12-03T17:11:20.000Z",
+    "localModifiedAt": "2026-12-10T17:40:56.031Z",
     "id": 9908,
     "locale": "es",
     "sourceRevision": 47499,
     "title": "Fortaleza Voladora",
     "description": "Sube a la fortaleza que Bijou utilizó para invadir Prontera y enfréntate a la criatura que habita en su interior.",
-    "automatic": true,
-    "htmlFile": "es/9908-2a77a71c6fd7cd354f77.html"
+    "htmlFile": "es/9908-40112df3f4dd40c47257.html"
   },
   {
     "localModifiedAt": "2026-12-03T14:52:42.000Z",
@@ -27750,26 +27622,24 @@
     "htmlFile": "es/10050-23ccc26ae578ad534018.html"
   },
   {
-    "localModifiedAt": "2026-12-10T15:14:34.415Z",
+    "localModifiedAt": "2026-12-10T17:23:18.723Z",
     "id": 10052,
     "locale": "en",
     "sourceRevision": 52169,
-    "title": "Carnaval",
-    "description": "Meet the event organizer in Brasilis to begin the Carnival activities described in the guide.",
-    "automatic": true,
+    "title": "Carnival",
+    "description": "This event has ended. The guide covers the Carnival quests, daily hunts, costumes and rewards in Brasilis.",
     "sourceImportedAt": "2026-12-10T15:14:34.415Z",
-    "htmlFile": "en/10052-4ee3c031b7074fb2911b.html"
+    "htmlFile": "en/10052-c6af480afedc9207419b.html"
   },
   {
-    "localModifiedAt": "2026-12-10T15:14:34.415Z",
+    "localModifiedAt": "2026-12-10T17:23:18.723Z",
     "id": 10052,
     "locale": "es",
     "sourceRevision": 52169,
     "title": "Carnaval",
-    "description": "Busca al organizador del evento en Brasilis para empezar las actividades de Carnaval que describe la guía.",
-    "automatic": true,
+    "description": "Este evento ya terminó. Consulta las misiones, las cacerías diarias, los disfraces y los premios del Carnaval de Brasilis.",
     "sourceImportedAt": "2026-12-10T15:14:34.415Z",
-    "htmlFile": "es/10052-11bf0f29f5329ecce160.html"
+    "htmlFile": "es/10052-85289c1228534465034a.html"
   },
   {
     "localModifiedAt": "2026-12-10T14:19:38.726Z",
@@ -27790,44 +27660,42 @@
     "htmlFile": "es/10053-be5abdf6b4873190c53b.html"
   },
   {
-    "localModifiedAt": "2026-12-03T18:01:14.000Z",
+    "localModifiedAt": "2026-12-10T17:38:15.236Z",
     "id": 10054,
     "locale": "en",
     "sourceRevision": 48705,
     "title": "Legacy of the Sage",
     "description": "Begin with the NPC “Rookie” at sp_cor (255, 285). The quest requires base level 130.",
-    "automatic": true,
-    "htmlFile": "en/10054-12baeaa63b6d168ed2a0.html"
+    "htmlFile": "en/10054-e07c47aed61b34954897.html"
   },
   {
-    "localModifiedAt": "2026-12-03T18:01:14.000Z",
+    "localModifiedAt": "2026-12-10T17:38:15.236Z",
     "id": 10054,
     "locale": "es",
     "sourceRevision": 48705,
     "title": "El legado del sabio",
     "description": "Empieza con el personaje «Lukie» en sp_cor (255, 285). Necesitas nivel base 130.",
-    "automatic": true,
-    "htmlFile": "es/10054-eee189f87582ec854610.html"
+    "htmlFile": "es/10054-10a4d44e8067758648e6.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:55:48.904Z",
+    "localModifiedAt": "2026-12-10T17:38:15.236Z",
     "id": 10055,
     "locale": "en",
     "sourceRevision": 51667,
     "title": "League of Explorers",
     "description": "A group of different dimensions are looking for experienced adventurers.",
     "automatic": true,
-    "htmlFile": "en/10055-414f8dff81d4fe4b3a37.html"
+    "htmlFile": "en/10055-e8ca4e96191643ae6511.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:55:48.904Z",
+    "localModifiedAt": "2026-12-10T17:38:15.236Z",
     "id": 10055,
     "locale": "es",
     "sourceRevision": 51667,
     "title": "Liga de los Exploradores",
     "description": "Un grupo de seres de otra dimensión están buscando aventureros experimentados.",
     "automatic": true,
-    "htmlFile": "es/10055-9bbee172b4d3098d7b3b.html"
+    "htmlFile": "es/10055-33a7341f4dda6cf1b48d.html"
   },
   {
     "localModifiedAt": "2026-12-10T15:14:34.415Z",
@@ -28202,24 +28070,22 @@
     "htmlFile": "es/10217-c7d2d60e3266da3a5cc2.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T17:48:44.880Z",
     "id": 10243,
     "locale": "en",
     "sourceRevision": 44338,
     "title": "Battle Pass 1",
     "description": "Claim the invitation from the News tab in RODEX to start the first Battle Pass season.",
-    "automatic": true,
-    "htmlFile": "en/10243-857274b8bfa9fa70902f.html"
+    "htmlFile": "en/10243-491fd9ada16a4a761d91.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T17:48:44.880Z",
     "id": 10243,
     "locale": "es",
     "sourceRevision": 44338,
     "title": "Pase de batalla 1",
     "description": "Recoge la invitación en la pestaña de noticias de RODEX para empezar la primera temporada del Pase de Batalla.",
-    "automatic": true,
-    "htmlFile": "es/10243-4ce0f0671e581f9ce03d.html"
+    "htmlFile": "es/10243-2d70da420c394700faea.html"
   },
   {
     "localModifiedAt": "2026-12-03T15:05:22.000Z",
@@ -28276,24 +28142,22 @@
     "htmlFile": "es/10281-a3f180a912ea67f5e31a.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:52:42.000Z",
+    "localModifiedAt": "2026-12-10T17:31:29.502Z",
     "id": 10286,
     "locale": "en",
     "sourceRevision": 48870,
     "title": "Grade",
     "description": "Improve an item’s grade to unlock bonuses and change its appearance.",
-    "automatic": true,
-    "htmlFile": "en/10286-dbb8db77b3e616d3f7e6.html"
+    "htmlFile": "en/10286-aab7ca4f6a317121c741.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:52:42.000Z",
+    "localModifiedAt": "2026-12-10T17:31:29.502Z",
     "id": 10286,
     "locale": "es",
     "sourceRevision": 48870,
     "title": "Grado",
     "description": "Mejora el grado de una pieza de equipo para desbloquear bonificaciones y cambiar su apariencia.",
-    "automatic": true,
-    "htmlFile": "es/10286-f060e961fa3827817e6d.html"
+    "htmlFile": "es/10286-e40d05f5b4e76829161f.html"
   },
   {
     "localModifiedAt": "2026-12-03T19:42:03.000Z",
@@ -28314,22 +28178,22 @@
     "htmlFile": "es/10300-a832d6ffb0c984d65fc1.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:19:38.726Z",
+    "localModifiedAt": "2026-12-10T17:48:44.880Z",
     "id": 10305,
     "locale": "en",
     "sourceRevision": 51763,
     "title": "Windhawk",
     "description": "Windhawks channel the wind into their shots, giving them extraordinary accuracy with a bow.",
-    "htmlFile": "en/10305-0dc09b3ce970d7cb3001.html"
+    "htmlFile": "en/10305-d67789b86bbbcc406620.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:19:38.726Z",
+    "localModifiedAt": "2026-12-10T17:31:29.502Z",
     "id": 10305,
     "locale": "es",
     "sourceRevision": 51763,
     "title": "Cazavientos",
     "description": "Los Cazavientos canalizan el viento en sus disparos y consiguen una precisión extraordinaria con el arco.",
-    "htmlFile": "es/10305-ecb139889d4881806e00.html"
+    "htmlFile": "es/10305-45c32d8699ca323fc6ac.html"
   },
   {
     "localModifiedAt": "2026-12-03T19:42:03.000Z",
@@ -28404,22 +28268,22 @@
     "htmlFile": "es/10314-ca52e92d7e4d546e980d.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:19:38.726Z",
+    "localModifiedAt": "2026-12-10T17:48:44.880Z",
     "id": 10318,
     "locale": "en",
     "sourceRevision": 52100,
     "title": "Dragon Knight",
     "description": "As direct successors to the Rune Knights, Dragon Knights command even greater power.",
-    "htmlFile": "en/10318-f305fb16eac9a213d5ba.html"
+    "htmlFile": "en/10318-6728522b3a7f78e879b2.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:19:38.726Z",
+    "localModifiedAt": "2026-12-10T17:31:29.502Z",
     "id": 10318,
     "locale": "es",
     "sourceRevision": 52100,
     "title": "Caballero Dragón",
     "description": "Como sucesores de los Caballeros Rúnicos, los Caballeros Dragón alcanzan un poder aún mayor.",
-    "htmlFile": "es/10318-d0549587d552a557a3f4.html"
+    "htmlFile": "es/10318-5fbf24130f5e1c7357fa.html"
   },
   {
     "localModifiedAt": "2026-12-10T14:19:38.726Z",
@@ -28449,13 +28313,13 @@
     "htmlFile": "en/10340-7c156ceda110b49d3234.html"
   },
   {
-    "localModifiedAt": "2026-12-03T19:29:24.000Z",
+    "localModifiedAt": "2026-12-10T17:40:56.031Z",
     "id": 10340,
     "locale": "es",
     "sourceRevision": 51160,
     "title": "Niflheim",
     "description": "Niflheim, el reino de la niebla fría, se encuentra entre las raíces de Yggdrasil. Allí habitan quienes murieron sin gloria.",
-    "htmlFile": "es/10340-3160df0e9e4ecbba9200.html"
+    "htmlFile": "es/10340-6b5975cc68af0b5c84ce.html"
   },
   {
     "localModifiedAt": "2026-12-03T20:39:00.000Z",
@@ -32048,24 +31912,24 @@
     "htmlFile": "es/10775-68587c586301a9170d72.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T17:48:44.880Z",
     "id": 10939,
     "locale": "en",
     "sourceRevision": 50140,
     "title": "Reform",
     "description": "Reform is a system that can transform Equipment in more powerful versions.",
     "automatic": true,
-    "htmlFile": "en/10939-bef8039ec06a0b10addb.html"
+    "htmlFile": "en/10939-ad1b90b3b232863dfd6a.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T17:48:44.880Z",
     "id": 10939,
     "locale": "es",
     "sourceRevision": 50140,
     "title": "Reforma",
     "description": "La reforma es un sistema que permite transformar Equipamiento en versiones más poderosas.",
     "automatic": true,
-    "htmlFile": "es/10939-51b31c19bf125445156d.html"
+    "htmlFile": "es/10939-2408db813c373905c82f.html"
   },
   {
     "localModifiedAt": "2026-12-10T14:46:41.493Z",
@@ -32106,26 +31970,24 @@
     "htmlFile": "es/10957-066897c0b08bee345a9e.html"
   },
   {
-    "localModifiedAt": "2026-12-10T15:14:34.415Z",
+    "localModifiedAt": "2026-12-10T17:40:56.031Z",
     "id": 10963,
     "locale": "en",
     "sourceRevision": 52360,
     "title": "Gray Wolf Village",
-    "description": "The Village of the Grey Wolf was born from a repression caused by the faithful worshippers of Freya.",
-    "automatic": true,
+    "description": "Find Gray Wolf Village, unlock services with reputation and compare the materials for upgrading Adulter Fides equipment.",
     "sourceImportedAt": "2026-12-10T15:14:34.415Z",
-    "htmlFile": "en/10963-be0953fa4d4d0fb2fc87.html"
+    "htmlFile": "en/10963-713be70fa7ad26e72c23.html"
   },
   {
-    "localModifiedAt": "2026-12-10T15:14:34.415Z",
+    "localModifiedAt": "2026-12-10T17:40:56.031Z",
     "id": 10963,
     "locale": "es",
     "sourceRevision": 52360,
     "title": "Pueblo del Lobo Gris",
-    "description": "El pueblo del lobo gris nació de una represión causada por los fieles adoradores de Freya.",
-    "automatic": true,
+    "description": "Encuentra el Pueblo del Lobo Gris, desbloquea servicios con tu reputación y compara los materiales para mejorar equipo Adulter Fides.",
     "sourceImportedAt": "2026-12-10T15:14:34.415Z",
-    "htmlFile": "es/10963-b8305fee43937339795c.html"
+    "htmlFile": "es/10963-dff967f1bd39e0949bb8.html"
   },
   {
     "localModifiedAt": "2026-12-10T15:19:57.392Z",
@@ -32260,14 +32122,14 @@
     "htmlFile": "es/11039-5b316df5f79b52b555f7.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:52:42.000Z",
+    "localModifiedAt": "2026-12-10T17:31:29.502Z",
     "id": 11047,
     "locale": "en",
     "sourceRevision": 51672,
     "title": "Constellation Tower",
     "description": "Climb the former Endless Tower, now under a new ruler after the defeat of Naght Sieger.",
     "automatic": true,
-    "htmlFile": "en/11047-ec9a3c32586d4b059a30.html"
+    "htmlFile": "en/11047-cdac273fecbaf68dce77.html"
   },
   {
     "localModifiedAt": "2026-12-03T14:52:42.000Z",
@@ -32280,24 +32142,22 @@
     "htmlFile": "es/11047-9bde263d4d4505113e24.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T17:23:18.723Z",
     "id": 11048,
     "locale": "en",
     "sourceRevision": 49980,
     "title": "Sunken Tower",
-    "description": "Adjusting the difficulty of Instance Require 10 Meteorite Dust.",
-    "automatic": true,
-    "htmlFile": "en/11048-f8f3cfbdf3d76b475f1f.html"
+    "description": "Talk to Leticia in Alberta to enter the Sunken Tower. Clear each floor before the 30-minute timer runs out.",
+    "htmlFile": "en/11048-e88e2d5ac6489e8bd93a.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T17:23:18.723Z",
     "id": 11048,
     "locale": "es",
     "sourceRevision": 49980,
-    "title": "Torre sumergida",
-    "description": "Ajustar la dificultad de Instancia Require 10 Polvo de Meteorito.",
-    "automatic": true,
-    "htmlFile": "es/11048-a0d54634d01f55c3bd30.html"
+    "title": "Torre Sumergida",
+    "description": "Habla con Leticia en Alberta para entrar a la Torre Sumergida. Despeja los pisos antes de que se agoten los 30 minutos.",
+    "htmlFile": "es/11048-85f3b0d1d540643a027b.html"
   },
   {
     "localModifiedAt": "2026-12-03T20:39:00.000Z",
@@ -32462,22 +32322,22 @@
     "htmlFile": "es/11076-2895df8d60c5aff06438.html"
   },
   {
-    "localModifiedAt": "2026-12-03T20:32:14.000Z",
+    "localModifiedAt": "2026-12-10T17:31:29.502Z",
     "id": 11077,
     "locale": "en",
     "sourceRevision": 50602,
     "title": "Alitea",
     "description": "In the Japanese edition, Alitea advances from Karnos and combines nature magic with werewolf and were-raptor forms.",
-    "htmlFile": "en/11077-bdd43be386109d01d9c4.html"
+    "htmlFile": "en/11077-70ec5c18ddba7aa9516a.html"
   },
   {
-    "localModifiedAt": "2026-12-03T20:32:14.000Z",
+    "localModifiedAt": "2026-12-10T17:48:44.880Z",
     "id": 11077,
     "locale": "es",
     "sourceRevision": 50602,
     "title": "Alitea",
     "description": "En la edición japonesa, Alitea evoluciona de Karnos y combina magia de la naturaleza con las formas de lobo y raptor.",
-    "htmlFile": "es/11077-789006a038b021af9929.html"
+    "htmlFile": "es/11077-bd5768b59a1a67b2d92e.html"
   },
   {
     "localModifiedAt": "2026-12-03T19:18:12.000Z",
@@ -32588,24 +32448,22 @@
     "htmlFile": "es/11119-10bfa860c30eac8e6bf9.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T17:40:56.031Z",
     "id": 11122,
     "locale": "en",
     "sourceRevision": 50172,
     "title": "Tomb of Remorse",
     "description": "Help Princess Tiara and her retainer find rest after a mysterious force brings them back to life.",
-    "automatic": true,
-    "htmlFile": "en/11122-edb5929ff1cf39cb6d84.html"
+    "htmlFile": "en/11122-24d4516262196035e5f1.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T17:40:56.031Z",
     "id": 11122,
     "locale": "es",
     "sourceRevision": 50172,
     "title": "Mausoleo de las Penas",
     "description": "Ayuda a la princesa Tiara y a su vasallo a descansar en paz después de que una fuerza misteriosa les devuelva la vida.",
-    "automatic": true,
-    "htmlFile": "es/11122-ef3a5f8740deb50e9102.html"
+    "htmlFile": "es/11122-7406f05dcbf71cab741b.html"
   },
   {
     "localModifiedAt": "2026-12-03T14:52:42.000Z",
@@ -34358,24 +34216,22 @@
     "htmlFile": "es/11588-c5d849da8e8a2ae8480d.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:52:42.000Z",
+    "localModifiedAt": "2026-12-10T17:48:44.880Z",
     "id": 11589,
     "locale": "en",
     "sourceRevision": 49930,
     "title": "Geffen Night Arena",
     "description": "Enter the illegal magic tournament held late at night in Geffen and face its unusual rules.",
-    "automatic": true,
-    "htmlFile": "en/11589-514cfc19689ec053bb80.html"
+    "htmlFile": "en/11589-ad8ba22c689eef5fe730.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:52:42.000Z",
+    "localModifiedAt": "2026-12-10T17:48:44.880Z",
     "id": 11589,
     "locale": "es",
     "sourceRevision": 49930,
     "title": "Arena Nocturna de Geffen",
     "description": "Participa en el torneo clandestino de magia que se celebra de noche en Geffen y enfréntate a sus peculiares reglas.",
-    "automatic": true,
-    "htmlFile": "es/11589-996e1c3dfcb5cd77df09.html"
+    "htmlFile": "es/11589-2aea5ed10fe06e114ce8.html"
   },
   {
     "localModifiedAt": "2026-12-10T14:46:41.493Z",
@@ -34450,24 +34306,22 @@
     "htmlFile": "es/11824-be04f6b1c3774d9dbaca.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T17:23:18.723Z",
     "id": 11838,
     "locale": "en",
     "sourceRevision": 51768,
     "title": "Varmunt’s Biosphere",
     "description": "Explore the artificial ecosystem Varmunt built inside his mansion to study monsters in different habitats.",
-    "automatic": true,
-    "htmlFile": "en/11838-93e7025496d8f761e32e.html"
+    "htmlFile": "en/11838-08ea067ab854b2758c25.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T17:23:18.723Z",
     "id": 11838,
     "locale": "es",
     "sourceRevision": 51768,
     "title": "Ecosfera de Varmunt",
     "description": "Explora el ecosistema artificial que Varmunt construyó dentro de su mansión para estudiar a los monstruos de distintos hábitats.",
-    "automatic": true,
-    "htmlFile": "es/11838-80c42f5188e1071b2786.html"
+    "htmlFile": "es/11838-dea56b736bfe02cdfe77.html"
   },
   {
     "localModifiedAt": "2026-12-03T20:10:00.000Z",
@@ -34508,24 +34362,22 @@
     "htmlFile": "es/11849-6c05776d11c45147f393.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:36:51.782Z",
+    "localModifiedAt": "2026-12-10T17:38:15.236Z",
     "id": 11851,
     "locale": "en",
     "sourceRevision": 52104,
     "title": "The Ice Castle",
-    "description": "In a distant past, an isolated land beyond the sea and the Orm cordillera served as a prison for one of the greatest threats ever known: the evil god Jormungand.",
-    "automatic": true,
-    "htmlFile": "en/11851-ca74b940234c24161b87.html"
+    "description": "Find Ice Castle services, compare Snow Flower armor and Glacier weapons, and check material exchanges.",
+    "htmlFile": "en/11851-aed28c3c46c599673f3e.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:36:51.782Z",
+    "localModifiedAt": "2026-12-10T17:38:15.236Z",
     "id": 11851,
     "locale": "es",
     "sourceRevision": 52104,
     "title": "Castillo de hielo",
-    "description": "En un pasado lejano, una tierra aislada más allá del mar y de la cordillera de Orm sirvió de cárcel para una de las mayores amenazas ya conocidas: el dios maligno Jormungand.",
-    "automatic": true,
-    "htmlFile": "es/11851-7f215a82bf0103b7bb90.html"
+    "description": "Encuentra los servicios del Castillo de Hielo, compara las armaduras y armas invernales y consulta los intercambios de materiales.",
+    "htmlFile": "es/11851-5d7fe84f640af420a898.html"
   },
   {
     "localModifiedAt": "2026-12-03T19:42:03.000Z",
@@ -34566,26 +34418,24 @@
     "htmlFile": "es/11853-26fbb2c148afaea7d819.html"
   },
   {
-    "localModifiedAt": "2026-12-10T15:23:42.759Z",
+    "localModifiedAt": "2026-12-10T17:31:29.502Z",
     "id": 11854,
     "locale": "en",
     "sourceRevision": 52346,
     "title": "Airship Destruction Operation",
     "description": "Infiltrate the airship used by Illusion and destroy the main core that controls its flight.",
-    "automatic": true,
     "sourceImportedAt": "2026-12-10T15:14:34.415Z",
-    "htmlFile": "en/11854-76361ed3a2c03897799b.html"
+    "htmlFile": "en/11854-91c1518f735c621761c9.html"
   },
   {
-    "localModifiedAt": "2026-12-10T15:23:42.759Z",
+    "localModifiedAt": "2026-12-10T17:31:29.502Z",
     "id": 11854,
     "locale": "es",
     "sourceRevision": 52346,
     "title": "Operación de Destrucción de la Aeronave",
     "description": "Infíltrate en la aeronave de Ilusión y destruye el núcleo principal que controla el vuelo.",
-    "automatic": true,
     "sourceImportedAt": "2026-12-10T15:14:34.415Z",
-    "htmlFile": "es/11854-8d3262ce3c881b177629.html"
+    "htmlFile": "es/11854-7eb96681d998a2eb0da8.html"
   },
   {
     "localModifiedAt": "2026-12-10T15:14:34.415Z",

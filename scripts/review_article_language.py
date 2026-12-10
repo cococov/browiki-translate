@@ -17,7 +17,7 @@ from semantic_terms import BONUS, ClientNames, coordinate, experience, localized
 from audit_translations import protected_attrs
 from review_latam_names import edition_fields, read
 from translate_articles import update_skill_prerequisite
-from translate_articles import LANGUAGES, PROJECT, REVIEWED_DESTINATION_PAGES, SKIP_TEXT, TERMINOLOGY, reviewed_article_href, normalize, prepare, preserve_space
+from translate_articles import LANGUAGES, PROJECT, REVIEWED_DESTINATION_PAGES, SKIP_TEXT, TERMINOLOGY, reviewed_article_href, reviewed_database_link, normalize, prepare, preserve_space
 
 INLINE = {"a", "b", "strong", "em", "i", "span", "u", "small", "code", "font", "big"}
 PETS = re.compile(r"\bmascot(?:tes?|es?|ts?|s)?\b", re.I)
@@ -183,6 +183,15 @@ def main():
                     and old.get("src", "").endswith("/7326.png") and new.get("src", "").endswith("/7317.png")):
                 new.set("src", old.get("src"))
                 dirty = True
+            if old.tag == new.tag == "a" and old.get("href") != new.get("href"):
+                corrected = reviewed_database_link((page, source["sourceRevision"]), old.text_content(), new.get("href"))
+                if corrected and corrected == old.get("href"):
+                    new.set("href", corrected)
+                    dirty = True
+            if (page, source["sourceRevision"], old.tag) == (2125, 27759, "a") and (
+                    new.get("href"), old.get("href")) in {("/wiki/2002", "/wiki/2003"), ("/wiki/2129", "/wiki/2128")}:
+                new.set("href", old.get("href"))
+                dirty = True
             if old.tag != new.tag or protected_attrs(old) != protected_attrs(new):
                 raise ValueError(f"Structure mismatch in {locale}/{page}")
             exp = experience(old, locale, combined_reward=(page, source["sourceRevision"]) == (9012, 41315))
@@ -244,6 +253,28 @@ def main():
                     anchor = old.getnext() if attr == "tail" else next(iter(old), None)
                     if anchor is not None and anchor.get("href") in {"/wiki/114", "/wiki/1831", "/wiki/3073", "/wiki/3074"}:
                         target = reward_amount(src, locale) or target
+                if (page, source["sourceRevision"]) == (2161, 44639) and attr == "tail" and src.strip() == ", 2":
+                    if old.getnext() is not None and old.getnext().text_content() == "Martelo de Oridecon":
+                        target = ", 2 × "
+                if (page, source["sourceRevision"]) == (2161, 44639) and locale == "es":
+                    if old.tag == "li" and attr == "text" and normalize(src) == "A" and "Mini-fornalha" in old.text_content():
+                        target = "El "
+                    if attr == "tail" and normalize(src) == "e a" and "Bigorna" in old.getparent().text_content():
+                        target = " y el "
+                # A and E are also Portuguese words. Keep the formula variables
+                # and their definitions intact, including the nested bold labels.
+                if (page, source["sourceRevision"]) == (66, 50300):
+                    if old.tag == "b" and attr == "text" and src in {"A", "E"}:
+                        target = src
+                    elif old.tag == "p" and attr == "text" and normalize(src) == "Todo" and len(old) and old[0].text == "item":
+                        target = preserve_space(src, "Every" if locale == "en" else "Todo")
+                    elif old.tag == "a" and attr == "tail" and normalize(src) == "dado pela":
+                        article = "la" if old.getnext() is not None and old.getnext().text == "FOR" else "el"
+                        target = preserve_space(src, "from" if locale == "en" else "que aporta " + article)
+                    elif old.tag == "th" and attr == "text" and normalize(src) == "Velocidade":
+                        target = "Attack " if locale == "en" else "Velocidad "
+                    if locale == "en" and re.fullmatch(r"[+]0,\d+%[.]?", src.strip()):
+                        target = src.replace(",", ".")
                 # Touha's three pledges reuse lines in bRO but differ in the LATAM client.
                 if (page, source["sourceRevision"], old.tag, attr) == (2338, 49604, "li", "text"):
                     group = old.getparent()

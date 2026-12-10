@@ -4400,6 +4400,947 @@
       "code": "MD_OBSERVATION",
       "sourcePage": 10215,
       "pt": "Observação"
+    },
+    "2948": {
+      "key": "UIwB",
+      "code": "CURSED_SOLDIER",
+      "sourcePage": 6362,
+      "pt": "Soldado Amaldiçoado"
+    },
+    "2949": {
+      "key": "UYwB",
+      "code": "CURSED_SENTINEL",
+      "sourcePage": 6362,
+      "pt": "Sentinela Amaldiçoado"
+    },
+    "2950": {
+      "key": "UowB",
+      "code": "BROKEN_MIND",
+      "sourcePage": 6362,
+      "pt": "Alma Estilhaçada"
+    },
+    "2951": {
+      "key": "U4wB",
+      "code": "FLOATING_WORD",
+      "sourcePage": 6362,
+      "pt": "Lamento Errante"
+    },
+    "2952": {
+      "key": "VIwB",
+      "code": "LIKE_LOVE",
+      "sourcePage": 6362,
+      "pt": "Suplício Perdido"
+    },
+    "2953": {
+      "key": "VYwB",
+      "code": "CURSED_MEMORY",
+      "sourcePage": 6362,
+      "pt": "Memória Ressentida"
+    },
+    "2954": {
+      "key": "VowB",
+      "code": "COLORLESS_VOW",
+      "sourcePage": 6362,
+      "pt": "Juramento Desolado"
+    },
+    "2955": {
+      "key": "V4wB",
+      "code": "OLD_FRIENDSHIP",
+      "sourcePage": 6362,
+      "pt": "Rancor Antigo"
+    },
+    "2956": {
+      "key": "WIwB",
+      "code": "SWEET_SLAUGHTER",
+      "sourcePage": 6362,
+      "pt": "Massacre Prazeroso"
+    },
+    "2957": {
+      "key": "WYwB",
+      "code": "FORGOTTEN_NAME",
+      "sourcePage": 6362,
+      "pt": "Legado Esquecido"
+    },
+    "2958": {
+      "key": "WowB",
+      "code": "FATAL_DAYS",
+      "sourcePage": 6362,
+      "pt": "Passado Irreversível"
+    },
+    "2959": {
+      "key": "W4wB",
+      "code": "TORTUROUS_REDEEMER",
+      "sourcePage": 6362,
+      "pt": "Angústia Torturante"
+    },
+    "2961": {
+      "key": "XIwB",
+      "code": "E_TORTUROUS_REDEEMER",
+      "sourcePage": 6362,
+      "pt": "Amargura Perpétua"
+    },
+    "3139": {
+      "key": "r4wB",
+      "code": "MG_ZOMBIE_H",
+      "sourcePage": 9686,
+      "pt": "Zumbi Sombrio",
+      "ptAliases": []
+    },
+    "3140": {
+      "key": "rowB",
+      "code": "MG_WRAITH_H",
+      "sourcePage": 9686,
+      "pt": "Alma Penada Sombria",
+      "ptAliases": [
+        "Alma Sombria"
+      ]
+    },
+    "3141": {
+      "key": "rYwB",
+      "code": "MG_GHOUL_H",
+      "sourcePage": 9686,
+      "pt": "Carniçal Sombrio",
+      "ptAliases": []
+    },
+    "3142": {
+      "key": "rIwB",
+      "code": "MG_ARCLOUSE_H",
+      "sourcePage": 9686,
+      "pt": "Larva",
+      "ptAliases": [
+        "Arclouses Sombrios",
+        "Arclouses especiais"
+      ]
+    },
+    "3143": {
+      "key": "sYwB",
+      "code": "MG_RAYDRIC_H",
+      "sourcePage": 9686,
+      "pt": "Raydric Sombrio",
+      "ptAliases": []
+    },
+    "3144": {
+      "key": "q4wB",
+      "code": "MG_RAYDRIC_ARCHER_H",
+      "sourcePage": 9686,
+      "pt": "Arqueiro Sombrio",
+      "ptAliases": []
+    },
+    "3145": {
+      "key": "qowB",
+      "code": "MG_KNIGHT_OF_ABYSS_H",
+      "sourcePage": 9686,
+      "pt": "Cavaleiro Sombrio",
+      "ptAliases": [
+        "Sombrios do Abismo"
+      ]
+    },
+    "3146": {
+      "key": "qIwB",
+      "code": "MG_KHALITZBURG_H",
+      "sourcePage": 9686,
+      "pt": "Khalitzburg Sombria",
+      "ptAliases": [
+        "Khalitzburgs Sombrias"
+      ]
+    },
+    "3147": {
+      "key": "qYwB",
+      "code": "MG_BLOODY_KNIGHT_H",
+      "sourcePage": 9686,
+      "pt": "Sanguinário Sombrio",
+      "ptAliases": []
+    },
+    "3148": {
+      "key": "powB",
+      "code": "MG_M_UNDEAD_KNIGHT_H",
+      "sourcePage": 9686,
+      "pt": "Desmorto Sombrio",
+      "ptAliases": []
+    },
+    "3149": {
+      "key": "pYwB",
+      "code": "MG_F_UNDEAD_KNIGHT_H",
+      "sourcePage": 9686,
+      "pt": "Desmorta Sombria",
+      "ptAliases": []
+    },
+    "3150": {
+      "key": "p4wB",
+      "code": "MG_AMDARAIS_H",
+      "sourcePage": 9686,
+      "pt": "Amdarais Sombrio",
+      "ptAliases": []
+    },
+    "3151": {
+      "key": "sIwB",
+      "code": "MG_CORRUPTION_ROOT_H",
+      "sourcePage": 9686,
+      "pt": "Origem da Escuridão",
+      "ptAliases": []
+    },
+    "3191": {
+      "key": "l6ONCA",
+      "code": "MM_M_GIGAN1",
+      "sourcePage": 8109,
+      "pt": "Gigante",
+      "ptAliases": [
+        "Gigantes"
+      ]
+    },
+    "3194": {
+      "key": "H6ONCA",
+      "code": "MM_L_GIGAN1",
+      "sourcePage": 8109,
+      "pt": "Gigante Antimagia",
+      "ptAliases": [
+        "Gigantes Antimagias"
+      ]
+    },
+    "3195": {
+      "key": "HqONCA",
+      "code": "MM_L_GIGAN2",
+      "sourcePage": 8109,
+      "pt": "Gigante Imaterial",
+      "ptAliases": [
+        "Gigantes Imateriais"
+      ]
+    },
+    "3196": {
+      "key": "laONCA",
+      "code": "MM_L_GIGAN3",
+      "sourcePage": 8109,
+      "pt": "Gigante Ancestral",
+      "ptAliases": [
+        "Gigantes Ancestrais"
+      ]
+    },
+    "3197": {
+      "key": "X44B",
+      "code": "MM_M_GARGOYLE",
+      "sourcePage": 8109,
+      "pt": "Gárgula Ancestral",
+      "ptAliases": [
+        "Gárgolas Ancestrais"
+      ]
+    },
+    "3198": {
+      "key": "YI4B",
+      "code": "MM_M_GALION",
+      "sourcePage": 8109,
+      "pt": "Galion Ancestral",
+      "ptAliases": [
+        "Galions Ancestrais"
+      ]
+    },
+    "3199": {
+      "key": "YY4B",
+      "code": "MM_M_MUTANT_DRAGON",
+      "sourcePage": 8109,
+      "pt": "Dragão Ancestral",
+      "ptAliases": [
+        "Dragões Ancestrais"
+      ]
+    },
+    "3200": {
+      "key": "Yo4B",
+      "code": "MM_M_CHIMERA",
+      "sourcePage": 8109,
+      "pt": "Quimera Ancestral",
+      "ptAliases": [
+        "Quimeras Ancestrais"
+      ]
+    },
+    "3658": {
+      "key": "aI/hCA",
+      "code": "MD_LICH_LORD_100",
+      "sourcePage": 9233,
+      "pt": "Monarca Lich#",
+      "ptAliases": [
+        "Monarca Lich"
+      ]
+    },
+    "3659": {
+      "key": "aI/hCA",
+      "code": "MD_LICH_LORD_160",
+      "sourcePage": 9233,
+      "pt": "Monarca Lich#",
+      "ptAliases": [
+        "Monarca Lich"
+      ]
+    },
+    "3660": {
+      "key": "a4/hCA",
+      "code": "MD_NIGHTMARE_100",
+      "sourcePage": 9233,
+      "pt": "Pesadelo#",
+      "ptAliases": [
+        "Pesadelo"
+      ]
+    },
+    "3661": {
+      "key": "a4/hCA",
+      "code": "MD_NIGHTMARE_160",
+      "sourcePage": 9233,
+      "pt": "Pesadelo#",
+      "ptAliases": [
+        "Pesadelo"
+      ]
+    },
+    "2131": {
+      "key": "9IoB",
+      "code": "LOST_DRAGON",
+      "sourcePage": 2256,
+      "pt": "Dragão Púrpura",
+      "ptAliases": []
+    },
+    "20892": {
+      "key": "DJIB",
+      "code": "MD_SAKRAY",
+      "sourcePage": 11122,
+      "pt": "Sakray Amaldiçoado",
+      "ptAliases": [
+        "Sakray"
+      ]
+    },
+    "20893": {
+      "key": "DZIB",
+      "code": "MD_TIARA",
+      "sourcePage": 11122,
+      "pt": "Princesa Tiara",
+      "ptAliases": []
+    },
+    "20894": {
+      "key": "DpIB",
+      "code": "MD_UNDEAD_KNIGHT",
+      "sourcePage": 11122,
+      "pt": "Cavaleiro Morto-vivo",
+      "ptAliases": [
+        "Cavaleiro Morto-Vivo"
+      ]
+    },
+    "20895": {
+      "key": "D5IB",
+      "code": "MD_UNDEAD_SOLDIER",
+      "sourcePage": 11122,
+      "pt": "Soldado Morto-vivo",
+      "ptAliases": [
+        "Soldado Morto-Vivo"
+      ]
+    },
+    "20896": {
+      "key": "EJIB",
+      "code": "MD_UNDEAD_ARCHER",
+      "sourcePage": 11122,
+      "pt": "Arqueiro Morto-vivo",
+      "ptAliases": [
+        "Arqueiro Morto-Vivo"
+      ]
+    },
+    "20897": {
+      "key": "EZIB",
+      "code": "MD_UNDEAD_WIZARD",
+      "sourcePage": 11122,
+      "pt": "Xamã Morto-vivo",
+      "ptAliases": [
+        "Bruxo Morto-Vivo"
+      ]
+    },
+    "20898": {
+      "key": "EpIB",
+      "code": "MD_UNDEAD_MAGICIAN",
+      "sourcePage": 11122,
+      "pt": "Mago Morto-vivo",
+      "ptAliases": [
+        "Mago Morto-Vivo"
+      ]
+    },
+    "20899": {
+      "key": "E5IB",
+      "code": "MD_UNDEAD_NOBLE",
+      "sourcePage": 11122,
+      "pt": "Nobre Morto-vivo",
+      "ptAliases": [
+        "Nobre Morto-Vivo"
+      ]
+    },
+    "20900": {
+      "key": "FJIB",
+      "code": "MD_UNDEAD_SERVANT",
+      "sourcePage": 11122,
+      "pt": "Servo Morto-vivo",
+      "ptAliases": [
+        "Servo Morto-Vivo"
+      ]
+    },
+    "3474": {
+      "key": "v4wB",
+      "code": "AS_BLOODY_KNIGHT",
+      "sourcePage": 9908,
+      "pt": "Cavaleiro Imortal",
+      "ptAliases": []
+    },
+    "3475": {
+      "key": "wIwB",
+      "code": "AS_WIND_GHOST",
+      "sourcePage": 9908,
+      "pt": "Xamã Imortal",
+      "ptAliases": []
+    },
+    "3476": {
+      "key": "wYwB",
+      "code": "AS_ZOMBIE",
+      "sourcePage": 9908,
+      "pt": "Zumbi Imortal",
+      "ptAliases": [
+        "Zumbis Imortais"
+      ]
+    },
+    "3477": {
+      "key": "wowB",
+      "code": "AS_IMMORTAL_CORPS",
+      "sourcePage": 9908,
+      "pt": "Legionário Imortal",
+      "ptAliases": []
+    },
+    "3478": {
+      "key": "w4wB",
+      "code": "AS_ZOMBIE_SLAUGHTER",
+      "sourcePage": 9908,
+      "pt": "Guardião da Chave",
+      "ptAliases": []
+    },
+    "3479": {
+      "key": "xIwB",
+      "code": "AS_ZOMBIE_MASTER",
+      "sourcePage": 9908,
+      "pt": "Carniçal Imortal",
+      "ptAliases": []
+    },
+    "3480": {
+      "key": "xYwB",
+      "code": "AS_CURSED_SOLDIER",
+      "sourcePage": 9908,
+      "pt": "Dilacerado Imortal",
+      "ptAliases": []
+    },
+    "3481": {
+      "key": "xowB",
+      "code": "AS_EVIL_SHADOW1",
+      "sourcePage": 9908,
+      "pt": "Habitante Imortal",
+      "ptAliases": []
+    },
+    "3482": {
+      "key": "x4wB",
+      "code": "AS_EVIL_SHADOW2",
+      "sourcePage": 9908,
+      "pt": "Convidado Imortal",
+      "ptAliases": []
+    },
+    "3483": {
+      "key": "yIwB",
+      "code": "AS_EVIL_SHADOW3",
+      "sourcePage": 9908,
+      "pt": "Espírito Imortal",
+      "ptAliases": []
+    },
+    "3473": {
+      "key": "yYwB",
+      "code": "AS_RAGGED_GOLEM",
+      "sourcePage": 9908,
+      "pt": "Jack Wolf",
+      "ptAliases": []
+    },
+    "20254": {
+      "key": "FpAB",
+      "code": "VH_MIMIC",
+      "sourcePage": 9327,
+      "pt": "Fantasma de Mímico",
+      "ptAliases": []
+    },
+    "20253": {
+      "key": "/o8B",
+      "code": "VH_ENTWEIHEN_S",
+      "sourcePage": 9327,
+      "pt": "Fantasma do Espinho",
+      "ptAliases": []
+    },
+    "20181": {
+      "key": "4I8B",
+      "code": "VH_AMON_RA",
+      "sourcePage": 9327,
+      "pt": "Fantasma de Rá",
+      "ptAliases": []
+    },
+    "20182": {
+      "key": "5I8B",
+      "code": "VH_BAPHOMET",
+      "sourcePage": 9327,
+      "pt": "Fantasma do Bode",
+      "ptAliases": []
+    },
+    "20183": {
+      "key": "9o8B",
+      "code": "VH_DARK_LORD",
+      "sourcePage": 9327,
+      "pt": "Fantasma das Trevas",
+      "ptAliases": []
+    },
+    "20184": {
+      "key": "+Y8B",
+      "code": "VH_DOPPELGANGER",
+      "sourcePage": 9327,
+      "pt": "Fantasma do Sósia",
+      "ptAliases": []
+    },
+    "20186": {
+      "key": "+48B",
+      "code": "VH_DRAKE",
+      "sourcePage": 9327,
+      "pt": "Fantasma do Pirata",
+      "ptAliases": []
+    },
+    "20185": {
+      "key": "+o8B",
+      "code": "VH_DRACULA",
+      "sourcePage": 9327,
+      "pt": "Fantasma de Drácula",
+      "ptAliases": []
+    },
+    "20187": {
+      "key": "/I8B",
+      "code": "VH_EDDGA",
+      "sourcePage": 9327,
+      "pt": "Fantasma de Eddga",
+      "ptAliases": []
+    },
+    "20188": {
+      "key": "A5AB",
+      "code": "VH_GARM",
+      "sourcePage": 9327,
+      "pt": "Fantasma do Hatii",
+      "ptAliases": []
+    },
+    "20189": {
+      "key": "BpAB",
+      "code": "VH_GOLDEN_BUG",
+      "sourcePage": 9327,
+      "pt": "Fantasma do Ladrão",
+      "ptAliases": []
+    },
+    "20190": {
+      "key": "DpAB",
+      "code": "VH_KNIGHT_OF_WS",
+      "sourcePage": 9327,
+      "pt": "Fantasma da Rena",
+      "ptAliases": []
+    },
+    "20191": {
+      "key": "FJAB",
+      "code": "VH_MAYA",
+      "sourcePage": 9327,
+      "pt": "Fantasma de Maya",
+      "ptAliases": []
+    },
+    "20192": {
+      "key": "F5AB",
+      "code": "VH_MISTRESS",
+      "sourcePage": 9327,
+      "pt": "Fantasma da Abelha",
+      "ptAliases": []
+    },
+    "20193": {
+      "key": "GZAB",
+      "code": "VH_MOONLIGHT",
+      "sourcePage": 9327,
+      "pt": "Fantasma da Raposa",
+      "ptAliases": []
+    },
+    "20195": {
+      "key": "HJAB",
+      "code": "VH_ORK_HERO",
+      "sourcePage": 9327,
+      "pt": "Fantasma do Herói",
+      "ptAliases": []
+    },
+    "20194": {
+      "key": "G5AB",
+      "code": "VH_ORC_LORD",
+      "sourcePage": 9327,
+      "pt": "Fantasma do Orc",
+      "ptAliases": []
+    },
+    "20197": {
+      "key": "HpAB",
+      "code": "VH_PHARAOH",
+      "sourcePage": 9327,
+      "pt": "Fantasma do Faraó",
+      "ptAliases": []
+    },
+    "20196": {
+      "key": "HZAB",
+      "code": "VH_OSIRIS",
+      "sourcePage": 9327,
+      "pt": "Fantasma de Osíris",
+      "ptAliases": []
+    },
+    "20198": {
+      "key": "H5AB",
+      "code": "VH_PHREEONI",
+      "sourcePage": 9327,
+      "pt": "Fantasma de Freeoni",
+      "ptAliases": []
+    },
+    "20200": {
+      "key": "KJAB",
+      "code": "VH_TURTLE_GENERAL",
+      "sourcePage": 9327,
+      "pt": "Fantasma do General",
+      "ptAliases": []
+    },
+    "20199": {
+      "key": "JZAB",
+      "code": "VH_TAO_GUNKA",
+      "sourcePage": 9327,
+      "pt": "Fantasma do Gunka",
+      "ptAliases": []
+    },
+    "20218": {
+      "key": "ApAB",
+      "code": "VH_FALLINGBISHOP",
+      "sourcePage": 9327,
+      "pt": "Fantasma do Bispo",
+      "ptAliases": []
+    },
+    "20201": {
+      "key": "8I8B",
+      "code": "VH_B_SEYREN",
+      "sourcePage": 9327,
+      "pt": "Fantasma de Seyren",
+      "ptAliases": []
+    },
+    "20202": {
+      "key": "7I8B",
+      "code": "VH_B_HARWORD",
+      "sourcePage": 9327,
+      "pt": "Fantasma de Howard",
+      "ptAliases": []
+    },
+    "20204": {
+      "key": "7Y8B",
+      "code": "VH_B_KATRINN",
+      "sourcePage": 9327,
+      "pt": "Fantasma de Kathryne",
+      "ptAliases": []
+    },
+    "20203": {
+      "key": "6Y8B",
+      "code": "VH_B_EREMES",
+      "sourcePage": 9327,
+      "pt": "Fantasma de Eremes",
+      "ptAliases": []
+    },
+    "20206": {
+      "key": "E5AB",
+      "code": "VH_LORD_OF_DEATH",
+      "sourcePage": 9327,
+      "pt": "Fantasma da Morte",
+      "ptAliases": []
+    },
+    "20207": {
+      "key": "/Y8B",
+      "code": "VH_ENTWEIHEN",
+      "sourcePage": 9327,
+      "pt": "Fantasma do Esqueleto",
+      "ptAliases": []
+    },
+    "20208": {
+      "key": "GpAB",
+      "code": "VH_NAGHT_SIEGER",
+      "sourcePage": 9327,
+      "pt": "Fantasma de Sieger",
+      "ptAliases": []
+    },
+    "20209": {
+      "key": "+I8B",
+      "code": "VH_DETALE",
+      "sourcePage": 9327,
+      "pt": "Fantasma do Dragão",
+      "ptAliases": []
+    },
+    "20210": {
+      "key": "JpAB",
+      "code": "VH_THANATOS",
+      "sourcePage": 9327,
+      "pt": "Fantasma de Thanatos",
+      "ptAliases": []
+    },
+    "20212": {
+      "key": "DZAB",
+      "code": "VH_KIEL_",
+      "sourcePage": 9327,
+      "pt": "Fantasma de Kiel",
+      "ptAliases": []
+    },
+    "20213": {
+      "key": "IpAB",
+      "code": "VH_RANDGRIS",
+      "sourcePage": 9327,
+      "pt": "Fantasma da Randgris",
+      "ptAliases": []
+    },
+    "20211": {
+      "key": "4Y8B",
+      "code": "VH_APOCALIPS_H",
+      "sourcePage": 9327,
+      "pt": "Fantasma de Vesper",
+      "ptAliases": []
+    },
+    "20214": {
+      "key": "I5AB",
+      "code": "VH_RSX_0806",
+      "sourcePage": 9327,
+      "pt": "Fantasma do RSX",
+      "ptAliases": []
+    },
+    "20216": {
+      "key": "4o8B",
+      "code": "VH_ATROCE",
+      "sourcePage": 9327,
+      "pt": "Fantasma do Atroce",
+      "ptAliases": []
+    },
+    "20215": {
+      "key": "848B",
+      "code": "VH_B_YGNIZEM",
+      "sourcePage": 9327,
+      "pt": "Fantasma de Egnigem",
+      "ptAliases": []
+    },
+    "20217": {
+      "key": "5Y8B",
+      "code": "VH_BEELZEBUB_",
+      "sourcePage": 9327,
+      "pt": "Fantasma de Belzebu",
+      "ptAliases": []
+    },
+    "20219": {
+      "key": "BZAB",
+      "code": "VH_GLOOM_U_N",
+      "sourcePage": 9327,
+      "pt": "Fantasma do Pesar",
+      "ptAliases": []
+    },
+    "20220": {
+      "key": "CpAB",
+      "code": "VH_IFRIT",
+      "sourcePage": 9327,
+      "pt": "Fantasma do Ifrit",
+      "ptAliases": []
+    },
+    "20221": {
+      "key": "EJAB",
+      "code": "VH_KTULLANUX",
+      "sourcePage": 9327,
+      "pt": "Fantasma do Gelo",
+      "ptAliases": []
+    },
+    "20222": {
+      "key": "CZAB",
+      "code": "VH_H_HUNTER_EV",
+      "sourcePage": 9327,
+      "pt": "Fantasma da Malícia",
+      "ptAliases": []
+    },
+    "20223": {
+      "key": "GJAB",
+      "code": "VH_MM_CUTIE",
+      "sourcePage": 9327,
+      "pt": "Fantasma do Fofinho",
+      "ptAliases": []
+    },
+    "20224": {
+      "key": "KZAB",
+      "code": "VH_VENOM_KIMERA",
+      "sourcePage": 9327,
+      "pt": "Fantasma da Quimera",
+      "ptAliases": []
+    },
+    "20225": {
+      "key": "8Y8B",
+      "code": "VH_B_SHECIL",
+      "sourcePage": 9327,
+      "pt": "Fantasma da Cecil",
+      "ptAliases": []
+    },
+    "20226": {
+      "key": "748B",
+      "code": "VH_B_RANDEL",
+      "sourcePage": 9327,
+      "pt": "Fantasma do Randel",
+      "ptAliases": []
+    },
+    "20228": {
+      "key": "8o8B",
+      "code": "VH_B_TRENTINI",
+      "sourcePage": 9327,
+      "pt": "Fantasma da Trentini",
+      "ptAliases": []
+    },
+    "20227": {
+      "key": "6o8B",
+      "code": "VH_B_FLAMEL",
+      "sourcePage": 9327,
+      "pt": "Fantasma do Flamel",
+      "ptAliases": []
+    },
+    "20232": {
+      "key": "IZAB",
+      "code": "VH_QUEEN_SCARABA",
+      "sourcePage": 9327,
+      "pt": "Fantasma da Rainha",
+      "ptAliases": []
+    },
+    "20233": {
+      "key": "D5AB",
+      "code": "VH_KRAKEN",
+      "sourcePage": 9327,
+      "pt": "Fantasma do Kraken",
+      "ptAliases": []
+    },
+    "20234": {
+      "key": "J5AB",
+      "code": "VH_TIMEHOLDER",
+      "sourcePage": 9327,
+      "pt": "Fantasma do Vigia",
+      "ptAliases": []
+    },
+    "20235": {
+      "key": "C5AB",
+      "code": "VH_INCAN_SAMURAI",
+      "sourcePage": 9327,
+      "pt": "Fantasma do Samurai",
+      "ptAliases": []
+    },
+    "20236": {
+      "key": "448B",
+      "code": "VH_BACSOJIN",
+      "sourcePage": 9327,
+      "pt": "Fantasma da Lady",
+      "ptAliases": []
+    },
+    "20237": {
+      "key": "948B",
+      "code": "VH_DARK_S_LORD",
+      "sourcePage": 9327,
+      "pt": "Fantasma da Serpente",
+      "ptAliases": []
+    },
+    "20238": {
+      "key": "EZAB",
+      "code": "VH_LADY_TANEE",
+      "sourcePage": 9327,
+      "pt": "Fantasma da Palmeira",
+      "ptAliases": []
+    },
+    "20239": {
+      "key": "B5AB",
+      "code": "VH_GOPINICH",
+      "sourcePage": 9327,
+      "pt": "Fantasma do Rei",
+      "ptAliases": []
+    },
+    "20240": {
+      "key": "EpAB",
+      "code": "VH_LEAK",
+      "sourcePage": 9327,
+      "pt": "Fantasma do Leak",
+      "ptAliases": []
+    },
+    "20245": {
+      "key": "9Y8B",
+      "code": "VH_DAEHYON",
+      "sourcePage": 9327,
+      "pt": "Fantasma de Daehyon",
+      "ptAliases": []
+    },
+    "20244": {
+      "key": "BJAB",
+      "code": "VH_GIOIA",
+      "sourcePage": 9327,
+      "pt": "Fantasma de Gioia",
+      "ptAliases": []
+    },
+    "20242": {
+      "key": "IJAB",
+      "code": "VH_PYURIEL",
+      "sourcePage": 9327,
+      "pt": "Fantasma da Pyuriel",
+      "ptAliases": []
+    },
+    "20243": {
+      "key": "DJAB",
+      "code": "VH_KADES",
+      "sourcePage": 9327,
+      "pt": "Fantasma de Kades",
+      "ptAliases": []
+    },
+    "20247": {
+      "key": "6I8B",
+      "code": "VH_B_CHEN",
+      "sourcePage": 9327,
+      "pt": "Fantasma do Chen",
+      "ptAliases": []
+    },
+    "20248": {
+      "key": "5o8B",
+      "code": "VH_B_ALPHOCCIO",
+      "sourcePage": 9327,
+      "pt": "Fantasma do Alphoccio",
+      "ptAliases": []
+    },
+    "20249": {
+      "key": "648B",
+      "code": "VH_B_GERTIE",
+      "sourcePage": 9327,
+      "pt": "Fantasma da Gertie",
+      "ptAliases": []
+    },
+    "20246": {
+      "key": "548B",
+      "code": "VH_B_CELIA",
+      "sourcePage": 9327,
+      "pt": "Fantasma da Celia",
+      "ptAliases": []
+    },
+    "20229": {
+      "key": "9I8B",
+      "code": "VH_CHARLESTON3",
+      "sourcePage": 9327,
+      "pt": "Fantasma do Robô",
+      "ptAliases": []
+    },
+    "20231": {
+      "key": "JJAB",
+      "code": "VH_S_NYDHOG",
+      "sourcePage": 9327,
+      "pt": "Fantasma da Sombra",
+      "ptAliases": []
+    },
+    "20230": {
+      "key": "CJAB",
+      "code": "VH_GRAND_PERE",
+      "sourcePage": 9327,
+      "pt": "Fantasma do Piano",
+      "ptAliases": []
+    },
+    "20241": {
+      "key": "FZAB",
+      "code": "VH_MECHASPIDER",
+      "sourcePage": 9327,
+      "pt": "Fantasma da Aranha",
+      "ptAliases": []
     }
   },
   "statTooltips": {

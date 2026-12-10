@@ -44,6 +44,7 @@ ABBREVIATIONS = {("645", "concentração"), ("656", "despertar"), ("657", "fúri
 # Confirmed source variants for the same object, including the singular of
 # plural client names and equipment names used by specific bROWiki guides.
 NAME_VARIANTS = {
+    *((str(number), "lágrima de fada") for number in range(12876, 12883)),
     ("6000", "cinza da escuridão"), ("2255", "asa de demônio"), ("2286", "orelha de elfo"),
     ("660", "vela do marquês"), ("22515", "chave distorcida"), ("19097", "gravata macabra"),
     ("27020", "carta t_w_o"), ("20844", "sacola mágica do antonio"),
