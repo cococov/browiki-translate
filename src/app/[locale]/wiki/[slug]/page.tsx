@@ -1,3 +1,4 @@
+import { socialMetadata } from "@/lib/social-cards";
 import { readFile } from "node:fs/promises";
 import { CalendarDays, ChevronRight, History } from "lucide-react";
 import type { Metadata } from "next";
@@ -41,11 +42,13 @@ async function resolveArticle({ params }: Props) {
 export async function generateMetadata(props: Props): Promise<Metadata> {
   const { locale, entry } = await resolveArticle(props);
   const title = getTitle(entry, locale);
-  if (locale === "pt") return { title, robots: { index: false, follow: true } };
   if (entry.redirect || entry.id === home.id) return {};
+  const social = await socialMetadata(locale, String(entry.id));
+  if (locale === "pt") return { ...social, title, robots: { index: false, follow: true } };
 
   const article = getTranslation(entry.id, locale) ?? getReference(entry.id, locale);
   return {
+    ...social,
     title,
     description: article?.description,
     robots: article ? undefined : { index: false, follow: true },
