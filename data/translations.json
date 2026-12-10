@@ -22576,22 +22576,24 @@
     "htmlFile": "es/6970-4b10b2df0186b3fe4ad2.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:17:57.000Z",
+    "localModifiedAt": "2026-12-10T21:03:11.189Z",
     "id": 6987,
     "locale": "en",
-    "sourceRevision": 51770,
+    "sourceRevision": 52363,
     "title": "Random Options",
     "description": "See which weapons and equipment can receive random options and which bonuses each can roll.",
-    "htmlFile": "en/6987-e1c8f6f6fccbed58b9d6.html"
+    "sourceImportedAt": "2026-12-10T21:03:11.189Z",
+    "htmlFile": "en/6987-ce5b17c844bdb574a79b.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:17:57.000Z",
+    "localModifiedAt": "2026-12-10T21:03:11.189Z",
     "id": 6987,
     "locale": "es",
-    "sourceRevision": 51770,
+    "sourceRevision": 52363,
     "title": "Bonificaciones aleatorias",
     "description": "Consulta qué armas y piezas de equipo admiten bonificaciones aleatorias y qué efectos pueden recibir.",
-    "htmlFile": "es/6987-8cf8cdb7ce2073a130bd.html"
+    "sourceImportedAt": "2026-12-10T21:03:11.189Z",
+    "htmlFile": "es/6987-6bfad1c725354f961d90.html"
   },
   {
     "localModifiedAt": "2026-12-03T14:08:21.000Z",

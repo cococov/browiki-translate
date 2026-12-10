@@ -1484,7 +1484,7 @@ source = "RODEX"
 description = ["Use the in-game RODEX mailbox to send zeny, items, or messages to other characters.", "Usa el buzón RODEX del juego para enviar zeny, objetos o mensajes a otros personajes."]
 
 ["6987"]
-revision = 51770
+revision = 52363
 source = "Bônus Aleatórios"
 description = ["See which weapons and equipment can receive random options and which bonuses each can roll.", "Consulta qué armas y piezas de equipo admiten bonificaciones aleatorias y qué efectos pueden recibir."]
 
