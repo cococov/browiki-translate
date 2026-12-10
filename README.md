@@ -136,6 +136,12 @@ El Dockerfile construye la salida standalone de Next.js con el catálogo local. 
 
 La compilación pregenera las fichas con contenido publicado en español e inglés. Las fichas en portugués y las fichas que todavía enlazan al original se generan y quedan en la caché de Next.js desde la primera visita. El buscador consulta el catálogo local en cada solicitud. Los cambios de catálogo o traducción se publican con un nuevo despliegue. La fecha local de cada edición se guarda como `localModifiedAt` en `data/translations.json`. Se recuperó inicialmente del historial de Git. La importación la actualiza si cambian el título, el resumen, el cuerpo, la revisión de origen asociada o el estado editorial. El pie general muestra la fecha más reciente entre las ediciones y la ficha portuguesa muestra la más reciente de sus dos traducciones. Las fechas de bROWiki se conservan por separado.
 
+### Miniaturas al compartir enlaces
+
+La compilación selecciona ilustraciones del contenido local. Si una página necesita otra imagen, agrega su ID numérico y la URL de la ilustración a [`data/social-image-overrides.json`](data/social-image-overrides.json). La misma selección se aplica a los idiomas de ese artículo. Usa una imagen de bROWiki, un icono de objeto de Divine Pride o un archivo del sitio bajo `/media/`.
+
+Reinicia `pnpm dev` o ejecuta `pnpm build` después de cambiar la selección. Si la ilustración falla, la tarjeta conserva el título y la marca.
+
 ### Analítica de la wiki
 
 En Dokploy, configura `UMAMI_INTERNAL_URL=http://rolatools-umami-ingest:8080` y `UMAMI_WEBSITE_ID` con el ID del sitio **ROLA Tools** en Umami. `UMAMI_PREVIOUS_WEBSITE_ID` admite el ID anterior de la wiki para recibir también las vistas de pestañas que aún tienen ese tracker cargado. La wiki lee las variables al ejecutar el contenedor. Si el origen público solo acepta tráfico a través de Cloudflare, configura `TRUSTED_PROXY_IP_HEADER=cf-connecting-ip` para que Umami pueda distinguir visitantes y países.

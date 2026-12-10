@@ -1,3 +1,4 @@
+import { socialMetadata } from "@/lib/social-cards";
 import { ArrowRight, ArrowUpRight, BookOpen, Castle, Gem, Sparkles } from "lucide-react";
 import type { Metadata } from "next";
 import Link from "next/link";
@@ -82,8 +83,9 @@ export async function generateMetadata({ params, searchParams }: Props): Promise
   const [{ locale }, query] = await Promise.all([params, searchParams]);
   if (!isLocale(locale)) notFound();
   const path = articlePath(locale, home.id);
-  if (locale === "pt") return { title: home.title, robots: { index: false, follow: true } };
+  if (locale === "pt") return { ...await socialMetadata(locale, "home"), title: home.title, robots: { index: false, follow: true } };
   return {
+    ...await socialMetadata(locale, "home"),
     title: copy[locale].title,
     description: copy[locale].description,
     alternates: { canonical: path, languages: articleLanguages(home.id) },

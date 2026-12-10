@@ -1,3 +1,4 @@
+import { socialMetadata } from "@/lib/social-cards";
 import { ArrowLeft, ArrowRight } from "lucide-react";
 import type { Metadata } from "next";
 import Link from "next/link";
@@ -30,6 +31,7 @@ export async function generateMetadata({ params, searchParams }: Props): Promise
   if (!isLocale(locale)) notFound();
   if (locale === "pt") redirect("/pt");
   return {
+    ...await socialMetadata(locale, "index"),
     title: copy[locale].index,
     alternates: { canonical: `/${locale}/index`, languages: { es: "/es/index", en: "/en/index" } },
     robots: query.q || query.page ? { index: false, follow: true } : undefined,
