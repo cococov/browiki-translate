@@ -59,6 +59,10 @@ def build(manifest, navigation, originals, item_dir):
         for kind, id_ in DATABASE.findall(original["html"]):
             linked[kind].add(int(id_))
             seen_in[kind, int(id_)].add((page, revision))
+        # The Dasik Sweets link in this revision points to 12122. Include the corrected target too.
+        if (page, revision) == (9242, 51969):
+            linked["item"].add(22551)
+            seen_in["item", 22551].add((page, revision))
         if info := decisions["additionalSkills"].get(str(page)):
             header_text = html.unescape(re.sub(r"<[^>]+>", "", original["html"].split("</table>", 1)[0]))
             if info["revision"] != revision or info["sourceCode"] not in header_text or info["sourceHeader"] not in header_text:
@@ -204,6 +208,11 @@ def build(manifest, navigation, originals, item_dir):
                 for lang in LANGUAGES:
                     if job_names.get(lang) == row[lang]:
                         names[lang] = [row[lang], "client"]
+            elif section == "instances" and (quest := decisions["instanceQuestNames"].get(page_id)):
+                client_names = navigation["quests"][str(quest)]
+                if any(client_names[lang] != row[lang] for lang in LANGUAGES):
+                    raise ValueError(f"Instance name differs from QuestInfo {quest} on {page}")
+                names = named(client_names)
             elif row.get("source"):
                 # Existing citations attest the Spanish spelling; other locales require their own source.
                 names["es"] = [row["es"], row["source"]]
@@ -368,6 +377,11 @@ def build(manifest, navigation, originals, item_dir):
         row = entities.setdefault(key, {})
         if "page" in decision:
             row.update(from_wiki(decision["page"]))
+        if key.startswith("instance:") and decision.get("dialogueKey") and "names" not in decision:
+            witness = navigation["dialogue"][decision["dialogueKey"]]
+            if any(row["names"][lang][0] != witness["names"][lang] for lang in LANGUAGES):
+                raise ValueError(f"Instance name and entrance dialogue disagree for {key}")
+            row.update(names=named(witness["names"], "client-dialogue"), dialogueFile=witness["path"])
         if key.startswith("class:") and decision.get("dialogueKey"):
             job_id = decision["gameId"]
             if navigation["jobs"].get(key.removeprefix("class:")) != job_id:

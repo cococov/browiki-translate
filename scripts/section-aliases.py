@@ -43,6 +43,18 @@ def collect(build, routes):
     return pages, available
 
 
+def section_target(key, section, current, aliases):
+    if section in current:
+        return section
+    # When bROWiki merges headings, register the former Portuguese ID as
+    # an alias of the replacement section. Never guess from translated text.
+    targets = [target for target, values in aliases.get(key, {}).items()
+               if target in current and section in values]
+    if len(targets) != 1:
+        raise ValueError(f"{key}: expected one replacement for retired section {section}, got {targets}")
+    return targets[0]
+
+
 def main():
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument("mode", choices=["snapshot", "update", "check"])
@@ -61,8 +73,7 @@ def main():
     for key, old in before.items():
         now = current[key]
         for section, previous in old.items():
-            if section not in now:
-                raise ValueError(f"{key}: section {section} disappeared from the published revision")
+            section = section_target(key, section, now, aliases)
             if args.mode == "check" and previous not in available[key][section]:
                 failures.append(f"{key}#{previous} missing from rendered section {section}")
             if previous == now[section]:
@@ -72,6 +83,13 @@ def main():
                 if args.mode == "check":
                     failures.append(f"{key}#{previous}")
                 aliases[key][section].append(previous)
+    if args.mode == "check":
+        for key, sections in aliases.items():
+            for section, values in sections.items():
+                rendered = available.get(key, {}).get(section, set())
+                for anchor in values:
+                    if anchor not in rendered:
+                        failures.append(f"{key}#{anchor} missing from rendered section {section}")
     if failures:
         raise ValueError(f"Missing {len(failures)} historical heading links: {failures[:10]}")
     if args.mode == "update":

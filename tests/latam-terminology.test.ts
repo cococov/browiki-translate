@@ -18,9 +18,10 @@ test("Royal Clans and Clanes Reales are used in localized editions and guide lin
     assert.ok(body(id, "es").includes('<a href="/wiki/6752">Clanes Reales</a>'));
     assert.ok(body(id, "en").includes('<a href="/wiki/6752">Royal Clans</a>'));
   }
+  assert.ok(body(6752, "en").includes('<a href="/wiki/97">Guild</a>'));
   assert.equal(getTitle(getEntry(6752)!, "en"), "Royal Clans");
-  assert.match(getTranslation(6752, "en")?.description ?? "", /players who do not have a clan/u);
-  assert.ok(body(6752, "en").includes('players who do not have a <a href="/wiki/97">clan</a>'));
+  assert.match(getTranslation(6752, "en")?.description ?? "", /players who do not have a guild/u);
+  assert.ok(body(6752, "en").includes('players without a <a href="/wiki/97">guild</a> meet'));
 });
 
 test("War of Emperium editions and the TE restriction use localized names", () => {

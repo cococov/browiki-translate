@@ -320,7 +320,7 @@ title = ["The Secret of the Keys", "El secreto de las llaves"]
 description = ["Speak to Grandpa Turtle in Alberta and follow an explorer’s clues on Turtle Island.", "Habla con el Abuelo Tortuga en Alberta y sigue las pistas que dejó un explorador en la Isla Tortuga."]
 
 ["2000"]
-revision = 33302
+revision = 52168
 source = "Lenda de Comodo"
 title = ["The Legend of Comodo", "La leyenda de Comodo"]
 description = ["Talk to the residents of Comodo to piece together the legend of the witch Melopsum.", "Habla con los habitantes de Comodo para reconstruir la leyenda de la bruja Melopsum."]
@@ -357,7 +357,9 @@ description = ["Learn how the four seal quests allow guilds to forge divine item
 ["2126"]
 revision = 44229
 source = "Desafio das Desilusões"
-description = ["The Portuguese guide describes a challenge reached through a sunflower in the guild castle. The source marks it as future content.", "La guía portuguesa describe un desafío al que se accede por un girasol en el castillo del gremio. La fuente lo identifica como contenido futuro."]
+description = ["Explore the trials of Okolnir and the materials for Asprika and Brynhild. This guide predates the update.", "Consulta las pruebas de Okolnir y los materiales para crear Asprika y Brunilda. Esta guía es anterior a la actualización."]
+title = ["The Okolnir Challenge", "El desafío de Okolnir"]
+
 
 ["2127"]
 revision = 21469
@@ -408,6 +410,8 @@ title = ["The Lost Knife", "El cuchillo perdido"]
 revision = 27813
 source = "Espada do Chefe"
 title = ["The Chief’s Sword", "La espada del jefe"]
+description = ["Investigate the theft of the Chief’s sword in Kunlun. A bug in the dungeon search currently prevents quest completion.", "Investiga el robo de la espada del jefe de Kunlun. Un error en la búsqueda en la mazmorra impide completar la misión."]
+
 
 ["2140"]
 revision = 27809
@@ -524,6 +528,8 @@ description = ["Protect Rekenber’s mysterious shipment from its attackers. The
 revision = 50006
 source = "A Empresa"
 description = ["Enter Rekenber’s laboratory through the sewers in Lighthalzen and investigate what happened to its test subjects.", "Entra en el laboratorio de Rekenber por las alcantarillas de Lighthalzen e investiga qué les ocurrió a los sujetos de sus experimentos."]
+title = ["The Company", "La empresa"]
+
 
 ["2168"]
 revision = 41310
@@ -545,7 +551,7 @@ description = ["Meet Hallen on the domestic airship and discover what keeps the 
 revision = 40611
 source = "Infiltrando na Rekenber"
 title = ["Infiltrating Rekenber", "Infiltración en Rekenber"]
-description = ["Find a route into Rekenber’s Regenschirm laboratory from the poorer district of Lighthalzen.", "Busca una entrada al laboratorio Regenschirm de Rekenber desde el barrio pobre de Lighthalzen."]
+description = ["Follow Fishbone’s route through the portals and solve the laboratory puzzle to unlock the Bio Lab.", "Sigue la ruta de Espina de pescado por los portales y resuelve el acertijo para acceder al biolaboratorio."]
 
 ["2172"]
 revision = 27917
@@ -808,9 +814,11 @@ description = ["Investigate the local legend of Iara, a mermaid said to enchant 
 revision = 47714
 source = "Serviço Felino"
 description = ["Contact the agency at the expedition camp to unlock services such as storage and teleportation in the New World.", "Contacta con la agencia en el campamento de la expedición para desbloquear servicios de almacén y teletransporte en el Nuevo Mundo."]
+title = ["Cat Hand Services", "Servicios de la Pata de Gato"]
+
 
 ["2228"]
-revision = 40660
+revision = 52150
 source = "Anel do Rei Sábio"
 description = ["Help build a device that translates the languages of the two peoples in Splendide and Manuk.", "Ayuda a fabricar un dispositivo que traduzca los idiomas de los pueblos de Splendide y Manuk."]
 
@@ -867,7 +875,9 @@ description = ["Start at Eden Group headquarters to reach the New World with hel
 ["2245"]
 revision = 39925
 source = "A Ordem Secreta de Doha"
-description = ["Begin with the NPC “Inspector Doha” at mid_campin (168, 170). The quest requires base level 70.", "Empieza con el personaje «Capitán de la Guardia Avalanche» en mid_campin (168, 170). Necesitas nivel base 70."]
+description = ["Help Inspector Doha investigate the thief in El Dicastes and unlock Scaraba Hole.", "Ayuda al inspector Doha a investigar al ladrón de El Dicastes y desbloquea el Agujero de Scaraba."]
+title = ["Secret Order from Doha", "Orden secreta de Doha"]
+
 
 ["2246"]
 revision = 27999
@@ -930,6 +940,8 @@ description = ["Cross the maze in Bifröst, where adventurers lose their way in 
 revision = 39008
 source = "Reunião Regular dos Gatos"
 description = ["Begin with the NPC “Dolangmal” at prontera (114, 77). The quest requires base level 60.", "Empieza con el personaje «Dolangmal» en prontera (114, 77). Necesitas nivel base 60."]
+title = ["Malangdo regular meeting", "Reunión ordinaria de Malangdo"]
+
 
 ["2261"]
 revision = 39020
@@ -1066,12 +1078,14 @@ title = ["Rumors About the King", "Rumores sobre el rey"]
 revision = 31013
 source = "Pesquisador Avant"
 title = ["Researcher Avant", "El investigador Avant"]
-description = ["Speak to King Jun Kardui and investigate who is funding research into Eclage’s central orb.", "Habla con el rey Jun Kardui e investiga quién financia los estudios sobre la esfera central de Eclage."]
+description = ["Speak to Mayor Jun Kardui and investigate who is funding research into Eclage’s central orb.", "Habla con «Mayor Jun Kardui» e investiga quién financia los estudios sobre la esfera central de Eclage."]
 
 ["2299"]
 revision = 34268
 source = "Prisioneiro Suspeito"
 title = ["The Suspicious Prisoner", "El prisionero sospechoso"]
+description = ["Find Clever in Eclage Prison and help Hiel unlock enchantments for the Ettlang Keepsake.", "Busca a Inteligente en la prisión de Eclage y ayuda a Hiel a desbloquear los encantamientos de Recuerdos de Ettlang."]
+
 
 ["2300"]
 revision = 28018
@@ -1110,6 +1124,8 @@ description = ["Guild leaders have one hour to capture castles in the assigned t
 revision = 40639
 source = "Fábrica do Terror"
 description = ["Speak to Catherine Jet Johnson in Lutie to begin the story of a toymaker and a doll he treats as his daughter.", "Habla con Catherine Jet Johnson en Lutie para conocer la historia de un juguetero que trata a una muñeca como si fuera su hija."]
+title = ["Horror Toy Factory", "Fábrica de Juguetes de Terror"]
+
 
 ["2308"]
 revision = 37398
@@ -1151,7 +1167,7 @@ description = ["Advance from Novice to Gunslinger. You need job level 10 to take
 ["2325"]
 revision = 38865
 source = "Mudança de Classe: Ninjas"
-description = ["Advance from Novice to Ninja. You need job level 10 to take the job change quest.", "Completa el cambio de Principiante a Ninja. Para aceptar la misión necesitas nivel de clase 10."]
+description = ["Travel to Amatsu to become a Ninja, then train at the Ninja Guild until Job Level 40.", "Viaja a Amatsu para convertirte en Ninja y entrena en el gremio hasta el nivel de clase 40."]
 
 ["2326"]
 revision = 49775
@@ -1406,7 +1422,7 @@ description = ["Use the survivors’ records to relive events inside the undergr
 ["6530"]
 revision = 39901
 source = "Investigando o Passado"
-description = ["Join Du Lian’s team as they investigate the buildings left by the inhabitants of Verus.", "Acompaña al equipo de Du Lian en la investigación de los edificios que dejaron los habitantes de Verus."]
+description = ["Join Deu and the team as they investigate the buildings left behind by the people of Verus.", "Acompaña a Deu y a su equipo en la investigación de los edificios que dejaron los habitantes de Verus."]
 
 ["6531"]
 revision = 27840
@@ -1427,6 +1443,7 @@ description = ["Begin with the NPC “Krotzel” at verus02 (79, 31). The quest 
 ["6534"]
 revision = 39902
 source = "Registro de Memórias"
+title = ["Memory Records", "Registros de Recuerdos"]
 description = ["Begin with the NPC “Ian Atnad” at verus04 (144, 193). The quest requires base level 140.", "Empieza con el personaje «Ian Atnad» en verus04 (144, 193). Necesitas nivel base 140."]
 
 ["6636"]
@@ -1527,7 +1544,7 @@ description = ["Speak to prisoner 243AD265 in Prontera Prison to begin the reque
 ["7235"]
 revision = 41088
 source = "Salvando Vidas"
-description = ["Reach the ruined version of Prontera and find the guard Spiegel to begin the rescue mission.", "Llega a la versión destruida de Prontera y busca al guardia Spiegel para iniciar la misión de rescate."]
+description = ["Talk to Guard Captain Spiegel in Invaded Prontera to receive one of four rescue quests each day.", "Habla con el Capitán de la Guardia Spiegel en Prontera Destruida para recibir una de las cuatro misiones de rescate cada día."]
 
 ["7236"]
 revision = 27867
@@ -1552,7 +1569,9 @@ title = ["Buongiorno", "Buongiorno"]
 ["7641"]
 revision = 28080
 source = "Clube dos Farfelle"
-description = ["Help the Farfelle in Lasagna find out why the Conchiolina has not set sail.", "Ayuda a los Farfelle de Lasagna a averiguar por qué el Conchiolina sigue sin zarpar."]
+description = ["Help the Parfaille Vigilantes discover why the Con-Chliina has not set sail from Lasagna.", "Ayuda a los justicieros de Farfalle a descubrir por qué el Con-Chliina sigue sin zarpar de Lasagna."]
+title = ["Parfaille Vigilantes", "Justicieros de Farfalle"]
+
 
 ["7642"]
 revision = 27860
@@ -1587,7 +1606,7 @@ source = "Aventuras em Lasagna"
 description = ["Visit the chef in Lasagna to receive a daily task suited to your character’s base level.", "Visita al chef de Lasagna para recibir un encargo diario adecuado al nivel base de tu personaje."]
 
 ["7703"]
-revision = 52109
+revision = 52285
 source = "Logue e Ganhe"
 title = ["Daily Login", "Inicio de sesión diario"]
 description = ["Check in daily to receive a Daily Login Card by RODEX and exchange it for rewards.", "Registra tu asistencia diaria para recibir por RODEX una Tarjeta de Login Diario y canjearla por recompensas."]
@@ -1595,8 +1614,8 @@ description = ["Check in daily to receive a Daily Login Card by RODEX and exchan
 ["7716"]
 revision = 47525
 source = "Chocomania"
-title = ["Chocomania", "Chocomanía"]
-description = ["Guide to the limited-time Chocomania event and the series of requests Chocolai offers in Prontera.", "Guía del evento temporal Chocomanía y de la serie de encargos que ofrece Chocolai en Prontera."]
+title = ["Sweets Festival", "Festival de los Dulces"]
+description = ["Follow Chocola’s requests in the limited-time Sweets Festival, deliver sweets and exchange festival coins.", "Completa los encargos de Chocolai en el Festival de los Dulces, entrega dulces y canjea monedas del festival."]
 
 ["7864"]
 revision = 47346
@@ -1616,7 +1635,7 @@ description = ["Disguise yourself as an Orc Warrior and save the village from an
 ["7894"]
 revision = 39779
 source = "Gestão de Lojas"
-description = ["Begin with the NPC “Department of Employment Masha” at alberta_in (20, 19). The quest requires base level 40.", "Empieza con el personaje «Departamento de Empleo Masha» en alberta_in (20, 19). Necesitas nivel base 40."]
+description = ["Complete a weekly quest or buy passes with Zeny to set up a street shop.", "Completa una misión semanal o compra pases con Zeny para abrir una tienda callejera."]
 
 ["7895"]
 revision = 39843
@@ -1639,7 +1658,7 @@ source = "Mudar de Elemento"
 description = ["Monsters use different versions of this skill to change their own elemental property.", "Los monstruos usan distintas versiones de esta habilidad para cambiar su propia propiedad elemental."]
 
 ["8167"]
-revision = 51610
+revision = 52120
 source = "Baforada"
 description = ["The monster deals ranged physical damage in a straight line covering a 3 × 14 area.", "El monstruo inflige daño físico a distancia en línea recta, en un área de 3 × 14 celdas."]
 
@@ -1675,7 +1694,7 @@ title = ["Teleportation Ban", "Prohibición de la teletransportación"]
 description = ["Find out why an agreement with Rekenber prevents teleportation to cities within the Republic of Schwartzwald.", "Descubre por qué un acuerdo con Rekenber impide ofrecer teletransporte a las ciudades de la República de Schwartzwald."]
 
 ["8386"]
-revision = 47336
+revision = 52361
 source = "Clana Nemieri"
 title = ["Clana Nemieri", "Clana Nemieri"]
 
@@ -1689,6 +1708,8 @@ description = ["Visit Clana Nemieri and help the Levedev twins, two children in 
 revision = 52098
 source = "Quarto Crescente"
 description = ["Investigate the nightmares of Rachel’s spiritual leader and the creature trapped in the ice cave that causes them.", "Investiga las pesadillas de la líder espiritual de Rachel y su relación con una criatura atrapada en la cueva de hielo."]
+title = ["EDDA Arunafeltz", "Edda Arunafeltz"]
+
 
 ["8529"]
 revision = 41158
@@ -1740,12 +1761,14 @@ description = ["Begin with the NPC “Grimm” at gef_dun01 (132, 223). The ques
 ["8818"]
 revision = 45122
 source = "Feira do Melão"
-description = ["Collect ten yellow melons from the Melorings that appear in fields and dungeons during the Melon Festival.", "Recoge diez melones amarillos de los Melorings que aparecen en campos y mazmorras durante el Festival del Melón."]
+description = ["Archived Melon Festival guide covering Lavender’s deliveries, the Big Melon Contest and the rewards for exchanging Melon Festival Coins.", "Guía del Festival del Melón, ya finalizado. Incluye los encargos de Lavanda, el Concurso del Gran Melón y las recompensas por canjear Monedas Dulces."]
 
 ["8911"]
 revision = 48247
 source = "Festa da Pipoca"
-description = ["Travel to Comodo with help from the messengers in the main cities to take part in the Popcorn Festival.", "Los mensajeros de las ciudades principales ofrecen transporte a Comodo para participar en el Festival de Palomitas."]
+description = ["This event has ended. During the Popcorn Festival, players could visit Comodo, climb Korodo Volcano and exchange Blazing Beads for rewards.", "Este evento terminó. Durante la Fiesta de Palomitas se podía visitar Comodo, subir al Volcán Korodo y canjear Piroclastos por recompensas."]
+title = ["Popcorn Festival", "Fiesta de Palomitas"]
+
 
 ["8925"]
 revision = 41318
@@ -1759,7 +1782,7 @@ source = "Ilusión"
 description = ["Investigate disappearances linked to Rekenber at the request of the president of the republic.", "Investiga las desapariciones relacionadas con Rekenber a petición del presidente de la república."]
 
 ["8934"]
-revision = 47335
+revision = 52353
 source = "Aventuras no Distrito"
 description = ["Reach the COR district through the portal in the field outside Einbroch and take on the requests there.", "Llega al distrito COR por el portal de las afueras de Einbroch y acepta los encargos de la zona."]
 
@@ -1792,7 +1815,7 @@ description = ["Contact Elyumina to obtain equipment, enchant Illusion gear and 
 ["9003"]
 revision = 41159
 source = "Ilusão do Gelo"
-description = ["Help two adventurers lost in the ice cave and learn how its four frozen crystals summon a boss.", "Ayuda a dos aventureros perdidos en la cueva de hielo y descubre cómo invocar a un jefe mediante los cuatro cristales congelados."]
+description = ["Help Vrid and Zeith in Frozen Memory and learn how to summon Awakened Ktullanux with four Orbs of Seal.", "Ayuda a Vrid y Zeith en Ilusión de hielo y descubre cómo invocar a Ktullanux Despierto con cuatro Orbes de Sello."]
 
 ["9012"]
 revision = 41315
@@ -1813,7 +1836,7 @@ description = ["Help the spirits of four recruits from Prontera Cathedral return
 revision = 49867
 source = "Festival das Cerejeiras"
 title = ["Cherry Blossom Festival", "Festival de los cerezos en flor"]
-description = ["Meet Arles Orleans in Prontera to begin the Cherry Blossom Festival quests.", "Busca a Arles Orleans en Prontera para empezar las misiones del Festival de los cerezos en flor."]
+description = ["Archived bRO Cherry Blossom Festival guide. Arles Orléans exchanges flowers for rice cakes and a chance to obtain a costume hat.", "Guía del Festival de los cerezos en flor de bRO. Arles Orléans intercambia ramitas por mochis y ofrece la posibilidad de obtener un sombrero de disfraz."]
 
 ["9133"]
 revision = 40473
@@ -1850,7 +1873,7 @@ description = ["Begin with the NPC “Chef BabiQ” at comodo (206, 304). The qu
 ["9145"]
 revision = 32012
 source = "Missão Regional de Al De Baran"
-description = ["Help an elderly woman in Al De Baran and investigate an unusual school near the border between the kingdom and the republic.", "Ayuda a una anciana de Aldebaran e investiga un colegio poco común cerca de la frontera entre el reino y la república."]
+description = ["Help the Checkpoint Guard near Al De Baran, complete hunting quests and investigate Kiel Hyre Academy.", "Ayuda al Guardia de control cerca de Al De Baran, completa misiones de caza e investiga la Academia Kiel Hyre."]
 
 ["9146"]
 revision = 32013
@@ -1877,6 +1900,8 @@ description = ["Help exchange students from Moscovia, Port Malaya and Amatsu fin
 revision = 39153
 source = "Missão Regional de Prontera"
 description = ["Join the Prontera cavalry’s efforts to monitor the orc and goblin villages outside the capital.", "Colabora con la caballería de Prontera en la vigilancia de las aldeas de orcos y goblins situadas fuera de la capital."]
+title = ["Prontera Regional Quest", "Misión regional de Prontera"]
+
 
 ["9153"]
 revision = 49866
@@ -1897,7 +1922,9 @@ title = ["Beyond the Limit", "Más allá del límite"]
 ["9242"]
 revision = 51969
 source = "Festival da Colheita"
-description = ["Meet Lana in Alberta to begin the Harvest Festival activities described in this event guide.", "Busca a Lana en Alberta para empezar las actividades del Festival de la Cosecha descritas en esta guía."]
+description = ["Archived bRO event. Help Lana in Alberta to unlock daily quests and exchange tickets for prizes.", "Evento de bRO ya finalizado. Ayuda a Lana en Alberta para desbloquear misiones diarias y canjear boletos por premios."]
+title = ["Harvest Festival", "Festival de la Cosecha"]
+
 
 ["9285"]
 revision = 38629
@@ -1918,7 +1945,9 @@ description = ["Detect hidden opponents. They remain untargetable until revealed
 ["9355"]
 revision = 47501
 source = "Sonho Sombrio"
-description = ["Join Mingmin and friends in the Dream World and investigate the queen revered by its residents.", "Acompaña a Mingmin y sus amigos al Mundo de los Sueños e investiga la historia de la reina que veneran sus habitantes."]
+description = ["Join Loreche and Eugenie in The Shadowed Dream. Defeat Awakened Pere and trade 50 Teeth of Jitterbug with Pimpernel.", "Acompaña a Loreche y Eugenie en El Sueño Sombrío. Derrota a Gran Pere y cambia 50 Dientes de Jitterbug con Pimpinela."]
+title = ["The Shadowed Dream", "El Sueño Sombrío"]
+
 
 ["9415"]
 revision = 39832
@@ -1929,8 +1958,8 @@ description = ["Archived guide to the one-character instance from the Sonic coll
 ["9590"]
 revision = 41493
 source = "Sociedade de Monstros"
-title = ["Monster Society", "Sociedad de monstruos"]
-description = ["Join a research organization in Juno that is studying the rise in monster numbers and aggression.", "Colabora con una organización científica de Juno que investiga el aumento de la población de monstruos y su agresividad."]
+title = ["Juno Monster Society", "Sociedad de monstruos de Juno"]
+description = ["Hunt 80 monsters on the assigned map for the Juno Monster Society. Plants, mushrooms and event monsters do not count.", "Caza 80 monstruos en el mapa asignado para la Sociedad de monstruos de Juno. Las plantas, los hongos y los monstruos de eventos no cuentan."]
 
 ["9610"]
 revision = 37327
@@ -1967,7 +1996,9 @@ description = ["Speak to Feynman on Tuesday to begin the quest for Hervor Alvitr
 ["9863"]
 revision = 39830
 source = "Como Treinar seu Dragão"
-description = ["Speak to Benjamin in Hugel to begin the dragon-training event described in this guide.", "Habla con Benjamin en Hugel para empezar el evento de adiestramiento de dragones que describe la guía."]
+description = ["This archived Hugel event featured Hiccup and Toothless. The event has ended.", "Este evento de Hugel protagonizado por Hipo y Chimuelo ya terminó. La guía se conserva como referencia."]
+title = ["How to Train your Dragon", "Cómo Entrenar a tu Dragón"]
+
 
 ["9886"]
 revision = 44312
@@ -2019,11 +2050,13 @@ description = ["Board the fortress Bijou used to invade Prontera and confront th
 revision = 46223
 source = "Glastheim Infantil"
 description = ["Newer adventurers can experience an alternate version of the story of Glast Heim’s downfall in this instance.", "Esta instancia permite a los aventureros principiantes conocer una versión alternativa de la caída de Glast Heim."]
+title = ["Old Glastheim Beginner", "Old Glastheim Beginner"]
+
 
 ["9970"]
 revision = 40939
 source = "Fábrica Infantil"
-description = ["Experience an alternate version of the Horror Toy Factory story for adventurers from base level 70.", "Descubre una versión alternativa de la historia de la Fábrica del Terror para aventureros a partir del nivel base 70."]
+description = ["Experience an alternate version of the Horror Toy Factory story for adventurers from base level 70.", "Descubre una versión alternativa de la historia de la Fábrica de Juguetes de Terror para aventureros a partir del nivel base 70."]
 
 ["9977"]
 revision = 41316
@@ -2034,6 +2067,8 @@ description = ["Begin with the NPC “Mirko” at anthell02 (177, 190). The ques
 revision = 41614
 source = "Ilusão do Mar"
 description = ["A fishing rod in the sea near Izlude leads a group of fishermen to search for their missing friend.", "Una caña de pescar en el mar cerca de Izlude lleva a un grupo de pescadores a buscar a su amigo desaparecido."]
+title = ["Illusion of Underwater", "Ilusión submarina"]
+
 
 ["9983"]
 revision = 43602
@@ -2080,12 +2115,12 @@ source = "Queda de Glastheim"
 description = ["Follow Oscar into the past again and investigate Glast Heim’s fall. This version requires base level 170.", "Vuelve al pasado con Oscar e investiga la caída de Glast Heim. Esta versión requiere nivel base 170."]
 
 ["10050"]
-revision = 47511
+revision = 52362
 source = "Evento de Evolução"
 title = ["Leveling Event", "Evento de subida de nivel"]
 
 ["10052"]
-revision = 43731
+revision = 52169
 source = "Carnaval"
 description = ["Meet the event organizer in Brasilis to begin the Carnival activities described in the guide.", "Busca al organizador del evento en Brasilis para empezar las actividades de Carnaval que describe la guía."]
 
@@ -2116,9 +2151,11 @@ source = "Silêncio na Biblioteca"
 description = ["Speak to Tamarin in Varmunt’s mansion to begin the investigation in the library.", "Habla con Tamarin en la mansión de Varmunt para empezar la investigación de la biblioteca."]
 
 ["10100"]
-revision = 47334
+revision = 52352
 source = "Aventuras na Mansão"
 title = ["Adventures in the Mansion", "Aventuras en la mansión"]
+description = ["Find the daily quests in Varmunt’s Mansion, their prerequisites, hunting targets and rewards.", "Consulta los requisitos, objetivos y recompensas de las misiones diarias de la Mansión de Varmunt."]
+
 
 ["10101"]
 revision = 43690
@@ -2140,7 +2177,9 @@ description = ["Help Sigma persuade Kappa and Lambda to spare their creator’s 
 ["10104"]
 revision = 47762
 source = "Ortus Aqua"
-description = ["Meet the automaton Seiyu in Varmunt’s mansion and choose from daily requests, with hunting tasks at base levels 130 and 180.", "Busca al autómata Seiyu en la mansión de Varmunt y elige entre sus encargos diarios, con misiones de caza de nivel base 130 y 180."]
+description = ["Talk to Seiyu in Varmunt’s mansion to take daily Floating Garden quests. Normal mode requires level 130 and Hard mode requires level 180.", "Habla con Seiyu en la mansión de Varmunt para aceptar misiones diarias del Jardín Suspendido. El modo normal requiere nivel 130 y el difícil, nivel 180."]
+title = ["Floating Garden", "Jardín Suspendido"]
+
 
 ["10105"]
 revision = 43722
@@ -2173,9 +2212,11 @@ description = ["Archived guide to the Gatchaman collaboration in Morroc, includi
 revision = 48763
 source = "Memórias de Thanatos"
 description = ["Discover how Thanatos’s feelings took on a life of their own after his battle against Satan Morroc.", "Descubre cómo cobraron vida los sentimientos de Thanatos después de su batalla contra Satan Morroc."]
+title = ["Memories of Thanatos", "Recuerdos de Thanatos"]
+
 
 ["10216"]
-revision = 44285
+revision = 52149
 source = "Glastheim Infernal"
 description = ["Investigate a rift in time with Oscar and enter a world where Varmunt, Schmidt and Heinrich never existed.", "Investiga con Oscar una grieta en el tiempo y entra en un mundo donde Varmunt, Schmidt y Heinrich nunca existieron."]
 
@@ -2431,6 +2472,8 @@ description = ["Enter the illegal magic tournament held late at night in Geffen 
 revision = 49703
 source = "Queda do Aeroplano"
 description = ["After Captain Ferlock’s airship crashes, help the expedition explore the island and investigate the monsters affected by the shattered Stone of Ymir.", "Tras la caída de la aeronave del capitán Ferlock, ayuda a la expedición a explorar la isla e investigar a los monstruos afectados por los fragmentos de la Piedra de Ymir."]
+title = ["Airship Crash", "Caída de la Aeronave"]
+
 
 ["11824"]
 revision = 49962
@@ -2450,29 +2493,29 @@ source = "Patrulha da Águia"
 description = ["Join the patrol protecting Issgard from a mysterious serpent cult.", "Únete a la patrulla que protege a Issgard de una misteriosa secta de la serpiente."]
 
 ["11853"]
-revision = 51950
+revision = 52347
 source = "Batalha de Simulação"
 description = ["Find Arorong in the Serpent’s Nest, activate the summoning device and battle the simulated Juncea.", "Busca a Arorong en el Nido de la Serpiente, activa el dispositivo de invocación y combate contra la simulación de Juncea."]
 
 ["11854"]
-revision = 51961
+revision = 52346
 source = "Operação Destruição"
 description = ["Infiltrate the airship used by Illusion and destroy the main core that controls its flight.", "Infíltrate en la aeronave de Ilusión y destruye el núcleo principal que controla el vuelo."]
 
 ["11875"]
-revision = 52065
+revision = 52188
 source = "Equipamentos Invernais"
 title = ["Winter Equipment", "Equipo de invierno"]
 description = ["Bring materials from Issgard to Vellgunde’s laboratory inside the Ice Castle to obtain winter equipment.", "Lleva materiales de Issgard al laboratorio de Vellgunde, dentro del castillo de hielo, para conseguir equipo de invierno."]
 
 ["11897"]
-revision = 51923
+revision = 52344
 source = "Santa da Purificação"
 title = ["Purifying Saint", "Santa de la Purificación"]
 description = ["Find out why the cardinal who purifies Rgan cores in the Serpent’s Nest missed her appointment.", "Averigua qué le ocurrió a la cardenal que purifica núcleos de rgan en el Nido de la Serpiente y por qué faltó a la cita."]
 
 ["11898"]
-revision = 51921
+revision = 52345
 source = "Esconderijo Subterrâneo"
 title = ["Underground Hideout", "Escondite subterráneo"]
 description = ["Begin with the NPC “Horuru” at icas_in (32, 184). The quest requires base level 200.", "Empieza con el personaje «Horuru» en icas_in (32, 184). Necesitas nivel base 200."]
@@ -2481,6 +2524,8 @@ description = ["Begin with the NPC “Horuru” at icas_in (32, 184). The quest 
 revision = 51924
 source = "Mar Congelado"
 description = ["Begin with the NPC “Shururu” at icas_in (27, 116). The quest requires base level 200.", "Empieza con el personaje «Syururu» en icas_in (27, 116). Necesitas nivel base 200."]
+title = ["Frozen Sea", "Mar congelado"]
+
 
 ["11900"]
 revision = 51925
@@ -2488,9 +2533,9 @@ source = "Procura-se Ajuda"
 description = ["Find Lehar in the Ice Castle and help the travelers who got lost after passing through Issgard’s barrier.", "Busca a Lehar en el castillo de hielo y ayuda a los viajeros que se extraviaron tras atravesar la barrera de Issgard."]
 
 ["11901"]
-revision = 51928
+revision = 52343
 source = "Ninho da Serpente"
-description = ["Explore the area where high-ranking Rgans live. The quest requires base level 200.", "Explora la zona donde viven los rgan de alto rango. La misión requiere nivel base 200."]
+description = ["Unlock daily quests in the Serpent’s Nest with a Rgan Transformation Scroll.", "Usa un pergamino de transformación en Rgan para desbloquear misiones diarias en el Nido de la serpiente."]
 
 ["12007"]
 revision = 52101
@@ -2548,7 +2593,7 @@ source = "Posição de Defesa"
 description = ["Increases equipment DEF and reduces equipment ATK. Requires a shield. Changing shields ends the stance.", "Aumenta la DEF que te otorga el equipo y reduce su ATQ. Requiere un escudo. Cambiar de escudo cancela la postura."]
 
 ["10419"]
-revision = 51753
+revision = 52286
 source = "Golpe do Destino"
 description = ["Strikes enemies in a 7x7-cell area. The attack hits 3, 5 or 7 times depending on the number of visible enemies. Requires Attack Stance.", "Golpea a los enemigos en un área de 7x7 celdas. El ataque asesta 3, 5 o 7 golpes según el número de enemigos visibles. Requiere Posición de Ataque."]
 
@@ -2684,7 +2729,7 @@ source = "Postura Estelar"
 description = ["Enables stellar skills and increases your attack speed by 6–10% while the stance is active.", "Habilita las habilidades estelares y aumenta tu velocidad de ataque un 6–10% mientras dura la postura."]
 
 ["8562"]
-revision = 47219
+revision = 52251
 source = "Registro Solar, Lunar e Estelar"
 description = ["Clears designated maps at level 1, designated monsters at level 2, and both at level 3.", "Borra los mapas designados en el nivel 1, los monstruos en el nivel 2 y ambas selecciones en el nivel 3."]
 
@@ -3151,7 +3196,7 @@ source = "Tormenta"
 description = ["Creates a field that deals Wind magic damage every 0.3 seconds for 3 seconds. Each hit can inflict Torrent.", "Crea un campo que inflige daño mágico de Viento cada 0,3 segundos durante 3 segundos. Cada impacto puede causar Corriente intensa."]
 
 ["8583"]
-revision = 51418
+revision = 52247
 source = "Explosão Solar"
 description = ["Chain this skill immediately after Blaze Kick to deal melee physical damage to enemies in a 7×7 area.", "Encadena esta habilidad justo después de Patada Abrasadora para infligir daño físico cuerpo a cuerpo en un área de 7×7 celdas."]
 
@@ -3171,22 +3216,22 @@ source = "Serenata de Jawaii"
 description = ["Increases S.MATK and movement speed for you and nearby party members for 180 seconds. A nearby partner increases the effect.", "Aumenta tu S.ATQM y tu velocidad de movimiento y las de tu grupo cercano durante 180 segundos. Otro intérprete cercano aumenta el efecto."]
 
 ["8591"]
-revision = 51426
+revision = 52253
 source = "Eswhoo"
 description = ["Cast Eswhoo after Espa to deal area magic damage. It spends 2 Soul Energy, or 1 at level 10, and enables Esma for 5 seconds.", "Lanza Eswhoo después de Espa para infligir daño mágico en área. Consume 2 de Energía del alma, o 1 a nivel 10, y habilita Esma durante 5 segundos."]
 
 ["8592"]
-revision = 51427
+revision = 52254
 source = "Necroexplosão"
 description = ["Deals Dark magic damage in a 7×7 area around the target. Enemies affected by Evil Curse take extra damage.", "Inflige daño mágico de elemento Oscuro en un área de 7×7 celdas alrededor del objetivo. Maldición de Alma aumenta el daño."]
 
 ["8580"]
-revision = 51422
+revision = 52250
 source = "Eclipse Lunar"
 description = ["Deals melee physical damage in a 7×7 area. New Moon lets you move while hidden for 15 seconds and drains 1 SP per second.", "Inflige daño físico cuerpo a cuerpo en un área de 7×7 celdas. Luna nueva te oculta durante 15 segundos y consume 1 SP por segundo."]
 
 ["8590"]
-revision = 51425
+revision = 52252
 source = "Espa"
 description = ["Deals magic damage to a monster and opens a 5-second window to cast Eswhoo. Levels 1–9 consume 1 Soul Energy.", "Inflige daño mágico a un monstruo y permite lanzar Eswhoo durante 5 segundos. Los niveles 1 a 9 consumen 1 unidad de Energía del alma."]
 
@@ -3231,7 +3276,7 @@ source = "Tiro Neutralizante"
 description = ["Fires one shotgun bullet to deal ranged physical damage. A hit has a chance to remove certain buffs and other effects from the target.", "Dispara una bala de escopeta para infligir daño físico a distancia. Si acierta, puede eliminar ciertos beneficios y otros efectos del objetivo."]
 
 ["10545"]
-revision = 51509
+revision = 52340
 source = "Fúria Estridente"
 description = ["Fires one equipped arrow to deal magic damage. Its blast grows stronger with up to five targets marked by Sound Stigma and consumes those marks.", "Dispara una flecha equipada e inflige daño mágico. La explosión aumenta su daño con hasta cinco objetivos con Marca Sonora y consume esas marcas."]
 
@@ -3241,12 +3286,12 @@ source = "Stasis"
 description = ["Prevents affected characters from casting certain skills. Outside PvP maps, Stasis affects only monsters.", "Impide que los personajes afectados lancen ciertas habilidades. Fuera de los mapas de PvP, Stasis solo afecta a los monstruos."]
 
 ["6835"]
-revision = 51428
+revision = 52259
 source = "Descarregar Tambor"
 description = ["Consumes 3 bullets to deal ranged physical damage to enemies in a 7×7 area around you.", "Consume 3 balas para infligir daño físico a distancia a los enemigos en un área de 7×7 celdas a tu alrededor."]
 
 ["8581"]
-revision = 51421
+revision = 52249
 source = "Chute Lunar"
 description = ["Ends New Moon mode and hits enemies in a 7×7 area around you, with a chance to blind them.", "Termina el modo Luna nueva y golpea a los enemigos en un área de 7×7 celdas a tu alrededor, con una probabilidad de cegarlos."]
 
@@ -3285,3 +3330,129 @@ revision = 50915
 source = "Festival Gastronômico"
 title = ["Prontera Gastronomic Festival", "Festival Gastronómico de Prontera"]
 description = ["Archived guide to Prontera’s festival tastings, rewards, and Silver Gourmet Coin packages.", "Guía del Festival Gastronómico de Prontera, con las degustaciones, recompensas y paquetes de monedas de plata."]
+
+["10568"]
+revision = 45990
+source = "Invocar Serpens"
+description = ["Use 1 Poison Stone to evolve a level 3 Agni, Aqua, Ventus or Tera into Serpens. Serpens increases Poison magic damage by 10% and Venom Swamp damage by 30%.", "Usa 1 Piedra del Veneno para que Agni, Aqua, Ventus o Tera de nivel 3 evolucione a Serpens. Aumenta un 10 % el daño mágico de Veneno y un 30 % el de Pantano Venenoso."]
+
+["7237"]
+revision = 34561
+source = "Valor Sentimental"
+title = ["Please Find the Token of Memory", "Valor Sentimental"]
+description = ["Help Katrin Wigner recover the missing box and collect Sea Stones for Jurgen in Prontera.", "Ayuda a Katrin Wigner a recuperar la caja perdida y reúne Piedras del Mar para Jurgen en Prontera."]
+
+["100"]
+revision = 49849
+source = "Guerra dos Porings"
+description = ["Archived rules for Poring War, a 5v5 PvP mode for levels 9–99. Third jobs could not participate.", "Reglas históricas de la Guerra de los Porings, un modo PvP de 5 contra 5 para niveles 9 a 99. Las terceras clases no podían participar."]
+
+
+["6752"]
+revision = 40378
+source = "Clãs Reais"
+description = ["Royal Clans let players who do not have a guild meet other adventurers, earn stat bonuses and collect Completion Receipts.", "Los Clanes Reales permiten a quienes no tienen un clan convencional conocer a otros jugadores, ganar bonos de atributos y obtener Recibos de Finalización."]
+
+
+["9973"]
+revision = 52278
+source = "Festival da Neve"
+title = ["Snow Festival", "Festival de la nieve"]
+description = ["Collect Magical Snowflakes and help Krem build a snowman in the 2026 Brazilian Snow Festival.", "Reúne Copos de Nieve Mágicos y ayuda a Krem a construir un muñeco de nieve en el festival brasileño de 2026."]
+
+["10095"]
+revision = 52162
+source = "Guias de Classe"
+description = ["Browse class guides by other players and choose your stats, equipment and skills.", "Consulta las guías de clase de otros jugadores para elegir tus atributos, equipo y habilidades."]
+
+
+["9156"]
+revision = 52244
+source = "Ofensiva Fatal"
+description = ["Fatal Menace deals melee physical damage to the target and nearby enemies. A dagger doubles the damage.", "Amenaza Mortal inflige daño físico cuerpo a cuerpo al objetivo y a los enemigos cercanos. Con una daga, el daño se duplica."]
+
+
+["9155"]
+revision = 51409
+source = "Pancada Corporal"
+description = ["Rushes toward the target, dealing ranged physical damage and knocking it back.", "Te lanzas hacia el objetivo, le infliges daño físico a distancia y lo empujas hacia atrás."]
+
+["9032"]
+revision = 51356
+source = "Bafo do Dragão"
+description = ["Deal ranged Water damage with your dragon’s breath. Learn how runes and Dragonic Aura affect the attack.", "Inflige daño de Agua a distancia con el aliento de tu dragón. Consulta cómo influyen las runas y Aura de Dragón en el ataque."]
+
+["138"]
+revision = 39129
+source = "Mora"
+description = ["Find your way to Mora beneath Bifröst, meet the villagers and spend Mora Coins on equipment and enchants.", "Descubre cómo llegar a Mora bajo Bifröst, conoce a sus habitantes y usa las monedas de Mora para comprar y encantar equipo."]
+
+["10049"]
+revision = 52126
+source = "Roleta"
+description = ["Learn how to earn roulette spins on the GnJoy Americas website and track your progress toward Ymir’s Blessing.", "Descubre cómo conseguir giros de la ruleta en el sitio de GnJoy Americas y consultar el progreso de la Bendición de Ymir."]
+
+
+["10526"]
+revision = 51617
+source = "Manipular Poção"
+description = ["Create medicines with Bionic Pharmacy. Each use consumes 1 Beaker and yields up to 15 items at level 5.", "Crea medicamentos con Manipular Poción. Cada uso consume 1 Vaso de Precipitados y permite producir hasta 15 objetos en el nivel 5."]
+
+["139"]
+revision = 42675
+source = "Eclage"
+description = ["Find Eclage’s shops, buff schedule, quests and costume recipes, along with the route to Bifröst Tower.", "Consulta las tiendas, los horarios de las bonificaciones, las misiones y las recetas de disfraces de Eclage."]
+
+["10940"]
+revision = 52068
+source = "Reputação"
+description = ["Check your reputation with each community, earn points and unlock discounts, services and items.", "Consulta tu reputación en cada comunidad, gana puntos y desbloquea beneficios, servicios y objetos."]
+
+
+["2351"]
+revision = 44630
+source = "Mudança de Classe: Renegados"
+description = ["Advance from Stalker to Shadow Chaser by solving the Shadow Workshop puzzles and collecting three keys.", "Resuelve los acertijos del Taller de sombras y reúne tres llaves para pasar de Perseguidor a Perseguidor de Sombras."]
+
+
+["10969"]
+revision = 47825
+source = "Mansão da Desilusão"
+description = ["Reserve the Villa of Deception with Aira in Gray Wolf Village. Bring at least two players and a key for each member on Hard mode.", "Reserva la Mansión de la Desilusión con Aira en el Pueblo del Lobo Gris. Necesitas al menos dos jugadores y, en modo difícil, una llave por integrante."]
+
+["2323"]
+revision = 49957
+source = "Novas habilidades: Noviços e evoluções"
+description = ["Learn Acolyte, Priest and Monk quest skills without spending skill points. Cardinals and Inquisitors can also unlock two more Warp Portal destinations.", "Aprende habilidades de misión de Acólito, Sacerdote y Monje sin gastar puntos. Los Cardenales e Inquisidores también pueden desbloquear dos destinos más de Portal."]
+
+
+["90"]
+revision = 27756
+source = "Turbo Track"
+description = ["Race through 9 sections in 15 minutes and exchange your Turbo Track points for prizes. Only Expert mode allows PvP.", "Recorre 9 tramos en 15 minutos y canjea los puntos de Turbo Track por premios. Solo el modo experto permite PvP."]
+
+
+["10966"]
+revision = 52356
+source = "Aventuras na Aldeia"
+title = ["Village Adventures", "Aventuras en el pueblo"]
+description = ["Complete daily quests in Gray Wolf Village and Rachel. Rachel quests do not grant village reputation.", "Completa misiones diarias en el Pueblo del Lobo Gris y Rachel. Las de Rachel no otorgan reputación en el pueblo."]
+
+["9160"]
+revision = 52213
+source = "Temporal de Flechas"
+description = ["Rain arrows over an 11 × 11 area for 3.3 seconds, dealing ranged physical damage every 0.3 seconds for up to 12 hits.", "Lanza una lluvia de flechas sobre un área de 11 × 11 celdas durante 3,3 segundos. Inflige daño físico a distancia cada 0,3 segundos hasta 12 veces."]
+
+
+["9356"]
+revision = 47503
+source = "Aos Pés do Rei"
+title = ["At the King's Heel", "A los Pies del Rey"]
+description = ["Start At the King's Heel (Charleston Crisis) with Dr. Magnatum in Verus. Hunt 50 Steps and collect Gold Cards.", "Inicia A los Pies del Rey (Crisis de Charleston) con el Dr. Magnatum en Verus. Caza 50 monstruos Paso y reúne Cartas Oro."]
+
+
+["9664"]
+revision = 50181
+source = "Profeta K"
+title = ["Prophet K", "Profeta K"]
+description = ["Hunt monsters for Prophet K, deliver spirits in two batches and trade materials for a monthly costume.", "Caza monstruos para el Profeta K, entrega los espíritus en dos tandas y canjea materiales por un disfraz mensual."]

@@ -73,6 +73,15 @@
   "92:en": {
     "wiki-start": [
       "happy-games"
+    ],
+    "user-content-KongNyangKong": [
+      "the-kongnyangkong"
+    ],
+    "user-content-Pedra.2C_Papel_ou_Tesoura": [
+      "stone-paper-or-treasure"
+    ],
+    "user-content-Jogo_da_Bandeira": [
+      "the-flag-game"
     ]
   },
   "93:en": {
@@ -2279,21 +2288,54 @@
   "2323:en": {
     "wiki-start": [
       "new-skills-novices-and-evolutions"
+    ],
+    "user-content-Monges": [
+      "monkey"
+    ],
+    "user-content-Concess.C3.A3o_Espiritual_e_Punhos_Intensos": [
+      "spiritual-concession-and-intensive-punishments"
+    ],
+    "user-content-L.C3.A1pide_do_Viajante": [
+      "the-passenger-s-lapp"
     ]
   },
   "2323:es": {
     "wiki-start": [
       "nuevas-habilidades-novedades-y-evoluciones"
+    ],
+    "user-content-Monges": [
+      "montanas"
+    ],
+    "user-content-Concess.C3.A3o_Espiritual_e_Punhos_Intensos": [
+      "concesion-espiritual-y-punos-intensos"
+    ],
+    "user-content-L.C3.A1pide_do_Viajante": [
+      "lapide-del-viajante"
     ]
   },
   "2355:en": {
     "wiki-start": [
       "the-ninja-equipment"
+    ],
+    "user-content-Cria.C3.A7.C3.A3o": [
+      "creation"
+    ],
+    "user-content-Encantamento": [
+      "the-enchantment"
+    ],
+    "user-content-Encantos": [
+      "the-charm"
     ]
   },
   "2355:es": {
     "wiki-start": [
       "equipos-ninja"
+    ],
+    "user-content-Cria.C3.A7.C3.A3o": [
+      "creacion"
+    ],
+    "user-content-Encantos": [
+      "encanto"
     ]
   },
   "2356:en": {
@@ -2375,11 +2417,41 @@
   "6529:en": {
     "wiki-start": [
       "surviving-in-the-shadow"
+    ],
+    "user-content-Registro_do_1.C2.BA_Dia": [
+      "registration-of-the-1st-day"
+    ],
+    "user-content-Registro_do_30.C2.BA_Dia": [
+      "registration-of-the-30th-day"
+    ],
+    "user-content-Registro_do_32.C2.BA_Dia": [
+      "registration-of-the-32nd-day"
+    ],
+    "user-content-Registro_do_40.C2.BA_Dia": [
+      "registration-of-the-40th-day"
+    ],
+    "user-content-Registro_do_50.C2.BA_Dia": [
+      "registration-of-the-50th-day"
     ]
   },
   "6529:es": {
     "wiki-start": [
       "sobrevivir-en-el-abismo"
+    ],
+    "user-content-Registro_do_1.C2.BA_Dia": [
+      "registro-del-1o-dia"
+    ],
+    "user-content-Registro_do_30.C2.BA_Dia": [
+      "registro-del-30o-dia"
+    ],
+    "user-content-Registro_do_32.C2.BA_Dia": [
+      "el-registro-del-dia-32"
+    ],
+    "user-content-Registro_do_40.C2.BA_Dia": [
+      "registro-del-40o-dia"
+    ],
+    "user-content-Registro_do_50.C2.BA_Dia": [
+      "registro-del-50o-dia"
     ]
   },
   "6531:en": {
@@ -2410,11 +2482,17 @@
   "6804:en": {
     "user-content-Constru.C3.A7.C3.A3o_do_Personagem": [
       "construction-of-the-character"
+    ],
+    "user-content-Encantos_e_Sombrios": [
+      "famous-and-shadow"
     ]
   },
   "6804:es": {
     "user-content-Constru.C3.A7.C3.A3o_do_Personagem": [
       "construccion-del-personaje"
+    ],
+    "user-content-Encantos_e_Sombrios": [
+      "encantos-y-sombras"
     ]
   },
   "7224:en": {
@@ -2491,6 +2569,12 @@
   "7716:en": {
     "wiki-start": [
       "chocolate"
+    ],
+    "user-content-Feira_de_Doces": [
+      "the-docs-fair"
+    ],
+    "user-content-Pacote_de_Doces": [
+      "package-of-docs"
     ]
   },
   "7781:en": {
@@ -2512,11 +2596,17 @@
   "7895:en": {
     "wiki-start": [
       "the-street-shop"
+    ],
+    "user-content-Taxas": [
+      "the-taxes"
     ]
   },
   "7895:es": {
     "wiki-start": [
       "lojina-de-calle"
+    ],
+    "user-content-Taxas": [
+      "taxas"
     ]
   },
   "8214:en": {
@@ -2542,26 +2632,73 @@
   "8386:en": {
     "wiki-start": [
       "the-nemieri-clane"
+    ],
+    "user-content-Miss.C3.B5es_di.C3.A1rias": [
+      "user-content-Armeira_da_Rebeli.C3.A3o",
+      "user-content-Armeira_da_Rebelião",
+      "arms-of-rebellion",
+      "user-content-Dia_de_Panfletagem",
+      "day-of-panfletage",
+      "user-content-Gesto_de_Carinho",
+      "gesto-of-love",
+      "user-content-Pedidos_de_Lukie",
+      "requests-of-luki",
+      "user-content-Pedidos_de_Milo",
+      "requests-of-milo",
+      "user-content-Recuperando_Armas",
+      "recovering-weapons",
+      "user-content-Desafio_de_Elena",
+      "the-challenge-of-elena",
+      "user-content-Festa_das_Idosas",
+      "the-oldest-party",
+      "user-content-Base_Militar",
+      "military-base",
+      "user-content-Miss.C3.B5es_de_Lukie",
+      "user-content-Missões_de_Lukie",
+      "the-missions-of-luki",
+      "user-content-Pesquisadores_Escondidos",
+      "the-hidden-researchers",
+      "user-content-Pesquisa_de_Quimeras",
+      "research-of-chemistry",
+      "daily-missions"
+    ],
+    "user-content-Bras.C3.A3o_de_Honra": [
+      "the-brace-of-honor"
+    ],
+    "user-content-Encantamentos": [
+      "the-enchantment"
     ]
   },
   "8556:en": {
     "user-content-Constru.C3.A7.C3.A3o_do_Personagem": [
       "construction-of-the-character"
+    ],
+    "user-content-Encantos_e_Sombrios": [
+      "famous-and-shadow"
     ]
   },
   "8556:es": {
     "user-content-Constru.C3.A7.C3.A3o_do_Personagem": [
       "construccion-del-personaje"
+    ],
+    "user-content-Encantos_e_Sombrios": [
+      "encantos-y-sombras"
     ]
   },
   "8557:en": {
     "user-content-Constru.C3.A7.C3.A3o_do_Personagem": [
       "construction-of-the-character"
+    ],
+    "user-content-Encantos_e_Sombrios": [
+      "famous-and-shadow"
     ]
   },
   "8557:es": {
     "user-content-Constru.C3.A7.C3.A3o_do_Personagem": [
       "construccion-del-personaje"
+    ],
+    "user-content-Encantos_e_Sombrios": [
+      "encantos-y-sombras"
     ]
   },
   "8694:en": {
@@ -2592,11 +2729,17 @@
   "9016:en": {
     "wiki-start": [
       "festival-of-cereas"
+    ],
+    "user-content-Doa.C3.A7.C3.A3o_de_Raminhos": [
+      "donation-of-frame"
     ]
   },
   "9016:es": {
     "wiki-start": [
       "festival-de-las-cerejeras"
+    ],
+    "user-content-Doa.C3.A7.C3.A3o_de_Raminhos": [
+      "donacion-de-raminos"
     ]
   },
   "9133:en": {
@@ -2673,6 +2816,9 @@
   "9590:en": {
     "wiki-start": [
       "society-of-monsters"
+    ],
+    "user-content-Miss.C3.B5es": [
+      "mission-of"
     ]
   },
   "9590:es": {
@@ -2703,6 +2849,9 @@
   "9983:en": {
     "wiki-start": [
       "the-bandit-bubbles"
+    ],
+    "user-content-Miss.C3.B5es_di.C3.A1rias": [
+      "daily-missions"
     ]
   },
   "9983:es": {
@@ -2742,12 +2891,68 @@
   },
   "10050:en": {
     "wiki-start": [
-      "events-of-evolution"
+      "events-of-evolution",
+      "leveling-event"
+    ],
+    "user-content-Sino_de_Apoio": [
+      "user-content-Caixas",
+      "the-box",
+      "but-support"
+    ],
+    "user-content-Encantamento": [
+      "user-content-Encantamento_de_Visual",
+      "costume-enchantment"
+    ],
+    "user-content-Loja": [
+      "user-content-Troca_de_Moedas",
+      "exchange-of-coins",
+      "user-content-Loja_de_Apoio",
+      "support-shop"
+    ],
+    "user-content-Equipamentos_de_Apoio": [
+      "user-content-Espec.C3.ADficos_de_Classe",
+      "user-content-Específicos_de_Classe",
+      "specificity-of-class",
+      "user-content-Apoio_da_Ilusi.C3.B3n",
+      "user-content-Apoio_da_Ilusión",
+      "support-of-illusion"
+    ],
+    "user-content-Centro_de_Apoio": [
+      "user-content-Reset",
+      "reset"
     ]
   },
   "10050:es": {
     "wiki-start": [
-      "evento-de-evolucion"
+      "evento-de-evolucion",
+      "evento-de-subida-de-nivel"
+    ],
+    "user-content-Sino_de_Apoio": [
+      "user-content-Caixas",
+      "cajas",
+      "sin-apoyo"
+    ],
+    "user-content-Encantamento": [
+      "user-content-Encantamento_de_Visual",
+      "encantamiento-de-disfraces"
+    ],
+    "user-content-Loja": [
+      "user-content-Troca_de_Moedas",
+      "intercambio-de-monedas",
+      "user-content-Loja_de_Apoio",
+      "tienda-de-apoyo"
+    ],
+    "user-content-Equipamentos_de_Apoio": [
+      "user-content-Espec.C3.ADficos_de_Classe",
+      "user-content-Específicos_de_Classe",
+      "especificaciones-de-clase",
+      "user-content-Apoio_da_Ilusi.C3.B3n",
+      "user-content-Apoio_da_Ilusión",
+      "apoyo-de-la-ilusion"
+    ],
+    "user-content-Centro_de_Apoio": [
+      "user-content-Reset",
+      "reset"
     ]
   },
   "10052:en": {
@@ -2803,11 +3008,17 @@
   "10102:en": {
     "wiki-start": [
       "the-mystery-in-the-sauna"
+    ],
+    "user-content-Mec.C3.A2nica_da_Sauna": [
+      "mechanics-of-the-sauna"
     ]
   },
   "10102:es": {
     "wiki-start": [
       "misterios-en-la-sauna"
+    ],
+    "user-content-Mec.C3.A2nica_da_Sauna": [
+      "mecanica-de-la-sauna"
     ]
   },
   "10108:en": {
@@ -5488,6 +5699,988 @@
     ],
     "user-content-Promo.C3.A7.C3.A3o_especial": [
       "promocion-especial"
+    ]
+  },
+  "6534:en": {
+    "wiki-start": [
+      "registration-of-memories"
+    ]
+  },
+  "6534:es": {
+    "wiki-start": [
+      "registro-de-memorias"
+    ]
+  },
+  "10564:en": {
+    "user-content-Status_do_Elemental": [
+      "the-elemental-status"
+    ],
+    "user-content-Ardor": [
+      "summon-elemental-ador-2"
+    ]
+  },
+  "10564:es": {
+    "user-content-Status_do_Elemental": [
+      "el-estado-del-elemental"
+    ],
+    "user-content-Ardor": [
+      "invocar-elemental-ardor-2"
+    ]
+  },
+  "10568:en": {
+    "user-content-Status_do_Elemental": [
+      "the-elemental-status"
+    ],
+    "user-content-Serpens": [
+      "summon-elemental-serpens-2"
+    ]
+  },
+  "10568:es": {
+    "user-content-Status_do_Elemental": [
+      "el-estado-del-elemental"
+    ],
+    "user-content-Serpens": [
+      "invocar-elemental-serpens-2"
+    ]
+  },
+  "7235:en": {
+    "user-content-Ingrato": [
+      "the-income"
+    ],
+    "user-content-Soldado": [
+      "soldier"
+    ],
+    "user-content-Amante": [
+      "the-lover"
+    ],
+    "user-content-Garota": [
+      "the-girl"
+    ]
+  },
+  "7235:es": {
+    "user-content-Ingrato": [
+      "ingrado"
+    ],
+    "user-content-Soldado": [
+      "soldado"
+    ],
+    "user-content-Amante": [
+      "amante"
+    ],
+    "user-content-Garota": [
+      "la-chica"
+    ]
+  },
+  "7237:en": {
+    "wiki-start": [
+      "sentimental-value"
+    ]
+  },
+  "9355:en": {
+    "wiki-start": [
+      "nightmarish-jitterbug"
+    ],
+    "user-content-B.C3.B4nus_aleat.C3.B3rios": [
+      "random-bonus"
+    ]
+  },
+  "9355:es": {
+    "wiki-start": [
+      "pesadilla-de-jitterbug"
+    ]
+  },
+  "100:en": {
+    "user-content-Mec.C3.A2nica": [
+      "mechanical"
+    ]
+  },
+  "100:es": {
+    "user-content-Mec.C3.A2nica": [
+      "mecanica"
+    ]
+  },
+  "6752:en": {
+    "user-content-Esconderijo_dos_Remanescentes": [
+      "the-hidden-of-the-remains"
+    ]
+  },
+  "6752:es": {
+    "user-content-Esconderijo_dos_Remanescentes": [
+      "el-escondido-de-los-remanescentes"
+    ]
+  },
+  "8818:en": {
+    "user-content-Miss.C3.B5es_di.C3.A1rias": [
+      "daily-missions"
+    ],
+    "user-content-Concurso_do_Mel.C3.A3o": [
+      "the-melancholia-competition"
+    ]
+  },
+  "8818:es": {
+    "user-content-Miss.C3.B5es_di.C3.A1rias": [
+      "misiones-diarias"
+    ],
+    "user-content-Concurso_do_Mel.C3.A3o": [
+      "concurso-del-melon"
+    ]
+  },
+  "9003:en": {
+    "user-content-Miss.C3.A3o_de_acesso": [
+      "mission-of-access"
+    ],
+    "user-content-Miss.C3.B5es_di.C3.A1rias": [
+      "daily-missions"
+    ],
+    "user-content-Fabrica.C3.A7.C3.A3o": [
+      "manufacture"
+    ]
+  },
+  "9242:en": {
+    "wiki-start": [
+      "festival-of-the-crop"
+    ],
+    "user-content-Miss.C3.A3o_principal": [
+      "the-main-mission"
+    ],
+    "user-content-Miss.C3.B5es_di.C3.A1rias": [
+      "daily-missions"
+    ]
+  },
+  "9973:en": {
+    "wiki-start": [
+      "the-snow-festival"
+    ],
+    "user-content-Miss.C3.A3o_de_2026": [
+      "mission-of-2026"
+    ],
+    "user-content-Miss.C3.B5es_di.C3.A1rias": [
+      "daily-missions"
+    ],
+    "user-content-Pr.C3.AAmio_aleat.C3.B3rio": [
+      "a-random-prize"
+    ]
+  },
+  "6836:en": {
+    "user-content-Habilidades_removidas": [
+      "abolished-skills"
+    ]
+  },
+  "6836:es": {
+    "user-content-Habilidades_removidas": [
+      "habilidades-eliminadas"
+    ]
+  },
+  "7894:en": {
+    "user-content-Por_zenys": [
+      "with-zeny"
+    ],
+    "user-content-Por_quests": [
+      "by-quests"
+    ]
+  },
+  "7894:es": {
+    "user-content-Por_zenys": [
+      "con-zeny"
+    ],
+    "user-content-Por_quests": [
+      "por-quests"
+    ]
+  },
+  "9145:en": {
+    "user-content-Investigando_o_Campus": [
+      "researching-the-campus"
+    ]
+  },
+  "9145:es": {
+    "user-content-Fronteira": [
+      "fronteras"
+    ],
+    "user-content-Investigando_o_Campus": [
+      "investigar-el-campus"
+    ]
+  },
+  "9863:en": {
+    "user-content-Miss.C3.B5es_di.C3.A1rias": [
+      "daily-missions"
+    ]
+  },
+  "9863:es": {
+    "wiki-start": [
+      "como-entrenar-a-su-dragon"
+    ]
+  },
+  "9969:en": {
+    "wiki-start": [
+      "the-child-glastheim"
+    ]
+  },
+  "9969:es": {
+    "wiki-start": [
+      "glastheim-infantil"
+    ]
+  },
+  "8529:en": {
+    "user-content-Miss.C3.A3o_de_acesso": [
+      "mission-of-access"
+    ],
+    "user-content-Miss.C3.B5es_di.C3.A1rias": [
+      "daily-missions"
+    ],
+    "user-content-Fabrica.C3.A7.C3.A3o": [
+      "manufacture"
+    ]
+  },
+  "8798:en": {
+    "user-content-Miss.C3.A3o_de_acesso": [
+      "mission-of-access"
+    ],
+    "user-content-Miss.C3.B5es_di.C3.A1rias": [
+      "daily-missions"
+    ],
+    "user-content-Fabrica.C3.A7.C3.A3o": [
+      "manufacture"
+    ]
+  },
+  "8911:en": {
+    "user-content-Criando_Pipocas": [
+      "creating-pipocas"
+    ],
+    "user-content-Encantando": [
+      "encouraged"
+    ]
+  },
+  "8911:es": {
+    "wiki-start": [
+      "festival-de-palomitas"
+    ],
+    "user-content-Criando_Pipocas": [
+      "creando-pipocas"
+    ],
+    "user-content-Encantando": [
+      "encantando"
+    ]
+  },
+  "9012:en": {
+    "user-content-Miss.C3.A3o_de_acesso": [
+      "mission-of-access"
+    ],
+    "user-content-Miss.C3.B5es_di.C3.A1rias": [
+      "daily-missions"
+    ],
+    "user-content-Fabrica.C3.A7.C3.A3o": [
+      "manufacture"
+    ]
+  },
+  "9150:en": {
+    "wiki-start": [
+      "regional-mission-of-prontera"
+    ],
+    "user-content-Cavalaria_de_Prontera": [
+      "the-prontera-knight"
+    ],
+    "user-content-Catedral_de_Prontera": [
+      "the-prontera-cathedral"
+    ]
+  },
+  "11899:en": {
+    "wiki-start": [
+      "the-frozen-sea"
+    ],
+    "user-content-Miss.C3.B5es_Di.C3.A1rias": [
+      "daily-missions"
+    ],
+    "user-content-Miss.C3.B5es_de_Tamarin": [
+      "mission-of-tamarin"
+    ],
+    "user-content-Miss.C3.B5es_de_Surr": [
+      "mission-of-surr"
+    ]
+  },
+  "11899:es": {
+    "wiki-start": [
+      "el-mar-congelado"
+    ],
+    "user-content-Miss.C3.B5es_de_Tamarin": [
+      "mision-de-tamarin"
+    ],
+    "user-content-Miss.C3.B5es_de_Surr": [
+      "mision-de-surr"
+    ]
+  },
+  "139:en": {
+    "user-content-Visuais": [
+      "the-visual"
+    ]
+  },
+  "139:es": {
+    "user-content-Visuais": [
+      "visualidad"
+    ]
+  },
+  "153:en": {
+    "user-content-O_Farol": [
+      "the-farol"
+    ]
+  },
+  "153:es": {
+    "user-content-O_Farol": [
+      "el-farol"
+    ]
+  },
+  "2126:en": {
+    "wiki-start": [
+      "the-challenge-of-disappointments"
+    ],
+    "user-content-O_Presente_da_Valqu.C3.ADria": [
+      "the-gift-of-valkyria"
+    ]
+  },
+  "2126:es": {
+    "wiki-start": [
+      "el-desafio-de-las-decepciones"
+    ],
+    "user-content-O_Presente_da_Valqu.C3.ADria": [
+      "el-regalo-de-la-valqueria"
+    ]
+  },
+  "2257:en": {
+    "wiki-start": [
+      "regular-cats-meeting"
+    ]
+  },
+  "2257:es": {
+    "wiki-start": [
+      "reunion-regular-de-gatos"
+    ]
+  },
+  "6528:en": {
+    "user-content-Limpando_o_Caminho": [
+      "cleaning-the-road"
+    ],
+    "user-content-Registro_de_Mem.C3.B3rias": [
+      "registration-of-memories"
+    ]
+  },
+  "6528:es": {
+    "user-content-Limpando_o_Caminho": [
+      "limpiando-el-camino"
+    ],
+    "user-content-Registro_de_Mem.C3.B3rias": [
+      "registro-de-memorias"
+    ],
+    "user-content-Relat.C3.B3rio_Di.C3.A1rio_de_N.C3.BAcleos": [
+      "el-informe-diario-de-los-nucleos"
+    ],
+    "user-content-Relat.C3.B3rio_Di.C3.A1rio_de_Energia": [
+      "el-informe-diario-de-energia"
+    ],
+    "user-content-Relat.C3.B3rio_Di.C3.A1rio": [
+      "el-informe-diario"
+    ]
+  },
+  "7234:en": {
+    "user-content-Velho_Amigo": [
+      "old-friend"
+    ],
+    "user-content-Favor_Vampiresco": [
+      "please-vampire"
+    ],
+    "user-content-Melhorando_o_Ambiente": [
+      "improving-the-environment"
+    ],
+    "user-content-Coleta_de_Luz": [
+      "the-collection-of-light"
+    ],
+    "user-content-Umidade_em_Excesso": [
+      "excess-humidity"
+    ],
+    "user-content-Controlando_a_Escurid.C3.A3o": [
+      "control-of-the-darkness"
+    ],
+    "user-content-Ei_Chifrudo": [
+      "the-chifrudo"
+    ]
+  },
+  "7234:es": {
+    "user-content-Velho_Amigo": [
+      "viejo-amigo"
+    ],
+    "user-content-Favor_Vampiresco": [
+      "por-favor-vampiresco"
+    ],
+    "user-content-Melhorando_o_Ambiente": [
+      "mejorar-el-medio-ambiente"
+    ],
+    "user-content-Coleta_de_Luz": [
+      "recogida-de-luz"
+    ],
+    "user-content-Umidade_em_Excesso": [
+      "humedad-en-exceso"
+    ],
+    "user-content-Controlando_a_Escurid.C3.A3o": [
+      "controlando-la-oscuridad"
+    ],
+    "user-content-Ei_Chifrudo": [
+      "wiki-section"
+    ]
+  },
+  "10049:en": {
+    "user-content-Visuais_anteriores": [
+      "previous-visual"
+    ],
+    "user-content-B.C3.AAn.C3.A7.C3.A3o_de_Ymir": [
+      "blessings-of-ymir"
+    ]
+  },
+  "10049:es": {
+    "user-content-Visuais_anteriores": [
+      "vistas-anteriores"
+    ],
+    "user-content-B.C3.AAn.C3.A7.C3.A3o_de_Ymir": [
+      "la-bendicion-de-ymir"
+    ]
+  },
+  "10104:es": {
+    "wiki-start": [
+      "jardin-flotante"
+    ]
+  },
+  "10526:en": {
+    "user-content-F.C3.A1rmacos": [
+      "drugs"
+    ]
+  },
+  "2227:en": {
+    "wiki-start": [
+      "the-felino-service"
+    ]
+  },
+  "2227:es": {
+    "wiki-start": [
+      "servicio-felino"
+    ]
+  },
+  "2245:en": {
+    "wiki-start": [
+      "the-secret-order-of-doha"
+    ]
+  },
+  "2245:es": {
+    "wiki-start": [
+      "la-orden-secreta-de-doha"
+    ]
+  },
+  "7864:en": {
+    "user-content-Coleta_de_Frutas": [
+      "the-collection-of-fruits"
+    ],
+    "user-content-Reparando_a_Rachadura": [
+      "repair-the-rack"
+    ],
+    "user-content-Chef_Nyas": [
+      "the-chef-nyas"
+    ],
+    "user-content-Gatos_em_Perigo": [
+      "cats-in-danger"
+    ],
+    "user-content-Doce_Estelar": [
+      "sweet-star"
+    ]
+  },
+  "7864:es": {
+    "user-content-Coleta_de_Frutas": [
+      "recogida-de-frutas"
+    ],
+    "user-content-Reparando_a_Rachadura": [
+      "reparacion-de-la-racha"
+    ],
+    "user-content-Chef_Nyas": [
+      "el-jefe-nyas"
+    ],
+    "user-content-Gatos_em_Perigo": [
+      "los-gatos-en-peligro"
+    ],
+    "user-content-Doce_Estelar": [
+      "dulce-estrella"
+    ]
+  },
+  "9906:en": {
+    "user-content-Equipamentos_Excelion": [
+      "the-excelion-equipment"
+    ]
+  },
+  "9906:es": {
+    "user-content-Equipamentos_Excelion": [
+      "equipos-excelion"
+    ]
+  },
+  "9977:en": {
+    "user-content-Miss.C3.A3o_de_acesso": [
+      "mission-of-access"
+    ],
+    "user-content-Fabrica.C3.A7.C3.A3o": [
+      "manufacture"
+    ]
+  },
+  "10940:es": {
+    "user-content-Locais": [
+      "local"
+    ]
+  },
+  "10969:en": {
+    "user-content-Mec.C3.A2nicas_da_batalha": [
+      "mechanics-of-battle"
+    ]
+  },
+  "10969:es": {
+    "user-content-Mec.C3.A2nicas_da_batalha": [
+      "mecanicas-de-la-batalla"
+    ]
+  },
+  "11590:en": {
+    "wiki-start": [
+      "airplane-crash"
+    ],
+    "user-content-Miss.C3.B5es_de_Ca.C3.A7a": [
+      "the-hunting-missions"
+    ],
+    "user-content-B.C3.B4nus_aleat.C3.B3rios": [
+      "random-bonus"
+    ]
+  },
+  "11590:es": {
+    "wiki-start": [
+      "caida-del-aeronave"
+    ]
+  },
+  "90:en": {
+    "user-content-Percursos": [
+      "the-roads"
+    ]
+  },
+  "90:es": {
+    "user-content-Percursos": [
+      "caminos"
+    ]
+  },
+  "92:es": {
+    "user-content-KongNyangKong": [
+      "el-kongnyangkong"
+    ],
+    "user-content-Pedra.2C_Papel_ou_Tesoura": [
+      "pedra-papel-o-tesoro"
+    ],
+    "user-content-Jogo_da_Bandeira": [
+      "juego-de-bandera"
+    ]
+  },
+  "2306:es": {
+    "wiki-start": [
+      "fabrica-del-terror"
+    ]
+  },
+  "7641:en": {
+    "wiki-start": [
+      "the-farfelle-club"
+    ]
+  },
+  "7641:es": {
+    "wiki-start": [
+      "el-club-de-los-farfelle"
+    ]
+  },
+  "7716:es": {
+    "wiki-start": [
+      "chocomania"
+    ],
+    "user-content-Feira_de_Doces": [
+      "feria-de-doces"
+    ],
+    "user-content-Pacote_de_Doces": [
+      "paquete-de-doces"
+    ]
+  },
+  "7891:en": {
+    "user-content-Encantamento": [
+      "the-enchantment"
+    ]
+  },
+  "8503:en": {
+    "wiki-start": [
+      "crescent-room"
+    ]
+  },
+  "8503:es": {
+    "wiki-start": [
+      "cuarto-creciente"
+    ]
+  },
+  "8799:en": {
+    "user-content-Miss.C3.A3o_de_acesso": [
+      "mission-of-access"
+    ],
+    "user-content-Miss.C3.B5es_di.C3.A1rias": [
+      "daily-missions"
+    ],
+    "user-content-Fabrica.C3.A7.C3.A3o": [
+      "manufacture"
+    ]
+  },
+  "8934:en": {
+    "wiki-overview": [
+      "user-content-Trabalhando_na_Fazenda",
+      "working-in-the-farm",
+      "user-content-Ca.C3.A7a_aos_Ca.C3.A7adores",
+      "user-content-Caça_aos_Caçadores",
+      "hunting-to-the-hunters",
+      "user-content-Morning",
+      "morning",
+      "user-content-Descanse_em_Paz",
+      "rest-in-peace",
+      "working-on-the-farm",
+      "merc-vs-merc",
+      "to-rudus"
+    ]
+  },
+  "8934:es": {
+    "wiki-overview": [
+      "user-content-Trabalhando_na_Fazenda",
+      "trabajando-en-la-granja",
+      "user-content-Ca.C3.A7a_aos_Ca.C3.A7adores",
+      "user-content-Caça_aos_Caçadores",
+      "caza-a-los-cazadores",
+      "user-content-Morning",
+      "por-la-manana",
+      "user-content-Descanse_em_Paz",
+      "descanse-en-paz",
+      "trabajo-en-la-granja",
+      "morning"
+    ]
+  },
+  "9013:en": {
+    "user-content-Miss.C3.A3o_de_acesso": [
+      "mission-of-access"
+    ],
+    "user-content-Miss.C3.B5es_di.C3.A1rias": [
+      "daily-missions"
+    ],
+    "user-content-Fabrica.C3.A7.C3.A3o": [
+      "manufacture"
+    ]
+  },
+  "9356:en": {
+    "wiki-start": [
+      "charleston-crisis"
+    ],
+    "user-content-B.C3.B4nus_aleat.C3.B3rios": [
+      "random-bonus"
+    ]
+  },
+  "9356:es": {
+    "wiki-start": [
+      "crisis-de-charleston"
+    ],
+    "user-content-B.C3.B4nus_aleat.C3.B3rios": [
+      "bonos-aleatorios"
+    ]
+  },
+  "9664:en": {
+    "wiki-start": [
+      "the-prophet-k"
+    ]
+  },
+  "9664:es": {
+    "wiki-start": [
+      "el-profeta-k"
+    ]
+  },
+  "9978:en": {
+    "wiki-start": [
+      "illusion-of-the-sea"
+    ],
+    "user-content-Miss.C3.A3o_de_acesso": [
+      "mission-of-access"
+    ],
+    "user-content-Miss.C3.B5es_di.C3.A1rias": [
+      "daily-missions"
+    ],
+    "user-content-Fabrica.C3.A7.C3.A3o": [
+      "manufacture"
+    ]
+  },
+  "9978:es": {
+    "wiki-start": [
+      "ilusion-del-mar"
+    ]
+  },
+  "10011:en": {
+    "user-content-M.C3.A1quinas_do_Oscar": [
+      "the-oscars-machine"
+    ],
+    "user-content-OSC1052": [
+      "the-osc1052"
+    ],
+    "user-content-OSC1127": [
+      "the-osc1127"
+    ],
+    "user-content-OSC1198": [
+      "the-osc1198"
+    ],
+    "user-content-Encanto_Garantido": [
+      "enchanted-guaranteed"
+    ]
+  },
+  "10011:es": {
+    "user-content-M.C3.A1quinas_do_Oscar": [
+      "maquinas-de-los-oscar"
+    ],
+    "user-content-OSC1052": [
+      "el-osc1052"
+    ],
+    "user-content-OSC1127": [
+      "el-c1127"
+    ],
+    "user-content-OSC1198": [
+      "el-osc1198"
+    ],
+    "user-content-Encanto_Garantido": [
+      "encanto-garantizado"
+    ]
+  },
+  "10215:es": {
+    "wiki-start": [
+      "memorias-de-thanatos"
+    ]
+  },
+  "10966:en": {
+    "wiki-start": [
+      "adventures-in-the-village"
+    ],
+    "user-content-Miss.C3.B5es_na_Aldeia": [
+      "mission-in-the-village"
+    ],
+    "user-content-Miss.C3.B5es_em_Rachel": [
+      "the-missions-in-rachel"
+    ]
+  },
+  "10966:es": {
+    "user-content-Miss.C3.B5es_em_Rachel": [
+      "mision-en-rachel"
+    ]
+  },
+  "11901:en": {
+    "user-content-Um_Estranho_no_Ninho": [
+      "a-strange-in-the-nine"
+    ],
+    "user-content-Miss.C3.B5es_Di.C3.A1rias": [
+      "daily-missions"
+    ]
+  },
+  "11901:es": {
+    "user-content-Um_Estranho_no_Ninho": [
+      "un-extrano-en-el-nicho"
+    ]
+  },
+  "8167:en": {
+    "user-content-Propriedades": [
+      "user-content-Propriedade",
+      "element"
+    ]
+  },
+  "8167:es": {
+    "user-content-Propriedades": [
+      "user-content-Propriedade",
+      "elemento"
+    ]
+  },
+  "8386:es": {
+    "user-content-Miss.C3.B5es_di.C3.A1rias": [
+      "user-content-Armeira_da_Rebeli.C3.A3o",
+      "user-content-Armeira_da_Rebelião",
+      "armas-de-la-rebelion",
+      "user-content-Dia_de_Panfletagem",
+      "dia-de-panfletas",
+      "user-content-Gesto_de_Carinho",
+      "gesto-de-carino",
+      "user-content-Pedidos_de_Lukie",
+      "pedidos-de-luki",
+      "user-content-Pedidos_de_Milo",
+      "pedidos-de-milo",
+      "user-content-Recuperando_Armas",
+      "recuperar-armas",
+      "user-content-Desafio_de_Elena",
+      "el-desafio-de-elena",
+      "user-content-Festa_das_Idosas",
+      "fiesta-de-las-ancianas",
+      "user-content-Base_Militar",
+      "base-militar",
+      "user-content-Miss.C3.B5es_de_Lukie",
+      "user-content-Missões_de_Lukie",
+      "mision-de-luki",
+      "user-content-Pesquisadores_Escondidos",
+      "investigadores-ocultos",
+      "user-content-Pesquisa_de_Quimeras",
+      "investigacion-de-quimeras"
+    ],
+    "user-content-Bras.C3.A3o_de_Honra": [
+      "brazo-de-honor"
+    ]
+  },
+  "9409:en": {
+    "wiki-start": [
+      "fantastic-books"
+    ]
+  },
+  "9409:es": {
+    "wiki-start": [
+      "libros-fantasticos"
+    ]
+  },
+  "2307:en": {
+    "user-content-Tijolos": [
+      "the-tile"
+    ],
+    "user-content-Cordas": [
+      "the-cord"
+    ],
+    "user-content-Madeiras": [
+      "the-wood"
+    ],
+    "user-content-Tijolos_2": [
+      "the-tile-2"
+    ],
+    "user-content-Cordas_2": [
+      "the-cord-2"
+    ],
+    "user-content-Madeiras_2": [
+      "the-wood-2"
+    ],
+    "user-content-Transporte_de_Oper.C3.A1rio": [
+      "transportation-of-workers"
+    ],
+    "user-content-Lanche": [
+      "lanche"
+    ],
+    "user-content-Expurgando_a_Terra": [
+      "exhausting-the-earth"
+    ]
+  },
+  "2307:es": {
+    "user-content-Tijolos": [
+      "titulos"
+    ],
+    "user-content-Cordas": [
+      "cordas"
+    ],
+    "user-content-Madeiras": [
+      "madeiras"
+    ],
+    "user-content-Tijolos_2": [
+      "titulos-2"
+    ],
+    "user-content-Cordas_2": [
+      "cordas-2"
+    ],
+    "user-content-Madeiras_2": [
+      "madeiras-2"
+    ],
+    "user-content-Transporte_de_Oper.C3.A1rio": [
+      "transporte-de-operario"
+    ],
+    "user-content-Lanche": [
+      "lanche"
+    ],
+    "user-content-Expurgando_a_Terra": [
+      "expurgir-la-tierra"
+    ]
+  },
+  "10216:en": {
+    "user-content-N.C3.ADveis_de_Contamina.C3.A7.C3.A3o": [
+      "levels-of-pollution"
+    ],
+    "user-content-Mec.C3.A2nica_da_Batalha": [
+      "mechanics-of-battle"
+    ]
+  },
+  "10216:es": {
+    "user-content-N.C3.ADveis_de_Contamina.C3.A7.C3.A3o": [
+      "nivel-de-contaminacion"
+    ],
+    "user-content-Mec.C3.A2nica_da_Batalha": [
+      "mecanica-de-la-batalla"
+    ]
+  },
+  "11881:en": {
+    "user-content-Miss.C3.B5es_em_Issgard": [
+      "the-missions-in-issgard"
+    ],
+    "user-content-Miss.C3.B5es_no_Ninho_da_Serpente": [
+      "mission-in-the-snake-nine"
+    ]
+  },
+  "11881:es": {
+    "wiki-start": [
+      "aventuras-en-issgard"
+    ],
+    "user-content-Miss.C3.B5es_em_Issgard": [
+      "misiones-en-issgard"
+    ],
+    "user-content-Miss.C3.B5es_no_Ninho_da_Serpente": [
+      "misiones-en-el-nino-de-la-serpiente"
+    ]
+  },
+  "10957:en": {
+    "wiki-start": [
+      "the-path-of-prayer"
+    ],
+    "user-content-Filhos_Cinzentos": [
+      "the-grey-children"
+    ],
+    "user-content-Aumente_sua_Reputa.C3.A7.C3.A3o": [
+      "increase-your-reputation"
+    ],
+    "user-content-Participa.C3.A7.C3.A3o_na_Assembleia": [
+      "participation-in-the-assembly"
+    ],
+    "user-content-Lobo_em_Pele_de_Cordeiro": [
+      "wolf-in-sheep-s-skin"
+    ]
+  },
+  "10957:es": {
+    "wiki-start": [
+      "el-camino-de-la-oracion"
+    ],
+    "user-content-Filhos_Cinzentos": [
+      "hijos-sintomas"
+    ],
+    "user-content-Aumente_sua_Reputa.C3.A7.C3.A3o": [
+      "aumentar-su-reputacion"
+    ],
+    "user-content-Lobo_em_Pele_de_Cordeiro": [
+      "lobo-en-piel-de-oveja"
+    ]
+  },
+  "11849:en": {
+    "user-content-O_Ninho_da_Serpente": [
+      "the-snake-of-the-serpent"
+    ],
+    "user-content-Investiga.C3.A7.C3.A3o_de_Vulnerabilidades": [
+      "research-of-vulnerabilities"
+    ],
+    "user-content-Caos_no_Ninho": [
+      "chaos-in-the-nine"
+    ]
+  },
+  "11849:es": {
+    "user-content-O_Ninho_da_Serpente": [
+      "el-nino-de-la-serpiente"
+    ],
+    "user-content-Investiga.C3.A7.C3.A3o_de_Vulnerabilidades": [
+      "investigacion-de-vulnerabilidades"
+    ],
+    "user-content-Caos_no_Ninho": [
+      "el-caos-en-el-nicho"
     ]
   }
 }

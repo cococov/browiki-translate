@@ -26,6 +26,12 @@ class ItemLabelTest(unittest.TestCase):
         self.assertEqual(self.label(100025, "Joias Ancestrais da Magia", "Juguetes Ancestral de la Magia", "es"),
                          "Joyas Ancestrales de Magia")
 
+    def test_generic_equipment_keeps_one_refinement_after_the_name(self):
+        for label in ("arma de nivel 4 +4", "arma de nivel 4 +4 [1]"):
+            source = "+4 arma de nivel 4" + (" [1]" if label.endswith("[1]") else "")
+            self.assertEqual(self.label(1232, source, label, "es"), label)
+        self.assertEqual(self.label(1232, "+4 arma de nível 4", "arma de nivel 4", "es"), "+4 arma de nivel 4")
+
     def test_the_sign_and_slots_come_from_the_source(self):
         self.assertEqual(self.label(2354, "+9 Armadura de Goibne [1]", "9 Arms of Goibne [1]", "en",
                                     {"pt": "Armadura de Goibne"}), "+9 Goibne's Armor [1]")

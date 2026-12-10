@@ -2716,6 +2716,80 @@
       },
       "dialogueKey": "yvhZDQ",
       "dialogueFile": "data/i18n/sc/af341e3753d095731ed9dddbc7a7040a1329759f760e985f568a38cca46be60f.csv"
+    },
+    "monster:3955": {
+      "names": {
+        "pt": [
+          "Selvagem Faminto",
+          "client"
+        ],
+        "es": [
+          "Salvaje Hambriento",
+          "client"
+        ],
+        "en": [
+          "Hungry Savage",
+          "client"
+        ]
+      }
+    },
+    "monster:3956": {
+      "names": {
+        "pt": [
+          "Lenha Viva",
+          "client"
+        ],
+        "es": [
+          "Rama de Resurrección",
+          "client"
+        ],
+        "en": [
+          "Revival Branch",
+          "client"
+        ]
+      }
+    },
+    "instance:quarto_crescente": {
+      "dialogueKey": "8R+yDA"
+    },
+    "instance:fabrica_terror": {
+      "dialogueKey": "lh+yDA",
+      "regionalAliases": {
+        "es": [
+          [
+            "Fábrica del Terror",
+            "editorial"
+          ]
+        ]
+      }
+    },
+    "instance:aos_pes_rei": {
+      "dialogueKey": "80GyCA",
+      "regionalAliases": {
+        "es": [
+          [
+            "Crisis de Charleston",
+            "editorial"
+          ]
+        ],
+        "en": [
+          [
+            "Charleston Crisis",
+            "editorial"
+          ]
+        ]
+      }
+    },
+    "instance:memorias_thanatos": {
+      "dialogueKey": "cSrSDA",
+      "regionalAliases": {
+        "es": [
+          [
+            "Memorias de Thanatos",
+            "editorial"
+          ]
+        ]
+      }
     }
   },
   "linkedForms": {
@@ -3115,13 +3189,13 @@
       "id": 5369,
       "sourceCode": "EM_DIAMOND_STORM (5369)",
       "sourceHeader": "Diamond Storm / Tormenta de Diamantes",
-      "revision": 52035
+      "revision": 52333
     },
     "10562": {
       "id": 5373,
       "sourceCode": "EM_TERRA_DRIVE (5369)",
       "sourceHeader": "Terra Drive / Impulso de Tierra",
-      "revision": 52036
+      "revision": 52334
     },
     "11219": {
       "id": 5407,
@@ -4116,6 +4190,216 @@
       "code": "MD_HAPPY_CLOUD",
       "sourcePage": 11114,
       "pt": "Heeun"
+    },
+    "3764": {
+      "key": "u44B",
+      "code": "ILL_HIGHWIZARD",
+      "sourcePage": 8529,
+      "pt": "Veritas"
+    },
+    "3758": {
+      "key": "vI4B",
+      "code": "ILL_MOONLIGHT",
+      "sourcePage": 8529,
+      "pt": "Ilusão do Luar"
+    },
+    "3804": {
+      "key": "yI4B",
+      "code": "ILL_TURTLE_GENERAL",
+      "sourcePage": 8798,
+      "pt": "Marechal Tartaruga"
+    },
+    "20260": {
+      "key": "FI8B",
+      "code": "ILL_TEDDY_BEAR_S",
+      "sourcePage": 9012,
+      "pt": "Ursinho Brilhante"
+    },
+    "2473": {
+      "key": "Z4wB",
+      "code": "MG_M_UNDEAD_KNIGHT",
+      "sourcePage": 9969,
+      "pt": "Cavaleiro Desmorto"
+    },
+    "1929": {
+      "key": "RooB",
+      "code": "BAPHOMET_I",
+      "sourcePage": 2209,
+      "pt": "Bafomé Selado"
+    },
+    "21318": {
+      "key": "oJEB",
+      "code": "EP18_MD_SANARE_R",
+      "sourcePage": 10969,
+      "pt": "Protetora da Deusa"
+    },
+    "21319": {
+      "key": "npEB",
+      "code": "EP18_MD_HEARTHUNTER_R2",
+      "sourcePage": 10969,
+      "pt": "Caça-Coração Vigia"
+    },
+    "21377": {
+      "key": "n5EB",
+      "code": "EP18_MD_SANARE_L",
+      "sourcePage": 10969,
+      "pt": "Guardiã da Deusa"
+    },
+    "21378": {
+      "key": "nJEB",
+      "code": "EP18_MD_HEARTHUNTER_L",
+      "sourcePage": 10969,
+      "pt": "Caça-Coração Guardião"
+    },
+    "2036": {
+      "key": "nIoB",
+      "code": "VALKYRIE_N",
+      "sourcePage": 2352,
+      "pt": "Pesadelo da Valquíria"
+    },
+    "3124": {
+      "key": "f4wB",
+      "code": "CHARLESTON3",
+      "sourcePage": 9356,
+      "pt": "Charleston 03"
+    },
+    "3125": {
+      "key": "gIwB",
+      "code": "STEP",
+      "sourcePage": 9356,
+      "pt": "Roboring"
+    },
+    "3126": {
+      "key": "gYwB",
+      "code": "ROCK_STEP",
+      "sourcePage": 9356,
+      "pt": "Rock Step"
+    },
+    "3127": {
+      "key": "gowB",
+      "code": "KICK_STEP",
+      "sourcePage": 9356,
+      "pt": "Transistor"
+    },
+    "21395": {
+      "key": "M5AB",
+      "code": "ILL_MAYA",
+      "sourcePage": 9977,
+      "pt": "Maya Silente"
+    },
+    "3901": {
+      "key": "LY4B",
+      "code": "MD_ORK_HERO",
+      "sourcePage": 7891,
+      "pt": "Orc Falso"
+    },
+    "3903": {
+      "key": "L44B",
+      "code": "MD_ORC_FLOWER",
+      "sourcePage": 7891,
+      "pt": "Flor dos Orcs"
+    },
+    "20784": {
+      "key": "G5EB",
+      "code": "MD_THANATOS",
+      "sourcePage": 10215,
+      "pt": "Thanatos"
+    },
+    "20785": {
+      "key": "HJEB",
+      "code": "MD_BROKEN_THANATOS",
+      "sourcePage": 10215,
+      "pt": "Fragmento de Thanatos"
+    },
+    "20786": {
+      "key": "HZEB",
+      "code": "MD_THA_BUFF",
+      "sourcePage": 10215,
+      "pt": "Alma de Thanatos"
+    },
+    "20787": {
+      "key": "HpEB",
+      "code": "MD_EMPATHIZER",
+      "sourcePage": 10215,
+      "pt": "Empatia"
+    },
+    "20788": {
+      "key": "H5EB",
+      "code": "MD_HAPPY_GIVER",
+      "sourcePage": 10215,
+      "pt": "Alegria"
+    },
+    "20789": {
+      "key": "IJEB",
+      "code": "MD_RETRIBUTION",
+      "sourcePage": 10215,
+      "pt": "Retribuição"
+    },
+    "20790": {
+      "key": "IZEB",
+      "code": "MD_SHELTER",
+      "sourcePage": 10215,
+      "pt": "Abrigo"
+    },
+    "20791": {
+      "key": "IpEB",
+      "code": "MD_SOLACE",
+      "sourcePage": 10215,
+      "pt": "Conforto"
+    },
+    "20792": {
+      "key": "I5EB",
+      "code": "MD_THA_ANGER",
+      "sourcePage": 10215,
+      "pt": "Ira de Thanatos"
+    },
+    "20793": {
+      "key": "JJEB",
+      "code": "MD_THA_HORROR",
+      "sourcePage": 10215,
+      "pt": "Horror de Thanatos"
+    },
+    "20794": {
+      "key": "JZEB",
+      "code": "MD_THA_RESENT",
+      "sourcePage": 10215,
+      "pt": "Rancor de Thanatos"
+    },
+    "20795": {
+      "key": "JpEB",
+      "code": "MD_THA_REGRET",
+      "sourcePage": 10215,
+      "pt": "Lamento de Thanatos"
+    },
+    "20796": {
+      "key": "J5EB",
+      "code": "MD_THA_ODIUM",
+      "sourcePage": 10215,
+      "pt": "Odium de Thanatos"
+    },
+    "20797": {
+      "key": "KJEB",
+      "code": "MD_THA_DESPERO",
+      "sourcePage": 10215,
+      "pt": "Despero de Thanatos"
+    },
+    "20798": {
+      "key": "KZEB",
+      "code": "MD_THA_MAERO",
+      "sourcePage": 10215,
+      "pt": "Maero de Thanatos"
+    },
+    "20799": {
+      "key": "KpEB",
+      "code": "MD_THA_DOLOR",
+      "sourcePage": 10215,
+      "pt": "Pesar de Thanatos"
+    },
+    "20800": {
+      "key": "K5EB",
+      "code": "MD_OBSERVATION",
+      "sourcePage": 10215,
+      "pt": "Observação"
     }
   },
   "statTooltips": {
@@ -5663,5 +5947,9 @@
       "revision": 32774,
       "pt": "A Grande Ferida"
     }
+  },
+  "instanceQuestNames": {
+    "9355": 16215,
+    "10104": 16437
   }
 }

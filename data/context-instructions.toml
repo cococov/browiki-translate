@@ -336,11 +336,6 @@
 "utilizando-se desse método para acessar" = ["this route to enter", "esta ruta para entrar en"]
 "não será mais possível finalizá-la devido a um bug com o NPC Munkero." = ["a bug involving the NPC Munkero will prevent you from finishing that quest.", "un error del NPC Munkero te impedirá terminar esa misión."]
 
-[2253]
-"ao Pesquisador de Mora. Você receberá 1" = ["to the Raffle Researcher. You receive 1", "al investigador de Mora, que en el cliente español aparece como Sombra negra. Recibirás 1"]
-"Fale mais uma vez com o Pesquisador, que pede que você derrote a Sombra mais 3 vezes." = ["Speak to the researcher again. He asks you to defeat the shadow 3 more times.", "Vuelve a hablar con el investigador. Te pedirá que derrotes a la sombra 3 veces más."]
-"Entregue a" = ["Give the", "Entrega la"]
-
 [2272]
 "Os nativos da ilha ainda estranham os estrangeiros na cidade. É melhor você causar uma boa primeira impressão!" = ["The islanders are still wary of visitors to their town. Try to make a good first impression.", "Los habitantes de la isla todavía desconfían de los extranjeros que llegan a la ciudad. Procura causar una buena primera impresión."]
 
@@ -425,11 +420,6 @@
 "Ajude um barqueiro a se livrar de uma maldição eterna!" = ["Help a boatman break an eternal curse.", "Ayuda a un barquero a librarse de una maldición eterna."]
 "Viajar pelos mares pode ter um risco muito grande: ser amaldiçoado pelas culturas de outros locais!" = ["Traveling the seas can expose sailors to curses from distant lands.", "Quienes viajan por mar se arriesgan a sufrir maldiciones de tierras lejanas."]
 
-[7895]
-", as Lojinhas de Rua podem ser adquiridas através da missão" = [", these vending stalls can be obtained through the quest", ", los puestos de venta se consiguen mediante la misión"]
-"Conhecida como" = ["Known as an", "Conocidos como"]
-"Loja Offline" = ["offline shop", "tiendas sin conexión"]
-
 [8529]
 ", todos do servidor precisam eliminar 12" = [", players across the server must defeat a total of 12", ", los jugadores de todo el servidor deben derrotar entre todos a 12"]
 "Esses monstros aparecerão bem próximo do último monstro da contagem ser morto." = ["These monsters spawn near the spot where the last monster in the count was killed.", "Estos monstruos aparecerán cerca del lugar donde muera el último monstruo de la cuenta."]
@@ -440,7 +430,7 @@
 [8556]
 "Assim, o Grão-Mestre poderá repassar suas descobertas para os" = ["The grand master can then share his discoveries with the", "Así, el Gran Maestro podrá compartir sus descubrimientos con los"]
 "interessados nos poderes universais." = ["interested in the powers of the universe.", "interesados en los poderes del universo."]
-"Mestres Taekwons" = ["Taekwon Masters", "maestros de taekwondo"]
+"Mestres Taekwons" = ["Taekwon Masters", "Maestros de Taekwon"]
 
 [8557]
 "Ela se autodenominava Ceifadora de Almas e tentou sair do reino dos mortos para divulgar suas descobertas." = ["She called herself the Soul Reaper and tried to leave the realm of the dead to share her discoveries.", "Se hacía llamar Segadora de Almas e intentó salir del reino de los muertos para dar a conocer sus descubrimientos."]
@@ -474,11 +464,11 @@
 "Ignora 1~30% da DEF de monstros normais." = ["Ignores 1–30% of normal monsters' DEF.", "Ignora del 1 al 30 % de la DEF de los monstruos normales."]
 
 [9590]
-"A Sociedade Juniana de Monstros é uma repartição pública de pesquisas em Juno. A SJM descobriu que os monstros ficaram mais agressivos e aumentaram demograficamente. Por isso, enviaram auxiliares e agentes para várias áreas de risco. Para quem aceitar o trabalho, uma Água Mineral fica disponível no Bebedouro Misterioso." = ["The Juno Monster Society is a public research agency in Juno. When its researchers discovered that the monsters had grown more numerous and aggressive, the society sent assistants and agents to several dangerous areas. If you accept the job, you can get a Brilliant Soda from the mysterious drinking fountain.", "La Sociedad Juniana de Monstruos es un organismo público de investigación de Juno. Al descubrir que los monstruos se habían vuelto más numerosos y agresivos, envió auxiliares y agentes a varias zonas de riesgo. Si aceptas el trabajo, podrás recoger Agua Mineral en el Bebedero Misterioso."]
-"Teleporta para o mapa de caçada ao custo de 1" = ["Teleports you to the hunting map for 1", "Te teletransporta al mapa de caza a cambio de 1"]
+"A Sociedade Juniana de Monstros é uma repartição pública de pesquisas em Juno. A SJM descobriu que os monstros ficaram mais agressivos e aumentaram demograficamente. Por isso, enviaram auxiliares e agentes para várias áreas de risco. Para quem aceitar o trabalho, uma Água Mineral fica disponível no Bebedouro Misterioso." = ["The Juno Monster Society is a public research agency in Juno. When its researchers discovered that the monsters had grown more numerous and aggressive, the society sent assistants and agents to several dangerous areas. If you accept the job, you can get a Brilliant Soda from the Sparkling Vending Machine.", "La Sociedad de monstruos de Juno es un organismo público de investigación de Juno. Al descubrir que los monstruos se habían vuelto más numerosos y agresivos, envió auxiliares y agentes a varias zonas de riesgo. Si aceptas el trabajo, podrás recoger Agua Mineral en el Bebedero Misterioso."]
+"Teleporta para o mapa de caçada ao custo de 1" = ["Travel to the hunting map for 1", "Viaja al mapa de caza a cambio de 1"]
 
 [9863]
-"Se falar com Soluço mais uma vez, ele poderá negociar itens com você:" = ["Speak to Soluço again to trade the following items:", "Vuelve a hablar con Soluço para intercambiar los siguientes objetos:"]
+"Se falar com Soluço mais uma vez, ele poderá negociar itens com você:" = ["Speak to Hiccup again to trade the following items:", "Vuelve a hablar con Hipo para intercambiar los siguientes objetos:"]
 
 [9976]
 "após o nível 99, os Equipamentos Iniciais podem ser uma mão na roda para quem está iniciando." = ["after level 99, the starter equipment can help new players get going.", "después del nivel 99, el equipo inicial puede ser de gran ayuda si acabas de empezar."]
@@ -486,8 +476,6 @@
 "equipamentos" = ["equipment", "equipo"]
 
 [10102]
-"Na sala da caldeira, fale com Caldira" = ["In the boiler room, speak to Boiler.", "En la sala de calderas, habla con Caldera."]
-"dadas por Lukie, dirija-se aos seguintes pontos, em ordem:" = ["that Lukie gave you, head to the following locations in order:", "que te dio Lukie, dirígete a los siguientes puntos en este orden:"]
 "Armadilhas Congeladoras" = ["Freezing Traps", "Trampas Congeladoras"]
 "Você receberá 7" = ["You receive 7 ×", "Recibirás 7 ×"]
 "e 103.133 de" = ["and 103,133", "y 103.133 de"]
@@ -547,11 +535,6 @@
 "Isso significa que \"1x Frasco de Ácido\" e \"1x Frasco de Ácido" = ["This means that “1 Acid Bottle” and “1 Acid Bottle", "Esto significa que «1 Botella de Ácido» y «1 Botella de Ácido"]
 "\" não contam com 2 unidades do mesmo ingrediente." = ["” do not count as 2 units of the same ingredient.", "» no cuentan como 2 unidades del mismo ingrediente."]
 
-[10531]
-", há chance de criar uma Zona Acidificada." = [", the skill has a chance to create an acidified zone.", ", hay una probabilidad de crear una zona acidificada."]
-"Se o oponente for" = ["If the opponent is", "Si el oponente es"]
-"Doram" = ["Doram", "doram"]
-
 [10566]
 "do Elemental acabar, a duração dos efeitos terminam imediatamente." = ["runs out, the effects end immediately.", "del elemental se agota, los efectos terminan de inmediato."]
 "Quando o" = ["When the elemental's", "Cuando el"]
@@ -605,6 +588,3 @@
 [11866]
 "Causa dano físico à distância no alvo e arredores, ignorando a" = ["Deals ranged physical damage to the target and nearby enemies, ignoring the", "Inflige daño físico a distancia al objetivo y a quienes lo rodean, e ignora la"]
 "deles." = ["of the enemies hit.", "de los enemigos alcanzados."]
-
-[11899]
-"Após um amigo cair em um poço envenenado, um dos Neventos precisa de ajuda para investigar a área. Junte-se à turma de Du, Alp, Maggi, Mark e Tamarin para desvendar essa situação misteriosa." = ["When a friend falls into a poisoned well, one of the Neventos needs help investigating the area. Join Du, Alp, Maggi, Mark and Tamarin to find out what happened.", "Uno de los Neventos necesita ayuda para investigar la zona después de que un amigo cayó en un pozo envenenado. Únete a Du, Alp, Maggi, Mark y Tamarin para descubrir qué sucedió."]

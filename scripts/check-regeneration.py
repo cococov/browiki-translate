@@ -1,5 +1,6 @@
 """Rebuild both translations from the pre-review Git snapshot and compare the published editions."""
 import argparse
+from contextlib import ExitStack, closing
 import json
 import shutil
 import subprocess
@@ -12,23 +13,28 @@ from translate_articles import PROJECT
 
 
 def rebuild(scratch, revision, source, client_manifest):
-    snapshot = Baseline(revision)
     data = scratch / "data"
     data.mkdir(parents=True)
-    try:
-        for file in (PROJECT / "data").iterdir():
-            if file.is_file() and file.name != "translations.json":
-                shutil.copyfile(file, data / file.name)
-        saved = snapshot.blob("data/translations.json")
-        (data / "translations.json").write_bytes(saved)
-        for edition in json.loads(saved):
+    for file in (PROJECT / "data").iterdir():
+        if file.is_file() and file.name != "translations.json":
+            shutil.copyfile(file, data / file.name)
+    # Retain the original pre-review input for every unchanged Portuguese revision.
+    # Later imports provide only new articles and revisions absent from that input.
+    with ExitStack() as stack:
+        inputs = {}
+        for commit in [revision, *json.loads((data / "source-baselines.json").read_text())]:
+            snapshot = stack.enter_context(closing(Baseline(commit)))
+            for key, edition in snapshot.editions.items():
+                if key not in inputs or edition["sourceRevision"] > inputs[key][0]["sourceRevision"]:
+                    inputs[key] = (edition, snapshot)
+        saved = [edition for edition, _ in inputs.values()]
+        (data / "translations.json").write_text(json.dumps(saved, ensure_ascii=False))
+        for edition, snapshot in inputs.values():
             if name := edition.get("htmlFile"):
                 rel = "data/article-bodies/" + name
                 target = scratch / rel
                 target.parent.mkdir(parents=True, exist_ok=True)
                 target.write_bytes(snapshot.blob(rel))
-    finally:
-        snapshot.close()
     shutil.copytree(PROJECT / "scripts", scratch / "scripts", ignore=shutil.ignore_patterns("__pycache__"))
     output = scratch / "regenerated"
     command = [sys.executable, "-B", "scripts/review_article_language.py", str(source), str(output)]

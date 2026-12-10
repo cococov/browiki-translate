@@ -720,6 +720,13 @@
 "instâncias" = ["instances", "instancia"]
 
 [9680]
+"Se adquirir o" = ["If you buy", "Si compras"]
+", você também ganha um" = [", you also receive a", ", también recibes un"]
+"Se você possuir muitos" = ["If you have several", "Si tienes varios"]
+", é possível trocá-los por Arcas Especiais com a própria" = [", you can exchange them for special chests by talking to the", ", puedes cambiarlos por cofres especiales hablando con la"]
+"Troca de Cetros" = ["Sceptre exchange", "Intercambio de cetros"]
+"Pen. de Morte -50%" = ["Death penalty −50%", "Penalización por muerte −50 %"]
+"Todos acima" = ["All of the above", "Todos los anteriores"]
 "tem sua própria montaria e não é necessário ter a habilidade" = ["has its own mount. You can ride it without the", "tiene su propia montura. Puedes usarla aunque no tengas la habilidad"]
 "estiverem refinadas no +9, a 3ª vez que for encantada terá a chance de receber um encanto mais forte." = ["are refined to +9, the third enchantment has a chance to grant a stronger effect.", "están refinadas a +9, el tercer encantamiento puede otorgar un efecto más potente."]
 "Monta em um monstro, aumentando a" = ["Ride a monster to increase your", "Monta un monstruo para aumentar tu"]
@@ -8593,3 +8600,7 @@
 "Item" = ["Item", "Objeto"]
 "215" = ["Lv. 215", "Nv. 215"]
 "Encanto Magistral" = ["Master Enchantment", "Encanto magistral"]
+
+[11854]
+"Após eliminar" = ["After defeating", "Tras derrotar a"]
+", clique no Dispositivo para receber suas recompensas." = [", click the device to claim your rewards.", ", haz clic en el dispositivo para recibir tus recompensas."]

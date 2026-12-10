@@ -1,5 +1,5 @@
 {
-  "indexedAt": "2026-12-01T06:40:29.714Z",
+  "indexedAt": "2026-12-10T15:00:14.908Z",
   "home": 1,
   "pages": [
     {
@@ -11459,6 +11459,59 @@
       "title": "Booster Event",
       "redirect": true,
       "target": 10050
+    },
+    {
+      "id": 12012,
+      "title": "Colher Dourada"
+    },
+    {
+      "id": 12013,
+      "title": "Diário de Cientista"
+    },
+    {
+      "id": 12014,
+      "title": "Chama Impetuosa"
+    },
+    {
+      "id": 12015,
+      "title": "Plantas Ornamentais"
+    },
+    {
+      "id": 12016,
+      "title": "A Colher Dourada",
+      "redirect": true,
+      "target": 12012
+    },
+    {
+      "id": 12017,
+      "title": "Diário de Fuga de um Cientista",
+      "redirect": true,
+      "target": 12013
+    },
+    {
+      "id": 12018,
+      "title": "A Chama Impetuosa",
+      "redirect": true,
+      "target": 12014
+    },
+    {
+      "id": 12019,
+      "title": "Cuidados Avançados de Plantas Ornamentais",
+      "redirect": true,
+      "target": 12015
+    },
+    {
+      "id": 12023,
+      "title": "Biosfera",
+      "redirect": true,
+      "target": 11838
+    },
+    {
+      "id": 12025,
+      "title": "Agência Ilusional",
+      "redirect": true,
+      "target": 8701,
+      "fragment": "Agência Ilusional"
     }
   ]
 }

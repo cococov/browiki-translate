@@ -167,20 +167,39 @@ def main():
         dirty = update_skill_prerequisite(translated, page, source["sourceRevision"])
         for old, new in zip(original.iter(), translated.iter(), strict=True):
             if page in REVIEWED_DESTINATION_PAGES and new.tag == "a" and new.get("href"):
-                href = reviewed_article_href(page, old.text, new.get("href"), source["sourceRevision"])
+                href = reviewed_article_href(page, old.text_content() if page == 10053 else old.text, new.get("href"), source["sourceRevision"])
                 if href != new.get("href"):
                     new.set("href", href)
                     dirty = True
+            if (page == 9986 and old.tag == new.tag == "img"
+                    and old.get("src", "").endswith("/517.png") and new.get("src", "").endswith("/516.png")):
+                new.set("src", old.get("src"))
+                dirty = True
+            if (page == 9242 and old.tag == new.tag == "img"
+                    and old.get("src", "").endswith("/22551.png") and new.get("src", "").endswith("/12122.png")):
+                new.set("src", old.get("src"))
+                dirty = True
             if (page == 9902 and old.tag == new.tag == "img"
                     and old.get("src", "").endswith("/7326.png") and new.get("src", "").endswith("/7317.png")):
                 new.set("src", old.get("src"))
                 dirty = True
             if old.tag != new.tag or protected_attrs(old) != protected_attrs(new):
                 raise ValueError(f"Structure mismatch in {locale}/{page}")
-            exp = experience(old, locale)
+            exp = experience(old, locale, combined_reward=(page, source["sourceRevision"]) == (9012, 41315))
+            if (exp and (page, source["sourceRevision"]) == (7237, 34561)
+                    and normalize(old.tail or "") == "base e 10"):
+                exp = ("Job EXP" if locale == "en" else "EXP de clase", exp[1])
             anchor = old if old.tag == "a" else old.getparent()
             linked_labels = reviewed_links.get(anchor.get("href"), {}) if anchor is not None and anchor.tag == "a" else {}
+            if page == 6752 and source["sourceRevision"] == 40378 and old.get("href") == "/wiki/97":
+                linked_labels = {**linked_labels, "Clã": ("Guild", "Clan")}
             for attr, src, current in edition_fields(old, new):
+                # The baseline can omit a quantity between its icon and the linked item.
+                if (attr == "tail" and old.tag == "img" and not current and src
+                        and normalize(src) in page_labels and re.fullmatch(r"[0-9.,]+", src.strip())):
+                    new.tail = correct(src, "", locale, page_labels)
+                    dirty = True
+                    continue
                 if not src or not current or not src.strip():
                     continue
                 has_page_label = normalize(src) in page_labels
@@ -225,6 +244,14 @@ def main():
                     anchor = old.getnext() if attr == "tail" else next(iter(old), None)
                     if anchor is not None and anchor.get("href") in {"/wiki/114", "/wiki/1831", "/wiki/3073", "/wiki/3074"}:
                         target = reward_amount(src, locale) or target
+                # Touha's three pledges reuse lines in bRO but differ in the LATAM client.
+                if (page, source["sourceRevision"], old.tag, attr) == (2338, 49604, "li", "text"):
+                    group = old.getparent()
+                    heading = group.getprevious()
+                    if heading is not None and heading.tag == "b" and normalize(heading.text or "") in {"Poema 1", "Poema 2", "Poema 3"}:
+                        key = f"{normalize(heading.text)} / {group.index(old) + 1}"
+                        if key in page_labels:
+                            target = preserve_space(src, page_labels[key][LANGUAGES.index(locale)])
                 if page == 73 and source["sourceRevision"] == 19413 and old.tag == "code" and src == "Replay":
                     target = src
                 if attr == "text" and (separator := item_count_separator(page, old, src)):

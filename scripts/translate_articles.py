@@ -101,10 +101,36 @@ def localize_links(document, mark_infoboxes=False, preserve_presentation=False):
 
 NOVICE_REWARD_PAGES = {2324, 2325, *range(4875, 4882)}
 FORGING_REVISIONS = {539: 46755, 541: 46757, 542: 46758, 543: 46756, 544: 46759, 545: 46754, 546: 46760}
-REVIEWED_DESTINATION_PAGES = FORGING_REVISIONS.keys() | {93, 119, 123, 124, 1998, 2127, 2133, 2247, 2293, 2300, 2326, 3021, 4874, 6358, 7549, 9902, 10102, 10506, 10512, 10517, 11068, 11069, 11070, 11071, 11072, 11073, 11898} | NOVICE_REWARD_PAGES
+REVIEWED_DESTINATION_PAGES = FORGING_REVISIONS.keys() | {93, 119, 123, 124, 1998, 2127, 2133, 2247, 2293, 2300, 2326, 3021, 4874, 6358, 7549, 8818, 8934, 9242, 9902, 9983, 9986, 10011, 10050, 10053, 10102, 10506, 10512, 10517, 10957, 11068, 11069, 11070, 11071, 11072, 11073, 11881, 11898} | NOVICE_REWARD_PAGES
 
 
 def reviewed_article_href(page, label, href, revision=None):
+    if (page, revision) == (10957, 52140):
+        destinations = {
+            "missões diárias de Imril": "Labirinto_de_Oz",
+            "missões diárias de Ezekiel": "Onde_Fica_Minha_Casa",
+            "missões diárias de Budan": "Abastecimento_de_%C3%81gua",
+            "missões diárias de Eruin": "P%C3%A3o_Nosso_de_Cada_Dia",
+        }
+        if label in destinations:
+            return "/wiki/10966#" + destinations[label]
+    if (page, revision) == (10050, 52362):
+        return {"#Encantamentos": "#Encantamento", "#Equipamentos": "#Equipamentos_de_Apoio"}.get(href, href)
+    if (page, revision) == (10011, 49012) and label in {"Mana Coagulada", "Mana Sombria"}:
+        item = 6608 if label == "Mana Coagulada" else 6755
+        return href.replace("/item/25739/", f"/item/{item}/")
+    if (page, revision, label) == (8934, 52353, "Bellare"):
+        return href.replace("/monster/20361/", "/monster/20355/")
+    if (page, revision, label) == (9983, 43602, "Búfalo Bandido"):
+        return href.replace("/monster/3738/", "/monster/3736/")
+    if (page, revision, label) == (9986, 47342, "Carne"):
+        return href.replace("/item/516/", "/item/517/")
+    if (page, revision, label) == (8818, 45122, "Melão Suspeito"):
+        return href.replace("/item/23321/", "/item/25320/")
+    if (page, revision, label) == (9242, 51969, "(Evento) Docinho Dasik"):
+        return href.replace("/item/12122/", "/item/22551/")
+    if (page, revision, label) == (10053, 52057, "Armazém Tártaro - 1º andar"):
+        return href.replace("/map/ba_2whs02/", "/map/ba_2whs01/")
     if (page, revision, label, href) == (11068, 48923, "Mestres Taekwons", "/wiki/1792"):
         return "/wiki/8556"
     if (page, revision, label, href) == (11069, 48925, "Espiritualistas", "/wiki/1793"):
@@ -121,10 +147,12 @@ def reviewed_article_href(page, label, href, revision=None):
     if (page == 93 and revision == 27814 and label == "Raydric Arqueiro"
             and href == "http://www.divine-pride.net/database/monster/1176/"):
         return "http://www.divine-pride.net/database/monster/1276/"
-    if (page == 11898 and revision == 51921 and label == "Geleira Congelada"
+    if (page, revision, label) == (11881, 52348, "Planície Congelada"):
+        return href.replace("/map/jor_back1/", "/map/jor_back2/")
+    if ((page, revision) in {(11898, 52345), (11881, 52348)} and label == "Geleira Congelada"
             and href == "http://www.divine-pride.net/database/map/jor_back2/"):
         return "http://www.divine-pride.net/database/map/jor_back3/"
-    if (page == 124 and revision == 48039 and label == "Labirinto da Floresta"
+    if (page == 124 and revision == 52166 and label == "Labirinto da Floresta"
             and href == "http://www.divine-pride.net/database/map/com_d02_i/"):
         return "http://www.divine-pride.net/database/map/prt_mz03_i/"
     if (page == 119 and revision == 42666 and label == "Geffenia - 4º andar"
@@ -281,6 +309,108 @@ def update_skill_prerequisite(document, page, revision):
 # Coordinates from client Navi_Npc, keyed by the bROWiki page, revision and source marker.
 # 17898 is the ruler of Moscovia. 21585 is Rachel's Madogear Manager.
 REVIEWED_COORDINATES = {
+    (10957, 52140): {
+        ("oz_dun01", "26", "184"): ("oz_dun01", "27", "184"),
+        ("oz_dun02", "150", "275"): ("oz_dun02", "152", "276"),
+        ("wolfvill", "103", "235"): ("wolfvill", "104", "234"),
+        ("ra_in01", "388", "58"): ("ra_in01", "388", "59"),
+        ("oz_dun01", "26", "184", "Encontre uma Caixa"): ("oz_dun01", "68", "284"),
+        ("oz_dun02", "150", "275", "Fale com o Velho"): ("oz_dun02", "143", "231"),
+        ("wolfvill", "140", "122"): ("wolfvill", "140", "112"),
+        ("rachel", "108", "73"): ("rachel", "108", "74"),
+        ("wolfvill", "173", "253"): ("wolfvill", "171", "253"),
+        ("oz_dun01", "226", "118"): ("oz_dun01", "225", "119"),
+    },
+    (11881, 52348): {
+        ("jor_nest", "257", "26", "Nosso Precioso Alimento"): ("jor_nest", "34", "79"),
+        ("icas_in", "28", "119"): ("icas_in", "27", "122"),
+        ("jor_ab01", "115", "14"): ("jor_ab01", "116", "10"),
+        ("icas_in", "33", "56", "Diversão às Escondidas"): ("icas_in", "33", "53"),
+        ("icas_in", "33", "56", "Materiais de Pesquisa"): ("icas_in", "185", "63"),
+    },
+    (8386, 52361): {
+        ("pub_cat", "85", "105"): ("pub_cat", "86", "105"),
+        ("einbroch", "168", "160"): ("einbroch", "167", "160"),
+        ("einbroch", "163", "152"): ("einbroch", "162", "153"),
+        ("einbroch", "255", "109"): ("ein_in01", "38", "21"),
+        ("ein_fild09", "255", "282"): ("ein_fild09", "256", "282"),
+        ("ein_fild09", "71", "106"): ("ein_fild09", "71", "109"),
+    },
+    # Fantasy Books 001–004. iRO update 414 lists the reading spots inside the library.
+    (12012, 52186): {("prt_fild05", "145", "235"): ("prt_elib", "54", "61")},
+    (12013, 52156): {("prt_fild05", "145", "235"): ("prt_elib", "59", "61")},
+    (12014, 52157): {("prt_fild05", "145", "235"): ("prt_elib", "54", "53")},
+    (12015, 52158): {("prt_fild05", "145", "235"): ("prt_elib", "59", "53")},
+    (11901, 52343): {
+        ("jor_nest", "34", "79", "Aceite ajudar Alleigand"): ("jor_nest", "74", "100"),
+        ("jor_nest", "34", "79", "Entregue 10"): ("jor_nest", "74", "100"),
+        ("jor_nest", "257", "26", "Nosso Precioso Alimento"): ("jor_nest", "34", "79"),
+        ("jor_nest", "274", "256"): ("jor_nest", "277", "257"),
+    },
+    (2325, 38865): {
+        ("que_ng", "31", "65"): ("que_ng", "30", "65"),
+        ("einbroch", "172", "229"): ("einbroch", "173", "229"),
+    },
+    (2171, 40611): {
+        ("lighthalzen", "266", "200"): ("lighthalzen", "267", "200"),
+        ("lighthalzen", "340", "225"): ("lighthalzen", "341", "224"),
+    },
+    (2323, 49957): {
+        ("monk_test", "316", "68"): ("monk_test", "316", "69"),
+    },
+    (90, 27756): {
+        ("turbo_room", "107", "117"): ("turbo_room", "106", "117"),
+    },
+    (2000, 52168): {
+        ("izlude", "213", "129"): ("izlude_in", "173", "88"),
+        ("comodo", "188", "152"): ("comodo", "187", "153"),
+        ("aldebaran", "45", "52"): ("aldebaran", "44", "53"),
+        ("morocc", "201", "26"): ("morocc", "201", "30"),
+        ("comodo", "234", "87"): ("comodo", "232", "87"),
+    },
+    (2324, 38861): {
+        ("payon", "191", "67"): ("payon", "191", "66"),
+        ("que_ng", "179", "31"): ("que_ng", "182", "30"),
+    },
+    (2227, 47714): {
+        ("mid_camp", "61", "125"): ("mid_camp", "62", "125"),
+        ("mid_camp", "71", "94"): ("mid_camp", "72", "94"),
+    },
+    (9906, 42590): {
+        ("verus04", "164", "219"): ("verus04", "165", "217"),
+        ("verus04", "165", "217"): ("verus04", "163", "219"),
+    },
+    (139, 42675): {
+        ("ecl_in01", "47", "105"): ("ecl_in01", "47", "106"),
+    },
+    (10104, 47762): {
+        ("ba_maison", "237", "47"): ("ba_maison", "239", "47"),
+        ("ba_in01", "28", "255"): ("ba_maison", "239", "47"),
+    },
+    (6528, 47340): {
+        ("ver_eju", "113", "39"): ("ver_eju", "114", "40"),
+        ("verus04", "170", "148"): ("verus04", "172", "149"),
+    },
+    (6530, 39901): {("lhz_in01", "76", "207"): ("lhz_in01", "75", "209")},
+    (9986, 47342): {
+        ("harboro1", "335", "135"): ("harboro1", "334", "135"),
+        ("harboro1", "357", "153"): ("harboro1", "357", "152"),
+        ("rockrdg1", "264", "90"): ("rockrdg1", "262", "90"),
+        ("rockrdg2", "297", "328"): ("rockrdg2", "295", "328"),
+    },
+    (10312, 49644): {("payon", "100", "177"): ("payon", "106", "176")},
+    (11116, 49774): {("aldebaran", "110", "69"): ("aldebaran", "110", "70")},
+    (7237, 34561): {
+        ("prt_cas_q", "97", "6", "No quarto dos Wigner, fale com Katrin Wigner"): ("prt_cas_q", "96", "7"),
+        ("prt_cas_q", "97", "6", "Converse com Jurgen Wigner, no Palácio"): ("prt_cas_q", "95", "9"),
+    },
+    (10100, 52352): {("pub_cat", "85", "105"): ("pub_cat", "86", "105")},
+    (10053, 52057): {
+        ("pub_cat", "85", "105"): ("pub_cat", "86", "105"),
+        ("ba_in01", "87", "383", "Upsilon"): ("ba_in01", "87", "380"),
+        ("ba_in", "30", "264"): ("ba_in01", "30", "264"),
+        ("ba_in", "87", "389"): ("ba_in01", "87", "389"),
+    },
     # Server and Landscape Painting, LATAM Navi_Npc 27807 and 27812.
     (11115, 49743): {
         ("payon", "195", "119"): ("payon", "197", "119"),
@@ -293,7 +423,7 @@ REVIEWED_COORDINATES = {
         ("rebel_in", "88", "51"): ("rebel_in", "90", "51"),
     },
     # The quest log distinguishes the main quest (11796, 11810) from the daily (11812–11813).
-    (11897, 51923): {
+    (11897, 52344): {
         ("icas_in", "162", "224", "Após o diálogo, volte a falar com Voglinde"): ("icas_in", "164", "228"),
         ("icecastle", "59", "212", "Vá ao quarto de Friederike"): ("icecastle", "59", "213"),
         ("icecastle", "59", "212", "Aceite ajudar Friederike"): ("icas_in", "32", "120"),
@@ -369,6 +499,80 @@ REVIEWED_COORDINATES = {
         ("payon", "252", "197"): ("payon", "252", "297"),  # Carpentry Shop Employee (27864)
         ("payon", "232", "158"): ("payon", "233", "159"),  # Pile of Food (27884)
     },
+    (9148, 41634): {("pay_dun03", "121", "62"): ("pay_dun03", "121", "65")},  # Public Notice, not Garam
+    (6534, 39902): {
+        ("verus04", "170", "148"): ("verus04", "172", "149"),  # Commander Arquien
+        ("lhz_in01", "276", "234"): ("lhz_in01", "277", "234"),  # Rekenber Guard
+    },
+    (2152, 27827): {("lou_fild01", "225", "348"): ("lou_fild01", "224", "348")},  # Lady (17783)
+    (10321, 49147): {
+        ("gef_fild08", "54", "101", "Encontre Oscar"): ("gef_fild08", "55", "97"),  # Oscar 27224
+        ("gef_fild08", "54", "101", "Nos arredores de"): ("gef_fild08", "58", "101"),  # Letizia 27225
+    },
+    (7235, 41088): {
+        ("prt_q", "153", "323"): ("prt_q", "156", "324"),  # Guard Captain 23422
+        ("prt_q", "235", "314"): ("prt_q", "235", "315"),  # Sanctuary Knight 23429
+        ("prt_q", "76", "98"): ("prt_q", "77", "98"),  # Young Man 23425
+        ("prt_q", "141", "304"): ("prt_q", "140", "304"),  # Soldier 23433
+        ("prt_q", "67", "336"): ("prt_q", "68", "336"),  # Soldier 23434
+        ("prt_q", "79", "103"): ("prt_q", "79", "102"),  # Soldier 23435
+        ("prt_q", "39", "260"): ("prt_q", "38", "261"),  # Erros 23436
+        ("prt_q", "231", "309"): ("prt_q", "231", "310"),  # Erros 23437
+        ("prt_q", "109", "164", "Fale com a Moça atrás do prédio dos"): ("prt_q", "108", "164"),  # Woman 23438
+        ("prt_q", "275", "242"): ("prt_q", "276", "242"),  # Girl 23426
+        ("prt_q", "230", "316"): ("prt_q", "229", "317"),  # Girl 23428
+        ("prt_q", "55", "346"): ("prt_q", "57", "346"),  # Girl 23431
+    },
+    (9886, 44312): {("verus03", "166", "258"): ("verus03", "167", "257")},  # Access Controller Damhwa 22849
+    (9150, 39153): {("gef_fild10", "78", "340", "Fale com Cláudio"): ("glast_01", "205", "131")},  # Claude 21522, not the Raid Captain
+    (11899, 51924): {("jor_ab01", "115", "14"): ("jor_ab01", "116", "10")},  # Alp 28192
+    (2209, 40121): {("monk_test", "309", "145"): ("monk_test", "309", "146")},  # Friar Patrick 18625
+    (9983, 43602): {
+        ("alberta", "240", "104"): ("alberta", "240", "103"),  # Navi_Npc 26573
+        ("har_in01", "90", "23"): ("har_in01", "89", "26"),  # Navi_Npc 26590
+        ("rockrdg2", "279", "312"): ("rockrdg2", "279", "313"),  # Navi_Npc 26604
+        ("rockmi2", "97", "119"): ("rockmi2", "97", "120"),  # Navi_Npc 26603
+        ("rockrdg1", "264", "90"): ("rockrdg1", "262", "90"),  # Navi_Npc 26609
+        ("rockrdg2", "297", "328"): ("rockrdg2", "295", "328"),  # Navi_Npc 26650
+    },
+    (2139, 27813): {
+        ("gon_in", "18", "90"): ("gon_in", "17", "93"),  # Navi_Npc 17667
+        ("gonryun", "100", "238"): ("gonryun", "100", "241"),  # Navi_Npc 17672
+        ("prontera", "277", "86"): ("prontera", "275", "86"),  # Navi_Npc 17678
+    },
+    (64, 52106): {
+        ("prt_cas", "181", "10"): ("prt_cas", "177", "31"),  # Navi_Npc 27178
+        ("rachel", "181", "116"): ("s_atelier", "118", "59"),  # Navi_Npc 27179
+        ("prt_church", "185", "98"): ("prt_church", "186", "98"),  # Navi_Npc 27174
+        ("prt_in", "249", "132"): ("prt_in", "249", "133"),  # Navi_Npc 27180
+        ("payon", "100", "177"): ("payon", "100", "183"),  # Navi_Npc 27177
+        ("lighthalzen", "186", "124"): ("lighthalzen", "183", "123"),  # Navi_Npc 27184
+        ("comodo", "142", "165"): ("comodo", "141", "162"),  # Navi_Npc 27183
+        ("juno", "112", "208"): ("yuno", "108", "207"),  # Navi_Npc 27176
+        ("verus04", "157", "165"): ("verus04", "160", "161"),  # Navi_Npc 27182
+        ("ba_maison", "200", "266"): ("ba_maison", "203", "254"),  # Navi_Npc 27175
+        ("geffen_in", "118", "29"): ("gef_tower", "121", "26"),  # Navi_Npc 27181
+    },
+    (2331, 39038): {
+        ("xmas_in", "165", "173"): ("xmas_in", "167", "173"),  # Navi_Npc 20156
+        ("xmas", "117", "303"): ("xmas", "117", "304"),  # Navi_Npc 20157
+        ("xmas_in", "27", "102"): ("xmas_in", "27", "103"),  # Navi_Npc 20159
+    },
+    (153, 42587): {
+        ("cmd_fild07", "375", "164"): ("cmd_fild07", "375", "167"),  # Navi_Npc 24860
+    },
+    (2245, 39925): {
+        ("dic_fild01", "232", "175"): ("dic_fild01", "231", "174"),  # Navi_Npc 14132
+        ("dic_in01", "39", "261"): ("dic_in01", "42", "264"),  # Navi_Npc 14114
+        ("dic_in01", "138", "226"): ("dic_in01", "138", "225"),  # Navi_Npc 14119
+        ("dic_in01", "265", "194"): ("dic_in01", "263", "193"),  # Navi_Npc 14122
+    },
+    (2351, 44630): {
+        ("s_atelier", "26", "67"): ("s_atelier", "26", "68"),  # Navi_Npc 20553
+    },
+    (8934, 52353): {
+        ("pub_cat", "85", "105"): ("pub_cat", "86", "105"),  # Navi_Npc 24489
+    },
     (2202, 43891): {("mosk_in", "131", "192"): ("mosk_in", "131", "92")},
     (132, 47468): {("rachel", "106", "13"): ("rachel", "106", "134")},
     # 14208 is the Sapha who opens the Nightmare route.
@@ -380,9 +584,9 @@ REVIEWED_COORDINATES = {
         ("dic_fild01", "246", "182", "Brare"): ("dic_fild01", "259", "172"),  # 14064
     },
     # Regional navigation markers for the quest actors Arorong, Knight of Armament, Rensiz and Nid.
-    (11853, 51950): {("jor_nest", "65", "259"): ("jor_nest", "66", "260")},
+    (11853, 52347): {("jor_nest", "65", "259"): ("jor_nest", "66", "260")},
     (10376, 49146): {("prontera", "277", "354"): ("prontera", "276", "355")},
-    (124, 48039): {
+    (124, 52166): {
         ("prt_cas", "166", "255"): ("prt_cas", "165", "255"),  # Commissary (23712)
         ("prt_cas", "180", "276"): ("prt_cas", "180", "275"),  # Logistics Manager (23713)
     },
@@ -449,7 +653,14 @@ def prepare(source, *, mark_infoboxes=False, preserve_presentation=False):
         for link in document.iter("a"):
             href = link.get("href")
             if href:
-                link.set("href", reviewed_article_href(source["id"], link.text, href, source.get("sourceRevision")))
+                link.set("href", reviewed_article_href(source["id"], link.text_content() if source["id"] == 10053 else link.text, href, source.get("sourceRevision")))
+    if (source.get("id"), source.get("sourceRevision")) == (9242, 51969):
+        for image in document.iter("img"):
+            if image.get("src", "").endswith("/12122.png"):
+                image.set("src", image.get("src").replace("/12122.png", "/22551.png"))
+    if (source.get("id"), source.get("sourceRevision")) == (9986, 47342):
+        for image in document.xpath('.//li[./span/a[text()="Carne"]]/img'):
+            image.set("src", image.get("src", "").replace("/516.png", "/517.png"))
     if source.get("id") == 9902:
         for image in document.iter("img"):
             if url := clan_ingredient_icon(image):
