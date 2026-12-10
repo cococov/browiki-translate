@@ -18,7 +18,7 @@ from audit_translations import protected_attrs
 from review_latam_names import edition_fields, read
 from translate_articles import update_skill_prerequisite
 from reviewed_database import reviewed_icon_change
-from translate_articles import align_fatal_menace, LANGUAGES, PROJECT, REVIEWED_DESTINATION_PAGES, SKIP_TEXT, TERMINOLOGY, reviewed_article_href, reviewed_database_link, normalize, prepare, preserve_space
+from translate_articles import align_fatal_menace, LANGUAGES, PROJECT, REVIEWED_COORDINATES, REVIEWED_DESTINATION_PAGES, SKIP_TEXT, TERMINOLOGY, reviewed_article_href, reviewed_database_link, normalize, prepare, preserve_space
 
 INLINE = {"a", "b", "strong", "em", "i", "span", "u", "small", "code", "font", "big"}
 PETS = re.compile(r"\bmascot(?:tes?|es?|ts?|s)?\b", re.I)
@@ -112,6 +112,49 @@ def skill_description(body):
     return result if len(result) <= 180 else result[:177].rsplit(" ", 1)[0] + "…"
 
 
+# The baseline already contains signed editions with provisional iRO coordinates.
+# Apply the LATAM correction to those editions without re-reviewing unrelated text.
+FANTASY_BOOKS = {
+    (12012, 52186): (54, 61),
+    (12013, 52156): (59, 61),
+    (12014, 52157): (54, 53),
+    (12015, 52158): (59, 53),
+}
+FANTASY_BOOK_LOCATION_NOTES = {
+    "en": (
+        " The location below comes from iRO and has not been confirmed for LATAM.",
+        "These coordinates come from iRO and have not been confirmed for LATAM.",
+        "These coordinates are from iRO and have not been verified on the LATAM server.",
+    ),
+    "es": (
+        " Las siguientes coordenadas corresponden a iRO y aún no se han confirmado en LATAM.",
+        "Estas coordenadas corresponden a iRO y aún no se han confirmado en LATAM.",
+        "Estas coordenadas corresponden a iRO y aún no se han verificado en el servidor LATAM.",
+    ),
+}
+
+
+def update_fantasy_book_location(entry, body):
+    key = (entry["id"], entry["sourceRevision"])
+    old_x, old_y = FANTASY_BOOKS[key]
+    _, x, y = REVIEWED_COORDINATES[key]["prt_fild05", "145", "235"]
+
+    def marker(x, y):
+        return f"<span><span>prt_elib</span><span>{x}</span><span>{y}</span></span>"
+
+    old_marker, new_marker = marker(old_x, old_y), marker(x, y)
+    if body.count(new_marker) == 1 and old_marker not in body:
+        return body
+    if body.count(old_marker) != 1:
+        raise ValueError(f"Unexpected Fantastic Books marker: {key}/{entry['locale']}")
+    inline, *footnotes = FANTASY_BOOK_LOCATION_NOTES[entry["locale"]]
+    updated = body.replace(old_marker, new_marker).replace(inline, "")
+    for note in footnotes:
+        confirmed = "Coordinates published by Gravity LATAM." if entry["locale"] == "en" else "Coordenadas publicadas por Gravity LATAM."
+        updated = updated.replace(f"<dd>{note}</dd>", f"<dd>{confirmed}</dd>")
+    return updated
+
+
 def main():
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument("source", type=Path)
@@ -139,6 +182,17 @@ def main():
     reviewed_links = read(PROJECT / "data/reviewed-link-labels.json")
     changed = 0
     for entry in read(PROJECT / "data/translations.json"):
+        if (entry["id"], entry["sourceRevision"]) in FANTASY_BOOKS and entry.get("htmlFile"):
+            body = (PROJECT / "data/article-bodies" / entry["htmlFile"]).read_text()
+            updated = update_fantasy_book_location(entry, body)
+            if updated != body:
+                edition = {k: v for k, v in entry.items() if k != "htmlFile"}
+                edition["html"] = updated
+                directory = args.output / entry["locale"]
+                directory.mkdir(parents=True, exist_ok=True)
+                (directory / f"{entry['id']}.json").write_text(json.dumps(edition, ensure_ascii=False) + "\n")
+                changed += 1
+            continue
         if not entry.get("automatic") or not entry.get("htmlFile"):
             continue
         page, locale = entry["id"], entry["locale"]

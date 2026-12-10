@@ -3824,11 +3824,11 @@ id	locale	source_revision	edition_sha256	source_fields	changed_text	changed_tail
 11901	es	52343	7199cc956f8d1a08dd8e93e9abc7a2b66c7999c9ba5d46c8f4f0b825ae59c325	280					description			npc:28651,npc:28664		reviewed
 12007	en	52101	ad3cdb62f9a0274bc2d0b15c425895152fea72d53347d838182d154f00c4c000	781	201	20	0	0	description		corrected=1	Ascundaiga and Neowmus Andersoon,Season 2	Ascundaiga and Neowmus Andersoon,monster:20642	reviewed
 12007	es	52101	563b5f868e9e97bf6bf635db4cfdfe6954f2aaf30929697d7107feb164a29630	781	183	23	0	0	description			Ascundaiga and Neowmus Andersoon,Season 2	Ascundaiga and Neowmus Andersoon,monster:20642	reviewed
-12012	en	52186	2b71de220555908f2961d0b0eae7489c028581d0fb2ed05252697223a4a70048	135					title,description			map:prt_elib	map:prt_elib,monster:21628,monster:21629	reviewed
-12012	es	52186	75b6bf275810c50eefd1abdd6784c4fafb6e8cb23e0c3e1a52f367c0fd97da5f	135					title,description			map:prt_elib	map:prt_elib,monster:21628,monster:21629	reviewed
-12013	en	52156	1f921fda0d3d51a19d1a9b1636ce3c6a965c3bde18bf4d99c123572bee639088	64					title,description			map:prt_elib	map:prt_elib	reviewed
-12013	es	52156	c294e7c1d5e3a6077a6258c9df3f536acdabdb3bf18cb1a001236d03beb09755	64					title,description			map:prt_elib	map:prt_elib	reviewed
-12014	en	52157	316ce96d1e67742d007136d9356b4ee4c10d9aaac9173c1837cf96697a2efbbf	66					title,description			map:prt_elib	map:prt_elib	reviewed
-12014	es	52157	2d5e93fa9aa5a6f15f7a6d4c5e93d7fc978c1affe518ef9ddfb5c40440f8eade	66					title,description			map:prt_elib	map:prt_elib	reviewed
-12015	en	52158	6ef86142e63591c9ffb875f1c249e65a0a6f72ac443d60c9c5b44c1cdd45edef	64					title,description			map:prt_elib	map:prt_elib	reviewed
-12015	es	52158	dceb059a8063e0a820274dded36940fffc044785dcfacf7da8991aea1fc414e2	64					title,description			map:prt_elib	map:prt_elib	reviewed
+12012	en	52186	95c9000f529d3678203faffc2984d08b1d28a178aee4fbd6cd3e691df7e9a60e	135					title,description			map:prt_elib	monster:21628,monster:21629	reviewed
+12012	es	52186	6aab936e328aad5e1dfa18cf4dcde7a1cc70459553b77568671ef132aaff082f	135					title,description			map:prt_elib	monster:21628,monster:21629	reviewed
+12013	en	52156	6cf68149e5ac51fa2f34575c3c9c0f19eca980009144910ff55a8b688d8881a1	64					title,description			map:prt_elib		reviewed
+12013	es	52156	382bf34ae3bd0f8b4372d908f2a4016e79fcdc77060c21de2aaf658b5257805f	64					title,description			map:prt_elib		reviewed
+12014	en	52157	70d04c5711dadde2af5cdff485e0af5a36271e63927daf44f767e1b589a2f7a7	66					title,description			map:prt_elib		reviewed
+12014	es	52157	1274382730b92dbc68129a02b41a1744156640ad438c766f98eb829ff384e829	66					title,description			map:prt_elib		reviewed
+12015	en	52158	e0d8c3c2366476a401d7c6a77268b1342c5d4e564d6e276310c55f220470b336	64					title,description			map:prt_elib		reviewed
+12015	es	52158	7190924c0d1079ef643c59210793af4096e3db4987cd2905491dfd25585d86eb	64					title,description			map:prt_elib		reviewed
