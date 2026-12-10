@@ -4,7 +4,7 @@ import { optsOut, readEvent, wikiOrigin, wikiVisit } from "../src/lib/umami.ts";
 
 const site = "6c8ca5f1-ad4e-4c56-b69d-dddc60946148";
 const url = "https://wiki.rolatools.com/pt/wiki/episodes";
-const visit = (payload: Record<string, unknown>) => wikiVisit({ type: "event", payload }, wikiOrigin, site);
+const visit = (payload: Record<string, unknown>) => wikiVisit({ type: "event", payload }, wikiOrigin, { websiteId: site });
 
 test("Umami receives the public wiki page with personal URL details removed", () => {
   assert.deepEqual(visit({
@@ -30,6 +30,15 @@ test("the proxy only accepts page views that belong to the wiki", () => {
   assert.equal(visit({ website: site, url: "https://rolatools.com/pt" }), null);
   assert.equal(visit({ website: site, url: "https://wiki.rolatools.com/api/pulse" }), null);
   assert.equal(visit({ website: site, url: "https://wiki.rolatools.com/en/index" })?.url, "/en/index");
+});
+
+test("open tabs using the previous tracker send new views to the current website", () => {
+  const previousWebsiteId = "c0f848e0-849a-4d48-854c-992cc74f63ab";
+  const event = { type: "event", payload: { website: previousWebsiteId, url } };
+  const result = wikiVisit(event, wikiOrigin, { websiteId: site, previousWebsiteId });
+  assert.equal(result?.website, site);
+  assert.equal(result?.hostname, "wiki.rolatools.com");
+  assert.equal(result?.url, "/pt/wiki/episodes");
 });
 
 test("privacy signals and the event size limit apply before forwarding", async () => {

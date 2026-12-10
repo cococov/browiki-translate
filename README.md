@@ -138,9 +138,9 @@ La compilación pregenera las fichas con contenido publicado en español e ingl�
 
 ### Analítica de la wiki
 
-En Dokploy, configura `UMAMI_INTERNAL_URL=http://rolatools-umami-ingest:8080` y `UMAMI_WEBSITE_ID` con el ID del sitio **ROLA Tools Wiki** en la instancia de Umami de ROLA Tools. La wiki lee ambas variables al ejecutar el contenedor. Si el origen público solo acepta tráfico a través de Cloudflare, configura `TRUSTED_PROXY_IP_HEADER=cf-connecting-ip` para que Umami pueda distinguir visitantes y países.
+En Dokploy, configura `UMAMI_INTERNAL_URL=http://rolatools-umami-ingest:8080` y `UMAMI_WEBSITE_ID` con el ID del sitio **ROLA Tools** en Umami. `UMAMI_PREVIOUS_WEBSITE_ID` admite el ID anterior de la wiki para recibir también las vistas de pestañas que aún tienen ese tracker cargado. La wiki lee las variables al ejecutar el contenedor. Si el origen público solo acepta tráfico a través de Cloudflare, configura `TRUSTED_PROXY_IP_HEADER=cf-connecting-ip` para que Umami pueda distinguir visitantes y países.
 
-El navegador carga `/resources.js` y envía las vistas de página a `/api/pulse` en `wiki.rolatools.com`. Los eventos excluyen los parámetros de búsqueda y los fragmentos, y respetan las señales Do Not Track y Global Privacy Control. Para verificar el despliegue, abre la portada y un artículo y consulta **Realtime** del sitio **ROLA Tools Wiki** en Umami.
+El navegador carga `/resources.js` y envía las vistas de página a `/api/pulse` en `wiki.rolatools.com`. Los eventos conservan ese dominio, excluyen los parámetros de búsqueda y los fragmentos, y respetan las señales Do Not Track y Global Privacy Control. Para ver solo la wiki en el sitio **ROLA Tools**, aplica el filtro **Hostname** con `wiki.rolatools.com`.
 
 ## Licencia del código
 

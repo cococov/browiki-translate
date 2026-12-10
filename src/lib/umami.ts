@@ -10,7 +10,12 @@ export function umamiConfig() {
   if (!websiteId || !uuid.test(websiteId)) return null;
   const origin = URL.parse(process.env.UMAMI_INTERNAL_URL ?? "");
   if (!origin || !["http:", "https:"].includes(origin.protocol) || origin.href !== `${origin.origin}/`) return null;
-  return { origin: origin.origin, websiteId };
+  const previousId = process.env.UMAMI_PREVIOUS_WEBSITE_ID?.trim().toLowerCase();
+  return {
+    origin: origin.origin,
+    websiteId,
+    previousWebsiteId: previousId && uuid.test(previousId) ? previousId : undefined,
+  };
 }
 
 export function optsOut(request: Request) {
@@ -45,17 +50,20 @@ export async function readEvent(request: Request) {
   }
 }
 
-export function wikiVisit(value: unknown, origin: URL, website: string) {
+export function wikiVisit(value: unknown, origin: URL, { websiteId, previousWebsiteId }: {
+  websiteId: string; previousWebsiteId?: string;
+}) {
   if (typeof value !== "object" || !value || !("type" in value) || value.type !== "event" || !("payload" in value)) return null;
   const payload = value.payload;
-  if (typeof payload !== "object" || !payload || !("website" in payload) || payload.website !== website ||
+  if (typeof payload !== "object" || !payload || !("website" in payload) || typeof payload.website !== "string" ||
+      (payload.website !== websiteId && payload.website !== previousWebsiteId) ||
       "name" in payload || !("url" in payload) || typeof payload.url !== "string") return null;
 
   const page = URL.parse(payload.url);
   if (!page || page.origin !== origin.origin || page.pathname.length > 512 || !pagePath.test(page.pathname)) return null;
   const referrer = "referrer" in payload && typeof payload.referrer === "string" ? URL.parse(payload.referrer) : null;
   return {
-    website,
+    website: websiteId,
     hostname: origin.hostname,
     url: page.pathname,
     referrer: referrer && ["https:", "http:"].includes(referrer.protocol) && referrer.origin !== origin.origin ? referrer.origin : undefined,
