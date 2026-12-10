@@ -73,6 +73,15 @@
   "92:en": {
     "wiki-start": [
       "happy-games"
+    ],
+    "user-content-KongNyangKong": [
+      "the-kongnyangkong"
+    ],
+    "user-content-Pedra.2C_Papel_ou_Tesoura": [
+      "stone-paper-or-treasure"
+    ],
+    "user-content-Jogo_da_Bandeira": [
+      "the-flag-game"
     ]
   },
   "93:en": {
@@ -2279,11 +2288,29 @@
   "2323:en": {
     "wiki-start": [
       "new-skills-novices-and-evolutions"
+    ],
+    "user-content-Monges": [
+      "monkey"
+    ],
+    "user-content-Concess.C3.A3o_Espiritual_e_Punhos_Intensos": [
+      "spiritual-concession-and-intensive-punishments"
+    ],
+    "user-content-L.C3.A1pide_do_Viajante": [
+      "the-passenger-s-lapp"
     ]
   },
   "2323:es": {
     "wiki-start": [
       "nuevas-habilidades-novedades-y-evoluciones"
+    ],
+    "user-content-Monges": [
+      "montanas"
+    ],
+    "user-content-Concess.C3.A3o_Espiritual_e_Punhos_Intensos": [
+      "concesion-espiritual-y-punos-intensos"
+    ],
+    "user-content-L.C3.A1pide_do_Viajante": [
+      "lapide-del-viajante"
     ]
   },
   "2355:en": {
@@ -2390,11 +2417,41 @@
   "6529:en": {
     "wiki-start": [
       "surviving-in-the-shadow"
+    ],
+    "user-content-Registro_do_1.C2.BA_Dia": [
+      "registration-of-the-1st-day"
+    ],
+    "user-content-Registro_do_30.C2.BA_Dia": [
+      "registration-of-the-30th-day"
+    ],
+    "user-content-Registro_do_32.C2.BA_Dia": [
+      "registration-of-the-32nd-day"
+    ],
+    "user-content-Registro_do_40.C2.BA_Dia": [
+      "registration-of-the-40th-day"
+    ],
+    "user-content-Registro_do_50.C2.BA_Dia": [
+      "registration-of-the-50th-day"
     ]
   },
   "6529:es": {
     "wiki-start": [
       "sobrevivir-en-el-abismo"
+    ],
+    "user-content-Registro_do_1.C2.BA_Dia": [
+      "registro-del-1o-dia"
+    ],
+    "user-content-Registro_do_30.C2.BA_Dia": [
+      "registro-del-30o-dia"
+    ],
+    "user-content-Registro_do_32.C2.BA_Dia": [
+      "el-registro-del-dia-32"
+    ],
+    "user-content-Registro_do_40.C2.BA_Dia": [
+      "registro-del-40o-dia"
+    ],
+    "user-content-Registro_do_50.C2.BA_Dia": [
+      "registro-del-50o-dia"
     ]
   },
   "6531:en": {
@@ -2512,6 +2569,12 @@
   "7716:en": {
     "wiki-start": [
       "chocolate"
+    ],
+    "user-content-Feira_de_Doces": [
+      "the-docs-fair"
+    ],
+    "user-content-Pacote_de_Doces": [
+      "package-of-docs"
     ]
   },
   "7781:en": {
@@ -6098,6 +6161,222 @@
   "11590:es": {
     "wiki-start": [
       "caida-del-aeronave"
+    ]
+  },
+  "90:en": {
+    "user-content-Percursos": [
+      "the-roads"
+    ]
+  },
+  "90:es": {
+    "user-content-Percursos": [
+      "caminos"
+    ]
+  },
+  "92:es": {
+    "user-content-KongNyangKong": [
+      "el-kongnyangkong"
+    ],
+    "user-content-Pedra.2C_Papel_ou_Tesoura": [
+      "pedra-papel-o-tesoro"
+    ],
+    "user-content-Jogo_da_Bandeira": [
+      "juego-de-bandera"
+    ]
+  },
+  "2306:es": {
+    "wiki-start": [
+      "fabrica-del-terror"
+    ]
+  },
+  "7641:en": {
+    "wiki-start": [
+      "the-farfelle-club"
+    ]
+  },
+  "7641:es": {
+    "wiki-start": [
+      "el-club-de-los-farfelle"
+    ]
+  },
+  "7716:es": {
+    "wiki-start": [
+      "chocomania"
+    ],
+    "user-content-Feira_de_Doces": [
+      "feria-de-doces"
+    ],
+    "user-content-Pacote_de_Doces": [
+      "paquete-de-doces"
+    ]
+  },
+  "7891:en": {
+    "user-content-Encantamento": [
+      "the-enchantment"
+    ]
+  },
+  "8503:en": {
+    "wiki-start": [
+      "crescent-room"
+    ]
+  },
+  "8503:es": {
+    "wiki-start": [
+      "cuarto-creciente"
+    ]
+  },
+  "8799:en": {
+    "user-content-Miss.C3.A3o_de_acesso": [
+      "mission-of-access"
+    ],
+    "user-content-Miss.C3.B5es_di.C3.A1rias": [
+      "daily-missions"
+    ],
+    "user-content-Fabrica.C3.A7.C3.A3o": [
+      "manufacture"
+    ]
+  },
+  "8934:en": {
+    "user-content-Trabalhando_na_Fazenda": [
+      "working-in-the-farm"
+    ],
+    "user-content-Ca.C3.A7a_aos_Ca.C3.A7adores": [
+      "hunting-to-the-hunters"
+    ],
+    "user-content-Descanse_em_Paz": [
+      "rest-in-peace"
+    ]
+  },
+  "8934:es": {
+    "user-content-Trabalhando_na_Fazenda": [
+      "trabajando-en-la-granja"
+    ],
+    "user-content-Morning": [
+      "por-la-manana"
+    ]
+  },
+  "9013:en": {
+    "user-content-Miss.C3.A3o_de_acesso": [
+      "mission-of-access"
+    ],
+    "user-content-Miss.C3.B5es_di.C3.A1rias": [
+      "daily-missions"
+    ],
+    "user-content-Fabrica.C3.A7.C3.A3o": [
+      "manufacture"
+    ]
+  },
+  "9356:en": {
+    "wiki-start": [
+      "charleston-crisis"
+    ],
+    "user-content-B.C3.B4nus_aleat.C3.B3rios": [
+      "random-bonus"
+    ]
+  },
+  "9356:es": {
+    "wiki-start": [
+      "crisis-de-charleston"
+    ],
+    "user-content-B.C3.B4nus_aleat.C3.B3rios": [
+      "bonos-aleatorios"
+    ]
+  },
+  "9664:en": {
+    "wiki-start": [
+      "the-prophet-k"
+    ]
+  },
+  "9664:es": {
+    "wiki-start": [
+      "el-profeta-k"
+    ]
+  },
+  "9978:en": {
+    "wiki-start": [
+      "illusion-of-the-sea"
+    ],
+    "user-content-Miss.C3.A3o_de_acesso": [
+      "mission-of-access"
+    ],
+    "user-content-Miss.C3.B5es_di.C3.A1rias": [
+      "daily-missions"
+    ],
+    "user-content-Fabrica.C3.A7.C3.A3o": [
+      "manufacture"
+    ]
+  },
+  "9978:es": {
+    "wiki-start": [
+      "ilusion-del-mar"
+    ]
+  },
+  "10011:en": {
+    "user-content-M.C3.A1quinas_do_Oscar": [
+      "the-oscars-machine"
+    ],
+    "user-content-OSC1052": [
+      "the-osc1052"
+    ],
+    "user-content-OSC1127": [
+      "the-osc1127"
+    ],
+    "user-content-OSC1198": [
+      "the-osc1198"
+    ],
+    "user-content-Encanto_Garantido": [
+      "enchanted-guaranteed"
+    ]
+  },
+  "10011:es": {
+    "user-content-M.C3.A1quinas_do_Oscar": [
+      "maquinas-de-los-oscar"
+    ],
+    "user-content-OSC1052": [
+      "el-osc1052"
+    ],
+    "user-content-OSC1127": [
+      "el-c1127"
+    ],
+    "user-content-OSC1198": [
+      "el-osc1198"
+    ],
+    "user-content-Encanto_Garantido": [
+      "encanto-garantizado"
+    ]
+  },
+  "10215:es": {
+    "wiki-start": [
+      "memorias-de-thanatos"
+    ]
+  },
+  "10966:en": {
+    "wiki-start": [
+      "adventures-in-the-village"
+    ],
+    "user-content-Miss.C3.B5es_na_Aldeia": [
+      "mission-in-the-village"
+    ],
+    "user-content-Miss.C3.B5es_em_Rachel": [
+      "the-missions-in-rachel"
+    ]
+  },
+  "10966:es": {
+    "user-content-Miss.C3.B5es_em_Rachel": [
+      "mision-en-rachel"
+    ]
+  },
+  "11901:en": {
+    "user-content-Um_Estranho_no_Ninho": [
+      "a-strange-in-the-nine"
+    ],
+    "user-content-Miss.C3.B5es_Di.C3.A1rias": [
+      "daily-missions"
+    ]
+  },
+  "11901:es": {
+    "user-content-Um_Estranho_no_Ninho": [
+      "un-extrano-en-el-nicho"
     ]
   }
 }

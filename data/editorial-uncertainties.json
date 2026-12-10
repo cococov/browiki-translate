@@ -49,6 +49,31 @@
     ]
   },
   {
+    "page": 90,
+    "revision": 27756,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "services": "Navi_Npc 15938, 15931 and 15932 confirm the Peco Peco and point exchange contacts. Client items 687, 689, 691, 693, 695, 697, 699, 12000 and 12002 distinguish the nine level 5 rewards."
+    },
+    "provisionalTerms": []
+  },
+  {
+    "page": 92,
+    "revision": 28011,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:18502": "KingKing is the Spanish client name for KungKung. DESOAQ and DUSOAQ identify Back and Palm. WUKOAQ supplies the typed request. Y0KOAQ identifies Stew as Guiso. qEGOAQ and jUSOAQ through j0SOAQ confirm the director and flag choices.",
+      "monster:1144": "The penalty hunts target Marse, Kobold Archer, Peco Peco and Cramp (1144, 1282, 1019 and 1209). QuestInfo 5074–5082 supplies the penalty names. Keep 3 wins out of 5, 100 HP and 10 per hit, and the 10-round flag penalty."
+    },
+    "provisionalTerms": []
+  },
+  {
     "page": 93,
     "revision": 27814,
     "locales": [
@@ -1381,6 +1406,21 @@
     ]
   },
   {
+    "page": 2000,
+    "revision": 33302,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "dialogue": "Client dialogue eDig, tDig, 7Dig and +zig identifies the cap, button, Book of the Lamb, Slate and Stamp of Muriniel. RaK4 gives the cottage name. Navigation IDs 15825–15865, 15095–15099, 15945–15947 and 20178–20180 confirm the quest chain.",
+      "witch": "Melopsum is the name in the source. No unambiguous local dialogue name was found."
+    },
+    "provisionalTerms": [
+      "witch"
+    ]
+  },
+  {
     "page": 2002,
     "revision": 27798,
     "locales": [
@@ -1679,6 +1719,21 @@
       "npc:16744": "The Portuguese guide calls the crew member Hoi. The navigation record at airplane 236,63 names Hallen in English and Portuguese, and the Spanish journal 8040 also names Hallen. The Spanish map label is Pabellones.",
       "quest:security": "The same security system as in 2160 uses the consecutive trilingual native pairs RV3G/R13G, UF3G/Ul3G, and WF3G/Wl3G. Enter the two lines that the NPC actually displays within the sixty-second limit."
     }
+  },
+  {
+    "page": 2171,
+    "revision": 40611,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:16721": "Fishbone and Espina de pescado follow Navi_Npc 16721. Client dialogue jrrb, Grrb, DLrb, YLrb, kbrb, bLrb, c7rb, Nbrb, errb and frrb supplies the exact puzzle inputs.",
+      "npc:glasses-vendor": "PT labels a glasses vendor but Navi_Npc 19007 lists a Toy Merchant at prt_in 117 79. Retain a descriptive label pending confirmation."
+    },
+    "provisionalTerms": [
+      "npc:glasses-vendor"
+    ]
   },
   {
     "page": 2173,
@@ -2124,6 +2179,19 @@
     "provisionalTerms": []
   },
   {
+    "page": 2306,
+    "revision": 40639,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:24883": "GRF lh+yDA and Navi_Npc 24883 confirm the instance and Catherine. Keep the millionth doll, 3 and 5 minute Cookie disguises, revival penalty, 40 kills and 10 workers.",
+      "monster:Celine": "GRF 1YsB through 34sB distinguish monsters and the two identically named Celines. Keep simultaneous attacks, 30% HP balancing, healing and reset conditions, south exit and chests unaffected by drop bonuses."
+    },
+    "provisionalTerms": []
+  },
+  {
     "page": 2314,
     "revision": 40642,
     "locales": [
@@ -2146,6 +2214,21 @@
     }
   },
   {
+    "page": 2323,
+    "revision": 49957,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:20163": "The nearby client contact is the Head Priest at prt_church 173 24. The older guide calls the character Noviça Chefe. Exact quest assignment remains provisional.",
+      "monuments": "Navigation IDs 21136–21138 and 28014–28029 identify the contacts, including Azulia and Minassi. Client jdXHDQ and ldXHDQ confirm the monument and consecration option."
+    },
+    "provisionalTerms": [
+      "npc:20163"
+    ]
+  },
+  {
     "page": 2324,
     "revision": 38861,
     "locales": [
@@ -2159,6 +2242,19 @@
     "provisionalTerms": [
       "return"
     ]
+  },
+  {
+    "page": 2325,
+    "revision": 38865,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:20858": "Navi_Npc 20858 and client options siHTBg and rSHTBg confirm Ninja Guide and the Ninja route to Amatsu. The reference to archers in PT conflicts with this route.",
+      "npc:20358": "Cougar-guy and Chico Puma match rL3RAg. Fr7RAg identifies the pile. Ninja Trainer options follow QIIcAw, XoIcAw, X4IcAw, xoIcAw and x4IcAw. Both Poporings share a client label, so the immunities remain explicit."
+    },
+    "provisionalTerms": []
   },
   {
     "page": 2330,
@@ -2194,6 +2290,18 @@
     "notes": {
       "quest:pilgrimage": "Revision 27630 lists Matilda, Bartolomeu and Simão in location order. Native client sUCfBg, skCfBg and s0CfBg prescribe Father Rubalkabara, Sister Mathilda and Father Yosuke, in that order. The NPC label uses the variant Matilda (0VO5Ag). Native quest dialogues identify Bishop Paul and Father Peter. The locations retain the source coordinates and indicate their actual stop numbers."
     }
+  },
+  {
+    "page": 2338,
+    "revision": 49604,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:22173": "Client da2f0b rows 183–208 contain 10, 8 and 8 pledge lines for Touha. Preserved 30 source slots, marking the last two in each shorter pledge as absent. Verified Bashu, Boohae, Moohae, Tomoon, the two tests and initial job-level thresholds. Maze 2 exit remains unknown in revision 49604."
+    },
+    "provisionalTerms": []
   },
   {
     "page": 2339,
@@ -2490,6 +2598,19 @@
     "notes": {
       "verus": "IDs 3154–3156 identify the robots. Navi_Npc 22677, 22686, 22864, 22689, 22691 and 22688 confirm the quest contacts. Dialogue Z/raCw names the Record Player.",
       "records": "22691 is the first-day variant. Five possible days are preserved in the instructions."
+    },
+    "provisionalTerms": []
+  },
+  {
+    "page": 6529,
+    "revision": 41642,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "message": "Client dialogue HdNxBw supplies the exact day 50 message, including punctuation. Client keys oNJxBw, S9NxBw, jNNxBw, q9NxBw, 4tNxBw, CNRxBw, MtRxBw and N9RxBw identify the shelter cast and exits.",
+      "zones": "C-0, F-1, F-2, I-0 and Z-0 match bNNxBw, eNNxBw, f9NxBw, hdNxBw and i9NxBw."
     },
     "provisionalTerms": []
   },
@@ -3106,6 +3227,19 @@
     }
   },
   {
+    "page": 7641,
+    "revision": 28080,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:24695": "BlAECA names the Parfaille Vigilantes and S8gCCA names the Con-Chliina. 24695 identifies Chief Peperoncino. lMgCCA gives the joke reply, QUUBCA Lord Imuk, YEEBCA Eggling and iUQBCA the Vigilante. Keep the no-threat instruction.",
+      "monster:3502": "The 20 Scout Basilisks at levels 1–139 differ from 20 Combat Basilisks at 140 and up (3504). Use the summary and Imuk step to cover exactly level 140. The ES client keeps Leite de Kaluna for item 22984."
+    },
+    "provisionalTerms": []
+  },
+  {
     "page": 7643,
     "revision": 27858,
     "locales": [
@@ -3157,6 +3291,19 @@
     ]
   },
   {
+    "page": 7716,
+    "revision": 47525,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "quest:3333": "Client ab414a identifies Chocola / Chocolai, the delivery recipients, Pâtissier and Sweets Festival. s4wB and Do8B distinguish Sweet Drops and its giant variant. Checked exchange limits, 90-minute effects, prices and chances.",
+      "item:9999": "Client dialogue names the package Sweets Package, while item 9999 displays Chocomania Prize. Item 15858 is the Choco Banana Hat."
+    },
+    "provisionalTerms": []
+  },
+  {
     "page": 7864,
     "revision": 47346,
     "locales": [
@@ -3180,6 +3327,18 @@
       "monster:1629,3810–3816": "The regional name index gives Hill Wind, King Poring, Goldling, Amering and four Enriched Porings by ID. Instance dialogue 10e5c666962949f139316aab7918a9d17f3e4eb8591e7e043d8e60741b4bdfd9 uses Hugh Goldling / Goldling enorme (nTLMCA) and Huge Amering / Amering enorme (oDLMCA) for the two intermediate bosses. Clothing enchantment material, cost and destruction on failure come from the source revision.",
       "npc:20941,20942": "Navi_Npc places the Veggie Enchanter and Emily at prt_fild05 (174, 238) and (145, 235). Instance dialogue hjLMCA names the Blue Light Column / Columna de luz azul."
     }
+  },
+  {
+    "page": 7891,
+    "revision": 40626,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:18628": "Calm Scientist and Suspicious Man 18629 checked. Client instance names GRjGCA, GhjGCA, IhjGCA and LRjGCA distinguish Polluted Orcs, Fake Orc Hero and Occult Flower from generic catalog labels. Verified sections, boss bonuses 0–11, HP and ring loss on reset."
+    },
+    "provisionalTerms": []
   },
   {
     "page": 7894,
@@ -3275,6 +3434,19 @@
       "quest:16012": "LATAM QuestInfo IDs 16012–16019 attest Levedev Twins / Gemelos Levedev / Gêmeos Levedev. Jana Levedev is the NPC name in dialogue key K4ycBw. The Spanish menus at i4ycBw and jIycBw use Lebedev. English jIycBw reads “I have brought Levedev sisters.” Quoted answers preserve the client text.",
       "quest:16021": "NPC dialogue keys kI2cBw, k42cBw and lY2cBw attest the titles of the three books. The native options tY+cBw, vY+cBw and wI+cBw repeat those titles.",
       "quest:16027": "QuestInfo 16029–16031 and Navi_Npc 23774, 23762 and 23743 give Rachel (90, 51), Ericsson (91, 67) and Elena (70, 78) on rebel_in. QuestInfo 16020 confirms the 04:00 reset. The original gives the EXP and item rewards."
+    },
+    "provisionalTerms": []
+  },
+  {
+    "page": 8503,
+    "revision": 52098,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "instance:quarto_crescente": "Client 8R+yDA and niCyDA name the instance EDDA Arunafeltz. QuestInfo 14585 uses Edda de Arunafeltz in Spanish. jtxfCA identifies the Dream Passage. The Spanish NPC is Loomin (jWNhCA) and the monster is Luwmin (g44B and jI4B). Ktullanux Illusion is i44B.",
+      "source:rewards": "Preserve the source distinction between the 130+ fight and 131+ reward tier. The summary gives 80–99 and 100–130 while individual reward steps list 99–100 and 101–130. Flag that inconsistency explicitly. Enchanting costs 100 then 1,000 fragments."
     },
     "provisionalTerms": []
   },
@@ -3646,6 +3818,19 @@
     "provisionalTerms": []
   },
   {
+    "page": 8799,
+    "revision": 41160,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "monster:3757": "Client 0o4B confirms Illusion Dracula. Preserved 30-player requirement, Bomi trigger, automatic drops and +9 and slot requirements. Matched daily quests 14667–14679 and monsters 3752, 3753, 3755 by ID.",
+      "npc:21741": "Navi_Npc identifies Gem, Antoine, King and Great Merchant. Dialogue VWJOBg confirms Jubilee."
+    },
+    "provisionalTerms": []
+  },
+  {
     "page": 8818,
     "revision": 45122,
     "locales": [
@@ -3687,6 +3872,18 @@
     "provisionalTerms": [
       "monster:3910"
     ]
+  },
+  {
+    "page": 8934,
+    "revision": 47335,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "monster:20355": "Corrected Heart Hunter Bellare’s link from Dolor 20361. Navi_Npc 23975–23978 and b93702 rows 336–338 confirm plants and actions. First and repeat EXP installments are distinguished, as are server-wide daily food requests and optional pets."
+    },
+    "provisionalTerms": []
   },
   {
     "page": 8935,
@@ -3765,6 +3962,22 @@
       "quest:11570": "QuestInfo 11565, 11567 and 11570 identify the three dailies. Navi_Npc 21727–21729 identifies the sad bear, artisan and crafter. Recipe items 1618 and 1620 have distinct stats despite identical source labels."
     },
     "provisionalTerms": []
+  },
+  {
+    "page": 9013,
+    "revision": 41643,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "quest:5847": "Checked daily quests 5848–5854, 7 Vortices, 10 reports, tribe rotation, two-hour respawn limit and +9 requirements. Corrected malformed 1.1200.000 per report from 11,200,000 total divided by ten.",
+      "npc:21683": "Village Chief Soap / Artesano de la Aldea at com_d02_i 234 266. Totem retained from source at beach_dun2 244 251.",
+      "npc:beach_dun2:244:251": "Revision 41643 calls the object Totem. The navigation data does not confirm its localized name."
+    },
+    "provisionalTerms": [
+      "npc:beach_dun2:244:251"
+    ]
   },
   {
     "page": 9016,
@@ -4074,6 +4287,18 @@
     }
   },
   {
+    "page": 9160,
+    "revision": 51414,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:2418": "Checked 10 arrows, weapon branches, prerequisites, 12 hits, arrow element, immobilization and death, and equipment references including 311370."
+    },
+    "provisionalTerms": []
+  },
+  {
     "page": 9242,
     "revision": 51969,
     "locales": [
@@ -4136,6 +4361,19 @@
     "provisionalTerms": [
       "monster:variants"
     ]
+  },
+  {
+    "page": 9356,
+    "revision": 47503,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:24868": "GRF 80GyCA, hMizCA, qcizCA and 6MizCA identify the instance, Leviathan Ingrata, Ziz Ingrata and the Resource Boosters. Preserve the source marker for Ingrata M two tiles from Navi_Npc 24871.",
+      "monster:3127": "GRF f4wB through gowB identify the boss and three monsters. Both Mecha v1.6 and Transistores link to 3127. The 50-Step hunt pays 1M/300k separately from 1.5M/500k on exit. Keep 50 cards per tank, 15 components per upgrade, two rerolled bonuses and separate element and property pools."
+    },
+    "provisionalTerms": []
   },
   {
     "page": 9374,
@@ -4277,6 +4515,21 @@
     },
     "provisionalTerms": [
       "skill:unspecified"
+    ]
+  },
+  {
+    "page": 9664,
+    "revision": 50181,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "item:6917": "Use 6912, 6917 and 6954 for lamb, rooster and dog. Hand in 100 first because the NPC takes everything. The July, August and October rows specify 150 for the second batch. Preserve 20002 blue as a source qualifier.",
+      "npc:representatives": "QEJEDA, SjVBDA, Dl1KDA and TWpNDA confirm Prophet K, Ordman, Mikael Tale/Tail and Valen Gray. Retain Shumas, Marc Filho, Rutenberg, Zayla and Fabius from the event tables without substituting nearby permanent NPCs."
+    },
+    "provisionalTerms": [
+      "npc:representatives"
     ]
   },
   {
@@ -4503,6 +4756,19 @@
     "provisionalTerms": []
   },
   {
+    "page": 9978,
+    "revision": 41614,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "map:iz_d04_i": "The title follows the shared stem of the client maps iz_d04_i and iz_d05_i. Boss names follow 048B and 1o8B.",
+      "npc:21852": "Navi_Npc 21852, 21855, 21856 and 21868 distinguish Gein and Jerimon from Gael and Jeremías. Quest IDs 3413, 3415, 3417 and 3419 identify the four dailies."
+    },
+    "provisionalTerms": []
+  },
+  {
     "page": 9983,
     "revision": 43602,
     "locales": [
@@ -4541,6 +4807,21 @@
     },
     "provisionalTerms": [
       "npc:Vidente"
+    ]
+  },
+  {
+    "page": 10011,
+    "revision": 49012,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:27377": "Oscar and Hot Air Machine 24895 checked against navigation. Distinguish two OSC1127 costs (6608, 6755), accessory slot 2 failure, guaranteed alternative and exchange odds. Final dialogue option translated from revision 49012 pending client match.",
+      "dialogue:10011:follow": "The final choice “Vou seguir você.” follows revision 49012. Its exact wording in LATAM remains unverified."
+    },
+    "provisionalTerms": [
+      "dialogue:10011:follow"
     ]
   },
   {
@@ -4763,6 +5044,19 @@
       "npc:Anomaly Fissure Investigation Team": "QuestInfo 24128 confirms the team name at morocc (196, 261), with script line rKazDA. The separately named Anomaly Fissure Guide appears in script line 4KWzDA.",
       "npc:Anomaly Fissure": "The original twice marks (23, 188) in Morroc. QuestInfo 24132 gives (22, 188) for the approach from the Captured Person; keep the adjacent marker as attested in the original."
     }
+  },
+  {
+    "page": 10215,
+    "revision": 48763,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:27391": "Rumin stands between floors 6 and 7. GRF cSrSDA names the instance. Keep random room order, four stones plus the black stone, four fragment seals and both room hazards and loot.",
+      "monster:20785": "GRF G5EB to K5EB distinguish the instance variants, including KpEB and HJEB. Preserve three destructible pillars of five, effects, return casts, 50% within three minutes, one minute out of sight and no card before transformation."
+    },
+    "provisionalTerms": []
   },
   {
     "page": 10217,
@@ -6101,6 +6395,19 @@
     "provisionalTerms": []
   },
   {
+    "page": 10966,
+    "revision": 49717,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:27705": "Navi_Npc identifies Ahir, Budan, Ezekiel and Scania. Item 1000410 is Relic for Essence and Filtro de Agua. Preserve the combined five-item count, level 200 condition, fixed and percentage EXP and the exclusion of Rachel from reputation.",
+      "quest:5938": "hYUEDQ and 1000407 name the Half Flower. Check all four clues with angles 40/30/20/10 degrees, leaves 2/4/4/8, water 50/40/30/20 ml and secret powder 2/4/6/8 g. The flower lasts 24 hours."
+    },
+    "provisionalTerms": []
+  },
+  {
     "page": 10969,
     "revision": 47825,
     "locales": [
@@ -6558,5 +6865,18 @@
     "notes": {
       "quest:18134": "The regional journal gives separate glacier and plains titles in entries 18134 and 18135. The local text describes the digging action without claiming an exact dialogue label."
     }
+  },
+  {
+    "page": 11901,
+    "revision": 51928,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:28651": "Navi_Npc 28651 identifies Aleigand separately from Mimirgand 28618 despite duplicate source coordinates.",
+      "npc:28664": "Navi_Npc 28664 gives Sidrgand and Sirgad. Quest titles follow 18143, 8792, 18139, 18141 and 8798."
+    },
+    "provisionalTerms": []
   }
 ]

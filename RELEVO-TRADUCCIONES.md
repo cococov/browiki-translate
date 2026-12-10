@@ -1,6 +1,6 @@
 # Relevo de la revisión trilingüe de Ragnarok Online LATAM
 
-El PR de `fix/revision-trilingue-avance` entrega el corte confirmado de **3.324 ediciones firmadas**. Los lotes locales 119 a 129 parten de `a71dd742` y suman 186 lecturas. Quedan 314. El borrador [#4](https://github.com/cococov/browiki-translate/pull/4) conserva el corte anterior.
+El PR de `fix/revision-trilingue-avance` entrega el corte confirmado de **3.324 ediciones firmadas**. Los lotes locales 119 a 131 parten de `a71dd742` y suman 234 lecturas. Quedan 266. El borrador [#4](https://github.com/cococov/browiki-translate/pull/4) conserva el corte anterior.
 
 ## Estado comprobado
 
@@ -8,9 +8,9 @@ El PR de `fix/revision-trilingue-avance` entrega el corte confirmado de **3.324 
 |---|---:|
 | Revisiones portuguesas cotejadas | 1.912 |
 | Ediciones ES/EN cotejadas con el original | 3.824 |
-| Lectura completa y firma válida para el contenido guardado | 3.510 |
-| Lectura pendiente | 314 |
-| Artículos pendientes | 157, en ambos idiomas |
+| Lectura completa y firma válida para el contenido guardado | 3.558 |
+| Lectura pendiente | 266 |
+| Artículos pendientes | 133, en ambos idiomas |
 
 El commit de relevo original, `deb215d7`, tenía 2.816 firmas. El registro durable de cobertura está en `data/editorial-review.tsv` y los hashes de cada lectura en `data/editorial-signoffs.json`. La cola vigente está en `.cache/editorial-audit/relevo/pendientes.tsv`, con ID, títulos, revisión e idioma. `.cache/editorial-audit/relevo/inventario.py` genera una vista ordenada por número de palabras en portugués.
 
@@ -18,17 +18,17 @@ El commit de relevo original, `deb215d7`, tenía 2.816 firmas. El registro durab
 
 Se verificaron en cada idioma los botones `/navi mosk_in 131/92`, del zar en la misión 2202 (bROWiki 43891, Navi_Npc 17898), y `/navi rachel 106/134`, del encargado de mecas en la ficha 132 (bROWiki 47468, Navi_Npc 21585). El script local `.cache/editorial-audit/relevo/check-navi.py` comprueba las páginas compiladas, incluida la ausencia de las coordenadas anteriores.
 
-La captura `.cache/editorial-audit/clean129final` reproduce las 3.824 ediciones, incluidas las 3.510 firmadas. Al corregir coordenadas, sincroniza también `data/article-presentation.json` con los marcadores de `prepare(payload, preserve_presentation=True)` para que se genere el botón. Para compilar y comprobar rutas, secciones, coordenadas y mecánicas:
+La captura `.cache/editorial-audit/clean131final` reproduce las 3.824 ediciones, incluidas las 3.558 firmadas. Al corregir coordenadas, sincroniza también `data/article-presentation.json` con los marcadores de `prepare(payload, preserve_presentation=True)` para que se genere el botón. Para compilar y comprobar rutas, secciones, coordenadas y mecánicas:
 
 ```sh
 audit=.cache/editorial-audit
 py=.cache/review-env/bin/python
 node scripts/article-paths.mjs update "$audit/relevo/rutas-publicadas.json"
-node scripts/article-paths.mjs snapshot "$audit/routes130.json"
+node scripts/article-paths.mjs snapshot "$audit/routes132.json"
 pnpm build
-"$py" -B scripts/section-aliases.py update .next/server/app "$audit/routes130.json" "$audit/previous-sections.json"
+"$py" -B scripts/section-aliases.py update .next/server/app "$audit/routes132.json" "$audit/previous-sections.json"
 pnpm build
-"$py" -B scripts/section-aliases.py check .next/server/app "$audit/routes130.json" "$audit/previous-sections.json"
+"$py" -B scripts/section-aliases.py check .next/server/app "$audit/routes132.json" "$audit/previous-sections.json"
 node scripts/article-paths.mjs check "$audit/relevo/rutas-publicadas.json"
 "$py" -B scripts/check-rendered-mechanics.py .cache/browiki-source
 "$py" -B "$audit/relevo/check-navi.py"
@@ -71,7 +71,8 @@ pnpm lint
 - El lote 125 abarca las primeras 12 filas de `.cache/editorial-audit/inv125`. Se separaron los enlaces e iconos de Papa y Carne en Rockridge, se corrigieron las coordenadas de Payon y Verus y se cotejaron los requisitos de Lluvia de Fuego, Nudillos de Acero y Amenaza Mortal.
 - El lote 126 cubre las filas 13 a 24. Se recuperaron los versos de la familia real, el destino de Claude y las dos variantes del Báculo del Sobreviviente. La tabla de monstruos del cliente confirmó los nombres de 2473, 3758, 3764, 3804 y 20260. Los destinos de 2209 y 9983 están preparados y su lectura queda para el lote 127.
 - Los lotes 127 a 129 incluyen los versos del Bardo, la prueba de Perseguidor de Sombras, los Susurros de las valquirias, los destinos de Verus y las criaturas de cada dificultad de la Mansión de la Desilusión. Las contraseñas se cotejaron con los textos locales, sin comprobarlas en servidor.
-- El siguiente lote comienza en la fila 61. La lista ordenada de esta captura es `.cache/editorial-audit/inv125`. No hay que publicar mientras queden lecturas pendientes.
+- Los lotes 130 y 131 recuperan el coste de 1.000 fragmentos de Edda Arunafeltz, los tres juramentos de Touha, los materiales de OSC1127 y las variantes de las instancias de Thanatos y Charleston.
+- El siguiente lote comienza en la fila 85. La lista ordenada de esta captura es `.cache/editorial-audit/inv125`. No hay que publicar mientras queden lecturas pendientes.
 - Sigue usando los nombres de navegación para localizar al personaje y los del diario al citar el texto del juego. Si difieren el cliente, la revisión portuguesa o los idiomas, registra el conflicto en `data/editorial-uncertainties.json`. Las correcciones persistentes se aplican durante la regeneración.
 
 ## Rutina para un modelo de menor coste

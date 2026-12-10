@@ -101,10 +101,15 @@ def localize_links(document, mark_infoboxes=False, preserve_presentation=False):
 
 NOVICE_REWARD_PAGES = {2324, 2325, *range(4875, 4882)}
 FORGING_REVISIONS = {539: 46755, 541: 46757, 542: 46758, 543: 46756, 544: 46759, 545: 46754, 546: 46760}
-REVIEWED_DESTINATION_PAGES = FORGING_REVISIONS.keys() | {93, 119, 123, 124, 1998, 2127, 2133, 2247, 2293, 2300, 2326, 3021, 4874, 6358, 7549, 8818, 9242, 9902, 9983, 9986, 10053, 10102, 10506, 10512, 10517, 11068, 11069, 11070, 11071, 11072, 11073, 11898} | NOVICE_REWARD_PAGES
+REVIEWED_DESTINATION_PAGES = FORGING_REVISIONS.keys() | {93, 119, 123, 124, 1998, 2127, 2133, 2247, 2293, 2300, 2326, 3021, 4874, 6358, 7549, 8818, 8934, 9242, 9902, 9983, 9986, 10011, 10053, 10102, 10506, 10512, 10517, 11068, 11069, 11070, 11071, 11072, 11073, 11898} | NOVICE_REWARD_PAGES
 
 
 def reviewed_article_href(page, label, href, revision=None):
+    if (page, revision) == (10011, 49012) and label in {"Mana Coagulada", "Mana Sombria"}:
+        item = 6608 if label == "Mana Coagulada" else 6755
+        return href.replace("/item/25739/", f"/item/{item}/")
+    if (page, revision, label) == (8934, 47335, "Bellare"):
+        return href.replace("/monster/20361/", "/monster/20355/")
     if (page, revision, label) == (9983, 43602, "Búfalo Bandido"):
         return href.replace("/monster/3738/", "/monster/3736/")
     if (page, revision, label) == (9986, 47342, "Carne"):
@@ -291,6 +296,33 @@ def update_skill_prerequisite(document, page, revision):
 # Coordinates from client Navi_Npc, keyed by the bROWiki page, revision and source marker.
 # 17898 is the ruler of Moscovia. 21585 is Rachel's Madogear Manager.
 REVIEWED_COORDINATES = {
+    (11901, 51928): {
+        ("jor_nest", "34", "79", "Aceite ajudar Alleigand"): ("jor_nest", "74", "100"),
+        ("jor_nest", "34", "79", "Entregue 10"): ("jor_nest", "74", "100"),
+        ("jor_nest", "257", "26", "Nosso Precioso Alimento"): ("jor_nest", "34", "79"),
+        ("jor_nest", "274", "256"): ("jor_nest", "277", "257"),
+    },
+    (2325, 38865): {
+        ("que_ng", "31", "65"): ("que_ng", "30", "65"),
+        ("einbroch", "172", "229"): ("einbroch", "173", "229"),
+    },
+    (2171, 40611): {
+        ("lighthalzen", "266", "200"): ("lighthalzen", "267", "200"),
+        ("lighthalzen", "340", "225"): ("lighthalzen", "341", "224"),
+    },
+    (2323, 49957): {
+        ("monk_test", "316", "68"): ("monk_test", "316", "69"),
+    },
+    (90, 27756): {
+        ("turbo_room", "107", "117"): ("turbo_room", "106", "117"),
+    },
+    (2000, 33302): {
+        ("izlude", "213", "129"): ("izlude_in", "173", "88"),
+        ("comodo", "188", "152"): ("comodo", "187", "153"),
+        ("aldebaran", "45", "52"): ("aldebaran", "44", "53"),
+        ("morocc", "201", "26"): ("morocc", "201", "30"),
+        ("comodo", "234", "87"): ("comodo", "232", "87"),
+    },
     (2324, 38861): {
         ("payon", "191", "67"): ("payon", "191", "66"),
         ("que_ng", "179", "31"): ("que_ng", "182", "30"),
@@ -492,6 +524,9 @@ REVIEWED_COORDINATES = {
     },
     (2351, 44630): {
         ("s_atelier", "26", "67"): ("s_atelier", "26", "68"),  # Navi_Npc 20553
+    },
+    (8934, 47335): {
+        ("pub_cat", "85", "105"): ("pub_cat", "86", "105"),  # Navi_Npc 24489
     },
     (2202, 43891): {("mosk_in", "131", "192"): ("mosk_in", "131", "92")},
     (132, 47468): {("rachel", "106", "13"): ("rachel", "106", "134")},

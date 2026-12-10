@@ -551,7 +551,7 @@ description = ["Meet Hallen on the domestic airship and discover what keeps the 
 revision = 40611
 source = "Infiltrando na Rekenber"
 title = ["Infiltrating Rekenber", "Infiltración en Rekenber"]
-description = ["Find a route into Rekenber’s Regenschirm laboratory from the poorer district of Lighthalzen.", "Busca una entrada al laboratorio Regenschirm de Rekenber desde el barrio pobre de Lighthalzen."]
+description = ["Follow Fishbone’s route through the portals and solve the laboratory puzzle to unlock the Bio Lab.", "Sigue la ruta de Espina de pescado por los portales y resuelve el acertijo para acceder al biolaboratorio."]
 
 ["2172"]
 revision = 27917
@@ -1124,6 +1124,8 @@ description = ["Guild leaders have one hour to capture castles in the assigned t
 revision = 40639
 source = "Fábrica do Terror"
 description = ["Speak to Catherine Jet Johnson in Lutie to begin the story of a toymaker and a doll he treats as his daughter.", "Habla con Catherine Jet Johnson en Lutie para conocer la historia de un juguetero que trata a una muñeca como si fuera su hija."]
+title = ["Horror Toy Factory", "Fábrica de Juguetes de Terror"]
+
 
 ["2308"]
 revision = 37398
@@ -1165,7 +1167,7 @@ description = ["Advance from Novice to Gunslinger. You need job level 10 to take
 ["2325"]
 revision = 38865
 source = "Mudança de Classe: Ninjas"
-description = ["Advance from Novice to Ninja. You need job level 10 to take the job change quest.", "Completa el cambio de Principiante a Ninja. Para aceptar la misión necesitas nivel de clase 10."]
+description = ["Travel to Amatsu to become a Ninja, then train at the Ninja Guild until Job Level 40.", "Viaja a Amatsu para convertirte en Ninja y entrena en el gremio hasta el nivel de clase 40."]
 
 ["2326"]
 revision = 49775
@@ -1567,7 +1569,9 @@ title = ["Buongiorno", "Buongiorno"]
 ["7641"]
 revision = 28080
 source = "Clube dos Farfelle"
-description = ["Help the Farfelle in Lasagna find out why the Conchiolina has not set sail.", "Ayuda a los Farfelle de Lasagna a averiguar por qué el Conchiolina sigue sin zarpar."]
+description = ["Help the Parfaille Vigilantes discover why the Con-Chliina has not set sail from Lasagna.", "Ayuda a los justicieros de Farfalle a descubrir por qué el Con-Chliina sigue sin zarpar de Lasagna."]
+title = ["Parfaille Vigilantes", "Justicieros de Farfalle"]
+
 
 ["7642"]
 revision = 27860
@@ -1610,8 +1614,8 @@ description = ["Check in daily to receive a Daily Login Card by RODEX and exchan
 ["7716"]
 revision = 47525
 source = "Chocomania"
-title = ["Chocomania", "Chocomanía"]
-description = ["Guide to the limited-time Chocomania event and the series of requests Chocolai offers in Prontera.", "Guía del evento temporal Chocomanía y de la serie de encargos que ofrece Chocolai en Prontera."]
+title = ["Sweets Festival", "Festival de los Dulces"]
+description = ["Follow Chocola’s requests in the limited-time Sweets Festival, deliver sweets and exchange festival coins.", "Completa los encargos de Chocolai en el Festival de los Dulces, entrega dulces y canjea monedas del festival."]
 
 ["7864"]
 revision = 47346
@@ -1704,6 +1708,8 @@ description = ["Visit Clana Nemieri and help the Levedev twins, two children in 
 revision = 52098
 source = "Quarto Crescente"
 description = ["Investigate the nightmares of Rachel’s spiritual leader and the creature trapped in the ice cave that causes them.", "Investiga las pesadillas de la líder espiritual de Rachel y su relación con una criatura atrapada en la cueva de hielo."]
+title = ["EDDA Arunafeltz", "Edda Arunafeltz"]
+
 
 ["8529"]
 revision = 41158
@@ -2050,7 +2056,7 @@ title = ["Old Glastheim Beginner", "Old Glastheim Beginner"]
 ["9970"]
 revision = 40939
 source = "Fábrica Infantil"
-description = ["Experience an alternate version of the Horror Toy Factory story for adventurers from base level 70.", "Descubre una versión alternativa de la historia de la Fábrica del Terror para aventureros a partir del nivel base 70."]
+description = ["Experience an alternate version of the Horror Toy Factory story for adventurers from base level 70.", "Descubre una versión alternativa de la historia de la Fábrica de Juguetes de Terror para aventureros a partir del nivel base 70."]
 
 ["9977"]
 revision = 41316
@@ -2061,6 +2067,8 @@ description = ["Begin with the NPC “Mirko” at anthell02 (177, 190). The ques
 revision = 41614
 source = "Ilusão do Mar"
 description = ["A fishing rod in the sea near Izlude leads a group of fishermen to search for their missing friend.", "Una caña de pescar en el mar cerca de Izlude lleva a un grupo de pescadores a buscar a su amigo desaparecido."]
+title = ["Illusion of Underwater", "Ilusión submarina"]
+
 
 ["9983"]
 revision = 43602
@@ -2204,6 +2212,8 @@ description = ["Archived guide to the Gatchaman collaboration in Morroc, includi
 revision = 48763
 source = "Memórias de Thanatos"
 description = ["Discover how Thanatos’s feelings took on a life of their own after his battle against Satan Morroc.", "Descubre cómo cobraron vida los sentimientos de Thanatos después de su batalla contra Satan Morroc."]
+title = ["Memories of Thanatos", "Recuerdos de Thanatos"]
+
 
 ["10216"]
 revision = 44285
@@ -2525,7 +2535,7 @@ description = ["Find Lehar in the Ice Castle and help the travelers who got lost
 ["11901"]
 revision = 51928
 source = "Ninho da Serpente"
-description = ["Explore the area where high-ranking Rgans live. The quest requires base level 200.", "Explora la zona donde viven los rgan de alto rango. La misión requiere nivel base 200."]
+description = ["Unlock daily quests in the Serpent’s Nest with a Rgan Transformation Scroll.", "Usa un pergamino de transformación en Rgan para desbloquear misiones diarias en el Nido de la serpiente."]
 
 ["12007"]
 revision = 52101
@@ -3409,3 +3419,40 @@ description = ["Advance from Stalker to Shadow Chaser by solving the Shadow Work
 revision = 47825
 source = "Mansão da Desilusão"
 description = ["Reserve the Villa of Deception with Aira in Gray Wolf Village. Bring at least two players and a key for each member on Hard mode.", "Reserva la Mansión de la Desilusión con Aira en el Pueblo del Lobo Gris. Necesitas al menos dos jugadores y, en modo difícil, una llave por integrante."]
+
+["2323"]
+revision = 49957
+source = "Novas habilidades: Noviços e evoluções"
+description = ["Learn Acolyte, Priest and Monk quest skills without spending skill points. Cardinals and Inquisitors can also unlock two more Warp Portal destinations.", "Aprende habilidades de misión de Acólito, Sacerdote y Monje sin gastar puntos. Los Cardenales e Inquisidores también pueden desbloquear dos destinos más de Portal."]
+
+
+["90"]
+revision = 27756
+source = "Turbo Track"
+description = ["Race through 9 sections in 15 minutes and exchange your Turbo Track points for prizes. Only Expert mode allows PvP.", "Recorre 9 tramos en 15 minutos y canjea los puntos de Turbo Track por premios. Solo el modo experto permite PvP."]
+
+
+["10966"]
+revision = 49717
+source = "Aventuras na Aldeia"
+title = ["Village Adventures", "Aventuras en el pueblo"]
+description = ["Complete daily quests in Gray Wolf Village and Rachel. Rachel quests do not grant village reputation.", "Completa misiones diarias en el Pueblo del Lobo Gris y Rachel. Las de Rachel no otorgan reputación en el pueblo."]
+
+["9160"]
+revision = 51414
+source = "Temporal de Flechas"
+description = ["Rain arrows over an 11 × 11 area for 3.3 seconds, dealing ranged physical damage every 0.3 seconds for up to 12 hits.", "Lanza una lluvia de flechas sobre un área de 11 × 11 celdas durante 3,3 segundos. Inflige daño físico a distancia cada 0,3 segundos hasta 12 veces."]
+
+
+["9356"]
+revision = 47503
+source = "Aos Pés do Rei"
+title = ["At the King's Heel", "A los Pies del Rey"]
+description = ["Start At the King's Heel (Charleston Crisis) with Dr. Magnatum in Verus. Hunt 50 Steps and collect Gold Cards.", "Inicia A los Pies del Rey (Crisis de Charleston) con el Dr. Magnatum en Verus. Caza 50 monstruos Paso y reúne Cartas Oro."]
+
+
+["9664"]
+revision = 50181
+source = "Profeta K"
+title = ["Prophet K", "Profeta K"]
+description = ["Hunt monsters for Prophet K, deliver spirits in two batches and trade materials for a monthly costume.", "Caza monstruos para el Profeta K, entrega los espíritus en dos tandas y canjea materiales por un disfraz mensual."]

@@ -38,24 +38,24 @@
     "htmlFile": "es/60-3f475d41c9048e5fa4dc.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:46:41.493Z",
+    "localModifiedAt": "2026-12-10T14:55:48.904Z",
     "id": 61,
     "locale": "en",
     "sourceRevision": 51965,
     "title": "Episodes",
     "description": "Ragnarök Online receives regular updates called episodes, which add new maps, items, monsters, and more.",
     "automatic": true,
-    "htmlFile": "en/61-ad638e19b8263d2e760f.html"
+    "htmlFile": "en/61-8f7be80dc2e9c82b0544.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:46:41.493Z",
+    "localModifiedAt": "2026-12-10T14:55:48.904Z",
     "id": 61,
     "locale": "es",
     "sourceRevision": 51965,
     "title": "Episodios",
     "description": "Ragnarök Online recibe actualizaciones periódicas llamadas «episodios», que incorporan mapas, objetos, monstruos y otras novedades.",
     "automatic": true,
-    "htmlFile": "es/61-e9600da1db6b04002868.html"
+    "htmlFile": "es/61-e1b10777662fbc23b4c1.html"
   },
   {
     "localModifiedAt": "2026-12-03T20:44:05.000Z",
@@ -334,22 +334,22 @@
     "htmlFile": "es/77-5001d120730520a7fb7e.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:46:41.493Z",
+    "localModifiedAt": "2026-12-10T14:55:48.904Z",
     "id": 81,
     "locale": "en",
     "sourceRevision": 51945,
     "title": "MVP",
     "description": "How to recognize MVP monsters, who receives the MVP reward, and how its bonus EXP and item drops work.",
-    "htmlFile": "en/81-8573c0e677e3eee3d76d.html"
+    "htmlFile": "en/81-320e25029176cc8a96e7.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:46:41.493Z",
+    "localModifiedAt": "2026-12-10T14:55:48.904Z",
     "id": 81,
     "locale": "es",
     "sourceRevision": 51945,
     "title": "MVP",
     "description": "Cómo reconocer a los monstruos MVP, quién recibe la recompensa y cómo se reparten los objetos y la EXP adicional.",
-    "htmlFile": "es/81-7d09d90c90bb99bb15f1.html"
+    "htmlFile": "es/81-b2eb7ff0cd9edf50aeb5.html"
   },
   {
     "localModifiedAt": "2026-12-03T17:11:20.000Z",
@@ -362,14 +362,14 @@
     "htmlFile": "en/82-411e4d439ddfd0558be1.html"
   },
   {
-    "localModifiedAt": "2026-12-03T17:11:20.000Z",
+    "localModifiedAt": "2026-12-10T14:52:42.643Z",
     "id": 82,
     "locale": "es",
     "sourceRevision": 52082,
     "title": "Mascotas",
     "description": "Descubre qué monstruos puedes domesticar y cómo cuidar a tus mascotas.",
     "automatic": true,
-    "htmlFile": "es/82-0ac62e09b678f8f84259.html"
+    "htmlFile": "es/82-ee27c8d121dc0f01d8e9.html"
   },
   {
     "localModifiedAt": "2026-12-03T21:01:33.000Z",
@@ -390,24 +390,24 @@
     "htmlFile": "es/84-b5d079afd93911076614.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:46:41.493Z",
+    "localModifiedAt": "2026-12-10T14:55:48.904Z",
     "id": 87,
     "locale": "en",
     "sourceRevision": 52102,
     "title": "Quests",
     "description": "Find quests and learn how to complete them to earn rewards.",
     "automatic": true,
-    "htmlFile": "en/87-635c3ee48c3f03d3cfbb.html"
+    "htmlFile": "en/87-e34fbb4d2c8e4e3cbbc8.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:46:41.493Z",
+    "localModifiedAt": "2026-12-10T14:55:48.904Z",
     "id": 87,
     "locale": "es",
     "sourceRevision": 52102,
     "title": "Misiones",
     "description": "Encuentra misiones y consulta cómo completarlas para obtener recompensas.",
     "automatic": true,
-    "htmlFile": "es/87-44c106419abe306ae609.html"
+    "htmlFile": "es/87-197310af701dcf516fa1.html"
   },
   {
     "localModifiedAt": "2026-12-10T14:36:51.782Z",
@@ -430,44 +430,42 @@
     "htmlFile": "es/88-f40b821bb061960209fe.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:46:41.493Z",
+    "localModifiedAt": "2026-12-10T14:55:48.904Z",
     "id": 89,
     "locale": "en",
     "sourceRevision": 51963,
     "title": "Instances",
     "description": "Instance entry, level requirements, rewards, and cooldowns.",
     "automatic": true,
-    "htmlFile": "en/89-82da55f8e772160f0881.html"
+    "htmlFile": "en/89-57d12f78a333071201fa.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:46:41.493Z",
+    "localModifiedAt": "2026-12-10T14:55:48.904Z",
     "id": 89,
     "locale": "es",
     "sourceRevision": 51963,
     "title": "Instancias",
     "description": "Acceso a instancias, niveles requeridos, recompensas y tiempos de recarga.",
     "automatic": true,
-    "htmlFile": "es/89-c81681ac598d964e642d.html"
+    "htmlFile": "es/89-2b4e8e65ee6f23070387.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T14:52:42.643Z",
     "id": 90,
     "locale": "en",
     "sourceRevision": 27756,
     "title": "Turbo Track",
-    "description": "The Turbo Track is a marathon to run within 15 minutes in 3 modes: Normal, Expert and Individual.",
-    "automatic": true,
-    "htmlFile": "en/90-83a57d384cf5bc361c64.html"
+    "description": "Race through 9 sections in 15 minutes and exchange your Turbo Track points for prizes. Only Expert mode allows PvP.",
+    "htmlFile": "en/90-553ee8b7e48c92730ceb.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T14:52:42.643Z",
     "id": 90,
     "locale": "es",
     "sourceRevision": 27756,
     "title": "Turbo Track",
-    "description": "El Turbo Track consiste en una maratona para recorrer en 15 minutos en 3 modos: Normal, Expert y Individual.",
-    "automatic": true,
-    "htmlFile": "es/90-6d4835489e3dd5b5f5a1.html"
+    "description": "Recorre 9 tramos en 15 minutos y canjea los puntos de Turbo Track por premios. Solo el modo experto permite PvP.",
+    "htmlFile": "es/90-c0ece04c53a87ec6ac37.html"
   },
   {
     "localModifiedAt": "2026-12-03T14:08:21.000Z",
@@ -490,24 +488,22 @@
     "htmlFile": "es/91-d9cf9495fe281b2b5eee.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:25:33.000Z",
+    "localModifiedAt": "2026-12-10T14:52:42.643Z",
     "id": 92,
     "locale": "en",
     "sourceRevision": 28011,
     "title": "Cat Games",
     "description": "Play four different minigames on the island of Malangdo.",
-    "automatic": true,
-    "htmlFile": "en/92-d5f59f5bc5ea88b5b40f.html"
+    "htmlFile": "en/92-70abf33201263b6c06eb.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:25:33.000Z",
+    "localModifiedAt": "2026-12-10T14:52:42.643Z",
     "id": 92,
     "locale": "es",
     "sourceRevision": 28011,
     "title": "Juegos felinos",
     "description": "Participa en los cuatro minijuegos de la isla de Malangdo.",
-    "automatic": true,
-    "htmlFile": "es/92-f7b2e08c5912eb8aaf82.html"
+    "htmlFile": "es/92-f81e277f99a4da01fec2.html"
   },
   {
     "localModifiedAt": "2026-12-03T20:02:56.000Z",
@@ -854,22 +850,22 @@
     "htmlFile": "es/119-109ccccf3f1959264b92.html"
   },
   {
-    "localModifiedAt": "2026-12-03T18:17:10.000Z",
+    "localModifiedAt": "2026-12-10T14:55:48.904Z",
     "id": 121,
     "locale": "en",
     "sourceRevision": 49013,
     "title": "Izlude",
     "description": "Izlude is the first city many adventurers visit after finishing the First Steps.",
-    "htmlFile": "en/121-88449fad62174ad8491a.html"
+    "htmlFile": "en/121-be94e3b3deb22ca6caaf.html"
   },
   {
-    "localModifiedAt": "2026-12-03T18:17:10.000Z",
+    "localModifiedAt": "2026-12-10T14:55:48.904Z",
     "id": 121,
     "locale": "es",
     "sourceRevision": 49013,
     "title": "Izlude",
     "description": "Izlude es la primera ciudad que visitan muchos aventureros al terminar los Primeros pasos.",
-    "htmlFile": "es/121-f7b7c3d29964cf7310fb.html"
+    "htmlFile": "es/121-714e184e3b12350f582e.html"
   },
   {
     "localModifiedAt": "2026-12-03T18:17:10.000Z",
@@ -1052,22 +1048,22 @@
     "htmlFile": "es/131-70a5b46c8d79c0663df7.html"
   },
   {
-    "localModifiedAt": "2026-12-03T17:24:57.000Z",
+    "localModifiedAt": "2026-12-10T14:52:42.643Z",
     "id": 132,
     "locale": "en",
     "sourceRevision": 47468,
     "title": "Rachel",
     "description": "Reach the capital of Arunafeltz by airship from Izlude for 1,200 zeny. Find the sanctuary of Freyja, local services and routes to the ice caves.",
-    "htmlFile": "en/132-c2246867a668cd1e977c.html"
+    "htmlFile": "en/132-ccad396af96196f8ab26.html"
   },
   {
-    "localModifiedAt": "2026-12-03T17:24:57.000Z",
+    "localModifiedAt": "2026-12-10T14:52:42.643Z",
     "id": 132,
     "locale": "es",
     "sourceRevision": 47468,
     "title": "Rachel",
     "description": "Viaja en aeroplano desde Izlude hasta la capital de Arunafeltz por 1.200 zeny. Encuentra el santuario de Freyja, los servicios de la ciudad y la ruta a las cuevas de hielo.",
-    "htmlFile": "es/132-ba3f03beca607cdb6135.html"
+    "htmlFile": "es/132-8ed2112f0475ddcfc63c.html"
   },
   {
     "localModifiedAt": "2026-12-03T17:24:57.000Z",
@@ -1368,14 +1364,14 @@
     "htmlFile": "en/150-9418a402f9b236d1f821.html"
   },
   {
-    "localModifiedAt": "2026-12-03T17:11:20.000Z",
+    "localModifiedAt": "2026-12-10T14:55:48.904Z",
     "id": 150,
     "locale": "es",
     "sourceRevision": 51158,
     "title": "Lutie",
     "description": "Al norte de Midgard se encuentra Lutie, la ciudad donde cae nieve todo el año.",
     "automatic": true,
-    "htmlFile": "es/150-e7dc0ef529359ead50b7.html"
+    "htmlFile": "es/150-0c069d7ba03d38316c57.html"
   },
   {
     "localModifiedAt": "2026-12-10T14:42:32.926Z",
@@ -2802,22 +2798,22 @@
     "htmlFile": "es/236-68b9f4d6cab37a74ef39.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:09:56.000Z",
+    "localModifiedAt": "2026-12-10T14:55:48.904Z",
     "id": 237,
     "locale": "en",
     "sourceRevision": 51416,
     "title": "Reverberation",
     "description": "Sends a sound wave through the target and nearby enemies. Deals magic damage based on the element of the equipped arrow.",
-    "htmlFile": "en/237-ab979118c406dd183147.html"
+    "htmlFile": "en/237-94667d6155130522b9cb.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:09:56.000Z",
+    "localModifiedAt": "2026-12-10T14:55:48.904Z",
     "id": 237,
     "locale": "es",
     "sourceRevision": 51416,
     "title": "Reverberación",
     "description": "Envía una onda sonora que alcanza al objetivo y a los enemigos cercanos. Inflige daño mágico según el elemento de la flecha equipada.",
-    "htmlFile": "es/237-180dfaeeadc19e362f6f.html"
+    "htmlFile": "es/237-408756d74b2d909dc538.html"
   },
   {
     "localModifiedAt": "2026-12-03T15:25:33.000Z",
@@ -3594,22 +3590,22 @@
     "htmlFile": "es/281-c5cb060e50bff34bcef4.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:25:33.000Z",
+    "localModifiedAt": "2026-12-10T14:55:48.904Z",
     "id": 282,
     "locale": "en",
     "sourceRevision": 46028,
     "title": "Clashing Spiral",
     "description": "Strikes the target 5 times with a spiral attack. Deals ranged physical damage and immobilizes the target for 1 second. Damage depends on weapon weight and target size.",
-    "htmlFile": "en/282-415d7b098fa02a7fb8f9.html"
+    "htmlFile": "en/282-140539d3bcedc530eb42.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:25:33.000Z",
+    "localModifiedAt": "2026-12-10T14:55:48.904Z",
     "id": 282,
     "locale": "es",
     "sourceRevision": 46028,
     "title": "Espiral Perforante",
     "description": "Golpea al objetivo 5 veces con un ataque en espiral. Inflige daño físico a distancia e inmoviliza al objetivo durante 1 segundo.",
-    "htmlFile": "es/282-d98da0ef5fc7559a50b2.html"
+    "htmlFile": "es/282-39875811c02b7150d246.html"
   },
   {
     "localModifiedAt": "2026-12-03T15:25:33.000Z",
@@ -3882,22 +3878,22 @@
     "htmlFile": "es/298-82ed68d23b653972f597.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:49:29.000Z",
+    "localModifiedAt": "2026-12-10T14:55:48.904Z",
     "id": 299,
     "locale": "en",
     "sourceRevision": 51643,
     "title": "Storm Blast",
     "description": "Deals melee physical damage to nearby enemies. The attack can deal critical damage and scales with STR, Base Level and Rune Mastery.",
-    "htmlFile": "en/299-0792d3e20d964e4d5159.html"
+    "htmlFile": "en/299-841dc68af4539609b604.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:49:29.000Z",
+    "localModifiedAt": "2026-12-10T14:55:48.904Z",
     "id": 299,
     "locale": "es",
     "sourceRevision": 51643,
     "title": "Ráfaga de Tormentas",
     "description": "Inflige daño físico cuerpo a cuerpo a los enemigos cercanos. Puede causar daño crítico y depende de la FUE, el nivel base y el nivel de Maestría en Runas.",
-    "htmlFile": "es/299-81de9d3604550f688722.html"
+    "htmlFile": "es/299-47a7bfba6ce68234055d.html"
   },
   {
     "localModifiedAt": "2026-12-03T15:49:29.000Z",
@@ -4548,22 +4544,22 @@
     "htmlFile": "es/336-56c76e89657a267f5cba.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:49:29.000Z",
+    "localModifiedAt": "2026-12-10T14:55:48.904Z",
     "id": 337,
     "locale": "en",
     "sourceRevision": 51362,
     "title": "Overbrand",
     "description": "Swings the spear to deal melee physical damage to all nearby enemies. Deals more damage if you have the Overbrand Ready. Damage = [(base damage + STR + DEX) × (Base Level ÷ 100)]%",
-    "htmlFile": "en/337-d5234b45e916f2b67763.html"
+    "htmlFile": "en/337-60caebf8994256480f7f.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:49:29.000Z",
+    "localModifiedAt": "2026-12-10T14:55:48.904Z",
     "id": 337,
     "locale": "es",
     "sourceRevision": 51362,
     "title": "Marca Dominante",
     "description": "Blandes la lanza e infliges daño físico cuerpo a cuerpo a todos los enemigos cercanos. Inflige más daño si tienes el estado Marca de Blanco Lista.",
-    "htmlFile": "es/337-f6d073ce8f3ff72358f2.html"
+    "htmlFile": "es/337-e1552f8febe0bfe7a88e.html"
   },
   {
     "localModifiedAt": "2026-12-03T15:49:29.000Z",
@@ -5124,22 +5120,22 @@
     "htmlFile": "es/371-9c9755599930b9ffc2b0.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:03:13.000Z",
+    "localModifiedAt": "2026-12-10T14:55:48.904Z",
     "id": 372,
     "locale": "en",
     "sourceRevision": 51649,
     "title": "Cross Impact",
     "description": "Closes the distance to the target and deals melee physical damage. The chance to land a critical hit equals half your CRIT.",
-    "htmlFile": "en/372-a2055da26839485399ec.html"
+    "htmlFile": "en/372-c8d0b2a7015e48dc163f.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:03:13.000Z",
+    "localModifiedAt": "2026-12-10T14:55:48.904Z",
     "id": 372,
     "locale": "es",
     "sourceRevision": 51649,
     "title": "Impacto Cruzado",
     "description": "Te acerca al objetivo e inflige daño físico cuerpo a cuerpo. La probabilidad de asestar un golpe crítico equivale a la mitad de tu CRIT.",
-    "htmlFile": "es/372-73adaddefa07121b38a5.html"
+    "htmlFile": "es/372-8b2f611aeedd58785c60.html"
   },
   {
     "localModifiedAt": "2026-12-03T16:03:13.000Z",
@@ -5232,22 +5228,22 @@
     "htmlFile": "es/377-10290302030f923061d5.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:03:13.000Z",
+    "localModifiedAt": "2026-12-10T14:55:48.904Z",
     "id": 378,
     "locale": "en",
     "sourceRevision": 50632,
     "title": "Venom Impression",
     "description": "Make the target more vulnerable to Poison damage. Reduces the target’s resistance to attacks of the following element: Poison.",
-    "htmlFile": "en/378-9e11fcdc8c0d28866a16.html"
+    "htmlFile": "en/378-672cfe81f2c26e82449e.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:03:13.000Z",
+    "localModifiedAt": "2026-12-10T14:55:48.904Z",
     "id": 378,
     "locale": "es",
     "sourceRevision": 50632,
     "title": "Impresión Venenosa",
     "description": "Vuelve al objetivo más vulnerable al daño de elemento Veneno. Reduce la resistencia del objetivo a los ataques de elemento Veneno.",
-    "htmlFile": "es/378-0f14b2db2ccecef09fc6.html"
+    "htmlFile": "es/378-dcc3404cb979a845e4ee.html"
   },
   {
     "localModifiedAt": "2026-12-03T16:03:13.000Z",
@@ -8472,22 +8468,22 @@
     "htmlFile": "es/567-c83d692f7b2008820650.html"
   },
   {
-    "localModifiedAt": "2026-12-03T17:11:20.000Z",
+    "localModifiedAt": "2026-12-10T14:55:48.904Z",
     "id": 568,
     "locale": "en",
     "sourceRevision": 51699,
     "title": "Axe Tornado",
     "description": "Spin your axe to create a whirlwind. Deals melee physical damage to surrounding enemies. If the Axe Stomp status is active, damage increases.",
-    "htmlFile": "en/568-b7715834654ff69e0d6a.html"
+    "htmlFile": "en/568-c92dad3141c154466128.html"
   },
   {
-    "localModifiedAt": "2026-12-03T17:11:20.000Z",
+    "localModifiedAt": "2026-12-10T14:55:48.904Z",
     "id": 568,
     "locale": "es",
     "sourceRevision": 51699,
     "title": "Tornado de Hacha",
     "description": "Gira el hacha para crear un torbellino. Inflige daño físico cuerpo a cuerpo a los enemigos que te rodean. Si el estado Hachazo está activo, el daño aumenta.",
-    "htmlFile": "es/568-367af7f8babb5f53161d.html"
+    "htmlFile": "es/568-8031d5d8a2daf79a86db.html"
   },
   {
     "localModifiedAt": "2026-12-03T17:11:20.000Z",
@@ -11046,22 +11042,22 @@
     "htmlFile": "es/713-5800f24397444edc4aac.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:49:29.000Z",
+    "localModifiedAt": "2026-12-10T14:55:48.904Z",
     "id": 714,
     "locale": "en",
     "sourceRevision": 51407,
     "title": "Sky Blow",
     "description": "Spins with fists outstretched. Deals melee physical damage to enemies around you. ATK = [(Base damage + AGI) × (Base Level ÷ 100)]%",
-    "htmlFile": "en/714-e237837b45e55cc4e738.html"
+    "htmlFile": "en/714-82894025934f0f27e109.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:49:29.000Z",
+    "localModifiedAt": "2026-12-10T14:55:48.904Z",
     "id": 714,
     "locale": "es",
     "sourceRevision": 51407,
     "title": "Impacto del Cielo",
     "description": "Gira con los puños extendidos. Inflige daño físico cuerpo a cuerpo a los enemigos a tu alrededor. ATQ = [(Daño base + AGI) × (nivel base ÷ 100)]%",
-    "htmlFile": "es/714-760d630b94135ea6712f.html"
+    "htmlFile": "es/714-58a6744ccfd48f35ee26.html"
   },
   {
     "localModifiedAt": "2026-12-03T15:49:29.000Z",
@@ -16518,24 +16514,22 @@
     "htmlFile": "es/1999-5e5ae8c5b122bc7906de.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T14:52:42.643Z",
     "id": 2000,
     "locale": "en",
     "sourceRevision": 33302,
     "title": "The Legend of Comodo",
     "description": "Talk to the residents of Comodo to piece together the legend of the witch Melopsum.",
-    "automatic": true,
-    "htmlFile": "en/2000-6a98b8e0f77d5fd46999.html"
+    "htmlFile": "en/2000-fc94b95f1e7b26ba8a64.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T14:52:42.643Z",
     "id": 2000,
     "locale": "es",
     "sourceRevision": 33302,
     "title": "La leyenda de Comodo",
     "description": "Habla con los habitantes de Comodo para reconstruir la leyenda de la bruja Melopsum.",
-    "automatic": true,
-    "htmlFile": "es/2000-96319da6a4d272dea3b1.html"
+    "htmlFile": "es/2000-b75b2050376751683401.html"
   },
   {
     "localModifiedAt": "2026-12-03T15:05:22.000Z",
@@ -17432,24 +17426,22 @@
     "htmlFile": "es/2170-4c1cc14e7e39547d4eaf.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:39:32.373Z",
+    "localModifiedAt": "2026-12-10T14:55:48.904Z",
     "id": 2171,
     "locale": "en",
     "sourceRevision": 40611,
     "title": "Infiltrating Rekenber",
-    "description": "Find a route into Rekenber’s Regenschirm laboratory from the poorer district of Lighthalzen.",
-    "automatic": true,
-    "htmlFile": "en/2171-53aacc85e492c8f6403a.html"
+    "description": "Follow Fishbone’s route through the portals and solve the laboratory puzzle to unlock the Bio Lab.",
+    "htmlFile": "en/2171-77488ef5ccb8db2646a9.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:34:28.000Z",
+    "localModifiedAt": "2026-12-10T14:55:48.904Z",
     "id": 2171,
     "locale": "es",
     "sourceRevision": 40611,
     "title": "Infiltración en Rekenber",
-    "description": "Busca una entrada al laboratorio Regenschirm de Rekenber desde el barrio pobre de Lighthalzen.",
-    "automatic": true,
-    "htmlFile": "es/2171-f16ff04868beb419a211.html"
+    "description": "Sigue la ruta de Espina de pescado por los portales y resuelve el acertijo para acceder al biolaboratorio.",
+    "htmlFile": "es/2171-9259c41901aa86d18828.html"
   },
   {
     "localModifiedAt": "2026-12-03T14:52:42.000Z",
@@ -17516,14 +17508,14 @@
     "htmlFile": "en/2175-d5a9ff0448bf1f7b86f4.html"
   },
   {
-    "localModifiedAt": "2026-12-03T20:02:56.000Z",
+    "localModifiedAt": "2026-12-10T14:55:48.904Z",
     "id": 2175,
     "locale": "es",
     "sourceRevision": 44235,
     "title": "Torre de Thanatos",
     "description": "Y cuando el mundo se vio a la margen de la destrucción ante el poder del Rey Demón, el legendario Caballero Thanatos se levantó contra todo el ejército invocado a través de la…",
     "automatic": true,
-    "htmlFile": "es/2175-84267db0177996e10917.html"
+    "htmlFile": "es/2175-5c57d6b11f573ec059a4.html"
   },
   {
     "localModifiedAt": "2026-12-03T14:08:21.000Z",
@@ -19464,24 +19456,22 @@
     "htmlFile": "es/2305-03c0c009eaeff231d5ac.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:52:42.000Z",
+    "localModifiedAt": "2026-12-10T14:55:48.904Z",
     "id": 2306,
     "locale": "en",
     "sourceRevision": 40639,
     "title": "Horror Toy Factory",
     "description": "Speak to Catherine Jet Johnson in Lutie to begin the story of a toymaker and a doll he treats as his daughter.",
-    "automatic": true,
-    "htmlFile": "en/2306-7e32cf470e6654be42d2.html"
+    "htmlFile": "en/2306-0c333f34f258ae03bee4.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:52:42.000Z",
+    "localModifiedAt": "2026-12-10T14:55:48.904Z",
     "id": 2306,
     "locale": "es",
     "sourceRevision": 40639,
-    "title": "Fábrica del Terror",
+    "title": "Fábrica de Juguetes de Terror",
     "description": "Habla con Catherine Jet Johnson en Lutie para conocer la historia de un juguetero que trata a una muñeca como si fuera su hija.",
-    "automatic": true,
-    "htmlFile": "es/2306-8796f5d6296278c14170.html"
+    "htmlFile": "es/2306-4a3090c5f9083508ee4f.html"
   },
   {
     "localModifiedAt": "2026-12-03T19:55:36.000Z",
@@ -19726,24 +19716,22 @@
     "htmlFile": "es/2322-9132c9e350ed81fcb1f6.html"
   },
   {
-    "localModifiedAt": "2026-12-03T17:11:20.000Z",
+    "localModifiedAt": "2026-12-10T14:52:42.643Z",
     "id": 2323,
     "locale": "en",
     "sourceRevision": 49957,
     "title": "Acolyte Branch Quest Skills",
-    "description": "These skills will be available after completion. Quests, this means you don’t need to spend skill points with them.",
-    "automatic": true,
-    "htmlFile": "en/2323-7b793363638f91ae4e6f.html"
+    "description": "Learn Acolyte, Priest and Monk quest skills without spending skill points. Cardinals and Inquisitors can also unlock two more Warp Portal destinations.",
+    "htmlFile": "en/2323-dd18d0eb6e95543a9463.html"
   },
   {
-    "localModifiedAt": "2026-12-03T17:11:20.000Z",
+    "localModifiedAt": "2026-12-10T14:52:42.643Z",
     "id": 2323,
     "locale": "es",
     "sourceRevision": 49957,
     "title": "Habilidades de misión de la rama de Acólito",
-    "description": "Estas habilidades estarán disponibles después de completar Misiones, Esto significa que no necesitas gastar puntos de habilidad con ellos.",
-    "automatic": true,
-    "htmlFile": "es/2323-a51f21ac1847b527f741.html"
+    "description": "Aprende habilidades de misión de Acólito, Sacerdote y Monje sin gastar puntos. Los Cardenales e Inquisidores también pueden desbloquear dos destinos más de Portal.",
+    "htmlFile": "es/2323-d9fe06dec5c11a378a32.html"
   },
   {
     "localModifiedAt": "2026-12-10T14:46:41.493Z",
@@ -19764,24 +19752,22 @@
     "htmlFile": "es/2324-6987449fbfb516e7a619.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:52:42.000Z",
+    "localModifiedAt": "2026-12-10T14:55:48.904Z",
     "id": 2325,
     "locale": "en",
     "sourceRevision": 38865,
     "title": "Ninja Job Change",
-    "description": "Advance from Novice to Ninja. You need job level 10 to take the job change quest.",
-    "automatic": true,
-    "htmlFile": "en/2325-d6c1327f9b229540073f.html"
+    "description": "Travel to Amatsu to become a Ninja, then train at the Ninja Guild until Job Level 40.",
+    "htmlFile": "en/2325-e82b43ae103c399606cd.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:52:42.000Z",
+    "localModifiedAt": "2026-12-10T14:55:48.904Z",
     "id": 2325,
     "locale": "es",
     "sourceRevision": 38865,
     "title": "Cambio de clase a Ninja",
-    "description": "Completa el cambio de Principiante a Ninja. Para aceptar la misión necesitas nivel de clase 10.",
-    "automatic": true,
-    "htmlFile": "es/2325-8b9b0f6d85af2dc90e3c.html"
+    "description": "Viaja a Amatsu para convertirte en Ninja y entrena en el gremio hasta el nivel de clase 40.",
+    "htmlFile": "es/2325-52592b68090f4b5f7db5.html"
   },
   {
     "localModifiedAt": "2026-12-03T15:25:33.000Z",
@@ -20018,24 +20004,22 @@
     "htmlFile": "es/2337-566a3ab1057d0c05dd11.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T14:52:42.643Z",
     "id": 2338,
     "locale": "en",
     "sourceRevision": 49604,
     "title": "Monk Job Change",
     "description": "Advance from Acolyte to Monk. You need job level 40 to take the job change quest.",
-    "automatic": true,
-    "htmlFile": "en/2338-9dbdcf3f8ae384f21c08.html"
+    "htmlFile": "en/2338-7d5d62913c5d8f303119.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T14:52:42.643Z",
     "id": 2338,
     "locale": "es",
     "sourceRevision": 49604,
     "title": "Cambio de clase a Monje",
     "description": "Completa el cambio de Acólito a Monje. Para aceptar la misión necesitas nivel de clase 40.",
-    "automatic": true,
-    "htmlFile": "es/2338-21e996d9903fc8e0e92f.html"
+    "htmlFile": "es/2338-76a410e61cd020b76f8e.html"
   },
   {
     "localModifiedAt": "2026-12-03T14:52:42.000Z",
@@ -21458,24 +21442,24 @@
     "htmlFile": "es/6503-e222fa2203af5aac3d50.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:04:42.823Z",
+    "localModifiedAt": "2026-12-10T14:55:48.904Z",
     "id": 6504,
     "locale": "en",
     "sourceRevision": 42637,
     "title": "Verus",
     "description": "For years, the ruins of Juperos represented one of the greatest mysteries of the world. The Republic of Schwartzwald.",
     "automatic": true,
-    "htmlFile": "en/6504-5c8a545f4abcc0bfcc1b.html"
+    "htmlFile": "en/6504-8cc30c19c1a030fd0951.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:04:42.823Z",
+    "localModifiedAt": "2026-12-10T14:55:48.904Z",
     "id": 6504,
     "locale": "es",
     "sourceRevision": 42637,
     "title": "Verus",
     "description": "Durante años, las ruinas de Juperos representaron uno de los mayores misterios de la República de Schwartzwald.",
     "automatic": true,
-    "htmlFile": "es/6504-e2decb17e0d025e72b1f.html"
+    "htmlFile": "es/6504-44018a920175f6efc206.html"
   },
   {
     "localModifiedAt": "2026-12-10T14:39:32.373Z",
@@ -21496,24 +21480,22 @@
     "htmlFile": "es/6528-245bb85af83c63cbe633.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:04:42.823Z",
+    "localModifiedAt": "2026-12-10T14:52:42.643Z",
     "id": 6529,
     "locale": "en",
     "sourceRevision": 41642,
     "title": "Surviving in the Shelter",
     "description": "Use the survivors’ records to relive events inside the underground shelter.",
-    "automatic": true,
-    "htmlFile": "en/6529-42aa8fbf7769d38857d1.html"
+    "htmlFile": "en/6529-f81b92ff0101dfb20bd5.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:04:42.823Z",
+    "localModifiedAt": "2026-12-10T14:52:42.643Z",
     "id": 6529,
     "locale": "es",
     "sourceRevision": 41642,
     "title": "Sobrevivir en el refugio",
     "description": "Usa los registros de los supervivientes para revivir lo que ocurrió en el refugio subterráneo.",
-    "automatic": true,
-    "htmlFile": "es/6529-1f7a5faf7344be864fc5.html"
+    "htmlFile": "es/6529-798c9b5b2f183a561ffd.html"
   },
   {
     "localModifiedAt": "2026-12-10T14:33:18.805Z",
@@ -22740,14 +22722,14 @@
     "htmlFile": "en/7224-f0224845657a7c4018b7.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:39:32.373Z",
+    "localModifiedAt": "2026-12-10T14:55:48.904Z",
     "id": 7224,
     "locale": "es",
     "sourceRevision": 45518,
     "title": "Logros",
     "description": "Diferencias de las Misiones, el sistema de Conquistas trae tareas para que un jugador pueda explorar más un poco de Ragnarök Online.",
     "automatic": true,
-    "htmlFile": "es/7224-a518d57d2d3621c0e638.html"
+    "htmlFile": "es/7224-ecae7700c468a2a8b0bf.html"
   },
   {
     "localModifiedAt": "2026-12-03T18:58:57.000Z",
@@ -22990,44 +22972,44 @@
     "htmlFile": "es/7304-ab7b4f8b5165a52c490f.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:46:41.493Z",
+    "localModifiedAt": "2026-12-10T14:55:48.904Z",
     "id": 7422,
     "locale": "en",
     "sourceRevision": 45439,
     "title": "Maps",
     "description": "Midgard, the world of humans, is 1 of the 9 worlds in the mythology.",
     "automatic": true,
-    "htmlFile": "en/7422-92819bbea995a4c81fd4.html"
+    "htmlFile": "en/7422-b60f9e1d0bb226d44c4c.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:46:41.493Z",
+    "localModifiedAt": "2026-12-10T14:55:48.904Z",
     "id": 7422,
     "locale": "es",
     "sourceRevision": 45439,
     "title": "Mapas",
     "description": "Midgard, el mundo de los humanos, es 1 de los 9 mundos de la mitología.",
     "automatic": true,
-    "htmlFile": "es/7422-89bcd45e2d6dcf0bafd2.html"
+    "htmlFile": "es/7422-73db724ab05873a6c2af.html"
   },
   {
-    "localModifiedAt": "2026-12-03T17:52:45.000Z",
+    "localModifiedAt": "2026-12-10T14:52:42.643Z",
     "id": 7470,
     "locale": "en",
     "sourceRevision": 42627,
     "title": "Lasagna",
     "description": "Lasagna is the first city that players have contact after completing the tutorial Buongiorno, the capital of the catlike Doram people.",
     "automatic": true,
-    "htmlFile": "en/7470-b48583a3422708817181.html"
+    "htmlFile": "en/7470-ff2586bff05b96d2e33f.html"
   },
   {
-    "localModifiedAt": "2026-12-03T17:52:45.000Z",
+    "localModifiedAt": "2026-12-10T14:52:42.643Z",
     "id": 7470,
     "locale": "es",
     "sourceRevision": 42627,
     "title": "Lasagna",
     "description": "Lasagna es la primera ciudad que los jugadores tienen contacto después de completar el tutorial Buongiorno, capital de los Doram, un pueblo de aspecto felino.",
     "automatic": true,
-    "htmlFile": "es/7470-3c09dd6e923d6d15b532.html"
+    "htmlFile": "es/7470-ef6d7604dc3f52151245.html"
   },
   {
     "localModifiedAt": "2026-12-03T15:49:29.000Z",
@@ -23664,78 +23646,76 @@
     "htmlFile": "es/7640-65e4b0bf7752ca132f0e.html"
   },
   {
-    "localModifiedAt": "2026-12-03T17:52:45.000Z",
+    "localModifiedAt": "2026-12-10T14:52:42.643Z",
     "id": 7641,
     "locale": "en",
     "sourceRevision": 28080,
-    "title": "The Farfelle Club",
-    "description": "Help the Farfelle in Lasagna find out why the Conchiolina has not set sail.",
-    "automatic": true,
-    "htmlFile": "en/7641-3c349212c80000ce4bc5.html"
+    "title": "Parfaille Vigilantes",
+    "description": "Help the Parfaille Vigilantes discover why the Con-Chliina has not set sail from Lasagna.",
+    "htmlFile": "en/7641-0656917a2a3185a06a1f.html"
   },
   {
-    "localModifiedAt": "2026-12-03T17:52:45.000Z",
+    "localModifiedAt": "2026-12-10T14:52:42.643Z",
     "id": 7641,
     "locale": "es",
     "sourceRevision": 28080,
-    "title": "El Club de los Farfelle",
-    "description": "Ayuda a los Farfelle de Lasagna a averiguar por qué el Conchiolina sigue sin zarpar.",
-    "automatic": true,
-    "htmlFile": "es/7641-78ed7b8e5f8f68164adc.html"
+    "title": "Justicieros de Farfalle",
+    "description": "Ayuda a los justicieros de Farfalle a descubrir por qué el Con-Chliina sigue sin zarpar de Lasagna.",
+    "htmlFile": "es/7641-86a1aefcc5277c38ef8c.html"
   },
   {
-    "localModifiedAt": "2026-12-03T17:33:12.000Z",
+    "localModifiedAt": "2026-12-10T14:52:42.643Z",
     "id": 7642,
     "locale": "en",
     "sourceRevision": 27860,
     "title": "Lost History",
     "description": "Help the archivist aboard the Conchiolina investigate discrepancies in the ship’s records.",
-    "htmlFile": "en/7642-24ecc5a25ca00cb6ea94.html"
+    "htmlFile": "en/7642-ef5e17507ea116fa89be.html"
   },
   {
-    "localModifiedAt": "2026-12-03T17:33:12.000Z",
+    "localModifiedAt": "2026-12-10T14:52:42.643Z",
     "id": 7642,
     "locale": "es",
     "sourceRevision": 27860,
     "title": "Historia perdida",
     "description": "Ayuda al archivista del Conchiolina a investigar las discrepancias en los registros del barco.",
-    "htmlFile": "es/7642-70f96e4362f7c61fa275.html"
+    "htmlFile": "es/7642-8d96a75e6793acb31a2c.html"
   },
   {
-    "localModifiedAt": "2026-12-03T18:01:14.000Z",
+    "localModifiedAt": "2026-12-10T14:52:42.643Z",
     "id": 7643,
     "locale": "en",
     "sourceRevision": 27858,
     "title": "Boatman’s Curse",
     "description": "Speak to the Boatswain aboard the Conchiolina to start the repeatable quest.",
-    "htmlFile": "en/7643-68ad30927fc20c812ca3.html"
+    "htmlFile": "en/7643-018e8297ffa1afbfe9ed.html"
   },
   {
-    "localModifiedAt": "2026-12-03T18:01:14.000Z",
+    "localModifiedAt": "2026-12-10T14:52:42.643Z",
     "id": 7643,
     "locale": "es",
     "sourceRevision": 27858,
     "title": "Maldición del barquero",
     "description": "Habla con el Contramaestre a bordo del Conchiolina para empezar la misión repetible.",
-    "htmlFile": "es/7643-45731f3c53b5229d7650.html"
+    "htmlFile": "es/7643-6e55b37d331f4bf1c539.html"
   },
   {
-    "localModifiedAt": "2026-12-03T17:52:45.000Z",
+    "localModifiedAt": "2026-12-10T14:52:42.643Z",
     "id": 7644,
     "locale": "en",
     "sourceRevision": 22647,
     "title": "Whole new world of taste",
     "description": "Help the sous-chef aboard the Conchiolina collect four Mastela Fruits and a Cat’s Ship Biscuit.",
-    "htmlFile": "en/7644-ded6e87e9218962b5db6.html"
+    "htmlFile": "en/7644-19efd78c7d469fae1b95.html"
   },
   {
-    "localModifiedAt": "2026-12-03T17:52:45.000Z",
+    "localModifiedAt": "2026-12-10T14:52:42.643Z",
     "id": 7644,
     "locale": "es",
     "sourceRevision": 22647,
     "title": "Un nuevo mundo de sabores",
     "description": "Ayuda al segundo de cocina del Conchiolina a reunir cuatro Frutas de Mastela y una Galleta Marinera Gatuna.",
-    "htmlFile": "es/7644-6ac39e25f712690aa09b.html"
+    "htmlFile": "es/7644-3eaf68b4bd944cbae233.html"
   },
   {
     "localModifiedAt": "2026-12-03T17:33:12.000Z",
@@ -23846,24 +23826,22 @@
     "htmlFile": "es/7703-c87e5ddbbd6abb6499d0.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T14:52:42.643Z",
     "id": 7716,
     "locale": "en",
     "sourceRevision": 47525,
-    "title": "Chocomania",
-    "description": "Guide to the limited-time Chocomania event and the series of requests Chocolai offers in Prontera.",
-    "automatic": true,
-    "htmlFile": "en/7716-5b6a3d34ece817a083a2.html"
+    "title": "Sweets Festival",
+    "description": "Follow Chocola’s requests in the limited-time Sweets Festival, deliver sweets and exchange festival coins.",
+    "htmlFile": "en/7716-c35e1bec545f8536ce5a.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T14:52:42.643Z",
     "id": 7716,
     "locale": "es",
     "sourceRevision": 47525,
-    "title": "Chocomanía",
-    "description": "Guía del evento temporal Chocomanía y de la serie de encargos que ofrece Chocolai en Prontera.",
-    "automatic": true,
-    "htmlFile": "es/7716-182755ddb08a366db5d9.html"
+    "title": "Festival de los Dulces",
+    "description": "Completa los encargos de Chocolai en el Festival de los Dulces, entrega dulces y canjea monedas del festival.",
+    "htmlFile": "es/7716-69853df20b67460cf168.html"
   },
   {
     "localModifiedAt": "2026-12-03T14:08:21.000Z",
@@ -24064,24 +24042,22 @@
     "htmlFile": "es/7890-e9ea97a5cfe65fc43cec.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T14:55:48.904Z",
     "id": 7891,
     "locale": "en",
     "sourceRevision": 40626,
     "title": "Orc's Memory",
     "description": "Disguise yourself as an Orc Warrior and save the village from an impostor and an army of undead.",
-    "automatic": true,
-    "htmlFile": "en/7891-1ef3e8f505bc103f3f68.html"
+    "htmlFile": "en/7891-e9914921956901df8a73.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T14:55:48.904Z",
     "id": 7891,
     "locale": "es",
     "sourceRevision": 40626,
     "title": "Batalla de los Orcos",
     "description": "Disfrázate de guerrero orco y salva a la aldea de un impostor y de un ejército de muertos vivientes.",
-    "automatic": true,
-    "htmlFile": "es/7891-9ac8a8f5d62fdceaf0e0.html"
+    "htmlFile": "es/7891-628f768d8857086d9e24.html"
   },
   {
     "localModifiedAt": "2026-12-10T14:33:18.805Z",
@@ -24566,24 +24542,22 @@
     "htmlFile": "es/8388-2ece1c5f16e1cdc4a374.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T14:52:42.643Z",
     "id": 8503,
     "locale": "en",
     "sourceRevision": 52098,
-    "title": "Crescent Room",
+    "title": "EDDA Arunafeltz",
     "description": "Investigate the nightmares of Rachel’s spiritual leader and the creature trapped in the ice cave that causes them.",
-    "automatic": true,
-    "htmlFile": "en/8503-80ad733e837954831758.html"
+    "htmlFile": "en/8503-3c1c0deb64e319270377.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T14:52:42.643Z",
     "id": 8503,
     "locale": "es",
     "sourceRevision": 52098,
-    "title": "Cuarto Creciente",
+    "title": "Edda Arunafeltz",
     "description": "Investiga las pesadillas de la líder espiritual de Rachel y su relación con una criatura atrapada en la cueva de hielo.",
-    "automatic": true,
-    "htmlFile": "es/8503-8f3c36c6f060f06be95b.html"
+    "htmlFile": "es/8503-117ce25ebf96f939c389.html"
   },
   {
     "localModifiedAt": "2026-12-10T14:36:51.782Z",
@@ -25418,24 +25392,22 @@
     "htmlFile": "es/8798-d91f964ce4c59691f9d7.html"
   },
   {
-    "localModifiedAt": "2026-12-03T17:11:20.000Z",
+    "localModifiedAt": "2026-12-10T14:52:42.643Z",
     "id": 8799,
     "locale": "en",
     "sourceRevision": 41160,
     "title": "Illusion of Vampire",
     "description": "Begin with the NPC “Grimm” at gef_dun01 (132, 223). The quest requires base level 130.",
-    "automatic": true,
-    "htmlFile": "en/8799-793fd830ca73075f1ba9.html"
+    "htmlFile": "en/8799-7a2e312b7b5bb20c48c5.html"
   },
   {
-    "localModifiedAt": "2026-12-03T17:11:20.000Z",
+    "localModifiedAt": "2026-12-10T14:52:42.643Z",
     "id": 8799,
     "locale": "es",
     "sourceRevision": 41160,
     "title": "Ilusión del Vampiro",
     "description": "Empieza con el personaje «Grimm» en gef_dun01 (132, 223). Necesitas nivel base 130.",
-    "automatic": true,
-    "htmlFile": "es/8799-780c97b241dbec5eccd5.html"
+    "htmlFile": "es/8799-b85e9bb50b8871ccd682.html"
   },
   {
     "localModifiedAt": "2026-12-10T14:24:15.820Z",
@@ -25532,24 +25504,22 @@
     "htmlFile": "es/8933-47259e56c28ebe956752.html"
   },
   {
-    "localModifiedAt": "2026-12-03T17:11:20.000Z",
+    "localModifiedAt": "2026-12-10T14:52:42.643Z",
     "id": 8934,
     "locale": "en",
     "sourceRevision": 47335,
     "title": "Adventures in the District",
     "description": "Reach the COR district through the portal in the field outside Einbroch and take on the requests there.",
-    "automatic": true,
-    "htmlFile": "en/8934-ab3ae8f8caf24b5f666e.html"
+    "htmlFile": "en/8934-caf909e6585eb376b394.html"
   },
   {
-    "localModifiedAt": "2026-12-03T18:06:59.000Z",
+    "localModifiedAt": "2026-12-10T14:52:42.643Z",
     "id": 8934,
     "locale": "es",
     "sourceRevision": 47335,
     "title": "Aventuras en el Distrito",
     "description": "Llega al distrito COR por el portal de las afueras de Einbroch y acepta los encargos de la zona.",
-    "automatic": true,
-    "htmlFile": "es/8934-f0977e10a7ba95f91d61.html"
+    "htmlFile": "es/8934-80328123eb063fdf9e69.html"
   },
   {
     "localModifiedAt": "2026-12-03T18:46:45.000Z",
@@ -25680,24 +25650,22 @@
     "htmlFile": "es/9012-ec1bf0555eace5768182.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T14:55:48.904Z",
     "id": 9013,
     "locale": "en",
     "sourceRevision": 41643,
     "title": "Illusion of Luanda",
     "description": "Discover the story of the triplets named after Luanda, Karu and Mao, the three guardians of the village.",
-    "automatic": true,
-    "htmlFile": "en/9013-547fd4c681f769a264ce.html"
+    "htmlFile": "en/9013-c4147e1a7758e9d892e6.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T14:55:48.904Z",
     "id": 9013,
     "locale": "es",
     "sourceRevision": 41643,
     "title": "Ilusión de Luanda",
     "description": "Descubre la historia de los trillizos que recibieron los nombres de Luanda, Karu y Mao, los tres guardianes de la aldea.",
-    "automatic": true,
-    "htmlFile": "es/9013-d2fbabfcce71068d88d8.html"
+    "htmlFile": "es/9013-cb0d4d5f1e94e68ee9d0.html"
   },
   {
     "localModifiedAt": "2026-12-03T17:11:20.000Z",
@@ -26070,24 +26038,24 @@
     "htmlFile": "es/9136-b679c6639bf692aa3967.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:19:38.726Z",
+    "localModifiedAt": "2026-12-10T14:55:48.904Z",
     "id": 9137,
     "locale": "en",
     "sourceRevision": 50011,
     "title": "Union of Cities",
     "description": "Join the delivery service linking nine cities. Sign up at Eden Group headquarters and speak to the government officer to begin.",
     "automatic": true,
-    "htmlFile": "en/9137-c1f5458566bed2864203.html"
+    "htmlFile": "en/9137-e128c65895700bb5eb91.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:19:38.726Z",
+    "localModifiedAt": "2026-12-10T14:55:48.904Z",
     "id": 9137,
     "locale": "es",
     "sourceRevision": 50011,
     "title": "Unión de Ciudades",
     "description": "Únete al servicio de reparto que conecta nueve ciudades. Inscríbete en la sede del Grupo del Edén y habla con la representante del gobierno para empezar.",
     "automatic": true,
-    "htmlFile": "es/9137-ec14b3eb023bd9192a26.html"
+    "htmlFile": "es/9137-29c99bba0a22e17eb123.html"
   },
   {
     "localModifiedAt": "2026-12-03T20:10:00.000Z",
@@ -26380,24 +26348,22 @@
     "htmlFile": "es/9159-7025f897393a18c194cc.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T14:55:48.904Z",
     "id": 9160,
     "locale": "en",
     "sourceRevision": 51414,
     "title": "Severe Rainstorm",
-    "description": "It creates a temporal that lasts 3.3 seconds. Deals ranged physical damage every 0.3 seconds. Attack opponents within the area up to 12 times.",
-    "automatic": true,
-    "htmlFile": "en/9160-45c9e7cc1952795ec6f6.html"
+    "description": "Rain arrows over an 11 × 11 area for 3.3 seconds, dealing ranged physical damage every 0.3 seconds for up to 12 hits.",
+    "htmlFile": "en/9160-b1f46cd34751930219cc.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T14:55:48.904Z",
     "id": 9160,
     "locale": "es",
     "sourceRevision": 51414,
     "title": "Gran Tormenta",
-    "description": "Crea un temporal que dura 3,3 segundos. Inflige daño físico a distancia cada 0,3 segundos. Atinge a los oponentes dentro de la zona hasta 12 veces.",
-    "automatic": true,
-    "htmlFile": "es/9160-64b1c72325d9a49ee0f1.html"
+    "description": "Lanza una lluvia de flechas sobre un área de 11 × 11 celdas durante 3,3 segundos. Inflige daño físico a distancia cada 0,3 segundos hasta 12 veces.",
+    "htmlFile": "es/9160-30c27a43d1015c8cb88d.html"
   },
   {
     "localModifiedAt": "2026-12-03T14:08:21.000Z",
@@ -26568,24 +26534,22 @@
     "htmlFile": "es/9355-1bf361337ca0a782510e.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:52:42.000Z",
+    "localModifiedAt": "2026-12-10T14:55:48.904Z",
     "id": 9356,
     "locale": "en",
     "sourceRevision": 47503,
-    "title": "Charleston Crisis",
-    "description": "Please note the following information at the time of item combination:",
-    "automatic": true,
-    "htmlFile": "en/9356-c65cb47a5870299b5aec.html"
+    "title": "At the King's Heel",
+    "description": "Start At the King's Heel (Charleston Crisis) with Dr. Magnatum in Verus. Hunt 50 Steps and collect Gold Cards.",
+    "htmlFile": "en/9356-fe850712a9bbef45602d.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:52:42.000Z",
+    "localModifiedAt": "2026-12-10T14:55:48.904Z",
     "id": 9356,
     "locale": "es",
     "sourceRevision": 47503,
-    "title": "Crisis de Charleston",
-    "description": "Tenga en cuenta la siguiente información en el momento de combinación de objetos:",
-    "automatic": true,
-    "htmlFile": "es/9356-1cf8772ff06a2ab15a48.html"
+    "title": "A los Pies del Rey",
+    "description": "Inicia A los Pies del Rey (Crisis de Charleston) con el Dr. Magnatum en Verus. Caza 50 monstruos Paso y reúne Cartas Oro.",
+    "htmlFile": "es/9356-cf7eeeb26b7c7f57c77b.html"
   },
   {
     "localModifiedAt": "2026-12-03T16:09:56.000Z",
@@ -26970,24 +26934,22 @@
     "htmlFile": "es/9641-dffe7e733a7dad0ccb3d.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T14:55:48.904Z",
     "id": 9664,
     "locale": "en",
     "sourceRevision": 50181,
-    "title": "The Prophet K",
-    "description": "200 Rat Spirit 1 Oridecon 1 Elunium 5 Steel 5 Iron",
-    "automatic": true,
-    "htmlFile": "en/9664-bf8b444c6f0476f1b0f5.html"
+    "title": "Prophet K",
+    "description": "Hunt monsters for Prophet K, deliver spirits in two batches and trade materials for a monthly costume.",
+    "htmlFile": "en/9664-a2ffb5476bc04b96d095.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T14:55:48.904Z",
     "id": 9664,
     "locale": "es",
     "sourceRevision": 50181,
-    "title": "El Profeta K",
-    "description": "200 Espíritu de Rata 1 Oridecon 1 Elunium 5 Acero 5 Hierro",
-    "automatic": true,
-    "htmlFile": "es/9664-0ad1a0baa62f693c3b81.html"
+    "title": "Profeta K",
+    "description": "Caza monstruos para el Profeta K, entrega los espíritus en dos tandas y canjea materiales por un disfraz mensual.",
+    "htmlFile": "es/9664-9a7f9f29a930642929d0.html"
   },
   {
     "localModifiedAt": "2026-12-03T17:11:20.000Z",
@@ -27409,13 +27371,13 @@
     "htmlFile": "en/9970-c949f49496c659bf04ba.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:39:32.373Z",
+    "localModifiedAt": "2026-12-10T14:55:48.904Z",
     "id": 9970,
     "locale": "es",
     "sourceRevision": 40939,
     "title": "Fábrica Infantil",
-    "description": "Descubre una versión alternativa de la historia de la Fábrica del Terror para aventureros a partir del nivel base 70.",
-    "htmlFile": "es/9970-d242f6be36d08bd4d08c.html"
+    "description": "Descubre una versión alternativa de la historia de la Fábrica de Juguetes de Terror para aventureros a partir del nivel base 70.",
+    "htmlFile": "es/9970-78875582cf2ef9ad88e3.html"
   },
   {
     "localModifiedAt": "2026-12-10T14:24:15.820Z",
@@ -27472,24 +27434,22 @@
     "htmlFile": "es/9977-a3b6cc98b1a18f20ee54.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:52:42.000Z",
+    "localModifiedAt": "2026-12-10T14:55:48.904Z",
     "id": 9978,
     "locale": "en",
     "sourceRevision": 41614,
-    "title": "Illusion of the Sea",
+    "title": "Illusion of Underwater",
     "description": "A fishing rod in the sea near Izlude leads a group of fishermen to search for their missing friend.",
-    "automatic": true,
-    "htmlFile": "en/9978-3a76060fbc76740b28aa.html"
+    "htmlFile": "en/9978-ef9d3936a12a304149d9.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:52:42.000Z",
+    "localModifiedAt": "2026-12-10T14:55:48.904Z",
     "id": 9978,
     "locale": "es",
     "sourceRevision": 41614,
-    "title": "Ilusión del mar",
+    "title": "Ilusión submarina",
     "description": "Una caña de pescar en el mar cerca de Izlude lleva a un grupo de pescadores a buscar a su amigo desaparecido.",
-    "automatic": true,
-    "htmlFile": "es/9978-6c1a9dc17e79ee6b48e6.html"
+    "htmlFile": "es/9978-490f81aef3143fce6168.html"
   },
   {
     "localModifiedAt": "2026-12-10T14:39:32.373Z",
@@ -27564,14 +27524,14 @@
     "htmlFile": "es/9986-8e290f020b5dd98e666e.html"
   },
   {
-    "localModifiedAt": "2026-12-03T20:19:17.000Z",
+    "localModifiedAt": "2026-12-10T14:55:48.904Z",
     "id": 10005,
     "locale": "en",
     "sourceRevision": 52050,
     "title": "Battle Pass",
     "description": "Open the News tab in RODEX to claim the invitation and begin the Battle Pass missions.",
     "automatic": true,
-    "htmlFile": "en/10005-a6eb96ac0b0020acfafa.html"
+    "htmlFile": "en/10005-143eca8f25980ad78220.html"
   },
   {
     "localModifiedAt": "2026-12-03T20:19:17.000Z",
@@ -27602,24 +27562,22 @@
     "htmlFile": "es/10008-423ec80149cffb226ad4.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:52:42.000Z",
+    "localModifiedAt": "2026-12-10T14:55:48.904Z",
     "id": 10011,
     "locale": "en",
     "sourceRevision": 49012,
     "title": "Edda Glast Heim",
     "description": "Travel into the past with Oscar, the dragon of time, to uncover what happened to the last king of Glast Heim.",
-    "automatic": true,
-    "htmlFile": "en/10011-187b47d857ef2420dcb7.html"
+    "htmlFile": "en/10011-22a0e5a298130fe6c13a.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:52:42.000Z",
+    "localModifiedAt": "2026-12-10T14:55:48.904Z",
     "id": 10011,
     "locale": "es",
     "sourceRevision": 49012,
     "title": "Edda de Glast Heim",
     "description": "Viaja al pasado con Oscar, el dragón del tiempo, para descubrir qué le ocurrió al último rey de Glast Heim.",
-    "automatic": true,
-    "htmlFile": "es/10011-8d4d09d7f762788136db.html"
+    "htmlFile": "es/10011-3558f00a18eda4e5457b.html"
   },
   {
     "localModifiedAt": "2026-12-03T18:58:57.000Z",
@@ -27754,24 +27712,24 @@
     "htmlFile": "es/10054-eee189f87582ec854610.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:46:41.493Z",
+    "localModifiedAt": "2026-12-10T14:55:48.904Z",
     "id": 10055,
     "locale": "en",
     "sourceRevision": 51667,
     "title": "League of Explorers",
     "description": "A group of different dimensions are looking for experienced adventurers.",
     "automatic": true,
-    "htmlFile": "en/10055-ad34e5ec73a0e8ac3392.html"
+    "htmlFile": "en/10055-414f8dff81d4fe4b3a37.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:46:41.493Z",
+    "localModifiedAt": "2026-12-10T14:55:48.904Z",
     "id": 10055,
     "locale": "es",
     "sourceRevision": 51667,
     "title": "Liga de los Exploradores",
     "description": "Un grupo de seres de otra dimensión están buscando aventureros experimentados.",
     "automatic": true,
-    "htmlFile": "es/10055-f34dafa785934a6f2afd.html"
+    "htmlFile": "es/10055-9bbee172b4d3098d7b3b.html"
   },
   {
     "localModifiedAt": "2026-12-10T14:33:18.805Z",
@@ -28082,24 +28040,22 @@
     "htmlFile": "es/10202-ebfc5dd11e38e20a6a29.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:52:42.000Z",
+    "localModifiedAt": "2026-12-10T14:55:48.904Z",
     "id": 10215,
     "locale": "en",
     "sourceRevision": 48763,
     "title": "Memories of Thanatos",
     "description": "Discover how Thanatos’s feelings took on a life of their own after his battle against Satan Morroc.",
-    "automatic": true,
-    "htmlFile": "en/10215-01d192ba93f620db238a.html"
+    "htmlFile": "en/10215-8325d6eeee9677147715.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:52:42.000Z",
+    "localModifiedAt": "2026-12-10T14:55:48.904Z",
     "id": 10215,
     "locale": "es",
     "sourceRevision": 48763,
-    "title": "Memorias de Thanatos",
+    "title": "Recuerdos de Thanatos",
     "description": "Descubre cómo cobraron vida los sentimientos de Thanatos después de su batalla contra Satan Morroc.",
-    "automatic": true,
-    "htmlFile": "es/10215-f030d5440405f56becf2.html"
+    "htmlFile": "es/10215-3e30a0dd2d5d65d47062.html"
   },
   {
     "localModifiedAt": "2026-12-03T14:52:42.000Z",
@@ -31998,14 +31954,14 @@
     "htmlFile": "es/10940-ac0160fb64585ce12c6c.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:52:42.000Z",
+    "localModifiedAt": "2026-12-10T14:52:42.643Z",
     "id": 10957,
     "locale": "en",
     "sourceRevision": 49987,
     "title": "The Path of Prayer",
     "description": "When they arrive at Rachel, small protests take place throughout the city, intensificing the conflicts between the indigenous communities and the faithful of Freya.",
     "automatic": true,
-    "htmlFile": "en/10957-3b7cb09b419ddca31591.html"
+    "htmlFile": "en/10957-85817159a58276b827f0.html"
   },
   {
     "localModifiedAt": "2026-12-03T14:52:42.000Z",
@@ -32018,14 +31974,14 @@
     "htmlFile": "es/10957-056bdd6cb3c32fee4f64.html"
   },
   {
-    "localModifiedAt": "2026-12-03T17:11:20.000Z",
+    "localModifiedAt": "2026-12-10T14:52:42.643Z",
     "id": 10963,
     "locale": "en",
     "sourceRevision": 52058,
     "title": "Gray Wolf Village",
     "description": "The Village of the Grey Wolf was born from a repression caused by the faithful worshippers of Freya.",
     "automatic": true,
-    "htmlFile": "en/10963-2a616c469b8452e6ceba.html"
+    "htmlFile": "en/10963-fb9453f1b98c507b487d.html"
   },
   {
     "localModifiedAt": "2026-12-03T17:11:20.000Z",
@@ -32038,24 +31994,22 @@
     "htmlFile": "es/10963-2070fa4df2edc10c467d.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T14:52:42.643Z",
     "id": 10966,
     "locale": "en",
     "sourceRevision": 49717,
-    "title": "Adventures in the village",
-    "description": "These are the daily missions found in Gray Wolf Village Some in Rachel.",
-    "automatic": true,
-    "htmlFile": "en/10966-b3367e1d2fc7fd32ed2e.html"
+    "title": "Village Adventures",
+    "description": "Complete daily quests in Gray Wolf Village and Rachel. Rachel quests do not grant village reputation.",
+    "htmlFile": "en/10966-b39139c52e2ea4c68679.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T14:52:42.643Z",
     "id": 10966,
     "locale": "es",
     "sourceRevision": 49717,
     "title": "Aventuras en el pueblo",
-    "description": "Estas son las misiones diarias que se encuentran en Pueblo del Lobo Gris Y algunas en Rachel.",
-    "automatic": true,
-    "htmlFile": "es/10966-4f8c93c6628853b97b21.html"
+    "description": "Completa misiones diarias en el Pueblo del Lobo Gris y Rachel. Las de Rachel no otorgan reputación en el pueblo.",
+    "htmlFile": "es/10966-1acc16cf7e957b2ae823.html"
   },
   {
     "localModifiedAt": "2026-12-10T14:46:41.493Z",
@@ -34690,34 +34644,32 @@
     "htmlFile": "es/11900-c843db06ebe7c914bce8.html"
   },
   {
-    "localModifiedAt": "2026-12-03T17:11:20.000Z",
+    "localModifiedAt": "2026-12-10T14:55:48.904Z",
     "id": 11901,
     "locale": "en",
     "sourceRevision": 51928,
     "title": "Serpent’s Nest",
-    "description": "Explore the area where high-ranking Rgans live. The quest requires base level 200.",
-    "automatic": true,
-    "htmlFile": "en/11901-2b4d3305ee3e959853e8.html"
+    "description": "Unlock daily quests in the Serpent’s Nest with a Rgan Transformation Scroll.",
+    "htmlFile": "en/11901-a78d4859471848912715.html"
   },
   {
-    "localModifiedAt": "2026-12-03T17:11:20.000Z",
+    "localModifiedAt": "2026-12-10T14:55:48.904Z",
     "id": 11901,
     "locale": "es",
     "sourceRevision": 51928,
     "title": "Nido de la serpiente",
-    "description": "Explora la zona donde viven los rgan de alto rango. La misión requiere nivel base 200.",
-    "automatic": true,
-    "htmlFile": "es/11901-840ead091e46fa73946b.html"
+    "description": "Usa un pergamino de transformación en Rgan para desbloquear misiones diarias en el Nido de la serpiente.",
+    "htmlFile": "es/11901-dab03903c7d4c118e451.html"
   },
   {
-    "localModifiedAt": "2026-12-03T20:19:17.000Z",
+    "localModifiedAt": "2026-12-10T14:55:48.904Z",
     "id": 12007,
     "locale": "en",
     "sourceRevision": 52101,
     "title": "Battle Pass 2",
     "description": "Claim the invitation from the News tab in RODEX to begin the second Battle Pass season.",
     "automatic": true,
-    "htmlFile": "en/12007-c8b3e0cdbc8ef2982486.html"
+    "htmlFile": "en/12007-040cdf925c42182e3dfd.html"
   },
   {
     "localModifiedAt": "2026-12-03T20:19:17.000Z",

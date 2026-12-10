@@ -377,6 +377,11 @@ def build(manifest, navigation, originals, item_dir):
         row = entities.setdefault(key, {})
         if "page" in decision:
             row.update(from_wiki(decision["page"]))
+        if key.startswith("instance:") and decision.get("dialogueKey") and "names" not in decision:
+            witness = navigation["dialogue"][decision["dialogueKey"]]
+            if any(row["names"][lang][0] != witness["names"][lang] for lang in LANGUAGES):
+                raise ValueError(f"Instance name and entrance dialogue disagree for {key}")
+            row.update(names=named(witness["names"], "client-dialogue"), dialogueFile=witness["path"])
         if key.startswith("class:") and decision.get("dialogueKey"):
             job_id = decision["gameId"]
             if navigation["jobs"].get(key.removeprefix("class:")) != job_id:

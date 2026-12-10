@@ -194,6 +194,12 @@ def main():
             if page == 6752 and source["sourceRevision"] == 40378 and old.get("href") == "/wiki/97":
                 linked_labels = {**linked_labels, "Clã": ("Guild", "Clan")}
             for attr, src, current in edition_fields(old, new):
+                # The baseline can omit a quantity between its icon and the linked item.
+                if (attr == "tail" and old.tag == "img" and not current and src
+                        and normalize(src) in page_labels and re.fullmatch(r"[0-9.,]+", src.strip())):
+                    new.tail = correct(src, "", locale, page_labels)
+                    dirty = True
+                    continue
                 if not src or not current or not src.strip():
                     continue
                 has_page_label = normalize(src) in page_labels
@@ -238,6 +244,14 @@ def main():
                     anchor = old.getnext() if attr == "tail" else next(iter(old), None)
                     if anchor is not None and anchor.get("href") in {"/wiki/114", "/wiki/1831", "/wiki/3073", "/wiki/3074"}:
                         target = reward_amount(src, locale) or target
+                # Touha's three pledges reuse lines in bRO but differ in the LATAM client.
+                if (page, source["sourceRevision"], old.tag, attr) == (2338, 49604, "li", "text"):
+                    group = old.getparent()
+                    heading = group.getprevious()
+                    if heading is not None and heading.tag == "b" and normalize(heading.text or "") in {"Poema 1", "Poema 2", "Poema 3"}:
+                        key = f"{normalize(heading.text)} / {group.index(old) + 1}"
+                        if key in page_labels:
+                            target = preserve_space(src, page_labels[key][LANGUAGES.index(locale)])
                 if page == 73 and source["sourceRevision"] == 19413 and old.tag == "code" and src == "Replay":
                     target = src
                 if attr == "text" and (separator := item_count_separator(page, old, src)):

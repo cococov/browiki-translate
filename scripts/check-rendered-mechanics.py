@@ -14,6 +14,8 @@ from translate_articles import reviewed_coordinate
 ROOT = Path(__file__).resolve().parents[1]
 # Each expression belongs to one row or paragraph in the cited revision.
 CASES = (
+    (8503, 52098, "li", r"nível 2 ao custo de 1\.000 Fragmento de Sonho",
+     r"level 2 for 1,000 × Dream Fragment", r"nivel 2 a cambio de 1\.000 × Fragmento de Sueño"),
     (10969, 47825, "block", r"Dois jogadores.*até 3 segundos",
      r"Two players must talk to the same NPC within 3 seconds", r"Dos jugadores.*diferencia máxima de 3 segundos"),
     (2351, 44630, "li", r"FRIO digite 30",
