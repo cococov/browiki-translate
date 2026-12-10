@@ -15,7 +15,8 @@ test("Royal Clans and Clanes Reales are used in localized editions and guide lin
   assert.match(getTranslation(6752, "es")?.description ?? "", /Clanes Reales/u);
   assert.ok(body(6752, "es").includes("<i>Clanes Reales</i>"));
   for (const id of [97, 96, 60]) {
-    assert.ok(body(id, "es").includes('<a href="/wiki/6752">Clanes Reales</a>'));
+    const clans = id === 96 ? "los clanes reales" : "Clanes Reales";
+    assert.ok(body(id, "es").includes(`<a href="/wiki/6752">${clans}</a>`));
     assert.ok(body(id, "en").includes('<a href="/wiki/6752">Royal Clans</a>'));
   }
   assert.ok(body(6752, "en").includes('<a href="/wiki/97">Guild</a>'));
@@ -27,13 +28,13 @@ test("Royal Clans and Clanes Reales are used in localized editions and guide lin
 test("War of Emperium editions and the TE restriction use localized names", () => {
   const entry = getEntry(96)!;
   for (const [locale, title, second, third, te] of [
-    ["en", "War of Emperium", "Second Edition", "Third Edition", "WoE TE"],
-    ["es", "Guerra del Emperium", "Segunda Edición", "Tercera Edición", "Guerra TE"],
+    ["en", "War of Emperium", "Second Edition", "Training Edition", "WoE TE"],
+    ["es", "Guerra del Emperium", "Segunda edición", "Entrenamiento", "Guerra TE"],
   ] as const) {
     assert.equal(getTitle(entry, locale), title);
     const article = body(96, locale);
-    assert.ok(article.includes(`>${title}: ${second}</span>`));
-    assert.ok(article.includes(`>${title}: ${third}</span>`));
+    assert.ok(article.includes(`>${title} — ${second}</span>`));
+    assert.ok(article.includes(`>${title} — ${third}</span>`));
     assert.ok(article.includes(`<li>${te} (<span><a href="http://www.divine-pride.net/database/item/2181/">`));
     assert.ok(body(97, locale).includes(`<a href="/wiki/96">${title}</a>`));
   }
@@ -42,12 +43,12 @@ test("War of Emperium editions and the TE restriction use localized names", () =
 test("Episodes uses Gravity and links the localized socket update to Slot", () => {
   const english = body(61, "en");
   const spanish = body(61, "es");
-  assert.match(english, /<i>Gravity<\/i>, episodes released/u);
+  assert.match(english, /<i>Gravity<\/i>, updates on the Korean server/u);
   assert.match(spanish, /<i>Gravity<\/i>, los episodios/u);
   assert.match(spanish, /<a href="\/wiki\/72">objetos<\/a>/u);
   assert.match(spanish, />Bazar<\/a> de Payon/u);
-  assert.ok(english.includes('Renovation of <a href="/wiki/2619">Socket</a> Enchant'));
-  assert.ok(spanish.includes('Renovación del sistema para agregar <a href="/wiki/2619">slots</a>'));
+  assert.ok(english.includes('Update to <a href="/wiki/2619">Slot</a> Enchant'));
+  assert.ok(spanish.includes('Actualización del <a href="/wiki/2619">sistema de ranuras</a>'));
   assert.equal(articleSegment(2619), "slot");
   assert.equal(getEntryBySegment("the-slot")?.id, 2619);
   assert.equal(getTitle(getEntry(2619)!, "es"), "Slot");
@@ -88,9 +89,9 @@ test("Constellation Tower uses a single format for point bands and names the sum
 
 test("the Maps guide uses the same form of address and keeps its navigation link", () => {
   const article = body(7422, "es");
-  assert.ok(article.includes('Para no perderse, utilice la <a href="/wiki/4883">Navegación</a>'));
-  assert.match(article, /Midgard, el mundo de los humanos, es 1 de los 9 mundos/);
-  assert.doesNotMatch(article, /Para no perderte, utilice/);
+  assert.ok(article.includes('Para orientarte, usa la <a href="/wiki/4883">Navegación</a>'));
+  assert.match(article, /Midgard, el mundo de los humanos, es uno de los nueve mundos/);
+  assert.doesNotMatch(article, /Para (?:orientarte|no perderte|no perderse), utilice/);
   assert.ok(body(7422, "en").includes('To find your way, use <a href="/wiki/4883">Navigation</a>'));
 });
 
@@ -211,13 +212,13 @@ test("combo, autocast and talent guides retain the terms and punctuation across 
   assert.match(en, /will <b>not<\/b> receive the combo bonus twice/);
   assert.match(en, /<i>Proc<\/i>\) is an effect/);
   assert.match(es, /<i>Proc<\/i>\) es un efecto/);
-  assert.match(en, />Monster transformation Autocast</);
+  assert.match(en, />Automatic monster transformations</);
   assert.match(es, />Autoconjuración de habilidades</);
-  assert.match(es, />Autoconjuración de efecto</);
+  assert.match(es, />Efectos automáticos</);
   assert.equal(getTitle(getEntry(10275)!, "en"), "Talents");
   assert.doesNotMatch(body(10275, "en"), /T\.CR[IÍ]T/);
   assert.match(body(10275, "es"), /10 de T\.CRÍT/);
-  assert.match(body(88, "en"), /Talita<br>/);
+  assert.match(body(88, "en"), /Tart<br><span><span>tha_t01/);
 });
 
 test("Constellation Tower distinguishes Naght Sieger's soul from the reward chests", () => {

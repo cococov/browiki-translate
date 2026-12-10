@@ -7,7 +7,7 @@
 revision = 48364
 source = "Assistentes"
 title = ["Mercenaries", "Mercenarios"]
-description = ["Hire a companion to fight alongside you. Mercenaries follow an AI similar to the one used by homunculi.", "Contrata a un compañero para que luche a tu lado. Los mercenarios siguen una inteligencia artificial parecida a la de los homúnculos."]
+description = ["Compare mercenary stats, scroll prices and loyalty requirements. Learn how to issue commands and switch AI.", "Compara los atributos de los mercenarios, los precios de los pergaminos y los requisitos de lealtad. Aprende a dar órdenes y cambiar la IA."]
 
 ["73"]
 revision = 19413
@@ -53,7 +53,7 @@ description = ["Find the arenas where players can fight each other and check the
 revision = 49850
 source = "Batalhas Campais"
 title = ["Battlegrounds", "Campos de batalla"]
-description = ["Two armies compete for control of Maroll. The objectives and team sizes depend on the battleground.", "Dos ejércitos se disputan el control de Maroll. Los objetivos y el número de participantes dependen del campo de batalla."]
+description = ["Historical bRO battlegrounds guide covering Tierra Gorge, Flavius Arena and Krieger von Midgard, their rules and rewards.", "Guía histórica de los campos de batalla de bRO. Incluye las reglas y recompensas del Desfiladero de Tierra, la Arena de Flavius y Krieger von Midgard."]
 
 ["103"]
 revision = 51787
@@ -64,7 +64,7 @@ description = ["Refine weapons and armor to improve their combat stats. Check th
 ["109"]
 revision = 40072
 source = "Encantamentos de Malangdo"
-description = ["Spend coins earned from quests on Malangdo to enchant level 3 and 4 weapons.", "Usa las monedas que obtienes en las misiones de Malangdo para encantar armas de nivel 3 y 4."]
+description = ["Enchant level 3 and 4 weapons with Mayomayo in Malangdo. Check costs, available enchantments and reset rules.", "Encanta armas de nivel 3 y 4 con Mayomayo en Malangdo. Consulta costos, encantamientos disponibles y reglas de restablecimiento."]
 
 ["110"]
 revision = 51783
@@ -500,7 +500,9 @@ description = ["Investigate the discovery of a rare mineral after a mining accid
 ["2161"]
 revision = 44639
 source = "O Sinal"
-title = ["The Sign", "La señal"]
+title = ["The Sign", "La Señal"]
+description = ["Follow Metz’s quest through the quiz, dance test and seals of Glast Heim to open the portal to Gefenia.", "Supera el cuestionario, la prueba de baile y los sellos de Glast Heim en la misión de Metz para abrir el portal a Gefenia."]
+
 
 ["2162"]
 revision = 27912
@@ -922,7 +924,7 @@ description = ["Help a researcher in Mora identify the creature that robbed him 
 revision = 47344
 source = "Aventuras na Vila"
 title = ["Adventures in Mora", "Aventuras en Mora"]
-description = ["Accept requests from the villagers of Mora, starting with Chow Chow.", "Acepta encargos de los habitantes de Mora. Empieza por hablar con Chow Chow."]
+description = ["Take requests from Mora villagers, starting with Bow-wow at Mora (119, 103).", "Acepta encargos de los habitantes de Mora. Empieza en Mora (119, 103) con Bow-wow, que figura como Distribuidor General Good en español."]
 
 ["2255"]
 revision = 27851
@@ -1375,7 +1377,9 @@ description = ["Travel to Payon’s past and witness the events that led the chi
 ["6360"]
 revision = 40637
 source = "Covil de Vermes"
-description = ["Travel back in time to face the monsters in the Faceworm Nest. Finishing quickly improves the rewards.", "Viaja al pasado para enfrentarte a los monstruos del Nido de Gusanos. Terminar antes mejora las recompensas."]
+description = ["Travel back in time to face the Faceworm Queen. Compare the stages, rewards and enchant rates in each mode.", "Viaja al pasado para enfrentarte a la Reina Lombrirrostro. Compara las etapas, las recompensas y las probabilidades de encantamiento de cada modo."]
+title = ["Faceworm Nest", "Nido de Lombrirrostro"]
+
 
 ["6361"]
 revision = 40634
@@ -1487,7 +1491,7 @@ description = ["See which weapons and equipment can receive random options and w
 ["7075"]
 revision = 47345
 source = "Aventuras em Malaya"
-description = ["Begin with the NPC “Collection Dealer Woeon” at malaya (295, 171). The quest requires base level 100.", "Empieza con el personaje «Colección Distribuidor Woeon» en malaya (295, 171). Necesitas nivel base 100."]
+description = ["Help the residents of Port Malaya with repeatable quests that reward EXP and Lesser Agimats.", "Ayuda a los habitantes de Puerto Malaya en misiones repetibles para obtener EXP y Agimats menores."]
 
 ["7076"]
 revision = 47341
@@ -1498,6 +1502,8 @@ description = ["Visit the pet breeder at the expedition camp for quests involvin
 revision = 45518
 source = "Conquistas"
 title = ["Achievements", "Logros"]
+description = ["Find achievement requirements, treasure chest locations, rewards and titles in Ragnarök Online.", "Consulta los requisitos de los logros, las ubicaciones de los cofres, las recompensas y los títulos de Ragnarök Online."]
+
 
 ["7226"]
 revision = 47500
@@ -1559,12 +1565,14 @@ description = ["Begin with the NPC “Royal Sauce Master” at prt_cas (319, 211
 ["7631"]
 revision = 48902
 source = "Invocadores"
-description = ["Doram Summoners begin in Lasagna. Their skills branch into the powers of life, land and sea.", "Los Invocadores de la raza doram empiezan en Lasagna. Sus habilidades se dividen en las ramas de la vida, la tierra y el mar."]
+description = ["Doram start as Summoners in Lasagna. Combine support skills with ranged physical attacks or magic.", "Los Doram comienzan como Invocadores en Lasagna. Combina el apoyo al grupo con ataques físicos a distancia o magia."]
 
 ["7640"]
 revision = 39852
 source = "Buongiorno"
 title = ["Buongiorno", "Buongiorno"]
+description = ["Learn the basic controls as a Doram, join the Vigilantes in Lasagna and board the ship to Izlude.", "Aprende los controles básicos con tu Doram, únete a los justicieros de Lasagna y embarca rumbo a Izlude."]
+
 
 ["7641"]
 revision = 28080
@@ -1666,6 +1674,8 @@ description = ["The monster deals ranged physical damage in a straight line cove
 revision = 47507
 source = "Caçada Real"
 description = ["Find the royal official in one of the main cities and travel to the hunting grounds outside Prontera.", "Busca al oficial real en una de las ciudades principales y viaja al coto de caza de las afueras de Prontera."]
+title = ["Royal Hunt", "Cacería Real"]
+
 
 ["8371"]
 revision = 43648
@@ -1810,7 +1820,9 @@ description = ["Help Kaya Tos investigate the disappearance of Patrick Kaufman a
 ["8944"]
 revision = 51670
 source = "Equipamentos Ilusión"
-description = ["Contact Elyumina to obtain equipment, enchant Illusion gear and add random options to OS weapons.", "Contacta con Elyumina para conseguir equipo, encantar piezas de Ilusión y añadir bonificaciones aleatorias a las armas OS."]
+description = ["Talk to Eliumina to get Illusion equipment and OS weapons. Learn how modules and modulators work.", "Habla con Elyumina para obtener equipo Ilusión y armas OS. Descubre cómo usar módulos y moduladores."]
+title = ["Illusion equipment", "Equipo Ilusión"]
+
 
 ["9003"]
 revision = 41159
@@ -1847,7 +1859,7 @@ description = ["Visit the Eden Group’s market to barter for supplies. The guid
 ["9137"]
 revision = 50011
 source = "Sindicato das Cidades"
-description = ["Join the delivery service linking nine cities. Sign up at Eden Group headquarters and speak to the government officer to begin.", "Únete al servicio de reparto que conecta nueve ciudades. Inscríbete en la sede del Grupo del Edén y habla con la representante del gobierno para empezar."]
+description = ["Join the Union of Cities at the Eden Group. Earn Union Coins through deliveries and boss hunts and invest them to unlock Emerald equipment.", "Únete a la Unión de Ciudades en el Grupo del Edén. Gana Monedas de Unión con entregas y misiones de caza de jefes e inviértelas para desbloquear equipo Esmeralda."]
 
 ["9140"]
 revision = 40592
@@ -1906,18 +1918,22 @@ title = ["Prontera Regional Quest", "Misión regional de Prontera"]
 ["9153"]
 revision = 49866
 source = "Festival do Macarrão"
-title = ["Noodle Festival", "Festival de Fideos"]
-description = ["Take part in the Noodle Festival on Lasagna. The event guide lists the city announcers who offer transport.", "Participa en el Festival de Fideos en Lasagna. La guía indica dónde encontrar a los anunciantes que ofrecen transporte desde las ciudades."]
+title = ["Noodle Festival", "Festival de los Fideos"]
+description = ["Find the lost ducklings in Nyail Cave and earn prizes at the Noodle Festival in Lasagna.", "Busca los patitos perdidos en la Cueva de Miaul y consigue premios en el Festival de los Fideos de Lasagna."]
 
 ["9233"]
 revision = 49692
 source = "Túmulo do Monarca"
-description = ["Speak to Mariaju in Geffen Tower, choose a difficulty level and hunt the monsters that appear.", "Habla con Mariaju en la torre de Geffen, elige un nivel de dificultad y caza a los monstruos que aparezcan."]
+description = ["Talk to Mariage in Geffen Tower on Friday to enter the Tomb of the Monarch, hunt monsters and enchant accessories.", "Habla con Mariage en la torre de Geffen el viernes para entrar en la Tumba del Monarca, cazar monstruos y encantar accesorios."]
+title = ["Friday Memorial Dungeon", "Mazmorra Torre de Geffen"]
+
 
 ["9235"]
 revision = 51864
 source = "Além do Limite"
 title = ["Beyond the Limit", "Más allá del límite"]
+description = ["Find daily dungeon quests starting at base level 175, with the targets, locations and EXP rewards for each hunt.", "Encuentra misiones diarias de mazmorra desde el nivel base 175 y consulta los objetivos, las ubicaciones y la EXP de cada cacería."]
+
 
 ["9242"]
 revision = 51969
@@ -1934,7 +1950,7 @@ description = ["Explore the rooms beneath the ruined lighthouse and uncover the 
 ["9327"]
 revision = 42586
 source = "Corredor Fantasma"
-description = ["Visit Comodo to find the specter who admits adventurers to the Ghost Corridor event.", "Visita Comodo y busca al espectro que permite a los aventureros entrar en el evento del Corredor Fantasma."]
+description = ["This event has ended. Check the Ghost Corridor entry fees, MVPs on each floor and the rules for exchanging flowers.", "Este evento ya terminó. Consulta las tarifas de entrada al Corredor Fantasma, los MVP de cada piso y las reglas para canjear flores."]
 
 ["9331"]
 revision = 38642
@@ -1985,7 +2001,7 @@ description = ["Face a harder version of the events behind the fall of Glast Hei
 ["9835"]
 revision = 50010
 source = "Explorando o Mundo"
-description = ["Begin with the NPC “Sprakki” at iz_ac01 (102, 44).", "Empieza con el personaje «Sprakki» en iz_ac01 (102, 44)."]
+description = ["Follow Leno and Rumin from Criatura Academy to the New World. Find the missing children and explore a mysterious shipwreck.", "Acompaña a Leno y Rumin desde la Academia Criatura hasta el Nuevo Mundo. Busca a los niños perdidos y explora un naufragio misterioso."]
 
 ["9862"]
 revision = 44227
@@ -2122,7 +2138,9 @@ title = ["Leveling Event", "Evento de subida de nivel"]
 ["10052"]
 revision = 52169
 source = "Carnaval"
-description = ["Meet the event organizer in Brasilis to begin the Carnival activities described in the guide.", "Busca al organizador del evento en Brasilis para empezar las actividades de Carnaval que describe la guía."]
+description = ["This event has ended. The guide covers the Carnival quests, daily hunts, costumes and rewards in Brasilis.", "Este evento ya terminó. Consulta las misiones, las cacerías diarias, los disfraces y los premios del Carnaval de Brasilis."]
+title = ["Carnival", "Carnaval"]
+
 
 ["10053"]
 revision = 52057
@@ -2139,11 +2157,15 @@ description = ["Begin with the NPC “Rookie” at sp_cor (255, 285). The quest 
 revision = 51667
 source = "Liga dos Desbravadores"
 title = ["League of Explorers", "Liga de los Exploradores"]
+description = ["Hunt monsters in instances, earn Explorers’ Coins and redeem them for equipment, consumables or costumes.", "Caza monstruos en instancias, gana Monedas de los Exploradores y canjéalas por equipo, consumibles o disfraces."]
+
 
 ["10097"]
 revision = 52072
 source = "Equipamentos Automatron"
-description = ["Visit the dining hall in Varmunt’s mansion to exchange vouchers for equipment.", "Visita el comedor de la mansión de Varmunt para canjear vales por equipo."]
+description = ["Exchange Varmeal Tickets for Automatron equipment, reroll Sin Weapon options and enchant gear with Automodules.", "Canjea Vales Varmida por equipo Automatron, cambia las bonificaciones de las Armas del Pecado y usa automódulos para encantar tu equipo."]
+title = ["Automatron Equipment", "Equipo Automatron"]
+
 
 ["10099"]
 revision = 43684
@@ -2355,6 +2377,8 @@ description = ["Advance from Arch Bishop to Cardinal. You need base level 200 an
 revision = 50747
 source = "Equipamentos Cinzentos"
 description = ["Speak to Emet in Gray Wolf Village to buy and enchant equipment.", "Habla con Emet en el Pueblo del Lobo Gris para comprar y encantar equipo."]
+title = ["Gray Wolf Equipment", "Equipo del Lobo Gris"]
+
 
 ["11039"]
 revision = 48246
@@ -2505,8 +2529,8 @@ description = ["Infiltrate the airship used by Illusion and destroy the main cor
 ["11875"]
 revision = 52188
 source = "Equipamentos Invernais"
-title = ["Winter Equipment", "Equipo de invierno"]
-description = ["Bring materials from Issgard to Vellgunde’s laboratory inside the Ice Castle to obtain winter equipment.", "Lleva materiales de Issgard al laboratorio de Vellgunde, dentro del castillo de hielo, para conseguir equipo de invierno."]
+title = ["Snow Flower Equipment and Glacier Weapons", "Equipo y armas invernales"]
+description = ["Compare Snow Flower armor and Glacier weapon enchants, slot order, materials and skill bonuses.", "Consulta los encantamientos de las armaduras y armas invernales, el orden de las ranuras, los materiales y las bonificaciones por habilidad."]
 
 ["11897"]
 revision = 52344
@@ -3456,3 +3480,235 @@ revision = 50181
 source = "Profeta K"
 title = ["Prophet K", "Profeta K"]
 description = ["Hunt monsters for Prophet K, deliver spirits in two batches and trade materials for a monthly costume.", "Caza monstruos para el Profeta K, entrega los espíritus en dos tandas y canjea materiales por un disfraz mensual."]
+
+["6772"]
+revision = 47066
+source = "Interface"
+description = ["Learn how to use the interface, move your character, adjust the camera and configure chat tabs.", "Aprende a usar la interfaz, mover a tu personaje, ajustar la cámara y configurar las pestañas del chat."]
+
+
+["7470"]
+revision = 42627
+source = "Lasagna"
+description = ["Explore Lasagna, the Doram capital. Find its services, reach the Dragon’s Lair and exchange equipment for Doram tokens.", "Explora Lasagna, capital de los Doram. Encuentra sus servicios, visita la Guarida del Dragón y canjea equipo por Fichas Doram."]
+
+
+["9134"]
+revision = 42617
+source = "Rockridge"
+description = ["Travel to Rock Ridge with Karam Puchi, check the Armor Merchant’s schedule and learn the risks of resetting enchantments.", "Viaja a Rockridge con Karam Puchi, consulta el calendario del Comerciante de Armaduras y conoce los riesgos de restablecer encantamientos."]
+
+
+["2154"]
+revision = 49083
+source = "Estilista"
+description = ["Change your hairstyle, hair color or clothing color. Alternative outfits are also available for certain classes.", "Cambia tu peinado, el color del cabello o el de la ropa. También hay atuendos alternativos para algunas clases."]
+
+["2321"]
+revision = 47932
+source = "Novas habilidades: Mercadores e evoluções"
+description = ["Learn Merchant branch skills through quests without spending skill points.", "Aprende habilidades de la rama de Comerciante mediante misiones sin gastar puntos de habilidad."]
+
+
+["151"]
+revision = 50013
+source = "Malangdo"
+description = ["Explore Malangdo, find merchants, exchange coins and enchant Angel Wings.", "Explora Malangdo, encuentra comerciantes, cambia monedas y encanta las Alas de Arcángel."]
+
+
+["2315"]
+revision = 42673
+source = "Templo do Demônio Rei"
+description = ["Defeat the apostles and stop Morroc from recovering HP in the Temple of Demon God.", "Derrota a los apóstoles e impide que Morroc recupere HP en el Templo del Dios Demonio."]
+
+
+["11048"]
+revision = 49980
+source = "Torre Submersa"
+title = ["Sunken Tower", "Torre Sumergida"]
+description = ["Talk to Leticia in Alberta to enter the Sunken Tower. Clear each floor before the 30-minute timer runs out.", "Habla con Leticia en Alberta para entrar a la Torre Sumergida. Despeja los pisos antes de que se agoten los 30 minutos."]
+
+["66"]
+revision = 50300
+title = ["Stats", "Atributos"]
+source = "Atributos"
+description = ["Compare the six primary stats, calculate attack and defense, and check cast times, weight limits and stat resets.", "Compara los seis atributos primarios, calcula el ataque y la defensa y consulta los tiempos de lanzamiento, el límite de peso y cómo redistribuir tus puntos."]
+
+["2175"]
+revision = 44235
+source = "Torre de Thanatos"
+description = ["How to enter Thanatos Tower, use the elevator and enchant Sinful and Brilliant Light accessories.", "Cómo entrar en la Torre de Thanatos, usar el ascensor y encantar accesorios profanos y radiantes."]
+
+
+["2322"]
+revision = 46224
+source = "Novas habilidades: Gatunos e evoluções"
+description = ["Learn quest skills as a Thief, Assassin or Rogue without spending skill points.", "Aprende habilidades de misión de Ladrón, Asesino o Pícaro sin gastar puntos de habilidad."]
+
+
+["6504"]
+revision = 42637
+source = "Verus"
+description = ["Find services in Verus and learn how to exchange Charleston Components, add slots and enchant equipment.", "Localiza los servicios de Verus y aprende a intercambiar Componentes de Charleston, añadir ranuras y encantar equipo."]
+
+["2249"]
+revision = 47347
+source = "Departamento de Exploradores"
+description = ["Earn Sapha Certifications in El Dicastes. Check each request, its turn-in location and the base EXP reward.", "Consigue certificaciones Sapha en El Dicastes. Consulta los encargos, los puntos de entrega y la EXP base de cada misión."]
+
+
+["2356"]
+revision = 36878
+source = "Novas habilidades: Magos e evoluções"
+description = ["Learn quest skills for Mages, Sages and Wizards, then unlock spell books and the Comet and Tetra Vortex quests.", "Aprende habilidades de misión de Mago, Sabio y Hechicero y desbloquea los libros de hechizos de Cometa y Tetravórtice."]
+
+
+["68"]
+revision = 50133
+source = "Serviços"
+description = ["Find storage, save your respawn point and compare services from Kafra, Zonda and the Cat Hand Agency.", "Encuentra almacenes, guarda tu punto de regreso y compara los servicios de Kafra, Zonda y la Agencia Pata de Gato."]
+
+["9444"]
+revision = 52125
+source = "Encantamento de Visual"
+description = ["Get costume stones in Malangdo, enchant costumes and transfer their effects.", "Consigue piedras de disfraz en Malangdo, encanta tus disfraces y transfiere sus efectos."]
+
+
+["11851"]
+revision = 52104
+source = "Castelo de Gelo"
+description = ["Find Ice Castle services, compare Snow Flower armor and Glacier weapons, and check material exchanges.", "Encuentra los servicios del Castillo de Hielo, compara las armaduras y armas invernales y consulta los intercambios de materiales."]
+
+
+["9135"]
+revision = 49010
+source = "Corrida de Monstros"
+description = ["Review Hugel's former pet race, current medal and ticket exchanges, and Racing Cap enchantments.", "Conoce la antigua carrera de mascotas de Hugel y consulta los canjes de medallas y entradas y los encantamientos de las Gorras de Carreras."]
+
+
+["97"]
+revision = 38965
+source = "Clã"
+title = ["Guild", "Gremio"]
+description = ["Create and manage a guild, transfer leadership and unlock guild skills for War of Emperium.", "Crea y administra un gremio, transfiere el liderazgo y desbloquea habilidades de gremio para la Guerra del Emperium."]
+
+["10963"]
+revision = 52360
+source = "Aldeia do Lobo Cinzento"
+description = ["Find Gray Wolf Village, unlock services with reputation and compare the materials for upgrading Adulter Fides equipment.", "Encuentra el Pueblo del Lobo Gris, desbloquea servicios con tu reputación y compara los materiales para mejorar equipo Adulter Fides."]
+
+
+["2176"]
+revision = 43755
+source = "Lago do Abismo"
+description = ["Open the portal to Abyss Lake’s underground cave near Hugel and craft dragon equipment with Rubya and Cerulyan.", "Abre el portal a la cueva subterránea del Lago del abismo cerca de Hugel y fabrica equipo de dragón con Cabeza Roja y Cabeza Azul."]
+
+["74"]
+revision = 49991
+source = "Efeitos negativos"
+description = ["Check how each status effect changes combat, how long it lasts and which items or skills remove it.", "Consulta cómo afecta cada estado al combate, cuánto dura y qué objetos o habilidades lo eliminan."]
+
+
+["71"]
+revision = 44729
+source = "Família"
+description = ["Marriage, adoption, family skills, emancipation and divorce requirements in Prontera and Lasagna.", "Requisitos para casarte, adoptar, usar las habilidades familiares, emanciparte y divorciarte en Prontera y Lasagna."]
+
+["7422"]
+revision = 45439
+source = "Mapas"
+description = ["Find leveling routes, dungeon entrances and the Training Center in Midgard.", "Consulta rutas para subir de nivel, entradas a mazmorras y el centro de entrenamiento de Midgard."]
+
+
+["9598"]
+revision = 43941
+source = "Edda do Biolaboratório"
+description = ["Choose Battle or Expedition Mode, reach the morgue with your party and enchant your weapons with Rabian.", "Elige entre los modos Batalla y Expedición, llega a la morgue con tu grupo y encanta tus armas con Rabian."]
+
+["2177"]
+revision = 44259
+source = "Academia Kiel Hyre"
+description = ["Investigate Kiel Hyre Academy, recover the keycards and unlock both floors of the Robot Factory.", "Investiga la Academia Kiel Hyre, recupera las tarjetas de acceso y desbloquea los dos pisos de la Fábrica de Robots."]
+
+
+["8926"]
+revision = 45487
+source = "Central de Suporte"
+title = ["Support Center", "Centro de asistencia"]
+
+["10939"]
+revision = 50140
+source = "Reforma"
+description = ["Compare equipment reform methods, required materials, refinement levels and the bonuses each method preserves.", "Compara los métodos de reforma de equipo, sus materiales, los niveles de refinamiento necesarios y los bonos que se conservan."]
+
+
+["61"]
+revision = 51965
+source = "Episódios"
+description = ["Compare episodes and updates on the Korean and Latin American servers, including release dates, new areas and level caps.", "Compara los episodios y actualizaciones de los servidores coreano y latinoamericano, con fechas de lanzamiento, zonas nuevas y niveles máximos."]
+
+
+["8701"]
+revision = 51962
+source = "Cavernas Ilusionais"
+description = ["Illusion Dungeon daily quests, EXP, equipment drops, enchantment costs and random options.", "Misiones diarias, EXP, equipo, costos de encantamiento y bonos aleatorios de las Mazmorras de Ilusión."]
+
+["88"]
+revision = 50739
+source = "Grupo do Éden"
+description = ["Find Eden Group quests by level, check daily and hourly resets, and compare story mode, deliveries and champion hunts.", "Busca misiones del Grupo del Edén por nivel y consulta los reinicios, el modo historia, las entregas y las cacerías de campeones."]
+
+
+["77"]
+revision = 47158
+source = "Monstros"
+description = ["Identify normal monsters, bosses and MVPs. Compare races, sizes, elemental damage and the five champion variants.", "Distingue a los monstruos normales, jefes y MVP. Compara razas, tamaños, daño elemental y las cinco variantes de campeones."]
+
+
+["8107"]
+revision = 49006
+source = "Tumba da Honra"
+title = ["Tomb of Honor", "Tumba de Honor"]
+description = ["Enter the Tomb of Honor, summon an MVP and craft and enchant headgear.", "Entra en la Tumba de Honor, invoca a un MVP y aprende a fabricar y encantar sombreros."]
+
+["2619"]
+revision = 44537
+source = "Slot"
+description = ["Learn how card slots work and compare the costs and risks of adding one with Seiyablem or Leablem.", "Consulta cómo funcionan las ranuras para cartas y compara los costos y riesgos de abrir una con Seiyablem o Leablem."]
+
+
+["9684"]
+revision = 49011
+source = "Glastheim"
+title = ["Glast Heim", "Glast Heim"]
+description = ["Explore Glast Heim and compare the costs, success rates and risks of enchanting Temporal Boots and Circlets of Time.", "Explora Glast Heim y compara los costos, las probabilidades de éxito y los riesgos de encantar Botas temporales y Diademas Temporales."]
+
+
+["82"]
+revision = 52082
+source = "Mascotes"
+description = ["Tame and hatch pets, check hunger and intimacy, and compare food, evolution materials and bonuses.", "Aprende a domesticar e incubar mascotas. Consulta su hambre e intimidad, los alimentos, los materiales de evolución y las bonificaciones."]
+
+["9921"]
+revision = 49190
+source = "RO Stars"
+description = ["RO Stars is an annual PvP tournament. Check the LATAM server settings, class restrictions, match rules and tiebreakers.", "RO Stars es un torneo anual de PvP. Consulta la configuración del servidor LATAM, las restricciones de clase y las reglas de combate y desempate."]
+
+
+["8168"]
+revision = 51601
+source = "Combinação"
+title = ["Item Combination", "Combinación de objetos"]
+description = ["Look up item combinations, refinement chances and the materials needed to make Shadow equipment, modules and costume stones.", "Consulta combinaciones de objetos, probabilidades de refinamiento y materiales para crear equipo sombrío, módulos y piedras de disfraz."]
+
+
+["9090"]
+revision = 47502
+source = "Equipamentos de Honra"
+title = ["Honor Equipment", "Equipo de honor"]
+description = ["Compare Noblesse, Imperial and Grace equipment after level 99. Find each exchange officer, upgrade ticket and full set bonus.", "Compara el equipo Noble, Ilustre y Grácil después del nivel 99. Consulta dónde canjearlo, los boletos de refinamiento y los bonos de cada conjunto completo."]
+
+["9680"]
+revision = 52176
+source = "JoyCoins"
+description = ["Buy items with JoyCoins or free JoyPoints. Find Item Mall NPCs, slotting requirements, enchantments and VIP benefits.", "Compra objetos con JoyCoins o JoyPoints gratuitos. Consulta los NPC del centro comercial, los requisitos para añadir ranuras, los encantamientos y los beneficios VIP."]

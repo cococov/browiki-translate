@@ -1,6 +1,6 @@
 # Relevo de la revisión trilingüe de Ragnarok Online LATAM
 
-Los lotes 119 a 131 parten de `a71dd742`. La actualización del 10 de diciembre incorpora 4 artículos, 106 revisiones y 6 redirecciones. El lote 132 quedó en pausa antes de la actualización.
+Los lotes 119 a 131 parten de `a71dd742`. La actualización del 10 de diciembre incorpora 4 artículos, 106 revisiones y 6 redirecciones. El PR [#7](https://github.com/cococov/browiki-translate/pull/7) se desplegó desde `64b65b4d` con 3.578 firmas. Se retomó la revisión en la rama local `fix/revision-trilingue-132`. Los lotes posteriores al despliegue permanecen sin publicar.
 
 ## Estado comprobado
 
@@ -8,11 +8,13 @@ Los lotes 119 a 131 parten de `a71dd742`. La actualización del 10 de diciembre 
 |---|---:|
 | Revisiones portuguesas cotejadas | 1.916 |
 | Ediciones ES/EN cotejadas con el original | 3.832 |
-| Lectura completa y firma válida para el contenido guardado | 3.578 |
-| Lectura pendiente | 254 |
-| Artículos pendientes | 127, en ambos idiomas |
+| Lectura completa y firma válida para el contenido guardado | 3.832 |
+| Lectura pendiente | 0 |
+| Artículos pendientes | 0 |
 
 El commit de relevo original, `deb215d7`, tenía 2.816 firmas. El registro durable de cobertura está en `data/editorial-review.tsv` y los hashes de cada lectura en `data/editorial-signoffs.json`. La cola vigente está en `.cache/editorial-audit/relevo/pendientes.tsv`, con ID, títulos, revisión e idioma. `.cache/editorial-audit/relevo/inventario.py` genera una vista ordenada por número de palabras en portugués.
+
+La regeneración independiente reprodujo las 3.832 ediciones. La compilación final conservó 2.511 rutas y los enlaces históricos de 2.076 encabezados. Se comprobaron 166 mecánicas en el original, la edición guardada y el HTML compilado, además de 10.218 comandos de navegación y 17.830 cantidades o modificadores de objetos. Pasaron las 91 pruebas de Node, las 56 de Python y la comprobación de tipos.
 
 ## Navegación de Moscovia y Rachel
 
@@ -24,22 +26,24 @@ La regeneración conserva la base original del registro y toma de `data/source-b
 audit=.cache/editorial-audit
 py=.cache/review-env/bin/python
 node scripts/article-paths.mjs update "$audit/relevo/rutas-publicadas.json"
-node scripts/article-paths.mjs snapshot "$audit/routes132.json"
+node scripts/article-paths.mjs snapshot "$audit/routes142.json"
 pnpm build
-"$py" -B scripts/section-aliases.py update .next/server/app "$audit/routes132.json" "$audit/previous-sections.json"
+"$py" -B scripts/section-aliases.py update .next/server/app "$audit/routes142.json" "$audit/previous-sections.json"
 pnpm build
-"$py" -B scripts/section-aliases.py check .next/server/app "$audit/routes132.json" "$audit/previous-sections.json"
+"$py" -B scripts/section-aliases.py check .next/server/app "$audit/routes142.json" "$audit/previous-sections.json"
 node scripts/article-paths.mjs check "$audit/relevo/rutas-publicadas.json"
 "$py" -B scripts/check-rendered-mechanics.py .cache/browiki-source
 "$py" -B "$audit/relevo/check-navi.py"
 "$py" -B scripts/check-skill-sp.py .cache/browiki-source --client-manifest "$audit/relevo/manifest.json"
+"$py" -B scripts/audit_editions.py .cache/browiki-source --require-reviewed
+"$py" -B scripts/check-item-labels.py .cache/browiki-source
 pnpm test
 pnpm lint
 "$py" -B -m unittest discover -s tests -p 'test_*.py'
 "$py" -B -m unittest discover -s tests -p '*_test.py'
 ```
 
-## Siguiente lote
+## Historial de revisión
 
 - Las guías 124–130 quedaron firmadas. `ciudades87-final` reúne los textos cotejados y las pruebas cubren el equipo conservado al fallar un reinicio de Hugel y el equipo destruido al fallar un encantamiento del biolaboratorio. Se corrigió el destino de la Ilusión del laberinto en Prontera.
 - Se firmaron las fichas 6839, 9806, 10546, 10558, 8563 y 6834 y las misiones 7647, 10109, 11898, 11039, 10377 y 10380. Se corrigió el enlace al Glaciar de Escamas Congeladas, la munición requerida por Mezcla de Sonidos y los pasos de la prueba de Inquisidor. Las referencias de cliente se guardaron por artículo y revisión.
@@ -72,17 +76,21 @@ pnpm lint
 - El lote 126 cubre las filas 13 a 24. Se recuperaron los versos de la familia real, el destino de Claude y las dos variantes del Báculo del Sobreviviente. La tabla de monstruos del cliente confirmó los nombres de 2473, 3758, 3764, 3804 y 20260. Los destinos de 2209 y 9983 están preparados y su lectura queda para el lote 127.
 - Los lotes 127 a 129 incluyen los versos del Bardo, la prueba de Perseguidor de Sombras, los Susurros de las valquirias, los destinos de Verus y las criaturas de cada dificultad de la Mansión de la Desilusión. Las contraseñas se cotejaron con los textos locales, sin comprobarlas en servidor.
 - Los lotes 130 y 131 recuperan el coste de 1.000 fragmentos de Edda Arunafeltz, los tres juramentos de Touha, los materiales de OSC1127 y las variantes de las instancias de Thanatos y Charleston.
-- El siguiente lote comienza en la fila 85. La lista ordenada de esta captura es `.cache/editorial-audit/inv125`. No hay que publicar mientras queden lecturas pendientes.
+- El lote 132 cubre 12 artículos en ambos idiomas, entre ellos Lasagna, Lutie, Rockridge, las Familias Reales y el Banquete Real. Se corrigieron las ubicaciones del cliente y se conservaron los destinos de los enlaces anteriores.
+- Los lotes 133 a 138 incluyen también Atributos, La Señal, Mercenarios y Efectos negativos. Se comprobaron las respuestas del cliente, los pasos de baile, las ubicaciones por NPC y los nombres de los monstruos por ID.
+- Los lotes 139 y 140 cubren el Edén, mascotas, Mora, Guerra del Emperium, comandos y glosario. Se verificaron 158 mecánicas.
+- Los lotes 141 y 142 completaron las 30 ediciones restantes. Se corrigieron los enlaces de los jefes del Sindicato de las Ciudades, la clase de Amenaza Mortal, los ingredientes de Presión de Escudo y la distinción entre los dos logros del capitán Ferlock.
+- La lectura está completa. En 738 artículos, al menos una edición conserva referencias provisionales en `provisional_terms` del registro. Consulta `data/game-terms.json` y `data/editorial-uncertainties.json` para distinguir las fuentes del cliente, los alias y las decisiones editoriales.
 - Sigue usando los nombres de navegación para localizar al personaje y los del diario al citar el texto del juego. Si difieren el cliente, la revisión portuguesa o los idiomas, registra el conflicto en `data/editorial-uncertainties.json`. Las correcciones persistentes se aplican durante la regeneración.
 
-## Rutina para un modelo de menor coste
+## Rutina para futuras actualizaciones
 
 1. Trabaja con un lote corto, por ejemplo 3–5 artículos. Genera una vista con el original y ambas ediciones en paralelo. Cada tripleta repetida remite a su primera aparición. Lee también los títulos, los resúmenes y los atributos de imagen.
    ```sh
    .cache/review-env/bin/python -B .cache/editorial-audit/monster-pack.py 132 133
    ```
 2. Resuelve nombres por ID del juego, código de mapa, coordenada o diario. `data/game-terms.json` conserva nombres y procedencia por idioma. El manifiesto del cliente está en `.cache/editorial-audit/relevo/manifest.json`. Los originales están en `.cache/browiki-source`, los catálogos de objetos en `.cache/client-items` y los nombres de navegación en `.cache/navigation-terms.json`. Para `data/context-missions.toml`, el generador de trabajo `context-regenerate.py` lee `extra-siblings` y las decisiones previas. Añade allí las correcciones si vuelves a usar ese generador.
-3. Regenera en un directorio nuevo con `.cache/review-env/bin/python -B scripts/check-regeneration.py .cache/browiki-source --client-manifest .cache/editorial-audit/relevo/manifest.json --keep .cache/editorial-audit/clean55`. Un informe de diferencias antes de importar es esperable. Compara los cambios de ediciones ya firmadas con `signed-delta.py` en la caché. Las correcciones y firmas exactas de los lotes anteriores están en los archivos `*complete.json`.
+3. Regenera en un directorio nuevo con `.cache/review-env/bin/python -B scripts/check-regeneration.py .cache/browiki-source --client-manifest .cache/editorial-audit/relevo/manifest.json --keep .cache/editorial-audit/clean-next`. Un informe de diferencias antes de importar es esperable. Compara los cambios de ediciones ya firmadas con `signed-delta.py` en la caché. Las correcciones y firmas exactas de los lotes anteriores están en los archivos `*complete.json`.
 4. Importa mediante `pnpm content:import`. `import-approved.py` comprueba los cambios de ediciones que ya tenían firma. `collect-signatures.py --write` solo recoge firmas que coincidan con las ediciones importadas. Para aprobar una lectura nueva usa `scripts/sign_editions.py --record ID:en ID:es` tras comprobar el contenido completo. Actualiza el registro con `.cache/review-env/bin/python -B scripts/audit_editions.py .cache/browiki-source --write`.
 5. Antes de publicar otro corte, contrasta la página compilada, ejecuta las pruebas y repite la regeneración desde la base histórica en un árbol limpio. `.cache/review-env/bin/python -B scripts/audit_editions.py .cache/browiki-source --require-reviewed` controla el cierre editorial. Su resultado debe seguir siendo negativo mientras falte una sola edición.
 

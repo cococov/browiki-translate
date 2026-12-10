@@ -13,6 +13,7 @@ import ctranslate2
 import sentencepiece
 from lxml import etree, html
 
+from reviewed_database import REVIEWED_DATABASE_LINKS, database_label, item_icon
 from translation_case import capitalize_title, restore_capitalization
 
 PROJECT = Path(__file__).resolve().parents[1]
@@ -309,6 +310,135 @@ def update_skill_prerequisite(document, page, revision):
 # Coordinates from client Navi_Npc, keyed by the bROWiki page, revision and source marker.
 # 17898 is the ruler of Moscovia. 21585 is Rachel's Madogear Manager.
 REVIEWED_COORDINATES = {
+    (9680, 52176): {
+        ("itemmall", "35", "75", "Mister Pesoitemmall3575"): ("itemmall", "16", "78"),
+        ("itemmall", "35", "75", "Abraitemmall3575"): ("itemmall", "40", "85"),
+        ("itemmall", "19", "74"): ("itemmall", "19", "71"),
+        ("rachel", "124", "144"): ("rachel", "128", "144"),
+    },
+    (9137, 50011): {
+        ("einbroch", "240", "178"): ("einbroch", "244", "180"),
+        ("lighthalzen", "220", "110"): ("lighthalzen", "220", "113"),
+    },
+    (2131, 50139): {
+        ("prontera", "165", "232"): ("prontera", "172", "230"),
+        ("payon_in01", "55", "12"): ("payon_in01", "56", "12"),
+        ("xmas", "115", "295"): ("xmas", "117", "295"),
+        ("alberta_in", "29", "139"): ("alberta_in", "29", "140"),
+    },
+    (82, 52082): {
+        ("izlude_in", "55", "104"): ("izlude_in", "55", "105"),
+    },
+    (8933, 44611): {
+        ("sp_cor", "255", "284"): ("sp_cor", "255", "285"),
+        ("sp_cor", "137", "210"): ("sp_cor", "136", "210"),
+        ("sp_cor", "122", "140"): ("sp_cor", "122", "141"),
+        ("sp_os", "252", "358"): ("sp_os", "252", "359"),
+        ("rgsr_in", "18", "49"): ("rgsr_in", "12", "46"),
+        ("rgsr_in", "158", "83"): ("rgsr_in", "161", "85"),
+    },
+    (9684, 49011): {
+        ("glast_01", "143", "288", "Completar a"): ("glast_01", "141", "291"),
+    },
+    (88, 50739): {
+        ("comodo", "170", "346"): ("comodo", "170", "347"),
+    },
+    (69, 48364): {
+        ("izlude", "47", "169"): ("izlude", "47", "170"),
+    },
+    (11589, 49930): {
+        ("dali", "79", "60"): ("dali02", "84", "69"),
+        ("geffen_in", "82", "62"): ("geffen_in", "82", "61"),
+    },
+    (2334, 40857): {
+        ("alde_alche", "49", "104"): ("alde_alche", "145", "19"),
+        ("alde_alche", "48", "77"): ("alde_alche", "79", "19"),
+        ("alde_alche", "89", "64"): ("alde_alche", "13", "15"),
+    },
+    (11851, 52104): {
+        ("aldebaran", "104", "105"): ("aldebaran", "102", "103"),
+    },
+    (9135, 49010): {
+        ("hugel", "67", "66"): ("hugel", "66", "67"),
+    },
+    (9835, 50010): {
+        ("prontera", "134", "304", "A Noviça Roam quer que você encontre 3 crianças nas seguintes localidades:"): ("prontera", "162", "324"),
+        ("prontera", "134", "304", "Coloque um pôster nas Paredes de"): ("prontera", "133", "303"),
+        ("prontera", "177", "294", "A Noviça Roam quer que você encontre 3 crianças nas seguintes localidades:"): ("prontera", "78", "104"),
+        ("prontera", "177", "294", "Coloque um pôster nas Paredes de"): ("prontera", "179", "293"),
+        ("prontera", "168", "305", "A Noviça Roam quer que você encontre 3 crianças nas seguintes localidades:"): ("prontera", "170", "183"),
+        ("prontera", "168", "305", "Coloque um pôster nas Paredes de"): ("prontera", "168", "304"),
+        ("rachel", "174", "199"): ("rachel", "176", "199"),
+        ("rachel", "97", "45"): ("rachel", "97", "46"),
+        ("rachel", "187", "120"): ("rachel", "187", "119"),
+        ("lighthalzen", "205", "310"): ("lighthalzen", "248", "311"),
+        ("einbroch", "168", "307"): ("einbroch", "168", "308"),
+        ("aldebaran", "117", "168"): ("aldebaran", "117", "167"),
+        ("glast_01", "212", "125"): ("glast_01", "212", "126"),
+        ("morocc", "52", "294"): ("morocc", "50", "296"),
+        ("morocc", "128", "80"): ("morocc", "128", "81"),
+        ("in_orcs01", "20", "170"): ("in_orcs01", "20", "172"),
+        ("alb2trea", "101", "69"): ("alb2trea", "102", "70"),
+        ("iz_ac01", "116", "57"): ("iz_ac01", "117", "57"),
+        ("izlude", "128", "147"): ("izlude", "128", "148"),
+        ("prt_fild08", "160", "150"): ("prt_fild08", "260", "150"),
+    },
+    (2304, 41081): {
+        ("gef_gld", "197", "242"): ("gef_fild13", "197", "242"),
+        ("prt_gld", "125", "148"): ("prt_gld", "125", "149"),
+    },
+    (9153, 49866): {
+        ("lasa_sea", "135", "170"): ("lasa_sea", "135", "70"),
+    },
+    (7075, 47345): {
+        ("ma_fild01", "199", "190"): ("ma_fild01", "200", "190"),
+    },
+    (6504, 42637): {
+        ("verus04", "69", "108"): ("verus04", "69", "106"),
+        ("verus04", "75", "114"): ("verus04", "75", "112"),
+        ("verus04", "63", "112"): ("verus04", "63", "110"),
+        ("verus04", "164", "219"): ("verus04", "161", "222"),
+    },
+    (6360, 40637): {
+        ("payon", "139", "89"): ("payon", "139", "68"),
+    },
+    (2333, 49105): {
+        ("ein_in01", "18", "24"): ("ein_in01", "18", "28"),
+    },
+    (2175, 44235): {
+        ("tha_t01", "136", "83"): ("tha_t01", "135", "83"),
+    },
+    (11838, 51768): {
+        ("ba_in01", "252", "352"): ("ba_in01", "252", "353"),
+    },
+    (2321, 47932): {
+        ("geffen", "173", "72"): ("geffen", "178", "72"),
+        ("alberta", "232", "106"): ("alberta", "232", "103"),
+    },
+    (9134, 42617): {
+        ("har_in01", "34", "81", "Capa dos Elementos"): ("har_in01", "24", "69"),
+    },
+    (150, 51158): {
+        ("xmas", "183", "266"): ("xmas", "183", "267"),
+        ("xmas", "114", "296"): ("xmas", "117", "295"),
+    },
+    (2345, 41012): {
+        ("tur_dun01", "157", "36"): ("tur_dun01", "156", "36"),
+    },
+    (9014, 50028): {
+        ("prt_fild01", "136", "370"): ("prt_maze01", "97", "26"),  # Navi_Npc 21874
+    },
+    (7231, 41067): {
+        ("prt_cas_q", "13", "185"): ("prt_cas_q", "14", "184"),  # Navi_Npc 23631
+        ("prt_pri00", "55", "119"): ("prt_pri00", "57", "119"),  # Navi_Npc 23634
+        ("prt_cas_q", "94", "9"): ("prt_cas_q", "95", "9"),  # Navi_Npc 23639
+    },
+    (7470, 42627): {
+        ("izlude", "198", "183"): ("izlude", "195", "213"),  # Navi_Npc 24636
+        ("lasagna", "203", "188"): ("lasagna", "206", "188"),  # Navi_Npc 19077
+        ("lasagna", "130", "244"): ("lasagna", "131", "245"),  # Navi_Npc 24775
+        ("lasagna", "141", "244"): ("lasagna", "140", "245"),  # Navi_Npc 24774
+    },
     (10957, 52140): {
         ("oz_dun01", "26", "184"): ("oz_dun01", "27", "184"),
         ("oz_dun02", "150", "275"): ("oz_dun02", "152", "276"),
@@ -573,6 +703,69 @@ REVIEWED_COORDINATES = {
     (8934, 52353): {
         ("pub_cat", "85", "105"): ("pub_cat", "86", "105"),  # Navi_Npc 24489
     },
+    (2249, 47347): {
+        ("dic_in01", "43", "277"): ("dic_in01", "43", "273"),  # Navi_Npc 14076
+        ("dic_in01", "37", "270"): ("dic_in01", "40", "270"),  # Navi_Npc 14078
+        ("dic_in01", "54", "271"): ("dic_in01", "51", "270"),  # Navi_Npc 14072
+        ("dic_in01", "49", "277"): ("dic_in01", "48", "273"),  # Navi_Npc 14074
+        ("dic_in01", "49", "259"): ("dic_in01", "48", "263"),  # Navi_Npc 14068
+        ("dic_in01", "54", "266"): ("dic_in01", "51", "266"),  # Navi_Npc 14070
+    },
+    (2356, 36878): {
+        ("yuno_in03", "175", "24"): ("yuno_in03", "176", "24"),  # Navi_Npc 21140
+        ("pay_arche", "122", "101"): ("pay_arche", "122", "100"),  # Navi_Npc 20309
+        ("moc_ruins", "92", "150"): ("moc_ruins", "91", "150"),  # Navi_Npc 20310
+        ("gef_tower", "116", "37"): ("gef_tower", "115", "36"),  # Navi_Npc 21039
+        ("prt_in", "81", "98"): ("prt_in", "82", "98"),  # Navi_Npc 21040
+        ("dic_fild01", "147", "280"): ("dic_fild01", "146", "281"),  # Navi_Npc 14108
+    },
+    (9235, 51864): {
+        ("pub_cat", "85", "105"): ("pub_cat", "86", "105"),  # Navi_Npc 24489
+    },
+    (9233, 49692): {
+        ("gef_tower", "56", "170"): ("gef_tower", "57", "170"),  # Navi_Npc 24880
+    },
+    (10054, 48705): {
+        ("ba_maison", "70", "145", "Retorne à Gerente Alpha"): ("ba_maison", "74", "150"),
+        ("ba_maison", "70", "145", "Cadastre-se como hóspede visitante com a Gerente Alpha"): ("ba_maison", "74", "150"),
+        ("ba_maison", "333", "143"): ("ba_maison", "334", "143"),  # Navi_Npc 24440
+        ("ba_maison", "246", "206"): ("ba_maison", "245", "206"),  # Navi_Npc 24443
+        ("ba_maison", "104", "92"): ("ba_maison", "103", "92"),  # Navi_Npc 24255
+        ("ba_maison", "33", "220"): ("ba_maison", "36", "221"),  # Navi_Npc 24477
+    },
+    (8380, 49084): {
+        ("ein_fild04", "281", "333"): ("ein_fild04", "281", "337"),
+        ("ein_in01", "274", "243"): ("ein_in01", "269", "285"),
+        ("rebel_in", "209", "84"): ("rebel_in", "210", "89"),
+        ("lighthalzen", "266", "200"): ("lighthalzen", "267", "200"),  # Navi_Npc 16436
+        ("einbroch", "267", "266"): ("einbroch", "270", "267"),  # Navi_Npc 23814
+        ("rebel_in", "69", "78"): ("rebel_in", "70", "78"),  # Navi_Npc 23743
+    },
+    (7640, 39852): {
+        ("izlude", "198", "183"): ("izlude", "195", "213"),
+        ("lasa_fild01", "53", "321"): ("lasa_fild01", "53", "322"),  # Navi_Npc 24730
+        ("lasa_fild01", "55", "325"): ("lasa_fild01", "54", "325"),  # Navi_Npc 24732
+        ("lasa_fild01", "104", "344"): ("lasa_fild01", "103", "344"),  # Navi_Npc 24720
+        ("lasa_fild01", "132", "373"): ("lasa_fild01", "132", "374"),  # Navi_Npc 24722
+        ("lasagna", "168", "126"): ("lasagna", "168", "125"),  # Navi_Npc 24724
+        ("lasagna", "208", "189"): ("lasagna", "208", "188"),  # Navi_Npc 24729
+        ("lasagna", "173", "161"): ("lasagna", "174", "160"),  # Navi_Npc 24694
+        ("lasagna", "232", "198"): ("lasagna", "233", "197"),  # Navi_Npc 24702
+        ("lasa_fild02", "341", "250"): ("lasa_fild02", "340", "251"),  # Navi_Npc 24715
+        ("lasagna", "205", "326"): ("lasagna", "205", "325"),  # Navi_Npc 24564
+        ("lasa_dun_q", "162", "157"): ("lasa_dun_q", "162", "158"),  # Navi_Npc 24609
+    },
+    (10939, 50140): {
+        ("itemmall", "15", "50"): ("itemmall", "14", "50"),  # Navi_Npc 27398
+        ("rgsr_in", "114", "180"): ("rgsr_in", "115", "180"),  # Navi_Npc 27413
+    },
+    (9133, 40473): {
+        ("moc_para01", "106", "39"): ("moc_para01", "106", "38"),  # Navi_Npc 19419
+    },
+    (2619, 44537): {
+        ("prt_in", "22", "61"): ("prontera", "244", "169"),  # Navi_Npc 21384
+        ("moc_ruins", "154", "86"): ("morocc", "270", "159"),  # Navi_Npc 21385
+    },
     (2202, 43891): {("mosk_in", "131", "192"): ("mosk_in", "131", "92")},
     (132, 47468): {("rachel", "106", "13"): ("rachel", "106", "134")},
     # 14208 is the Sapha who opens the Nightmare route.
@@ -616,21 +809,57 @@ REVIEWED_COORDINATES = {
 }
 
 
+def reviewed_database_link(key, link, href):
+    prefix = "http://www.divine-pride.net/database/"
+    if not href or not href.startswith(prefix):
+        return None
+    original = href[len(prefix):].removesuffix("/")
+    label = normalize(link.text_content())
+    if key == (110, 51783) and label == "+2" and original == "item/4713":
+        previous = link.xpath("preceding::a[1]")
+        if previous:
+            label = database_label(key, label, original, normalize(previous[0].text_content()))
+    corrected = REVIEWED_DATABASE_LINKS.get(key, {}).get((label, original))
+    return f"{prefix}{corrected}/" if corrected else None
+
+
 def reviewed_coordinate(page, revision, marker, point):
     corrections = REVIEWED_COORDINATES.get((page, revision), {})
     if not corrections:
         return point
+    if (page, revision, point) == (9133, 40473, ("paramk", "87", "101")):
+        # The source repeats the cooking shop location for Madoca (Navi_Npc 19434).
+        heading = marker.xpath("preceding::h2[1]")
+        if heading and normalize(heading[0].text_content()).removesuffix("[editar]") == "Catalisadores":
+            return ("paramk", "95", "102")
     row = next(marker.iterancestors("tr"), None)
     if row is not None and len(row):
         label = normalize(row[0].text_content())
         if location := corrections.get((*point, label)):
             return location
-    step = next(marker.iterancestors("li"), None)
-    if step is not None:
+    for step in marker.iterancestors("li"):
         lead = normalize(step.text or "")
         if location := corrections.get((*point, lead)):
             return location
     return corrections.get(point, point)
+
+
+def align_fatal_menace(document, page, revision):
+    """Fatal Menace (SC_FATALMENACE) belongs to Shadow Chaser, not Guillotine Cross."""
+    if (page, revision) != (11875, 52188):
+        return False
+    link, = document.xpath('.//a[contains(@href, "/item/311218/")]')
+    row = next(link.iterancestors("tr"))
+    if len(row) == 4 and row[0].get("rowspan") == "4":
+        return False
+    previous = row.xpath("preceding-sibling::tr[4]")[0][0]
+    following = row.getnext()[0]
+    if (previous.get("rowspan"), following.get("rowspan"), len(row)) != ("5", "3", 3):
+        raise ValueError("Unexpected class groups around Fatal Menace")
+    previous.set("rowspan", "4")
+    following.set("rowspan", "4")
+    row.insert(0, following)
+    return True
 
 
 def prepare(source, *, mark_infoboxes=False, preserve_presentation=False):
@@ -649,6 +878,37 @@ def prepare(source, *, mark_infoboxes=False, preserve_presentation=False):
                     part.text = value
     localize_links(document, mark_infoboxes, preserve_presentation)
     update_skill_prerequisite(document, source.get("id"), source.get("sourceRevision"))
+    if (source.get("id"), source.get("sourceRevision")) == (96, 49848):
+        for row in document.xpath('.//tr[.//a[.="Mardol"]]'):
+            for link in row.xpath('.//a[@href="http://www.divine-pride.net/database/map/teg_dun02/"]'):
+                link.set("href", "http://www.divine-pride.net/database/map/arug_dun01/")
+                link.text = "arug_dun01"
+    database_key = (source.get("id"), source.get("sourceRevision"))
+    if database_key in REVIEWED_DATABASE_LINKS:
+        for link in document.iter("a"):
+            if href := reviewed_database_link(database_key, link, link.get("href")):
+                before = item_icon(link.get("href").split("/database/")[-1].rstrip("/"))
+                icon = link.getparent().getprevious()
+                if before and icon is not None and icon.tag == "img" and icon.get("src") == before:
+                    icon.set("src", item_icon(href.split("/database/")[-1].rstrip("/")))
+                link.set("href", href)
+    if (source.get("id"), source.get("sourceRevision")) == (2125, 27759):
+        # Two copied links contradict the seal named in the announcement column.
+        for row in document.iter("tr"):
+            message = normalize(row.text_content())
+            for lead, old, new, title in (
+                ("O selo de [Megingjard] foi liberado.", 2002, 2003, "Selo de Megingjard"),
+                ("A quest do terceiro selo, [Brisingamen], foi liberada.", 2129, 2128, "Selo de Brisingamen"),
+            ):
+                if message.startswith(lead):
+                    for link in row.xpath(f'.//a[@href="/wiki/{old}"]'):
+                        link.set("href", f"/wiki/{new}")
+                        link.text = title
+    if (source.get("id"), source.get("sourceRevision")) == (11838, 51768):
+        # The recipe repeats the label of item 2745 on the link to 2787.
+        for link in document.iter("a"):
+            if link.get("href", "").endswith("/item/2787/") and link.text == "Broche de Pinguicula":
+                link.text = "Broche da Gota d'Água"
     if source.get("id") in REVIEWED_DESTINATION_PAGES:
         for link in document.iter("a"):
             href = link.get("href")
@@ -665,6 +925,13 @@ def prepare(source, *, mark_infoboxes=False, preserve_presentation=False):
         for image in document.iter("img"):
             if url := clan_ingredient_icon(image):
                 image.set("src", url)
+    if (source.get("id"), source.get("sourceRevision")) == (7224, 45518):
+        # achievement_list.lub 128039 and 128038 share a label in this revision.
+        for row in document.xpath('.//tr[.//a[contains(@href, "/monster/3188/")]]'):
+            for cell in row:
+                if normalize(cell.text or "") == "Mostre ao Capitão quem manda":
+                    cell.text = preserve_space(cell.text, "Mostre ao Capitão Fraco Quem Manda")
+    align_fatal_menace(document, source.get("id"), source.get("sourceRevision"))
     return document
 
 

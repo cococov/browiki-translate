@@ -27,6 +27,24 @@
     ],
     "user-content-Assistentes": [
       "assistant-2"
+    ],
+    "user-content-Amazona": [
+      "by-amazon"
+    ],
+    "user-content-Soldado": [
+      "soldier"
+    ],
+    "user-content-Lanceiro": [
+      "the-lancet"
+    ],
+    "user-content-Tabela_de_Pre.C3.A7os": [
+      "table-of-prices"
+    ],
+    "user-content-Fidelidade": [
+      "fidelity"
+    ],
+    "user-content-Comandos": [
+      "commanded"
     ]
   },
   "69:es": {
@@ -35,6 +53,27 @@
     ],
     "user-content-Assistentes": [
       "asistentes-2"
+    ],
+    "user-content-Amazona": [
+      "amazonas"
+    ],
+    "user-content-Soldado": [
+      "soldado"
+    ],
+    "user-content-Lanceiro": [
+      "lanzador"
+    ],
+    "user-content-Tabela_de_Pre.C3.A7os": [
+      "tabla-de-precios"
+    ],
+    "user-content-Fidelidade": [
+      "fidelidad"
+    ],
+    "user-content-Comandos": [
+      "comando"
+    ],
+    "user-content-AI": [
+      "ai"
     ]
   },
   "70:es": {
@@ -43,6 +82,9 @@
     ],
     "user-content-Homunculus": [
       "homunculos-2"
+    ],
+    "user-content-Comandos": [
+      "comando"
     ]
   },
   "81:en": {
@@ -53,21 +95,81 @@
   "88:en": {
     "user-content-Miss.C3.B5es_por_n.C3.ADvel": [
       "mission-by-level"
+    ],
+    "user-content-N.C3.ADvel_1_a_39": [
+      "level-1-to-39"
+    ],
+    "user-content-N.C3.ADvel_40_a_69": [
+      "level-40-to-69"
+    ],
+    "user-content-N.C3.ADvel_70_a_99": [
+      "level-70-to-99"
+    ],
+    "user-content-N.C3.ADvel_100_a_110": [
+      "level-100-to-110"
+    ],
+    "user-content-N.C3.ADvel_120_a_140": [
+      "level-120-to-140"
+    ],
+    "user-content-N.C3.ADvel_130_a_190": [
+      "level-130-to-190"
+    ],
+    "user-content-Outras_miss.C3.B5es": [
+      "other-missions"
+    ],
+    "user-content-Entrega": [
+      "delivery"
+    ],
+    "user-content-Ca.C3.A7ada": [
+      "the-hunt"
     ]
   },
   "88:es": {
     "user-content-Miss.C3.B5es_por_n.C3.ADvel": [
       "mision-por-nivel"
+    ],
+    "user-content-N.C3.ADvel_1_a_39": [
+      "nivel-1-a-39"
+    ],
+    "user-content-N.C3.ADvel_40_a_69": [
+      "nivel-40-a-69"
+    ],
+    "user-content-N.C3.ADvel_70_a_99": [
+      "nivel-70-a-99"
+    ],
+    "user-content-N.C3.ADvel_100_a_110": [
+      "nivel-100-a-110"
+    ],
+    "user-content-N.C3.ADvel_120_a_140": [
+      "nivel-120-a-140"
+    ],
+    "user-content-N.C3.ADvel_130_a_190": [
+      "nivel-130-a-190"
+    ],
+    "user-content-Entrega": [
+      "entrega"
+    ],
+    "user-content-Ca.C3.A7ada": [
+      "caza"
     ]
   },
   "91:en": {
     "wiki-start": [
       "arena-of-battle"
+    ],
+    "user-content-Modalidades": [
+      "modalities"
+    ],
+    "user-content-Individual": [
+      "individual"
     ]
   },
   "91:es": {
     "wiki-start": [
       "arena-de-batalla"
+    ],
+    "user-content-Individual": [
+      "individuales"
     ]
   },
   "92:en": {
@@ -97,11 +199,23 @@
   "94:en": {
     "wiki-start": [
       "negotiations"
+    ],
+    "user-content-Troca": [
+      "exchange"
+    ],
+    "user-content-Busca_de_Lojas": [
+      "search-for-shops"
     ]
   },
   "94:es": {
     "wiki-start": [
       "negociacion"
+    ],
+    "user-content-Troca": [
+      "intercambios"
+    ],
+    "user-content-Busca_de_Lojas": [
+      "busca-de-tiendas"
     ]
   },
   "95:en": {
@@ -126,6 +240,9 @@
     ],
     "user-content-Carniceiro": [
       "carnival"
+    ],
+    "user-content-Arenas": [
+      "the-arena"
     ]
   },
   "99:es": {
@@ -142,21 +259,45 @@
     ],
     "user-content-B.C3.B4nus_por_refino": [
       "bonus-for-refined"
+    ],
+    "user-content-Min.C3.A9rios": [
+      "mines-of"
+    ],
+    "user-content-Chances_de_sucesso": [
+      "chances-of-success"
+    ],
+    "user-content-Evento_de_Refino": [
+      "the-refine-event"
     ]
   },
   "103:es": {
     "user-content-B.C3.B4nus_por_refino": [
       "bonos-por-refino"
+    ],
+    "user-content-Chances_de_sucesso": [
+      "chances-de-exito"
+    ],
+    "user-content-Evento_de_Refino": [
+      "evento-de-refino"
     ]
   },
   "111:en": {
     "wiki-start": [
       "equipment-of-eden"
+    ],
+    "user-content-Sombrios": [
+      "the-shadow"
     ]
   },
   "111:es": {
     "wiki-start": [
       "equipos-de-eden"
+    ],
+    "user-content-Equipamentos": [
+      "equipos"
+    ],
+    "user-content-Sombrios": [
+      "oscuros"
     ]
   },
   "130:en": {
@@ -240,11 +381,17 @@
     ],
     "user-content-Encantamento": [
       "the-enchantment"
+    ],
+    "user-content-Itens_Natalinos": [
+      "items-of-natalinos"
     ]
   },
   "150:es": {
     "wiki-start": [
       "lucia"
+    ],
+    "user-content-Itens_Natalinos": [
+      "items-natalinos"
     ]
   },
   "247:en": {
@@ -1406,6 +1553,21 @@
   "2124:en": {
     "wiki-start": [
       "synthesis-of-crystals"
+    ],
+    "user-content-Guardar": [
+      "to-keep"
+    ],
+    "user-content-Coletar": [
+      "collections"
+    ],
+    "user-content-Trocar": [
+      "exchanged"
+    ],
+    "user-content-Patrocinar": [
+      "sponsored"
+    ],
+    "user-content-Lista": [
+      "list-of"
     ]
   },
   "2125:en": {
@@ -1676,11 +1838,23 @@
   "2176:en": {
     "wiki-start": [
       "lake-of-abyss"
+    ],
+    "user-content-Equipamentos_Drac.C3.B4nicos": [
+      "drakonic-equipment"
+    ],
+    "user-content-Armaduras": [
+      "arms"
+    ],
+    "user-content-Combinadores": [
+      "combined"
     ]
   },
   "2176:es": {
     "wiki-start": [
       "el-lago-del-abismo"
+    ],
+    "user-content-Equipamentos_Drac.C3.B4nicos": [
+      "equipos-draconicos"
     ]
   },
   "2179:en": {
@@ -2027,11 +2201,41 @@
   "2254:en": {
     "wiki-start": [
       "adventures-in-the-village"
+    ],
+    "user-content-Chow_Chow": [
+      "the-chow-chow"
+    ],
+    "user-content-Labrador": [
+      "the-labour"
+    ],
+    "user-content-Elephantine": [
+      "the-elephant"
+    ],
+    "user-content-Guia_das_Almas": [
+      "the-guides-of-souls"
+    ],
+    "user-content-Cavaleiro_Vizinho": [
+      "the-neighbor-s-knight"
     ]
   },
   "2254:es": {
     "wiki-start": [
       "aventuras-en-la-vila"
+    ],
+    "user-content-Chow_Chow": [
+      "chow-chow"
+    ],
+    "user-content-Labrador": [
+      "labrador"
+    ],
+    "user-content-Elephantine": [
+      "elefante"
+    ],
+    "user-content-Guia_das_Almas": [
+      "guia-de-las-almas"
+    ],
+    "user-content-Cavaleiro_Vizinho": [
+      "caballero-vecino"
     ]
   },
   "2255:en": {
@@ -2268,21 +2472,39 @@
   "2321:en": {
     "wiki-start": [
       "new-skills-marketers-and-evolution"
+    ],
+    "user-content-Mercadores": [
+      "the-merchant"
+    ],
+    "user-content-Ferreiros": [
+      "ferryers"
     ]
   },
   "2321:es": {
     "wiki-start": [
       "nuevas-habilidades-mercadores-y-evoluciones"
+    ],
+    "user-content-Mercadores": [
+      "mercadores"
+    ],
+    "user-content-Ferreiros": [
+      "ferreros"
     ]
   },
   "2322:en": {
     "wiki-start": [
       "new-skills-gats-and-evolution"
+    ],
+    "user-content-Gatunos": [
+      "the-cat"
     ]
   },
   "2322:es": {
     "wiki-start": [
       "nuevas-habilidades-gatos-y-evoluciones"
+    ],
+    "user-content-Gatunos": [
+      "gatos"
     ]
   },
   "2323:en": {
@@ -2341,11 +2563,29 @@
   "2356:en": {
     "wiki-start": [
       "new-skills-wizards-and-evolution"
+    ],
+    "user-content-Criar_Conversor_Elemental_e_Mudan.C3.A7a_Elemental": [
+      "create-elementary-converter-and-elementary-change"
+    ],
+    "user-content-Grim.C3.B3rios_de_Magia": [
+      "the-magical-grim"
+    ],
+    "user-content-Grim.C3.B3rios_Avan.C3.A7ados": [
+      "advanced-grim"
     ]
   },
   "2356:es": {
     "wiki-start": [
       "nuevas-habilidades-magos-y-evoluciones"
+    ],
+    "user-content-Criar_Conversor_Elemental_e_Mudan.C3.A7a_Elemental": [
+      "crear-conversor-elemental-y-cambio-elemental"
+    ],
+    "user-content-Grim.C3.B3rios_de_Magia": [
+      "grimorios-de-magia"
+    ],
+    "user-content-Grim.C3.B3rios_Avan.C3.A7ados": [
+      "grimadores-avanzados"
     ]
   },
   "2357:en": {
@@ -2498,21 +2738,60 @@
   "7224:en": {
     "wiki-start": [
       "conqueror"
+    ],
+    "user-content-Lista_de_Conquistas": [
+      "list-of-conquerors"
+    ],
+    "user-content-Etc": [
+      "and-c"
+    ],
+    "user-content-Ilhas_Na.C3.A7.C3.B5es": [
+      "the-islands-of-nations"
+    ],
+    "user-content-Batalhas": [
+      "the-battle"
+    ],
+    "user-content-Quest": [
+      "quest"
+    ],
+    "user-content-N.C3.ADvel_de_Conquista": [
+      "level-of-conquest"
     ]
   },
   "7224:es": {
     "wiki-start": [
       "conquista"
+    ],
+    "user-content-Lista_de_Conquistas": [
+      "lista-de-conqueridos"
+    ],
+    "user-content-Etc": [
+      "etc"
+    ],
+    "user-content-Ilhas_Na.C3.A7.C3.B5es": [
+      "islas-naciones"
+    ],
+    "user-content-Quest": [
+      "mision"
+    ],
+    "user-content-N.C3.ADvel_de_Conquista": [
+      "nivel-de-conquista"
     ]
   },
   "7226:en": {
     "wiki-start": [
       "the-dark-sussur"
+    ],
+    "user-content-Armas_Sobrenaturais": [
+      "the-supernatural-weapons"
     ]
   },
   "7226:es": {
     "wiki-start": [
       "sufrio-oscuro"
+    ],
+    "user-content-Armas_Sobrenaturais": [
+      "armas-sobrenaturales"
     ]
   },
   "7553:en": {
@@ -2523,21 +2802,39 @@
   "7631:en": {
     "user-content-Constru.C3.A7.C3.A3o_do_Personagem": [
       "construction-of-the-character"
+    ],
+    "user-content-Encantos_e_Sombrios": [
+      "famous-and-shadow"
     ]
   },
   "7631:es": {
     "user-content-Constru.C3.A7.C3.A3o_do_Personagem": [
       "construccion-del-personaje"
+    ],
+    "user-content-Encantos_e_Sombrios": [
+      "encantos-y-sombras"
     ]
   },
   "7640:en": {
     "wiki-start": [
       "goodbye"
+    ],
+    "user-content-Juntando-se_aos_Farfelle": [
+      "meeting-with-the-farfelle"
+    ],
+    "user-content-Embarcando_no_Conchiolina": [
+      "the-ship-in-conchiolina"
     ]
   },
   "7640:es": {
     "wiki-start": [
       "buen-dia"
+    ],
+    "user-content-Juntando-se_aos_Farfelle": [
+      "encuentro-con-los-farfelle"
+    ],
+    "user-content-Embarcando_no_Conchiolina": [
+      "enbarca-en-conchiolina"
     ]
   },
   "7645:en": {
@@ -2704,16 +3001,76 @@
   "8694:en": {
     "wiki-start": [
       "diamonds-of-kachua"
+    ],
+    "user-content-Lista": [
+      "list-of"
     ]
   },
   "8694:es": {
     "wiki-start": [
       "diamantes-de-la-kachua"
+    ],
+    "user-content-Lista": [
+      "lista"
     ]
   },
   "8926:en": {
     "user-content-Rag.exe_-_Ponto_de_entrada_n.C3.A3o_encontrado": [
       "rag-exe-untold-entry-point"
+    ],
+    "wiki-start": [
+      "support-centre"
+    ],
+    "user-content-Dom.C3.ADnio_de_E-mail": [
+      "domain-of-e-mail"
+    ],
+    "user-content-Game_Guard": [
+      "the-guard-game"
+    ],
+    "user-content-TokenAgency": [
+      "the-tokenagency"
+    ],
+    "user-content-FAIL_TO_RECOGNIZING_OTP.28500.29_.5B9191.5D": [
+      "fail-to-recognising-otp-500-9191"
+    ],
+    "user-content-Jogo": [
+      "the-game"
+    ],
+    "user-content-Erro_do_Sistema": [
+      "error-of-the-system"
+    ],
+    "user-content-NO_MSG_22": [
+      "the-msg-22"
+    ],
+    "user-content-Cannot_find_File:_sprite": [
+      "can-t-find-file-the-rings"
+    ],
+    "user-content-Cannot_init_d3d_OR_grf_file_has_problem": [
+      "can-not-init-d3d-or-grf-file-has-problem"
+    ],
+    "user-content-attempt_to_call_an_nil_value": [
+      "the-call-of-a-nil-value"
+    ],
+    "user-content-table_index_is_nil": [
+      "the-index-is-nil"
+    ],
+    "user-content-Tela_branca": [
+      "the-white"
+    ],
+    "user-content-O_servidor_ainda_reconhece_seu_.C3.BAltimo_log-in": [
+      "the-server-still-recognizes-your-last-log-in"
+    ],
+    "user-content-N.C3.A3o_foi_poss.C3.ADvel_conectar-se_ao_servidor": [
+      "it-was-not-possible-to-connect-to-the-server"
+    ],
+    "user-content-Falha_na_transfer.C3.AAncia_do_arquivo": [
+      "failure-to-transfer-the-file"
+    ],
+    "user-content-Falha_ao_tentar_conex.C3.A3o_com_o_servidor_de_Patch": [
+      "failure-to-try-to-connect-with-the-patch-server"
+    ],
+    "user-content-Falha_ao_escrever_o_arquivo": [
+      "failure-to-write-the-file"
     ]
   },
   "8935:en": {
@@ -2748,6 +3105,24 @@
     ],
     "user-content-Culin.C3.A1ria": [
       "the-culinary"
+    ],
+    "user-content-Forja": [
+      "forge"
+    ],
+    "user-content-Joias": [
+      "jewelry"
+    ],
+    "user-content-Alquimia": [
+      "alchemistry"
+    ],
+    "user-content-Catalisadores": [
+      "catalytic"
+    ],
+    "user-content-Calabou.C3.A7os": [
+      "the-calabouces"
+    ],
+    "user-content-Chap.C3.A9us": [
+      "the-hat"
     ]
   },
   "9133:es": {
@@ -2756,21 +3131,54 @@
     ],
     "user-content-Culin.C3.A1ria": [
       "culinaria"
+    ],
+    "user-content-Joias": [
+      "joias"
+    ],
+    "user-content-Calabou.C3.A7os": [
+      "calabuces"
+    ],
+    "user-content-Chap.C3.A9us": [
+      "capas"
+    ],
+    "user-content-Equipamentos": [
+      "equipos"
     ]
   },
   "9134:en": {
     "wiki-start": [
       "rockridge"
+    ],
+    "user-content-Moeda_Rockridge": [
+      "the-rockridge-currency"
+    ],
+    "user-content-Encantamentos": [
+      "the-enchantment"
     ]
   },
   "9137:en": {
     "wiki-start": [
       "trade-union-of-cities"
+    ],
+    "user-content-Sistema_de_Fama": [
+      "the-fame-system"
+    ],
+    "user-content-Equipamentos_Esmeralda": [
+      "the-smaragd-equipment"
+    ],
+    "user-content-Miss.C3.B5es": [
+      "mission-of"
+    ],
+    "user-content-Procura-se": [
+      "is-searching"
     ]
   },
   "9137:es": {
     "wiki-start": [
       "sindicato-de-las-ciudades"
+    ],
+    "user-content-Equipamentos_Esmeralda": [
+      "equipos-esmeralda"
     ]
   },
   "9140:en": {
@@ -2791,11 +3199,26 @@
   "9153:en": {
     "wiki-start": [
       "the-macarrao-festival"
+    ],
+    "user-content-Miss.C3.A3o_principal": [
+      "the-main-mission"
+    ],
+    "user-content-Miss.C3.B5es_di.C3.A1rias": [
+      "daily-missions"
+    ],
+    "user-content-Pr.C3.AAmio_aleat.C3.B3rio": [
+      "a-random-prize"
+    ],
+    "user-content-B.C3.B4nus_aleat.C3.B3rios": [
+      "random-bonus"
     ]
   },
   "9153:es": {
     "wiki-start": [
       "festival-del-macarron"
+    ],
+    "user-content-B.C3.B4nus_aleat.C3.B3rios": [
+      "bonos-aleatorios"
     ]
   },
   "9157:en": {
@@ -2829,11 +3252,59 @@
   "9684:en": {
     "wiki-start": [
       "glast-heim"
+    ],
+    "user-content-Quests_.26_Calabou.C3.A7os": [
+      "quests-dungeons"
+    ],
+    "user-content-Itens_Temporais": [
+      "temporary-items"
+    ],
+    "user-content-Fabrica.C3.A7.C3.A3o": [
+      "manufacture"
+    ],
+    "user-content-Encantamento_.28Normal.29": [
+      "the-fun-normal"
+    ],
+    "user-content-Encantamento_.28Avan.C3.A7ado.29": [
+      "the-advanced-advanced"
+    ],
+    "user-content-Encanto_Garantido": [
+      "enchanted-guaranteed"
+    ],
+    "user-content-Modo_Inferno": [
+      "the-hell"
+    ],
+    "user-content-Encanto": [
+      "the-charm"
+    ],
+    "user-content-Convers.C3.A3o_de_Diadema_Selado": [
+      "conversion-of-diadema"
     ]
   },
   "9684:es": {
     "wiki-start": [
       "glast-heim"
+    ],
+    "user-content-Itens_Temporais": [
+      "items-temporales"
+    ],
+    "user-content-Encantamento_.28Normal.29": [
+      "el-placer-normal"
+    ],
+    "user-content-Encantamento_.28Avan.C3.A7ado.29": [
+      "el-encanto-avanzado"
+    ],
+    "user-content-Encanto_Garantido": [
+      "encanto-garantizado"
+    ],
+    "user-content-Modo_Inferno": [
+      "modo-inferno"
+    ],
+    "user-content-Encanto": [
+      "encanto"
+    ],
+    "user-content-Convers.C3.A3o_de_Diadema_Selado": [
+      "conversion-de-diadema-selado"
     ]
   },
   "9862:en": {
@@ -2882,6 +3353,12 @@
   "10005:en": {
     "wiki-start": [
       "pass-of-battle"
+    ],
+    "user-content-Miss.C3.B5es": [
+      "mission-of"
+    ],
+    "user-content-Encantamento": [
+      "the-enchantment"
     ]
   },
   "10005:es": {
@@ -2958,6 +3435,21 @@
   "10052:en": {
     "wiki-start": [
       "carnival"
+    ],
+    "user-content-Miss.C3.A3o_principal": [
+      "the-main-mission"
+    ],
+    "user-content-Miss.C3.B5es_di.C3.A1rias": [
+      "daily-missions"
+    ],
+    "user-content-Miss.C3.B5es_Secund.C3.A1rias": [
+      "secondary-missions"
+    ],
+    "user-content-Melhor_Sapato": [
+      "the-best-shoes"
+    ],
+    "user-content-Passe_de_Carnaval": [
+      "the-carnival-pass"
     ]
   },
   "10053:en": {
@@ -2978,11 +3470,26 @@
   "10055:en": {
     "wiki-start": [
       "the-league-of-disbravers"
+    ],
+    "user-content-Miss.C3.B5es": [
+      "mission-of"
+    ],
+    "user-content-Transforma.C3.A7.C3.A3o_de_Visuais": [
+      "transformation-of-visual"
+    ],
+    "user-content-Pr.C3.AAmio_Aleat.C3.B3rio": [
+      "areas-of-prize"
+    ],
+    "user-content-Encantamento": [
+      "the-enchantment"
     ]
   },
   "10055:es": {
     "wiki-start": [
       "liga-de-los-desbravadores"
+    ],
+    "user-content-Transforma.C3.A7.C3.A3o_de_Visuais": [
+      "transformacion-de-visual"
     ]
   },
   "10100:en": {
@@ -3174,11 +3681,23 @@
   "10963:en": {
     "wiki-start": [
       "the-village-of-the-grey-wolf"
+    ],
+    "user-content-Armas_Fides": [
+      "arms-of-fides"
+    ],
+    "user-content-Reforma": [
+      "reformed"
+    ],
+    "user-content-B.C3.B4nus_aleat.C3.B3rios": [
+      "random-bonus"
     ]
   },
   "10963:es": {
     "wiki-start": [
       "el-pueblo-del-lobo-gris"
+    ],
+    "user-content-Armas_Fides": [
+      "armas-de-fides"
     ]
   },
   "11068:en": {
@@ -3311,16 +3830,55 @@
   "11838:en": {
     "wiki-start": [
       "ecosphere"
+    ],
+    "user-content-Ecosferas": [
+      "ecospheres"
+    ],
+    "user-content-Fabrica.C3.A7.C3.A3o": [
+      "manufacture"
+    ],
+    "user-content-Equipamentos_Runificados": [
+      "the-rune-equipment"
+    ],
+    "user-content-Equipamentos_de_Runas": [
+      "equipment-of-runes"
+    ],
+    "user-content-Cria.C3.A7.C3.A3o_de_Runas": [
+      "creation-of-runes"
+    ],
+    "user-content-Encantamento": [
+      "the-enchantment"
     ]
   },
   "11838:es": {
     "wiki-start": [
       "ecosfera"
+    ],
+    "user-content-Equipamentos_Runificados": [
+      "equipos-runificados"
+    ],
+    "user-content-Equipamentos_de_Runas": [
+      "equipos-de-runas"
     ]
   },
   "11875:es": {
     "wiki-start": [
       "equipos-invernos"
+    ],
+    "user-content-Armaduras_Invernais": [
+      "armaduras-invernosas"
+    ],
+    "user-content-Armas_Invernais": [
+      "armas-de-invierno"
+    ],
+    "user-content-Encanto_de_Grau": [
+      "encanto-de-grado"
+    ],
+    "user-content-Encantos_de_Habilidades_de_Classe_4": [
+      "encuentros-de-habilidades-de-clase-4"
+    ],
+    "user-content-Encantos_de_Habilidades_de_Classe_3": [
+      "encantos-de-habilidades-de-clase-3"
     ]
   },
   "11897:en": {
@@ -3813,6 +4371,33 @@
     ],
     "user-content-Tristeza": [
       "the-sadness"
+    ],
+    "user-content-Alucina.C3.A7.C3.A3o": [
+      "of-alucination"
+    ],
+    "user-content-Atordoamento": [
+      "the-armoring"
+    ],
+    "user-content-Envenenamento": [
+      "the-poisoning"
+    ],
+    "user-content-Envenenamento_Mortal": [
+      "mortal-poisoning"
+    ],
+    "user-content-Inc.C3.AAndio": [
+      "the-fire"
+    ],
+    "user-content-Petrifica.C3.A7.C3.A3o": [
+      "petitioning"
+    ],
+    "user-content-Sangramento": [
+      "blooding"
+    ],
+    "user-content-Sedu.C3.A7.C3.A3o": [
+      "the-seduction"
+    ],
+    "user-content-Sono_Profundo": [
+      "i-sleep-deep"
     ]
   },
   "74:es": {
@@ -3851,6 +4436,18 @@
     ],
     "user-content-Tristeza": [
       "tristeza"
+    ],
+    "user-content-Atordoamento": [
+      "atormentamiento"
+    ],
+    "user-content-Caos": [
+      "el-caos"
+    ],
+    "user-content-Sedu.C3.A7.C3.A3o": [
+      "seducion"
+    ],
+    "user-content-Sono_Profundo": [
+      "sonido-profundo"
     ]
   },
   "218:en": {
@@ -6681,6 +7278,1319 @@
     ],
     "user-content-Caos_no_Ninho": [
       "el-caos-en-el-nicho"
+    ]
+  },
+  "2154:en": {
+    "user-content-Doram": [
+      "painful"
+    ],
+    "user-content-Humanos": [
+      "the-human"
+    ],
+    "user-content-Cores_de_Roupas": [
+      "colors-of-clothes"
+    ],
+    "user-content-Aprendizes_e_evolu.C3.A7.C3.B5es": [
+      "learning-and-evolution"
+    ],
+    "user-content-Espadachins_e_evolu.C3.A7.C3.B5es": [
+      "swords-and-evolution"
+    ],
+    "user-content-Magos_e_evolu.C3.A7.C3.B5es": [
+      "magists-and-evolution"
+    ],
+    "user-content-Mercadores_e_evolu.C3.A7.C3.B5es": [
+      "marketers-and-evolution"
+    ],
+    "user-content-Gatunos_e_evolu.C3.A7.C3.B5es": [
+      "gats-and-evolution"
+    ],
+    "user-content-Novi.C3.A7os_e_evolu.C3.A7.C3.B5es": [
+      "news-and-evolution"
+    ],
+    "user-content-Arqueiros_e_evolu.C3.A7.C3.B5es": [
+      "archaeologists-and-evolution"
+    ],
+    "user-content-Taekwons_e_evolu.C3.A7.C3.B5es": [
+      "taekwons-and-evolution"
+    ],
+    "user-content-Justiceiros_e_evolu.C3.A7.C3.B5es": [
+      "justice-and-evolution"
+    ],
+    "user-content-Ninjas_e_evolu.C3.A7.C3.B5es": [
+      "ninjas-and-evolution"
+    ],
+    "user-content-Invocadores_e_evolu.C3.A7.C3.B5es": [
+      "invitations-and-evolution"
+    ]
+  },
+  "2154:es": {
+    "user-content-Doram": [
+      "dolorado"
+    ],
+    "user-content-Cores_de_Roupas": [
+      "color-de-ropa"
+    ],
+    "user-content-Aprendizes_e_evolu.C3.A7.C3.B5es": [
+      "aprendizaje-y-evolucion"
+    ],
+    "user-content-Espadachins_e_evolu.C3.A7.C3.B5es": [
+      "espadachines-y-evoluciones"
+    ],
+    "user-content-Magos_e_evolu.C3.A7.C3.B5es": [
+      "magos-y-evoluciones"
+    ],
+    "user-content-Mercadores_e_evolu.C3.A7.C3.B5es": [
+      "mercadores-y-evoluciones"
+    ],
+    "user-content-Gatunos_e_evolu.C3.A7.C3.B5es": [
+      "gatos-y-evoluciones"
+    ],
+    "user-content-Novi.C3.A7os_e_evolu.C3.A7.C3.B5es": [
+      "noticias-y-evoluciones"
+    ],
+    "user-content-Arqueiros_e_evolu.C3.A7.C3.B5es": [
+      "arqueadores-y-evoluciones"
+    ],
+    "user-content-Taekwons_e_evolu.C3.A7.C3.B5es": [
+      "taekwones-y-evoluciones"
+    ],
+    "user-content-Justiceiros_e_evolu.C3.A7.C3.B5es": [
+      "justicia-y-evolucion"
+    ],
+    "user-content-Ninjas_e_evolu.C3.A7.C3.B5es": [
+      "ninjas-y-evoluciones"
+    ],
+    "user-content-Invocadores_e_evolu.C3.A7.C3.B5es": [
+      "invocadores-y-evoluciones"
+    ]
+  },
+  "7076:en": {
+    "user-content-Coletando_Ovos_de_Draco": [
+      "the-eggs-of-dragon"
+    ],
+    "user-content-Artes.C3.A3o_Espl.C3.AAndido": [
+      "the-splendid-art"
+    ],
+    "user-content-Perfume_de_.C3.81lfheim": [
+      "the-perfume-of-alpham"
+    ],
+    "user-content-A_Pesquisa_Continua": [
+      "the-research-continues"
+    ],
+    "user-content-Investiga.C3.A7.C3.A3o_na_Tribo": [
+      "research-in-the-tribe"
+    ],
+    "user-content-Mineral_Misterioso": [
+      "the-mysterious-mineral"
+    ]
+  },
+  "7076:es": {
+    "user-content-Coletando_Ovos_de_Draco": [
+      "colectando-huevos-de-dragon"
+    ],
+    "user-content-Artes.C3.A3o_Espl.C3.AAndido": [
+      "artesania-esplendida"
+    ],
+    "user-content-A_Pesquisa_Continua": [
+      "la-investigacion-continua"
+    ]
+  },
+  "7231:es": {
+    "user-content-Os_Nerius": [
+      "los-nerios"
+    ]
+  },
+  "7470:en": {
+    "user-content-Emblema_Doram": [
+      "the-emblem"
+    ],
+    "user-content-Aprimoramento": [
+      "improved"
+    ]
+  },
+  "7470:es": {
+    "user-content-Emblema_Doram": [
+      "el-emblema-doram"
+    ],
+    "user-content-Troca": [
+      "intercambios"
+    ],
+    "user-content-Aprimoramento": [
+      "mejoramiento"
+    ]
+  },
+  "9014:en": {
+    "user-content-Miss.C3.A3o_de_acesso": [
+      "mission-of-access"
+    ],
+    "user-content-Miss.C3.B5es_di.C3.A1rias": [
+      "daily-missions"
+    ],
+    "user-content-Fabrica.C3.A7.C3.A3o": [
+      "manufacture"
+    ]
+  },
+  "9134:es": {
+    "user-content-Moeda_Rockridge": [
+      "moneda-de-rockridge"
+    ]
+  },
+  "66:en": {
+    "wiki-start": [
+      "stats"
+    ],
+    "user-content-Atributos_Prim.C3.A1rios": [
+      "primary-attributes"
+    ],
+    "user-content-For.C3.A7a": [
+      "the-force"
+    ],
+    "user-content-Destreza": [
+      "the-destrange"
+    ],
+    "user-content-Sorte": [
+      "and-luck"
+    ],
+    "user-content-Atributos_Secund.C3.A1rios": [
+      "secondary-attributes"
+    ],
+    "user-content-Ataque_M.C3.A1gico": [
+      "the-magic-attack"
+    ],
+    "user-content-Defesa_M.C3.A1gica": [
+      "the-magic-defense"
+    ],
+    "user-content-Precis.C3.A3o_perfeita": [
+      "perfect-accuracy"
+    ],
+    "user-content-Cr.C3.ADtico": [
+      "criticism"
+    ],
+    "user-content-Atributos_Terci.C3.A1rios": [
+      "third-party-attributes"
+    ],
+    "user-content-Velocidade_de_Movimento": [
+      "speed-of-movement"
+    ],
+    "user-content-Investimento": [
+      "investment"
+    ],
+    "user-content-Reset": [
+      "reset"
+    ]
+  },
+  "66:es": {
+    "user-content-Destreza": [
+      "destres"
+    ],
+    "user-content-Defesa_M.C3.A1gica": [
+      "defesa-magica"
+    ],
+    "user-content-Conjura.C3.A7.C3.A3o": [
+      "casteo"
+    ],
+    "user-content-P.C3.B3s-conjura.C3.A7.C3.A3o": [
+      "post-conjuracion"
+    ],
+    "user-content-Investimento": [
+      "inversion"
+    ],
+    "user-content-Reset": [
+      "reset"
+    ]
+  },
+  "67:en": {
+    "user-content-Atalhos": [
+      "the-attack"
+    ]
+  },
+  "67:es": {
+    "user-content-Atalhos": [
+      "atalhos"
+    ]
+  },
+  "151:en": {
+    "user-content-Com.C3.A9rcio": [
+      "vending"
+    ],
+    "user-content-Encantamento_Arcanjo": [
+      "the-archaeological-enchantment"
+    ]
+  },
+  "151:es": {
+    "user-content-Com.C3.A9rcio": [
+      "vender"
+    ],
+    "user-content-Encantamento_Arcanjo": [
+      "encantamiento-arcanjo"
+    ]
+  },
+  "2175:en": {
+    "user-content-Acesso": [
+      "access-to"
+    ],
+    "user-content-Acess.C3.B3rios_de_Thanatos": [
+      "the-thanatos"
+    ],
+    "user-content-Encantamento": [
+      "the-enchantment"
+    ]
+  },
+  "2315:en": {
+    "user-content-Pr.C3.AAmio_de_Esquadr.C3.A3o": [
+      "the-squadron-prize"
+    ]
+  },
+  "2315:es": {
+    "user-content-Pr.C3.AAmio_de_Esquadr.C3.A3o": [
+      "premio-de-escadron"
+    ]
+  },
+  "6360:en": {
+    "user-content-Miss.C3.B5es_di.C3.A1rias": [
+      "daily-missions"
+    ],
+    "user-content-Pele_da_Rainha_Verme": [
+      "the-queen-s-skin"
+    ]
+  },
+  "6360:es": {
+    "wiki-start": [
+      "nido-de-gusanos"
+    ],
+    "user-content-Pele_da_Rainha_Verme": [
+      "la-piel-de-la-reina-verme"
+    ]
+  },
+  "6504:en": {
+    "user-content-Encantamento": [
+      "the-enchantment"
+    ]
+  },
+  "8278:en": {
+    "user-content-Miss.C3.B5es_di.C3.A1rias": [
+      "daily-missions"
+    ],
+    "user-content-Campo_de_Ca.C3.A7a": [
+      "the-hunting-field"
+    ],
+    "user-content-Tentando_a_sorte": [
+      "trying-to-luck"
+    ]
+  },
+  "8278:es": {
+    "user-content-Tentando_a_sorte": [
+      "intentando-la-suerte"
+    ]
+  },
+  "10052:es": {
+    "user-content-Melhor_Sapato": [
+      "mejor-zapatos"
+    ],
+    "user-content-Passe_de_Carnaval": [
+      "paso-de-carnaval"
+    ]
+  },
+  "11048:en": {
+    "user-content-Mec.C3.A2nica": [
+      "mechanical"
+    ]
+  },
+  "68:en": {
+    "user-content-Corpora.C3.A7.C3.A3o_Kafra": [
+      "the-kafra-corporation"
+    ],
+    "user-content-Corpora.C3.A7.C3.A3o_Zonda": [
+      "the-zonda-corporation"
+    ],
+    "user-content-Ag.C3.AAncia_Pata_de_Gato": [
+      "the-cat-pata-agency"
+    ]
+  },
+  "2249:en": {
+    "user-content-Pura": [
+      "the-pure"
+    ],
+    "user-content-Tragis": [
+      "the-tragedy"
+    ]
+  },
+  "2249:es": {
+    "user-content-Calyon": [
+      "calyon"
+    ],
+    "user-content-Moltuka": [
+      "moltuka"
+    ],
+    "user-content-Pura": [
+      "pura"
+    ],
+    "user-content-Tragis": [
+      "tragos"
+    ],
+    "user-content-Laponte": [
+      "laponte"
+    ],
+    "user-content-Kalipo": [
+      "kalipo"
+    ]
+  },
+  "7075:en": {
+    "user-content-Jejeling_e_Jejellopy": [
+      "jeeling-and-jejellopy"
+    ],
+    "user-content-Livre-se_dos_Jejelings": [
+      "get-rid-of-the-jewelings"
+    ],
+    "user-content-Fantasma_no_Barco": [
+      "ghosts-on-the-boat"
+    ],
+    "user-content-L.C3.A2mina_de_Prata": [
+      "the-silver"
+    ],
+    "user-content-Filha_de_Maries": [
+      "the-daughter-of-mary"
+    ],
+    "user-content-Ossos_Purificados": [
+      "the-purified-bones"
+    ],
+    "user-content-Olho_por_Olho": [
+      "eye-by-eye"
+    ],
+    "user-content-O_Velho_e_o_Caldeir.C3.A3o": [
+      "the-old-and-the-cold"
+    ]
+  },
+  "7075:es": {
+    "user-content-Jejeling_e_Jejellopy": [
+      "el-jejel-y-el-jejellopy"
+    ],
+    "user-content-Livre-se_dos_Jejelings": [
+      "liberarse-de-los-jejelings"
+    ],
+    "user-content-Fantasma_no_Barco": [
+      "fantasma-en-el-barco"
+    ],
+    "user-content-L.C3.A2mina_de_Prata": [
+      "lamina-de-plata"
+    ],
+    "user-content-Filha_de_Maries": [
+      "hijo-de-maria"
+    ],
+    "user-content-Ossos_Purificados": [
+      "los-huesos-purificados"
+    ],
+    "user-content-O_Velho_e_o_Caldeir.C3.A3o": [
+      "el-viejo-y-el-caldeiran"
+    ]
+  },
+  "8109:en": {
+    "user-content-Encantamentos": [
+      "the-enchantment"
+    ]
+  },
+  "10286:en": {
+    "user-content-Chances": [
+      "the-chances"
+    ]
+  },
+  "10286:es": {
+    "user-content-Chances": [
+      "las-posibilidades"
+    ]
+  },
+  "65:en": {
+    "user-content-N.C3.ADvel_de_Classe": [
+      "level-of-class"
+    ],
+    "user-content-Penalidade_de_n.C3.ADvel": [
+      "penal-level"
+    ],
+    "user-content-Drop": [
+      "drop"
+    ],
+    "user-content-Penalidade": [
+      "penality"
+    ],
+    "user-content-Pilar": [
+      "pillary"
+    ]
+  },
+  "65:es": {
+    "user-content-Penalidade_de_n.C3.ADvel": [
+      "penalidad-de-nivel"
+    ],
+    "user-content-Drop": [
+      "drop"
+    ],
+    "user-content-Penalidade": [
+      "penalidad"
+    ],
+    "user-content-Pilar": [
+      "pilar"
+    ]
+  },
+  "97:en": {
+    "user-content-Emblema": [
+      "emblems"
+    ],
+    "user-content-.C3.81rvore_de_Habilidades": [
+      "the-tree-of-skills"
+    ],
+    "user-content-Tabela_de_Experi.C3.AAncia": [
+      "table-of-experience"
+    ]
+  },
+  "97:es": {
+    "wiki-start": [
+      "clan"
+    ],
+    "user-content-Tabela_de_Experi.C3.AAncia": [
+      "tabla-de-experiencia"
+    ]
+  },
+  "8076:en": {
+    "user-content-Miss.C3.A3o_principal": [
+      "the-main-mission"
+    ],
+    "user-content-Miss.C3.B5es_liberadas": [
+      "released-missions"
+    ],
+    "user-content-O_Gato_de_Jakk": [
+      "the-jacket-cat"
+    ],
+    "user-content-Hist.C3.B3ria_Estranha": [
+      "strange-history"
+    ],
+    "user-content-Jakk.2C_a_Ab.C3.B3bora_Gigante": [
+      "jakk-the-giant-abbey"
+    ],
+    "user-content-Olho_Misterioso_de_Jakk": [
+      "the-mysterious-eye-of-jakk"
+    ],
+    "user-content-Miss.C3.B5es_di.C3.A1rias": [
+      "daily-missions"
+    ]
+  },
+  "8076:es": {
+    "user-content-Miss.C3.B5es_liberadas": [
+      "misiones-liberadas"
+    ],
+    "user-content-Hist.C3.B3ria_Estranha": [
+      "historia-extrana"
+    ],
+    "user-content-Jakk.2C_a_Ab.C3.B3bora_Gigante": [
+      "jakk-la-abejada-gigante"
+    ],
+    "user-content-Olho_Misterioso_de_Jakk": [
+      "el-misterioso-ojo-de-jakk"
+    ]
+  },
+  "9135:en": {
+    "user-content-Encantamento": [
+      "the-enchantment"
+    ],
+    "user-content-Encanto_Garantido": [
+      "enchanted-guaranteed"
+    ],
+    "user-content-Bon.C3.A9s_Maratonistas": [
+      "the-marathon"
+    ]
+  },
+  "9135:es": {
+    "user-content-Encanto_Garantido": [
+      "encanto-garantizado"
+    ],
+    "user-content-Bon.C3.A9s_Maratonistas": [
+      "bones-maratonistas"
+    ]
+  },
+  "9233:en": {
+    "wiki-start": [
+      "tomb-of-the-monarch"
+    ],
+    "user-content-Encantamento": [
+      "the-enchantment"
+    ],
+    "user-content-Acess.C3.B3rios_encant.C3.A1veis": [
+      "the-charming-accessories"
+    ]
+  },
+  "9233:es": {
+    "wiki-start": [
+      "tumba-del-monarca"
+    ],
+    "user-content-Acess.C3.B3rios_encant.C3.A1veis": [
+      "accesorios-encantadores"
+    ]
+  },
+  "9444:en": {
+    "user-content-Encantadores": [
+      "the-charming"
+    ],
+    "user-content-Casinha_de_Bonecas": [
+      "the-doll-house"
+    ],
+    "user-content-Visuais_anteriores_da_Casinha": [
+      "previous-post-the-house"
+    ],
+    "user-content-Pegadas": [
+      "fingers"
+    ]
+  },
+  "9444:es": {
+    "user-content-Visuais_anteriores_da_Casinha": [
+      "vistas-anteriores-de-la-casa"
+    ],
+    "user-content-Pedras_Gr.C3.A1ficas": [
+      "pedras-graficas"
+    ],
+    "user-content-Pegadas": [
+      "pegadas"
+    ]
+  },
+  "11851:en": {
+    "user-content-Laborat.C3.B3rio_de_Vellgunde": [
+      "the-vellgunde-laboratory"
+    ],
+    "user-content-Armaduras_Invernais": [
+      "winter-arms"
+    ],
+    "user-content-Armas_Invernais": [
+      "the-winter-weapons"
+    ]
+  },
+  "11851:es": {
+    "user-content-Armaduras_Invernais": [
+      "armaduras-invernosas"
+    ],
+    "user-content-Armas_Invernais": [
+      "armas-de-invierno"
+    ]
+  },
+  "71:en": {
+    "user-content-Cart.C3.B3rio": [
+      "the-office"
+    ]
+  },
+  "71:es": {
+    "user-content-Cart.C3.B3rio": [
+      "cartel"
+    ]
+  },
+  "2124:es": {
+    "user-content-Coletar": [
+      "recoger"
+    ]
+  },
+  "7422:en": {
+    "user-content-Ilhas_Na.C3.A7.C3.A3o": [
+      "the-islands-of-nation"
+    ],
+    "user-content-Al.C3.A9m_de_Midgard": [
+      "in-addition-to-midgard"
+    ],
+    "user-content-Mapas_para_evoluir": [
+      "map-for-evolution"
+    ],
+    "user-content-Calabou.C3.A7os": [
+      "the-calabouces"
+    ],
+    "user-content-Modo_Pesadelo": [
+      "the-nightmare"
+    ]
+  },
+  "7422:es": {
+    "user-content-Ilhas_Na.C3.A7.C3.A3o": [
+      "islas-nacion"
+    ],
+    "user-content-Al.C3.A9m_de_Midgard": [
+      "ademas-de-midgard"
+    ],
+    "user-content-Mapas_para_evoluir": [
+      "mapa-para-evolucionar"
+    ],
+    "user-content-Calabou.C3.A7os": [
+      "calabuces"
+    ],
+    "user-content-Modo_Pesadelo": [
+      "modo-de-pesadilla"
+    ]
+  },
+  "8380:en": {
+    "user-content-Invadindo_a_Base_dos_Ca.C3.A7a-Cora.C3.A7.C3.B5es": [
+      "invading-the-heart-hunting-base"
+    ],
+    "user-content-Descobrindo_um_Laborat.C3.B3rio_Clandestino": [
+      "discovering-a-clandestine-laboratory"
+    ],
+    "user-content-Reportando_a_Situa.C3.A7.C3.A3o": [
+      "reporting-the-situation"
+    ]
+  },
+  "8380:es": {
+    "user-content-Invadindo_a_Base_dos_Ca.C3.A7a-Cora.C3.A7.C3.B5es": [
+      "invadir-la-base-de-los-caz-cuerdos"
+    ],
+    "user-content-Descobrindo_um_Laborat.C3.B3rio_Clandestino": [
+      "descubriendo-un-laboratorio-clandestino"
+    ],
+    "user-content-Reportando_a_Situa.C3.A7.C3.A3o": [
+      "reportando-la-situacion"
+    ]
+  },
+  "8926:es": {
+    "wiki-start": [
+      "centro-de-apoyo"
+    ],
+    "user-content-429_Too_Many_Requests": [
+      "429-precisamente-muchas-solicitudes"
+    ],
+    "user-content-Game_Guard": [
+      "juego-guard"
+    ],
+    "user-content-An_illegal_program_has_been_detected": [
+      "un-programa-ilegal-ha-sido-detectado"
+    ],
+    "user-content-TokenAgency": [
+      "tokenagencia"
+    ],
+    "user-content-FAIL_TO_RECOGNIZING_OTP.28500.29_.5B9191.5D": [
+      "fail-to-recognising-otp-500-9191"
+    ],
+    "user-content-Erro_do_Sistema": [
+      "errores-del-sistema"
+    ],
+    "user-content-NO_MSG_22": [
+      "en-el-msg-22"
+    ],
+    "user-content-Cannot_find_File:_sprite": [
+      "no-se-puede-encontrar-archivo-sprite"
+    ],
+    "user-content-Ragnarok_MFC_has_stopped_working": [
+      "ragnarok-mfc-ha-dejado-de-trabajar"
+    ],
+    "user-content-attempt_to_call_an_nil_value": [
+      "intent-to-call-an-nil-value"
+    ],
+    "user-content-table_index_is_nil": [
+      "el-indice-de-tabla-es-nil"
+    ],
+    "user-content-Tela_branca": [
+      "tela-blanca"
+    ],
+    "user-content-Screenshot_distorcida": [
+      "screenshot-distorcido"
+    ],
+    "user-content-O_servidor_ainda_reconhece_seu_.C3.BAltimo_log-in": [
+      "el-servidor-reconoce-su-ultimo-log-in"
+    ],
+    "user-content-N.C3.A3o_foi_poss.C3.ADvel_conectar-se_ao_servidor": [
+      "no-se-puede-conectar-al-servidor"
+    ],
+    "user-content-Falha_na_transfer.C3.AAncia_do_arquivo": [
+      "falta-de-transferencia-del-archivo"
+    ],
+    "user-content-Falha_ao_tentar_conex.C3.A3o_com_o_servidor_de_Patch": [
+      "falta-al-intentar-conectarse-al-servidor-de-patch"
+    ],
+    "user-content-Falha_ao_escrever_o_arquivo": [
+      "falta-al-escribir-el-archivo"
+    ]
+  },
+  "8944:en": {
+    "user-content-Armas_OS": [
+      "weapons-are"
+    ]
+  },
+  "8944:es": {
+    "wiki-start": [
+      "equipos-de-ilusion"
+    ],
+    "user-content-Armas_OS": [
+      "las-armas-los"
+    ],
+    "user-content-Equipamentos_Ilusi.C3.B3n": [
+      "equipos-de-ilusion-2"
+    ]
+  },
+  "9327:en": {
+    "user-content-Acesso": [
+      "access-to"
+    ],
+    "user-content-Mec.C3.A2nica_do_mapa": [
+      "mechanics-of-the-map"
+    ],
+    "user-content-Andares": [
+      "andares"
+    ]
+  },
+  "9327:es": {
+    "wiki-start": [
+      "corredor-fantasma"
+    ],
+    "user-content-Mec.C3.A2nica_do_mapa": [
+      "mecanica-del-mapa"
+    ],
+    "user-content-Andares": [
+      "andares"
+    ]
+  },
+  "9598:en": {
+    "user-content-Encantamento": [
+      "the-enchantment"
+    ]
+  },
+  "9908:en": {
+    "user-content-Armas_Sobrenaturais": [
+      "the-supernatural-weapons"
+    ]
+  },
+  "9908:es": {
+    "user-content-Armas_Sobrenaturais": [
+      "armas-sobrenaturales"
+    ]
+  },
+  "10243:en": {
+    "user-content-Miss.C3.B5es": [
+      "mission-of"
+    ],
+    "user-content-Encantamento_Ilusi.C3.B3n": [
+      "the-illusion"
+    ]
+  },
+  "10243:es": {
+    "user-content-Encantamento_Ilusi.C3.B3n": [
+      "encantamiento-ilusion"
+    ]
+  },
+  "11122:en": {
+    "user-content-Miss.C3.B5es_di.C3.A1rias": [
+      "daily-missions"
+    ],
+    "user-content-Mineas": [
+      "mines"
+    ],
+    "user-content-B.C3.B4nus_aleat.C3.B3rios": [
+      "random-bonus"
+    ]
+  },
+  "11122:es": {
+    "user-content-Mineas": [
+      "minas"
+    ],
+    "user-content-B.C3.B4nus_aleat.C3.B3rios": [
+      "bonos-aleatorios"
+    ]
+  },
+  "11589:en": {
+    "user-content-B.C3.B4nus_aleat.C3.B3rios": [
+      "random-bonus"
+    ]
+  },
+  "11589:es": {
+    "user-content-B.C3.B4nus_aleat.C3.B3rios": [
+      "bonos-aleatorios"
+    ]
+  },
+  "60:en": {
+    "user-content-Configura.C3.A7.C3.B5es": [
+      "configurations"
+    ],
+    "user-content-Atalhos": [
+      "the-attack"
+    ],
+    "user-content-Teclas": [
+      "key-to"
+    ],
+    "user-content-Texto": [
+      "text"
+    ],
+    "user-content-Exclusivos_do_kRO": [
+      "exclusive-of-the-kro"
+    ]
+  },
+  "60:es": {
+    "user-content-Configura.C3.A7.C3.B5es": [
+      "configuraciones"
+    ],
+    "user-content-Atalhos": [
+      "atalhos"
+    ],
+    "user-content-Texto": [
+      "texto"
+    ],
+    "user-content-Emoticons": [
+      "emoticon"
+    ],
+    "user-content-Exclusivos_do_kRO": [
+      "exclusivos-del-kro"
+    ]
+  },
+  "61:en": {
+    "user-content-Lista": [
+      "updates"
+    ]
+  },
+  "61:es": {
+    "user-content-Lista": [
+      "actualizaciones"
+    ]
+  },
+  "70:en": {
+    "user-content-Comandos": [
+      "commanded"
+    ]
+  },
+  "76:en": {
+    "user-content-Receitas": [
+      "recommendations"
+    ]
+  },
+  "77:en": {
+    "user-content-Ra.C3.A7as": [
+      "the-races"
+    ],
+    "user-content-Monstros_Campe.C3.B5es": [
+      "monsters-championship"
+    ]
+  },
+  "77:es": {
+    "user-content-Ra.C3.A7as": [
+      "raza"
+    ]
+  },
+  "82:en": {
+    "user-content-Por_Evolu.C3.A7.C3.A3o": [
+      "by-evolution"
+    ]
+  },
+  "82:es": {
+    "wiki-start": [
+      "mascotas"
+    ],
+    "user-content-Mascotes": [
+      "mascotas-2"
+    ]
+  },
+  "96:en": {
+    "user-content-Mec.C3.A2nica": [
+      "mechanical"
+    ],
+    "user-content-Guerra_do_Emperium:_Cl.C3.A1ssica": [
+      "war-of-emperium-classic"
+    ],
+    "user-content-Portal_do_Abismo": [
+      "the-abyss-portal"
+    ],
+    "user-content-Guerra_do_Emperium:_Terceira_Edi.C3.A7.C3.A3o": [
+      "war-of-emperium-third-edition"
+    ],
+    "user-content-Equipamento_TE": [
+      "equipment-to"
+    ]
+  },
+  "96:es": {
+    "user-content-Portal_do_Abismo": [
+      "portal-del-abismo"
+    ],
+    "user-content-Guerra_do_Emperium:_Terceira_Edi.C3.A7.C3.A3o": [
+      "guerra-del-emperium-tercera-edicion"
+    ]
+  },
+  "102:en": {
+    "user-content-Separa.C3.A7.C3.A3o": [
+      "separation"
+    ],
+    "user-content-Lista": [
+      "list-of"
+    ],
+    "user-content-Ra.C3.A7a": [
+      "the-race"
+    ]
+  },
+  "102:es": {
+    "user-content-Separa.C3.A7.C3.A3o": [
+      "separacion"
+    ],
+    "user-content-Lista": [
+      "lista"
+    ]
+  },
+  "110:en": {
+    "user-content-Rel.C3.ADquias_de_Mora": [
+      "relic-of-mor"
+    ]
+  },
+  "110:es": {
+    "user-content-Rel.C3.ADquias_de_Mora": [
+      "reliquias-de-mor"
+    ]
+  },
+  "2619:en": {
+    "user-content-Sloteamento": [
+      "slot-addition"
+    ]
+  },
+  "2619:es": {
+    "user-content-Sloteamento": [
+      "apertura-de-slots"
+    ]
+  },
+  "8107:en": {
+    "wiki-start": [
+      "the-tomb-of-honor"
+    ],
+    "user-content-Acesso": [
+      "access-to"
+    ],
+    "user-content-Mec.C3.A2nicas": [
+      "mechanical"
+    ],
+    "user-content-Sombra_do_Pesar": [
+      "shadow-of-the-pesar"
+    ],
+    "user-content-Chap.C3.A9us": [
+      "the-hat"
+    ],
+    "user-content-Encantamento": [
+      "the-enchantment"
+    ],
+    "user-content-Encanto_Garantido": [
+      "enchanted-guaranteed"
+    ]
+  },
+  "8107:es": {
+    "user-content-Sombra_do_Pesar": [
+      "la-sombra-del-pesar"
+    ],
+    "user-content-Chap.C3.A9us": [
+      "capas"
+    ],
+    "user-content-Encanto_Garantido": [
+      "encanto-garantizado"
+    ]
+  },
+  "8701:en": {
+    "user-content-Ag.C3.AAncia_Ilusional": [
+      "illusional-agency"
+    ],
+    "user-content-Encantamentos_Ilusionais": [
+      "illusional-enchantments"
+    ],
+    "user-content-B.C3.B4nus_Aleat.C3.B3rios": [
+      "avoidable-bonus"
+    ],
+    "user-content-Combinador": [
+      "combined"
+    ],
+    "user-content-Derrubados_por_monstros": [
+      "dropped-by-monsters"
+    ]
+  },
+  "8701:es": {
+    "user-content-Ag.C3.AAncia_Ilusional": [
+      "agencia-ilusionaria"
+    ],
+    "user-content-Encantamentos_Ilusionais": [
+      "encantamientos-ilusionales"
+    ],
+    "user-content-Derrubados_por_monstros": [
+      "los-sueltan-los-monstruos"
+    ]
+  },
+  "8933:en": {
+    "user-content-Investigando_Rudus": [
+      "researching-rudus"
+    ],
+    "user-content-Invas.C3.A3o_na_Regenschirm": [
+      "the-invasion-of-regenschirm"
+    ],
+    "user-content-Crise_na_Rekenber": [
+      "the-rekenber-crisis"
+    ],
+    "user-content-Como_nos_velhos_tempos": [
+      "as-in-the-old-times"
+    ],
+    "user-content-Capturando_Elyumina": [
+      "the-elyumine"
+    ]
+  },
+  "8933:es": {
+    "user-content-Investigando_Rudus": [
+      "investigar-a-rudus"
+    ],
+    "user-content-Invas.C3.A3o_na_Regenschirm": [
+      "invasiones-en-regenschirm"
+    ],
+    "user-content-Crise_na_Rekenber": [
+      "la-crisis-en-rekenber"
+    ],
+    "user-content-Como_nos_velhos_tempos": [
+      "como-en-los-tiempos-antiguos"
+    ],
+    "user-content-Capturando_Elyumina": [
+      "capturar-elumina"
+    ]
+  },
+  "10939:en": {
+    "user-content-Reformas": [
+      "reforms"
+    ]
+  },
+  "11032:en": {
+    "wiki-start": [
+      "gray-equipment"
+    ],
+    "user-content-Capas": [
+      "the-capes"
+    ]
+  },
+  "11032:es": {
+    "wiki-start": [
+      "equipo-gris"
+    ]
+  },
+  "12007:en": {
+    "user-content-Miss.C3.B5es": [
+      "mission-of"
+    ],
+    "user-content-Novidades": [
+      "news"
+    ],
+    "user-content-Encantamento": [
+      "the-enchantment"
+    ]
+  },
+  "12007:es": {
+    "user-content-Novidades": [
+      "noticias"
+    ]
+  },
+  "108:en": {
+    "user-content-Encantador_Ziki": [
+      "the-charming-ziki"
+    ],
+    "user-content-Elmos": [
+      "elmos"
+    ],
+    "user-content-Sombrios": [
+      "the-shadow"
+    ],
+    "user-content-Outros_Encantadores": [
+      "other-charmers"
+    ]
+  },
+  "108:es": {
+    "user-content-Encantador_Ziki": [
+      "encantador-ziki"
+    ],
+    "user-content-Elmos": [
+      "elmos"
+    ],
+    "user-content-Sombrios": [
+      "oscuros"
+    ],
+    "user-content-Outros_Encantadores": [
+      "otros-encantaristas"
+    ]
+  },
+  "109:en": {
+    "user-content-Armas_encant.C3.A1veis": [
+      "the-charming-weapons"
+    ]
+  },
+  "109:es": {
+    "user-content-Armas_encant.C3.A1veis": [
+      "armas-encantadoras"
+    ],
+    "user-content-Encantamentos_poss.C3.ADveis": [
+      "el-encanto-posible"
+    ]
+  },
+  "8168:en": {
+    "wiki-start": [
+      "combos"
+    ],
+    "user-content-Sombrios_B.C3.A1sicos": [
+      "the-basic-darkness"
+    ],
+    "user-content-Sombrios_Principais": [
+      "the-principal-darkness"
+    ],
+    "user-content-Troca": [
+      "exchange"
+    ]
+  },
+  "8168:es": {
+    "user-content-Sombrios_B.C3.A1sicos": [
+      "oscuros-basicos"
+    ],
+    "user-content-Sombrios_Principais": [
+      "oscuros-principales"
+    ]
+  },
+  "9090:en": {
+    "wiki-start": [
+      "equipment-of-honor"
+    ],
+    "user-content-B.C3.B4nus_aleat.C3.B3rios": [
+      "random-bonus"
+    ]
+  },
+  "9090:es": {
+    "wiki-start": [
+      "equipos-de-honor"
+    ],
+    "user-content-Equipamentos": [
+      "equipos"
+    ]
+  },
+  "9921:en": {
+    "user-content-Partida": [
+      "partition"
+    ]
+  },
+  "9921:es": {
+    "user-content-Partida": [
+      "participacion"
+    ]
+  },
+  "10097:en": {
+    "wiki-start": [
+      "automatic-equipment"
+    ],
+    "user-content-Armas_do_Pecado": [
+      "weapons-of-sin"
+    ],
+    "user-content-Equipamentos_Automatron": [
+      "automatic-equipment-2"
+    ]
+  },
+  "10097:es": {
+    "wiki-start": [
+      "equipos-automatron"
+    ],
+    "user-content-Armas_do_Pecado": [
+      "las-armas-del-pecado"
+    ],
+    "user-content-Equipamentos_Automatron": [
+      "equipos-automatron-2"
+    ]
+  },
+  "11047:en": {
+    "user-content-Mec.C3.A2nica_da_Batalha": [
+      "mechanics-of-battle"
+    ],
+    "user-content-Batalha_contra_Naght_Sieger": [
+      "the-battle-of-naght-sieger"
+    ],
+    "user-content-Batalha_contra_Betelgeuse": [
+      "battle-of-betelgeuse"
+    ],
+    "user-content-Encanto_da_Constela.C3.A7.C3.A3o": [
+      "the-enchantment-of-constellation"
+    ]
+  },
+  "11047:es": {
+    "user-content-Mec.C3.A2nica_da_Batalha": [
+      "mecanica-de-la-batalla"
+    ],
+    "user-content-Batalha_contra_Naght_Sieger": [
+      "la-batalla-contra-naght-sieger"
+    ],
+    "user-content-Batalha_contra_Betelgeuse": [
+      "batalla-contra-betelgeuse"
+    ],
+    "user-content-Encanto_da_Constela.C3.A7.C3.A3o": [
+      "el-encanto-de-la-constelacion"
+    ]
+  },
+  "11875:en": {
+    "wiki-start": [
+      "winter-equipment"
+    ],
+    "user-content-Armaduras_Invernais": [
+      "winter-arms"
+    ],
+    "user-content-Armas_Invernais": [
+      "the-winter-weapons"
+    ],
+    "user-content-Encanto_de_Grau": [
+      "the-charm-of-grade"
+    ],
+    "user-content-Encantos_de_Habilidades_de_Classe_4": [
+      "4th-grade-skills"
+    ],
+    "user-content-Encantos_de_Habilidades_de_Classe_3": [
+      "class-3-skills"
+    ]
+  },
+  "72:en": {
+    "user-content-Fantasias": [
+      "fantastic"
+    ],
+    "user-content-Descri.C3.A7.C3.B5es": [
+      "description-of"
+    ]
+  },
+  "72:es": {
+    "user-content-Fantasias": [
+      "fantasias"
+    ],
+    "user-content-Descri.C3.A7.C3.B5es": [
+      "descripcion"
+    ]
+  },
+  "87:en": {
+    "user-content-Pular_Miss.C3.B5es": [
+      "the-missions"
+    ],
+    "user-content-Arcos_de_Hist.C3.B3ria": [
+      "arcs-of-history"
+    ],
+    "user-content-Todas_as_Miss.C3.B5es": [
+      "all-the-missions"
+    ]
+  },
+  "87:es": {
+    "user-content-Pular_Miss.C3.B5es": [
+      "pular-misiones"
+    ],
+    "user-content-Arcos_de_Hist.C3.B3ria": [
+      "arcos-de-historia"
+    ]
+  },
+  "9680:en": {
+    "user-content-Shopping": [
+      "shopping"
+    ],
+    "user-content-Destaques": [
+      "the-highlight"
+    ],
+    "user-content-Carigato": [
+      "carigate"
+    ],
+    "user-content-Arcanjo_Ca.C3.ADdo": [
+      "the-fallen-archbishop"
+    ],
+    "user-content-Sloteamento": [
+      "slot-addition"
+    ]
+  },
+  "9680:es": {
+    "user-content-Shopping": [
+      "shopping"
+    ],
+    "user-content-Carigato": [
+      "carigato"
+    ],
+    "user-content-Arcanjo_Ca.C3.ADdo": [
+      "arcanjo-caido"
+    ],
+    "user-content-Sloteamento": [
+      "apertura-de-slots"
     ]
   }
 }

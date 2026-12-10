@@ -8,6 +8,8 @@ import tomllib
 from collections import defaultdict
 from pathlib import Path
 
+from reviewed_database import REVIEWED_DATABASE_LINKS, database_label
+
 DATA = Path(__file__).resolve().parents[1] / "data"
 LANGUAGES = ("pt", "es", "en")
 DATABASE = re.compile(r'/database/(item|monster|skill)/(\d+)(?:[/#?"<]|$)')
@@ -59,6 +61,11 @@ def build(manifest, navigation, originals, item_dir):
         for kind, id_ in DATABASE.findall(original["html"]):
             linked[kind].add(int(id_))
             seen_in[kind, int(id_)].add((page, revision))
+        # Preserve the source IDs and also index the verified destinations.
+        for target in REVIEWED_DATABASE_LINKS.get((page, revision), {}).values():
+            kind, number = target.split("/")
+            linked[kind].add(int(number))
+            seen_in[kind, int(number)].add((page, revision))
         # The Dasik Sweets link in this revision points to 12122. Include the corrected target too.
         if (page, revision) == (9242, 51969):
             linked["item"].add(22551)
@@ -80,9 +87,14 @@ def build(manifest, navigation, originals, item_dir):
                 if len(pair) == 2:
                     header_names[page] = {"en": pair[0].strip(), "es": pair[1].strip()}
                     break
+        previous = ""
         for kind, id_, label in ANCHOR.findall(original["html"]):
             text = " ".join(html.unescape(re.sub(r"<[^>]+>", " ", label)).split())
             if text:
+                previous, text = text, database_label((page, revision), text, f"{kind}/{id_}", previous)
+                corrected = REVIEWED_DATABASE_LINKS.get((page, revision), {}).get((text, f"{kind}/{id_}"))
+                if corrected:
+                    kind, id_ = corrected.split("/")
                 witnesses[kind, int(id_)][text].add((page, revision))
         points.update((m, int(x), int(y)) for m, x, y in COORD.findall(original["html"]))
 
@@ -304,7 +316,9 @@ def build(manifest, navigation, originals, item_dir):
         if client["monster", int(number)]["code"] != info["code"] or dialogue["names"]["pt"] != info["pt"]:
             raise ValueError(f"Monster identity changed for {number}")
         row = entities["monster:" + number]
-        row.update(names=named(dialogue["names"], "client-dialogue"), code=info["code"],
+        # A trailing # separates the display name from an empty NPC suffix.
+        labels = {lang: value.removesuffix("#") for lang, value in dialogue["names"].items()}
+        row.update(names=named(labels, "client-dialogue"), code=info["code"],
                    sourcePage=info["sourcePage"], dialogueKey=info["key"], dialogueFile=dialogue["path"])
         row.pop("pending", None)
         for field in ("ptAliases", "databaseLabels", "section"):
