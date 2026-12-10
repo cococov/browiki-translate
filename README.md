@@ -136,6 +136,12 @@ El Dockerfile construye la salida standalone de Next.js con el catálogo local. 
 
 La compilación pregenera las fichas con contenido publicado en español e inglés. Las fichas en portugués y las fichas que todavía enlazan al original se generan y quedan en la caché de Next.js desde la primera visita. El buscador consulta el catálogo local en cada solicitud. Los cambios de catálogo o traducción se publican con un nuevo despliegue. La fecha local de cada edición se guarda como `localModifiedAt` en `data/translations.json`. Se recuperó inicialmente del historial de Git. La importación la actualiza si cambian el título, el resumen, el cuerpo, la revisión de origen asociada o el estado editorial. El pie general muestra la fecha más reciente entre las ediciones y la ficha portuguesa muestra la más reciente de sus dos traducciones. Las fechas de bROWiki se conservan por separado.
 
+### Analítica de la wiki
+
+En Dokploy, configura `UMAMI_INTERNAL_URL=http://rolatools-umami-ingest:8080` y `UMAMI_WEBSITE_ID` con el ID del sitio **ROLA Tools Wiki** en la instancia de Umami de ROLA Tools. La wiki lee ambas variables al ejecutar el contenedor. Si el origen público solo acepta tráfico a través de Cloudflare, configura `TRUSTED_PROXY_IP_HEADER=cf-connecting-ip` para que Umami pueda distinguir visitantes y países.
+
+El navegador carga `/resources.js` y envía las vistas de página a `/api/pulse` en `wiki.rolatools.com`. Los eventos excluyen los parámetros de búsqueda y los fragmentos, y respetan las señales Do Not Track y Global Privacy Control. Para verificar el despliegue, abre la portada y un artículo y consulta **Realtime** del sitio **ROLA Tools Wiki** en Umami.
+
 ## Licencia del código
 
 © 2026 Juan Carlos Lamas. El código fuente propio de ROLA Tools Wiki se distribuye bajo [Creative Commons Atribución 3.0 Unported](https://creativecommons.org/licenses/by/3.0/). El [texto legal está en LICENSE](LICENSE).
