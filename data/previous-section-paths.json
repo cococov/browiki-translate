@@ -2512,11 +2512,17 @@
   "7895:en": {
     "wiki-start": [
       "the-street-shop"
+    ],
+    "user-content-Taxas": [
+      "the-taxes"
     ]
   },
   "7895:es": {
     "wiki-start": [
       "lojina-de-calle"
+    ],
+    "user-content-Taxas": [
+      "taxas"
     ]
   },
   "8214:en": {
@@ -2592,11 +2598,17 @@
   "9016:en": {
     "wiki-start": [
       "festival-of-cereas"
+    ],
+    "user-content-Doa.C3.A7.C3.A3o_de_Raminhos": [
+      "donation-of-frame"
     ]
   },
   "9016:es": {
     "wiki-start": [
       "festival-de-las-cerejeras"
+    ],
+    "user-content-Doa.C3.A7.C3.A3o_de_Raminhos": [
+      "donacion-de-raminos"
     ]
   },
   "9133:en": {
@@ -5530,6 +5542,52 @@
     ],
     "user-content-Serpens": [
       "invocar-elemental-serpens-2"
+    ]
+  },
+  "7235:en": {
+    "user-content-Ingrato": [
+      "the-income"
+    ],
+    "user-content-Soldado": [
+      "soldier"
+    ],
+    "user-content-Amante": [
+      "the-lover"
+    ],
+    "user-content-Garota": [
+      "the-girl"
+    ]
+  },
+  "7235:es": {
+    "user-content-Ingrato": [
+      "ingrado"
+    ],
+    "user-content-Soldado": [
+      "soldado"
+    ],
+    "user-content-Amante": [
+      "amante"
+    ],
+    "user-content-Garota": [
+      "la-chica"
+    ]
+  },
+  "7237:en": {
+    "wiki-start": [
+      "sentimental-value"
+    ]
+  },
+  "9355:en": {
+    "wiki-start": [
+      "nightmarish-jitterbug"
+    ],
+    "user-content-B.C3.B4nus_aleat.C3.B3rios": [
+      "random-bonus"
+    ]
+  },
+  "9355:es": {
+    "wiki-start": [
+      "pesadilla-de-jitterbug"
     ]
   }
 }

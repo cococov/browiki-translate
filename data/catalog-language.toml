@@ -1528,7 +1528,7 @@ description = ["Speak to prisoner 243AD265 in Prontera Prison to begin the reque
 ["7235"]
 revision = 41088
 source = "Salvando Vidas"
-description = ["Reach the ruined version of Prontera and find the guard Spiegel to begin the rescue mission.", "Llega a la versión destruida de Prontera y busca al guardia Spiegel para iniciar la misión de rescate."]
+description = ["Talk to Guard Captain Spiegel in Invaded Prontera to receive one of four rescue quests each day.", "Habla con el Capitán de la Guardia Spiegel en Prontera Destruida para recibir una de las cuatro misiones de rescate cada día."]
 
 ["7236"]
 revision = 27867
@@ -1814,7 +1814,7 @@ description = ["Help the spirits of four recruits from Prontera Cathedral return
 revision = 49867
 source = "Festival das Cerejeiras"
 title = ["Cherry Blossom Festival", "Festival de los cerezos en flor"]
-description = ["Meet Arles Orleans in Prontera to begin the Cherry Blossom Festival quests.", "Busca a Arles Orleans en Prontera para empezar las misiones del Festival de los cerezos en flor."]
+description = ["Archived bRO Cherry Blossom Festival guide. Arles Orléans exchanges flowers for rice cakes and a chance to obtain a costume hat.", "Guía del Festival de los cerezos en flor de bRO. Arles Orléans intercambia ramitas por mochis y ofrece la posibilidad de obtener un sombrero de disfraz."]
 
 ["9133"]
 revision = 40473
@@ -1919,7 +1919,9 @@ description = ["Detect hidden opponents. They remain untargetable until revealed
 ["9355"]
 revision = 47501
 source = "Sonho Sombrio"
-description = ["Join Mingmin and friends in the Dream World and investigate the queen revered by its residents.", "Acompaña a Mingmin y sus amigos al Mundo de los Sueños e investiga la historia de la reina que veneran sus habitantes."]
+description = ["Join Loreche and Eugenie in The Shadowed Dream. Defeat Awakened Pere and trade 50 Teeth of Jitterbug with Pimpernel.", "Acompaña a Loreche y Eugenie en El Sueño Sombrío. Derrota a Gran Pere y cambia 50 Dientes de Jitterbug con Pimpinela."]
+title = ["The Shadowed Dream", "El Sueño Sombrío"]
+
 
 ["9415"]
 revision = 39832
@@ -2120,6 +2122,8 @@ description = ["Speak to Tamarin in Varmunt’s mansion to begin the investigati
 revision = 47334
 source = "Aventuras na Mansão"
 title = ["Adventures in the Mansion", "Aventuras en la mansión"]
+description = ["Find the daily quests in Varmunt’s Mansion, their prerequisites, hunting targets and rewards.", "Consulta los requisitos, objetivos y recompensas de las misiones diarias de la Mansión de Varmunt."]
+
 
 ["10101"]
 revision = 43690
@@ -3291,3 +3295,9 @@ description = ["Archived guide to Prontera’s festival tastings, rewards, and S
 revision = 45990
 source = "Invocar Serpens"
 description = ["Use 1 Poison Stone to evolve a level 3 Agni, Aqua, Ventus or Tera into Serpens. Serpens increases Poison magic damage by 10% and Venom Swamp damage by 30%.", "Usa 1 Piedra del Veneno para que Agni, Aqua, Ventus o Tera de nivel 3 evolucione a Serpens. Aumenta un 10 % el daño mágico de Veneno y un 30 % el de Pantano Venenoso."]
+
+["7237"]
+revision = 34561
+source = "Valor Sentimental"
+title = ["Please Find the Token of Memory", "Valor Sentimental"]
+description = ["Help Katrin Wigner recover the missing box and collect Sea Stones for Jurgen in Prontera.", "Ayuda a Katrin Wigner a recuperar la caja perdida y reúne Piedras del Mar para Jurgen en Prontera."]

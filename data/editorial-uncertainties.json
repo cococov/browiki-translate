@@ -2475,6 +2475,18 @@
     }
   },
   {
+    "page": 7235,
+    "revision": 41088,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "quest:5448–5468": "QuestInfo 5448–5452 gives Request from Chief Guard / Solicitud del Jefe de la Guardia. Journal entries 5453–5468 give the four rescue branches. Navi_Npc 23422, 23423, 23425, 23426, 23428, 23429, 23431, 23433–23438 provide the actor coordinates and Erros / Erros / Eryus. Attendant Bell uses the English label in Spanish too (24483)."
+    },
+    "provisionalTerms": []
+  },
+  {
     "page": 7236,
     "revision": 27867,
     "locales": [
@@ -2488,6 +2500,21 @@
       "dialogue:chest": "Client dialogue h4F8Bw confirms the chest code. Follow the instruction to speak to Helmut before using the teleport item."
     },
     "provisionalTerms": []
+  },
+  {
+    "page": 7237,
+    "revision": 34561,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "quest:14487": "LATAM QuestInfo 14487 names this quest Please Find the Token of Memory / Valor Sentimental / Valor Sentimental. Navi_Npc 23640 and 23639 place Katrin and Jurgen at prt_cas_q (96, 7) and (95, 9). Navi_Npc 23643 and 23644 identify Maid / Criada and Furniture Deliveryman / Repartidor de Muebles.",
+      "reward:split": "The source has a malformed first number and labels both amounts Base EXP. The infobox totals minus the final 200,000 of each imply 1,000,000 Base and 500,000 Job EXP for the first delivery. Server confirmation is pending."
+    },
+    "provisionalTerms": [
+      "reward:split"
+    ]
   },
   {
     "page": 7304,
@@ -2730,6 +2757,21 @@
       "monster:1629,3810–3816": "The regional name index gives Hill Wind, King Poring, Goldling, Amering and four Enriched Porings by ID. Instance dialogue 10e5c666962949f139316aab7918a9d17f3e4eb8591e7e043d8e60741b4bdfd9 uses Hugh Goldling / Goldling enorme (nTLMCA) and Huge Amering / Amering enorme (oDLMCA) for the two intermediate bosses. Clothing enchantment material, cost and destruction on failure come from the source revision.",
       "npc:20941,20942": "Navi_Npc places the Veggie Enchanter and Emily at prt_fild05 (174, 238) and (145, 235). Instance dialogue hjLMCA names the Blue Light Column / Columna de luz azul."
     }
+  },
+  {
+    "page": 7895,
+    "revision": 39843,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "item:23342–23347": "Client one-day envelopes give the three levels of Consignment Merchant Envelope / Consignación Sobre Mercante and Personal Shopper Envelope / Sobre Personal Shopper. The source omits duration. QuestInfo 8354 supplies the full street stall staffer quest name. The class is Merchant / Comerciante (job 5).",
+      "shop:restrictions": "The pinned revision limits each account to one shop of each type. RODEX returns unsold items without its usual weight restriction. The 5% rate from 10,000,001 zeny follows this source, not verified against server behavior."
+    },
+    "provisionalTerms": [
+      "shop:restrictions"
+    ]
   },
   {
     "page": 8108,
@@ -3167,6 +3209,21 @@
     }
   },
   {
+    "page": 9016,
+    "revision": 49867,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:festival": "Client dialogue 019d8, rows AMLrCw, PcLrCw, SsLrCw and WMLrCw name Arles Orléans, Cloudy / Nublado, Rainy / Lluviosa and Beryl. JsLrCw confirms 15 sprays. HcLrCw and client item 31476 identify the costume hat.",
+      "reward:odds": "bROWiki rates total 116%. Both 31% rows are retained. The source event ended on 28 September 2026 on bRO. LATAM availability and rates are not inferred."
+    },
+    "provisionalTerms": [
+      "reward:odds"
+    ]
+  },
+  {
     "page": 9028,
     "revision": 49890,
     "locales": [
@@ -3412,6 +3469,22 @@
     },
     "provisionalTerms": [
       "skill:unspecified"
+    ]
+  },
+  {
+    "page": 9355,
+    "revision": 47501,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "instance:sonho_sombrio": "QuestInfo 16215–16219 gives The Shadowed Dream / El Sueño Sombrío. Entrance menu 79W2CA says Sueños y Sombras in Spanish. Navi_Npc 24874 and 24875 give Loreche and Eugenie. In the correct instance script bee9e, OV24CA names Pimpernel / Pimpinela, /1y4CA names Campanella / Campanela and 7V24CA confirms 50 Teeth of Jitterbug (item 6719).",
+      "monster:3073": "The instance announces Awakened Pere / Gran Pere at uV24CA. AV24CA identifies a separate Mushroom / Hongo, which the source links to the boss ID. Preserve the contextual label.",
+      "monster:variants": "The client calls the enemies Pere and Jitterbug (DIwB through D4wB, CowB, C4wB). The six variant names follow bROWiki, not additional verified client names."
+    },
+    "provisionalTerms": [
+      "monster:variants"
     ]
   },
   {
@@ -3707,6 +3780,20 @@
     ]
   },
   {
+    "page": 10053,
+    "revision": 52057,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "navigation:traders": "Navi_Npc 24489 places Nillem at pub_cat (86, 105). Inside ba_in01, 24486 and 24487 separate Epsilon and Upsilon at (87, 383) and (87, 380). 24488, 24259 and 24260 confirm Cuberain / Lluvubo, Spiera and Liza. Navigator Ginger (28572) and Butterfly Merchant (28133) use ba_in01 instead of ba_in.",
+      "map:tartaros": "LATAM mapInfo identifies ba_2whs01 as Tartaros Storage Upper Floor and ba_2whs02 as Lower Floor. The source mistakenly links both to ba_2whs02.",
+      "item:1000105": "Automodule / Automódulo is the generic name attested in the client item names 1000105–1000108."
+    },
+    "provisionalTerms": []
+  },
+  {
     "page": 10099,
     "revision": 43684,
     "locales": [
@@ -3717,6 +3804,20 @@
       "npc:24523": "The client labels Tamarin at ba_maison (70, 145), as does the source daily-quest table. The introduction points one tile away at (71, 145).",
       "npc:24552": "The client labels Library Manager Beta / Bibliotecaria Beta at ba_lib (157, 19), as does the source daily-quest table. Both main quest steps use the adjacent (157, 18)."
     }
+  },
+  {
+    "page": 10100,
+    "revision": 47334,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:24489": "Court Magician Nillem is at pub_cat (86, 105) in Navi_Npc. Other contacts follow 24435, 24434, 24361, 24552, 24523, 24494, 24279 and 24283. Dialogue K2DNBw identifies Cleaning Robot Ømega.",
+      "quest:daily": "QuestInfo 17339, 5893–5900, 8590–8595, 3392, 11634–11639, 17359, 17361, 17376 and 17379 give the regional quest names. Pitaya colors follow QuestInfo 8590–8594.",
+      "monster:cleaners": "IDs 20634 and 20633 correspond to D5EB and DpEB, both called Broken Cleaner in English. The bucket and pipe descriptions are from the pinned source."
+    },
+    "provisionalTerms": []
   },
   {
     "page": 10101,
@@ -3836,6 +3937,18 @@
     }
   },
   {
+    "page": 10305,
+    "revision": 51763,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "class:previous": "JT_RANGER identifies Ranger / Errante / Sentinela. Client items 24832–24835 supply Windhawk gear names."
+    },
+    "provisionalTerms": []
+  },
+  {
     "page": 10308,
     "revision": 50787,
     "locales": [
@@ -3856,6 +3969,38 @@
     "notes": {
       "npc:27230": "The regional NPC list spells the first actor Rody and names Máquina-E as E-type Gear / Engranaje tipo E. The regional dialogue SHVtDA names Maura and 8PtuDA names Maura Dash."
     }
+  },
+  {
+    "page": 10318,
+    "revision": 52100,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "class:JT_DRAGON_KNIGHT": "Client job 4252 identifies Dragon Knight / Caballero Dragón / Cavaleiro Draconiano. Client items 29460–29463 provide the costume enchantment labels, including Lorde in Spanish.",
+      "item:21042": "The attack speed table uses a generic two-handed sword icon and a category penalty of −15. Retain the type as the label. There is no regional item name for this ID in the local catalog."
+    },
+    "provisionalTerms": [
+      "item:21042"
+    ]
+  },
+  {
+    "page": 10321,
+    "revision": 49147,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "quest:dragon": "Dialogue DtRlDA requires a party of one. Dialogue I9RlDA admits only the party leader. Navi_Npc 27224 and 27225 distinguish Oscar at gef_fild08 55/97 and Letizia / Leticia at 58/101. The mount NPC is 19018.",
+      "quest:hp": "Dialogue jO5rDA asks for the HP percentage remaining as a dynamic value. The pinned guide gives 91%. Follow the value on screen.",
+      "monster:20876": "Gold Acidus / Ácidus dorado is attested by client cokB and quest 60469. The event-specific sprite ID is provisional. Dialogue je5rDA calls Letizia Red Dragon Queen / Reina Dragón de Fuego. Detardeurus is the source form name."
+    },
+    "provisionalTerms": [
+      "quest:hp",
+      "monster:20876"
+    ]
   },
   {
     "page": 10340,
@@ -5286,6 +5431,21 @@
     },
     "provisionalTerms": [
       "requirements:finish"
+    ]
+  },
+  {
+    "page": 11116,
+    "revision": 49774,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:27805": "Grape / Uvo is at aldebaran (110, 70). Dialogue mjxMDQ and mzxMDQ distinguish queuing from entry. Inside the instance both locales use Grape and Deporte (bd5e81f, lines 715 and 719, zero based). The quiz offers Everyone was a Novice / Todos eran Novices and permits retries (dRVgDQ).",
+      "quest:answers": "The menu strings come from the regional client. The mapping of questions to correct options follows the Portuguese guide and needs confirmation on the server."
+    },
+    "provisionalTerms": [
+      "quest:answers"
     ]
   },
   {

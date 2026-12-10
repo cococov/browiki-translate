@@ -101,10 +101,12 @@ def localize_links(document, mark_infoboxes=False, preserve_presentation=False):
 
 NOVICE_REWARD_PAGES = {2324, 2325, *range(4875, 4882)}
 FORGING_REVISIONS = {539: 46755, 541: 46757, 542: 46758, 543: 46756, 544: 46759, 545: 46754, 546: 46760}
-REVIEWED_DESTINATION_PAGES = FORGING_REVISIONS.keys() | {93, 119, 123, 124, 1998, 2127, 2133, 2247, 2293, 2300, 2326, 3021, 4874, 6358, 7549, 9902, 10102, 10506, 10512, 10517, 11068, 11069, 11070, 11071, 11072, 11073, 11898} | NOVICE_REWARD_PAGES
+REVIEWED_DESTINATION_PAGES = FORGING_REVISIONS.keys() | {93, 119, 123, 124, 1998, 2127, 2133, 2247, 2293, 2300, 2326, 3021, 4874, 6358, 7549, 9902, 10053, 10102, 10506, 10512, 10517, 11068, 11069, 11070, 11071, 11072, 11073, 11898} | NOVICE_REWARD_PAGES
 
 
 def reviewed_article_href(page, label, href, revision=None):
+    if (page, revision, label) == (10053, 52057, "Armazém Tártaro - 1º andar"):
+        return href.replace("/map/ba_2whs02/", "/map/ba_2whs01/")
     if (page, revision, label, href) == (11068, 48923, "Mestres Taekwons", "/wiki/1792"):
         return "/wiki/8556"
     if (page, revision, label, href) == (11069, 48925, "Espiritualistas", "/wiki/1793"):
@@ -281,6 +283,18 @@ def update_skill_prerequisite(document, page, revision):
 # Coordinates from client Navi_Npc, keyed by the bROWiki page, revision and source marker.
 # 17898 is the ruler of Moscovia. 21585 is Rachel's Madogear Manager.
 REVIEWED_COORDINATES = {
+    (11116, 49774): {("aldebaran", "110", "69"): ("aldebaran", "110", "70")},
+    (7237, 34561): {
+        ("prt_cas_q", "97", "6", "No quarto dos Wigner, fale com Katrin Wigner"): ("prt_cas_q", "96", "7"),
+        ("prt_cas_q", "97", "6", "Converse com Jurgen Wigner, no Palácio"): ("prt_cas_q", "95", "9"),
+    },
+    (10100, 47334): {("pub_cat", "85", "105"): ("pub_cat", "86", "105")},
+    (10053, 52057): {
+        ("pub_cat", "85", "105"): ("pub_cat", "86", "105"),
+        ("ba_in01", "87", "383", "Upsilon"): ("ba_in01", "87", "380"),
+        ("ba_in", "30", "264"): ("ba_in01", "30", "264"),
+        ("ba_in", "87", "389"): ("ba_in01", "87", "389"),
+    },
     # Server and Landscape Painting, LATAM Navi_Npc 27807 and 27812.
     (11115, 49743): {
         ("payon", "195", "119"): ("payon", "197", "119"),
@@ -375,6 +389,24 @@ REVIEWED_COORDINATES = {
         ("lhz_in01", "276", "234"): ("lhz_in01", "277", "234"),  # Rekenber Guard
     },
     (2152, 27827): {("lou_fild01", "225", "348"): ("lou_fild01", "224", "348")},  # Lady (17783)
+    (10321, 49147): {
+        ("gef_fild08", "54", "101", "Encontre Oscar"): ("gef_fild08", "55", "97"),  # Oscar 27224
+        ("gef_fild08", "54", "101", "Nos arredores de"): ("gef_fild08", "58", "101"),  # Letizia 27225
+    },
+    (7235, 41088): {
+        ("prt_q", "153", "323"): ("prt_q", "156", "324"),  # Guard Captain 23422
+        ("prt_q", "235", "314"): ("prt_q", "235", "315"),  # Sanctuary Knight 23429
+        ("prt_q", "76", "98"): ("prt_q", "77", "98"),  # Young Man 23425
+        ("prt_q", "141", "304"): ("prt_q", "140", "304"),  # Soldier 23433
+        ("prt_q", "67", "336"): ("prt_q", "68", "336"),  # Soldier 23434
+        ("prt_q", "79", "103"): ("prt_q", "79", "102"),  # Soldier 23435
+        ("prt_q", "39", "260"): ("prt_q", "38", "261"),  # Erros 23436
+        ("prt_q", "231", "309"): ("prt_q", "231", "310"),  # Erros 23437
+        ("prt_q", "109", "164", "Fale com a Moça atrás do prédio dos"): ("prt_q", "108", "164"),  # Woman 23438
+        ("prt_q", "275", "242"): ("prt_q", "276", "242"),  # Girl 23426
+        ("prt_q", "230", "316"): ("prt_q", "229", "317"),  # Girl 23428
+        ("prt_q", "55", "346"): ("prt_q", "57", "346"),  # Girl 23431
+    },
     (2202, 43891): {("mosk_in", "131", "192"): ("mosk_in", "131", "92")},
     (132, 47468): {("rachel", "106", "13"): ("rachel", "106", "134")},
     # 14208 is the Sapha who opens the Nightmare route.
@@ -455,7 +487,7 @@ def prepare(source, *, mark_infoboxes=False, preserve_presentation=False):
         for link in document.iter("a"):
             href = link.get("href")
             if href:
-                link.set("href", reviewed_article_href(source["id"], link.text, href, source.get("sourceRevision")))
+                link.set("href", reviewed_article_href(source["id"], link.text_content() if source["id"] == 10053 else link.text, href, source.get("sourceRevision")))
     if source.get("id") == 9902:
         for image in document.iter("img"):
             if url := clan_ingredient_icon(image):

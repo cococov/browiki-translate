@@ -167,7 +167,7 @@ def main():
         dirty = update_skill_prerequisite(translated, page, source["sourceRevision"])
         for old, new in zip(original.iter(), translated.iter(), strict=True):
             if page in REVIEWED_DESTINATION_PAGES and new.tag == "a" and new.get("href"):
-                href = reviewed_article_href(page, old.text, new.get("href"), source["sourceRevision"])
+                href = reviewed_article_href(page, old.text_content() if page == 10053 else old.text, new.get("href"), source["sourceRevision"])
                 if href != new.get("href"):
                     new.set("href", href)
                     dirty = True
@@ -178,6 +178,9 @@ def main():
             if old.tag != new.tag or protected_attrs(old) != protected_attrs(new):
                 raise ValueError(f"Structure mismatch in {locale}/{page}")
             exp = experience(old, locale)
+            if (exp and (page, source["sourceRevision"]) == (7237, 34561)
+                    and normalize(old.tail or "") == "base e 10"):
+                exp = ("Job EXP" if locale == "en" else "EXP de clase", exp[1])
             anchor = old if old.tag == "a" else old.getparent()
             linked_labels = reviewed_links.get(anchor.get("href"), {}) if anchor is not None and anchor.tag == "a" else {}
             for attr, src, current in edition_fields(old, new):
