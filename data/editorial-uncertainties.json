@@ -6573,6 +6573,17 @@
     "provisionalTerms": []
   },
   {
+    "page": 10957,
+    "revision": 52140,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "quest:18085": "LATAM journal 18085 supplies the titles. Navi_Npc 27518, 27598, 27685, 27541, 27548 and 27742 distinguish the fixed NPCs from the sparks. Quest entries 11725, 11733, 8692 and 8718 locate the sparks, water supply and Horim."
+    }
+  },
+  {
     "page": 10966,
     "revision": 52356,
     "locales": [
@@ -7108,6 +7119,20 @@
     ]
   },
   {
+    "page": 11849,
+    "revision": 52342,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "quest:totals": "The 13 quest rewards in bROWiki sum to 49,000,000 Job EXP and 243 petals, while its overview lists 34,000,000 and 244. Both figures are identified in each edition pending LATAM confirmation."
+    },
+    "provisionalTerms": [
+      "quest:totals"
+    ]
+  },
+  {
     "page": 11852,
     "revision": 51952,
     "locales": [
@@ -7162,6 +7187,18 @@
       "item:400381",
       "item:312448"
     ]
+  },
+  {
+    "page": 11881,
+    "revision": 52348,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:28634": "LATAM Navi_Npc 28634 and the research quest between Hoyoyo and Vellgunde Laboratory place Vellgunde at icas_in 185 63. The other 33 56 marker belongs to Horiryu.",
+      "quest:daily-rewards": "Daily reset at 04:00. Base EXP at level 200 must retain its level condition. Berbergand asks for four distinct materials, including 10 Calapi."
+    }
   },
   {
     "page": 11897,

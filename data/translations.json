@@ -19536,7 +19536,7 @@
     "htmlFile": "es/2306-4a3090c5f9083508ee4f.html"
   },
   {
-    "localModifiedAt": "2026-12-10T15:20:12.404Z",
+    "localModifiedAt": "2026-12-10T15:26:46.345Z",
     "id": 2307,
     "locale": "en",
     "sourceRevision": 52170,
@@ -19544,10 +19544,10 @@
     "description": "This retired quest line let players rebuild Morroc, transport supplies and earn Morocc Merits.",
     "automatic": true,
     "sourceImportedAt": "2026-12-10T15:14:34.415Z",
-    "htmlFile": "en/2307-4ad024fc099a6870bb1f.html"
+    "htmlFile": "en/2307-9633d6f56f2473d4b6a3.html"
   },
   {
-    "localModifiedAt": "2026-12-10T15:20:12.404Z",
+    "localModifiedAt": "2026-12-10T15:26:46.345Z",
     "id": 2307,
     "locale": "es",
     "sourceRevision": 52170,
@@ -19555,7 +19555,7 @@
     "description": "Estas misiones, ya retiradas del juego, permitían reconstruir Morroc, transportar suministros y obtener Méritos marroquíes.",
     "automatic": true,
     "sourceImportedAt": "2026-12-10T15:14:34.415Z",
-    "htmlFile": "es/2307-0ea839a5e9a8f46b00aa.html"
+    "htmlFile": "es/2307-a77b6cba19fd35bc7715.html"
   },
   {
     "localModifiedAt": "2026-12-10T14:46:41.493Z",
@@ -27066,7 +27066,7 @@
     "htmlFile": "es/9664-9a7f9f29a930642929d0.html"
   },
   {
-    "localModifiedAt": "2026-12-10T15:14:34.415Z",
+    "localModifiedAt": "2026-12-10T15:23:42.759Z",
     "id": 9680,
     "locale": "en",
     "sourceRevision": 52176,
@@ -27074,10 +27074,10 @@
     "description": "JoyCoins are virtual currencies purchased through a real cash payment.",
     "automatic": true,
     "sourceImportedAt": "2026-12-10T15:14:34.415Z",
-    "htmlFile": "en/9680-34183558761072d293b4.html"
+    "htmlFile": "en/9680-8bd9fe8ee5c25aa1986e.html"
   },
   {
-    "localModifiedAt": "2026-12-10T15:14:34.415Z",
+    "localModifiedAt": "2026-12-10T15:23:42.759Z",
     "id": 9680,
     "locale": "es",
     "sourceRevision": 52176,
@@ -27085,7 +27085,7 @@
     "description": "JoyCoins son monedas virtuales adquiridas a través de un pago en dinero real.",
     "automatic": true,
     "sourceImportedAt": "2026-12-10T15:14:34.415Z",
-    "htmlFile": "es/9680-f82aea4e558452f63647.html"
+    "htmlFile": "es/9680-5a778db0ec9e1d8740c3.html"
   },
   {
     "localModifiedAt": "2026-12-10T14:33:18.805Z",
@@ -27912,24 +27912,24 @@
     "htmlFile": "es/10099-70d5b16e818ad5f84cc1.html"
   },
   {
-    "localModifiedAt": "2026-12-10T15:19:57.392Z",
+    "localModifiedAt": "2026-12-10T15:22:54.560Z",
     "id": 10100,
     "locale": "en",
     "sourceRevision": 52352,
     "title": "Adventures in the Mansion",
     "description": "Find the daily quests in Varmunt’s Mansion, their prerequisites, hunting targets and rewards.",
     "sourceImportedAt": "2026-12-10T15:14:34.415Z",
-    "htmlFile": "en/10100-b357893dddb8d2bce596.html"
+    "htmlFile": "en/10100-4c0927ecc311663c3377.html"
   },
   {
-    "localModifiedAt": "2026-12-10T15:19:57.392Z",
+    "localModifiedAt": "2026-12-10T15:22:54.560Z",
     "id": 10100,
     "locale": "es",
     "sourceRevision": 52352,
     "title": "Aventuras en la mansión",
     "description": "Consulta los requisitos, objetivos y recompensas de las misiones diarias de la Mansión de Varmunt.",
     "sourceImportedAt": "2026-12-10T15:14:34.415Z",
-    "htmlFile": "es/10100-7902a8684280847e643f.html"
+    "htmlFile": "es/10100-131dc879bb7885aa64e3.html"
   },
   {
     "localModifiedAt": "2026-12-03T18:58:57.000Z",
@@ -32110,26 +32110,24 @@
     "htmlFile": "es/10940-ac0160fb64585ce12c6c.html"
   },
   {
-    "localModifiedAt": "2026-12-10T15:14:34.415Z",
+    "localModifiedAt": "2026-12-10T15:26:46.345Z",
     "id": 10957,
     "locale": "en",
     "sourceRevision": 52140,
-    "title": "The Path of Prayer",
-    "description": "When they arrive at Rachel, small protests take place throughout the city, intensificing the conflicts between the indigenous communities and the faithful of Freya.",
-    "automatic": true,
+    "title": "Direction of Prayer",
+    "description": "Follow the last signal from Illusion to Rachel, earn 1,000 reputation points in Gray Wolf Village and investigate the High Priest’s Villa.",
     "sourceImportedAt": "2026-12-10T15:14:34.415Z",
-    "htmlFile": "en/10957-6e5b14c7787c686cdc4b.html"
+    "htmlFile": "en/10957-a0e460f31117c2492557.html"
   },
   {
-    "localModifiedAt": "2026-12-10T15:14:34.415Z",
+    "localModifiedAt": "2026-12-10T15:26:46.345Z",
     "id": 10957,
     "locale": "es",
     "sourceRevision": 52140,
-    "title": "El camino de la oración",
-    "description": "Al llegar a Rachel, pequeños protestos se producen por toda la ciudad, intensificando los conflictos entre las comunidades indígenas y los fieles de Freya.",
-    "automatic": true,
+    "title": "Camino de la Oración",
+    "description": "Sigue la última señal de Ilusión hasta Rachel, consigue 1.000 puntos de reputación en el Pueblo del Lobo Gris e investiga la Mansión del Sumo Sacerdote.",
     "sourceImportedAt": "2026-12-10T15:14:34.415Z",
-    "htmlFile": "es/10957-b449ba920a39de4a1e3e.html"
+    "htmlFile": "es/10957-066897c0b08bee345a9e.html"
   },
   {
     "localModifiedAt": "2026-12-10T15:14:34.415Z",
@@ -34514,26 +34512,24 @@
     "htmlFile": "es/11845-63e89bd949438b39b258.html"
   },
   {
-    "localModifiedAt": "2026-12-10T15:14:34.415Z",
+    "localModifiedAt": "2026-12-10T15:25:57.303Z",
     "id": 11849,
     "locale": "en",
     "sourceRevision": 52342,
     "title": "Issgard",
-    "description": "To ensure that he and his followers never again threaten the Midgard continent, the region was sealed by an impenetrating barrier.",
-    "automatic": true,
+    "description": "Join the Eagle Patrol in Issgard and infiltrate the Serpent’s Nest. Start at base level 200 in Gray Wolf Village.",
     "sourceImportedAt": "2026-12-10T15:14:34.415Z",
-    "htmlFile": "en/11849-ff99ab4786c22163552e.html"
+    "htmlFile": "en/11849-b88a78a811afcd1c72ab.html"
   },
   {
-    "localModifiedAt": "2026-12-10T15:14:34.415Z",
+    "localModifiedAt": "2026-12-10T15:25:57.303Z",
     "id": 11849,
     "locale": "es",
     "sourceRevision": 52342,
     "title": "Isgard",
-    "description": "Para asegurarse de que él y sus seguidores nunca vuelvan a amenazar el continente de Midgard, la región fue segada por una barrera inmejorable.",
-    "automatic": true,
+    "description": "Únete a la Patrulla del Águila en Isgard e infíltrate en el Nido de la Serpiente. Empieza en el Pueblo del Lobo Gris a partir del nivel base 200.",
     "sourceImportedAt": "2026-12-10T15:14:34.415Z",
-    "htmlFile": "es/11849-f049015d7dd4949ff9ac.html"
+    "htmlFile": "es/11849-6c05776d11c45147f393.html"
   },
   {
     "localModifiedAt": "2026-12-10T14:36:51.782Z",
@@ -34594,7 +34590,7 @@
     "htmlFile": "es/11853-26fbb2c148afaea7d819.html"
   },
   {
-    "localModifiedAt": "2026-12-10T15:14:34.415Z",
+    "localModifiedAt": "2026-12-10T15:23:42.759Z",
     "id": 11854,
     "locale": "en",
     "sourceRevision": 52346,
@@ -34602,10 +34598,10 @@
     "description": "Infiltrate the airship used by Illusion and destroy the main core that controls its flight.",
     "automatic": true,
     "sourceImportedAt": "2026-12-10T15:14:34.415Z",
-    "htmlFile": "en/11854-48b0994e877a0b1b81fc.html"
+    "htmlFile": "en/11854-76361ed3a2c03897799b.html"
   },
   {
-    "localModifiedAt": "2026-12-10T15:14:34.415Z",
+    "localModifiedAt": "2026-12-10T15:23:42.759Z",
     "id": 11854,
     "locale": "es",
     "sourceRevision": 52346,
@@ -34613,7 +34609,7 @@
     "description": "Infíltrate en la aeronave de Ilusión y destruye el núcleo principal que controla el vuelo.",
     "automatic": true,
     "sourceImportedAt": "2026-12-10T15:14:34.415Z",
-    "htmlFile": "es/11854-8f246548904fd8f7d05e.html"
+    "htmlFile": "es/11854-8d3262ce3c881b177629.html"
   },
   {
     "localModifiedAt": "2026-12-10T15:14:34.415Z",
@@ -34750,26 +34746,24 @@
     "htmlFile": "es/11875-8567e012a81c0ae19cd6.html"
   },
   {
-    "localModifiedAt": "2026-12-10T15:19:57.392Z",
+    "localModifiedAt": "2026-12-10T15:25:57.303Z",
     "id": 11881,
     "locale": "en",
     "sourceRevision": 52348,
     "title": "Adventures in Issgard",
     "description": "Check the daily quests in Issgard and the Serpent’s Nest, including level requirements, reputation and rewards.",
-    "automatic": true,
     "sourceImportedAt": "2026-12-10T15:14:34.415Z",
-    "htmlFile": "en/11881-80eb04fb5ff1dc7956c1.html"
+    "htmlFile": "en/11881-7aa11c1210d8ddf9a51c.html"
   },
   {
-    "localModifiedAt": "2026-12-10T15:19:57.392Z",
+    "localModifiedAt": "2026-12-10T15:25:57.303Z",
     "id": 11881,
     "locale": "es",
     "sourceRevision": 52348,
     "title": "Aventuras en Isgard",
     "description": "Consulta las misiones diarias de Isgard y el Nido de la Serpiente, sus requisitos de nivel, la reputación y las recompensas.",
-    "automatic": true,
     "sourceImportedAt": "2026-12-10T15:14:34.415Z",
-    "htmlFile": "es/11881-261d3fb22d1ce5fddd78.html"
+    "htmlFile": "es/11881-cc136ef2cf69c6be9e3b.html"
   },
   {
     "localModifiedAt": "2026-12-10T15:19:57.392Z",

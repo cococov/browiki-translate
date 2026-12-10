@@ -1,16 +1,16 @@
 # Relevo de la revisión trilingüe de Ragnarok Online LATAM
 
-El PR de `fix/revision-trilingue-avance` entrega el corte confirmado de **3.324 ediciones firmadas**. Los lotes locales 119 a 131 parten de `a71dd742` y suman 234 lecturas. Quedan 266. El borrador [#4](https://github.com/cococov/browiki-translate/pull/4) conserva el corte anterior.
+Los lotes 119 a 131 parten de `a71dd742`. La actualización del 10 de diciembre incorpora 4 artículos, 106 revisiones y 6 redirecciones. El lote 132 quedó en pausa antes de la actualización.
 
 ## Estado comprobado
 
 | Medida | Avance |
 |---|---:|
-| Revisiones portuguesas cotejadas | 1.912 |
-| Ediciones ES/EN cotejadas con el original | 3.824 |
-| Lectura completa y firma válida para el contenido guardado | 3.558 |
-| Lectura pendiente | 266 |
-| Artículos pendientes | 133, en ambos idiomas |
+| Revisiones portuguesas cotejadas | 1.916 |
+| Ediciones ES/EN cotejadas con el original | 3.832 |
+| Lectura completa y firma válida para el contenido guardado | 3.578 |
+| Lectura pendiente | 254 |
+| Artículos pendientes | 127, en ambos idiomas |
 
 El commit de relevo original, `deb215d7`, tenía 2.816 firmas. El registro durable de cobertura está en `data/editorial-review.tsv` y los hashes de cada lectura en `data/editorial-signoffs.json`. La cola vigente está en `.cache/editorial-audit/relevo/pendientes.tsv`, con ID, títulos, revisión e idioma. `.cache/editorial-audit/relevo/inventario.py` genera una vista ordenada por número de palabras en portugués.
 
@@ -18,7 +18,7 @@ El commit de relevo original, `deb215d7`, tenía 2.816 firmas. El registro durab
 
 Se verificaron en cada idioma los botones `/navi mosk_in 131/92`, del zar en la misión 2202 (bROWiki 43891, Navi_Npc 17898), y `/navi rachel 106/134`, del encargado de mecas en la ficha 132 (bROWiki 47468, Navi_Npc 21585). El script local `.cache/editorial-audit/relevo/check-navi.py` comprueba las páginas compiladas, incluida la ausencia de las coordenadas anteriores.
 
-La captura `.cache/editorial-audit/clean131final` reproduce las 3.824 ediciones, incluidas las 3.558 firmadas. Al corregir coordenadas, sincroniza también `data/article-presentation.json` con los marcadores de `prepare(payload, preserve_presentation=True)` para que se genere el botón. Para compilar y comprobar rutas, secciones, coordenadas y mecánicas:
+La regeneración conserva la base original del registro y toma de `data/source-baselines.json` las revisiones portuguesas posteriores. Conserva el historial Git de esos commits. Al corregir coordenadas, sincroniza también `data/article-presentation.json` con los marcadores de la revisión.
 
 ```sh
 audit=.cache/editorial-audit

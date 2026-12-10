@@ -14,6 +14,14 @@ from translate_articles import reviewed_coordinate
 ROOT = Path(__file__).resolve().parents[1]
 # Each expression belongs to one row or paragraph in the cited revision.
 CASES = (
+    (12012, 52186, "li", r"Este livro não é uma instância",
+     r"This book is not an instance", r"Este libro no es una instancia"),
+    (12013, 52156, "li", r"Este livro não é uma instância",
+     r"This book is not an instance", r"Este libro no es una instancia"),
+    (12014, 52157, "li", r"Este livro é uma instância",
+     r"This book takes place in an instance", r"Este libro se desarrolla en una instancia"),
+    (12015, 52158, "li", r"Este livro é uma instância",
+     r"This book takes place in an instance", r"Este libro se desarrolla en una instancia"),
     (8503, 52098, "li", r"nível 2 ao custo de 1\.000 Fragmento de Sonho",
      r"level 2 for 1,000 × Dream Fragment", r"nivel 2 a cambio de 1\.000 × Fragmento de Sueño"),
     (10969, 47825, "block", r"Dois jogadores.*até 3 segundos",

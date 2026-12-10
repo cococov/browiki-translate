@@ -6536,5 +6536,98 @@
     "wiki-start": [
       "libros-fantasticos"
     ]
+  },
+  "2307:en": {
+    "user-content-Tijolos": [
+      "the-tile"
+    ],
+    "user-content-Cordas": [
+      "the-cord"
+    ],
+    "user-content-Madeiras": [
+      "the-wood"
+    ],
+    "user-content-Tijolos_2": [
+      "the-tile-2"
+    ],
+    "user-content-Cordas_2": [
+      "the-cord-2"
+    ],
+    "user-content-Madeiras_2": [
+      "the-wood-2"
+    ],
+    "user-content-Transporte_de_Oper.C3.A1rio": [
+      "transportation-of-workers"
+    ],
+    "user-content-Lanche": [
+      "lanche"
+    ],
+    "user-content-Expurgando_a_Terra": [
+      "exhausting-the-earth"
+    ]
+  },
+  "2307:es": {
+    "user-content-Tijolos": [
+      "titulos"
+    ],
+    "user-content-Cordas": [
+      "cordas"
+    ],
+    "user-content-Madeiras": [
+      "madeiras"
+    ],
+    "user-content-Tijolos_2": [
+      "titulos-2"
+    ],
+    "user-content-Cordas_2": [
+      "cordas-2"
+    ],
+    "user-content-Madeiras_2": [
+      "madeiras-2"
+    ],
+    "user-content-Transporte_de_Oper.C3.A1rio": [
+      "transporte-de-operario"
+    ],
+    "user-content-Lanche": [
+      "lanche"
+    ],
+    "user-content-Expurgando_a_Terra": [
+      "expurgir-la-tierra"
+    ]
+  },
+  "10216:en": {
+    "user-content-N.C3.ADveis_de_Contamina.C3.A7.C3.A3o": [
+      "levels-of-pollution"
+    ],
+    "user-content-Mec.C3.A2nica_da_Batalha": [
+      "mechanics-of-battle"
+    ]
+  },
+  "10216:es": {
+    "user-content-N.C3.ADveis_de_Contamina.C3.A7.C3.A3o": [
+      "nivel-de-contaminacion"
+    ],
+    "user-content-Mec.C3.A2nica_da_Batalha": [
+      "mecanica-de-la-batalla"
+    ]
+  },
+  "11881:en": {
+    "user-content-Miss.C3.B5es_em_Issgard": [
+      "the-missions-in-issgard"
+    ],
+    "user-content-Miss.C3.B5es_no_Ninho_da_Serpente": [
+      "mission-in-the-snake-nine"
+    ]
+  },
+  "11881:es": {
+    "wiki-start": [
+      "aventuras-en-issgard"
+    ],
+    "user-content-Miss.C3.B5es_em_Issgard": [
+      "misiones-en-issgard"
+    ],
+    "user-content-Miss.C3.B5es_no_Ninho_da_Serpente": [
+      "misiones-en-el-nino-de-la-serpiente"
+    ]
   }
 }

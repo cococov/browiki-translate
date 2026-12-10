@@ -2154,8 +2154,8 @@ id	locale	source_revision	edition_sha256	source_fields	changed_text	changed_tail
 2305	es	31855	2f82db8ec31c5c49fe8a6533e55e18010266d0e4d58921247fbdbedab41f7428	57	21	3	0	0	title,description				guide:96	reviewed
 2306	en	40639	68b9eadc80fdad5366eb2027a8413e868da617a04d9e3cd825c34e09c2ae7c72	147	63	17	0	0	description			monster:Celine,npc:24883	monster:2987,monster:2988,monster:2989,monster:2990,monster:2991,monster:2992,monster:2993,monster:2994,monster:2995,monster:2996,monster:2997	reviewed
 2306	es	40639	0e5f99a625e48703c67e13ec54c536ec4c0daa9aeff28af0a230261bd783cfe8	147	64	16	0	0	title,description		corrected=2	monster:Celine,npc:24883	monster:2987,monster:2988,monster:2989,monster:2990,monster:2991,monster:2992,monster:2993,monster:2994,monster:2995,monster:2996,monster:2997	reviewed
-2307	en	52170	bfcfdd31ffbc62ecf25ef8a3250eaac537111132765ae8933ddf993a4b8c593b	295					description				instance:memorias_sarah	screened
-2307	es	52170	68889ec36a9fbc517b38a0e1d91f55a6279950a0187bf056d45d9813aea77681	295					description				instance:memorias_sarah	screened
+2307	en	52170	10e3d4ff2f59cc7619ce96650a53d6bd5e9589f91d2351f26d85159eb0e805a8	295					description				instance:memorias_sarah	screened
+2307	es	52170	882673e0e19fa9540a75aadf5db1147afc8ae088377475ca4ff814ca8077fa7d	295					description				instance:memorias_sarah	screened
 2308	en	37398	48d2e367acb86b0174c2d115704d1a141486ff1bd491746a808e7cd925bb0fec	135	57	9	0	0	title,description				instance:caverna_mors,instance:ilha_bios,instance:ninho_nidhogg,instance:templo_demonio_rei	reviewed
 2308	es	37398	22455c31168254b45e2375107be3255eb50fd862464f5dd9f37ef047284a5b29	135	57	11	0	0	title,description				instance:caverna_mors,instance:ilha_bios,instance:ninho_nidhogg,instance:templo_demonio_rei	reviewed
 2309	en	27852	4a43390c78762116399865bd9c1ec170e9eb6091181b18c7a6653d9f8ff4e496	87	29	6	0	0	title,description				instance:caverna_mors,instance:ilha_bios,instance:ninho_nidhogg,instance:templo_demonio_rei	reviewed
@@ -2972,8 +2972,8 @@ id	locale	source_revision	edition_sha256	source_fields	changed_text	changed_tail
 9641	es	36569	244bed63b30e58bdb7aee316d6b849ac7b8fe220fcea7f64609107a352e10fce	47	13	7	0	0	title,description			skill:unspecified	skill:203,skill:unspecified	reviewed
 9664	en	50181	06dcc7bb0977224c0b4f455294ee58066863dab6b5156e4b3d9491394d9d72f4	339	98	4	0	0	title,description			item:6917,npc:representatives	npc:representatives	reviewed
 9664	es	50181	3e7ec29837341b8dd3cbc1140edda2c9633260e6ad175866db58b35ede3dfc66	339	104	3	0	0	title,description		equivalent=1	item:6917,npc:representatives	npc:representatives	reviewed
-9680	en	52176	5f8af229d2e101446913ebc88be0d3fb937c4c278152035611a7e40f6e501f4e	979									item:18608,item:19128,item:19129,item:19178	screened
-9680	es	52176	4743404f9b2c0d90e15aa1090e2154a5210d59dbc44e89bc055b331e1d7800e2	979							corrected=2		item:18608,item:19128,item:19129,item:19178	screened
+9680	en	52176	3ebdb3d3897d4d46dd059eca8d248a998a9265d451ec9d6b624ec3b70a9d2ef9	979									item:18608,item:19128,item:19129,item:19178	screened
+9680	es	52176	ef662b32541a190ee9b3b0a17c9f94d48d1a509c9c61973f28e5f9c5b2f4910a	979							corrected=2		item:18608,item:19128,item:19129,item:19178	screened
 9684	en	49011	ca433faa8933b8408729bd9783c0f45b7af755a31c99c7377d5589010efe1d13	874	93	0	0	0	title	corrected=1			instance:edda_gh,instance:glastheim_infernal,instance:maldicao_glastheim,instance:ogh_sombria,instance:queda_glastheim_hard,instance:ruina_glastheim	screened
 9684	es	49011	4ac711385a674ef7844b678c343d127ae6a9d72040cd5c09ad3e72a864bf4eb2	874	49	0	0	0	title				instance:edda_gh,instance:glastheim_infernal,instance:maldicao_glastheim,instance:ogh_sombria,instance:queda_glastheim_hard,instance:ruina_glastheim	screened
 9685	en	40849	3efb967860e673367b4f46305b91862c4b84567c36200a88c8079d281b3baa64	247	37	5	0	0	description				instance:maldicao_glastheim,monster:2464,monster:2465,monster:2466,monster:2467,monster:2468,monster:2469,monster:2470,monster:2471,monster:2472,monster:2474,monster:2475,monster:2476	screened
@@ -3062,8 +3062,8 @@ id	locale	source_revision	edition_sha256	source_fields	changed_text	changed_tail
 10097	es	52072	60c727e280f87659b4d3bca78e25d262e44f756f799fbab4f643bd2e3919fdd0	1238	28	1	0	0	description		corrected=2			screened
 10099	en	43684	7225bee49caf71cf20c151b004bede32d9236b90ddaf363765fb356a30824060	118	36	5	0	0	description			npc:24523,npc:24552		reviewed
 10099	es	43684	70c623f520c59a1b561f0db78c748ed83b7af9e4e7d79e74d0e81b35efaced1e	118	33	4	0	0	description			npc:24523,npc:24552		reviewed
-10100	en	52352	9354a02767da76d92a95be49e9a7363f898e7ff1d6f8e3fea227715ced242a68	252					title,description			monster:cleaners,npc:24489,quest:daily		reviewed
-10100	es	52352	17b54c20e7cff0358c91a8b40daf822fa281bb800a67de75573abde1ab5046c9	252					title,description			monster:cleaners,npc:24489,quest:daily		reviewed
+10100	en	52352	4f74284b3cbffc3ef504d07666a151cebe4c05f656c5d82cf6a72671181d818c	252					title,description			monster:cleaners,npc:24489,quest:daily		reviewed
+10100	es	52352	dc2d4f8dea35090587de033192f1405862b19b5c1944023e25b0199d81b0bf8c	252					title,description			monster:cleaners,npc:24489,quest:daily		reviewed
 10101	en	43690	a6d0dc93f73297c1909cf9575e326c1808d5fa548394729647b63cc61524432f	135	44	7	0	0	title,description			monster:20637,npc:24505		reviewed
 10101	es	43690	f3705f6fe0d7b4c0a8639cd1f85d16e966eff489140136a3e354c44ba2c1834e	135	38	6	0	0	title,description			monster:20637,npc:24505		reviewed
 10102	en	43698	d7ccc50ea7901add933628aa5c77314dd2f2ddaab545d9670b8fda9122eb7133	256	60	12	0	1	title,description			monster:20647,npc:sauna,reward:tickets	monster:20635,monster:20636,monster:20647,reward:tickets	reviewed
@@ -3524,8 +3524,8 @@ id	locale	source_revision	edition_sha256	source_fields	changed_text	changed_tail
 10939	es	50140	4c3037a4c23fa52495bb9c217dfc13ddc9a7298b6b1541e19320fd2eb44bd6d1	754	12	3	0	0					guide:10939	screened
 10940	en	52068	5da873a7ba9a02e446694b2fc8966b8e5f950c69d6dbb0cb7d6f42019b41fee9	217	60	30	0	0	description			quest:21262		reviewed
 10940	es	52068	8e7156755bd944223fd4cc1250d2742b4396bd8e4c82e3452b7d3235e2084ae4	217	67	30	0	0	description			quest:21262		reviewed
-10957	en	52140	861ee95a22a25e46898f72ab6cfbca3efe85af99790fa26d8730b1a6f8e87f24	887									instance:mansion_desilusion,instance:purificacion_santuario,monster:21308,monster:21309,monster:21314,monster:21315	screened
-10957	es	52140	d2f77397e8461feae6c362c3b9f19890d923260448f525430428e2d0a763183b	887							corrected=1		instance:mansion_desilusion,instance:purificacion_santuario,monster:21308,monster:21309,monster:21314,monster:21315	screened
+10957	en	52140	3710f1ca97ad5fddb628cac18e5f24f1abbe5d724ad6dffb4f6b9f2b31481fd3	887					title,description			quest:18085	instance:mansion_desilusion,instance:purificacion_santuario,monster:21308,monster:21309,monster:21314,monster:21315	reviewed
+10957	es	52140	64d4ab2934ea24d1513cf9d7a168fac01b1cb3df28d5e4a4925aa8cd63a22186	887					title,description		corrected=1	quest:18085	instance:mansion_desilusion,instance:purificacion_santuario,monster:21308,monster:21309,monster:21314,monster:21315	reviewed
 10963	en	52360	d84960856be2a03b16d756d54eec202a27e3b4659f7708b61e90ebd15ac66e32	458					title				guide:10939,instance:mansion_desilusion,instance:purificacion_santuario	screened
 10963	es	52360	15e8e28cd10892187463bab6d413025d5f8cf885a472e35f96ed370c725e9af9	458					title		corrected=1		guide:10939,instance:mansion_desilusion,instance:purificacion_santuario	screened
 10966	en	52356	55ca2d9d9cead1390aadbcd23606848930a99e9e3b40c92dd14ed63db8036b37	362					title,description			npc:27705,quest:5938		reviewed
@@ -3786,16 +3786,16 @@ id	locale	source_revision	edition_sha256	source_fields	changed_text	changed_tail
 11838	es	51768	3e71cd47b03407551c9206fee62122ce92a213c12366d12ff74d894c0adeb9d3	312	4	1	0	0	title,description					screened
 11845	en	50915	0314a86ae12be09847a5454aaca4522cec4c312ad28148bd94e28f2438d6706e	131	38	4	0	0	title,description			event:gourmet,item:1002368,menu:participar-degustacao	menu:participar-degustacao	reviewed
 11845	es	50915	afd397ecd7ff0331873a02c5bed22f7bdf348f3a93eb47ba42a4373934cc18bf	131	25	4	0	0	title,description			event:gourmet,item:1002368,menu:participar-degustacao	menu:participar-degustacao	reviewed
-11849	en	52342	52be78e881bb4f0b9be7b8ac19e92842ba448e9919f0468017bd7503c9b68978	576									instance:batalha_simulacao,instance:operacao_destruicao,instance:patrulha_aguia,monster:21532	screened
-11849	es	52342	489d6bc3089cb1bf45a212f18cb9339149585a4187f73ff01641281a43f56882	576									instance:batalha_simulacao,instance:operacao_destruicao,instance:patrulha_aguia,monster:21532	screened
+11849	en	52342	628cce17a15477f9d02c7b69f0ef63afd4597a896454924db0e7a7d7986b95fa	576					description			quest:totals	instance:batalha_simulacao,instance:operacao_destruicao,instance:patrulha_aguia,monster:21532,quest:totals	reviewed
+11849	es	52342	f6cf0b211e48872b8ae9ce49e180c10ef3233af31037bf7417a7eec180f38c4f	576					description			quest:totals	instance:batalha_simulacao,instance:operacao_destruicao,instance:patrulha_aguia,monster:21532,quest:totals	reviewed
 11851	en	52104	f76779e03f8199af900c77a5fcdf18c5aa3f7b9b15a934117bf4a6bafd6dbdef	382	80	1	0	0					instance:batalha_simulacao,instance:operacao_destruicao,instance:patrulha_aguia	screened
 11851	es	52104	988c856e1b5eb799d246c6fdaa814c0efb42252f5b516b117b3b70895d4e3e6a	382	46	1	0	0			corrected=2		instance:batalha_simulacao,instance:operacao_destruicao,instance:patrulha_aguia	screened
 11852	en	51952	8b5ac0b22808907c33a9973781d08db435dd1ff414832f439d261fc7f6ac67e8	106	51	16	0	0	description			quest:5973,quest:5975	instance:patrulha_aguia	reviewed
 11852	es	51952	b4afff7d034b7942dd04e9dea9c9a5b9261aa9e802d42e1e182b5dbf6d98637e	106	48	16	0	0	description			quest:5973,quest:5975	instance:patrulha_aguia	reviewed
 11853	en	52347	1690c90bd948c8fa864bf492d139b65fa7bd54b5a1beefc173d321a3b38b6106	67					description			monster:21533	instance:batalha_simulacao,skill:751,skill:771,skill:783	reviewed
 11853	es	52347	963f99c9ce443c6e85e6647bf4ab6177335ae74e49ff1676c3f5d134c3f0b98f	67					description			monster:21533	instance:batalha_simulacao,skill:751,skill:769,skill:771,skill:783	reviewed
-11854	en	52346	45e3249b3875edd15dfa8d2b4d1c7339794b780ad27cb29626147d18ac72fb13	333					description				instance:operacao_destruicao,monster:20342,monster:20631,monster:21531,monster:21853,monster:21854,skill:173,skill:354,skill:771	screened
-11854	es	52346	07e66b0c7f65b3a3dbca7db6280fb9174d73970a69045655c9eb61c45a6f3672	333					description				instance:operacao_destruicao,monster:20342,monster:20631,monster:21531,monster:21853,monster:21854,skill:173,skill:354,skill:771	screened
+11854	en	52346	0ec5aec6e6ffb2efb514903f9bc5f2d2a3102ab87d18fc9f184208900b7dbdf7	333					description				instance:operacao_destruicao,monster:20342,monster:20631,monster:21531,monster:21853,monster:21854,skill:173,skill:354,skill:771	screened
+11854	es	52346	3038e4185d87517b10a9d615355787c04d3acf491612b03b1a18a3049153d8c4	333					description				instance:operacao_destruicao,monster:20342,monster:20631,monster:21531,monster:21853,monster:21854,skill:173,skill:354,skill:771	screened
 11861	en	52326	f593aed6a0628c7b64cd7a5e55a693795d90acaefd4bc95011e0c6de30a4131e	94					description			item:312447,item:400381	item:312447,item:400381	reviewed
 11861	es	52326	d7607ca2a49e8d368253e9c3d288679587c653d4656cd6fc6a3129f8462428b0	94					description		already-corrected=1	item:312447,item:400381	item:312447,item:400381	reviewed
 11862	en	52337	a84845b17a6dadf3edfc1457d5f4df0799db93668088d3d3a727171428d44557	131					description			item:312448,item:400381	item:312448,item:400381	reviewed
@@ -3810,8 +3810,8 @@ id	locale	source_revision	edition_sha256	source_fields	changed_text	changed_tail
 11866	es	51689	d4719cb8c21a7272960c4db7c7c93c8466b71c9dce56bbfb7c911ccc212a44e0	134	25	3	0	0	description		corrected=1			reviewed
 11875	en	52188	1ac5e26bea8b6532642a823ef5b74cff92e10f5fe4138943b217abc8d9448005	1658					title,description					screened
 11875	es	52188	9e2f2658fc51e6c2b94082edc589f8c66be996c2b3d277341c8aed37ac6f0450	1658					title,description		corrected=1,equivalent=3			screened
-11881	en	52348	f3e17a9073d339b34b8917b0934fe9a591626159c757c0e346fb671ed8867bb5	524					description				instance:patrulha_aguia	screened
-11881	es	52348	987ca2d3a0602da02202bb8e569aa858a1ec486071d287a7cedc463b81e8e6ae	524					title,description				instance:patrulha_aguia	screened
+11881	en	52348	69c664cb88aa2f71395a084427e8035ec9dc7722e09c3c1d959da11ce325c70a	524					description			npc:28634,quest:daily-rewards	instance:patrulha_aguia	reviewed
+11881	es	52348	c84796278b51b6ba73445e89968ce93f07fadf0317aa7c8a18cfcca40bba22da	524					title,description			npc:28634,quest:daily-rewards	instance:patrulha_aguia	reviewed
 11897	en	52344	5cbc21921702400c6c38c87a0426120f42e56da29eb7163ccb3cd29bfc29f2b4	159					title,description			npc:room,quest:11794-11813,quest:packing,reward:total	reward:total	reviewed
 11897	es	52344	1988f57a93421fcb49bf6f045e56aa9beb0120a66f779a556912f5bce70c09b0	159					description			npc:room,quest:11794-11813,quest:packing,reward:total	reward:total	reviewed
 11898	en	52345	95ce4129650e9bf11115df9b698a5666394bef834815beecfce9975d8cb33a4f	117					title,description			npc:Horuru,quest:17650–17662		reviewed

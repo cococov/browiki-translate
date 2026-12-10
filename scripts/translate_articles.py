@@ -101,10 +101,19 @@ def localize_links(document, mark_infoboxes=False, preserve_presentation=False):
 
 NOVICE_REWARD_PAGES = {2324, 2325, *range(4875, 4882)}
 FORGING_REVISIONS = {539: 46755, 541: 46757, 542: 46758, 543: 46756, 544: 46759, 545: 46754, 546: 46760}
-REVIEWED_DESTINATION_PAGES = FORGING_REVISIONS.keys() | {93, 119, 123, 124, 1998, 2127, 2133, 2247, 2293, 2300, 2326, 3021, 4874, 6358, 7549, 8818, 8934, 9242, 9902, 9983, 9986, 10011, 10050, 10053, 10102, 10506, 10512, 10517, 11068, 11069, 11070, 11071, 11072, 11073, 11881, 11898} | NOVICE_REWARD_PAGES
+REVIEWED_DESTINATION_PAGES = FORGING_REVISIONS.keys() | {93, 119, 123, 124, 1998, 2127, 2133, 2247, 2293, 2300, 2326, 3021, 4874, 6358, 7549, 8818, 8934, 9242, 9902, 9983, 9986, 10011, 10050, 10053, 10102, 10506, 10512, 10517, 10957, 11068, 11069, 11070, 11071, 11072, 11073, 11881, 11898} | NOVICE_REWARD_PAGES
 
 
 def reviewed_article_href(page, label, href, revision=None):
+    if (page, revision) == (10957, 52140):
+        destinations = {
+            "missões diárias de Imril": "Labirinto_de_Oz",
+            "missões diárias de Ezekiel": "Onde_Fica_Minha_Casa",
+            "missões diárias de Budan": "Abastecimento_de_%C3%81gua",
+            "missões diárias de Eruin": "P%C3%A3o_Nosso_de_Cada_Dia",
+        }
+        if label in destinations:
+            return "/wiki/10966#" + destinations[label]
     if (page, revision) == (10050, 52362):
         return {"#Encantamentos": "#Encantamento", "#Equipamentos": "#Equipamentos_de_Apoio"}.get(href, href)
     if (page, revision) == (10011, 49012) and label in {"Mana Coagulada", "Mana Sombria"}:
@@ -300,6 +309,18 @@ def update_skill_prerequisite(document, page, revision):
 # Coordinates from client Navi_Npc, keyed by the bROWiki page, revision and source marker.
 # 17898 is the ruler of Moscovia. 21585 is Rachel's Madogear Manager.
 REVIEWED_COORDINATES = {
+    (10957, 52140): {
+        ("oz_dun01", "26", "184"): ("oz_dun01", "27", "184"),
+        ("oz_dun02", "150", "275"): ("oz_dun02", "152", "276"),
+        ("wolfvill", "103", "235"): ("wolfvill", "104", "234"),
+        ("ra_in01", "388", "58"): ("ra_in01", "388", "59"),
+        ("oz_dun01", "26", "184", "Encontre uma Caixa"): ("oz_dun01", "68", "284"),
+        ("oz_dun02", "150", "275", "Fale com o Velho"): ("oz_dun02", "143", "231"),
+        ("wolfvill", "140", "122"): ("wolfvill", "140", "112"),
+        ("rachel", "108", "73"): ("rachel", "108", "74"),
+        ("wolfvill", "173", "253"): ("wolfvill", "171", "253"),
+        ("oz_dun01", "226", "118"): ("oz_dun01", "225", "119"),
+    },
     (11881, 52348): {
         ("jor_nest", "257", "26", "Nosso Precioso Alimento"): ("jor_nest", "34", "79"),
         ("icas_in", "28", "119"): ("icas_in", "27", "122"),
