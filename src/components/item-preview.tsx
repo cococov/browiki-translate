@@ -2,13 +2,12 @@
 
 import { useEffect, useId, useLayoutEffect, useRef, useState, type ReactNode } from "react";
 import { createPortal } from "react-dom";
-import { X } from "lucide-react";
 import type { ReadingLocale } from "@/lib/locales";
 import { descriptionLines } from "@/lib/item-preview-data";
 import { previewCopy } from "@/lib/item-preview-copy";
 
 type Item = { id: number; name: string; description: string[]; descriptionLocale: string | null; hasImage: boolean };
-type Target = { element: HTMLElement; id: string; mode: "hover" | "focus" | "tap" };
+type Target = { element: HTMLElement; id: string; mode: "hover" | "focus" };
 type RequestEntry = { expires: number; result: Promise<Item | null> };
 const requests = new Map<string, RequestEntry>();
 
@@ -67,7 +66,7 @@ export function ItemPreviews({ locale, children }: { locale: ReadingLocale; chil
       select({ element, id: element.dataset.itemId!, mode });
     }
     function over(event: PointerEvent) {
-      if (event.pointerType === "touch" || active.current?.mode === "tap") return;
+      if (event.pointerType === "touch") return;
       const element = trigger(event.target);
       if (!element || element === trigger(event.relatedTarget) || element === active.current?.element) return;
       clearTimeout(timer);
@@ -87,25 +86,17 @@ export function ItemPreviews({ locale, children }: { locale: ReadingLocale; chil
     }
     function focus(event: FocusEvent) {
       const element = trigger(event.target);
-      if (!restoring && element?.matches(":focus-visible")) open(element, "focus");
+      if (!restoring && !touch && element?.matches(":focus-visible")) open(element, "focus");
     }
     function blur(event: FocusEvent) {
       if (active.current?.mode === "focus" && !insidePanel(event.relatedTarget) && !trigger(event.relatedTarget)) close();
     }
     function down(event: PointerEvent) {
       touch = event.pointerType === "touch";
-      if (!insidePanel(event.target) && !trigger(event.target)) close();
-    }
-    function click(event: MouseEvent) {
-      const element = trigger(event.target);
-      if (!element) return;
-      const tappedIcon = touch && event.detail > 0 && event.target instanceof Element && event.target.matches(".wiki-item-icon");
-      if (element.tagName !== "BUTTON" && !tappedIcon) return;
-      event.preventDefault();
-      if (active.current?.element === element && active.current.mode === "tap") close();
-      else open(element, "tap");
+      if (touch || (!insidePanel(event.target) && !trigger(event.target))) close();
     }
     function key(event: KeyboardEvent) {
+      touch = false;
       if (event.key === "Escape") {
         if (active.current) event.preventDefault();
         close(insidePanel(document.activeElement));
@@ -127,7 +118,6 @@ export function ItemPreviews({ locale, children }: { locale: ReadingLocale; chil
     scope.addEventListener("pointerover", over);
     scope.addEventListener("pointerout", out);
     scope.addEventListener("focusin", focus);
-    scope.addEventListener("click", click);
     document.addEventListener("focusout", blur);
     document.addEventListener("pointerdown", down);
     document.addEventListener("pointerover", panelOver);
@@ -138,7 +128,6 @@ export function ItemPreviews({ locale, children }: { locale: ReadingLocale; chil
       scope.removeEventListener("pointerover", over);
       scope.removeEventListener("pointerout", out);
       scope.removeEventListener("focusin", focus);
-      scope.removeEventListener("click", click);
       document.removeEventListener("focusout", blur);
       document.removeEventListener("pointerdown", down);
       document.removeEventListener("pointerover", panelOver);
@@ -180,12 +169,6 @@ export function ItemPreviews({ locale, children }: { locale: ReadingLocale; chil
     {target && createPortal(
       <div className="wiki-item-preview" id={panelId} ref={panel} tabIndex={-1}
         role="region" aria-label={labels.open}>
-        {target.mode === "tap" && <button type="button" className="wiki-item-preview-close" aria-label={labels.close}
-          onClick={() => {
-            target.element.focus({ preventScroll: true });
-            active.current = null;
-            setTarget(null);
-          }}><X size={16} aria-hidden="true" /></button>}
         <PreviewDetails key={`${target.id}:${locale}`} id={target.id} locale={locale} />
       </div>, document.body)}
   </>;
