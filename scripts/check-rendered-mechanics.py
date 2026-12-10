@@ -14,6 +14,9 @@ from translate_articles import reviewed_coordinate
 ROOT = Path(__file__).resolve().parents[1]
 # Each expression belongs to one row or paragraph in the cited revision.
 CASES = (
+    (11116, 49774, "li", r"Todos eram aprendizes", r"Everyone was a Novice", r"Todos eran Novices"),
+    (9242, 51969, "td", r"Docinho Dasik", r"Dasik Sweets", r"Dulces Dasik"),
+    (6752, 40378, "p", r"não possuem clã", r"without a guild meet", r"no tienen clan convencional conocer"),
     *((page, revision, "block", r"A zona tem 3x3 células", r"LATAM tooltip specifies 1 cell",
        r"cliente LATAM indica 1 celda")
       for page, revision in [(10530, 51562), (10531, 51576), (10532, 51563), (10533, 51575)]),

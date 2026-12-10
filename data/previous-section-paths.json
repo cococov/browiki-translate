@@ -2685,6 +2685,9 @@
   "9590:en": {
     "wiki-start": [
       "society-of-monsters"
+    ],
+    "user-content-Miss.C3.B5es": [
+      "mission-of"
     ]
   },
   "9590:es": {
@@ -2815,11 +2818,17 @@
   "10102:en": {
     "wiki-start": [
       "the-mystery-in-the-sauna"
+    ],
+    "user-content-Mec.C3.A2nica_da_Sauna": [
+      "mechanics-of-the-sauna"
     ]
   },
   "10102:es": {
     "wiki-start": [
       "misterios-en-la-sauna"
+    ],
+    "user-content-Mec.C3.A2nica_da_Sauna": [
+      "mecanica-de-la-sauna"
     ]
   },
   "10108:en": {
@@ -5588,6 +5597,78 @@
   "9355:es": {
     "wiki-start": [
       "pesadilla-de-jitterbug"
+    ]
+  },
+  "100:en": {
+    "user-content-Mec.C3.A2nica": [
+      "mechanical"
+    ]
+  },
+  "100:es": {
+    "user-content-Mec.C3.A2nica": [
+      "mecanica"
+    ]
+  },
+  "6752:en": {
+    "user-content-Esconderijo_dos_Remanescentes": [
+      "the-hidden-of-the-remains"
+    ]
+  },
+  "6752:es": {
+    "user-content-Esconderijo_dos_Remanescentes": [
+      "el-escondido-de-los-remanescentes"
+    ]
+  },
+  "8818:en": {
+    "user-content-Miss.C3.B5es_di.C3.A1rias": [
+      "daily-missions"
+    ],
+    "user-content-Concurso_do_Mel.C3.A3o": [
+      "the-melancholia-competition"
+    ]
+  },
+  "8818:es": {
+    "user-content-Miss.C3.B5es_di.C3.A1rias": [
+      "misiones-diarias"
+    ],
+    "user-content-Concurso_do_Mel.C3.A3o": [
+      "concurso-del-melon"
+    ]
+  },
+  "9003:en": {
+    "user-content-Miss.C3.A3o_de_acesso": [
+      "mission-of-access"
+    ],
+    "user-content-Miss.C3.B5es_di.C3.A1rias": [
+      "daily-missions"
+    ],
+    "user-content-Fabrica.C3.A7.C3.A3o": [
+      "manufacture"
+    ]
+  },
+  "9242:en": {
+    "wiki-start": [
+      "festival-of-the-crop"
+    ],
+    "user-content-Miss.C3.A3o_principal": [
+      "the-main-mission"
+    ],
+    "user-content-Miss.C3.B5es_di.C3.A1rias": [
+      "daily-missions"
+    ]
+  },
+  "9973:en": {
+    "wiki-start": [
+      "the-snow-festival"
+    ],
+    "user-content-Miss.C3.A3o_de_2026": [
+      "mission-of-2026"
+    ],
+    "user-content-Miss.C3.B5es_di.C3.A1rias": [
+      "daily-missions"
+    ],
+    "user-content-Pr.C3.AAmio_aleat.C3.B3rio": [
+      "a-random-prize"
     ]
   }
 }

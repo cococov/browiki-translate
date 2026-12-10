@@ -1741,7 +1741,7 @@ description = ["Begin with the NPC “Grimm” at gef_dun01 (132, 223). The ques
 ["8818"]
 revision = 45122
 source = "Feira do Melão"
-description = ["Collect ten yellow melons from the Melorings that appear in fields and dungeons during the Melon Festival.", "Recoge diez melones amarillos de los Melorings que aparecen en campos y mazmorras durante el Festival del Melón."]
+description = ["Archived Melon Festival guide covering Lavender’s deliveries, the Big Melon Contest and the rewards for exchanging Melon Festival Coins.", "Guía del Festival del Melón, ya finalizado. Incluye los encargos de Lavanda, el Concurso del Gran Melón y las recompensas por canjear Monedas Dulces."]
 
 ["8911"]
 revision = 48247
@@ -1793,7 +1793,7 @@ description = ["Contact Elyumina to obtain equipment, enchant Illusion gear and 
 ["9003"]
 revision = 41159
 source = "Ilusão do Gelo"
-description = ["Help two adventurers lost in the ice cave and learn how its four frozen crystals summon a boss.", "Ayuda a dos aventureros perdidos en la cueva de hielo y descubre cómo invocar a un jefe mediante los cuatro cristales congelados."]
+description = ["Help Vrid and Zeith in Frozen Memory and learn how to summon Awakened Ktullanux with four Orbs of Seal.", "Ayuda a Vrid y Zeith en Ilusión de hielo y descubre cómo invocar a Ktullanux Despierto con cuatro Orbes de Sello."]
 
 ["9012"]
 revision = 41315
@@ -1898,7 +1898,9 @@ title = ["Beyond the Limit", "Más allá del límite"]
 ["9242"]
 revision = 51969
 source = "Festival da Colheita"
-description = ["Meet Lana in Alberta to begin the Harvest Festival activities described in this event guide.", "Busca a Lana en Alberta para empezar las actividades del Festival de la Cosecha descritas en esta guía."]
+description = ["Archived bRO event. Help Lana in Alberta to unlock daily quests and exchange tickets for prizes.", "Evento de bRO ya finalizado. Ayuda a Lana en Alberta para desbloquear misiones diarias y canjear boletos por premios."]
+title = ["Harvest Festival", "Festival de la Cosecha"]
+
 
 ["9285"]
 revision = 38629
@@ -1932,8 +1934,8 @@ description = ["Archived guide to the one-character instance from the Sonic coll
 ["9590"]
 revision = 41493
 source = "Sociedade de Monstros"
-title = ["Monster Society", "Sociedad de monstruos"]
-description = ["Join a research organization in Juno that is studying the rise in monster numbers and aggression.", "Colabora con una organización científica de Juno que investiga el aumento de la población de monstruos y su agresividad."]
+title = ["Juno Monster Society", "Sociedad de monstruos de Juno"]
+description = ["Hunt 80 monsters on the assigned map for the Juno Monster Society. Plants, mushrooms and event monsters do not count.", "Caza 80 monstruos en el mapa asignado para la Sociedad de monstruos de Juno. Las plantas, los hongos y los monstruos de eventos no cuentan."]
 
 ["9610"]
 revision = 37327
@@ -3301,3 +3303,21 @@ revision = 34561
 source = "Valor Sentimental"
 title = ["Please Find the Token of Memory", "Valor Sentimental"]
 description = ["Help Katrin Wigner recover the missing box and collect Sea Stones for Jurgen in Prontera.", "Ayuda a Katrin Wigner a recuperar la caja perdida y reúne Piedras del Mar para Jurgen en Prontera."]
+
+["100"]
+revision = 49849
+source = "Guerra dos Porings"
+description = ["Archived rules for Poring War, a 5v5 PvP mode for levels 9–99. Third jobs could not participate.", "Reglas históricas de la Guerra de los Porings, un modo PvP de 5 contra 5 para niveles 9 a 99. Las terceras clases no podían participar."]
+
+
+["6752"]
+revision = 40378
+source = "Clãs Reais"
+description = ["Royal Clans let players who do not have a guild meet other adventurers, earn stat bonuses and collect Completion Receipts.", "Los Clanes Reales permiten a quienes no tienen un clan convencional conocer a otros jugadores, ganar bonos de atributos y obtener Recibos de Finalización."]
+
+
+["9973"]
+revision = 51970
+source = "Festival da Neve"
+title = ["Snow Festival", "Festival de la nieve"]
+description = ["Collect Magical Snowflakes and help Krem build a snowman in the 2026 Brazilian Snow Festival.", "Reúne Copos de Nieve Mágicos y ayuda a Krem a construir un muñeco de nieve en el festival brasileño de 2026."]

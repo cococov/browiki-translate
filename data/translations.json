@@ -38,24 +38,24 @@
     "htmlFile": "es/60-3f475d41c9048e5fa4dc.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:19:38.726Z",
+    "localModifiedAt": "2026-12-10T14:24:15.820Z",
     "id": 61,
     "locale": "en",
     "sourceRevision": 51965,
     "title": "Episodes",
     "description": "Ragnarök Online receives regular updates called episodes, which add new maps, items, monsters, and more.",
     "automatic": true,
-    "htmlFile": "en/61-7c183b500504d24e3145.html"
+    "htmlFile": "en/61-68262c286201d72e7843.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:19:38.726Z",
+    "localModifiedAt": "2026-12-10T14:24:15.820Z",
     "id": 61,
     "locale": "es",
     "sourceRevision": 51965,
     "title": "Episodios",
     "description": "Ragnarök Online recibe actualizaciones periódicas llamadas «episodios», que incorporan mapas, objetos, monstruos y otras novedades.",
     "automatic": true,
-    "htmlFile": "es/61-c79fb0ef5d78900c2516.html"
+    "htmlFile": "es/61-776634d6b73a026aa5c3.html"
   },
   {
     "localModifiedAt": "2026-12-03T20:44:05.000Z",
@@ -392,24 +392,24 @@
     "htmlFile": "es/84-b5d079afd93911076614.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:19:38.726Z",
+    "localModifiedAt": "2026-12-10T14:24:15.820Z",
     "id": 87,
     "locale": "en",
     "sourceRevision": 52102,
     "title": "Quests",
     "description": "Find quests and learn how to complete them to earn rewards.",
     "automatic": true,
-    "htmlFile": "en/87-4769aa0bb459ca046cc7.html"
+    "htmlFile": "en/87-7c2bd0ead66727bf05d7.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:19:38.726Z",
+    "localModifiedAt": "2026-12-10T14:24:15.820Z",
     "id": 87,
     "locale": "es",
     "sourceRevision": 52102,
     "title": "Misiones",
     "description": "Encuentra misiones y consulta cómo completarlas para obtener recompensas.",
     "automatic": true,
-    "htmlFile": "es/87-2d904df5f1f477ceb35d.html"
+    "htmlFile": "es/87-769e4a29812a5e9085bb.html"
   },
   {
     "localModifiedAt": "2026-12-03T18:06:59.000Z",
@@ -646,24 +646,22 @@
     "htmlFile": "es/99-14c497436d4342e511bf.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T14:24:15.820Z",
     "id": 100,
     "locale": "en",
     "sourceRevision": 49849,
     "title": "Poring War",
-    "description": "Poring War is similar to capture the flag. Each team must defend its Poring against the opposing team.",
-    "automatic": true,
-    "htmlFile": "en/100-2e121132766991ae8c8e.html"
+    "description": "Archived rules for Poring War, a 5v5 PvP mode for levels 9–99. Third jobs could not participate.",
+    "htmlFile": "en/100-19276bc69e097b692f54.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T14:24:15.820Z",
     "id": 100,
     "locale": "es",
     "sourceRevision": 49849,
     "title": "Guerra de los Porings",
-    "description": "La Guerra de los Porings es similar a capturar la bandera. Cada equipo debe defender a su Poring del equipo rival.",
-    "automatic": true,
-    "htmlFile": "es/100-6fa158e247f1f31e9521.html"
+    "description": "Reglas históricas de la Guerra de los Porings, un modo PvP de 5 contra 5 para niveles 9 a 99. Las terceras clases no podían participar.",
+    "htmlFile": "es/100-30ea11ca00bc06b4088a.html"
   },
   {
     "localModifiedAt": "2026-12-03T14:52:42.000Z",
@@ -22146,24 +22144,22 @@
     "htmlFile": "es/6749-0a259b544769874244c0.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:52:42.000Z",
+    "localModifiedAt": "2026-12-10T14:25:11.600Z",
     "id": 6752,
     "locale": "en",
     "sourceRevision": 40378,
     "title": "Royal Clans",
-    "description": "The Royal Clans system brings together players who do not have a clan so they can meet other players in Ragnarök Online.",
-    "automatic": true,
-    "htmlFile": "en/6752-a9987cd86c4d0865a0bc.html"
+    "description": "Royal Clans let players who do not have a guild meet other adventurers, earn stat bonuses and collect Completion Receipts.",
+    "htmlFile": "en/6752-cea6da3ab0e4cdbcfe00.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:52:42.000Z",
+    "localModifiedAt": "2026-12-10T14:25:11.600Z",
     "id": 6752,
     "locale": "es",
     "sourceRevision": 40378,
     "title": "Clanes Reales",
-    "description": "Los Clanes Reales reúnen a jugadores que aún no pertenecen a un clan y les permiten conocer a otros jugadores de Ragnarök Online.",
-    "automatic": true,
-    "htmlFile": "es/6752-c94f9ab5905ad513ece6.html"
+    "description": "Los Clanes Reales permiten a quienes no tienen un clan convencional conocer a otros jugadores, ganar bonos de atributos y obtener Recibos de Finalización.",
+    "htmlFile": "es/6752-b31f38f7f58317097cd6.html"
   },
   {
     "localModifiedAt": "2026-12-03T14:52:42.000Z",
@@ -22460,24 +22456,22 @@
     "htmlFile": "es/6839-24bd60a88b4528d823a3.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T14:24:15.820Z",
     "id": 6840,
     "locale": "en",
     "sourceRevision": 51433,
     "title": "Round Trip",
-    "description": "It is as long as it turns around you. Deals ranged physical damage and knocks enemies back 3 cells.",
-    "automatic": true,
-    "htmlFile": "en/6840-24745b092dc17828a49a.html"
+    "description": "Spin to hit all nearby enemies. Deals ranged physical damage and knocks enemies back 3 cells. Targets take extra damage if they collide with an obstacle.",
+    "htmlFile": "en/6840-6745d9649ae621411014.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T14:24:15.820Z",
     "id": 6840,
     "locale": "es",
     "sourceRevision": 51433,
     "title": "Expurgar",
-    "description": "Agita mientras gira alrededor de ti. Inflige daño físico a distancia y hace retroceder 3 celdas a los enemigos. Habrá un daño extra Si los objetivos se chocan contra un obstáculo.",
-    "automatic": true,
-    "htmlFile": "es/6840-58fe894263dbaf22b7a7.html"
+    "description": "Gira para golpear a todos los enemigos cercanos. Inflige daño físico a distancia y hace retroceder 3 celdas a los enemigos.",
+    "htmlFile": "es/6840-7740d76bcc2613e3951e.html"
   },
   {
     "localModifiedAt": "2026-12-03T15:49:29.000Z",
@@ -25512,24 +25506,22 @@
     "htmlFile": "es/8799-780c97b241dbec5eccd5.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:45:59.000Z",
+    "localModifiedAt": "2026-12-10T14:24:15.820Z",
     "id": 8818,
     "locale": "en",
     "sourceRevision": 45122,
     "title": "Melon Festival",
-    "description": "Collect ten yellow melons from the Melorings that appear in fields and dungeons during the Melon Festival.",
-    "automatic": true,
-    "htmlFile": "en/8818-442549edd2c28f0ad5c9.html"
+    "description": "Archived Melon Festival guide covering Lavender’s deliveries, the Big Melon Contest and the rewards for exchanging Melon Festival Coins.",
+    "htmlFile": "en/8818-c79494d0901ecf9dee9d.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:45:59.000Z",
+    "localModifiedAt": "2026-12-10T14:24:15.820Z",
     "id": 8818,
     "locale": "es",
     "sourceRevision": 45122,
     "title": "Festival del melón",
-    "description": "Recoge diez melones amarillos de los Melorings que aparecen en campos y mazmorras durante el Festival del Melón.",
-    "automatic": true,
-    "htmlFile": "es/8818-d1e97e1f304c46e33a69.html"
+    "description": "Guía del Festival del Melón, ya finalizado. Incluye los encargos de Lavanda, el Concurso del Gran Melón y las recompensas por canjear Monedas Dulces.",
+    "htmlFile": "es/8818-2583de97063e54ad6246.html"
   },
   {
     "localModifiedAt": "2026-12-03T14:08:21.000Z",
@@ -25724,24 +25716,22 @@
     "htmlFile": "es/8944-6ebf97e2a0274776cf53.html"
   },
   {
-    "localModifiedAt": "2026-12-03T17:11:20.000Z",
+    "localModifiedAt": "2026-12-10T14:24:15.820Z",
     "id": 9003,
     "locale": "en",
     "sourceRevision": 41159,
     "title": "Illusion of Frozen",
-    "description": "Help two adventurers lost in the ice cave and learn how its four frozen crystals summon a boss.",
-    "automatic": true,
-    "htmlFile": "en/9003-8ce98ad391cf11c7a60d.html"
+    "description": "Help Vrid and Zeith in Frozen Memory and learn how to summon Awakened Ktullanux with four Orbs of Seal.",
+    "htmlFile": "en/9003-e4fe0790940193990ef5.html"
   },
   {
-    "localModifiedAt": "2026-12-03T17:11:20.000Z",
+    "localModifiedAt": "2026-12-10T14:24:15.820Z",
     "id": 9003,
     "locale": "es",
     "sourceRevision": 41159,
     "title": "Ilusión del Hielo",
-    "description": "Ayuda a dos aventureros perdidos en la cueva de hielo y descubre cómo invocar a un jefe mediante los cuatro cristales congelados.",
-    "automatic": true,
-    "htmlFile": "es/9003-bc46aaa44a2821d5ce0a.html"
+    "description": "Ayuda a Vrid y Zeith en Ilusión de hielo y descubre cómo invocar a Ktullanux Despierto con cuatro Orbes de Sello.",
+    "htmlFile": "es/9003-6d7c6bfe28a149f0c7c1.html"
   },
   {
     "localModifiedAt": "2026-12-03T14:52:42.000Z",
@@ -26536,24 +26526,22 @@
     "htmlFile": "es/9235-8e497b742b7705fb65ba.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T14:24:15.820Z",
     "id": 9242,
     "locale": "en",
     "sourceRevision": 51969,
-    "title": "Festival of the Crop",
-    "description": "Meet Lana in Alberta to begin the Harvest Festival activities described in this event guide.",
-    "automatic": true,
-    "htmlFile": "en/9242-0eb5f7f1b52c88a851b6.html"
+    "title": "Harvest Festival",
+    "description": "Archived bRO event. Help Lana in Alberta to unlock daily quests and exchange tickets for prizes.",
+    "htmlFile": "en/9242-c25e94c5114e433c7b46.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T14:24:15.820Z",
     "id": 9242,
     "locale": "es",
     "sourceRevision": 51969,
-    "title": "Festival de la cosecha",
-    "description": "Busca a Lana en Alberta para empezar las actividades del Festival de la Cosecha descritas en esta guía.",
-    "automatic": true,
-    "htmlFile": "es/9242-c1c2e0bc86e4d2c1d2be.html"
+    "title": "Festival de la Cosecha",
+    "description": "Evento de bRO ya finalizado. Ayuda a Lana en Alberta para desbloquear misiones diarias y canjear boletos por premios.",
+    "htmlFile": "es/9242-1979074ab6ef1428a7e6.html"
   },
   {
     "localModifiedAt": "2026-12-03T19:48:15.000Z",
@@ -26958,24 +26946,22 @@
     "htmlFile": "es/9444-68a9d190f4f98f5e18d3.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:52:42.000Z",
+    "localModifiedAt": "2026-12-10T14:24:15.820Z",
     "id": 9590,
     "locale": "en",
     "sourceRevision": 41493,
-    "title": "Monster Society",
-    "description": "Join a research organization in Juno that is studying the rise in monster numbers and aggression.",
-    "automatic": true,
-    "htmlFile": "en/9590-bacf087778ef40af8b6d.html"
+    "title": "Juno Monster Society",
+    "description": "Hunt 80 monsters on the assigned map for the Juno Monster Society. Plants, mushrooms and event monsters do not count.",
+    "htmlFile": "en/9590-45c9574b5048a157a819.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:52:42.000Z",
+    "localModifiedAt": "2026-12-10T14:24:15.820Z",
     "id": 9590,
     "locale": "es",
     "sourceRevision": 41493,
-    "title": "Sociedad de monstruos",
-    "description": "Colabora con una organización científica de Juno que investiga el aumento de la población de monstruos y su agresividad.",
-    "automatic": true,
-    "htmlFile": "es/9590-5df0615d9eb33fafa0a1.html"
+    "title": "Sociedad de monstruos de Juno",
+    "description": "Caza 80 monstruos en el mapa asignado para la Sociedad de monstruos de Juno. Las plantas, los hongos y los monstruos de eventos no cuentan.",
+    "htmlFile": "es/9590-32aebb07ef47cb8f76ec.html"
   },
   {
     "localModifiedAt": "2026-12-03T14:08:21.000Z",
@@ -27320,24 +27306,22 @@
     "htmlFile": "es/9863-3ee749c142e776417ef1.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:04:42.823Z",
+    "localModifiedAt": "2026-12-10T14:24:15.820Z",
     "id": 9886,
     "locale": "en",
     "sourceRevision": 44312,
     "title": "Phantasmagorika",
     "description": "Investigate the discovery of a futuristic city. Your first lead comes from a message at Eden Group headquarters.",
-    "automatic": true,
-    "htmlFile": "en/9886-8e44a826080bfd100c1b.html"
+    "htmlFile": "en/9886-13f2b80963f3e3b2596e.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:04:42.823Z",
+    "localModifiedAt": "2026-12-10T14:24:15.820Z",
     "id": 9886,
     "locale": "es",
     "sourceRevision": 44312,
     "title": "Fantasmagórica",
     "description": "Investiga el descubrimiento de una ciudad futurista. La primera pista llega en un mensaje en la sede del Grupo del Edén.",
-    "automatic": true,
-    "htmlFile": "es/9886-848feb63cf2a5937810c.html"
+    "htmlFile": "es/9886-bad5f3c652c0b17728a1.html"
   },
   {
     "localModifiedAt": "2026-12-03T19:10:48.000Z",
@@ -27530,24 +27514,22 @@
     "htmlFile": "es/9970-2fbfa3153f05ccf96f40.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T14:24:15.820Z",
     "id": 9973,
     "locale": "en",
     "sourceRevision": 51970,
-    "title": "The Snow Festival",
-    "description": "Deliver the cards with the letters of the word drawn.",
-    "automatic": true,
-    "htmlFile": "en/9973-cb11f7dd881ca81547b3.html"
+    "title": "Snow Festival",
+    "description": "Collect Magical Snowflakes and help Krem build a snowman in the 2026 Brazilian Snow Festival.",
+    "htmlFile": "en/9973-64ca50b3423ba73cf216.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T14:24:15.820Z",
     "id": 9973,
     "locale": "es",
     "sourceRevision": 51970,
     "title": "Festival de la nieve",
-    "description": "Entrega las cartas con las letras de la palabra sorteada.",
-    "automatic": true,
-    "htmlFile": "es/9973-f90fa7664a90fed9d200.html"
+    "description": "Reúne Copos de Nieve Mágicos y ayuda a Krem a construir un muñeco de nieve en el festival brasileño de 2026.",
+    "htmlFile": "es/9973-1ec0fac8ff2030c81b6d.html"
   },
   {
     "localModifiedAt": "2026-12-03T19:18:12.000Z",
@@ -27990,24 +27972,22 @@
     "htmlFile": "es/10101-b074bf2240b913664da6.html"
   },
   {
-    "localModifiedAt": "2026-12-03T17:11:20.000Z",
+    "localModifiedAt": "2026-12-10T14:24:15.820Z",
     "id": 10102,
     "locale": "en",
     "sourceRevision": 43698,
     "title": "Mystery in the Sauna",
     "description": "Begin with the NPC “Scrubby” at ba_in01 (384, 38). The quest requires base level 130.",
-    "automatic": true,
-    "htmlFile": "en/10102-89042dff38cfd904fcd7.html"
+    "htmlFile": "en/10102-f338c0bc35a4fa85d60c.html"
   },
   {
-    "localModifiedAt": "2026-12-03T17:11:20.000Z",
+    "localModifiedAt": "2026-12-10T14:24:15.820Z",
     "id": 10102,
     "locale": "es",
     "sourceRevision": 43698,
     "title": "Misterio en la sauna",
     "description": "Empieza con el personaje «Exfoliador» en ba_in01 (384, 38). Necesitas nivel base 130.",
-    "automatic": true,
-    "htmlFile": "es/10102-4ffca00eb0953d583d9b.html"
+    "htmlFile": "es/10102-f5865bbe44b417541781.html"
   },
   {
     "localModifiedAt": "2026-12-03T20:19:17.000Z",

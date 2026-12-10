@@ -464,8 +464,8 @@
 "Ignora 1~30% da DEF de monstros normais." = ["Ignores 1–30% of normal monsters' DEF.", "Ignora del 1 al 30 % de la DEF de los monstruos normales."]
 
 [9590]
-"A Sociedade Juniana de Monstros é uma repartição pública de pesquisas em Juno. A SJM descobriu que os monstros ficaram mais agressivos e aumentaram demograficamente. Por isso, enviaram auxiliares e agentes para várias áreas de risco. Para quem aceitar o trabalho, uma Água Mineral fica disponível no Bebedouro Misterioso." = ["The Juno Monster Society is a public research agency in Juno. When its researchers discovered that the monsters had grown more numerous and aggressive, the society sent assistants and agents to several dangerous areas. If you accept the job, you can get a Brilliant Soda from the mysterious drinking fountain.", "La Sociedad Juniana de Monstruos es un organismo público de investigación de Juno. Al descubrir que los monstruos se habían vuelto más numerosos y agresivos, envió auxiliares y agentes a varias zonas de riesgo. Si aceptas el trabajo, podrás recoger Agua Mineral en el Bebedero Misterioso."]
-"Teleporta para o mapa de caçada ao custo de 1" = ["Teleports you to the hunting map for 1", "Te teletransporta al mapa de caza a cambio de 1"]
+"A Sociedade Juniana de Monstros é uma repartição pública de pesquisas em Juno. A SJM descobriu que os monstros ficaram mais agressivos e aumentaram demograficamente. Por isso, enviaram auxiliares e agentes para várias áreas de risco. Para quem aceitar o trabalho, uma Água Mineral fica disponível no Bebedouro Misterioso." = ["The Juno Monster Society is a public research agency in Juno. When its researchers discovered that the monsters had grown more numerous and aggressive, the society sent assistants and agents to several dangerous areas. If you accept the job, you can get a Brilliant Soda from the Sparkling Vending Machine.", "La Sociedad de monstruos de Juno es un organismo público de investigación de Juno. Al descubrir que los monstruos se habían vuelto más numerosos y agresivos, envió auxiliares y agentes a varias zonas de riesgo. Si aceptas el trabajo, podrás recoger Agua Mineral en el Bebedero Misterioso."]
+"Teleporta para o mapa de caçada ao custo de 1" = ["Travel to the hunting map for 1", "Viaja al mapa de caza a cambio de 1"]
 
 [9863]
 "Se falar com Soluço mais uma vez, ele poderá negociar itens com você:" = ["Speak to Soluço again to trade the following items:", "Vuelve a hablar con Soluço para intercambiar los siguientes objetos:"]
@@ -476,8 +476,6 @@
 "equipamentos" = ["equipment", "equipo"]
 
 [10102]
-"Na sala da caldeira, fale com Caldira" = ["In the boiler room, speak to Boiler.", "En la sala de calderas, habla con Caldera."]
-"dadas por Lukie, dirija-se aos seguintes pontos, em ordem:" = ["that Lukie gave you, head to the following locations in order:", "que te dio Lukie, dirígete a los siguientes puntos en este orden:"]
 "Armadilhas Congeladoras" = ["Freezing Traps", "Trampas Congeladoras"]
 "Você receberá 7" = ["You receive 7 ×", "Recibirás 7 ×"]
 "e 103.133 de" = ["and 103,133", "y 103.133 de"]

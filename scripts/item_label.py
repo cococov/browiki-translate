@@ -151,7 +151,7 @@ def item_count_separator(page, node, source):
     if not item or item in COUNTED_FORMS or count < 2:
         return ""
     if page in {290, 367, 616, 617, 620, 627, 2127, 2162, 2170, 2195, 2202, 2216, 2292, 2294,
-                2318, 2330, 9901, 9902, 9903, 9904}:
+                2318, 2330, 9242, 9973, 9901, 9902, 9903, 9904}:
         return "× "
     cell = next(anchor.iterancestors("td"), None)
     label = cell.getprevious() if cell is not None else None

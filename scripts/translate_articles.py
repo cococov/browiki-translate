@@ -101,10 +101,14 @@ def localize_links(document, mark_infoboxes=False, preserve_presentation=False):
 
 NOVICE_REWARD_PAGES = {2324, 2325, *range(4875, 4882)}
 FORGING_REVISIONS = {539: 46755, 541: 46757, 542: 46758, 543: 46756, 544: 46759, 545: 46754, 546: 46760}
-REVIEWED_DESTINATION_PAGES = FORGING_REVISIONS.keys() | {93, 119, 123, 124, 1998, 2127, 2133, 2247, 2293, 2300, 2326, 3021, 4874, 6358, 7549, 9902, 10053, 10102, 10506, 10512, 10517, 11068, 11069, 11070, 11071, 11072, 11073, 11898} | NOVICE_REWARD_PAGES
+REVIEWED_DESTINATION_PAGES = FORGING_REVISIONS.keys() | {93, 119, 123, 124, 1998, 2127, 2133, 2247, 2293, 2300, 2326, 3021, 4874, 6358, 7549, 8818, 9242, 9902, 10053, 10102, 10506, 10512, 10517, 11068, 11069, 11070, 11071, 11072, 11073, 11898} | NOVICE_REWARD_PAGES
 
 
 def reviewed_article_href(page, label, href, revision=None):
+    if (page, revision, label) == (8818, 45122, "Melão Suspeito"):
+        return href.replace("/item/23321/", "/item/25320/")
+    if (page, revision, label) == (9242, 51969, "(Evento) Docinho Dasik"):
+        return href.replace("/item/12122/", "/item/22551/")
     if (page, revision, label) == (10053, 52057, "Armazém Tártaro - 1º andar"):
         return href.replace("/map/ba_2whs02/", "/map/ba_2whs01/")
     if (page, revision, label, href) == (11068, 48923, "Mestres Taekwons", "/wiki/1792"):
@@ -407,6 +411,7 @@ REVIEWED_COORDINATES = {
         ("prt_q", "230", "316"): ("prt_q", "229", "317"),  # Girl 23428
         ("prt_q", "55", "346"): ("prt_q", "57", "346"),  # Girl 23431
     },
+    (9886, 44312): {("verus03", "166", "258"): ("verus03", "167", "257")},  # Access Controller Damhwa 22849
     (2202, 43891): {("mosk_in", "131", "192"): ("mosk_in", "131", "92")},
     (132, 47468): {("rachel", "106", "13"): ("rachel", "106", "134")},
     # 14208 is the Sapha who opens the Nightmare route.
@@ -488,6 +493,10 @@ def prepare(source, *, mark_infoboxes=False, preserve_presentation=False):
             href = link.get("href")
             if href:
                 link.set("href", reviewed_article_href(source["id"], link.text_content() if source["id"] == 10053 else link.text, href, source.get("sourceRevision")))
+    if (source.get("id"), source.get("sourceRevision")) == (9242, 51969):
+        for image in document.iter("img"):
+            if image.get("src", "").endswith("/12122.png"):
+                image.set("src", image.get("src").replace("/12122.png", "/22551.png"))
     if source.get("id") == 9902:
         for image in document.iter("img"):
             if url := clan_ingredient_icon(image):

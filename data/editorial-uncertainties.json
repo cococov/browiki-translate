@@ -53,6 +53,21 @@
     ]
   },
   {
+    "page": 100,
+    "revision": 49849,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "mode:removed": "The Portuguese revision flags this activity as removed. The NPC labels are descriptive translations of that archived route. No current LATAM route is implied.",
+      "item:12080": "Client items 12080 and 2766 give Dragon Cocktail / Cóctel de aliento de dragón and Swordsman Figure / Figura de Espadachín. Job 4218 identifies Summoner / Invocador."
+    },
+    "provisionalTerms": [
+      "mode:removed"
+    ]
+  },
+  {
     "page": 108,
     "revision": 51759,
     "locales": [
@@ -2229,6 +2244,21 @@
     }
   },
   {
+    "page": 6752,
+    "revision": 40378,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "clan:names": "Dialogue ZnKFAg, hXKFAg, qXKFAg and ynKFAg give the names Sword Clan, Arc Wand Clan, Golden Mace Clan and Crossbow Clan. QuestInfo 14370 and 14405 identify The Remnants’ Hideout.",
+      "reward:threshold": "bROWiki lists 150–199 and over 200. It does not explicitly cover 200 receipts. No unverified threshold was substituted."
+    },
+    "provisionalTerms": [
+      "reward:threshold"
+    ]
+  },
+  {
     "page": 6784,
     "revision": 45534,
     "locales": [
@@ -2336,6 +2366,18 @@
     "notes": {
       "skill:2569": "SkillDescript names the Anti-material / Antimateria effect and confirms consumption of one bullet. The Portuguese tooltip lists resistance to Humano and Doram. The English text describes player damage resistance, and bROWiki names Humano. Preserve the source’s Human resistance calculation pending a live check of Doram targets."
     }
+  },
+  {
+    "page": 6840,
+    "revision": 51433,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:2565": "SkillDescript 2565 confirms Fire Rain level 1, three-cell knockback, wall collision damage and a minimum of six bullets for activation, five consumed. The pinned source states immunity to knockback prevents extra damage and the area stays at the activation cell."
+    },
+    "provisionalTerms": []
   },
   {
     "page": 6842,
@@ -3157,6 +3199,21 @@
     ]
   },
   {
+    "page": 8818,
+    "revision": 45122,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "event:archived": "Archived event. Dialogue IIL9BQ, xIL9BQ, Z4L9BQ, gIL9BQ and wAj/BQ give Lavender / Lavanda, Lotus, Jasmine / Jazmín, Vanilla / Tulipa and Palpadora / Papola. Client 044B, 1I4B and 1Y4B supply Meloring names.",
+      "item:25320": "The second Suspicious Melon link incorrectly targets Melon Soda 23321. Item 25320 and dialogue xQj/BQ confirm the contest entry item. Dialogue 3gj/BQ specifies one entry per day. zAj/BQ names Huge Meloring as the source. The archived Mirabilis trade remains unconfirmed for LATAM."
+    },
+    "provisionalTerms": [
+      "item:25320"
+    ]
+  },
+  {
     "page": 8935,
     "revision": 43644,
     "locales": [
@@ -3207,6 +3264,19 @@
       "exp": "bROWiki’s summary lists 900,000 base and job EXP. The steps list 300,000, 300,000, and 600,000 of each. The localized summary retains the source discrepancy pending confirmation of current rewards.",
       "npc:24200": "The first Suspicious Trace NPC is at sp_rudus (227, 351) in Navi_Npc. The five optional trace locations further down the guide already match their markers."
     }
+  },
+  {
+    "page": 9003,
+    "revision": 41159,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "monster:3796": "Client CG9RBg and Co8B identify Awakened Ktullanux / Ktullanux Despierto. Zeith /m5RBg requires all four Orbs of Seal (BG9RBg) within 30 seconds. The 22-hour respawn follows bROWiki.",
+      "map:ice_d03_i": "Frozen Memory / Ilusión de hielo is the destination map. Navi_Npc 21817–21820 identify Vrid (150,43) and Zeith (155,43), 21821–21850 the Heap of Dry Soil and 21851 the Illusion Stone Researcher."
+    },
+    "provisionalTerms": []
   },
   {
     "page": 9016,
@@ -3441,6 +3511,23 @@
     }
   },
   {
+    "page": 9242,
+    "revision": 51969,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "quest:3364": "QuestInfo 3364–3387 identifies the event and daily quests. Dialogue QAT7Cw identifies Lana. The event script gives Louis, Gail / Rafael and Nail / Gabriel. The journal uses Louise for the event quest.",
+      "monster:3955": "Client uI8B names Hungry Savage / Salvaje Hambriento / Selvagem Faminto.",
+      "monster:3956": "Client t48B names Revival Branch / Rama de Resurrección / Lenha Viva.",
+      "item:22551": "The source calls the prize Docinho Dasik but links Sesame Pastry 12122. The client names item 22551 [Event] Dasik Sweets. The historical server drop requires confirmation."
+    },
+    "provisionalTerms": [
+      "item:22551"
+    ]
+  },
+  {
     "page": 9285,
     "revision": 38629,
     "locales": [
@@ -3574,6 +3661,21 @@
     }
   },
   {
+    "page": 9590,
+    "revision": 41493,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "quest:16547": "QuestInfo 16547 identifies Juno Monster Society. Navi_Npc 27023 and 27046 flank the guide marker in Prontera at (168, 125) and (170, 125). All 22 field agents were matched by map and coordinates against Navi_Npc 27071–27165. Names vary by locale, notably Dove / Dora, Sukhmari / Sukumari, Valenzuela / Valangela, Ciara / Siaro, Khanthu / Kantu and Dawe / Dew.",
+      "quest:eden": "The labels for the associated Eden quests are translations of the pinned Portuguese table. No matching localized journal entries were found for those exact Portuguese names."
+    },
+    "provisionalTerms": [
+      "quest:eden"
+    ]
+  },
+  {
     "page": 9603,
     "revision": 46505,
     "locales": [
@@ -3662,6 +3764,19 @@
     ]
   },
   {
+    "page": 9886,
+    "revision": 44312,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "quest:7606–7641": "QuestInfo 7611, 7613, 7615, 7617 and 7628 give the daily task names. Navi_Npc 22669, 22670, 22685–22691 and 22849 identify the actors and Damhwa at verus03 (167, 257).",
+      "dialogue:team": "Nara s1jTCw accepts Atnad. Ian G+zXCw uses Converse / Conversar. Damhwa jOzXCw displays the exact team reply with lowercase atnad in English. Dialogue P1nTCw explicitly calls the meal Beef Toast / Tostada de carne despite different catalogue labels for item 11519."
+    },
+    "provisionalTerms": []
+  },
+  {
     "page": 9897,
     "revision": 40462,
     "locales": [
@@ -3722,6 +3837,26 @@
     "notes": {
       "quest:receipt-tier": "Revision 40386 leaves exactly 200 receipts outside its listed ranges."
     }
+  },
+  {
+    "page": 9973,
+    "revision": 51970,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "quest:festival": "The event dates and rewards are the 2026 Brazilian schedule from bROWiki. QuestInfo 17389 and 17391–17394 supply the cotton and word card quest names. Entries 17596–17606 for the snowman contest have only Portuguese names. The four required spellings follow the source.",
+      "npc:event": "The LATAM navigation file contains no event markers near the listed coordinates. Krem, Sally, Coti, Marine and Twinkle follow bROWiki. Items 23549–23552 confirm the four cookie names.",
+      "monster:20073": "Event label from this revision, localized descriptively pending client verification.",
+      "monster:20074": "Event label from this revision, localized descriptively pending client verification."
+    },
+    "provisionalTerms": [
+      "npc:event",
+      "quest:festival",
+      "monster:20073",
+      "monster:20074"
+    ]
   },
   {
     "page": 9976,
@@ -3830,6 +3965,22 @@
       "npc:24505": "LATAM quest journal 17352 and Navi_Npc locate the object that yields the legs at ba_2whs02 (239, 124). The prior guide repeated the upper-floor ventilation duct cell, (222, 257), on the lower floor.",
       "monster:20637": "The Portuguese revision links Almoxarife, which the client calls Beta Itemkeeper / Almacenista. The journal uses Broken Beta / Guardia Beta Roto / Guarda Quebrada. Keep the source target ID. The regional quest target table at https://ragnaplace.com/en/laro-en/quest/17361/organize-the-underground-storage also associates the objective with 20637."
     }
+  },
+  {
+    "page": 10102,
+    "revision": 43698,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:sauna": "Navi_Npc 24271, 24279, 24284, 24285 and 24297 give Scrubby / Exfoliador, Boiler / Caldera, Rookie / Lukie and Mutant Creature / Criatura Mutante. QuestInfo 17368–17372 identifies four ordered trap installations. Quests 17376 and 17379 match the daily list on page 10100.",
+      "monster:20647": "Dialogue yOjOBw names Princess of Azure / Princesa Azure. zOjOBw and z+jOBw give Cleaning Robot / Robot de Limpieza and Waterweed / Hierba Acuática. Broom and hose distinguish 20635 and 20636 in the pinned source.",
+      "reward:tickets": "The infobox gives 20 tickets but the steps give 7 + 7 + 16 = 30. The EXP steps sum to 515,667 as listed. The ticket total needs server verification."
+    },
+    "provisionalTerms": [
+      "reward:tickets"
+    ]
   },
   {
     "page": 10103,

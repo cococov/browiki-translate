@@ -171,6 +171,10 @@ def main():
                 if href != new.get("href"):
                     new.set("href", href)
                     dirty = True
+            if (page == 9242 and old.tag == new.tag == "img"
+                    and old.get("src", "").endswith("/22551.png") and new.get("src", "").endswith("/12122.png")):
+                new.set("src", old.get("src"))
+                dirty = True
             if (page == 9902 and old.tag == new.tag == "img"
                     and old.get("src", "").endswith("/7326.png") and new.get("src", "").endswith("/7317.png")):
                 new.set("src", old.get("src"))
@@ -183,6 +187,8 @@ def main():
                 exp = ("Job EXP" if locale == "en" else "EXP de clase", exp[1])
             anchor = old if old.tag == "a" else old.getparent()
             linked_labels = reviewed_links.get(anchor.get("href"), {}) if anchor is not None and anchor.tag == "a" else {}
+            if page == 6752 and source["sourceRevision"] == 40378 and old.get("href") == "/wiki/97":
+                linked_labels = {**linked_labels, "Clã": ("Guild", "Clan")}
             for attr, src, current in edition_fields(old, new):
                 if not src or not current or not src.strip():
                     continue
