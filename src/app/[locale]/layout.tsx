@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
+import Script from "next/script";
 import type { ReactNode } from "react";
 import { wikiSite } from "@/lib/catalog";
 import { isLocale, languages } from "@/lib/locales";
@@ -16,6 +17,9 @@ export default async function LocaleLayout({ children, params }: {
   const { locale } = await params;
   if (!isLocale(locale)) notFound();
   return <html lang={languages[locale].tag} suppressHydrationWarning>
-    <body>{children}</body>
+    <body>
+      {children}
+      <Script src="/resources.js" />
+    </body>
   </html>;
 }
