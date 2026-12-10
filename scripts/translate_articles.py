@@ -101,10 +101,14 @@ def localize_links(document, mark_infoboxes=False, preserve_presentation=False):
 
 NOVICE_REWARD_PAGES = {2324, 2325, *range(4875, 4882)}
 FORGING_REVISIONS = {539: 46755, 541: 46757, 542: 46758, 543: 46756, 544: 46759, 545: 46754, 546: 46760}
-REVIEWED_DESTINATION_PAGES = FORGING_REVISIONS.keys() | {93, 119, 123, 124, 1998, 2127, 2133, 2247, 2293, 2300, 2326, 3021, 4874, 6358, 7549, 8818, 9242, 9902, 10053, 10102, 10506, 10512, 10517, 11068, 11069, 11070, 11071, 11072, 11073, 11898} | NOVICE_REWARD_PAGES
+REVIEWED_DESTINATION_PAGES = FORGING_REVISIONS.keys() | {93, 119, 123, 124, 1998, 2127, 2133, 2247, 2293, 2300, 2326, 3021, 4874, 6358, 7549, 8818, 9242, 9902, 9983, 9986, 10053, 10102, 10506, 10512, 10517, 11068, 11069, 11070, 11071, 11072, 11073, 11898} | NOVICE_REWARD_PAGES
 
 
 def reviewed_article_href(page, label, href, revision=None):
+    if (page, revision, label) == (9983, 43602, "Búfalo Bandido"):
+        return href.replace("/monster/3738/", "/monster/3736/")
+    if (page, revision, label) == (9986, 47342, "Carne"):
+        return href.replace("/item/516/", "/item/517/")
     if (page, revision, label) == (8818, 45122, "Melão Suspeito"):
         return href.replace("/item/23321/", "/item/25320/")
     if (page, revision, label) == (9242, 51969, "(Evento) Docinho Dasik"):
@@ -287,6 +291,14 @@ def update_skill_prerequisite(document, page, revision):
 # Coordinates from client Navi_Npc, keyed by the bROWiki page, revision and source marker.
 # 17898 is the ruler of Moscovia. 21585 is Rachel's Madogear Manager.
 REVIEWED_COORDINATES = {
+    (6530, 39901): {("lhz_in01", "76", "207"): ("lhz_in01", "75", "209")},
+    (9986, 47342): {
+        ("harboro1", "335", "135"): ("harboro1", "334", "135"),
+        ("harboro1", "357", "153"): ("harboro1", "357", "152"),
+        ("rockrdg1", "264", "90"): ("rockrdg1", "262", "90"),
+        ("rockrdg2", "297", "328"): ("rockrdg2", "295", "328"),
+    },
+    (10312, 49644): {("payon", "100", "177"): ("payon", "106", "176")},
     (11116, 49774): {("aldebaran", "110", "69"): ("aldebaran", "110", "70")},
     (7237, 34561): {
         ("prt_cas_q", "97", "6", "No quarto dos Wigner, fale com Katrin Wigner"): ("prt_cas_q", "96", "7"),
@@ -412,6 +424,17 @@ REVIEWED_COORDINATES = {
         ("prt_q", "55", "346"): ("prt_q", "57", "346"),  # Girl 23431
     },
     (9886, 44312): {("verus03", "166", "258"): ("verus03", "167", "257")},  # Access Controller Damhwa 22849
+    (9150, 39153): {("gef_fild10", "78", "340", "Fale com Cláudio"): ("glast_01", "205", "131")},  # Claude 21522, not the Raid Captain
+    (11899, 51924): {("jor_ab01", "115", "14"): ("jor_ab01", "116", "10")},  # Alp 28192
+    (2209, 40121): {("monk_test", "309", "145"): ("monk_test", "309", "146")},  # Friar Patrick 18625
+    (9983, 43602): {
+        ("alberta", "240", "104"): ("alberta", "240", "103"),  # Navi_Npc 26573
+        ("har_in01", "90", "23"): ("har_in01", "89", "26"),  # Navi_Npc 26590
+        ("rockrdg2", "279", "312"): ("rockrdg2", "279", "313"),  # Navi_Npc 26604
+        ("rockmi2", "97", "119"): ("rockmi2", "97", "120"),  # Navi_Npc 26603
+        ("rockrdg1", "264", "90"): ("rockrdg1", "262", "90"),  # Navi_Npc 26609
+        ("rockrdg2", "297", "328"): ("rockrdg2", "295", "328"),  # Navi_Npc 26650
+    },
     (2202, 43891): {("mosk_in", "131", "192"): ("mosk_in", "131", "92")},
     (132, 47468): {("rachel", "106", "13"): ("rachel", "106", "134")},
     # 14208 is the Sapha who opens the Nightmare route.
@@ -497,6 +520,9 @@ def prepare(source, *, mark_infoboxes=False, preserve_presentation=False):
         for image in document.iter("img"):
             if image.get("src", "").endswith("/12122.png"):
                 image.set("src", image.get("src").replace("/12122.png", "/22551.png"))
+    if (source.get("id"), source.get("sourceRevision")) == (9986, 47342):
+        for image in document.xpath('.//li[./span/a[text()="Carne"]]/img'):
+            image.set("src", image.get("src", "").replace("/516.png", "/517.png"))
     if source.get("id") == 9902:
         for image in document.iter("img"):
             if url := clan_ingredient_icon(image):

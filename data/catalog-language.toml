@@ -1406,7 +1406,7 @@ description = ["Use the survivors’ records to relive events inside the undergr
 ["6530"]
 revision = 39901
 source = "Investigando o Passado"
-description = ["Join Du Lian’s team as they investigate the buildings left by the inhabitants of Verus.", "Acompaña al equipo de Du Lian en la investigación de los edificios que dejaron los habitantes de Verus."]
+description = ["Join Deu and the team as they investigate the buildings left behind by the people of Verus.", "Acompaña a Deu y a su equipo en la investigación de los edificios que dejaron los habitantes de Verus."]
 
 ["6531"]
 revision = 27840
@@ -1617,7 +1617,7 @@ description = ["Disguise yourself as an Orc Warrior and save the village from an
 ["7894"]
 revision = 39779
 source = "Gestão de Lojas"
-description = ["Begin with the NPC “Department of Employment Masha” at alberta_in (20, 19). The quest requires base level 40.", "Empieza con el personaje «Departamento de Empleo Masha» en alberta_in (20, 19). Necesitas nivel base 40."]
+description = ["Complete a weekly quest or buy passes with Zeny to set up a street shop.", "Completa una misión semanal o compra pases con Zeny para abrir una tienda callejera."]
 
 ["7895"]
 revision = 39843
@@ -1746,7 +1746,9 @@ description = ["Archived Melon Festival guide covering Lavender’s deliveries, 
 ["8911"]
 revision = 48247
 source = "Festa da Pipoca"
-description = ["Travel to Comodo with help from the messengers in the main cities to take part in the Popcorn Festival.", "Los mensajeros de las ciudades principales ofrecen transporte a Comodo para participar en el Festival de Palomitas."]
+description = ["This event has ended. During the Popcorn Festival, players could visit Comodo, climb Korodo Volcano and exchange Blazing Beads for rewards.", "Este evento terminó. Durante la Fiesta de Palomitas se podía visitar Comodo, subir al Volcán Korodo y canjear Piroclastos por recompensas."]
+title = ["Popcorn Festival", "Fiesta de Palomitas"]
+
 
 ["8925"]
 revision = 41318
@@ -1851,7 +1853,7 @@ description = ["Begin with the NPC “Chef BabiQ” at comodo (206, 304). The qu
 ["9145"]
 revision = 32012
 source = "Missão Regional de Al De Baran"
-description = ["Help an elderly woman in Al De Baran and investigate an unusual school near the border between the kingdom and the republic.", "Ayuda a una anciana de Aldebaran e investiga un colegio poco común cerca de la frontera entre el reino y la república."]
+description = ["Help the Checkpoint Guard near Al De Baran, complete hunting quests and investigate Kiel Hyre Academy.", "Ayuda al Guardia de control cerca de Al De Baran, completa misiones de caza e investiga la Academia Kiel Hyre."]
 
 ["9146"]
 revision = 32013
@@ -1878,6 +1880,8 @@ description = ["Help exchange students from Moscovia, Port Malaya and Amatsu fin
 revision = 39153
 source = "Missão Regional de Prontera"
 description = ["Join the Prontera cavalry’s efforts to monitor the orc and goblin villages outside the capital.", "Colabora con la caballería de Prontera en la vigilancia de las aldeas de orcos y goblins situadas fuera de la capital."]
+title = ["Prontera Regional Quest", "Misión regional de Prontera"]
+
 
 ["9153"]
 revision = 49866
@@ -1972,7 +1976,9 @@ description = ["Speak to Feynman on Tuesday to begin the quest for Hervor Alvitr
 ["9863"]
 revision = 39830
 source = "Como Treinar seu Dragão"
-description = ["Speak to Benjamin in Hugel to begin the dragon-training event described in this guide.", "Habla con Benjamin en Hugel para empezar el evento de adiestramiento de dragones que describe la guía."]
+description = ["This archived Hugel event featured Hiccup and Toothless. The event has ended.", "Este evento de Hugel protagonizado por Hipo y Chimuelo ya terminó. La guía se conserva como referencia."]
+title = ["How to Train your Dragon", "Cómo Entrenar a tu Dragón"]
+
 
 ["9886"]
 revision = 44312
@@ -2024,6 +2030,8 @@ description = ["Board the fortress Bijou used to invade Prontera and confront th
 revision = 46223
 source = "Glastheim Infantil"
 description = ["Newer adventurers can experience an alternate version of the story of Glast Heim’s downfall in this instance.", "Esta instancia permite a los aventureros principiantes conocer una versión alternativa de la caída de Glast Heim."]
+title = ["Old Glastheim Beginner", "Old Glastheim Beginner"]
+
 
 ["9970"]
 revision = 40939
@@ -2488,6 +2496,8 @@ description = ["Begin with the NPC “Horuru” at icas_in (32, 184). The quest 
 revision = 51924
 source = "Mar Congelado"
 description = ["Begin with the NPC “Shururu” at icas_in (27, 116). The quest requires base level 200.", "Empieza con el personaje «Syururu» en icas_in (27, 116). Necesitas nivel base 200."]
+title = ["Frozen Sea", "Mar congelado"]
+
 
 ["11900"]
 revision = 51925
@@ -3321,3 +3331,30 @@ revision = 51970
 source = "Festival da Neve"
 title = ["Snow Festival", "Festival de la nieve"]
 description = ["Collect Magical Snowflakes and help Krem build a snowman in the 2026 Brazilian Snow Festival.", "Reúne Copos de Nieve Mágicos y ayuda a Krem a construir un muñeco de nieve en el festival brasileño de 2026."]
+
+["10095"]
+revision = 50822
+source = "Guias de Classe"
+description = ["Browse class guides by other players and choose your stats, equipment and skills.", "Consulta las guías de clase de otros jugadores para elegir tus atributos, equipo y habilidades."]
+
+
+["9156"]
+revision = 51989
+source = "Ofensiva Fatal"
+description = ["Fatal Menace deals melee physical damage to the target and nearby enemies. A dagger doubles the damage.", "Amenaza Mortal inflige daño físico cuerpo a cuerpo al objetivo y a los enemigos cercanos. Con una daga, el daño se duplica."]
+
+
+["9155"]
+revision = 51409
+source = "Pancada Corporal"
+description = ["Rushes toward the target, dealing ranged physical damage and knocking it back.", "Te lanzas hacia el objetivo, le infliges daño físico a distancia y lo empujas hacia atrás."]
+
+["9032"]
+revision = 51356
+source = "Bafo do Dragão"
+description = ["Deal ranged Water damage with your dragon’s breath. Learn how runes and Dragonic Aura affect the attack.", "Inflige daño de Agua a distancia con el aliento de tu dragón. Consulta cómo influyen las runas y Aura de Dragón en el ataque."]
+
+["138"]
+revision = 39129
+source = "Mora"
+description = ["Find your way to Mora beneath Bifröst, meet the villagers and spend Mora Coins on equipment and enchants.", "Descubre cómo llegar a Mora bajo Bifröst, conoce a sus habitantes y usa las monedas de Mora para comprar y encantar equipo."]

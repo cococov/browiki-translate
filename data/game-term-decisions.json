@@ -2716,6 +2716,54 @@
       },
       "dialogueKey": "yvhZDQ",
       "dialogueFile": "data/i18n/sc/af341e3753d095731ed9dddbc7a7040a1329759f760e985f568a38cca46be60f.csv"
+    },
+    "monster:3955": {
+      "names": {
+        "pt": [
+          "Selvagem Faminto",
+          "client"
+        ],
+        "es": [
+          "Salvaje Hambriento",
+          "client"
+        ],
+        "en": [
+          "Hungry Savage",
+          "client"
+        ]
+      }
+    },
+    "monster:3956": {
+      "names": {
+        "pt": [
+          "Lenha Viva",
+          "client"
+        ],
+        "es": [
+          "Rama de Resurrección",
+          "client"
+        ],
+        "en": [
+          "Revival Branch",
+          "client"
+        ]
+      }
+    },
+    "instance:sonho_sombrio": {
+      "names": {
+        "pt": [
+          "Sonho Sombrio",
+          "browiki"
+        ],
+        "es": [
+          "El Sueño Sombrío",
+          "client"
+        ],
+        "en": [
+          "The Shadowed Dream",
+          "client"
+        ]
+      }
     }
   },
   "linkedForms": {
@@ -4116,6 +4164,36 @@
       "code": "MD_HAPPY_CLOUD",
       "sourcePage": 11114,
       "pt": "Heeun"
+    },
+    "3764": {
+      "key": "u44B",
+      "code": "ILL_HIGHWIZARD",
+      "sourcePage": 8529,
+      "pt": "Veritas"
+    },
+    "3758": {
+      "key": "vI4B",
+      "code": "ILL_MOONLIGHT",
+      "sourcePage": 8529,
+      "pt": "Ilusão do Luar"
+    },
+    "3804": {
+      "key": "yI4B",
+      "code": "ILL_TURTLE_GENERAL",
+      "sourcePage": 8798,
+      "pt": "Marechal Tartaruga"
+    },
+    "20260": {
+      "key": "FI8B",
+      "code": "ILL_TEDDY_BEAR_S",
+      "sourcePage": 9012,
+      "pt": "Ursinho Brilhante"
+    },
+    "2473": {
+      "key": "Z4wB",
+      "code": "MG_M_UNDEAD_KNIGHT",
+      "sourcePage": 9969,
+      "pt": "Cavaleiro Desmorto"
     }
   },
   "statTooltips": {

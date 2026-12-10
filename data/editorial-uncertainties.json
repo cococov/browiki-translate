@@ -313,6 +313,21 @@
     }
   },
   {
+    "page": 138,
+    "revision": 39129,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npcs": "Navi_Npc 14391 identifies the cat by spl_fild02 53 242. Spanish labels differ from the dialogues for 14290, 14321 and 14307–14309. Include role or speaker in parentheses (t1hP, 1mVS, 5GVS, 8mVS).",
+      "route": "Dialogue I3NV confirms the flower choice. The knock follows the source phrasing, with no definitive confirmation for this map."
+    },
+    "provisionalTerms": [
+      "route"
+    ]
+  },
+  {
     "page": 140,
     "revision": 44200,
     "locales": [
@@ -1497,6 +1512,18 @@
     }
   },
   {
+    "page": 2165,
+    "revision": 40739,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:14625": "Client PgV3, QQV3, RAV3 and RgV3 contain the four localized lines for the Historian. SQZ3 confirms Poison! / ¡Veneno!, cgZ3 and cwZ3 identify the two branches. Verified Busy Boy, Exhausted-Looking Woman and priests via Navi_Npc."
+    },
+    "provisionalTerms": []
+  },
+  {
     "page": 2166,
     "revision": 40487,
     "locales": [
@@ -1775,6 +1802,22 @@
     "provisionalTerms": [
       "monster:2193",
       "monster:2194"
+    ]
+  },
+  {
+    "page": 2269,
+    "revision": 47819,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "bosses": "Client entries D4sB, EIsB, EYsB, EosB confirm boss names. The instance labels at T7nNCA–VLnNCA and 3T/PCA–4j/PCA use English in both languages.",
+      "npcs": "Navi_Npc 18529, 18530 and 18621 identify Albo, Madeca and Missing. Spanish dialogue MbnNCA calls the cleaner Michi. P7nNCA and QLnNCA confirm the difficulty choices.",
+      "entrance": "The initial choice follows bROWiki. The exact client string for Agraham remains unconfirmed."
+    },
+    "provisionalTerms": [
+      "entrance"
     ]
   },
   {
@@ -2179,6 +2222,23 @@
     }
   },
   {
+    "page": 6530,
+    "revision": 39901,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:22783": "Navi_Npc 22783 uses Deu in verus03 and 23185 uses Due in verus01 for Du Lian. The dialogue label RXR5Bw identifies the Weird piece.",
+      "portal": "Quebrar is a descriptive translation of the source choice. The exact LATAM button remains unconfirmed.",
+      "objects": "The four inspection targets follow the Portuguese descriptions at the source coordinates."
+    },
+    "provisionalTerms": [
+      "objects",
+      "portal"
+    ]
+  },
+  {
     "page": 6531,
     "revision": 27840,
     "locales": [
@@ -2284,6 +2344,18 @@
     }
   },
   {
+    "page": 6804,
+    "revision": 50014,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "class": "The Rebellion job follows Gunslinger. The class table retains client skill and equipment labels, including the 29664–29667 costume enchants and 24601–24615 Shadow Equipment."
+    },
+    "provisionalTerms": []
+  },
+  {
     "page": 6808,
     "revision": 41020,
     "locales": [
@@ -2340,6 +2412,18 @@
     "notes": {
       "skill:2561": "Revision 51428 says five projectiles. The LATAM SkillDescript for Fire Dance / Baile de Fuego / Descarregar Tambor says three bullets in EN, ES and PT-BR and identifies the weapon as a revolver (pistol)."
     }
+  },
+  {
+    "page": 6836,
+    "revision": 51312,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:2567": "The LATAM tooltip requires 11 bullets and consumes 10. The 3 × 10 area, five damage levels and removal chances match the client. Preserve the literal O, P, M and X cells in the area diagram."
+    },
+    "provisionalTerms": []
   },
   {
     "page": 6838,
@@ -2801,6 +2885,22 @@
     }
   },
   {
+    "page": 7894,
+    "revision": 39779,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:19119": "Navigation entries 19119–19129 identify Ridwan, Masha, Sheep, Murian, Elbury and Device.",
+      "passes": "Items 23342–23347 distinguish sales and purchases. The exchange rate and weekly limit follow bROWiki.",
+      "union": "Shop Management Union is a descriptive rendering of União de Gestão de Lojas."
+    },
+    "provisionalTerms": [
+      "union"
+    ]
+  },
+  {
     "page": 7895,
     "revision": 39843,
     "locales": [
@@ -2878,6 +2978,31 @@
       "quest:16012": "LATAM QuestInfo IDs 16012–16019 attest Levedev Twins / Gemelos Levedev / Gêmeos Levedev. Jana Levedev is the NPC name in dialogue key K4ycBw. The Spanish menus at i4ycBw and jIycBw use Lebedev. English jIycBw reads “I have brought Levedev sisters.” Quoted answers preserve the client text.",
       "quest:16021": "NPC dialogue keys kI2cBw, k42cBw and lY2cBw attest the titles of the three books. The native options tY+cBw, vY+cBw and wI+cBw repeat those titles.",
       "quest:16027": "QuestInfo 16029–16031 and Navi_Npc 23774, 23762 and 23743 give Rachel (90, 51), Ericsson (91, 67) and Elena (70, 78) on rebel_in. QuestInfo 16020 confirms the 04:00 reset. The original gives the EXP and item rewards."
+    },
+    "provisionalTerms": []
+  },
+  {
+    "page": 8529,
+    "revision": 41158,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "monster:3764": "GRF u44B and Chunghae dialogue O6RdBg confirm Wizard of the Truth and Hechicero de la verdad. vI4B names Angry Moonlight Flower. The counters require 12 adventurers and 999 foxes respectively.",
+      "npc:21984": "The Shimmering Portal choices are FKRdBg and HaRdBg. NPCs 21988, 21989 and 21995 and QuestInfo 7782, 7784 and 7786 identify the dailies and Gemcutter. Distinguish one stone from Chunghae and five from Muyeon."
+    },
+    "provisionalTerms": []
+  },
+  {
+    "page": 8556,
+    "revision": 44373,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "class:Star Emperor": "Dialogue kb4UBw and lr4UBw confirm Meteor Forest and Bosque Meteoro near Mount Mjolnir. Skills 2578 and 2591 identify the stellar and solar stances. Keep the displayed item variants and the unarmed 156, shield −3 and book −5 values."
     },
     "provisionalTerms": []
   },
@@ -3199,6 +3324,19 @@
     ]
   },
   {
+    "page": 8798,
+    "revision": 41631,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "monster:3804": "GRF yI4B identifies the Ominous Turtle General. The access list repeats Ominous Assulter, but the daily hunt lists five distinct turtle types. Preserve both links and clarify the quota.",
+      "npc:21998": "PipfBg and dipfBg give the two dialogue options. GCtfBg identifies the exit Portal. Navi_Npc 22009, 22010, 22012 and 22025 identify the three witnesses and the equipment researcher. QuestInfo 16106, 16109 and 16111 distinguish the three dailies."
+    },
+    "provisionalTerms": []
+  },
+  {
     "page": 8818,
     "revision": 45122,
     "locales": [
@@ -3211,6 +3349,34 @@
     },
     "provisionalTerms": [
       "item:25320"
+    ]
+  },
+  {
+    "page": 8911,
+    "revision": 48247,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "quest:3512": "Quest 3512 names the festival. NPC labels o9IzDQ, LZ3FCw, vpzFCw and Dp3FCw supply Dr. Corn, Paty, Palquia and Popcorn Vendor. Other cycles use Dr. Korn and Parti.",
+      "monsters": "Client dialogue rZzFCw, +5zFCw, CiPHCw, DCPHCw, DiPHCw and ECPHCw identify event monsters, including the displayed Spanish form Explosión Volcánico."
+    },
+    "provisionalTerms": []
+  },
+  {
+    "page": 8925,
+    "revision": 41318,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:21598": "Client 21597 and 21598 confirm Servant Goldhand and the vending machine. Restored city schedule, MVP announcement, daily reset cost and egg IDs 9054 and 9010.",
+      "monster:3910": "Guardian Stones translates the event-specific Pedras Guardiãs from revision 41318 descriptively. No client monster label confirmed."
+    },
+    "provisionalTerms": [
+      "monster:3910"
     ]
   },
   {
@@ -3279,6 +3445,19 @@
     "provisionalTerms": []
   },
   {
+    "page": 9012,
+    "revision": 41315,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "monster:20260": "GRF FI8B names Shiny Teddy Bear and Osito de Peluche Brillante. The five server-wide counts of 2,500 differ from the personal hunt of 10 per color. Monster 20259 is spelled Urzinho Azul in the client.",
+      "quest:11570": "QuestInfo 11565, 11567 and 11570 identify the three dailies. Navi_Npc 21727–21729 identifies the sad bear, artisan and crafter. Recipe items 1618 and 1620 have distinct stats despite identical source labels."
+    },
+    "provisionalTerms": []
+  },
+  {
     "page": 9016,
     "revision": 49867,
     "locales": [
@@ -3314,6 +3493,19 @@
     "notes": {
       "skill:8008": "The bROWiki infobox formula would produce negative durations. The level table and all three client tooltips give 1, 3 and 5 minutes. These are the durations in both localized infoboxes."
     }
+  },
+  {
+    "page": 9032,
+    "revision": 51356,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:5004": "RK_DRAGONBREATH_WATER and skill 5210 confirm the localized skill names. Hypothermia and its duration follow the source table.",
+      "item:12729": "Item 12729 is Asir in LATAM and Othila in the source. Lux Anima 22540 takes priority."
+    },
+    "provisionalTerms": []
   },
   {
     "page": 9038,
@@ -3447,6 +3639,19 @@
     }
   },
   {
+    "page": 9145,
+    "revision": 32012,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:21428": "The Cat Paw Merchant is navigation NPC 21428. Entries 21422–21427, 21386 and 21388 confirm the checkpoint NPCs, Rigel and Crusa.",
+      "rewards": "The four quests total 73,960 Base and 54,350 Job EXP. The campus section has its own level 100 requirement and rewards."
+    },
+    "provisionalTerms": []
+  },
+  {
     "page": 9146,
     "revision": 32013,
     "locales": [
@@ -3487,6 +3692,42 @@
     "provisionalTerms": [
       "reward:base"
     ]
+  },
+  {
+    "page": 9150,
+    "revision": 39153,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:21522": "Claude is at glast_01 205 131, not the Raid Captain at gef_fild10 78 340. Verified board, staff, both deliveries, healers and Parish Priest Lars via Navi_Npc 21513–21524. Preserved level 50, first-time double EXP and daily reset."
+    },
+    "provisionalTerms": []
+  },
+  {
+    "page": 9155,
+    "revision": 51409,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:2336": "Client confirms knockback, extra boss damage and no spheres from level 6. Retained revision 51409 Lightning Walk level 3 despite English tooltip level 1. Removed unmatched brackets without changing operator order. Matched 24482 and 29339 by ID."
+    },
+    "provisionalTerms": []
+  },
+  {
+    "page": 9156,
+    "revision": 51989,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "skill:2284": "Verified Fatal Menace, melee damage and dagger double hit against the client. Kept the two AGI formulas, Hit progression, range with bows and source status. Item 311363 uses the client name."
+    },
+    "provisionalTerms": []
   },
   {
     "page": 9157,
@@ -3757,7 +3998,8 @@
       "es"
     ],
     "notes": {
-      "npc:Soluço": "The event NPC is Soluço in bROWiki revision 39830. No LATAM Navi_Npc record was identified for this event NPC; keep the witnessed spelling until the regional name can be confirmed."
+      "npc:Soluço": "LATAM dialogue H7muCw and xbmuCw identify Hiccup / Hipo and Toothless / Chimuelo. GLmuCw names Purple Spark / Chispa Púrpura. bLquCw and gbquCw give the exact travel choice. QuestInfo 23307 confirms the event title.",
+      "quest:twins": "Spanish dialogue AbquCw names Ruffnut Brutilda, while HLquCw calls Tuffnut Brutacio. QuestInfo 23342 and 23348 swap the siblings in the quest names. Keep journal titles and NPC names in separate columns."
     },
     "provisionalTerms": [
       "npc:Soluço"
@@ -3839,6 +4081,19 @@
     }
   },
   {
+    "page": 9969,
+    "revision": 46223,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:26427": "Navi_Npc glast_01 196 235 and client iHsWDA identify Strange Clown / Payaso Extraño and Old Glastheim Beginner. 54iHCA confirms Domun. Restored kill counts, 45% per Bloody Knight, HP, bonuses and seven statues.",
+      "monster:2473": "Client Z4wB identifies Cavaleiro Desmorto as Royal knight in Pain / Caballero Real Sufriente."
+    },
+    "provisionalTerms": []
+  },
+  {
     "page": 9973,
     "revision": 51970,
     "locales": [
@@ -3868,6 +4123,19 @@
     "notes": {
       "dialogue:rebeginner": "The speaker script ac6a67b8c8b8cfe2d8ff784ae653b568d45d3d3de12032a332365b5c6c8c9e44 gives Rebeginner Weapon Manager / Gerente de Armas. Row FSg+DA requires equipping the weapon to refine it to +7, and ECg+DA confirms that using the ticket on a weapon already at +7 or higher does not increase the refine. Item names and regional class identities come from the client by ID."
     }
+  },
+  {
+    "page": 9986,
+    "revision": 47342,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:rockridge": "Navi_Npc 26607 names Jow, 26782 locates the water manager at (334,135), 26781 locates the second guard at (357,152), 26609 locates Crouching Horse at rockrdg1 (262,90), 26650 locates Weak Gast at rockrdg2 (295,328) and 26675 identifies Demon. QuestInfo 1323 and 1331 identify the two dog errands.",
+      "item:517": "The source points to Potato (516) twice. The second label is Carne with quantity 50. Correct to Meat / Carne (517). Spanish item labels 25279 and 25281 keep the client spelling Toscas. Client IDs 581, 3737 and 3748 confirm Edible Mushroom and the two Buffalo Bandit Duelists."
+    },
+    "provisionalTerms": []
   },
   {
     "page": 10008,
@@ -3927,6 +4195,21 @@
       "item:1000105": "Automodule / Automódulo is the generic name attested in the client item names 1000105–1000108."
     },
     "provisionalTerms": []
+  },
+  {
+    "page": 10095,
+    "revision": 50822,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "class:JT_ABYSS_CHASER": "Matched class headings to client JT names, including Shadow Cross, Abyss Chaser and Windhawk. Preserved player handles and distinguished unlinked placeholders from published guides.",
+      "class:wiki-11075": "Druids / Druidas follows wiki page 11075. Community build titles Retalhador and Cuspe do Calango retained as written."
+    },
+    "provisionalTerms": [
+      "class:wiki-11075"
+    ]
   },
   {
     "page": 10099,
@@ -4109,6 +4392,19 @@
     "notes": {
       "skill:5301": "LATAM SkillDescript uses ABR (Automatic Battle Robot) in English, Autómata de Batalla Rápida in Spanish and Autômato de Batalha Rápida in Portuguese."
     }
+  },
+  {
+    "page": 10312,
+    "revision": 49644,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "npc:27243": "Navi_Npc places the Drunk Old Man at payon (106,176). Keys 1I9zDA, 3I9zDA, 5I9zDA identify Luluka Forest, Frog and East. /I9zDA confirms Turn eastward. DpBzDA requires a one-person party. LpBzDA gives the final choice.",
+      "dialogue:survival": "Dialogues ixZ1DA, jxZ1DA, oRZ1DA, lBZ1DA and Lp12DA identify the Food Container, Water Bottle, Warm Spot, pour action and trap. Spanish client item 1000311 displays Flauta de Águia. The 40% food and 30% water thresholds are from the guide."
+    },
+    "provisionalTerms": []
   },
   {
     "page": 10313,
@@ -5764,6 +6060,19 @@
       "quest:17650–17662": "The LATAM journal confirms the five planting cells each in Frozen Scale Plains / Llanura de Escamas Congeladas (jor_back2) and Frozen Scale Glacier / Glaciar de Escamas Congeladas (jor_back3). The source’s daily glacier link goes to jor_back2. Correct the daily destination to match the journal and the five glacier navigation buttons.",
       "npc:Horuru": "Client Navi_Npc identifies Horuru at icas_in (32, 184), ID 28325, and icecastle (27, 126), ID 28321. The main and daily walkthroughs retain their original start and report locations."
     }
+  },
+  {
+    "page": 11899,
+    "revision": 51924,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "notes": {
+      "quest:11815": "Frozen Sea and daily quest names confirmed via client 11815, 11835, 11851, 11854. Preserved both 40-kill requirements, 2× Job EXP rewards, and clues on both floors.",
+      "npc:28192": "Alp at jor_ab01 116 10. Shururu / Syururu 28177, traps 28179–28183, End of the Pit 28198. Tataring is the nameplate /lgDDg despite Tamarin in some dialogue."
+    },
+    "provisionalTerms": []
   },
   {
     "page": 11900,

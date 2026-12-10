@@ -80,7 +80,7 @@ def amount(value, locale):
     return value.replace(".", ",") if locale == "en" else value
 
 
-def experience(node, locale):
+def experience(node, locale, *, combined_reward=False):
     if node.tag != "a" or node.get("href") not in EXP_LINKS or key(node.text or "") not in {"exp", "experiência"}:
         return None
     tail = node.tail or ""
@@ -104,6 +104,9 @@ def experience(node, locale):
             elif count[3] and locale == "es":
                 suffix = " de"
             rest = separator + amount(count[2], locale) + suffix
+        elif combined_reward and kind == "base" and (reward := re.fullmatch(rf", ({NUMBER}) de classe e (\d+)", rest)):
+            unit = " Job EXP and " if locale == "en" else " de EXP de clase y "
+            rest = ", " + amount(reward[1], locale) + unit + reward[2]
         elif level := re.fullmatch(r" \((?:Nv\.|Nível) (\d+)\)", rest):
             rest = (" (Lv. " if locale == "en" else " (Nv. ") + level[1] + ")"
         elif installments := re.fullmatch(r" parcelado em (\d+) vezes\.", rest):

@@ -1,6 +1,6 @@
 # Relevo de la revisión trilingüe de Ragnarok Online LATAM
 
-El PR de `fix/revision-trilingue-avance` entrega el corte confirmado de **3.324 ediciones firmadas**. Los lotes locales 119 a 124 parten de `a71dd742` y suman 66 lecturas. Quedan 434. El borrador [#4](https://github.com/cococov/browiki-translate/pull/4) conserva el corte anterior.
+El PR de `fix/revision-trilingue-avance` entrega el corte confirmado de **3.324 ediciones firmadas**. Los lotes locales 119 a 126 parten de `a71dd742` y suman 114 lecturas. Quedan 386. El borrador [#4](https://github.com/cococov/browiki-translate/pull/4) conserva el corte anterior.
 
 ## Estado comprobado
 
@@ -8,9 +8,9 @@ El PR de `fix/revision-trilingue-avance` entrega el corte confirmado de **3.324 
 |---|---:|
 | Revisiones portuguesas cotejadas | 1.912 |
 | Ediciones ES/EN cotejadas con el original | 3.824 |
-| Lectura completa y firma válida para el contenido guardado | 3.390 |
-| Lectura pendiente | 434 |
-| Artículos pendientes | 217, en ambos idiomas |
+| Lectura completa y firma válida para el contenido guardado | 3.438 |
+| Lectura pendiente | 386 |
+| Artículos pendientes | 193, en ambos idiomas |
 
 El commit de relevo original, `deb215d7`, tenía 2.816 firmas. El registro durable de cobertura está en `data/editorial-review.tsv` y los hashes de cada lectura en `data/editorial-signoffs.json`. La cola vigente está en `.cache/editorial-audit/relevo/pendientes.tsv`, con ID, títulos, revisión e idioma. `.cache/editorial-audit/relevo/inventario.py` genera una vista ordenada por número de palabras en portugués.
 
@@ -18,17 +18,17 @@ El commit de relevo original, `deb215d7`, tenía 2.816 firmas. El registro durab
 
 Se verificaron en cada idioma los botones `/navi mosk_in 131/92`, del zar en la misión 2202 (bROWiki 43891, Navi_Npc 17898), y `/navi rachel 106/134`, del encargado de mecas en la ficha 132 (bROWiki 47468, Navi_Npc 21585). El script local `.cache/editorial-audit/relevo/check-navi.py` comprueba las páginas compiladas, incluida la ausencia de las coordenadas anteriores.
 
-La captura `.cache/editorial-audit/clean124final` reproduce las 3.824 ediciones, incluidas las 3.390 firmadas. Al corregir coordenadas, sincroniza también `data/article-presentation.json` con los marcadores de `prepare(payload, preserve_presentation=True)` para que se genere el botón. Para compilar y comprobar rutas, secciones, coordenadas y mecánicas:
+La captura `.cache/editorial-audit/clean126final` reproduce las 3.824 ediciones, incluidas las 3.438 firmadas. Al corregir coordenadas, sincroniza también `data/article-presentation.json` con los marcadores de `prepare(payload, preserve_presentation=True)` para que se genere el botón. Para compilar y comprobar rutas, secciones, coordenadas y mecánicas:
 
 ```sh
 audit=.cache/editorial-audit
 py=.cache/review-env/bin/python
 node scripts/article-paths.mjs update "$audit/relevo/rutas-publicadas.json"
-node scripts/article-paths.mjs snapshot "$audit/routes125.json"
+node scripts/article-paths.mjs snapshot "$audit/routes127.json"
 pnpm build
-"$py" -B scripts/section-aliases.py update .next/server/app "$audit/routes125.json" "$audit/previous-sections.json"
+"$py" -B scripts/section-aliases.py update .next/server/app "$audit/routes127.json" "$audit/previous-sections.json"
 pnpm build
-"$py" -B scripts/section-aliases.py check .next/server/app "$audit/routes125.json" "$audit/previous-sections.json"
+"$py" -B scripts/section-aliases.py check .next/server/app "$audit/routes127.json" "$audit/previous-sections.json"
 node scripts/article-paths.mjs check "$audit/relevo/rutas-publicadas.json"
 "$py" -B scripts/check-rendered-mechanics.py .cache/browiki-source
 "$py" -B "$audit/relevo/check-navi.py"
@@ -68,7 +68,9 @@ pnpm lint
 - El lote 122 cubrió las cuatro variantes de Zona Acidificada. La descripción regional distingue la celda en la que se genera la zona del área que recibe el ataque inicial.
 - En el lote 123 se firmaron 7237, 10053, 10318, 9016, 9355, 10100, 10305, 11116, 7895, 10321 y 7235. La misión de Hiperprincipiante usa Grape y Deporte en la instancia. Se conservaron las rutas anteriores de Valor Sentimental y El Sueño Sombrío.
 - En el lote 124 se firmaron 100, 6752, 6840, 8818, 9003, 9242, 9590, 9886, 9973 y 10102. Las fichas de eventos distinguen los textos del cliente y los datos históricos de bRO. El recuento de vales de 10102 sigue pendiente de verificación en el servidor.
-- El siguiente lote puede empezar por 9863, 6530, 9969, 9986 y 9032. La lista ordenada de esta captura es `.cache/editorial-audit/inv125`. No hay que publicar mientras queden lecturas pendientes.
+- El lote 125 abarca las primeras 12 filas de `.cache/editorial-audit/inv125`. Se separaron los enlaces e iconos de Papa y Carne en Rockridge, se corrigieron las coordenadas de Payon y Verus y se cotejaron los requisitos de Lluvia de Fuego, Nudillos de Acero y Amenaza Mortal.
+- El lote 126 cubre las filas 13 a 24. Se recuperaron los versos de la familia real, el destino de Claude y las dos variantes del Báculo del Sobreviviente. La tabla de monstruos del cliente confirmó los nombres de 2473, 3758, 3764, 3804 y 20260. Los destinos de 2209 y 9983 están preparados y su lectura queda para el lote 127.
+- El siguiente lote comienza en la fila 25, con 2167, 6528 y 2209. La lista ordenada de esta captura es `.cache/editorial-audit/inv125`. No hay que publicar mientras queden lecturas pendientes.
 - Sigue usando los nombres de navegación para localizar al personaje y los del diario al citar el texto del juego. Si difieren el cliente, la revisión portuguesa o los idiomas, registra el conflicto en `data/editorial-uncertainties.json`. Las correcciones persistentes se aplican durante la regeneración.
 
 ## Rutina para un modelo de menor coste

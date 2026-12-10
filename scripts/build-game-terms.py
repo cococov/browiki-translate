@@ -59,6 +59,10 @@ def build(manifest, navigation, originals, item_dir):
         for kind, id_ in DATABASE.findall(original["html"]):
             linked[kind].add(int(id_))
             seen_in[kind, int(id_)].add((page, revision))
+        # The Dasik Sweets link in this revision points to 12122. Include the corrected target too.
+        if (page, revision) == (9242, 51969):
+            linked["item"].add(22551)
+            seen_in["item", 22551].add((page, revision))
         if info := decisions["additionalSkills"].get(str(page)):
             header_text = html.unescape(re.sub(r"<[^>]+>", "", original["html"].split("</table>", 1)[0]))
             if info["revision"] != revision or info["sourceCode"] not in header_text or info["sourceHeader"] not in header_text:

@@ -2410,11 +2410,17 @@
   "6804:en": {
     "user-content-Constru.C3.A7.C3.A3o_do_Personagem": [
       "construction-of-the-character"
+    ],
+    "user-content-Encantos_e_Sombrios": [
+      "famous-and-shadow"
     ]
   },
   "6804:es": {
     "user-content-Constru.C3.A7.C3.A3o_do_Personagem": [
       "construccion-del-personaje"
+    ],
+    "user-content-Encantos_e_Sombrios": [
+      "encantos-y-sombras"
     ]
   },
   "7224:en": {
@@ -2553,11 +2559,17 @@
   "8556:en": {
     "user-content-Constru.C3.A7.C3.A3o_do_Personagem": [
       "construction-of-the-character"
+    ],
+    "user-content-Encantos_e_Sombrios": [
+      "famous-and-shadow"
     ]
   },
   "8556:es": {
     "user-content-Constru.C3.A7.C3.A3o_do_Personagem": [
       "construccion-del-personaje"
+    ],
+    "user-content-Encantos_e_Sombrios": [
+      "encantos-y-sombras"
     ]
   },
   "8557:en": {
@@ -5669,6 +5681,153 @@
     ],
     "user-content-Pr.C3.AAmio_aleat.C3.B3rio": [
       "a-random-prize"
+    ]
+  },
+  "6836:en": {
+    "user-content-Habilidades_removidas": [
+      "abolished-skills"
+    ]
+  },
+  "6836:es": {
+    "user-content-Habilidades_removidas": [
+      "habilidades-eliminadas"
+    ]
+  },
+  "7894:en": {
+    "user-content-Por_zenys": [
+      "with-zeny"
+    ],
+    "user-content-Por_quests": [
+      "by-quests"
+    ]
+  },
+  "7894:es": {
+    "user-content-Por_zenys": [
+      "con-zeny"
+    ],
+    "user-content-Por_quests": [
+      "por-quests"
+    ]
+  },
+  "9145:en": {
+    "user-content-Investigando_o_Campus": [
+      "researching-the-campus"
+    ]
+  },
+  "9145:es": {
+    "user-content-Fronteira": [
+      "fronteras"
+    ],
+    "user-content-Investigando_o_Campus": [
+      "investigar-el-campus"
+    ]
+  },
+  "9863:en": {
+    "user-content-Miss.C3.B5es_di.C3.A1rias": [
+      "daily-missions"
+    ]
+  },
+  "9863:es": {
+    "wiki-start": [
+      "como-entrenar-a-su-dragon"
+    ]
+  },
+  "9969:en": {
+    "wiki-start": [
+      "the-child-glastheim"
+    ]
+  },
+  "9969:es": {
+    "wiki-start": [
+      "glastheim-infantil"
+    ]
+  },
+  "8529:en": {
+    "user-content-Miss.C3.A3o_de_acesso": [
+      "mission-of-access"
+    ],
+    "user-content-Miss.C3.B5es_di.C3.A1rias": [
+      "daily-missions"
+    ],
+    "user-content-Fabrica.C3.A7.C3.A3o": [
+      "manufacture"
+    ]
+  },
+  "8798:en": {
+    "user-content-Miss.C3.A3o_de_acesso": [
+      "mission-of-access"
+    ],
+    "user-content-Miss.C3.B5es_di.C3.A1rias": [
+      "daily-missions"
+    ],
+    "user-content-Fabrica.C3.A7.C3.A3o": [
+      "manufacture"
+    ]
+  },
+  "8911:en": {
+    "user-content-Criando_Pipocas": [
+      "creating-pipocas"
+    ],
+    "user-content-Encantando": [
+      "encouraged"
+    ]
+  },
+  "8911:es": {
+    "wiki-start": [
+      "festival-de-palomitas"
+    ],
+    "user-content-Criando_Pipocas": [
+      "creando-pipocas"
+    ],
+    "user-content-Encantando": [
+      "encantando"
+    ]
+  },
+  "9012:en": {
+    "user-content-Miss.C3.A3o_de_acesso": [
+      "mission-of-access"
+    ],
+    "user-content-Miss.C3.B5es_di.C3.A1rias": [
+      "daily-missions"
+    ],
+    "user-content-Fabrica.C3.A7.C3.A3o": [
+      "manufacture"
+    ]
+  },
+  "9150:en": {
+    "wiki-start": [
+      "regional-mission-of-prontera"
+    ],
+    "user-content-Cavalaria_de_Prontera": [
+      "the-prontera-knight"
+    ],
+    "user-content-Catedral_de_Prontera": [
+      "the-prontera-cathedral"
+    ]
+  },
+  "11899:en": {
+    "wiki-start": [
+      "the-frozen-sea"
+    ],
+    "user-content-Miss.C3.B5es_Di.C3.A1rias": [
+      "daily-missions"
+    ],
+    "user-content-Miss.C3.B5es_de_Tamarin": [
+      "mission-of-tamarin"
+    ],
+    "user-content-Miss.C3.B5es_de_Surr": [
+      "mission-of-surr"
+    ]
+  },
+  "11899:es": {
+    "wiki-start": [
+      "el-mar-congelado"
+    ],
+    "user-content-Miss.C3.B5es_de_Tamarin": [
+      "mision-de-tamarin"
+    ],
+    "user-content-Miss.C3.B5es_de_Surr": [
+      "mision-de-surr"
     ]
   }
 }

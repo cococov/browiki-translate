@@ -171,6 +171,10 @@ def main():
                 if href != new.get("href"):
                     new.set("href", href)
                     dirty = True
+            if (page == 9986 and old.tag == new.tag == "img"
+                    and old.get("src", "").endswith("/517.png") and new.get("src", "").endswith("/516.png")):
+                new.set("src", old.get("src"))
+                dirty = True
             if (page == 9242 and old.tag == new.tag == "img"
                     and old.get("src", "").endswith("/22551.png") and new.get("src", "").endswith("/12122.png")):
                 new.set("src", old.get("src"))
@@ -181,7 +185,7 @@ def main():
                 dirty = True
             if old.tag != new.tag or protected_attrs(old) != protected_attrs(new):
                 raise ValueError(f"Structure mismatch in {locale}/{page}")
-            exp = experience(old, locale)
+            exp = experience(old, locale, combined_reward=(page, source["sourceRevision"]) == (9012, 41315))
             if (exp and (page, source["sourceRevision"]) == (7237, 34561)
                     and normalize(old.tail or "") == "base e 10"):
                 exp = ("Job EXP" if locale == "en" else "EXP de clase", exp[1])

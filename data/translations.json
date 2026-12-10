@@ -38,24 +38,24 @@
     "htmlFile": "es/60-3f475d41c9048e5fa4dc.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:24:15.820Z",
+    "localModifiedAt": "2026-12-10T14:33:18.805Z",
     "id": 61,
     "locale": "en",
     "sourceRevision": 51965,
     "title": "Episodes",
     "description": "Ragnarök Online receives regular updates called episodes, which add new maps, items, monsters, and more.",
     "automatic": true,
-    "htmlFile": "en/61-68262c286201d72e7843.html"
+    "htmlFile": "en/61-dc1bc149f0e015088c5b.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:24:15.820Z",
+    "localModifiedAt": "2026-12-10T14:33:18.805Z",
     "id": 61,
     "locale": "es",
     "sourceRevision": 51965,
     "title": "Episodios",
     "description": "Ragnarök Online recibe actualizaciones periódicas llamadas «episodios», que incorporan mapas, objetos, monstruos y otras novedades.",
     "automatic": true,
-    "htmlFile": "es/61-776634d6b73a026aa5c3.html"
+    "htmlFile": "es/61-727327c352ec6adcdba3.html"
   },
   {
     "localModifiedAt": "2026-12-03T20:44:05.000Z",
@@ -336,22 +336,22 @@
     "htmlFile": "es/77-5001d120730520a7fb7e.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:19:38.726Z",
+    "localModifiedAt": "2026-12-10T14:36:51.782Z",
     "id": 81,
     "locale": "en",
     "sourceRevision": 51945,
     "title": "MVP",
     "description": "How to recognize MVP monsters, who receives the MVP reward, and how its bonus EXP and item drops work.",
-    "htmlFile": "en/81-2cf69634a4dcf4ab5efd.html"
+    "htmlFile": "en/81-4c07a7c1876a0856f6e1.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:19:38.726Z",
+    "localModifiedAt": "2026-12-10T14:36:51.782Z",
     "id": 81,
     "locale": "es",
     "sourceRevision": 51945,
     "title": "MVP",
     "description": "Cómo reconocer a los monstruos MVP, quién recibe la recompensa y cómo se reparten los objetos y la EXP adicional.",
-    "htmlFile": "es/81-a3e1085b77dd72d1c497.html"
+    "htmlFile": "es/81-e49db5b4647463c59c0a.html"
   },
   {
     "localModifiedAt": "2026-12-03T17:11:20.000Z",
@@ -392,64 +392,64 @@
     "htmlFile": "es/84-b5d079afd93911076614.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:24:15.820Z",
+    "localModifiedAt": "2026-12-10T14:36:51.782Z",
     "id": 87,
     "locale": "en",
     "sourceRevision": 52102,
     "title": "Quests",
     "description": "Find quests and learn how to complete them to earn rewards.",
     "automatic": true,
-    "htmlFile": "en/87-7c2bd0ead66727bf05d7.html"
+    "htmlFile": "en/87-a7004cb29d51a8bf8954.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:24:15.820Z",
+    "localModifiedAt": "2026-12-10T14:36:51.782Z",
     "id": 87,
     "locale": "es",
     "sourceRevision": 52102,
     "title": "Misiones",
     "description": "Encuentra misiones y consulta cómo completarlas para obtener recompensas.",
     "automatic": true,
-    "htmlFile": "es/87-769e4a29812a5e9085bb.html"
+    "htmlFile": "es/87-b4b67028c815a38f38e7.html"
   },
   {
-    "localModifiedAt": "2026-12-03T18:06:59.000Z",
+    "localModifiedAt": "2026-12-10T14:36:51.782Z",
     "id": 88,
     "locale": "en",
     "sourceRevision": 50739,
     "title": "Eden Group",
     "description": "Join the Eden Group and find daily quests on the boards in the lobby.",
     "automatic": true,
-    "htmlFile": "en/88-bad539f65ed7b61e67dd.html"
+    "htmlFile": "en/88-401ec472bf97892ab578.html"
   },
   {
-    "localModifiedAt": "2026-12-03T18:06:59.000Z",
+    "localModifiedAt": "2026-12-10T14:36:51.782Z",
     "id": 88,
     "locale": "es",
     "sourceRevision": 50739,
     "title": "Grupo del Edén",
     "description": "Inscríbete en el Grupo del Edén y consulta las misiones diarias en los tablones del vestíbulo.",
     "automatic": true,
-    "htmlFile": "es/88-9588786fc0831b5095f8.html"
+    "htmlFile": "es/88-f40b821bb061960209fe.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:19:38.726Z",
+    "localModifiedAt": "2026-12-10T14:33:18.805Z",
     "id": 89,
     "locale": "en",
     "sourceRevision": 51963,
     "title": "Instances",
     "description": "Instance entry, level requirements, rewards, and cooldowns.",
     "automatic": true,
-    "htmlFile": "en/89-18a9d3dea096db6bd633.html"
+    "htmlFile": "en/89-4a6c5dfbdf2c27cbe349.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:19:38.726Z",
+    "localModifiedAt": "2026-12-10T14:33:18.805Z",
     "id": 89,
     "locale": "es",
     "sourceRevision": 51963,
     "title": "Instancias",
     "description": "Acceso a instancias, niveles requeridos, recompensas y tiempos de recarga.",
     "automatic": true,
-    "htmlFile": "es/89-38e972b87e703a4941d9.html"
+    "htmlFile": "es/89-da7193b622f66f26071f.html"
   },
   {
     "localModifiedAt": "2026-12-03T14:08:21.000Z",
@@ -1144,24 +1144,22 @@
     "htmlFile": "es/136-e4e6e6411c0c24232665.html"
   },
   {
-    "localModifiedAt": "2026-12-03T17:11:20.000Z",
+    "localModifiedAt": "2026-12-10T14:36:51.782Z",
     "id": 138,
     "locale": "en",
     "sourceRevision": 39129,
     "title": "Mora",
-    "description": "In the north of Splendide You will find Bifröst, a bridge that connects the glorious world to the Manuks world and is protected by the Guardian Nidhogg.",
-    "automatic": true,
-    "htmlFile": "en/138-6d635f6e997aaeca1747.html"
+    "description": "Find your way to Mora beneath Bifröst, meet the villagers and spend Mora Coins on equipment and enchants.",
+    "htmlFile": "en/138-8a3f9fb8bc5e29865b18.html"
   },
   {
-    "localModifiedAt": "2026-12-03T17:11:20.000Z",
+    "localModifiedAt": "2026-12-10T14:36:51.782Z",
     "id": 138,
     "locale": "es",
     "sourceRevision": 39129,
     "title": "Mora",
-    "description": "En el norte de Splendide Encontrarás Bifröst, un puente que conecta el mundo de los Esplendidos al mundo de los Manuks y está protegido por la Guardia Nidhogg.",
-    "automatic": true,
-    "htmlFile": "es/138-b142f9d57a7853b29c3c.html"
+    "description": "Descubre cómo llegar a Mora bajo Bifröst, conoce a sus habitantes y usa las monedas de Mora para comprar y encantar equipo.",
+    "htmlFile": "es/138-c67fbc9fc6948f7df6a2.html"
   },
   {
     "localModifiedAt": "2026-12-03T17:11:20.000Z",
@@ -17342,24 +17340,22 @@
     "htmlFile": "es/2163-c610e89d6eb935410362.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:09:56.000Z",
+    "localModifiedAt": "2026-12-10T14:36:51.782Z",
     "id": 2165,
     "locale": "en",
     "sourceRevision": 40739,
     "title": "The Secret of the Royal Family",
     "description": "Investigate a poem that may hold the truth about a curse on the royal family of Rune-Midgard.",
-    "automatic": true,
-    "htmlFile": "en/2165-ab32a935ae5fb23aa62c.html"
+    "htmlFile": "en/2165-32c0a923bed24a9eaaaa.html"
   },
   {
-    "localModifiedAt": "2026-12-03T16:09:56.000Z",
+    "localModifiedAt": "2026-12-10T14:36:51.782Z",
     "id": 2165,
     "locale": "es",
     "sourceRevision": 40739,
     "title": "El secreto de la familia real",
     "description": "Investiga un poema que podría revelar la verdad sobre la maldición de la familia real de Rune-Midgard.",
-    "automatic": true,
-    "htmlFile": "es/2165-de3eea5880d402a91611.html"
+    "htmlFile": "es/2165-2203a38c89a05736b67d.html"
   },
   {
     "localModifiedAt": "2026-12-03T15:25:33.000Z",
@@ -18148,24 +18144,24 @@
     "htmlFile": "es/2208-0def0a377f7f51c2e9c8.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:52:42.000Z",
+    "localModifiedAt": "2026-12-10T14:36:51.782Z",
     "id": 2209,
     "locale": "en",
     "sourceRevision": 40121,
     "title": "Sealed Shrine",
     "description": "Enter the catacombs beneath St. Capitolina Abbey, where the monks guard the seal that binds Baphomet.",
     "automatic": true,
-    "htmlFile": "en/2209-51a87c4b48bb4bab904b.html"
+    "htmlFile": "en/2209-d368cca0751efcc7c388.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:52:42.000Z",
+    "localModifiedAt": "2026-12-10T14:36:51.782Z",
     "id": 2209,
     "locale": "es",
     "sourceRevision": 40121,
     "title": "Santuario Sellado",
     "description": "Entra en las catacumbas de la abadía de Santa Capitolina, donde los monjes custodian el sello que aprisiona a Baphomet.",
     "automatic": true,
-    "htmlFile": "es/2209-eb38d740678263fdfec0.html"
+    "htmlFile": "es/2209-edcde9c9b3a36e2f16ba.html"
   },
   {
     "localModifiedAt": "2026-12-03T16:34:28.000Z",
@@ -19044,24 +19040,22 @@
     "htmlFile": "es/2268-9697658fb1d42c7e7eae.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T14:36:51.782Z",
     "id": 2269,
     "locale": "en",
     "sourceRevision": 47819,
     "title": "Malangdo Culverts",
     "description": "Clear the clogged drains in Malangdo’s culverts before the monsters in the water overrun the island.",
-    "automatic": true,
-    "htmlFile": "en/2269-d750c32f0a02ab70c170.html"
+    "htmlFile": "en/2269-b17fc7512ebdfdee1ee4.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T14:36:51.782Z",
     "id": 2269,
     "locale": "es",
     "sourceRevision": 47819,
     "title": "Alcantarillas de Malangdo",
     "description": "Desatasca los desagües de las alcantarillas de Malangdo antes de que los monstruos del agua invadan la isla.",
-    "automatic": true,
-    "htmlFile": "es/2269-9e77812d87586aab8ec7.html"
+    "htmlFile": "es/2269-047138954b6e149f9bc4.html"
   },
   {
     "localModifiedAt": "2026-12-03T16:09:56.000Z",
@@ -21564,24 +21558,22 @@
     "htmlFile": "es/6529-1f7a5faf7344be864fc5.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:04:42.823Z",
+    "localModifiedAt": "2026-12-10T14:33:18.805Z",
     "id": 6530,
     "locale": "en",
     "sourceRevision": 39901,
     "title": "Exploring the past",
-    "description": "Join Du Lian’s team as they investigate the buildings left by the inhabitants of Verus.",
-    "automatic": true,
-    "htmlFile": "en/6530-01736b99a4787d33a747.html"
+    "description": "Join Deu and the team as they investigate the buildings left behind by the people of Verus.",
+    "htmlFile": "en/6530-84f6af26a30ae6624fc8.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:04:42.823Z",
+    "localModifiedAt": "2026-12-10T14:33:18.805Z",
     "id": 6530,
     "locale": "es",
     "sourceRevision": 39901,
     "title": "Investigar el pasado",
-    "description": "Acompaña al equipo de Du Lian en la investigación de los edificios que dejaron los habitantes de Verus.",
-    "automatic": true,
-    "htmlFile": "es/6530-2e312ef31bb86ebfbba0.html"
+    "description": "Acompaña a Deu y a su equipo en la investigación de los edificios que dejaron los habitantes de Verus.",
+    "htmlFile": "es/6530-3de92bf4d6068609fb23.html"
   },
   {
     "localModifiedAt": "2026-12-03T17:52:45.000Z",
@@ -22272,24 +22264,22 @@
     "htmlFile": "es/6795-fb659a642ffa44aec9b1.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:49:29.000Z",
+    "localModifiedAt": "2026-12-10T14:36:51.782Z",
     "id": 6804,
     "locale": "en",
     "sourceRevision": 50014,
     "title": "Rebellion",
     "description": "The Rebellion job follows Gunslinger. Its skill tree includes Rich's Coin and Vanishing Buster.",
-    "automatic": true,
-    "htmlFile": "en/6804-58e01c7ca7bfcd1a2454.html"
+    "htmlFile": "en/6804-e3b49e71bf51ea356fac.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:49:29.000Z",
+    "localModifiedAt": "2026-12-10T14:36:51.782Z",
     "id": 6804,
     "locale": "es",
     "sourceRevision": 50014,
     "title": "Rebelde",
     "description": "Puedes pasar de Pistolero a Rebelde. Entre sus habilidades están Moneda de los Ricos y Disparo Neutralizador.",
-    "automatic": true,
-    "htmlFile": "es/6804-dc43fc7ed338b58b2cb3.html"
+    "htmlFile": "es/6804-40b1bca3eca3821b9615.html"
   },
   {
     "localModifiedAt": "2026-12-03T20:25:47.000Z",
@@ -22382,24 +22372,22 @@
     "htmlFile": "es/6835-e6bfef5d74f663c80084.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T14:33:18.805Z",
     "id": 6836,
     "locale": "en",
     "sourceRevision": 51312,
     "title": "Fire Rain",
-    "description": "It is a straight line of 3x10 cells. Deals ranged physical damage with a chance to remove Skills of ground.",
-    "automatic": true,
-    "htmlFile": "en/6836-ed03631a87cb94f4aef0.html"
+    "description": "The skill covers a straight 3 × 10 strip in front of you. Deals ranged physical damage and may remove skills cast on the ground.",
+    "htmlFile": "en/6836-f9e63b4957f3c40b17ca.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T14:33:18.805Z",
     "id": 6836,
     "locale": "es",
     "sourceRevision": 51312,
     "title": "Lluvia de Fuego",
-    "description": "Dispara en una línea recta de 3x10 células. Inflige daño físico a distancia con probabilidad de eliminar Habilidades de terreno.",
-    "automatic": true,
-    "htmlFile": "es/6836-d934a334b6e06482484e.html"
+    "description": "La habilidad cubre una franja de 3 × 10 celdas frente a ti. Inflige daño físico a distancia y puede eliminar habilidades de terreno.",
+    "htmlFile": "es/6836-c1bb313c446792a34ee4.html"
   },
   {
     "localModifiedAt": "2026-12-03T17:11:20.000Z",
@@ -24142,24 +24130,22 @@
     "htmlFile": "es/7891-9ac8a8f5d62fdceaf0e0.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T14:33:18.805Z",
     "id": 7894,
     "locale": "en",
     "sourceRevision": 39779,
     "title": "Management of shops",
-    "description": "Begin with the NPC “Department of Employment Masha” at alberta_in (20, 19). The quest requires base level 40.",
-    "automatic": true,
-    "htmlFile": "en/7894-01ceec92410cda0e86c0.html"
+    "description": "Complete a weekly quest or buy passes with Zeny to set up a street shop.",
+    "htmlFile": "en/7894-9732e144a6a4eceaef7a.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T14:33:18.805Z",
     "id": 7894,
     "locale": "es",
     "sourceRevision": 39779,
     "title": "Gestión de tiendas",
-    "description": "Empieza con el personaje «Departamento de Empleo Masha» en alberta_in (20, 19). Necesitas nivel base 40.",
-    "automatic": true,
-    "htmlFile": "es/7894-802eb0f33895b2fb66e6.html"
+    "description": "Completa una misión semanal o compra pases con Zeny para abrir una tienda callejera.",
+    "htmlFile": "es/7894-7f93621c5049f05d570c.html"
   },
   {
     "localModifiedAt": "2026-12-10T14:19:38.726Z",
@@ -24646,44 +24632,40 @@
     "htmlFile": "es/8503-8f3c36c6f060f06be95b.html"
   },
   {
-    "localModifiedAt": "2026-12-03T17:11:20.000Z",
+    "localModifiedAt": "2026-12-10T14:36:51.782Z",
     "id": 8529,
     "locale": "en",
     "sourceRevision": 41158,
     "title": "Illusion of the Moon",
     "description": "Begin with the NPC “Payon Elder Saniul” at payon (164, 229). The quest requires base level 100.",
-    "automatic": true,
-    "htmlFile": "en/8529-aed1ca5b753ee523cacc.html"
+    "htmlFile": "en/8529-a6648a1c01f86883cfdf.html"
   },
   {
-    "localModifiedAt": "2026-12-03T17:11:20.000Z",
+    "localModifiedAt": "2026-12-10T14:36:51.782Z",
     "id": 8529,
     "locale": "es",
     "sourceRevision": 41158,
     "title": "Ilusión de la Luna",
     "description": "Empieza con el personaje «Saniul» en payon (164, 229). Necesitas nivel base 100.",
-    "automatic": true,
-    "htmlFile": "es/8529-492035a5933ac74b5ee5.html"
+    "htmlFile": "es/8529-35080f77938f5e019756.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:49:29.000Z",
+    "localModifiedAt": "2026-12-10T14:36:51.782Z",
     "id": 8556,
     "locale": "en",
     "sourceRevision": 44373,
     "title": "Star Emperor",
     "description": "The Star Emperor job follows Taekwon Master. Its skill tree includes Solar Stance and Lunar Stance.",
-    "automatic": true,
-    "htmlFile": "en/8556-2ce98f30fe5310a8e748.html"
+    "htmlFile": "en/8556-e6aad6d0a387fb82a423.html"
   },
   {
-    "localModifiedAt": "2026-12-03T15:49:29.000Z",
+    "localModifiedAt": "2026-12-10T14:36:51.782Z",
     "id": 8556,
     "locale": "es",
     "sourceRevision": 44373,
     "title": "Emperador Estelar",
     "description": "Puedes pasar de Maestro de Taekwon a Emperador Estelar. Entre sus habilidades están Postura Solar y Postura Lunar.",
-    "automatic": true,
-    "htmlFile": "es/8556-169d70f810aa243b92b3.html"
+    "htmlFile": "es/8556-d3f0d4948102c8e94f06.html"
   },
   {
     "localModifiedAt": "2026-12-03T15:49:29.000Z",
@@ -25466,24 +25448,22 @@
     "htmlFile": "es/8764-7667f6da42e402089dda.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:52:42.000Z",
+    "localModifiedAt": "2026-12-10T14:36:51.782Z",
     "id": 8798,
     "locale": "en",
     "sourceRevision": 41631,
     "title": "Illusion of Turtle",
     "description": "Begin with the NPC “Knight Aylvar” at alberta (211, 28). The quest requires base level 150.",
-    "automatic": true,
-    "htmlFile": "en/8798-978e920bbdb5898d800b.html"
+    "htmlFile": "en/8798-eaac4ed587add028db93.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:52:42.000Z",
+    "localModifiedAt": "2026-12-10T14:36:51.782Z",
     "id": 8798,
     "locale": "es",
     "sourceRevision": 41631,
     "title": "Ilusión de la Tortuga",
     "description": "Empieza con el personaje «Caballero Aylvar» en alberta (211, 28). Necesitas nivel base 150.",
-    "automatic": true,
-    "htmlFile": "es/8798-3a36f5ab19f328b05805.html"
+    "htmlFile": "es/8798-d91f964ce4c59691f9d7.html"
   },
   {
     "localModifiedAt": "2026-12-03T17:11:20.000Z",
@@ -25524,44 +25504,40 @@
     "htmlFile": "es/8818-2583de97063e54ad6246.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T14:36:51.782Z",
     "id": 8911,
     "locale": "en",
     "sourceRevision": 48247,
     "title": "Popcorn Festival",
-    "description": "Travel to Comodo with help from the messengers in the main cities to take part in the Popcorn Festival.",
-    "automatic": true,
-    "htmlFile": "en/8911-52978ad4d96e30af9b0e.html"
+    "description": "This event has ended. During the Popcorn Festival, players could visit Comodo, climb Korodo Volcano and exchange Blazing Beads for rewards.",
+    "htmlFile": "en/8911-a2c440081b6fd1f3fe3b.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T14:36:51.782Z",
     "id": 8911,
     "locale": "es",
     "sourceRevision": 48247,
-    "title": "Festival de palomitas",
-    "description": "Los mensajeros de las ciudades principales ofrecen transporte a Comodo para participar en el Festival de Palomitas.",
-    "automatic": true,
-    "htmlFile": "es/8911-8559919a8ef11ca9e7f2.html"
+    "title": "Fiesta de Palomitas",
+    "description": "Este evento terminó. Durante la Fiesta de Palomitas se podía visitar Comodo, subir al Volcán Korodo y canjear Piroclastos por recompensas.",
+    "htmlFile": "es/8911-f9f13801c8fdd4aaf7c2.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T14:36:51.782Z",
     "id": 8925,
     "locale": "en",
     "sourceRevision": 41318,
     "title": "Dimensional Anomaly",
     "description": "Help Varmunt in Prontera investigate a new dimension during the Dimensional Anomaly event.",
-    "automatic": true,
-    "htmlFile": "en/8925-aef8ea1db612efbb5bf8.html"
+    "htmlFile": "en/8925-bd45e10c58157c439f14.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T14:36:51.782Z",
     "id": 8925,
     "locale": "es",
     "sourceRevision": 41318,
     "title": "Anomalía dimensional",
     "description": "Ayuda a Varmunt en Prontera a investigar una nueva dimensión durante el evento Anomalía dimensional.",
-    "automatic": true,
-    "htmlFile": "es/8925-af04736fc23ab18124e7.html"
+    "htmlFile": "es/8925-babbe1afef55824b16f2.html"
   },
   {
     "localModifiedAt": "2026-12-03T14:52:42.000Z",
@@ -25734,24 +25710,22 @@
     "htmlFile": "es/9003-6d7c6bfe28a149f0c7c1.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:52:42.000Z",
+    "localModifiedAt": "2026-12-10T14:36:51.782Z",
     "id": 9012,
     "locale": "en",
     "sourceRevision": 41315,
     "title": "Illusion of Teddy Bear",
     "description": "Begin with the NPC “Sick Youth” at einbroch (149, 242). The quest requires base level 150.",
-    "automatic": true,
-    "htmlFile": "en/9012-81798345433072cce7b9.html"
+    "htmlFile": "en/9012-cabe78ac19ad68d9d517.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:52:42.000Z",
+    "localModifiedAt": "2026-12-10T14:36:51.782Z",
     "id": 9012,
     "locale": "es",
     "sourceRevision": 41315,
     "title": "Ilusión del Osito",
     "description": "Empieza con el personaje «Joven Enfermo» en einbroch (149, 242). Necesitas nivel base 150.",
-    "automatic": true,
-    "htmlFile": "es/9012-7be94ee58e3173e5f923.html"
+    "htmlFile": "es/9012-ec1bf0555eace5768182.html"
   },
   {
     "localModifiedAt": "2026-12-03T14:08:21.000Z",
@@ -25884,24 +25858,22 @@
     "htmlFile": "es/9031-b64e488e02732890e401.html"
   },
   {
-    "localModifiedAt": "2026-12-03T17:11:20.000Z",
+    "localModifiedAt": "2026-12-10T14:33:18.805Z",
     "id": 9032,
     "locale": "en",
     "sourceRevision": 51356,
     "title": "Water Dragon Breath",
-    "description": "Command the dragon to battle in a area. There is a 15% chance of inflicting Hypothermia for 10 seconds. Causing physical damage to property distance Water that ignores Flee.",
-    "automatic": true,
-    "htmlFile": "en/9032-7dd68188910477fd12fd.html"
+    "description": "Deal ranged Water damage with your dragon’s breath. Learn how runes and Dragonic Aura affect the attack.",
+    "htmlFile": "en/9032-6437c71bb7b0fc12f80f.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T14:33:18.805Z",
     "id": 9032,
     "locale": "es",
     "sourceRevision": 51356,
     "title": "Aliento de Dragón de Agua",
-    "description": "Comanda al dragón a bafar en una zona. Hay un 15% de probabilidad de infligir Hipotermia por 10 segundos. Causan daño físico a distancia de propiedad Agua que ignora Evasión.",
-    "automatic": true,
-    "htmlFile": "es/9032-072eed790d9d1a0a5b90.html"
+    "description": "Inflige daño de Agua a distancia con el aliento de tu dragón. Consulta cómo influyen las runas y Aura de Dragón en el ataque.",
+    "htmlFile": "es/9032-9b5b515dd2109a0f63e8.html"
   },
   {
     "localModifiedAt": "2026-12-03T16:21:16.000Z",
@@ -26184,172 +26156,168 @@
     "htmlFile": "es/9140-f76a7ffb24fd287dffdc.html"
   },
   {
-    "localModifiedAt": "2026-12-03T19:29:24.000Z",
+    "localModifiedAt": "2026-12-10T14:36:51.782Z",
     "id": 9142,
     "locale": "en",
     "sourceRevision": 32945,
     "title": "Hugel Regional Mission",
     "description": "Hugel has two Eden Group stories. Speak to Fisherman Ein from base level 40, or start Nahadan’s quest from base level 120.",
-    "htmlFile": "en/9142-af12ff393e57e792bd87.html"
+    "htmlFile": "en/9142-e86a6187008647fb3ffa.html"
   },
   {
-    "localModifiedAt": "2026-12-03T19:29:24.000Z",
+    "localModifiedAt": "2026-12-10T14:36:51.782Z",
     "id": 9142,
     "locale": "es",
     "sourceRevision": 32945,
     "title": "Misión Regional de Hugel",
     "description": "Hugel ofrece dos historias del Grupo del Edén. Habla con el Pescador Ein desde el nivel base 40 o con Nahadan desde el nivel base 120.",
-    "htmlFile": "es/9142-8ea115df517f84723a06.html"
+    "htmlFile": "es/9142-c62c59ef32d643f887a0.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:52:42.000Z",
+    "localModifiedAt": "2026-12-10T14:36:51.782Z",
     "id": 9143,
     "locale": "en",
     "sourceRevision": 41636,
     "title": "Regional Mission of Alberta",
     "description": "Begin with the NPC “Timothy” at alberta (154, 224). The quest requires base level 40.",
     "automatic": true,
-    "htmlFile": "en/9143-99b63e36baf60a835349.html"
+    "htmlFile": "en/9143-1544912bda1d04f80197.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:52:42.000Z",
+    "localModifiedAt": "2026-12-10T14:36:51.782Z",
     "id": 9143,
     "locale": "es",
     "sourceRevision": 41636,
     "title": "Misión Regional de Alberta",
     "description": "Empieza con el personaje «Timothy» en alberta (154, 224). Necesitas nivel base 40.",
     "automatic": true,
-    "htmlFile": "es/9143-745d150569b6cf0be7e1.html"
+    "htmlFile": "es/9143-253378f36d616a831b3f.html"
   },
   {
-    "localModifiedAt": "2026-12-03T18:46:45.000Z",
+    "localModifiedAt": "2026-12-10T14:36:51.782Z",
     "id": 9144,
     "locale": "en",
     "sourceRevision": 38853,
     "title": "Korasera",
     "description": "Begin with the NPC “Chef BabiQ” at comodo (206, 304). The quest requires base level 30.",
-    "htmlFile": "en/9144-98ef1e6fcb7799dd3653.html"
+    "htmlFile": "en/9144-dd5d51f85e1aa6748b6d.html"
   },
   {
-    "localModifiedAt": "2026-12-03T18:46:45.000Z",
+    "localModifiedAt": "2026-12-10T14:36:51.782Z",
     "id": 9144,
     "locale": "es",
     "sourceRevision": 38853,
     "title": "Korasera",
     "description": "Empieza con el personaje «Chef Dito Asadito» en comodo (206, 304). Necesitas nivel base 30.",
-    "htmlFile": "es/9144-b7e2b464dd23e7162fef.html"
+    "htmlFile": "es/9144-7faa9b97d51752b63715.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:52:42.000Z",
+    "localModifiedAt": "2026-12-10T14:36:51.782Z",
     "id": 9145,
     "locale": "en",
     "sourceRevision": 32012,
     "title": "The Al De Baran Regional Mission",
-    "description": "Help an elderly woman in Al De Baran and investigate an unusual school near the border between the kingdom and the republic.",
-    "automatic": true,
-    "htmlFile": "en/9145-3cc3e5aabdcc9acb08f0.html"
+    "description": "Help the Checkpoint Guard near Al De Baran, complete hunting quests and investigate Kiel Hyre Academy.",
+    "htmlFile": "en/9145-5dd9ba5ae6746c1dfa92.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:52:42.000Z",
+    "localModifiedAt": "2026-12-10T14:36:51.782Z",
     "id": 9145,
     "locale": "es",
     "sourceRevision": 32012,
     "title": "Misión Regional de Al De Baran",
-    "description": "Ayuda a una anciana de Aldebaran e investiga un colegio poco común cerca de la frontera entre el reino y la república.",
-    "automatic": true,
-    "htmlFile": "es/9145-c311ffb433ee5e1e2010.html"
+    "description": "Ayuda al Guardia de control cerca de Al De Baran, completa misiones de caza e investiga la Academia Kiel Hyre.",
+    "htmlFile": "es/9145-ee026712e0212dd3799b.html"
   },
   {
-    "localModifiedAt": "2026-12-03T19:29:24.000Z",
+    "localModifiedAt": "2026-12-10T14:36:51.782Z",
     "id": 9146,
     "locale": "en",
     "sourceRevision": 32013,
     "title": "Einbroch Regional Quest",
     "description": "Talk to Ernst Schumacher at yuno_fild08 (172, 194) from base level 80. Help Friedrich and the city guards to unlock daily hunts.",
-    "htmlFile": "en/9146-681e5d782c871c0d274f.html"
+    "htmlFile": "en/9146-8f4f3814d8ce5f74f2f0.html"
   },
   {
-    "localModifiedAt": "2026-12-03T19:29:24.000Z",
+    "localModifiedAt": "2026-12-10T14:36:51.782Z",
     "id": 9146,
     "locale": "es",
     "sourceRevision": 32013,
     "title": "Misión Regional de Einbroch",
     "description": "Habla con Ernst Schumacher en yuno_fild08 (172, 194) desde el nivel base 80. Ayuda a Friedrich y a los guardias para desbloquear cacerías diarias.",
-    "htmlFile": "es/9146-df3dde388cf4452a8066.html"
+    "htmlFile": "es/9146-ffa8b4a29ecb69bc349b.html"
   },
   {
-    "localModifiedAt": "2026-12-03T20:44:05.000Z",
+    "localModifiedAt": "2026-12-10T14:36:51.782Z",
     "id": 9147,
     "locale": "en",
     "sourceRevision": 39037,
     "title": "Morroc Regional Quest",
     "description": "Begin with the NPC “Old Scholar” at morocc (151, 86). The quest requires base level 50.",
-    "htmlFile": "en/9147-120d56ab5ded2a8c06c1.html"
+    "htmlFile": "en/9147-a0ec8fd1a52d30090636.html"
   },
   {
-    "localModifiedAt": "2026-12-03T20:44:05.000Z",
+    "localModifiedAt": "2026-12-10T14:36:51.782Z",
     "id": 9147,
     "locale": "es",
     "sourceRevision": 39037,
     "title": "Misión regional de Morroc",
     "description": "Empieza con el personaje «Viejo erudito» en morocc (151, 86). Necesitas nivel base 50.",
-    "htmlFile": "es/9147-c2cc03996b024666b158.html"
+    "htmlFile": "es/9147-219b67787e90555d434f.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:04:43.498Z",
+    "localModifiedAt": "2026-12-10T14:36:51.782Z",
     "id": 9148,
     "locale": "en",
     "sourceRevision": 41634,
     "title": "Regional Mission of Payon",
     "description": "Begin with the NPC “Grandpa” at payon (192, 109). The quest requires base level 15.",
-    "htmlFile": "en/9148-5d673b2c09e499222e01.html"
+    "htmlFile": "en/9148-5364d931f0e190cc29fa.html"
   },
   {
-    "localModifiedAt": "2026-12-10T14:04:43.498Z",
+    "localModifiedAt": "2026-12-10T14:36:51.782Z",
     "id": 9148,
     "locale": "es",
     "sourceRevision": 41634,
     "title": "Misión Regional de Payon",
     "description": "Empieza con el personaje «Abuelo» en payon (192, 109). Necesitas nivel base 15.",
-    "htmlFile": "es/9148-6eb496728ae1d4dda497.html"
+    "htmlFile": "es/9148-ca811d1f53383e826a13.html"
   },
   {
-    "localModifiedAt": "2026-12-03T18:06:59.000Z",
+    "localModifiedAt": "2026-12-10T14:36:51.782Z",
     "id": 9149,
     "locale": "en",
     "sourceRevision": 43955,
     "title": "Regional Mission of Izlude",
     "description": "Help exchange students from Moscovia, Port Malaya and Amatsu find the friend they left behind.",
-    "htmlFile": "en/9149-c1d72b44517f3cbb3d61.html"
+    "htmlFile": "en/9149-f51dfb73393881af7ef1.html"
   },
   {
-    "localModifiedAt": "2026-12-03T18:06:59.000Z",
+    "localModifiedAt": "2026-12-10T14:36:51.782Z",
     "id": 9149,
     "locale": "es",
     "sourceRevision": 43955,
     "title": "Misión Regional de Izlude",
     "description": "Ayuda a estudiantes de intercambio de Moscovia, Puerto Malaya y Amatsu a buscar a un amigo que quedó atrás.",
-    "htmlFile": "es/9149-2b952eb7a745c332f9c4.html"
+    "htmlFile": "es/9149-c8631dd8fee6f6136411.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T14:36:51.782Z",
     "id": 9150,
     "locale": "en",
     "sourceRevision": 39153,
-    "title": "Regional Mission of Prontera",
+    "title": "Prontera Regional Quest",
     "description": "Join the Prontera cavalry’s efforts to monitor the orc and goblin villages outside the capital.",
-    "automatic": true,
-    "htmlFile": "en/9150-a2f8264f7002a9a2dfb0.html"
+    "htmlFile": "en/9150-cfcb5048bf6142c40288.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T14:36:51.782Z",
     "id": 9150,
     "locale": "es",
     "sourceRevision": 39153,
-    "title": "Misión Regional de Prontera",
+    "title": "Misión regional de Prontera",
     "description": "Colabora con la caballería de Prontera en la vigilancia de las aldeas de orcos y goblins situadas fuera de la capital.",
-    "automatic": true,
-    "htmlFile": "es/9150-905d59ad3186f213025b.html"
+    "htmlFile": "es/9150-3363c3c670cd5b78419e.html"
   },
   {
     "localModifiedAt": "2026-12-03T14:08:21.000Z",
@@ -26372,44 +26340,40 @@
     "htmlFile": "es/9153-9db96aa421caf5c14692.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T14:33:18.805Z",
     "id": 9155,
     "locale": "en",
     "sourceRevision": 51409,
     "title": "Knuckle Arrow",
-    "description": "Play the body towards the target, causing physical damage to the distance and pushing it back.",
-    "automatic": true,
-    "htmlFile": "en/9155-057efedfc84fb3bc6794.html"
+    "description": "Rushes toward the target, dealing ranged physical damage and knocking it back.",
+    "htmlFile": "en/9155-9ad92079cbdc9d6a5c81.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T14:33:18.805Z",
     "id": 9155,
     "locale": "es",
     "sourceRevision": 51409,
     "title": "Nudillos de Acero",
-    "description": "Juega el cuerpo hacia el objetivo, causando daño físico a distancia y empujándolo hacia atrás.",
-    "automatic": true,
-    "htmlFile": "es/9155-182ee75428c4996f4417.html"
+    "description": "Te lanzas hacia el objetivo, le infliges daño físico a distancia y lo empujas hacia atrás.",
+    "htmlFile": "es/9155-d8cfa40390c1e737a0b8.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T14:33:18.805Z",
     "id": 9156,
     "locale": "en",
     "sourceRevision": 51989,
     "title": "Fatal Menace",
-    "description": "Threaten a target, affecting opponents around him. Deals melee physical damage. If used with adagas, the damage is doubled.",
-    "automatic": true,
-    "htmlFile": "en/9156-b7286b6a9c5aac3c68e9.html"
+    "description": "Fatal Menace deals melee physical damage to the target and nearby enemies. A dagger doubles the damage.",
+    "htmlFile": "en/9156-5e438e47f0a93f8f0653.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T14:33:18.805Z",
     "id": 9156,
     "locale": "es",
     "sourceRevision": 51989,
     "title": "Amenaza Mortal",
-    "description": "Ameaza a un objetivo, afectando a los oponentes alrededor de él. Inflige daño físico cuerpo a cuerpo. Si se usa con adagas, el daño se dobla.",
-    "automatic": true,
-    "htmlFile": "es/9156-f75cee8aeae387619348.html"
+    "description": "Amenaza Mortal inflige daño físico cuerpo a cuerpo al objetivo y a los enemigos cercanos. Con una daga, el daño se duplica.",
+    "htmlFile": "es/9156-b283e6d52089840a5cce.html"
   },
   {
     "localModifiedAt": "2026-12-03T19:29:24.000Z",
@@ -27096,44 +27060,44 @@
     "htmlFile": "es/9680-a3f0afaec786fb646e5d.html"
   },
   {
-    "localModifiedAt": "2026-12-03T17:11:20.000Z",
+    "localModifiedAt": "2026-12-10T14:33:18.805Z",
     "id": 9684,
     "locale": "en",
     "sourceRevision": 49011,
     "title": "Glastheim",
     "description": "The ruins of what was the capital of Rune-Midgard, a lesson of morality marked with blood and the ruins of what remains from the city of Glastheim.",
     "automatic": true,
-    "htmlFile": "en/9684-5dd1bcbfc3ac017752db.html"
+    "htmlFile": "en/9684-e596363fce8a512896a9.html"
   },
   {
-    "localModifiedAt": "2026-12-03T17:11:20.000Z",
+    "localModifiedAt": "2026-12-10T14:33:18.805Z",
     "id": 9684,
     "locale": "es",
     "sourceRevision": 49011,
     "title": "Glastheim",
     "description": "Las ruinas de lo que ya fue la capital de Rune-Midgard, una lección de moral marcada en sangre y a los destrucciones de lo que quedó de la ciudad de Glastheim.",
     "automatic": true,
-    "htmlFile": "es/9684-a197834e12ec0dddfc6c.html"
+    "htmlFile": "es/9684-8ee889e84f9fb6ccb164.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T14:36:51.782Z",
     "id": 9685,
     "locale": "en",
     "sourceRevision": 40849,
     "title": "Curse of Glast Heim",
     "description": "Witness the fall of Rune-Midgard’s former capital and meet the Valkyrie Himmelmez.",
     "automatic": true,
-    "htmlFile": "en/9685-ac86485d40abceee7db3.html"
+    "htmlFile": "en/9685-ee9e7601311cf9fff0d4.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T14:36:51.782Z",
     "id": 9685,
     "locale": "es",
     "sourceRevision": 40849,
     "title": "Maldición de Glast Heim",
     "description": "Presencia la caída de la antigua capital de Rune-Midgard y conoce a la valquiria Himmelmez.",
     "automatic": true,
-    "htmlFile": "es/9685-034550aa2b50dcf89164.html"
+    "htmlFile": "es/9685-5c4841b6692f5c9fb1ac.html"
   },
   {
     "localModifiedAt": "2026-12-03T14:08:21.000Z",
@@ -27246,24 +27210,24 @@
     "htmlFile": "es/9812-da25da159338e26b95e6.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:52:42.000Z",
+    "localModifiedAt": "2026-12-10T14:36:51.782Z",
     "id": 9835,
     "locale": "en",
     "sourceRevision": 50010,
     "title": "Exploring the World",
     "description": "Begin with the NPC “Sprakki” at iz_ac01 (102, 44).",
     "automatic": true,
-    "htmlFile": "en/9835-219f34c8db2931f901bd.html"
+    "htmlFile": "en/9835-2d8d8baa069d22df4cfd.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:52:42.000Z",
+    "localModifiedAt": "2026-12-10T14:36:51.782Z",
     "id": 9835,
     "locale": "es",
     "sourceRevision": 50010,
     "title": "Explorando el mundo",
     "description": "Empieza con el personaje «Sprakki» en iz_ac01 (102, 44).",
     "automatic": true,
-    "htmlFile": "es/9835-b6a5d908fe627800a612.html"
+    "htmlFile": "es/9835-0eada95bbe65a6196aeb.html"
   },
   {
     "localModifiedAt": "2026-12-03T14:08:21.000Z",
@@ -27286,24 +27250,22 @@
     "htmlFile": "es/9862-7eb8e9a2d06ceda7e537.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:52:42.000Z",
+    "localModifiedAt": "2026-12-10T14:33:18.805Z",
     "id": 9863,
     "locale": "en",
     "sourceRevision": 39830,
-    "title": "How to Train Your Dragon",
-    "description": "Speak to Benjamin in Hugel to begin the dragon-training event described in this guide.",
-    "automatic": true,
-    "htmlFile": "en/9863-3d074562c8d9a7121847.html"
+    "title": "How to Train your Dragon",
+    "description": "This archived Hugel event featured Hiccup and Toothless. The event has ended.",
+    "htmlFile": "en/9863-b5c055b06ef70e70ccd3.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:52:42.000Z",
+    "localModifiedAt": "2026-12-10T14:33:18.805Z",
     "id": 9863,
     "locale": "es",
     "sourceRevision": 39830,
-    "title": "Cómo entrenar a su dragón",
-    "description": "Habla con Benjamin en Hugel para empezar el evento de adiestramiento de dragones que describe la guía.",
-    "automatic": true,
-    "htmlFile": "es/9863-3ee749c142e776417ef1.html"
+    "title": "Cómo Entrenar a tu Dragón",
+    "description": "Este evento de Hugel protagonizado por Hipo y Chimuelo ya terminó. La guía se conserva como referencia.",
+    "htmlFile": "es/9863-29b7fe0a9605631cfa48.html"
   },
   {
     "localModifiedAt": "2026-12-10T14:24:15.820Z",
@@ -27474,24 +27436,22 @@
     "htmlFile": "es/9921-90b561f3c1e4352a5ee1.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T14:36:51.782Z",
     "id": 9969,
     "locale": "en",
     "sourceRevision": 46223,
-    "title": "The Child Glastheim",
+    "title": "Old Glastheim Beginner",
     "description": "Newer adventurers can experience an alternate version of the story of Glast Heim’s downfall in this instance.",
-    "automatic": true,
-    "htmlFile": "en/9969-44cc539eef0228271b26.html"
+    "htmlFile": "en/9969-3f915b3f19c6f3e3d1e3.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T14:36:51.782Z",
     "id": 9969,
     "locale": "es",
     "sourceRevision": 46223,
-    "title": "Glastheim Infantil",
+    "title": "Old Glastheim Beginner",
     "description": "Esta instancia permite a los aventureros principiantes conocer una versión alternativa de la caída de Glast Heim.",
-    "automatic": true,
-    "htmlFile": "es/9969-fa287fd0effc6ac73af5.html"
+    "htmlFile": "es/9969-bf169c66cf64c788fd28.html"
   },
   {
     "localModifiedAt": "2026-12-03T14:08:21.000Z",
@@ -27590,24 +27550,24 @@
     "htmlFile": "es/9978-6c1a9dc17e79ee6b48e6.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T14:36:51.782Z",
     "id": 9983,
     "locale": "en",
     "sourceRevision": 43602,
     "title": "The Buffalo Bandits",
     "description": "Travel from Alberta to Rock Ridge and help stop the Buffalo Bandits from taking the town’s greatest treasure.",
     "automatic": true,
-    "htmlFile": "en/9983-0c687964f117dc5fc545.html"
+    "htmlFile": "en/9983-878379067355dccc03bb.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T14:36:51.782Z",
     "id": 9983,
     "locale": "es",
     "sourceRevision": 43602,
     "title": "Los búfalos bandidos",
     "description": "Viaja de Alberta a Rockridge y ayuda a impedir que los búfalos bandidos se apoderen del mayor tesoro de la ciudad.",
     "automatic": true,
-    "htmlFile": "es/9983-9118e77e4bfb80bb73c5.html"
+    "htmlFile": "es/9983-f0d89bcf513f93039cab.html"
   },
   {
     "localModifiedAt": "2026-12-03T17:38:22.000Z",
@@ -27646,24 +27606,22 @@
     "htmlFile": "es/9985-89dcb2108490f370bb41.html"
   },
   {
-    "localModifiedAt": "2026-12-03T17:11:20.000Z",
+    "localModifiedAt": "2026-12-10T14:33:18.805Z",
     "id": 9986,
     "locale": "en",
     "sourceRevision": 47342,
     "title": "Adventures in Rockridge",
-    "description": "Some of the missions require entering the subterranean of the city.",
-    "automatic": true,
-    "htmlFile": "en/9986-c6eac92a64f17e5bfc29.html"
+    "description": "Some quests take you into the sewers beneath Rockridge.",
+    "htmlFile": "en/9986-6041707a62cd8a8beb16.html"
   },
   {
-    "localModifiedAt": "2026-12-03T17:11:20.000Z",
+    "localModifiedAt": "2026-12-10T14:33:18.805Z",
     "id": 9986,
     "locale": "es",
     "sourceRevision": 47342,
     "title": "Aventuras en Rockridge",
-    "description": "Algunas de las misiones requieren entrar en el subterráneo de la ciudad.",
-    "automatic": true,
-    "htmlFile": "es/9986-44b9218d8b0a4b5fba41.html"
+    "description": "Para algunas misiones debes entrar en las alcantarillas de Rockridge.",
+    "htmlFile": "es/9986-8e290f020b5dd98e666e.html"
   },
   {
     "localModifiedAt": "2026-12-03T20:19:17.000Z",
@@ -27878,24 +27836,22 @@
     "htmlFile": "es/10055-e5cbc3be9ab161473008.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T14:33:18.805Z",
     "id": 10095,
     "locale": "en",
     "sourceRevision": 50822,
     "title": "Class Guides",
-    "description": "Often, you choose one Class in Ragnarök Online It is not enough to play.",
-    "automatic": true,
-    "htmlFile": "en/10095-9cef3325645d7de7ab6d.html"
+    "description": "Browse class guides by other players and choose your stats, equipment and skills.",
+    "htmlFile": "en/10095-619235db3e66930d7151.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:08:21.000Z",
+    "localModifiedAt": "2026-12-10T14:33:18.805Z",
     "id": 10095,
     "locale": "es",
     "sourceRevision": 50822,
     "title": "Guías de clase",
-    "description": "A menudo, elegir una Clase en Ragnarök Online No es suficiente para jugar.",
-    "automatic": true,
-    "htmlFile": "es/10095-2c2f04dd816b6253a8db.html"
+    "description": "Consulta las guías de clase de otros jugadores para elegir tus atributos, equipo y habilidades.",
+    "htmlFile": "es/10095-d713290f77044220b612.html"
   },
   {
     "localModifiedAt": "2026-12-03T16:34:28.000Z",
@@ -28396,24 +28352,22 @@
     "htmlFile": "es/10308-ec459c26e110960e06aa.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:52:42.000Z",
+    "localModifiedAt": "2026-12-10T14:33:18.805Z",
     "id": 10312,
     "locale": "en",
     "sourceRevision": 49644,
     "title": "Windhawk Job Change",
     "description": "Advance from Ranger to Windhawk. You need base level 200 and job level 70 to take the job change quest.",
-    "automatic": true,
-    "htmlFile": "en/10312-47b81478cf25bdc10630.html"
+    "htmlFile": "en/10312-caf664d5235f9415ba7c.html"
   },
   {
-    "localModifiedAt": "2026-12-03T14:52:42.000Z",
+    "localModifiedAt": "2026-12-10T14:33:18.805Z",
     "id": 10312,
     "locale": "es",
     "sourceRevision": 49644,
     "title": "Cambio de clase a Cazavientos",
     "description": "Completa el cambio de Errante a Cazavientos. Para aceptar la misión necesitas nivel base 200 y nivel de clase 70.",
-    "automatic": true,
-    "htmlFile": "es/10312-4e4616c2dfdcd8a53775.html"
+    "htmlFile": "es/10312-a67203fc2adb9d8670f1.html"
   },
   {
     "localModifiedAt": "2026-12-03T17:52:45.000Z",
@@ -34512,24 +34466,24 @@
     "htmlFile": "es/11849-758cbfc6a33d94817659.html"
   },
   {
-    "localModifiedAt": "2026-12-03T20:51:55.000Z",
+    "localModifiedAt": "2026-12-10T14:36:51.782Z",
     "id": 11851,
     "locale": "en",
     "sourceRevision": 52104,
     "title": "The Ice Castle",
     "description": "In a distant past, an isolated land beyond the sea and the Orm cordillera served as a prison for one of the greatest threats ever known: the evil god Jormungand.",
     "automatic": true,
-    "htmlFile": "en/11851-acbc8b5c486e094a6dcf.html"
+    "htmlFile": "en/11851-ca74b940234c24161b87.html"
   },
   {
-    "localModifiedAt": "2026-12-03T20:51:55.000Z",
+    "localModifiedAt": "2026-12-10T14:36:51.782Z",
     "id": 11851,
     "locale": "es",
     "sourceRevision": 52104,
     "title": "Castillo de hielo",
     "description": "En un pasado lejano, una tierra aislada más allá del mar y de la cordillera de Orm sirvió de cárcel para una de las mayores amenazas ya conocidas: el dios maligno Jormungand.",
     "automatic": true,
-    "htmlFile": "es/11851-d9ac05e6d57be0284d82.html"
+    "htmlFile": "es/11851-7f215a82bf0103b7bb90.html"
   },
   {
     "localModifiedAt": "2026-12-03T19:42:03.000Z",
@@ -34716,24 +34670,24 @@
     "htmlFile": "es/11875-1ec51a15942cd0bbc257.html"
   },
   {
-    "localModifiedAt": "2026-12-03T20:51:55.000Z",
+    "localModifiedAt": "2026-12-10T14:36:51.782Z",
     "id": 11881,
     "locale": "en",
     "sourceRevision": 51942,
     "title": "Adventures in Issgard",
     "description": "These are the daily missions found in Issgard Some of them are in the Snake.",
     "automatic": true,
-    "htmlFile": "en/11881-09bcef1536aeecf9dac6.html"
+    "htmlFile": "en/11881-aa8cbc06ef5309558b2b.html"
   },
   {
-    "localModifiedAt": "2026-12-03T20:51:55.000Z",
+    "localModifiedAt": "2026-12-10T14:36:51.782Z",
     "id": 11881,
     "locale": "es",
     "sourceRevision": 51942,
     "title": "Aventuras en Issgard",
     "description": "Estas son las misiones diarias que se encuentran en Isgard y algunos en el Nino de la Serpiente.",
     "automatic": true,
-    "htmlFile": "es/11881-26448fed701ac1d03e4c.html"
+    "htmlFile": "es/11881-ef1063c4ed3e70d5ae82.html"
   },
   {
     "localModifiedAt": "2026-12-03T20:51:55.000Z",
@@ -34772,24 +34726,22 @@
     "htmlFile": "es/11898-e3b2a5245a291c5552bf.html"
   },
   {
-    "localModifiedAt": "2026-12-03T20:51:55.000Z",
+    "localModifiedAt": "2026-12-10T14:36:51.782Z",
     "id": 11899,
     "locale": "en",
     "sourceRevision": 51924,
-    "title": "The frozen sea",
+    "title": "Frozen Sea",
     "description": "Begin with the NPC “Shururu” at icas_in (27, 116). The quest requires base level 200.",
-    "automatic": true,
-    "htmlFile": "en/11899-911368244b3661bd22f4.html"
+    "htmlFile": "en/11899-c9fb9f6c2d9792ff2a04.html"
   },
   {
-    "localModifiedAt": "2026-12-03T20:51:55.000Z",
+    "localModifiedAt": "2026-12-10T14:36:51.782Z",
     "id": 11899,
     "locale": "es",
     "sourceRevision": 51924,
-    "title": "El mar congelado",
+    "title": "Mar congelado",
     "description": "Empieza con el personaje «Syururu» en icas_in (27, 116). Necesitas nivel base 200.",
-    "automatic": true,
-    "htmlFile": "es/11899-b797d12341e64bc629be.html"
+    "htmlFile": "es/11899-fe55a58c9ca023378af6.html"
   },
   {
     "localModifiedAt": "2026-12-03T17:33:12.000Z",

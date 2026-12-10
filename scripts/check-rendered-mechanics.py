@@ -14,6 +14,22 @@ from translate_articles import reviewed_coordinate
 ROOT = Path(__file__).resolve().parents[1]
 # Each expression belongs to one row or paragraph in the cited revision.
 CASES = (
+    (9012, 41315, "li", r"3\.500\.000 de EXP de base, 2\.500\.000 de classe e 5",
+     r"3,500,000 Base EXP, 2,500,000 Job EXP and 5", r"3\.500\.000 de EXP base, 2\.500\.000 de EXP de clase y 5"),
+    (9012, 41315, "tr", r"\+9 Bastão do Sobrevivente .*125 Pedra Ilusional",
+     r"\+9 Survivor's Rod \(Dex\).*125", r"\+9 Báculo del Sobreviviente \(DES\).*125"),
+    (9012, 41315, "tr", r"\+9 Bastão do Sobrevivente .*15 Boneca de Argila",
+     r"\+9 Survivor's Rod \(INT\).*15", r"\+9 Báculo del Sobreviviente \(INT\).*15"),
+    (9155, 51409, "block", r"Do nível 6 em diante, não consome",
+     r"level 6 and above.*no longer consumes a Spirit Sphere", r"nivel 6.*deja de consumir una esfera espiritual"),
+    (9156, 51989, "block", r"Se usada com adagas, o dano é dobrado",
+     r"Using a dagger doubles the damage", r"Si usas una daga, el daño se duplica"),
+    (9986, 47342, "li", r"^160 Batata$", r"^160 ?Potatoes?$", r"^160 ?Papas?$"),
+    (9986, 47342, "li", r"^50 ?Carne$", r"^50 ?Meat$", r"^50 ?Carne$"),
+    (6836, 51312, "block", r"Consome 10 projéteis.*11 projéteis",
+     r"at least 11 bullets.*consumes 10", r"al menos 11 balas.*consume 10"),
+    (10312, 49644, "block", r"Não pode estar abaixo de 40%.*Não pode estar abaixo de 30%",
+     r"at least 40% full.*at least 30% full", r"al menos al 40 ?%.*al menos al 30 ?%"),
     (11116, 49774, "li", r"Todos eram aprendizes", r"Everyone was a Novice", r"Todos eran Novices"),
     (9242, 51969, "td", r"Docinho Dasik", r"Dasik Sweets", r"Dulces Dasik"),
     (6752, 40378, "p", r"não possuem clã", r"without a guild meet", r"no tienen clan convencional conocer"),
