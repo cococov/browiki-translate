@@ -5,6 +5,8 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound, permanentRedirect, redirect } from "next/navigation";
 import { ArticleBody } from "@/components/article-body";
+import { CorrectionEditor } from "@/components/correction-editor";
+import { fingerprint } from "@/lib/suggestion-edition";
 import { ArticleNavigation } from "@/components/article-navigation";
 import { WikiHeading } from "@/components/wiki-heading";
 import { getPresentation } from "@/lib/article-presentation";
@@ -96,10 +98,12 @@ export default async function WikiArticle(props: Props) {
   const content = htmlFile
     ? await readFile(`${process.cwd()}/data/article-bodies/${htmlFile}`, "utf8")
     : guide?.markdown;
+  const edition = htmlFile && content ? fingerprint(content) : undefined;
+
   const related = entry.target ? getEntry(entry.target) : undefined;
 
   return <WikiShell entry={entry} locale={locale}>
-    <article className="article">
+    <article className="article" data-edition={edition}>
       <nav className="breadcrumb" aria-label={reading.index}>
         <Link href={articlePath(locale, home.id)}>{reading.home}</Link>
         <ChevronRight size={14} aria-hidden="true" />
@@ -122,8 +126,13 @@ export default async function WikiArticle(props: Props) {
         </div>}
         {!guide && related && <Link className="button button-outline related" href={articlePath(locale, related.id)}>{getTitle(related, locale)}</Link>}
       </div>
-      {content && <ArticleBody content={content} locale={locale} html={Boolean(htmlFile)} alphabetical={entry.id === 63}
-        previousHeadings={previousHeadings} infoboxes={translation && getInfoboxes(translation.sourceRevision)} presentation={presentation} titleId={titleId} />}
+      {content && <CorrectionEditor key={edition} articleId={entry.id} locale={locale}
+        sourceRevision={translation?.sourceRevision} fingerprint={edition}
+        referenceUrl={translation && revisionUrl(translation.sourceRevision)}>
+        <ArticleBody content={content} locale={locale} html={Boolean(htmlFile)} alphabetical={entry.id === 63}
+          previousHeadings={previousHeadings} editable={Boolean(edition)} infoboxes={translation && getInfoboxes(translation.sourceRevision)}
+          presentation={presentation} titleId={titleId} />
+      </CorrectionEditor>}
       <ArticleNavigation pageId={entry.id} presentation={presentation} locale={locale} />
       <aside className="source-note">
         <span>{text.credit} <a href={historyUrl(entry)} hrefLang="pt-BR">bROWiki · {reading.contributors}</a>. {text.role}</span>
