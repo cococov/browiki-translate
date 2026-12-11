@@ -1,10 +1,15 @@
 import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
 import test from "node:test";
+import { createElement } from "react";
+import { renderToStaticMarkup } from "react-dom/server";
+import Markdown from "react-markdown";
+import rehypeRaw from "rehype-raw";
 import type { Element, ElementContent, Root } from "hast";
 import { getEntry, getTranslation } from "../src/lib/catalog.ts";
 import { getInfoboxes, getRevisionDate } from "../src/lib/article-revisions.ts";
 import { getNavigation, getNavigationLabel, getPresentation } from "../src/lib/article-presentation.ts";
-import type { ReadingLocale } from "../src/lib/locales.ts";
+import { copy, type ReadingLocale } from "../src/lib/locales.ts";
 import { layoutWikiContent } from "../src/lib/wiki-content.ts";
 
 const txt = (value: string): ElementContent => ({ type: "text", value });
@@ -65,6 +70,44 @@ test("numeric table intervals receive a hook to keep their bounds together", () 
   assert.equal(points.properties.dataWikiRange, true);
   assert.equal(quantity.properties.dataWikiRange, true);
   assert.equal(prose.properties.dataWikiRange, undefined);
+});
+
+test("only the Booster Automatron figure gets the localized Premium restriction", () => {
+  for (const locale of ["es", "en"] as const) {
+    const { contents: index, top: start, details, overview, mount } = copy[locale];
+    function renderArticle(id: number) {
+      const file = getTranslation(id, locale)?.htmlFile;
+      assert.ok(file);
+      const html = readFileSync(new URL(`../data/article-bodies/${file}`, import.meta.url), "utf8");
+      const rendered = renderToStaticMarkup(createElement(Markdown, {
+        children: html,
+        rehypePlugins: [rehypeRaw, [layoutWikiContent, { locale, infoboxes: [], index, start, details, overview, mount }]],
+      }));
+      return { html, rendered };
+    }
+    const { html, rendered } = renderArticle(10050);
+    const note = locale === "es" ? "El equipo Automatron de apoyo es exclusivo de Booster Premium."
+      : "Automatron support equipment is exclusive to Premium Booster.";
+    assert.equal(rendered.split(note).length - 1, 1);
+    assert.ok(!renderArticle(10097).rendered.includes(note));
+    assert.ok(rendered.includes(`/Autobost.png"/></span><figcaption class="booster-premium-note">${note}</figcaption>`));
+    assert.ok(rendered.includes('/Ilubost.png"/></span><figcaption></figcaption>'));
+    const items = /href="[^"]*\/database\/item\/[^"]*"/g;
+    assert.deepEqual(rendered.match(items), html.match(items));
+  }
+});
+
+test("the Booster restriction requires both support figures and an empty caption", () => {
+  const figure = (path: string, caption: Element) => el("figure", [
+    el("span", [el("img", [], { src: "https://media.browiki.org/" + path })]), caption,
+  ]);
+  const original = el("figcaption", [txt("Original")]);
+  const empty = el("figcaption");
+  const pair = row(cell(figure("9/99/Ilubost.png", el("figcaption"))), cell(figure("3/34/Autobost.png", original)));
+  const single = row(cell(figure("3/34/Autobost.png", empty)));
+  arrange({ type: "root", children: [table(pair), table(single)] }, []);
+  assert.deepEqual(original.children, [txt("Original")]);
+  assert.deepEqual(empty.children, []);
 });
 
 test("source-aligned figures keep their placement after an introductory note", () => {
