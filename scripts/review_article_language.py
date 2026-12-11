@@ -7,6 +7,7 @@ from pathlib import Path
 
 from lxml import html
 
+from suggestion_rules import apply_suggestions
 from prose_grammar import player_instruction, repair_agreement
 from corpus_language import active_skill_type, class_table_label, structured_term
 from game_terms import Glossary
@@ -444,6 +445,7 @@ def main():
             (directory / f"{page}.json").write_text(json.dumps(edition, ensure_ascii=False) + "\n")
             changed += 1
     print(f"{changed} changed editions")
+    apply_suggestions(PROJECT / "data", args.output)
 
 
 if __name__ == "__main__":

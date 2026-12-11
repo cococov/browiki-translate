@@ -159,3 +159,43 @@ El contenido atribuido a bROWiki y las dependencias se rigen por sus respectivas
 La [tarea de la wiki en Jenkins](https://jenkins.juanlamas.dev/job/rolatools-wiki/) revisa el repositorio cada 15 minutos. Valida `main` y la combinación de cada PR del propio repositorio con su rama de destino. Para adelantar una revisión, usa **Scan Multibranch Pipeline Now** en Jenkins.
 
 El agente `rolatools-ci` instala las dependencias con el lockfile y ejecuta `pnpm test`, `pnpm lint` y `pnpm build`. El resultado y los registros de cada etapa están en la tarea de la rama o del PR. El despliegue de producción se ejecuta por separado en Dokploy.
+
+## Sugerencias de traducción
+
+Las fichas siguen siendo estáticas. La edición de texto, la vista previa, la comparación y el borrador por pestaña funcionan sin cuenta en traducciones publicadas de ES y EN. El enlace «Mis sugerencias» lleva a `/es/suggestions` o `/en/suggestions`. Desde ahí los revisores pueden abrir la bandeja y las cuentas bloqueadas conservan acceso a sus propios envíos. El borrador usa `sessionStorage` y se conserva al regresar de Discord en la misma pestaña.
+
+### Preparar el servicio
+
+1. Usa una base PostgreSQL persistente propia de la wiki. Aplica `psql "$WIKI_DATABASE_URL" -v ON_ERROR_STOP=1 -f database/suggestions.sql` con permisos de migración. El usuario de ejecución necesita lectura y escritura sobre estas tablas y acceso a la secuencia de eventos. Programa la limpieza de filas con `expires_at < now()` en `wiki_sessions`, `wiki_challenges` y `wiki_limits`.
+2. Configura `WIKI_ORIGIN` (por defecto `https://wiki.rolatools.com`), `DISCORD_CLIENT_ID` y `DISCORD_CLIENT_SECRET`. Registra `https://wiki.rolatools.com/api/suggestions/callback` en Discord o su equivalente para el origen de pruebas. Se solicita solo el permiso `identify`. Usa HTTPS para las cookies seguras.
+3. Crea un widget administrado de Turnstile para el dominio y define `TURNSTILE_SITE_KEY` y `TURNSTILE_SECRET_KEY`. El servidor valida las acciones `login` y `submit`. Solo la clave pública llega al navegador. Mantén las credenciales fuera de Git, los argumentos de compilación y las variables `NEXT_PUBLIC_*`.
+4. Configura `WIKI_REVIEWER_IDS` y `WIKI_ADMIN_IDS` con IDs de Discord separados por comas. Un administrador también puede revisar. La API comprueba permisos y sanciones en cada operación y mantiene las notas internas fuera del historial que recibe el autor.
+5. Expón el servidor solo a través de un proxy que sobrescriba `CF-Connecting-IP` o especifica con `WIKI_IP_HEADER` una cabecera de IP única y de confianza. Las solicitudes sin IP válida comparten un límite. Los valores iniciales son 30 escrituras por IP y minuto (`WIKI_IP_PER_MINUTE`) y 10 intentos de envío por cuenta y hora (`WIKI_SUBMISSIONS_PER_HOUR`). La respuesta 429 indica los segundos de espera. Excluye `/api/suggestions/*` de la caché del proxy.
+
+### Publicar correcciones aceptadas
+
+Trabaja sobre la edición que está en producción con una copia limpia del repositorio y los insumos de la revisión editorial. Los IDs de las propuestas están en el historial del autor. La exportación agrupa una ficha e idioma por vez. Si dos propuestas afectan al mismo fragmento, selecciona una y revisa la otra contra la próxima edición. La bandeja marca como desactualizadas las propuestas cuya base cambió.
+
+```sh
+node scripts/suggestions.ts export "$ID" # admite más IDs del mismo lote
+out=$(mktemp -d)
+python scripts/review_article_language.py "$SOURCE" "$out" --client-manifest "$MANIFEST"
+pnpm content:import "$out" "$ARTICLE"
+git diff -- data
+```
+
+Revisa el archivo nuevo completo, incluidos los enlaces y la comparación con el portugués. Después de esa lectura registra la nueva firma y comprueba la reconstrucción.
+
+```sh
+python scripts/sign_editions.py --record "$ARTICLE:$LOCALE"
+python scripts/audit_editions.py "$SOURCE" --write
+python scripts/check-regeneration.py "$SOURCE" --client-manifest "$MANIFEST"
+```
+
+Incluye las reglas, cuerpo, índice, registro y firma en el PR editorial. Las reglas identifican el texto exacto y sus offsets UTF-16 dentro de la revisión. Si diverge el contenido, la regeneración se detiene. Tras desplegar ese PR ejecuta `node scripts/suggestions.ts confirm "$ID"` desde el commit desplegado. El comando compara la firma editorial y la huella del artículo público con las del lote antes de marcarlo publicado en una sola transacción.
+
+### Repetir las pruebas
+
+- `pnpm test` incluye el modelo de bloques, borradores, autenticación y validaciones de solicitudes. Con `WIKI_TEST_DATABASE_URL` apuntando a PostgreSQL de pruebas se ejercitan además las operaciones reales en un esquema temporal con permisos para crearlo y retirarlo. Discord y Siteverify se simulan. El test nunca elige automáticamente la base de producción.
+- `python3 -B tests/test_suggestion_rules.py` comprueba la aplicación de reglas sobre una edición revisada, con texto repetido, entidades, otro idioma y cambios de revisión.
+- `tests/e2e/suggestions.cjs` documenta cómo repetir en Chromium las pruebas de interacción en escritorio y móvil con respuestas simuladas. Antes de habilitar las contribuciones en producción valida el retorno de Discord y ambas acciones de Turnstile con las claves del entorno de pruebas.
