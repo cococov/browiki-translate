@@ -9,6 +9,7 @@ import { copy, type ReadingLocale } from "@/lib/locales";
 import { layoutWikiContent } from "@/lib/wiki-content";
 import type { Presentation } from "@/lib/article-presentation";
 import { markItemPreviews } from "@/lib/article-inline";
+import { correctionBlocks, markCorrections } from "@/lib/correction-blocks";
 import { ItemPreviews } from "./item-preview";
 import { previewCopy } from "@/lib/item-preview-copy";
 import { ArticleAnchors, CopyNavi } from "./article-interactions";
@@ -26,7 +27,8 @@ function fragmentLink(fragment: string, html: boolean) {
   return `#user-content-${fragment.slice(1)}`;
 }
 
-export function ArticleBody({ content, locale, infoboxes = [], presentation, titleId, previousHeadings, html = false, alphabetical = false }: {
+export function ArticleBody({ editable, content, locale, infoboxes = [], presentation, titleId, previousHeadings, html = false, alphabetical = false }: {
+  editable?: boolean;
   content: string;
   locale: ReadingLocale;
   infoboxes?: readonly number[];
@@ -38,10 +40,15 @@ export function ArticleBody({ content, locale, infoboxes = [], presentation, tit
 }) {
   const { contents: index, top: start, details, overview, mount } = copy[locale];
 
+  const corrections = () => markCorrections({
+    blocks: correctionBlocks(content, presentation), edit: locale === "es" ? "Editar" : "Edit",
+  });
+
   return <><ArticleAnchors /><ItemPreviews key={titleId} locale={locale}><Markdown remarkPlugins={[remarkGfm]} rehypePlugins={[
     ...(html ? [rehypeRaw, sanitizeArticle] : []),
     [layoutWikiContent, { locale, infoboxes, index, start, details, overview, mount, presentation, alphabetical, titleId, previousHeadings }],
     markItemPreviews,
+    ...(editable ? [corrections] : []),
   ]} skipHtml={!html}
     urlTransform={(url, key) => {
       if (key === "src") return articleImageSource(url);
