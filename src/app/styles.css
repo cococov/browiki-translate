@@ -269,6 +269,9 @@ h2 { margin: 0; letter-spacing: -.02em; line-height: 1.2; font-size: clamp(1.4re
 .prose figure img { display: block; }
 .prose figcaption { padding: .45em .35em .1em; color: var(--muted); font-size: .84em; line-height: 1.35; }
 .prose figcaption:empty { display: none; }
+.prose figure:has(> figcaption.booster-premium-note) { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem; padding: 0; border: 0; }
+/* Keep the caption out of the table's intrinsic column widths. */
+.prose .booster-premium-note { contain: inline-size; flex: 1 1 10rem; overflow-wrap: anywhere; padding: .6em .8em; border-inline-start: 3px solid var(--accent); background: var(--panel-2); color: var(--text); font-size: 1em; }
 .wiki-prose :is(.wiki-right-figure, .wiki-intro-figure) { display: block; width: fit-content; margin-inline: auto; }
 @container (min-width: 44rem) {
   .wiki-prose :is(.wiki-right-figure, .wiki-intro-figure) { float: inline-end; clear: inline-end; max-width: 40%; margin-inline: 1.2rem 0; }

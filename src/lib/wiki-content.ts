@@ -1,7 +1,7 @@
 import type { Element, ElementContent, Root, RootContent, Text } from "hast";
 import itemNames from "../../data/item-names.json" with { type: "json" };
 import terminology from "../../data/terminology.json" with { type: "json" };
-import type { ReadingLocale } from "./locales.ts";
+import { copy, type ReadingLocale } from "./locales.ts";
 
 import { decorateArticle, isExampleItemLink, linkedItemId } from "./article-inline.ts";
 import { headingSlug } from "./heading-slug.ts";
@@ -89,6 +89,20 @@ function childrenOf(parent: Element, tag: string): Element[] {
 function allElements(parent: Element | Root): Element[] {
   const children: RootContent[] = parent.children;
   return children.filter((child): child is Element => child.type === "element");
+}
+
+function addBoosterNote(row: Element, locale: ReadingLocale) {
+  const figures = childrenOf(row, "td").flatMap(cell => childrenOf(cell, "figure"));
+  if (figures.length !== 2) return;
+  const hasImage = (figure: Element, src: string) => childrenOf(figure, "span")
+    .some(span => childrenOf(span, "img").some(image => image.properties.src === src));
+  if (!figures.some(figure => hasImage(figure, "https://media.browiki.org/9/99/Ilubost.png"))) return;
+  const automatron = figures.find(figure => hasImage(figure, "https://media.browiki.org/3/34/Autobost.png"));
+  if (!automatron) return;
+  const [caption] = childrenOf(automatron, "figcaption");
+  if (!caption || caption.children.length) return;
+  caption.properties.className = ["booster-premium-note"];
+  caption.children = [text(copy[locale].boosterPremiumNote)];
 }
 
 function trimFigureSpacing(parent: Root | Element, figure: Element) {
@@ -467,6 +481,7 @@ export function layoutWikiContent(options: Options) {
         if (node.tagName === "ul") alignArticleList(node, options.locale, previous);
         if (node.tagName === "ol") formatReferences(node, options.locale);
         if (!insideTable && node.tagName === "li") formatNextEpisode(node);
+        if (insideTable && !previous && node.tagName === "tr") addBoosterNote(node, options.locale);
         if (node.tagName === "figure") {
           const rightAligned = rightFigures.has(figureOffset++);
           if (!insideTable && rightAligned) {
